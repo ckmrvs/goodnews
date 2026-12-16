@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Этап 2 — оценка моделью.
+"""Этап 2 — оценка моделью (Gemini).
 
 Один запрос на весь пакет кандидатов: модель ставит оценку позитивности,
 пишет короткое пояснение и помечает дубли, которые словарь не распознал
@@ -13,7 +13,7 @@ import urllib.request
 
 import config
 
-API_URL = "https://api.anthropic.com/v1/messages"
+API_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
 SYSTEM_PROMPT = """Ты редактор телеграм-канала с хорошими новостями для широкой аудитории.
 Оцениваешь новости по заголовкам и описаниям.
@@ -35,19 +35,39 @@ SYSTEM_PROMPT = """Ты редактор телеграм-канала с хор
 Дубли: если несколько новостей в списке об одном и том же событии, оставь лучшую,
 остальным поставь "duplicate_of": индекс оставленной. Разные события одной темы — не дубли.
 
-Ответ строго в JSON, без markdown:
+Ответ строго в JSON:
 {"items":[{"i":0,"score":8,"why":"краткое пояснение","duplicate_of":null}]}"""
 
+# Схема ответа: модель не сможет вернуть ничего постороннего.
+RESPONSE_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "items": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "i": {"type": "integer"},
+                    "score": {"type": "integer"},
+                    "why": {"type": "string"},
+                    "duplicate_of": {"type": "integer", "nullable": True},
+                },
+                "required": ["i", "score", "why"],
+            },
+        }
+    },
+    "required": ["items"],
+}
 
-def _request(payload: dict, api_key: str) -> dict:
+
+def _request(payload: dict, api_key: str, model: str) -> dict:
     data = json.dumps(payload).encode("utf-8")
     req = urllib.request.Request(
-        API_URL,
+        API_URL.format(model=model),
         data=data,
         headers={
             "content-type": "application/json",
-            "x-api-key": api_key,
-            "anthropic-version": "2023-06-01",
+            "x-goog-api-key": api_key,      # ключ в заголовке, не в адресе
         },
         method="POST",
     )
@@ -69,7 +89,7 @@ def evaluate(candidates: list) -> list:
 
     При любой ошибке возвращает None — вызывающий код откатится на словарную оценку.
     """
-    api_key = os.environ.get("ANTHROPIC_API_KEY", "").strip()
+    api_key = (os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY") or "").strip()
     if not api_key or not config.USE_LLM or not candidates:
         return None
 
@@ -80,17 +100,26 @@ def evaluate(candidates: list) -> list:
     user_text = "Оцени новости:\n\n" + "\n\n".join(lines)
 
     payload = {
-        "model": config.LLM_MODEL,
-        "max_tokens": config.LLM_MAX_TOKENS,
-        "system": SYSTEM_PROMPT,
-        "messages": [{"role": "user", "content": user_text}],
+        "systemInstruction": {"parts": [{"text": SYSTEM_PROMPT}]},
+        "contents": [{"role": "user", "parts": [{"text": user_text}]}],
+        "generationConfig": {
+            "temperature": 0.2,
+            "maxOutputTokens": config.LLM_MAX_TOKENS,
+            "responseMimeType": "application/json",
+            "responseSchema": RESPONSE_SCHEMA,
+        },
     }
 
     try:
-        resp = _request(payload, api_key)
-        text = "".join(b.get("text", "") for b in resp.get("content", []))
+        resp = _request(payload, api_key, config.LLM_MODEL)
+        parts = resp["candidates"][0]["content"]["parts"]
+        text = "".join(p.get("text", "") for p in parts)
         parsed = _extract_json(text)
-    except (urllib.error.URLError, urllib.error.HTTPError, ValueError, json.JSONDecodeError, KeyError) as e:
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", "replace")[:200]
+        print(f"  ! Gemini вернул {e.code}: {body}\n    работаю по словарю")
+        return None
+    except (urllib.error.URLError, ValueError, json.JSONDecodeError, KeyError, IndexError) as e:
         print(f"  ! оценка моделью не удалась ({type(e).__name__}: {e}), работаю по словарю")
         return None
 

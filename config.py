@@ -23,7 +23,7 @@ LLM_CANDIDATES = 18          # сколько лучших кандидатов 
 
 # --- Этап 2: оценка моделью ---
 USE_LLM = True               # False — работать только на словаре
-LLM_MODEL = "claude-haiku-4-5"
+LLM_MODEL = "gemini-3.5-flash-lite"
 LLM_MIN_SCORE = 7           # порог публикации по оценке модели (0–10)
 LLM_MAX_TOKENS = 2000
 
