@@ -99,30 +99,6 @@
   "queued_at": "2026-12-16T16:34:03+00:00"
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
-  "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
-  "title_ru": "Телескоп научился видеть скрытые планеты",
-  "post": "Телескоп NASA совершил прорыв, научившись блокировать свет звезд с невероятной точностью. Это позволит ученым разглядеть далекие планеты, которые раньше были скрыты ярким сиянием своих звезд.",
-  "summary": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph. The breakthrough lays the foundation for future missions that could capture images of Earth-like worlds and search for signs of alien life.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "технологии",
-  "score": 8.0,
-  "fingerprint": "dc8723ad893c7172",
-  "roots": [
-   "brea",
-   "roma",
-   "spac",
-   "stun",
-   "tech",
-   "tele",
-   "turn"
-  ],
-  "queued_at": "2026-12-16T16:34:03+00:00"
- },
- {
   "id": "https://www.smithsonianmag.com/smart-news/anthropics-ai-helped-an-astrophysycist-identify-a-new-dwarf-planet-candidate-in-our-solar-system-by-scouring-public-data-180990051/",
   "title": "Anthropic's A.I. Helped an Astrophysicist Identify a New Dwarf Planet Candidate in Our Solar System by Scouring Public Data",
   "title_ru": "ИИ помог найти новую карликовую планету",
@@ -194,5 +170,55 @@
    "reve"
   ],
   "queued_at": "2026-12-16T16:34:03+00:00"
+ },
+ {
+  "id": "https://www.sports.ru/hockey/1117473117-mixajlov-ob-ovechkine-uveren-byl-chto-sasha-nachnet-zabivat-znayu-chto.html",
+  "title": "Михайлов об Овечкине: «Уверен был, что Саша начнет забивать. Знаю, что в этом сезоне он побьет рекорд Гретцки»",
+  "title_ru": "",
+  "post": "Александр Овечкин продолжает приближаться к историческому рекорду Уэйна Гретцки. После очередной заброшенной шайбы в НХЛ до заветной цели российскому нападающему осталось всего семь голов.",
+  "summary": "Двукратный олимпийский чемпион Борис Михайлов выразил уверенность, что Александр Овечкин побьет рекорд Уэйна Гретцки в этом сезоне. Российский нападающий « Вашингтона » забросил свою 1009-ю шайбу в НХЛ в матче против « Далласа » (3:1). До рекорда Уэйна Гретцки с учетом плей-офф осталось 7 шайб. «Я был уверен, что Саша наберет форму и начнет забивать. Меня только волновало, когда его дважды не выпустили в момент, когда противник менял вратаря. А так я знаю, что в этом сезоне он побьет рекорд Гретцки», – сказал Михайлов.",
+  "image": "",
+  "link": "https://www.sports.ru/hockey/1117473117-mixajlov-ob-ovechkine-uveren-byl-chto-sasha-nachnet-zabivat-znayu-chto.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 7.0,
+  "fingerprint": "fa43a6b99968d66a",
+  "roots": [
+   "грет",
+   "заби",
+   "миха",
+   "начн",
+   "овеч",
+   "побь",
+   "реко",
+   "сезо",
+   "увер"
+  ],
+  "queued_at": "2026-12-16T17:45:49+00:00"
+ },
+ {
+  "id": "https://www.sports.ru/hockey/1117473108-avtomobilist-oderzhal-3-yu-pobedu-podryad-v-kxl.html",
+  "title": "«Автомобилист» одержал 3-ю победу подряд в КХЛ. Команда Кудашова – 4-я на Востоке",
+  "title_ru": "",
+  "post": "Хоккейный клуб Автомобилист набрал отличный ход, одержав три победы подряд в чемпионате КХЛ. Команда из Екатеринбурга уверенно закрепилась в верхней части турнирной таблицы Восточной конференции.",
+  "summary": "« Автомобилист » продлил победную серию в Фонбет Чемпионате КХЛ до трех матчей подряд. Сегодня команда из Екатеринбурга обыграла « Нефтехимик » со счетом 6:3. Ранее «Автомобилист» одержал домашние победы над СКА (4:3) и «Трактором» (2:1). До этого у «Автомобилиста» было три подряд поражения – от «Барыса» (1:2) , «Трактора» (2:3 ОТ) и «Динамо» (2:4). Команда под руководством Алексея Кудашова занимает 4-е место в Восточной конференции, набрав 40 очков.",
+  "image": "",
+  "link": "https://www.sports.ru/hockey/1117473108-avtomobilist-oderzhal-3-yu-pobedu-podryad-v-kxl.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 7.0,
+  "fingerprint": "fe96db85bbd35f99",
+  "roots": [
+   "авто",
+   "вост",
+   "кома",
+   "куда",
+   "одер",
+   "побе",
+   "подр"
+  ],
+  "queued_at": "2026-12-16T17:45:49+00:00"
  }
 ]
