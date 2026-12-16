@@ -1,0 +1,38 @@
+# -*- coding: utf-8 -*-
+"""Настройки канала хороших новостей. Правьте этот файл — остальное трогать не нужно."""
+
+# --- Источники (RSS). Можно добавлять/убирать строки. ---
+SOURCES = [
+    {"name": "N+1",           "url": "https://nplus1.ru/rss"},
+    {"name": "Naked Science", "url": "https://naked-science.ru/feed"},
+    {"name": "ТАСС Наука",    "url": "https://nauka.tass.ru/rss/v2.xml"},
+    {"name": "Такие дела",    "url": "https://takiedela.live/feed/"},
+    {"name": "Hi-Tech Mail",  "url": "https://hi-tech.mail.ru/rss/all/"},
+    {"name": "ТАСС",          "url": "https://tass.ru/rss/v2.xml"},
+    {"name": "Лента.ру",      "url": "https://lenta.ru/rss/news"},
+]
+
+# --- Сколько и как часто публиковать ---
+MAX_POSTS_PER_RUN = 3        # максимум постов за один запуск
+LOOKBACK_HOURS = 36          # новости старше — игнорируем
+PAUSE_BETWEEN_POSTS = 3      # секунд между постами
+
+# --- Этап 1: словарный фильтр (бесплатный) ---
+PREFILTER_MIN = 0.0          # ниже этой оценки новость не доходит до LLM
+LLM_CANDIDATES = 18          # сколько лучших кандидатов отдавать в LLM за запуск
+
+# --- Этап 2: оценка моделью ---
+USE_LLM = True               # False — работать только на словаре
+LLM_MODEL = "claude-haiku-4-5"
+LLM_MIN_SCORE = 7           # порог публикации по оценке модели (0–10)
+LLM_MAX_TOKENS = 2000
+
+# --- Оформление поста ---
+SHOW_SOURCE = True
+SHOW_SCORE = False           # True — показывать оценку, удобно при отладке
+HASHTAGS = ["#хорошиеновости"]
+
+# --- Технические ---
+STATE_FILE = "state.json"
+STATE_KEEP = 800
+REQUEST_TIMEOUT = 20
