@@ -510,29 +510,6 @@
   "queued_at": "2026-12-16T20:21:31+00:00"
  },
  {
-  "id": "http://www.africanews.com/2026/12/15/wire-car-grand-prix-brings-emmy-glory-to-small-south-african-town/",
-  "title": "Wire car 'Grand Prix' brings Emmy glory to small South African town",
-  "title_ru": "Фильм о детских гонках в ЮАР получил премию Эмми",
-  "post": "Документальный фильм о необычных гонках на проволочных машинках в маленьком южноафриканском городке получил престижную премию Эмми. История о детском увлечении, превратившемся в международное событие, покорила жюри и зрителей по всему миру.",
-  "summary": "Every September since 2010, South Africa's remote Philipstown has attracted visitors to its WireCar Grand Prix, when youngsters race chunky model cars painstakingly crafted from twisted wire. This November, a film about the event won the International Emmy Awards prize for a sports documentary.",
-  "image": "http://images.euronews.com/articles/stories/10/03/65/65/640x360_cmsv2_fe50be7f-0772-5370-ab3b-ab518c8c7a2c-10036565.jpg?1797352318",
-  "link": "http://www.africanews.com/2026/12/15/wire-car-grand-prix-brings-emmy-glory-to-small-south-african-town/",
-  "source": "Africanews",
-  "lang": "en",
-  "category": "культура",
-  "score": 8.0,
-  "fingerprint": "d69b2eefd4c5955f",
-  "roots": [
-   "afri",
-   "brin",
-   "glor",
-   "gran",
-   "smal",
-   "sout"
-  ],
-  "queued_at": "2026-12-16T20:21:31+00:00"
- },
- {
   "id": "news716642104",
   "title": "More than 80 fungal species new to Finland and hundreds of unnamed fungi found",
   "title_ru": "В Финляндии нашли десятки новых видов грибов",
@@ -554,5 +531,122 @@
    "unna"
   ],
   "queued_at": "2026-12-16T20:21:31+00:00"
+ },
+ {
+  "id": "news716655183",
+  "title": "Alternating cancer-killing viruses may help later doses get past antibodies and reach tumors",
+  "title_ru": "Новый метод доставки лекарств для борьбы с раком",
+  "post": "Ученые нашли способ обмануть иммунную систему, чтобы лечебные вирусы могли эффективнее бороться с опухолями. Этот метод поможет сделать терапию рака более результативной даже при повторных курсах лечения.",
+  "summary": "Mayo Clinic researchers have developed an experimental approach that could help cancer-killing viruses reach tumors even after the immune system has learned to block them. In preclinical studies, changing the virus's surface proteins helped overcome an immune barrier that can limit repeated treatment.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/study-explores-immune-1.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-alternating-cancer-viruses-doses-antibodies.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "наука",
+  "score": 9.0,
+  "fingerprint": "f1ff41de2b7ff37b",
+  "roots": [
+   "alte",
+   "anti",
+   "canc",
+   "dose",
+   "kill",
+   "late",
+   "reac",
+   "tumo",
+   "viru"
+  ],
+  "queued_at": "2026-12-16T21:11:18+00:00"
+ },
+ {
+  "id": "news716654282",
+  "title": "Restoring an autism risk gene in adulthood reverses social deficits in mice",
+  "title_ru": "Восстановление социальных функций при аутизме возможно во взрослом возрасте",
+  "post": "Исследование на мышах показало, что мозг взрослого человека может обладать способностью к восстановлению социальных функций даже при наличии генетических рисков аутизма. Это дает надежду на разработку новых методов терапии в будущем.",
+  "summary": "Is it too late to address the neurological changes associated with autism once the brain has matured? A new study published in Nature Communications suggests that the adult brain may retain a greater capacity for recovery than previously thought.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/restoring-an-autism-ri.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-autism-gene-adulthood-reverses-social.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "наука",
+  "score": 9.0,
+  "fingerprint": "17280accd09f2399",
+  "roots": [
+   "adul",
+   "auti",
+   "defi",
+   "rest",
+   "reve",
+   "soci"
+  ],
+  "queued_at": "2026-12-16T21:11:18+00:00"
+ },
+ {
+  "id": "news716641877",
+  "title": "Researchers work with families to develop technology supporting independent living",
+  "title_ru": "Технологии для самостоятельной жизни людей с особенностями развития",
+  "post": "Исследователи работают с семьями, чтобы создать технологии для более независимой жизни взрослых людей с особенностями развития. Это поможет им чувствовать себя увереннее и справляться с повседневными задачами самостоятельно.",
+  "summary": "For parents of adults with intellectual and developmental disabilities, helping their children prepare for more independent lives can mean balancing hopes for the future with questions about the support they will need. One question, shared during a research interview, became part of the title of a paper by Oakland University researchers: \"What's going to happen after I'm gone?\"",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-work-with-2.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-families-technology-independent.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "90cb196fcb77b836",
+  "roots": [
+   "deve",
+   "fami",
+   "inde",
+   "livi",
+   "rese",
+   "supp",
+   "tech"
+  ],
+  "queued_at": "2026-12-16T21:11:18+00:00"
+ },
+ {
+  "id": "news716653378",
+  "title": "Naked mole-rats can breathe through their skin as well as their lungs",
+  "title_ru": "Уникальная способность голых землекопов дышать кожей",
+  "post": "Голые землекопы обладают уникальной способностью дышать через кожу, что позволяет им выживать в экстремальных условиях. Эти удивительные грызуны также известны своей невероятной устойчивостью к болезням и долголетием.",
+  "summary": "Nature has given us many weird and wonderful creatures, and as far as mammals are concerned, naked mole-rats are about as strange as they come. These small, underground-dwelling rodents can live for more than 30 years, are remarkably resistant to cancer and can survive for up to 18 minutes without oxygen. And to this list of oddities, we can now add breathing through their skin.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/naked-mole-rats-can-br.jpg",
+  "link": "https://phys.org/news/2026-12-naked-mole-rats-skin-lungs.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "природа",
+  "score": 7.0,
+  "fingerprint": "ba919b10590a541a",
+  "roots": [
+   "brea",
+   "lung",
+   "nake",
+   "thei",
+   "thro"
+  ],
+  "queued_at": "2026-12-16T21:11:18+00:00"
+ },
+ {
+  "id": "news716636587",
+  "title": "Lower-cost nanomanufacturing may transform medical devices",
+  "title_ru": "Новая технология удешевит производство медицинских устройств",
+  "post": "Разработана новая технология производства, которая позволит значительно снизить стоимость медицинских датчиков и устройств. Это сделает современную диагностику и лечение доступнее для большего числа людей.",
+  "summary": "Researchers from RMIT University have helped map the future of a manufacturing technology that could dramatically reduce the cost of producing next-generation medical devices, sensors and optical technologies. Published in Nature Photonics, the article examines advances in upconversion laser nanofabrication (UC-LN), an approach that could enable ultraprecise nanoscale manufacturing using far less expensive methods than existing techniques.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/lower-cost-nanomanufac.jpg",
+  "link": "https://phys.org/news/2026-12-nanomanufacturing-medical-devices.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "777e19c825d92add",
+  "roots": [
+   "devi",
+   "lowe",
+   "medi",
+   "nano",
+   "tran"
+  ],
+  "queued_at": "2026-12-16T21:11:18+00:00"
  }
 ]

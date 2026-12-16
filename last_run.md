@@ -1,19 +1,19 @@
-# Последний запуск — 16.12.2026 23:21 МСК
+# Последний запуск — 17.12.2026 00:11 МСК
 
-- собрано свежих новостей: 887
-- отсеяно: уже видели — 366, стоп-слово — 6, низкая оценка — 8, дубль — 43
-- дошло до оценки: 464
+- собрано свежих новостей: 889
+- отсеяно: уже видели — 363, стоп-слово — 7, низкая оценка — 12, дубль — 25
+- дошло до оценки: 482
 - модель: gemini-3.1-flash-lite, оценено 25
-- добавлено в очередь: 6
-- опубликовано: 1, осталось в запасе: 23
+- добавлено в очередь: 5
+- опубликовано: 1, осталось в запасе: 27
 
 ## Что опубликовано
 
-- **Олимпийские чемпионы по фигурному катанию поженились** (The Japan Times, спорт) — категория «спорт» по очереди
+- **Фильм о детских гонках в ЮАР получил премию Эмми** (Africanews, культура) — категория «культура» по очереди
 
 ## Запас по категориям
 
-наука — 7, природа — 6, общество — 5, культура — 3, технологии — 2
+наука — 9, природа — 7, общество — 6, технологии — 3, культура — 2
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -23,12 +23,13 @@
 | 10 | Ученые научили табак производить лекарство от рака | наука | Good News Network |
 | 9 | Спасатели нашли пропавшую таксу и ее щенков | природа | ABC Australia |
 | 9 | Два миллиона детей получили в подарок акции SpaceX | общество | Times of India |
+| 9 | Новый метод доставки лекарств для борьбы с раком | наука | Medical Xpress |
+| 9 | Восстановление социальных функций при аутизме возможно во взрослом возрасте | наука | Medical Xpress |
 | 8 | Праздничный забег помог собрать деньги для приюта | общество | Africanews |
 | 8 | Телескоп показал рождение звезд в туманности Ориона | наука | Science Daily |
 | 8 | В Мичигане впервые за век заметили детенышей пумы. Животные, которые считались исчезн | природа | Smithsonian |
 | 8 | Создан сверхпроводник, работающий при нуле градусов | наука | ТАСС |
 | 8 | Инженеры создали крошечный вертолет, поднимающий в 4 раза больше своего веса | технологии | Times of India |
-| 8 | Фильм о детских гонках в ЮАР получил премию Эмми | культура | Africanews |
 | 7 | ИИ помог найти новую карликовую планету | наука | Smithsonian |
 | 7 | Для языка жестов придумали 100 терминов об ИИ | технологии | BBC Наука |
 | 7 | Древние люди оказались умнее, чем считалось ранее | наука | Science Daily |
@@ -42,6 +43,9 @@
 | 7 | «Место встречи» в космосе: астрономы придумали новый способ поймать сигнал инопланетя | наука | Hi-Tech Mail |
 | 7 | «Подводные модницы»: глубоководные улитки тратят по 10 часов на украшение своих раков | природа | Hi-Tech Mail |
 | 7 | В Финляндии нашли десятки новых видов грибов | природа | Phys.org |
+| 7 | Технологии для самостоятельной жизни людей с особенностями развития | общество | Medical Xpress |
+| 7 | Уникальная способность голых землекопов дышать кожей | природа | Phys.org |
+| 7 | Новая технология удешевит производство медицинских устройств | технологии | Phys.org |
 
 </details>
 
@@ -49,31 +53,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 10 | Kansas woman, 82, gets property tax relief from former employers after $500 hike | Times of India | Трогательная история о помощи пожилому человеку |
-| 10 | Scientists Help Tobacco Turn Over New Leaf as a Producer of Critical Chemo Drug | Good News Network | Важное научное открытие с пользой для медицины |
-| 9 | SpaceX president and husband's share gift reaches around 2m children's accounts | Times of India | Масштабная благотворительная акция для детей |
-| 8 | Wire car 'Grand Prix' brings Emmy glory to small South African town | Africanews | Вдохновляющая история успеха маленького сообщества |
-| 8 | Japan’s ‘Rikuryu’ Olympic figure-skating pairs champions announce marriage | The Japan Times | Трогательная новость о личной жизни спортсменов |
-| 7 | More than 80 fungal species new to Finland and hundreds of unnamed fungi found | Phys.org | Важное открытие в биологии |
-| 6 | Simulations suggest that real-time fishing closures protect migrating fish more effic | Phys.org | Полезное исследование для экологии |
-| 5 | Researchers improve pea protein to expand plant-based food options | Phys.org | Нейтральная новость о пищевых технологиях |
-| 5 | Фигурка Фаберже "Варя Панина" ушла на торгах в Нью-Йорке за $1,5 млн | ТАСС | Нейтральная новость об аукционе |
-| 4 | Игроки научились менять внешность Лусии и Джейсона в GTA 6 без взлома консоли | Hi-Tech Mail | Узкоспециальная новость про видеоигры, есть риск блокировки |
-| 4 | EVs are booming in Europe, but German carmakers are falling behind | Deutsche Welle | Экономическая новость |
-| 3 | Гатиятулин о 6:5 с «Салаватом»: «Настоящее «Зеленое дерби», победа в таком эмоциональ | Спортс.ру | Рядовой матч КХЛ, не подходит под критерии для спорта |
-| 3 | Кондратюк вернул короткую программу «Хава нагила» | Спортс.ру | Спортивная новость о смене программы, не является выдающимся достижением |
-| 3 | Rohit takes charge with 179 as India bounce back to level series in Bengaluru | Times of India | Рядовой спортивный результат |
-| 2 | Bengal mine victims' families to get Rs 20 lakh from govt, Rs 77 lakh from Coal India | Times of India | Трагедия с погибшими, не подходит для канала |
-| 2 | Генассамблея ООН приняла российскую резолюцию о борьбе с героизацией нацизма | ТАСС | Политическая новость |
-| 2 | ТАСС: самолет Уиткоффа и Кушнера приземлился во Франции | ТАСС | Политическая новость |
-| 2 | Президент Греции принял посла России | ТАСС | Политическая новость |
-| 2 | Pentagon declines to deny reports of troop buildup at Guantanamo Bay | Al Jazeera | Политическая новость |
-| 2 | Jerusalem Daily: Israel strikes near Gaza girls’ school | Al Jazeera | Военная новость |
-| 2 | White House envoys Kushner, Witkoff greet Ukrainian prisoners of war after swap with  | CBC | Политическая новость |
-| 2 | Inside a secret chat with One Nation coordinators and a cult member | ABC Australia | Политическая новость |
-| 2 | How to fight a hybrid war? What's the answer to Russian disinformation and sabotage? | France 24 | Политическая новость |
-| 2 | What is Europe's Freya missile system for Ukraine? | France 24 | Военная новость |
-| 2 | Xi finds opening among U.S. allies in strategy to shape AI rules | The Japan Times | Политическая новость |
+| 9 | Alternating cancer-killing viruses may help later doses get past antibodies and reach | Medical Xpress | Важное исследование в области лечения рака. |
+| 9 | Restoring an autism risk gene in adulthood reverses social deficits in mice | Medical Xpress | Важное открытие в области нейробиологии и лечения аутизма. |
+| 7 | Researchers work with families to develop technology supporting independent living | Medical Xpress | Полезная инициатива для улучшения качества жизни людей с инвалидностью. |
+| 7 | Naked mole-rats can breathe through their skin as well as their lungs | Phys.org | Интересный факт о природе. |
+| 7 | Lower-cost nanomanufacturing may transform medical devices | Phys.org | Технологический прогресс, который сделает медицину доступнее. |
+| 6 | В России разработали беспилотный вертолет, способный работать в Арктике | ТАСС | Технологическое достижение, но описание слишком краткое. |
+| 6 | Baby chick calls offer fresh 'peep' on brain development | Phys.org | Любопытное научное наблюдение, но не прорыв. |
+| 6 | Российские ватерполистки вышли в финальную часть Кубка мира | ТАСС | Спортивное достижение, но не выдающийся рекорд. |
+| 6 | Mapping RNA-mediated enhancer–promoter interactions links noncoding variants to gene  | Phys.org | Научное открытие, но узкоспециальное. |
+| 5 | Как подключиться к веб-камерам в твоем городе | Hi-Tech Mail | Полезная подборка, но не новость. |
+| 5 | How celebrity confessions turn shame into an asset | Phys.org | Психологическое исследование, любопытно, но не радостно. |
+| 4 | How Priscilla Chan's school joined efforts by world's richest to enter US classrooms | Times of India | Закрытие школы, нейтральная новость. |
+| 3 | Arsenal won title despite most injuries in Europe | BBC Sport | Спортивная статистика, не является вдохновляющей историей преодоления. |
+| 3 | НБА может одобрить создание клубов в Лас-Вегасе и Сиэтле уже на следующей неделе | Спортс.ру | Бизнес-новости спорта, не является радостной новостью для широкой аудитории. |
+| 3 | Сергей Тетюхин: «В женском волейболе у нас сейчас большой потенциал. Очень ждем Лигу  | Спортс.ру | Цитата тренера/эксперта, не является новостью. |
+| 2 | Чемпионат России по волейболу (жен). 14-й тур. «Корабелка» сыграет с «Тулицей» и друг | Спортс.ру | Рядовое расписание матчей. |
+| 2 | Woolworths boss tells staff recovering from cyber attack will be a 'marathon' | ABC Australia | Корпоративные новости о кибератаке. |
+| 2 | Supreme Court to hear Trump's appeal of $129m verdict won by E Jean Carroll | ABC Australia | Политика и судебные разбирательства. |
+| 2 | Чемпионат России по футзалу. 10-й тур. «ИрАэро» сыграет с «Синарой» и другие матчи | Спортс.ру | Рядовое расписание матчей. |
+| 2 | ‘No objection to CBI probe’: Bengal CM on Asansol mine disaster; PM announces ex-grat | Times of India | Трагедия с погибшими. |
+| 2 | Военная операция на Украине. Онлайн | ТАСС | Военная тематика. |
+| 2 | China remains world's leading jailer of journalists with 45 currently behind bar | Times of India | Политика и права человека. |
+| 2 | 'Victory cannot be erased': Hasina thanks India for 1971 support, vows to return by D | Times of India | Политика. |
+| 2 | Brazil refuses to sign G20 declaration that fails to mention climate change | Africanews | Политика. |
+| 1 | 'Agonising wait' for families of miners trapped in India's West Bengal | BBC | дубль другой новости |
 
 </details>
 
