@@ -2,7 +2,7 @@ name: Хорошие новости
 
 on:
   schedule:
-    - cron: "37 */3 * * *"   # каждые 3 часа (время UTC)
+    - cron: "17 * * * *"    # каждый час (UTC); тихие часы заданы в config.py
   workflow_dispatch:          # и кнопка ручного запуска во вкладке Actions
 
 permissions:

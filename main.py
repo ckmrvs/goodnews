@@ -12,6 +12,9 @@ import os
 import sys
 import time
 from datetime import datetime, timedelta, timezone
+from difflib import SequenceMatcher
+
+import re
 
 import feedparser
 import requests
@@ -21,7 +24,8 @@ import dedup
 import llm
 import prefilter
 
-TELEGRAM_API = "https://api.telegram.org/bot{token}/sendMessage"
+TELEGRAM_MESSAGE = "https://api.telegram.org/bot{token}/sendMessage"
+TELEGRAM_PHOTO = "https://api.telegram.org/bot{token}/sendPhoto"
 
 
 # --------------------------------------------------------------------------- состояние
@@ -47,6 +51,59 @@ def save_state(state: dict) -> None:
 
 
 # --------------------------------------------------------------------------- сбор
+TAG_RE = re.compile(r"<[^>]+>")
+IMG_RE = re.compile(r'<img[^>]+src=["\']([^"\']+)["\']', re.I)
+
+
+def clean_summary(raw: str) -> str:
+    """Убирает html-теги и повтор анонса, который многие ленты кладут в описание."""
+    if not raw:
+        return ""
+    # ленты часто дают «анонс</p><p>тот же текст подробнее» — берём первый блок
+    blocks = re.split(r"</(?:p|div)>|<br\s*/?>", raw, flags=re.I)
+    cleaned = []
+    for block in blocks:
+        text = html.unescape(TAG_RE.sub(" ", block))
+        text = re.sub(r"\s+", " ", text).strip()
+        if len(text) > 30:
+            cleaned.append(text)
+    if not cleaned:
+        text = html.unescape(TAG_RE.sub(" ", raw))
+        return re.sub(r"\s+", " ", text).strip()
+
+    # выкидываем блоки, которые пересказывают уже сказанное
+    def head(text: str) -> str:
+        return " ".join(text.lower().split()[:5])
+
+    result = [cleaned[0]]
+    for text in cleaned[1:]:
+        if any(head(text) == head(done) for done in result):
+            continue
+        if any(SequenceMatcher(None, text[:120].lower(), done[:120].lower()).ratio() > 0.6
+               for done in result):
+            continue
+        result.append(text)
+    return " ".join(result)
+
+
+def extract_image(entry, raw_summary: str) -> str:
+    """Ищет картинку новости: media:content, enclosure или первый img в описании."""
+    for media in (getattr(entry, "media_content", None) or []):
+        url = media.get("url", "")
+        if url.startswith("http"):
+            return url
+    for media in (getattr(entry, "media_thumbnail", None) or []):
+        url = media.get("url", "")
+        if url.startswith("http"):
+            return url
+    for enc in (getattr(entry, "enclosures", None) or []):
+        url = enc.get("href", "") or enc.get("url", "")
+        if url.startswith("http") and "image" in (enc.get("type", "") or ""):
+            return url
+    found = IMG_RE.search(raw_summary or "")
+    return found.group(1) if found else ""
+
+
 def entry_time(entry) -> datetime:
     for field in ("published_parsed", "updated_parsed"):
         value = getattr(entry, field, None)
@@ -80,12 +137,15 @@ def collect() -> list:
             link = (getattr(entry, "link", "") or "").strip()
             if not title or not link:
                 continue
+            raw_summary = (getattr(entry, "summary", "") or "").strip()
             items.append({
                 "id": (getattr(entry, "id", "") or link).strip(),
                 "title": html.unescape(title),
-                "summary": html.unescape((getattr(entry, "summary", "") or "").strip()),
+                "summary": clean_summary(raw_summary),
+                "image": extract_image(entry, raw_summary),
                 "link": link,
                 "source": source["name"],
+                "lang": source.get("lang", "ru"),
                 "published": published.isoformat(),
             })
             count += 1
@@ -148,7 +208,8 @@ def select(items: list, state: dict) -> list:
         for c in candidates:
             c["final_score"] = c["pre_score"]
             c["why"] = c["pre_reason"]
-        chosen = [c for c in candidates if c["pre_score"] >= 4.0]
+        # без модели переводить некому — иностранные новости ждут следующего запуска
+        chosen = [c for c in candidates if c["pre_score"] >= 4.0 and c.get("lang") != "en"]
     else:
         dropped = {c_i for c_i, c in enumerate(scored) if c.get("duplicate_of") is not None}
         if dropped:
@@ -159,8 +220,12 @@ def select(items: list, state: dict) -> list:
                 continue
             c["final_score"] = c["llm_score"]
             c["why"] = c["llm_why"]
-            if c["llm_score"] >= config.LLM_MIN_SCORE:
-                chosen.append(c)
+            if c["llm_score"] < config.LLM_MIN_SCORE:
+                continue
+            if c.get("lang") == "en" and not c.get("title_ru"):
+                print(f"  — пропускаю без перевода: {c['title'][:50]}")
+                continue
+            chosen.append(c)
 
     # всё, что уже оценено, второй раз в модель не отправляем
     for c in candidates:
@@ -172,14 +237,28 @@ def select(items: list, state: dict) -> list:
 
 
 # --------------------------------------------------------------------------- публикация
+def trim(text: str, limit: int) -> str:
+    """Обрезает по концу предложения, а не на полуслове."""
+    text = text.strip()
+    if len(text) <= limit:
+        return text
+    cut = text[:limit]
+    for mark in (". ", "! ", "? ", "… "):
+        pos = cut.rfind(mark)
+        if pos > limit * 0.5:
+            return cut[:pos + 1].strip()
+    pos = cut.rfind(" ")
+    return (cut[:pos] if pos > 0 else cut).rstrip(" ,;:—-") + "…"
+
+
 def format_post(item: dict) -> str:
-    title = html.escape(item["title"])
+    title = html.escape(item.get("title_ru") or item["title"])
     parts = [f"<b>{title}</b>"]
 
-    summary = item.get("summary", "")
-    if summary:
-        summary = html.escape(" ".join(summary.split())[:400])
-        parts.append(summary)
+    # модель пишет суть сама; если её нет — аккуратно подрезаем описание ленты
+    body = item.get("post") or trim(item.get("summary", ""), 300)
+    if body:
+        parts.append(html.escape(body))
 
     tail = []
     if config.SHOW_SOURCE:
@@ -193,25 +272,41 @@ def format_post(item: dict) -> str:
     return "\n\n".join(parts)
 
 
-def publish(text: str, token: str, chat_id: str) -> bool:
+def _send(url: str, payload: dict) -> tuple:
     try:
-        resp = requests.post(
-            TELEGRAM_API.format(token=token),
-            json={
-                "chat_id": chat_id,
-                "text": text,
-                "parse_mode": "HTML",
-                "link_preview_options": {"prefer_small_media": True},
-            },
-            timeout=config.REQUEST_TIMEOUT,
-        )
+        resp = requests.post(url, json=payload, timeout=config.REQUEST_TIMEOUT)
         if resp.status_code != 200:
-            print(f"  ! Telegram ответил {resp.status_code}: {resp.text[:200]}")
-            return False
-        return True
+            return False, f"{resp.status_code}: {resp.text[:160]}"
+        return True, ""
     except requests.RequestException as e:
-        print(f"  ! Telegram недоступен: {type(e).__name__}: {e}")
-        return False
+        return False, f"{type(e).__name__}: {e}"
+
+
+def publish(item: dict, token: str, chat_id: str) -> bool:
+    """Картинка с подписью, если она есть; иначе текст без превью ссылки."""
+    text = format_post(item)
+    image = item.get("image", "")
+
+    if image and config.SEND_PHOTO and len(text) <= 1024:
+        ok, error = _send(TELEGRAM_PHOTO.format(token=token), {
+            "chat_id": chat_id,
+            "photo": image,
+            "caption": text,
+            "parse_mode": "HTML",
+        })
+        if ok:
+            return True
+        print(f"  ! картинка не отправилась ({error}), шлю текстом")
+
+    ok, error = _send(TELEGRAM_MESSAGE.format(token=token), {
+        "chat_id": chat_id,
+        "text": text,
+        "parse_mode": "HTML",
+        "link_preview_options": {"is_disabled": True},   # без сниппета
+    })
+    if not ok:
+        print(f"  ! Telegram: {error}")
+    return ok
 
 
 # --------------------------------------------------------------------------- main
@@ -225,6 +320,14 @@ def main() -> int:
     if not args.dry_run and not (token and chat_id):
         print("Нет TELEGRAM_BOT_TOKEN или TELEGRAM_CHAT_ID. Запустите с --dry-run или задайте секреты.")
         return 1
+
+    msk = timezone(timedelta(hours=3))
+    hour = datetime.now(msk).hour
+    start, end = config.QUIET_HOURS
+    quiet = (hour >= start or hour < end) if start > end else (start <= hour < end)
+    if quiet and not args.dry_run:
+        print(f"Сейчас {hour}:00 по Москве — тихие часы, канал спит. Выходим.")
+        return 0
 
     print("Собираю новости:")
     items = collect()
@@ -250,7 +353,7 @@ def main() -> int:
 
     sent = 0
     for i, item in enumerate(chosen):
-        if publish(format_post(item), token, chat_id):
+        if publish(item, token, chat_id):
             sent += 1
             state["fingerprints"].append(item["fingerprint"])
             state["published_roots"].append(sorted(dedup.roots(item["title"])))

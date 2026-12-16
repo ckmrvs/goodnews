@@ -12,6 +12,10 @@ HARD_BLOCK = [
     "тело найден", "труп", "останки",
     "пытк", "истяза", "избил", "избиен",
     "наркот", "передозиров",
+    # английские
+    "killed", "dead", "death", "died", "murder", "shooting", "massacre",
+    "terror", "bombing", "airstrike", "war crime", "rape", "abuse victim",
+    "crash kill", "suicide", "body found",
 ]
 
 # Мягкий минус: штраф, но новость может пройти, если сильно позитивна по сути
@@ -26,6 +30,10 @@ SOFT_MINUS = [
     "ущерб", "утечк", "взлом", "кибератак", "сбой",
     "предупредил об опасн", "угроз", "риск",
     "ссора", "развод", "критик",
+    # английские
+    "crisis", "scandal", "lawsuit", "arrest", "fraud", "layoff", "bankrupt",
+    "outbreak", "wildfire", "flood damage", "warn", "threat", "protest",
+    "inflation", "recession", "sanction", "ban on",
 ]
 
 # Плюсы: ради чего всё затевается.
@@ -48,6 +56,12 @@ POSITIVE = [
     "запустил", "открыт центр", "построил", "отремонтирова", "благоустро", "модернизир",
     "вырос", "увеличил", "улучшил", "расширил", "снизил стоимост", "подешевел",
     "стипенди", "грант", "обучен", "школьник", "студент", "олимпиад",
+    # английские
+    "rescue", "saved", "cure", "cured", "healed", "recover", "breakthrough",
+    "discover", "invent", "develop", "first time", "record", "success",
+    "donate", "charity", "volunteer", "helped", "free of charge", "award",
+    "won", "winner", "restored", "reunited", "adopt", "newborn", "cub",
+    "conservation", "planted", "improve", "thrive", "hope",
 ]
 
 # Темы, которые читаются тяжело и редко бывают «хорошими новостями для всех».

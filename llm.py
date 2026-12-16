@@ -35,8 +35,23 @@ SYSTEM_PROMPT = """Ты редактор телеграм-канала с хор
 Дубли: если несколько новостей в списке об одном и том же событии, оставь лучшую,
 остальным поставь "duplicate_of": индекс оставленной. Разные события одной темы — не дубли.
 
+Часть новостей на английском — они помечены "(en)". Для них:
+- "title_ru": заголовок по-русски, живой и понятный, без кальки с английского,
+  без кавычек-ёлочек по краям, до 100 знаков;
+- "post" тоже по-русски.
+Для русских новостей "title_ru" не заполняй.
+
+Для каждой новости с оценкой 6 и выше напиши поле "post" — текст для канала:
+- одно-два предложения, максимум 300 знаков, законченная мысль;
+- в чём именно хорошая новость: что произошло и кому от этого лучше;
+- живым человеческим языком, без канцелярита, без «учёные выяснили, что»,
+  без рекламных восторгов и без восклицательных знаков;
+- не повторяй заголовок дословно — он и так будет в посте;
+- только факты из описания, ничего не придумывай.
+Если описания не хватает, чтобы понять суть, напиши "post": "".
+
 Ответ строго в JSON:
-{"items":[{"i":0,"score":8,"why":"краткое пояснение","duplicate_of":null}]}"""
+{"items":[{"i":0,"score":8,"why":"пояснение","post":"текст для канала","title_ru":"","duplicate_of":null}]}"""
 
 # Схема ответа: модель не сможет вернуть ничего постороннего.
 RESPONSE_SCHEMA = {
@@ -50,6 +65,8 @@ RESPONSE_SCHEMA = {
                     "i": {"type": "integer"},
                     "score": {"type": "integer"},
                     "why": {"type": "string"},
+                    "post": {"type": "string"},
+                    "title_ru": {"type": "string"},
                     "duplicate_of": {"type": "integer", "nullable": True},
                 },
                 "required": ["i", "score", "why"],
@@ -96,7 +113,8 @@ def evaluate(candidates: list) -> list:
     lines = []
     for i, c in enumerate(candidates):
         summary = (c.get("summary") or "")[:300]
-        lines.append(f"[{i}] {c['title']}\nОписание: {summary}\nИсточник: {c['source']}")
+        mark = " (en)" if c.get("lang") == "en" else ""
+        lines.append(f"[{i}]{mark} {c['title']}\nОписание: {summary}\nИсточник: {c['source']}")
     user_text = "Оцени новости:\n\n" + "\n\n".join(lines)
 
     payload = {
@@ -137,6 +155,8 @@ def evaluate(candidates: list) -> list:
         except (TypeError, ValueError):
             c["llm_score"] = 0.0
         c["llm_why"] = str(item.get("why", ""))[:200]
+        c["post"] = str(item.get("post", "")).strip()[:400]
+        c["title_ru"] = str(item.get("title_ru", "")).strip()[:200]
         dup = item.get("duplicate_of")
         c["duplicate_of"] = int(dup) if isinstance(dup, (int, float)) and int(dup) != i else None
     return candidates
