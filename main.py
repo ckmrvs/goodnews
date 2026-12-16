@@ -23,6 +23,7 @@ import config
 import dedup
 import llm
 import prefilter
+import queue_store
 
 TELEGRAM_MESSAGE = "https://api.telegram.org/bot{token}/sendMessage"
 TELEGRAM_PHOTO = "https://api.telegram.org/bot{token}/sendPhoto"
@@ -126,6 +127,7 @@ def collect() -> list:
             feed = feedparser.parse(raw.content)
         except requests.RequestException as e:
             print(f"  ! {source['name']}: не отвечает ({type(e).__name__})")
+            REPORT["dead_feeds"].append(f"{source['name']} ({type(e).__name__})")
             continue
 
         count = 0
@@ -146,6 +148,7 @@ def collect() -> list:
                 "link": link,
                 "source": source["name"],
                 "lang": source.get("lang", "ru"),
+                "category": source.get("cat", "общество"),
                 "published": published.isoformat(),
             })
             count += 1
@@ -154,7 +157,7 @@ def collect() -> list:
 
 
 # --------------------------------------------------------------------------- отбор
-REPORT = {"lines": [], "model": "не вызывалась", "candidates": []}
+REPORT = {"model": "не вызывалась", "candidates": [], "dead_feeds": []}
 
 
 def select(items: list, state: dict) -> list:
@@ -251,7 +254,7 @@ def select(items: list, state: dict) -> list:
 
     chosen.sort(key=lambda x: x["final_score"], reverse=True)
     state["seen_ids"] = list(seen_ids)
-    return chosen[:config.MAX_POSTS_PER_RUN]
+    return chosen
 
 
 # --------------------------------------------------------------------------- публикация
@@ -285,8 +288,11 @@ def format_post(item: dict) -> str:
         tail.append(f'оценка {item["final_score"]:.0f}/10')
     if tail:
         parts.append(" · ".join(tail))
-    if config.HASHTAGS:
-        parts.append(" ".join(config.HASHTAGS))
+    tags = list(config.HASHTAGS)
+    if config.SHOW_CATEGORY and item.get("category"):
+        tags.append("#" + item["category"].replace(" ", "_"))
+    if tags:
+        parts.append(" ".join(tags))
     return "\n\n".join(parts)
 
 
@@ -300,10 +306,27 @@ def _send(url: str, payload: dict) -> tuple:
         return False, f"{type(e).__name__}: {e}"
 
 
+def fetch_og_image(url: str) -> str:
+    """Многие ленты картинку не отдают — берём её со страницы новости."""
+    try:
+        resp = requests.get(url, timeout=10, headers={"User-Agent": "good-news-bot/1.0"})
+        resp.raise_for_status()
+        head = resp.text[:60000]
+    except requests.RequestException:
+        return ""
+    for pattern in (r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)',
+                    r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image',
+                    r'<meta[^>]+name=["\']twitter:image["\'][^>]+content=["\']([^"\']+)'):
+        found = re.search(pattern, head, re.I)
+        if found and found.group(1).startswith("http"):
+            return found.group(1)
+    return ""
+
+
 def publish(item: dict, token: str, chat_id: str) -> bool:
     """Картинка с подписью, если она есть; иначе текст без превью ссылки."""
     text = format_post(item)
-    image = item.get("image", "")
+    image = item.get("image", "") or fetch_og_image(item["link"])
 
     if image and config.SEND_PHOTO and len(text) <= 1024:
         ok, error = _send(TELEGRAM_PHOTO.format(token=token), {
@@ -328,7 +351,7 @@ def publish(item: dict, token: str, chat_id: str) -> bool:
 
 
 # --------------------------------------------------------------------------- main
-def write_report(collected: int, chosen: list, sent: int) -> None:
+def write_report(collected: int, to_publish: list, sent: int, queue: list) -> None:
     """Короткий отчёт о запуске — чтобы видеть, как бот рассуждал, не открывая логи."""
     now = datetime.now(timezone(timedelta(hours=3))).strftime("%d.%m.%Y %H:%M")
     lines = [f"# Последний запуск — {now} МСК", ""]
@@ -338,24 +361,43 @@ def write_report(collected: int, chosen: list, sent: int) -> None:
         lines.append("- отсеяно: " + ", ".join(f"{k} — {v}" for k, v in skipped.items() if v))
     lines.append(f"- дошло до оценки: {REPORT.get('after_prefilter', 0)}")
     lines.append(f"- модель: {REPORT['model']}")
-    lines.append(f"- порог публикации: {config.LLM_MIN_SCORE}")
-    lines.append(f"- опубликовано: {sent}")
+    lines.append(f"- добавлено в очередь: {REPORT.get('queue_added', 0)}"
+                 + (f", протухло: {REPORT['queue_stale']}" if REPORT.get("queue_stale") else ""))
+    lines.append(f"- опубликовано: {sent}, осталось в запасе: {REPORT.get('queue_left', len(queue))}")
+
+    if to_publish:
+        lines += ["", "## Что опубликовано", ""]
+        for item in to_publish:
+            title = item.get("title_ru") or item["title"]
+            lines.append(f"- **{title}** ({item['source']}, {item.get('category','')}) — {item.get('how','')}")
+
+    if queue:
+        counts = queue_store.by_category(queue)
+        lines += ["", "## Запас по категориям", "",
+                  ", ".join(f"{k} — {v}" for k, v in sorted(counts.items(), key=lambda x: -x[1]))]
+        lines += ["", "<details><summary>Что лежит в очереди</summary>", "",
+                  "| Оценка | Новость | Категория | Источник |", "|---:|---|---|---|"]
+        for item in sorted(queue, key=lambda x: x["score"], reverse=True)[:40]:
+            title = (item.get("title_ru") or item["title"]).replace("|", "/")[:85]
+            lines.append(f'| {item["score"]:.0f} | {title} | {item.get("category","")} | {item["source"]} |')
+        lines += ["", "</details>"]
 
     if REPORT["candidates"]:
-        lines += ["", "## Что рассматривалось", "",
+        lines += ["", "<details><summary>Что оценивалось в этот раз</summary>", "",
                   "| Оценка | Новость | Источник | Вердикт |", "|---:|---|---|---|"]
         for c in sorted(REPORT["candidates"], key=lambda x: x["score"], reverse=True):
-            verdict = c["why"] or ""
-            if c["dup"] is not None:
-                verdict = "дубль другой новости"
-            title = c["title"].replace("|", "/")[:90]
+            verdict = "дубль другой новости" if c["dup"] is not None else (c["why"] or "")
+            title = c["title"].replace("|", "/")[:85]
             lines.append(f'| {c["score"]:.0f} | {title} | {c["source"]} | {verdict[:80]} |')
+        lines += ["", "</details>"]
 
-    if chosen and not sent:
-        lines += ["", "Отобранное не ушло в канал — смотрите ошибки Telegram в логе."]
-    elif not chosen:
-        lines += ["", "Ничего не дотянуло до порога. Это нормально: "
-                      "значит, в этот час хороших новостей не было."]
+    if REPORT["dead_feeds"]:
+        lines += ["", "## Ленты, которые не ответили", "",
+                  "Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.", ""]
+        lines += [f"- {feed}" for feed in REPORT["dead_feeds"]]
+
+    if not sent and not to_publish:
+        lines += ["", "Публиковать было нечего: ни свежих хороших новостей, ни запаса."]
 
     with open("last_run.md", "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
@@ -385,43 +427,72 @@ def main() -> int:
     print(f"\nВсего свежих: {len(items)}")
 
     state = load_state()
-    chosen = select(items, state)
+    fresh = select(items, state)
 
-    if not chosen:
-        print("\nДостойных публикации новостей нет — это нормально, ждём следующего запуска.")
-        write_report(len(items), chosen, 0)
+    # пополняем запас
+    queue = queue_store.load()
+    queue, stale = queue_store.drop_stale(queue)
+    added = queue_store.add(queue, fresh)
+    if stale:
+        print(f"  Протухло в очереди: {stale}")
+    print(f"  Добавлено в очередь: {added}, всего в запасе: {len(queue)}")
+    REPORT["queue_added"] = added
+    REPORT["queue_stale"] = stale
+
+    if not queue:
+        print("\nЗапас пуст и свежих хороших новостей нет — ждём следующего запуска.")
+        REPORT["queue_left"] = 0
+        write_report(len(items), [], 0, [])
+        queue_store.save(queue)
         save_state(state)
         return 0
 
-    print(f"\nОтобрано {len(chosen)}:\n")
-    for item in chosen:
-        print(f"  [{item['final_score']:.0f}/10] {item['title']}")
-        print(f"        {item.get('why', '')}")
-        print(f"        {item['source']} · {item['link']}\n")
+    # берём из запаса, чередуя категории
+    last_category = state.get("last_category", "")
+    to_publish = []
+    for _ in range(config.MAX_POSTS_PER_RUN):
+        item, queue, how = queue_store.take(queue, last_category)
+        if not item:
+            break
+        item["how"] = how
+        to_publish.append(item)
+        last_category = item.get("category", "")
+
+    print(f"\nК публикации {len(to_publish)}:\n")
+    for item in to_publish:
+        print(f"  [{item['score']:.0f}/10] {item.get('title_ru') or item['title']}")
+        print(f"        {item['how']} · {item['source']}\n")
 
     if args.dry_run:
-        print("--dry-run: ничего не опубликовано.")
+        print("--dry-run: ничего не опубликовано, очередь не изменена.")
         return 0
 
-    sent = 0
-    for i, item in enumerate(chosen):
+    sent, published = 0, []
+    for i, item in enumerate(to_publish):
         if publish(item, token, chat_id):
             sent += 1
-            state["fingerprints"].append(item["fingerprint"])
-            state["published_roots"].append(sorted(dedup.roots(item["title"])))
+            published.append(item)
+            state["fingerprints"].append(item.get("fingerprint", ""))
+            state["published_roots"].append(item.get("roots", []))
             state["published"].append({
-                "title": item["title"],
+                "title": item.get("title_ru") or item["title"],
                 "link": item["link"],
-                "score": item["final_score"],
+                "score": item["score"],
+                "category": item.get("category", ""),
                 "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             })
-        if i < len(chosen) - 1:
+            state["last_category"] = item.get("category", "")
+        else:
+            queue.append(item)       # не ушло — вернём в запас, попробуем позже
+        if i < len(to_publish) - 1:
             time.sleep(config.PAUSE_BETWEEN_POSTS)
 
-    state["published_roots"] = state["published_roots"][-200:]
-    write_report(len(items), chosen, sent)
+    state["published_roots"] = state["published_roots"][-300:]
+    REPORT["queue_left"] = len(queue)
+    write_report(len(items), to_publish, sent, queue)
+    queue_store.save(queue)
     save_state(state)
-    print(f"Опубликовано: {sent} из {len(chosen)}")
+    print(f"Опубликовано: {sent} из {len(to_publish)}. В запасе осталось: {len(queue)}")
     return 0
 
 

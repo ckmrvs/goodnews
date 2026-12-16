@@ -1,23 +1,62 @@
 # -*- coding: utf-8 -*-
 """Настройки канала хороших новостей. Правьте этот файл — остальное трогать не нужно."""
 
-# --- Источники (RSS). Можно добавлять/убирать строки. ---
+# --- Категории. Бот публикует их по очереди, чтобы подряд не шла одна тема. ---
+CATEGORIES = ["наука", "технологии", "общество", "природа", "спорт", "культура"]
+
+# --- Источники (RSS) ---
 # lang: "ru" — публикуем как есть, "en" — модель переводит заголовок и пишет текст по-русски.
+# cat — подсказка категории; окончательную ставит модель по содержанию новости.
 SOURCES = [
-    # российские
-    {"name": "N+1",           "url": "https://nplus1.ru/rss"},
-    {"name": "Naked Science", "url": "https://naked-science.ru/feed"},
-    {"name": "ТАСС Наука",    "url": "https://nauka.tass.ru/rss/v2.xml"},
-    {"name": "Такие дела",    "url": "https://takiedela.live/feed/"},
-    {"name": "Hi-Tech Mail",  "url": "https://hi-tech.mail.ru/rss/all/"},
-    {"name": "ТАСС",          "url": "https://tass.ru/rss/v2.xml"},
-    {"name": "Лента.ру",      "url": "https://lenta.ru/rss/news"},
-    # мировые
-    {"name": "Good News Network", "url": "https://www.goodnewsnetwork.org/feed/", "lang": "en"},
-    {"name": "Positive News",     "url": "https://www.positive.news/feed/",       "lang": "en"},
-    {"name": "Phys.org",          "url": "https://phys.org/rss-feed/",            "lang": "en"},
-    {"name": "Reasons to be Cheerful", "url": "https://reasonstobecheerful.world/feed/", "lang": "en"},
-    {"name": "Science Daily",     "url": "https://www.sciencedaily.com/rss/top/science.xml", "lang": "en"},
+    # ——— Россия ———
+    {"name": "N+1",            "url": "https://nplus1.ru/rss",                   "cat": "наука"},
+    {"name": "Naked Science",  "url": "https://naked-science.ru/feed",           "cat": "наука"},
+    {"name": "ТАСС Наука",     "url": "https://nauka.tass.ru/rss/v2.xml",        "cat": "наука"},
+    {"name": "Такие дела",     "url": "https://takiedela.live/feed/",            "cat": "общество"},
+    {"name": "Hi-Tech Mail",   "url": "https://hi-tech.mail.ru/rss/all/",        "cat": "технологии"},
+    {"name": "ТАСС",           "url": "https://tass.ru/rss/v2.xml",              "cat": "общество"},
+    {"name": "Лента.ру",       "url": "https://lenta.ru/rss/news",               "cat": "общество"},
+
+    # ——— Хорошие новости со всего мира ———
+    {"name": "Good News Network",      "url": "https://www.goodnewsnetwork.org/feed/",   "lang": "en", "cat": "общество"},
+    {"name": "Positive News",          "url": "https://www.positive.news/feed/",         "lang": "en", "cat": "общество"},
+    {"name": "Reasons to be Cheerful", "url": "https://reasonstobecheerful.world/feed/", "lang": "en", "cat": "общество"},
+
+    # ——— Крупные мировые СМИ ———
+    {"name": "BBC",           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",              "lang": "en", "cat": "общество"},
+    {"name": "BBC Наука",     "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml", "lang": "en", "cat": "наука"},
+    {"name": "Al Jazeera",    "url": "https://www.aljazeera.com/xml/rss/all.xml",                "lang": "en", "cat": "общество"},
+    {"name": "Deutsche Welle", "url": "https://rss.dw.com/rdf/rss-en-all",                       "lang": "en", "cat": "общество"},
+    {"name": "NPR",           "url": "https://feeds.npr.org/1001/rss.xml",                       "lang": "en", "cat": "общество"},
+    {"name": "CBC",           "url": "https://www.cbc.ca/webfeed/rss/rss-world",                 "lang": "en", "cat": "общество"},
+    {"name": "ABC Australia", "url": "https://www.abc.net.au/news/feed/51120/rss.xml",           "lang": "en", "cat": "общество"},
+    {"name": "France 24",     "url": "https://www.france24.com/en/rss",                          "lang": "en", "cat": "общество"},
+    {"name": "The Japan Times", "url": "https://www.japantimes.co.jp/feed/",                     "lang": "en", "cat": "общество"},
+    {"name": "Times of India", "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms", "lang": "en", "cat": "общество"},
+    {"name": "Africanews",    "url": "https://www.africanews.com/feed/rss",                      "lang": "en", "cat": "общество"},
+
+    # ——— Наука и медицина ———
+    {"name": "Science Daily", "url": "https://www.sciencedaily.com/rss/top/science.xml", "lang": "en", "cat": "наука"},
+    {"name": "Phys.org",      "url": "https://phys.org/rss-feed/",                       "lang": "en", "cat": "наука"},
+    {"name": "Medical Xpress", "url": "https://medicalxpress.com/rss-feed/",             "lang": "en", "cat": "наука"},
+    {"name": "New Scientist", "url": "https://www.newscientist.com/feed/home/",          "lang": "en", "cat": "наука"},
+    {"name": "NASA",          "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",   "lang": "en", "cat": "наука"},
+
+    # ——— Природа ———
+    {"name": "Mongabay",      "url": "https://news.mongabay.com/feed/",                  "lang": "en", "cat": "природа"},
+
+    # ——— Технологии ———
+    {"name": "The Verge",     "url": "https://www.theverge.com/rss/index.xml",           "lang": "en", "cat": "технологии"},
+    {"name": "TechCrunch",    "url": "https://techcrunch.com/feed/",                     "lang": "en", "cat": "технологии"},
+
+    # ——— Спорт ———
+    {"name": "BBC Sport",     "url": "https://feeds.bbci.co.uk/sport/rss.xml",           "lang": "en", "cat": "спорт"},
+    {"name": "ESPN",          "url": "https://www.espn.com/espn/rss/news",               "lang": "en", "cat": "спорт"},
+    {"name": "Спортс.ру",     "url": "https://www.sports.ru/rss/main.xml",               "cat": "спорт"},
+
+    # ——— Культура ———
+    {"name": "Smithsonian",   "url": "https://www.smithsonianmag.com/rss/latest_articles/", "lang": "en", "cat": "культура"},
+    {"name": "Культура.РФ",   "url": "https://www.culture.ru/rss",                       "cat": "культура"},
 ]
 
 # --- Сколько и как часто публиковать ---
@@ -27,27 +66,33 @@ LOOKBACK_HOURS = 36          # новости старше — игнориру�
 PAUSE_BETWEEN_POSTS = 3      # секунд между постами
 
 # --- Этап 1: словарный фильтр (бесплатный) ---
-PREFILTER_MIN = 1.0          # ниже этой оценки новость не доходит до LLM
-LLM_CANDIDATES = 18          # сколько лучших кандидатов отдавать в LLM за запуск
+PREFILTER_MIN = 0.0          # ниже этой оценки новость не доходит до LLM
+                             # (0 = отсекаем только отрицательные; лучших выбирает сортировка)
+LLM_CANDIDATES = 25          # сколько лучших кандидатов отдавать модели за запуск
 
 # --- Этап 2: оценка моделью ---
 USE_LLM = True               # False — работать только на словаре
-LLM_MODEL = "gemini-3.5-flash-lite"
-# если основная недоступна этому ключу, по очереди пробуются эти
-LLM_FALLBACK_MODELS = ["gemini-3.1-flash-lite", "gemini-3.8-flash",
+# ключу этого проекта доступна 3.1-flash-lite (проверено 16.12)
+LLM_MODEL = "gemini-3.1-flash-lite"
+LLM_FALLBACK_MODELS = ["gemini-3.5-flash-lite", "gemini-3.8-flash",
                        "gemini-2.5-flash-lite", "gemini-2.5-flash"]
-LLM_MIN_SCORE = 7           # порог публикации по оценке модели (0–10)
-FALLBACK_MIN_SCORE = 8.0    # порог, когда модель недоступна и работает словарь:
-                            # высокий нарочно, чтобы без модели в канал шло только явное
-LLM_MAX_TOKENS = 2000
+LLM_MIN_SCORE = 7            # порог публикации по оценке модели (0–10)
+FALLBACK_MIN_SCORE = 8.0     # порог, когда модель недоступна и работает словарь
+LLM_MAX_TOKENS = 4000
+
+# --- Очередь: бот копит хорошие новости про запас ---
+QUEUE_FILE = "queue.json"
+QUEUE_TTL_HOURS = 72         # новость старше этого срока выбрасывается из очереди
+QUEUE_MAX = 120              # сколько новостей держать в запасе
 
 # --- Оформление поста ---
 SEND_PHOTO = True            # True — картинка с подписью, False — только текст
 SHOW_SOURCE = True
-SHOW_SCORE = False           # True — показывать оценку, удобно при отладке
+SHOW_CATEGORY = True         # показывать категорию хэштегом
+SHOW_SCORE = False
 HASHTAGS = ["#хорошиеновости"]
 
 # --- Технические ---
 STATE_FILE = "state.json"
-STATE_KEEP = 800
+STATE_KEEP = 2000
 REQUEST_TIMEOUT = 20

@@ -36,6 +36,10 @@ SYSTEM_PROMPT = """Ты редактор телеграм-канала с хор
 - Новость о лечении тяжёлой болезни — хорошая, даже если в заголовке есть слово «рак».
 - Политика, военные темы, уголовные дела — не выше 2, какой бы ни была подача.
 
+Категория для каждой новости — ровно одно слово из списка: {categories}.
+Бери по сути новости, а не по изданию: материал BBC про коралловый риф — это
+«природа», а не «общество». Если новость ни во что не попадает, ставь «общество».
+
 Дубли: если несколько новостей в списке об одном и том же событии, оставь лучшую,
 остальным поставь "duplicate_of": индекс оставленной. Разные события одной темы — не дубли.
 
@@ -55,7 +59,7 @@ SYSTEM_PROMPT = """Ты редактор телеграм-канала с хор
 Если описания не хватает, чтобы понять суть, напиши "post": "".
 
 Ответ строго в JSON:
-{"items":[{"i":0,"score":8,"why":"пояснение","post":"текст для канала","title_ru":"","duplicate_of":null}]}"""
+{"items":[{"i":0,"score":8,"category":"наука","why":"пояснение","post":"текст","title_ru":"","duplicate_of":null}]}"""
 
 # Схема ответа: модель не сможет вернуть ничего постороннего.
 RESPONSE_SCHEMA = {
@@ -71,6 +75,7 @@ RESPONSE_SCHEMA = {
                     "why": {"type": "string"},
                     "post": {"type": "string"},
                     "title_ru": {"type": "string"},
+                    "category": {"type": "string"},
                     "duplicate_of": {"type": "integer", "nullable": True},
                 },
                 "required": ["i", "score", "why"],
@@ -144,8 +149,9 @@ def evaluate(candidates: list) -> list:
         lines.append(f"[{i}]{mark} {c['title']}\nОписание: {summary}\nИсточник: {c['source']}")
     user_text = "Оцени новости:\n\n" + "\n\n".join(lines)
 
+    prompt = SYSTEM_PROMPT.replace("{categories}", ", ".join(config.CATEGORIES))
     payload = {
-        "systemInstruction": {"parts": [{"text": SYSTEM_PROMPT}]},
+        "systemInstruction": {"parts": [{"text": prompt}]},
         "contents": [{"role": "user", "parts": [{"text": user_text}]}],
         "generationConfig": {
             "temperature": 0.2,
@@ -206,6 +212,8 @@ def evaluate(candidates: list) -> list:
         c["llm_why"] = str(item.get("why", ""))[:200]
         c["post"] = str(item.get("post", "")).strip()[:400]
         c["title_ru"] = str(item.get("title_ru", "")).strip()[:200]
+        category = str(item.get("category", "")).strip().lower()
+        c["category"] = category if category in config.CATEGORIES else "общество"
         dup = item.get("duplicate_of")
         c["duplicate_of"] = int(dup) if isinstance(dup, (int, float)) and int(dup) != i else None
     return candidates

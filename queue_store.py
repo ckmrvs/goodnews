@@ -1,0 +1,119 @@
+# -*- coding: utf-8 -*-
+"""Очередь хороших новостей: бот копит отобранное и публикует по одной,
+чередуя категории. Если свежих новостей нет, берётся запас из очереди.
+"""
+import json
+from datetime import datetime, timedelta, timezone
+
+import config
+import dedup
+
+
+def load() -> list:
+    try:
+        with open(config.QUEUE_FILE, encoding="utf-8") as f:
+            items = json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return []
+    return items if isinstance(items, list) else []
+
+
+def save(items: list) -> None:
+    with open(config.QUEUE_FILE, "w", encoding="utf-8") as f:
+        json.dump(items, f, ensure_ascii=False, indent=1)
+
+
+def drop_stale(items: list) -> tuple:
+    """Выбрасывает протухшее: новость трёхдневной давности уже не новость."""
+    edge = datetime.now(timezone.utc) - timedelta(hours=config.QUEUE_TTL_HOURS)
+    fresh = []
+    for item in items:
+        try:
+            added = datetime.fromisoformat(item.get("queued_at", ""))
+        except ValueError:
+            continue
+        if added.tzinfo is None:
+            added = added.replace(tzinfo=timezone.utc)
+        if added >= edge:
+            fresh.append(item)
+    return fresh, len(items) - len(fresh)
+
+
+def add(items: list, candidates: list) -> int:
+    """Кладёт новые новости в очередь, пропуская те, что уже там лежат."""
+    known_ids = {i["id"] for i in items}
+    known_roots = [set(i.get("roots", [])) for i in items]
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    added = 0
+
+    for c in candidates:
+        if c["id"] in known_ids:
+            continue
+        if dedup.is_duplicate(c["title"], known_roots):
+            continue
+        roots = sorted(dedup.roots(c["title"]))
+        items.append({
+            "id": c["id"],
+            "title": c["title"],
+            "title_ru": c.get("title_ru", ""),
+            "post": c.get("post", ""),
+            "summary": c.get("summary", ""),
+            "image": c.get("image", ""),
+            "link": c["link"],
+            "source": c["source"],
+            "lang": c.get("lang", "ru"),
+            "category": c.get("category", "общество"),
+            "score": c.get("final_score", 0),
+            "fingerprint": c.get("fingerprint", ""),
+            "roots": roots,
+            "queued_at": now,
+        })
+        known_ids.add(c["id"])
+        known_roots.append(set(roots))
+        added += 1
+
+    # если запас переполнен, расстаёмся со слабейшими
+    if len(items) > config.QUEUE_MAX:
+        items.sort(key=lambda x: (x["score"], x["queued_at"]), reverse=True)
+        del items[config.QUEUE_MAX:]
+    return added
+
+
+def next_category(last: str) -> list:
+    """Порядок обхода категорий, начиная со следующей за опубликованной."""
+    cats = list(config.CATEGORIES)
+    if last in cats:
+        start = cats.index(last) + 1
+        cats = cats[start:] + cats[:start]
+    return cats
+
+
+def take(items: list, last_category: str) -> tuple:
+    """Берёт лучшую новость из очереди, соблюдая чередование категорий.
+
+    Возвращает (новость, очередь без неё, как выбрана). Если в нужной категории
+    пусто, идём к следующей — канал не должен молчать из-за одной пустой темы.
+    """
+    if not items:
+        return None, items, "очередь пуста"
+
+    for position, category in enumerate(next_category(last_category)):
+        in_category = [i for i in items if i.get("category") == category]
+        if not in_category:
+            continue
+        best = max(in_category, key=lambda x: (x["score"], x["queued_at"]))
+        rest = [i for i in items if i["id"] != best["id"]]
+        how = (f"категория «{category}» по очереди" if position == 0
+               else f"категория «{category}» — в предыдущих новостей не было")
+        return best, rest, how
+
+    # категории кончились — берём лучшее, что есть
+    best = max(items, key=lambda x: (x["score"], x["queued_at"]))
+    return best, [i for i in items if i["id"] != best["id"]], "лучшее из очереди"
+
+
+def by_category(items: list) -> dict:
+    counts = {}
+    for item in items:
+        counts[item.get("category", "общество")] = counts.get(item.get("category", "общество"), 0) + 1
+    return counts

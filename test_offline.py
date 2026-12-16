@@ -1,48 +1,74 @@
 # -*- coding: utf-8 -*-
-"""Офлайн-проверка отбора на подготовленном наборе (без сети и без Telegram).
-
-Запуск: python test_offline.py
+"""Офлайн-проверка всей цепочки: отбор, очередь, чередование категорий.
+Без сети и без Telegram. Запуск: python test_offline.py
 """
+import json
+import os
 from datetime import datetime, timezone
 
 import config
+import llm
 import main as app
+import queue_store
+
+
+def fake_model(candidates):
+    """Макет модели: оценка по категории источника, категория — оттуда же."""
+    scores = {"наука": 9, "общество": 8, "природа": 8, "спорт": 7, "технологии": 9, "культура": 7}
+    seen_topics = {}
+    for i, c in enumerate(candidates):
+        c["llm_score"] = float(scores.get(c.get("category"), 6))
+        c["final_score"] = c["llm_score"]
+        c["llm_why"] = c["why"] = "хорошая новость"
+        c["post"] = "Короткий человеческий пересказ сути новости."
+        c["title_ru"] = "Перевод заголовка" if c.get("lang") == "en" else ""
+        # имитируем ловлю дубля про панду
+        key = "панд" if "панд" in c["title"].lower() else str(i)
+        c["duplicate_of"] = seen_topics.get(key)
+        seen_topics.setdefault(key, i)
+    return candidates
+
+
+llm.evaluate = fake_model
 
 NOW = datetime.now(timezone.utc).isoformat()
+config.QUEUE_FILE = "/tmp/test_queue.json"
 
-# Реальные заголовки из лент + намеренно добавленные дубли и негатив.
 FIXTURE = [
-    ("N+1", "OpenAI заявила о доказательстве гипотезы Била", "Компания сообщила о результате в теории чисел."),
-    ("Naked Science", "Китайские ученые впервые зафиксировали успешное выживание панды-альбиноса", "Детеныш дожил до двух лет."),
-    ("ТАСС", "В Китае впервые выжил детеныш панды-альбиноса", "Сообщается об успехе программы сохранения вида."),
-    ("ТАСС Наука", "В Индии разработали таблетку от рака, способную заменить химиотерапию", "Препарат прошел испытания."),
-    ("Hi-Tech Mail", "Индийские ученые создали таблетку против рака вместо химиотерапии", "Разработка индийских исследователей."),
-    ("ТАСС Наука", "Разработана генная терапия от детской кардиомиопатии", "Терапия помогла детям с тяжелым заболеванием сердца."),
-    ("Лента.ру", "В Харькове при загадочных обстоятельствах убили майора ВСУ", "Подробности выясняются."),
-    ("ТАСС", "ЦБ на заседании 18 декабря может сохранить уровень ключевой ставки", "Прогноз аналитиков."),
-    ("ТАСС", "Москва на сети газоснабжения и благоустройство в Крыму выделит 3 млрд рублей", "Средства пойдут на работы."),
-    ("Такие дела", "Волонтеры собрали 2 млн рублей и помогли приюту для животных в Казани", "Средства пойдут на лечение животных."),
-    ("Naked Science", "Рекордная гибель людей от потепления в Европе оказалась рекордным снижением смертности", "Исследователи пересчитали данные."),
-    ("Hi-Tech Mail", "Ultrahuman выпустила спецверсию кольца Ring Pro к премьере третьей «Дюны»", "Ограниченная серия устройства."),
-    ("N+1", "Школьники из Перми выиграли международную олимпиаду по физике", "Команда привезла четыре золотые медали."),
-    ("Naked Science", "Ученые вырастили настоящий зуб в лаборатории", "Метод может заменить импланты."),
-    ("ТАСС Наука", "В Японии впервые вырастили настоящий зуб в лаборатории", "Испытания на людях начнутся в 2027 году."),
+    ("ТАСС Наука", "наука", "Разработана генная терапия от детской кардиомиопатии", "Терапия помогла детям с тяжёлым заболеванием сердца."),
+    ("Такие дела", "общество", "Волонтеры собрали 2 млн рублей и помогли приюту для животных", "Деньги пойдут на лечение."),
+    ("Mongabay", "природа", "Hong Kong turns shrimp ponds into smart wetlands to curb flooding", "Wetlands restored to protect the city."),
+    ("Спортс.ру", "спорт", "Школьники из Перми выиграли международную олимпиаду по физике", "Команда привезла четыре золотые медали."),
+    ("Hi-Tech Mail", "технологии", "Создан протез руки, который передает ощущение прикосновения", "Испытания прошли успешно."),
+    ("Smithsonian", "культура", "Lost painting found behind a wall in an old theatre", "Restored and put on display."),
+    ("Лента.ру", "общество", "В Харькове убили майора ВСУ", "Подробности выясняются."),
+    ("ТАСС", "общество", "ЦБ может сохранить ключевую ставку", "Прогноз аналитиков."),
+    ("Naked Science", "наука", "Китайские ученые впервые зафиксировали выживание панды-альбиноса", "Детеныш дожил до двух лет."),
+    ("ТАСС", "общество", "В Китае впервые выжил детеныш панды-альбиноса", "Программа сохранения вида."),
 ]
 
-items = [
-    {"id": f"test-{i}", "title": t, "summary": s, "link": f"https://example.com/{i}",
-     "source": src, "published": NOW}
-    for i, (src, t, s) in enumerate(FIXTURE)
-]
+items = [{"id": f"t{i}", "title": t, "summary": s, "link": f"https://example.com/{i}",
+          "source": src, "lang": "ru", "category": cat, "published": NOW}
+         for i, (src, cat, t, s) in enumerate(FIXTURE)]
 
-state = {"seen_ids": [], "fingerprints": [], "published": [], "published_roots": []}
-chosen = app.select(items, state)
+state = {"seen_ids": [], "fingerprints": [], "published": [], "published_roots": [], "last_category": ""}
+fresh = app.select(items, state)
+print(f"\nОтобрано свежих: {len(fresh)}")
 
-print(f"\n=== Отобрано {len(chosen)} из {len(items)} (лимит за запуск: {config.MAX_POSTS_PER_RUN}) ===\n")
-for item in chosen:
-    print(f"[{item['final_score']:.0f}/10] {item['title']}")
-    print(f"        {item.get('why','')}\n")
+if os.path.exists(config.QUEUE_FILE):
+    os.remove(config.QUEUE_FILE)
+queue = []
+added = queue_store.add(queue, fresh)
+print(f"В очередь добавлено: {added}")
+print("По категориям:", queue_store.by_category(queue))
 
-print("=== Как будет выглядеть первый пост ===\n")
-if chosen:
-    print(app.format_post(chosen[0]))
+print("\n=== Шесть запусков подряд: как чередуются категории ===\n")
+last = ""
+for run in range(1, 7):
+    item, queue, how = queue_store.take(queue, last)
+    if not item:
+        print(f"{run}. очередь пуста")
+        break
+    last = item["category"]
+    print(f"{run}. [{item['category']}] {item['title'][:55]}")
+    print(f"   {how}, в запасе осталось {len(queue)}")

@@ -35,10 +35,10 @@ jobs:
 
       - name: Запомнить опубликованное и записать отчёт
         run: |
-          if [ -n "$(git status --porcelain state.json last_run.md)" ]; then
+          if [ -n "$(git status --porcelain state.json last_run.md queue.json)" ]; then
             git config user.name "good-news-bot"
             git config user.email "bot@users.noreply.github.com"
-            git add state.json last_run.md
+            git add state.json last_run.md queue.json
             git commit -m "запуск $(date -u +%Y-%m-%d\ %H:%M) UTC"
             git push
           else
