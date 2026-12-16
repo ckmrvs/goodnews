@@ -463,28 +463,6 @@
   "queued_at": "2026-12-16T20:21:31+00:00"
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=244834",
-  "title": "Scientists Help Tobacco Turn Over New Leaf as a Producer of Critical Chemo Drug",
-  "title_ru": "Ученые научили табак производить лекарство от рака",
-  "post": "Ученые научили растение табака производить лекарство против рака. Исследователи модифицировали родственника табака так, чтобы он вырабатывал паклитаксел — важное вещество, используемое в химиотерапии, что может сделать производство препарата доступнее.",
-  "summary": "At the root of more cancer diagnoses than perhaps any other source, a new study is offering the tobacco plant a chance to turn over a new leaf by helping fight cancer rather than cause it. A team at the University of Copenhagen has successfully engineered a tobacco relative to produce paclitaxel, one of the […] The post Scientists Help Tobacco Turn Over New Leaf as a Producer of Critical Chemo Drug appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/scientists-help-tobacco-turn-over-new-leaf-as-a-producer-of-critical-chemo-drug/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "наука",
-  "score": 10.0,
-  "fingerprint": "1defceb7755a7a50",
-  "roots": [
-   "chem",
-   "crit",
-   "prod",
-   "scie",
-   "toba"
-  ],
-  "queued_at": "2026-12-16T20:21:31+00:00"
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/us/spacex-president-gwynne-shotwell-and-her-husband-pledged-shares-in-the-company-to-american-children-in-july-the-us-treasury-has-now-confirmed-that-the-first-deposits-reached-about-two-million-accounts/articleshow/136786251.cms",
   "title": "SpaceX president and husband's share gift reaches around 2m children's accounts",
   "title_ru": "Два миллиона детей получили в подарок акции SpaceX",
@@ -648,5 +626,79 @@
    "tran"
   ],
   "queued_at": "2026-12-16T21:11:18+00:00"
+ },
+ {
+  "id": "news716649481",
+  "title": "A finger prick and a smartphone could help track heart failure at home",
+  "title_ru": "Смартфон научили диагностировать сердечную недостаточность по капле крови",
+  "post": "",
+  "summary": "Researchers from the University of Copenhagen and Duke University have developed a nanotechnology that can detect signs of heart failure with a sensitivity comparable to that of advanced laboratory analyses, but the results can be read with a smartphone camera. The technology could pave the way for an inexpensive home test for heart patients.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-nanotechnology-cou.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-finger-smartphone-track-heart-failure.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "технологии",
+  "score": 9.0,
+  "fingerprint": "19c1c939a6771ccd",
+  "roots": [
+   "coul",
+   "fail",
+   "fing",
+   "hear",
+   "pric",
+   "smar",
+   "trac"
+  ],
+  "queued_at": "2026-12-16T21:57:37+00:00"
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-17/school-addresses-literacy-crisis-dareton-public-school/107479826",
+  "title": "Regional school shows how to successfully tackle a literacy crisis",
+  "title_ru": "Школа успешно справилась с кризисом грамотности у учеников",
+  "post": "",
+  "summary": "A school on the Victoria-New South Wales border has achieved significant literacy improvements through a new program, and it is having huge flow-on effects.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/3f53e46fe1273a8602cf63770d281fa0?impolicy=wcms_crop_resize&cropH=2599&cropW=4620&xPos=380&yPos=213&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-17/school-addresses-literacy-crisis-dareton-public-school/107479826",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "84905fa05a15593d",
+  "roots": [
+   "cris",
+   "lite",
+   "regi",
+   "scho",
+   "show",
+   "succ",
+   "tack"
+  ],
+  "queued_at": "2026-12-16T21:57:37+00:00"
+ },
+ {
+  "id": "news716646902",
+  "title": "Scientists design 'degrader' to overcome immune suppression in treatment-resistant tumors",
+  "title_ru": "Ученые разработали метод борьбы с устойчивостью опухолей к лечению",
+  "post": "",
+  "summary": "Immune checkpoint blockade drugs have reshaped cancer treatment by helping to restore antitumor immunity in T cells, a type of white blood cell. Despite their success, some patients still fail to respond to these therapies—particularly those with highly immunosuppressive tumor environments, often found in hard-to-treat cancers like glioblastoma and pancreatic cancer. One factor contributing to this resistance is the presence of additional immune checkpoints that aren't targeted by these drugs.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-design-degr.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-scientists-degrader-immune-suppression-treatment.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "1577fe6189e9680a",
+  "roots": [
+   "degr",
+   "desi",
+   "immu",
+   "over",
+   "resi",
+   "scie",
+   "supp",
+   "trea",
+   "tumo"
+  ],
+  "queued_at": "2026-12-16T21:57:37+00:00"
  }
 ]

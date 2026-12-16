@@ -1,35 +1,36 @@
-# Последний запуск — 17.12.2026 00:11 МСК
+# Последний запуск — 17.12.2026 00:57 МСК
 
-- собрано свежих новостей: 889
-- отсеяно: уже видели — 363, стоп-слово — 7, низкая оценка — 12, дубль — 25
-- дошло до оценки: 482
+- собрано свежих новостей: 887
+- отсеяно: уже видели — 374, стоп-слово — 3, низкая оценка — 6, дубль — 29
+- дошло до оценки: 475
 - модель: gemini-3.1-flash-lite, оценено 25
-- добавлено в очередь: 5
-- опубликовано: 1, осталось в запасе: 27
+- добавлено в очередь: 3
+- опубликовано: 1, осталось в запасе: 29
 
 ## Что опубликовано
 
-- **Фильм о детских гонках в ЮАР получил премию Эмми** (Africanews, культура) — категория «культура» по очереди
+- **Ученые научили табак производить лекарство от рака** (Good News Network, наука) — категория «наука» по очереди
 
 ## Запас по категориям
 
-наука — 9, природа — 7, общество — 6, технологии — 3, культура — 2
+наука — 9, природа — 7, общество — 7, технологии — 4, культура — 2
 
 <details><summary>Что лежит в очереди</summary>
 
 | Оценка | Новость | Категория | Источник |
 |---:|---|---|---|
 | 10 | Бывшие коллеги помогли пенсионерке оплатить налоги на дом | общество | Times of India |
-| 10 | Ученые научили табак производить лекарство от рака | наука | Good News Network |
 | 9 | Спасатели нашли пропавшую таксу и ее щенков | природа | ABC Australia |
 | 9 | Два миллиона детей получили в подарок акции SpaceX | общество | Times of India |
 | 9 | Новый метод доставки лекарств для борьбы с раком | наука | Medical Xpress |
 | 9 | Восстановление социальных функций при аутизме возможно во взрослом возрасте | наука | Medical Xpress |
+| 9 | Смартфон научили диагностировать сердечную недостаточность по капле крови | технологии | Medical Xpress |
 | 8 | Праздничный забег помог собрать деньги для приюта | общество | Africanews |
 | 8 | Телескоп показал рождение звезд в туманности Ориона | наука | Science Daily |
 | 8 | В Мичигане впервые за век заметили детенышей пумы. Животные, которые считались исчезн | природа | Smithsonian |
 | 8 | Создан сверхпроводник, работающий при нуле градусов | наука | ТАСС |
 | 8 | Инженеры создали крошечный вертолет, поднимающий в 4 раза больше своего веса | технологии | Times of India |
+| 8 | Школа успешно справилась с кризисом грамотности у учеников | общество | ABC Australia |
 | 7 | ИИ помог найти новую карликовую планету | наука | Smithsonian |
 | 7 | Для языка жестов придумали 100 терминов об ИИ | технологии | BBC Наука |
 | 7 | Древние люди оказались умнее, чем считалось ранее | наука | Science Daily |
@@ -46,6 +47,7 @@
 | 7 | Технологии для самостоятельной жизни людей с особенностями развития | общество | Medical Xpress |
 | 7 | Уникальная способность голых землекопов дышать кожей | природа | Phys.org |
 | 7 | Новая технология удешевит производство медицинских устройств | технологии | Phys.org |
+| 7 | Ученые разработали метод борьбы с устойчивостью опухолей к лечению | наука | Medical Xpress |
 
 </details>
 
@@ -53,31 +55,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 9 | Alternating cancer-killing viruses may help later doses get past antibodies and reach | Medical Xpress | Важное исследование в области лечения рака. |
-| 9 | Restoring an autism risk gene in adulthood reverses social deficits in mice | Medical Xpress | Важное открытие в области нейробиологии и лечения аутизма. |
-| 7 | Researchers work with families to develop technology supporting independent living | Medical Xpress | Полезная инициатива для улучшения качества жизни людей с инвалидностью. |
-| 7 | Naked mole-rats can breathe through their skin as well as their lungs | Phys.org | Интересный факт о природе. |
-| 7 | Lower-cost nanomanufacturing may transform medical devices | Phys.org | Технологический прогресс, который сделает медицину доступнее. |
-| 6 | В России разработали беспилотный вертолет, способный работать в Арктике | ТАСС | Технологическое достижение, но описание слишком краткое. |
-| 6 | Baby chick calls offer fresh 'peep' on brain development | Phys.org | Любопытное научное наблюдение, но не прорыв. |
-| 6 | Российские ватерполистки вышли в финальную часть Кубка мира | ТАСС | Спортивное достижение, но не выдающийся рекорд. |
-| 6 | Mapping RNA-mediated enhancer–promoter interactions links noncoding variants to gene  | Phys.org | Научное открытие, но узкоспециальное. |
-| 5 | Как подключиться к веб-камерам в твоем городе | Hi-Tech Mail | Полезная подборка, но не новость. |
-| 5 | How celebrity confessions turn shame into an asset | Phys.org | Психологическое исследование, любопытно, но не радостно. |
-| 4 | How Priscilla Chan's school joined efforts by world's richest to enter US classrooms | Times of India | Закрытие школы, нейтральная новость. |
-| 3 | Arsenal won title despite most injuries in Europe | BBC Sport | Спортивная статистика, не является вдохновляющей историей преодоления. |
-| 3 | НБА может одобрить создание клубов в Лас-Вегасе и Сиэтле уже на следующей неделе | Спортс.ру | Бизнес-новости спорта, не является радостной новостью для широкой аудитории. |
-| 3 | Сергей Тетюхин: «В женском волейболе у нас сейчас большой потенциал. Очень ждем Лигу  | Спортс.ру | Цитата тренера/эксперта, не является новостью. |
-| 2 | Чемпионат России по волейболу (жен). 14-й тур. «Корабелка» сыграет с «Тулицей» и друг | Спортс.ру | Рядовое расписание матчей. |
-| 2 | Woolworths boss tells staff recovering from cyber attack will be a 'marathon' | ABC Australia | Корпоративные новости о кибератаке. |
-| 2 | Supreme Court to hear Trump's appeal of $129m verdict won by E Jean Carroll | ABC Australia | Политика и судебные разбирательства. |
-| 2 | Чемпионат России по футзалу. 10-й тур. «ИрАэро» сыграет с «Синарой» и другие матчи | Спортс.ру | Рядовое расписание матчей. |
-| 2 | ‘No objection to CBI probe’: Bengal CM on Asansol mine disaster; PM announces ex-grat | Times of India | Трагедия с погибшими. |
-| 2 | Военная операция на Украине. Онлайн | ТАСС | Военная тематика. |
-| 2 | China remains world's leading jailer of journalists with 45 currently behind bar | Times of India | Политика и права человека. |
-| 2 | 'Victory cannot be erased': Hasina thanks India for 1971 support, vows to return by D | Times of India | Политика. |
-| 2 | Brazil refuses to sign G20 declaration that fails to mention climate change | Africanews | Политика. |
-| 1 | 'Agonising wait' for families of miners trapped in India's West Bengal | BBC | дубль другой новости |
+| 9 | A finger prick and a smartphone could help track heart failure at home | Medical Xpress | Важное технологическое достижение в медицине |
+| 8 | Regional school shows how to successfully tackle a literacy crisis | ABC Australia | Успех в образовании, понятная польза |
+| 7 | Scientists design 'degrader' to overcome immune suppression in treatment-resistant tu | Medical Xpress | Важное исследование для лечения рака |
+| 6 | How mTOR signaling helps regulate the size of the developing cerebral cortex | Medical Xpress | Научное исследование, полезно для понимания развития мозга |
+| 6 | Cancer cells steal mitochondrial DNA to grow faster and become more aggressive, study | Medical Xpress | Научное открытие, важно для медицины |
+| 6 | A century of Swedish caries data offers new insights for dental care | Medical Xpress | Полезное исследование для стоматологии |
+| 6 | EIC: BioSCape – Tracking Biodiversity Using NASA Satellites | NASA | Наука, экология |
+| 6 | Contractor to Civil Servant: NASA Welcomes Micah Jones | NASA | История успеха человека |
+| 5 | Distinct Ordovician carbonate ramp discovered in China | Phys.org | Научное открытие, но узкоспециальное |
+| 5 | APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula | NASA | Красивое фото космоса |
+| 5 | Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors | NASA | Корпоративная новость |
+| 4 | OpenAI thinks AI agents need to get simpler | The Verge | Технологический анонс |
+| 3 | Евролига. 25 очков Криса Джонса помогли «Црвене Звезде» победить «Панатинаикос», «Бас | Спортс.ру | Рядовая спортивная новость |
+| 3 | Последний смотр перед ЧЕ. Стартует чемпионат России по фигурному катанию | ТАСС | Рядовая спортивная новость |
+| 3 | Еврокубок. ПАОК победил «Литкабелис», «Рома Максима» встречается с «Тенерифе» и други | Спортс.ру | Рядовая спортивная новость |
+| 3 | PSG see off Sundowns to retain Intercontinental Cup | France 24 | Рядовая спортивная новость |
+| 3 | State AGs say they don’t need new laws to rein in frontier AI | TechCrunch | Политика, регулирование |
+| 2 | Энрике после 5-го титула за год: «Я никогда не ставил целью трофеи, «ПСЖ» есть куда р | Спортс.ру | дубль другой новости |
+| 2 | Роналду назвал «маленьким и толстым» стюарда перед матчем с «Аль-Фейхой». Мальчик отр | Спортс.ру | Негатив, скандал |
+| 2 | Россия поддерживает стремление Эфиопии получить выход к морю | ТАСС | Политика |
+| 2 | Woman rescued from quicksand during beach walk | ABC Australia | Спасение с упоминанием опасности, неясно состояние |
+| 2 | CRPF junks caste query on award nominees | Times of India | Политика, бюрократия |
+| 2 | No birth record of CJP’s Das found in Puducherry: RPO | Times of India | Бюрократия |
+| 2 | Fifa to revamp Peace Prize after Trump controversy | BBC Sport | Политика, скандал |
+| 2 | Former tennis chief banned for 18 years for match-fixing | BBC Sport | Криминал |
 
 </details>
 
