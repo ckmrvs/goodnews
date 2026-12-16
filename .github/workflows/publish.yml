@@ -48,11 +48,16 @@ jobs:
 
       - name: Продлить расписание
         # GitHub отключает расписание после 60 дней без активности в репозитории.
-        # Этот вызов сбрасывает счётчик, поэтому бот работает бессрочно.
+        # Вызов сбрасывает счётчик. Делаем его раз в неделю, а не каждый запуск:
+        # частые вызовы enable могут сбивать внутренний таймер расписания.
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api --method PUT \
-            "repos/${{ github.repository }}/actions/workflows/publish.yml/enable" \
-            --silent && echo "Расписание продлено." || echo "Продлить не вышло, не страшно."
+          if [ "$(date -u +%u)" = "1" ] && [ "$(date -u +%H)" = "06" ]; then
+            gh api --method PUT \
+              "repos/${{ github.repository }}/actions/workflows/publish.yml/enable" \
+              --silent && echo "Расписание продлено." || echo "Продлить не вышло, не страшно."
+          else
+            echo "Продление не требуется (делается по понедельникам в 06:xx UTC)."
+          fi
