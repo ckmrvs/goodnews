@@ -430,13 +430,13 @@ def main() -> int:
         print("Нет TELEGRAM_BOT_TOKEN или TELEGRAM_CHAT_ID. Запустите с --dry-run или задайте секреты.")
         return 1
 
-    msk = timezone(timedelta(hours=3))
-    hour = datetime.now(msk).hour
-    start, end = config.QUIET_HOURS
-    quiet = (hour >= start or hour < end) if start > end else (start <= hour < end)
-    if quiet and not args.dry_run:
-        print(f"Сейчас {hour}:00 по Москве — тихие часы, канал спит. Выходим.")
-        return 0
+    if config.QUIET_HOURS and not args.dry_run:
+        hour = datetime.now(timezone(timedelta(hours=3))).hour
+        start, end = config.QUIET_HOURS
+        quiet = (hour >= start or hour < end) if start > end else (start <= hour < end)
+        if quiet:
+            print(f"Сейчас {hour}:00 по Москве — тихие часы, канал спит. Выходим.")
+            return 0
 
     print("Собираю новости:")
     items = collect()
