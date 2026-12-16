@@ -628,30 +628,6 @@
   "queued_at": "2026-12-16T21:11:18+00:00"
  },
  {
-  "id": "news716649481",
-  "title": "A finger prick and a smartphone could help track heart failure at home",
-  "title_ru": "Смартфон научили диагностировать сердечную недостаточность по капле крови",
-  "post": "",
-  "summary": "Researchers from the University of Copenhagen and Duke University have developed a nanotechnology that can detect signs of heart failure with a sensitivity comparable to that of advanced laboratory analyses, but the results can be read with a smartphone camera. The technology could pave the way for an inexpensive home test for heart patients.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-nanotechnology-cou.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-finger-smartphone-track-heart-failure.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "технологии",
-  "score": 9.0,
-  "fingerprint": "19c1c939a6771ccd",
-  "roots": [
-   "coul",
-   "fail",
-   "fing",
-   "hear",
-   "pric",
-   "smar",
-   "trac"
-  ],
-  "queued_at": "2026-12-16T21:57:37+00:00"
- },
- {
   "id": "https://www.abc.net.au/news/2026-12-17/school-addresses-literacy-crisis-dareton-public-school/107479826",
   "title": "Regional school shows how to successfully tackle a literacy crisis",
   "title_ru": "Школа успешно справилась с кризисом грамотности у учеников",
@@ -700,5 +676,107 @@
    "tumo"
   ],
   "queued_at": "2026-12-16T21:57:37+00:00"
+ },
+ {
+  "id": "https://www.smithsonianmag.com/smart-news/five-british-museums-saved-90-rare-jurassic-fossils-from-being-sold-overseas-including-specemins-possibly-discovered-by-pioneering-paleontologist-mary-anning-180990066/",
+  "title": "These Five British Museums Saved 90 Rare Jurassic Fossils From Being Sold Overseas, Including Specimens Possibly Discovered by Pioneering Paleontologist Mary Anning",
+  "title_ru": "Британские музеи спасли 90 редких окаменелостей от продажи за границу",
+  "post": "Британские музеи выкупили 90 редких окаменелостей юрского периода, чтобы они не попали в частные коллекции за рубежом. Среди находок — уникальный скелет ихтиозавра с птерозавром внутри, что поможет ученым лучше изучить древний мир.",
+  "summary": "The trove was acquired by the Lyme Regis Museum and four partner institutions. It includes a partial skeleton of an ichthyosaur with a pterosaur inside its stomach, the skull of a juvenile plesiosaur and other rare finds from 200 million years ago",
+  "image": "https://th-thumbnailer.cdn-si-edu.com/G7e1X3cBYeqgFzh_NBdpPpEytw8=/420x240/filters:focal(1024x770:1025x771)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b2/16/b216c5d9-f42b-41f8-9139-719e5e32c72b/m1.jfif",
+  "link": "https://www.smithsonianmag.com/smart-news/five-british-museums-saved-90-rare-jurassic-fossils-from-being-sold-overseas-including-specemins-possibly-discovered-by-pioneering-paleontologist-mary-anning-180990066/",
+  "source": "Smithsonian",
+  "lang": "en",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "e87a44f9478a2289",
+  "roots": [
+   "anni",
+   "bein",
+   "brit",
+   "disc",
+   "foss",
+   "incl",
+   "jura",
+   "muse",
+   "over",
+   "pale",
+   "pion",
+   "poss",
+   "save",
+   "spec",
+   "thes"
+  ],
+  "queued_at": "2026-12-16T22:33:40+00:00"
+ },
+ {
+  "id": "https://nplus1.ru/news/2026/12/17/ebola-vaccine-works-long",
+  "title": "Антитела к эболавирусу Заир сохранились через пять лет после вакцинации",
+  "title_ru": "",
+  "post": "Исследование показало, что антитела к вирусу Эбола сохраняются в организме человека спустя пять лет после прививки. Это подтверждает долгосрочную эффективность вакцинации и дает надежду на более надежную защиту от опасной болезни.",
+  "summary": "Антитела к эболавирусу Заир сохранились через пять лет после вакцинации",
+  "image": "https://minio.nplus1.ru/app-images/media-revisions/1165727/68096d15-ba72-4b4c-a3ce-8199e0912084/6b22b4ecaf658_cover-share.png",
+  "link": "https://nplus1.ru/news/2026/12/17/ebola-vaccine-works-long",
+  "source": "N+1",
+  "lang": "ru",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "9bd8013e72515d6d",
+  "roots": [
+   "анти",
+   "вакц",
+   "посл",
+   "сохр",
+   "эбол"
+  ],
+  "queued_at": "2026-12-16T22:33:40+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/life-style/people/a-schoolgirl-from-mumbai-has-won-the-top-honour-at-a-national-innovation-challenge-with-her-project-punarbeej-an-initiative-titled-from-waste-to-a-new-beginning-competing-against-1700-ideas/articleshow/136781555.cms",
+  "title": "Mumbai schoolgirl's waste project wins national contest featuring 1,700 ideas",
+  "title_ru": "Школьница из Мумбаи победила в национальном конкурсе инноваций",
+  "post": "Школьница из Мумбаи победила в национальном конкурсе инноваций, представив проект по переработке отходов. Ее идея оказалась лучшей среди 1700 работ, предложенных учениками из сотен школ страны.",
+  "summary": "Mumbai student Mayassarah Tarique Bukhari won SPARC 3.0 with her project Punarbeej, topping 1,700 ideas submitted by students from 400 schools across 60 cities and 17 states. At the Bengaluru finale on December 12, 2026, 22 of 36 finalists presented in person. Keshava Shanmukha Sai Mulukutla placed second with an IV drip monitor, while Jaiprakash B S came third. The challenge encouraged science-based solutions to public challenges.",
+  "image": "https://static.toiimg.com/photo/msid-136781922,imgsize-1474226.cms",
+  "link": "https://timesofindia.indiatimes.com/life-style/people/a-schoolgirl-from-mumbai-has-won-the-top-honour-at-a-national-innovation-challenge-with-her-project-punarbeej-an-initiative-titled-from-waste-to-a-new-beginning-competing-against-1700-ideas/articleshow/136781555.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "b6abfa4c69d21c24",
+  "roots": [
+   "cont",
+   "feat",
+   "idea",
+   "mumb",
+   "nati",
+   "proj",
+   "scho",
+   "wast"
+  ],
+  "queued_at": "2026-12-16T22:33:40+00:00"
+ },
+ {
+  "id": "https://tass.ru/proisshestviya/28425127",
+  "title": "В Краснодарском крае после аварии восстановили подачу электроэнергии",
+  "title_ru": "",
+  "post": "В Краснодарском крае после аварии полностью восстановили подачу электроэнергии. Все потребители снова получили доступ к свету и теплу.",
+  "summary": "Всех потребителей запитали",
+  "image": "",
+  "link": "https://tass.ru/proisshestviya/28425127",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "e70271d55d767e20",
+  "roots": [
+   "авар",
+   "восс",
+   "крас",
+   "пода",
+   "посл",
+   "элек"
+  ],
+  "queued_at": "2026-12-16T22:33:40+00:00"
  }
 ]
