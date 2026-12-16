@@ -13,7 +13,11 @@ import urllib.request
 
 import config
 
+LAST_ERROR = ""      # причина, если модель не ответила
+MODEL_USED = []      # какая модель в итоге сработала
+
 API_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+MODELS_URL = "https://generativelanguage.googleapis.com/v1beta/models"
 
 SYSTEM_PROMPT = """Ты редактор телеграм-канала с хорошими новостями для широкой аудитории.
 Оцениваешь новости по заголовкам и описаниям.
@@ -92,6 +96,20 @@ def _request(payload: dict, api_key: str, model: str) -> dict:
         return json.loads(resp.read().decode("utf-8"))
 
 
+def available_models(api_key: str) -> str:
+    """Какие модели доступны этому ключу — чтобы было видно в отчёте, что выбрать."""
+    try:
+        req = urllib.request.Request(MODELS_URL, headers={"x-goog-api-key": api_key})
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        names = [m["name"].replace("models/", "") for m in data.get("models", [])
+                 if "generateContent" in m.get("supportedGenerationMethods", [])]
+        flash = [n for n in names if "flash" in n]
+        return ", ".join((flash or names)[:8]) or "список пуст"
+    except (urllib.error.URLError, urllib.error.HTTPError, ValueError, KeyError) as e:
+        return f"список получить не удалось ({type(e).__name__})"
+
+
 def _extract_json(text: str) -> dict:
     text = text.strip()
     text = re.sub(r"^```(?:json)?|```$", "", text, flags=re.MULTILINE).strip()
@@ -106,8 +124,17 @@ def evaluate(candidates: list) -> list:
 
     При любой ошибке возвращает None — вызывающий код откатится на словарную оценку.
     """
+    global LAST_ERROR
+    LAST_ERROR = ""
+
     api_key = (os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY") or "").strip()
-    if not api_key or not config.USE_LLM or not candidates:
+    if not config.USE_LLM:
+        LAST_ERROR = "выключена в config.USE_LLM"
+        return None
+    if not api_key:
+        LAST_ERROR = "нет ключа: секрет GEMINI_API_KEY не виден скрипту"
+        return None
+    if not candidates:
         return None
 
     lines = []
@@ -128,18 +155,40 @@ def evaluate(candidates: list) -> list:
         },
     }
 
-    try:
-        resp = _request(payload, api_key, config.LLM_MODEL)
-        parts = resp["candidates"][0]["content"]["parts"]
-        text = "".join(p.get("text", "") for p in parts)
-        parsed = _extract_json(text)
-    except urllib.error.HTTPError as e:
-        body = e.read().decode("utf-8", "replace")[:200]
-        print(f"  ! Gemini вернул {e.code}: {body}\n    работаю по словарю")
+    parsed, used_model = None, ""
+    errors = []
+    for model in [config.LLM_MODEL] + list(config.LLM_FALLBACK_MODELS):
+        if model in [m for m, _ in errors]:
+            continue
+        try:
+            resp = _request(payload, api_key, model)
+            parts = resp["candidates"][0]["content"]["parts"]
+            parsed = _extract_json("".join(p.get("text", "") for p in parts))
+            used_model = model
+            break
+        except urllib.error.HTTPError as e:
+            raw = e.read().decode("utf-8", "replace")
+            try:
+                msg = json.loads(raw)["error"]["message"]
+            except (ValueError, KeyError, TypeError):
+                msg = raw[:150]
+            errors.append((model, f"HTTP {e.code}: {msg[:150]}"))
+            if e.code in (401, 403, 429):
+                break        # ключ или квота — другие модели не помогут
+        except (urllib.error.URLError, ValueError, json.JSONDecodeError,
+                KeyError, IndexError) as e:
+            errors.append((model, f"{type(e).__name__}: {e}"))
+
+    if parsed is None:
+        LAST_ERROR = "; ".join(f"{m} → {err}" for m, err in errors) or "причина неизвестна"
+        LAST_ERROR += ". Доступны ключу: " + available_models(api_key)
+        print(f"  ! Gemini недоступен: {LAST_ERROR}\n    работаю по словарю")
         return None
-    except (urllib.error.URLError, ValueError, json.JSONDecodeError, KeyError, IndexError) as e:
-        print(f"  ! оценка моделью не удалась ({type(e).__name__}: {e}), работаю по словарю")
-        return None
+
+    if used_model != config.LLM_MODEL:
+        LAST_ERROR = f"основная модель не ответила, выручила {used_model}"
+        print(f"  i {config.LLM_MODEL} не ответила, оценил {used_model}")
+    MODEL_USED.append(used_model)
 
     by_index = {}
     for item in parsed.get("items", []):

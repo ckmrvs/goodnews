@@ -208,8 +208,10 @@ def select(items: list, state: dict) -> list:
     candidates = unique[:config.LLM_CANDIDATES]
     scored = llm.evaluate(candidates)
 
-    REPORT["model"] = ("не ответила — работал словарь" if scored is None
-                       else f"{config.LLM_MODEL}, оценено {len(candidates)}")
+    REPORT["model"] = (f"НЕ РАБОТАЕТ ({llm.LAST_ERROR or 'причина неизвестна'}) — работал словарь"
+                       if scored is None
+                       else f"{(llm.MODEL_USED or [config.LLM_MODEL])[-1]}, "
+                            f"оценено {len(candidates)}")
 
     if scored is None:
         # откат: работаем по словарю, порог пересчитываем из его шкалы
@@ -217,7 +219,8 @@ def select(items: list, state: dict) -> list:
             c["final_score"] = c["pre_score"]
             c["why"] = c["pre_reason"]
         # без модели переводить некому — иностранные новости ждут следующего запуска
-        chosen = [c for c in candidates if c["pre_score"] >= 4.0 and c.get("lang") != "en"]
+        chosen = [c for c in candidates
+                  if c["pre_score"] >= config.FALLBACK_MIN_SCORE and c.get("lang") != "en"]
     else:
         dropped = {c_i for c_i, c in enumerate(scored) if c.get("duplicate_of") is not None}
         if dropped:
