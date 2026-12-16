@@ -6,7 +6,8 @@ on:
   workflow_dispatch:          # и кнопка ручного запуска во вкладке Actions
 
 permissions:
-  contents: write             # нужно, чтобы сохранять state.json обратно в репозиторий
+  contents: write             # сохранять state.json обратно в репозиторий
+  actions: write              # продлевать расписание, чтобы GitHub его не усыпил
 
 concurrency:
   group: good-news
@@ -44,3 +45,14 @@ jobs:
           else
             echo "Ничего не изменилось."
           fi
+
+      - name: Продлить расписание
+        # GitHub отключает расписание после 60 дней без активности в репозитории.
+        # Этот вызов сбрасывает счётчик, поэтому бот работает бессрочно.
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --method PUT \
+            "repos/${{ github.repository }}/actions/workflows/publish.yml/enable" \
+            --silent && echo "Расписание продлено." || echo "Продлить не вышло, не страшно."
