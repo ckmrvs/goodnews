@@ -154,6 +154,9 @@ def collect() -> list:
 
 
 # --------------------------------------------------------------------------- отбор
+REPORT = {"lines": [], "model": "не вызывалась", "candidates": []}
+
+
 def select(items: list, state: dict) -> list:
     seen_ids = set(state["seen_ids"])
     known_fps = set(state["fingerprints"])
@@ -199,9 +202,14 @@ def select(items: list, state: dict) -> list:
 
     print("\n  Отсеяно: " + ", ".join(f"{k} — {v}" for k, v in skipped.items() if v))
     print(f"  Кандидатов после словаря: {len(unique)}")
+    REPORT["skipped"] = skipped
+    REPORT["after_prefilter"] = len(unique)
 
     candidates = unique[:config.LLM_CANDIDATES]
     scored = llm.evaluate(candidates)
+
+    REPORT["model"] = ("не ответила — работал словарь" if scored is None
+                       else f"{config.LLM_MODEL}, оценено {len(candidates)}")
 
     if scored is None:
         # откат: работаем по словарю, порог пересчитываем из его шкалы
@@ -230,6 +238,13 @@ def select(items: list, state: dict) -> list:
     # всё, что уже оценено, второй раз в модель не отправляем
     for c in candidates:
         seen_ids.add(c["id"])
+
+    REPORT["candidates"] = [
+        {"score": c.get("final_score", c.get("pre_score", 0)),
+         "title": c["title"], "source": c["source"],
+         "why": c.get("why", ""), "dup": c.get("duplicate_of")}
+        for c in (scored or candidates)
+    ]
 
     chosen.sort(key=lambda x: x["final_score"], reverse=True)
     state["seen_ids"] = list(seen_ids)
@@ -310,6 +325,39 @@ def publish(item: dict, token: str, chat_id: str) -> bool:
 
 
 # --------------------------------------------------------------------------- main
+def write_report(collected: int, chosen: list, sent: int) -> None:
+    """Короткий отчёт о запуске — чтобы видеть, как бот рассуждал, не открывая логи."""
+    now = datetime.now(timezone(timedelta(hours=3))).strftime("%d.%m.%Y %H:%M")
+    lines = [f"# Последний запуск — {now} МСК", ""]
+    lines.append(f"- собрано свежих новостей: {collected}")
+    skipped = REPORT.get("skipped", {})
+    if skipped:
+        lines.append("- отсеяно: " + ", ".join(f"{k} — {v}" for k, v in skipped.items() if v))
+    lines.append(f"- дошло до оценки: {REPORT.get('after_prefilter', 0)}")
+    lines.append(f"- модель: {REPORT['model']}")
+    lines.append(f"- порог публикации: {config.LLM_MIN_SCORE}")
+    lines.append(f"- опубликовано: {sent}")
+
+    if REPORT["candidates"]:
+        lines += ["", "## Что рассматривалось", "",
+                  "| Оценка | Новость | Источник | Вердикт |", "|---:|---|---|---|"]
+        for c in sorted(REPORT["candidates"], key=lambda x: x["score"], reverse=True):
+            verdict = c["why"] or ""
+            if c["dup"] is not None:
+                verdict = "дубль другой новости"
+            title = c["title"].replace("|", "/")[:90]
+            lines.append(f'| {c["score"]:.0f} | {title} | {c["source"]} | {verdict[:80]} |')
+
+    if chosen and not sent:
+        lines += ["", "Отобранное не ушло в канал — смотрите ошибки Telegram в логе."]
+    elif not chosen:
+        lines += ["", "Ничего не дотянуло до порога. Это нормально: "
+                      "значит, в этот час хороших новостей не было."]
+
+    with open("last_run.md", "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--dry-run", action="store_true", help="не публиковать, только показать")
@@ -338,6 +386,7 @@ def main() -> int:
 
     if not chosen:
         print("\nДостойных публикации новостей нет — это нормально, ждём следующего запуска.")
+        write_report(len(items), chosen, 0)
         save_state(state)
         return 0
 
@@ -367,6 +416,7 @@ def main() -> int:
             time.sleep(config.PAUSE_BETWEEN_POSTS)
 
     state["published_roots"] = state["published_roots"][-200:]
+    write_report(len(items), chosen, sent)
     save_state(state)
     print(f"Опубликовано: {sent} из {len(chosen)}")
     return 0
