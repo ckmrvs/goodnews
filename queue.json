@@ -22,32 +22,6 @@
   "queued_at": "2026-12-16T16:34:03+00:00"
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/canada/a-canadian-woman-rescued-old-photographs-from-her-apartment-buildings-rubbish-room-in-the-1980s-decades-later-her-grandsons-returned-them-to-an-arctic-family-who-recognised-relatives-in-the-1960s-images/articleshow/136781971.cms",
-  "title": "Canadian woman saved discarded photos; grandsons return them to Arctic family",
-  "title_ru": "Утерянные семейные фото вернулись к владельцам спустя десятилетия",
-  "post": "Старые фотографии, найденные в мусоре 40 лет назад, вернулись к своим владельцам в Арктику. Благодаря соцсетям и неравнодушным людям снимки 60-х годов снова оказались в семье.",
-  "summary": "Photographs saved from an apartment rubbish room in Ontario during the 1980s have finally found their way back to Kugaaruk. After inheriting the collection in 2026, Jim Miller turned to social media for answers, and Elliott Jakes recognised the images from 1960s Netsilik films. Returned on November 29, the pictures were identified by Sidonie Nirlungayuk, shared with relatives, and entrusted to the hamlet for preservation.",
-  "image": "https://static.toiimg.com/photo/msid-47529300.cms",
-  "link": "https://timesofindia.indiatimes.com/world/canada/a-canadian-woman-rescued-old-photographs-from-her-apartment-buildings-rubbish-room-in-the-1980s-decades-later-her-grandsons-returned-them-to-an-arctic-family-who-recognised-relatives-in-the-1960s-images/articleshow/136781971.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "9598169339b97105",
-  "roots": [
-   "arct",
-   "cana",
-   "disc",
-   "fami",
-   "gran",
-   "phot",
-   "retu",
-   "save",
-   "woma"
-  ],
-  "queued_at": "2026-12-16T16:34:03+00:00"
- },
- {
   "id": "http://www.africanews.com/2026/12/16/santa-fun-run-brings-festive-cheer-fitness-and-support-for-animal-charity-in-olifantsfonte/",
   "title": "Santa fun run brings festive cheer, fitness and support for animal charity in Olifantsfontein",
   "title_ru": "Праздничный забег помог собрать деньги для приюта",
@@ -170,5 +144,129 @@
    "reve"
   ],
   "queued_at": "2026-12-16T16:34:03+00:00"
+ },
+ {
+  "id": "https://www.smithsonianmag.com/smart-news/a-cougar-kitten-was-recently-spotted-in-michigan-marking-just-the-third-confirmed-cub-in-the-state-in-more-than-100-years-180990049/",
+  "title": "A Cougar Kitten Was Recently Spotted in Michigan, Marking Just the Third Confirmed Cub in the State in More Than 100 Years",
+  "title_ru": "В Мичигане впервые за век заметили детенышей пумы. Животные, которые считались исчезнувшими в этом штате, начали возвращаться в дикую природу. С марта 2025 года специалисты зафиксировали уже трех котя",
+  "post": "title_ru: В Мичигане впервые за век заметили детенышей пумы",
+  "summary": "Cougars were hunted to extinction in Michigan around the turn of the century. Now, at least one female appears to be breeding in the state, with three separate cubs spotted in the Upper Peninsula since March 2025",
+  "image": "https://th-thumbnailer.cdn-si-edu.com/lwbKvFGQ0cqOpd5XssH2Wkk6fhY=/420x240/filters:focal(1920x1097:1921x1098)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d9/5a/d95a8c94-08b6-4386-9ec6-14703a63ffd9/cougar_cub.jpg",
+  "link": "https://www.smithsonianmag.com/smart-news/a-cougar-kitten-was-recently-spotted-in-michigan-marking-just-the-third-confirmed-cub-in-the-state-in-more-than-100-years-180990049/",
+  "source": "Smithsonian",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "9737748512ded805",
+  "roots": [
+   "conf",
+   "coug",
+   "kitt",
+   "mark",
+   "mich",
+   "rece",
+   "spot",
+   "stat",
+   "thir",
+   "year"
+  ],
+  "queued_at": "2026-12-16T18:19:20+00:00"
+ },
+ {
+  "id": "https://tass.ru/kultura/28424825",
+  "title": "В Нижегородском кремле открыли первый в мире Музей русского символизма",
+  "title_ru": "",
+  "post": "В Нижегородском кремле открылся первый в мире музей, посвященный русскому символизму. Проект реализован при поддержке грантового конкурса, чтобы сделать искусство доступнее для широкой аудитории.",
+  "summary": "Проект реализовали в рамках грантового конкурса программы \"Особый взгляд\" Фонда \"Искусство, наука и спорт\"",
+  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261216/9653055.jpg",
+  "link": "https://tass.ru/kultura/28424825",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "c94d582f686a20f2",
+  "roots": [
+   "крем",
+   "музе",
+   "ниже",
+   "откр",
+   "русс",
+   "симв"
+  ],
+  "queued_at": "2026-12-16T18:19:20+00:00"
+ },
+ {
+  "id": "https://news.mongabay.com/?p=339342",
+  "title": "Europe’s wildlife crosses borders. Conservation efforts need to do the same",
+  "title_ru": "Защита дикой природы не знает границ. Экологи призывают к международному сотрудничеству для сохранения путей миграции животных в Альпах. Это поможет диким видам свободно перемещаться между странами и ",
+  "post": "title_ru: Защита дикой природы не знает границ",
+  "summary": "CAMPOROSSO, Italy — Red deer roared through the night in Val Bartolo, an Alpine valley high above the village of Camporosso in northeastern Italy’s Val Canale. At least five or six stags called across the valley toward females in the meadow: It was the autumn rut. Their guttural bellows carried through the darkness as branches […]",
+  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15144939/2.-Cervus_elaphus_Luc_Viatour_2-e1797346302688-768x512.jpg",
+  "link": "https://news.mongabay.com/2026/12/europes-wildlife-crosses-borders-conservation-efforts-need-to-do-the-same/",
+  "source": "Mongabay",
+  "lang": "en",
+  "category": "природа",
+  "score": 7.0,
+  "fingerprint": "1ec13e6475adda7b",
+  "roots": [
+   "bord",
+   "cons",
+   "cros",
+   "effo",
+   "euro",
+   "wild"
+  ],
+  "queued_at": "2026-12-16T18:19:20+00:00"
+ },
+ {
+  "id": "https://www.smithsonianmag.com/smart-news/a-highly-expansive-soil-known-as-yazoo-clay-tore-apart-a-frank-lloyd-wright-home-in-mississippi-now-a-major-restoration-aims-to-open-it-to-the-public-for-the-first-time-180990058/",
+  "title": "A Highly Expansive Soil Known as Yazoo Clay Tore Apart a Frank Lloyd Wright Home in Mississippi. Now, a Major Restoration Aims to Open It the Public for the First Time",
+  "title_ru": "В США отреставрируют уникальный дом Фрэнка Ллойда Райта. Здание, пострадавшее от особенностей почвы, было выкуплено музеем искусств. Сейчас там идет масштабная реставрация, чтобы впервые открыть этот ",
+  "post": "title_ru: В США отреставрируют уникальный дом Фрэнка Ллойда Райта",
+  "summary": "The 3,558-square-foot house known as \"Fountainhead\" was acquired by the Mississippi Museum of Art in 2025. Located on a slope in Jackson's Fondren neighborhood, it is the last remaining Wright-designed house in the state",
+  "image": "https://th-thumbnailer.cdn-si-edu.com/3ED2raNHeyXG5ufmTlAmdejIwVA=/420x240/filters:focal(1024x692:1025x693)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/3f/29/3f29f306-4c88-4004-aa44-f3c50d5af44f/f1.jpg",
+  "link": "https://www.smithsonianmag.com/smart-news/a-highly-expansive-soil-known-as-yazoo-clay-tore-apart-a-frank-lloyd-wright-home-in-mississippi-now-a-major-restoration-aims-to-open-it-to-the-public-for-the-first-time-180990058/",
+  "source": "Smithsonian",
+  "lang": "en",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "dbec4db0eb8cf342",
+  "roots": [
+   "apar",
+   "expa",
+   "firs",
+   "fran",
+   "high",
+   "know",
+   "lloy",
+   "majo",
+   "miss",
+   "publ",
+   "rest",
+   "wrig",
+   "yazo"
+  ],
+  "queued_at": "2026-12-16T18:19:20+00:00"
+ },
+ {
+  "id": "https://naked-science.ru/?p=1235093",
+  "title": "Ученые передали музыкальную композицию через бактерии",
+  "title_ru": "",
+  "post": "Ученые впервые смогли передать аудиосигнал с помощью бактерий. Оказалось, что некоторые микроорганизмы способны проводить электрический ток на большие расстояния, что открывает новые возможности для создания биологических электронных устройств в будущем.",
+  "summary": "Некоторые бактерии способны проводить электрический ток на расстояния, в тысячи раз превышающие размеры отдельной клетки, что делает их перспективным материалом для создания биологических электронных устройств. Ученые впервые продемонстрировали возможность передачи аудиосигнала через бактериальную нить, воспроизведя песню Bad Guy американской певицы Билли Айлиш.",
+  "image": "https://naked-science.ru/wp-content/uploads/2026/12/bacterial_music_experiment_no_qr_1200x675.webp",
+  "link": "https://naked-science.ru/article/biology/muzyka-na-bakterii",
+  "source": "Naked Science",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "95b1697aa197654a",
+  "roots": [
+   "бакт",
+   "комп",
+   "музы",
+   "пере"
+  ],
+  "queued_at": "2026-12-16T18:19:20+00:00"
  }
 ]
