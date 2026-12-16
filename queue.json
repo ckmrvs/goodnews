@@ -1,27 +1,5 @@
 [
  {
-  "id": "https://www.abc.net.au/news/2026-12-16/sa-dachshund-adelaide-hills-missing-pile-of-sticks-with-puppies/107507794",
-  "title": "CFS rescues newborn dachshund puppies from pile of sticks",
-  "title_ru": "Спасатели нашли пропавшую таксу и ее щенков",
-  "post": "В Австралии спасатели помогли собаке, которая пропала вместе со своими новорожденными щенками. Их нашли в куче веток, сейчас с мамой и малышами все в порядке.",
-  "summary": "An Adelaide Hills family feared the worst when their pregnant dachshund went missing from their property. This morning, she and her puppies were rescued from a pile of sticks.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/e89d8a1d17898e2f04dc1bd7409f8db0?impolicy=wcms_crop_resize&cropH=1752&cropW=3115&xPos=0&yPos=509&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2026-12-16/sa-dachshund-adelaide-hills-missing-pile-of-sticks-with-puppies/107507794",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "природа",
-  "score": 9.0,
-  "fingerprint": "01ff05666131407e",
-  "roots": [
-   "dach",
-   "newb",
-   "pupp",
-   "resc",
-   "stic"
-  ],
-  "queued_at": "2026-12-16T16:34:03+00:00"
- },
- {
   "id": "http://www.africanews.com/2026/12/16/santa-fun-run-brings-festive-cheer-fitness-and-support-for-animal-charity-in-olifantsfonte/",
   "title": "Santa fun run brings festive cheer, fitness and support for animal charity in Olifantsfontein",
   "title_ru": "Праздничный забег помог собрать деньги для приюта",
@@ -847,5 +825,52 @@
    "weat"
   ],
   "queued_at": "2026-12-16T23:10:55+00:00"
+ },
+ {
+  "id": "news716640977",
+  "title": "Newly identified gene variation boosts methionine and protein content in soybeans",
+  "title_ru": "Ученые нашли способ повысить питательную ценность сои",
+  "post": "Ученые нашли способ сделать сою полезнее. Новая вариация гена позволяет повысить содержание белка и незаменимых аминокислот в бобах, что важно для улучшения качества питания людей и кормов для животных.",
+  "summary": "Soybean (Glycine max) is a major global source of plant protein for food and feed. However, soybean protein is relatively low in sulfur-containing amino acids, particularly methionine (Met). Because humans and monogastric animals cannot synthesize Met, it is often added to animal feed as a supplement, raising costs and limiting the development of high-quality plant protein sources. Identifying key genes that control Met accumulation in soybean seeds is therefore important for improving both protein content and nutritional quality.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/newly-identified-gene-1.jpg",
+  "link": "https://phys.org/news/2026-12-newly-gene-variation-boosts-methionine.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "2b48dd2124bf9487",
+  "roots": [
+   "boos",
+   "cont",
+   "iden",
+   "meth",
+   "newl",
+   "prot",
+   "soyb",
+   "vari"
+  ],
+  "queued_at": "2026-12-16T23:52:24+00:00"
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28425271",
+  "title": "Эксперт Гейдт рассказала, как самостоятельно подготовить ребенка к школе",
+  "title_ru": "Как подготовить ребенка к школе без лишнего стресса",
+  "post": "Эксперты поделились простыми способами подготовки ребенка к школе без лишнего стресса. Совместные настольные игры, обсуждение сказок и вовлечение в домашние дела помогают развивать навыки, необходимые для успешной учебы.",
+  "summary": "Лектор Российского общества \"Знание\" рекомендовала играть всей семьей в настольные игры, давать ребенку исполнять свои домашние обязанности, читать детям и обсуждать с ними содержание сказок",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28425271",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "144bbbbe7285d209",
+  "roots": [
+   "гейд",
+   "подг",
+   "ребе",
+   "само",
+   "школ"
+  ],
+  "queued_at": "2026-12-16T23:52:24+00:00"
  }
 ]
