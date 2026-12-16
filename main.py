@@ -25,6 +25,9 @@ import llm
 import prefilter
 import queue_store
 
+BROWSER_UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+              "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
+
 TELEGRAM_MESSAGE = "https://api.telegram.org/bot{token}/sendMessage"
 TELEGRAM_PHOTO = "https://api.telegram.org/bot{token}/sendPhoto"
 
@@ -117,13 +120,26 @@ def collect() -> list:
     cutoff = datetime.now(timezone.utc) - timedelta(hours=config.LOOKBACK_HOURS)
     items = []
     for source in config.SOURCES:
+        raw = None
+        for attempt in (1, 2):
+            try:
+                raw = requests.get(
+                    source["url"],
+                    timeout=config.REQUEST_TIMEOUT,
+                    headers={"User-Agent": BROWSER_UA,
+                             "Accept": "application/rss+xml, application/xml, text/xml, */*"},
+                )
+                raw.raise_for_status()
+                break
+            except requests.RequestException as e:
+                last_error = e
+                raw = None
+                if attempt == 1:
+                    time.sleep(2)
+
         try:
-            raw = requests.get(
-                source["url"],
-                timeout=config.REQUEST_TIMEOUT,
-                headers={"User-Agent": "good-news-bot/1.0"},
-            )
-            raw.raise_for_status()
+            if raw is None:
+                raise last_error
             feed = feedparser.parse(raw.content)
         except requests.RequestException as e:
             print(f"  ! {source['name']}: не отвечает ({type(e).__name__})")

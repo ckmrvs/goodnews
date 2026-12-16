@@ -52,11 +52,11 @@ SOURCES = [
     # ——— Спорт ———
     {"name": "BBC Sport",     "url": "https://feeds.bbci.co.uk/sport/rss.xml",           "lang": "en", "cat": "спорт"},
     {"name": "ESPN",          "url": "https://www.espn.com/espn/rss/news",               "lang": "en", "cat": "спорт"},
-    {"name": "Спортс.ру",     "url": "https://www.sports.ru/rss/main.xml",               "cat": "спорт"},
+    {"name": "Спортс.ру",     "url": "https://www.sports.ru/rss/all_news.xml",               "cat": "спорт"},
 
     # ——— Культура ———
     {"name": "Smithsonian",   "url": "https://www.smithsonianmag.com/rss/latest_articles/", "lang": "en", "cat": "культура"},
-    {"name": "Культура.РФ",   "url": "https://www.culture.ru/rss",                       "cat": "культура"},
+    {"name": "Colossal",      "url": "https://www.thisiscolossal.com/feed/",             "lang": "en", "cat": "культура"},
 ]
 
 # --- Сколько и как часто публиковать ---
