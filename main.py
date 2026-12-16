@@ -367,6 +367,19 @@ def publish(item: dict, token: str, chat_id: str) -> bool:
 
 
 # --------------------------------------------------------------------------- main
+def state_last_post_time():
+    """Когда ушёл последний пост — чтобы держать паузу между публикациями."""
+    try:
+        with open(config.STATE_FILE, encoding="utf-8") as f:
+            published = json.load(f).get("published", [])
+        if not published:
+            return None
+        moment = datetime.fromisoformat(published[-1]["at"])
+        return moment if moment.tzinfo else moment.replace(tzinfo=timezone.utc)
+    except (FileNotFoundError, json.JSONDecodeError, KeyError, ValueError, IndexError):
+        return None
+
+
 def write_report(collected: int, to_publish: list, sent: int, queue: list) -> None:
     """Короткий отчёт о запуске — чтобы видеть, как бот рассуждал, не открывая логи."""
     now = datetime.now(timezone(timedelta(hours=3))).strftime("%d.%m.%Y %H:%M")
@@ -424,6 +437,7 @@ def main() -> int:
     parser.add_argument("--dry-run", action="store_true", help="не публиковать, только показать")
     args = parser.parse_args()
 
+    state = load_state()
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
     if not args.dry_run and not (token and chat_id):
@@ -438,11 +452,20 @@ def main() -> int:
             print(f"Сейчас {hour}:00 по Москве — тихие часы, канал спит. Выходим.")
             return 0
 
+    # GitHub пропускает часть запусков по расписанию, поэтому будильник звонит часто,
+    # а паузу между постами держим здесь.
+    last_post = state_last_post_time()
+    if last_post and not args.dry_run:
+        passed = (datetime.now(timezone.utc) - last_post).total_seconds() / 60
+        if passed < config.MIN_MINUTES_BETWEEN_POSTS:
+            left = int(config.MIN_MINUTES_BETWEEN_POSTS - passed)
+            print(f"С прошлого поста прошло {int(passed)} мин, ждём ещё {left}. Выходим.")
+            return 0
+
     print("Собираю новости:")
     items = collect()
     print(f"\nВсего свежих: {len(items)}")
 
-    state = load_state()
     fresh = select(items, state)
 
     # пополняем запас
