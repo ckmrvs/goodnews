@@ -1043,27 +1043,6 @@
   "queued_at": "2026-12-17T09:17:01+00:00"
  },
  {
-  "id": "https://tass.ru/nauka/28426893",
-  "title": "В США открыли новый вид наземных млекопитающих впервые за 90 лет",
-  "title_ru": "",
-  "post": "В США впервые за 90 лет обнаружили новый вид наземных млекопитающих. Зверек получил название Sorex miipuvuchi.",
-  "summary": "Он получил название Sorex miipuvuchi",
-  "image": "",
-  "link": "https://tass.ru/nauka/28426893",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "79ebfb9b5cf70428",
-  "roots": [
-   "впер",
-   "млек",
-   "назе",
-   "откр"
-  ],
-  "queued_at": "2026-12-17T09:47:06+00:00"
- },
- {
   "id": "https://tass.ru/obschestvo/28426791",
   "title": "В Югре расширили доступ коренных народов к связи и госуслугам",
   "title_ru": "",
@@ -1184,5 +1163,80 @@
    "хокк"
   ],
   "queued_at": "2026-12-17T10:16:27+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/city/bhopal/madhya-pradeshs-tikamgarh-did-not-build-a-new-water-network-it-found-the-old-one-how-clearing-71-encroachments-and-restoring-nearly-10km-of-forgotten-channels-has-earned-the-district-national-water-award/articleshow/136817497.cms",
+  "title": "Tikamgarh’s lost water channels roar back to life and bring home a big national honour",
+  "title_ru": "В Индии восстановили древние каналы, вернув воду в засушливый регион",
+  "post": "В индийском округе Тикамгарх восстановили исторические каналы, которые десятилетиями были заброшены. Благодаря расчистке русел и прудов удалось вернуть воду в засушливый регион, за что проект получил национальное признание.",
+  "summary": "Once buried under silt and encroachments, Tikamgarh’s historic water channels are flowing again. See then-and-now photos of how the dry Bundelkhand district restored nearly 10 km of links to Chandeli and Bundeli-era ponds, removed 71 encroachments, used MGNREGA for excavation, and earned the second rank in the Western Zone at the 7th National Water Awards, 2025, for water resource management.",
+  "image": "https://static.toiimg.com/photo/msid-47529300.cms",
+  "link": "https://timesofindia.indiatimes.com/city/bhopal/madhya-pradeshs-tikamgarh-did-not-build-a-new-water-network-it-found-the-old-one-how-clearing-71-encroachments-and-restoring-nearly-10km-of-forgotten-channels-has-earned-the-district-national-water-award/articleshow/136817497.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "природа",
+  "score": 9.0,
+  "fingerprint": "9a7481a0ba86e852",
+  "roots": [
+   "brin",
+   "chan",
+   "hono",
+   "nati",
+   "tika",
+   "wate"
+  ],
+  "queued_at": "2026-12-17T11:16:58+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/in-1988-nancy-martin-belitz-began-her-flying-career-with-southwest-airlines-38-years-later-the-airlines-longest-serving-female-pilot-has-completed-her-final-scheduled-passenger-flight-with-family-and-friends-onboard/articleshow/136756316.cms",
+  "title": "Southwest's longest-serving female pilot completes final flight after 38 years",
+  "title_ru": "Пилот с 38-летним стажем совершила свой последний рейс",
+  "post": "Нэнси Мартин-Белиц совершила свой последний полет после 38 лет работы в авиации. Она стала самым опытным пилотом-женщиной в истории своей авиакомпании и помогла запустить программу наставничества для будущих летчиков.",
+  "summary": "After 38 years in the skies, Nancy Martin-Belitz completed her final Southwest Airlines passenger flight on December 11, 2026, traveling from Dallas to Phoenix alongside family, friends and passengers. As the airline’s longest-serving female pilot, she also helped launch Adopt-A-Pilot, inspiring fifth-grade students to connect classroom lessons with aviation careers. Now retired under the U.S. age limit, she may continue teaching and training.",
+  "image": "https://static.toiimg.com/photo/msid-136815745,imgsize-97458.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/in-1988-nancy-martin-belitz-began-her-flying-career-with-southwest-airlines-38-years-later-the-airlines-longest-serving-female-pilot-has-completed-her-final-scheduled-passenger-flight-with-family-and-friends-onboard/articleshow/136756316.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "515c59ef2d57a54f",
+  "roots": [
+   "afte",
+   "comp",
+   "fema",
+   "fina",
+   "flig",
+   "long",
+   "pilo",
+   "serv",
+   "sout",
+   "year"
+  ],
+  "queued_at": "2026-12-17T11:16:58+00:00"
+ },
+ {
+  "id": "996fc146-fa06-11f1-b95d-4f774d4438cc",
+  "title": "Going overboard for Christmas: German family sets decorated tree world record",
+  "title_ru": "Немецкая семья установила рекорд по количеству украшенных елок в доме",
+  "post": "Немецкая семья установила новый мировой рекорд, украсив к Рождеству огромное количество елок в своем доме. Томас Йеромин превратил свое жилище в настоящий сказочный лес, продолжая свою давнюю праздничную традицию.",
+  "summary": "A christmas forest... in the middle of the living room. A German family has just broken its own world record for the largest amount of decorated christmas trees in one place. Meet Thomas Jeromin, a man whose passion for christmas goes far beyond a simple dinner and presents.",
+  "image": "https://s.france24.com/media/display/94a8a9d4-fa06-11f1-a6e4-c96e65c7c051/w:1024/p:16x9/EN-20261217-102356-102551-CS.jpg",
+  "link": "https://www.france24.com/en/video/20261217-going-overboard-for-christmas-german-family-sets-decorated-tree-world-record",
+  "source": "France 24",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "5ba3d72f7846444b",
+  "roots": [
+   "chri",
+   "deco",
+   "fami",
+   "germ",
+   "goin",
+   "over",
+   "reco",
+   "worl"
+  ],
+  "queued_at": "2026-12-17T11:16:58+00:00"
  }
 ]
