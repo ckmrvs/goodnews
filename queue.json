@@ -1022,5 +1022,81 @@
    "трен"
   ],
   "queued_at": "2026-12-17T18:00:49+00:00"
+ },
+ {
+  "id": "news716731202",
+  "title": "Simple treatment could help more women keep their breast implants after cancer surgery",
+  "title_ru": "Новый метод поможет женщинам избежать повторных операций после рака груди",
+  "post": "Датские врачи предложили простой метод, который помогает снизить риск потери импланта после реконструкции груди. Это позволяет пациенткам избежать дополнительных хирургических вмешательств и быстрее восстановиться после лечения онкологии.",
+  "summary": "For women undergoing breast reconstruction after breast cancer or risk-reducing mastectomy, losing an implant can mean further surgery, prolonged recovery and sometimes abandoning reconstruction altogether. Now, researchers from the University of Copenhagen and six Danish hospitals have shown that washing the breast implant and surrounding tissue with antibiotics during surgery can reduce the risk of implant loss by approximately one-third.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/simple-treatment-could.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-simple-treatment-women-breast-implants.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "9a429e05bdae2a6a",
+  "roots": [
+   "afte",
+   "brea",
+   "canc",
+   "coul",
+   "impl",
+   "simp",
+   "surg",
+   "thei",
+   "trea",
+   "wome"
+  ],
+  "queued_at": "2026-12-17T18:32:17+00:00"
+ },
+ {
+  "id": "news716707882",
+  "title": "Mobile health unit brings easy, private HPV self-testing to homeless women",
+  "title_ru": "Мобильная клиника помогает бездомным женщинам пройти обследование на рак",
+  "post": "Мобильный медицинский пункт в Тусоне начал предлагать бездомным женщинам возможность самостоятельно и конфиденциально пройти тест на ВПЧ. Инициатива помогает преодолеть барьеры в доступе к диагностике и предотвратить развитие рака шейки матки.",
+  "summary": "A team of Tucson-based health experts showed how breaking down barriers to cancer screenings can help homeless women take charge of their health and keep from developing cervical cancer.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/mobile-health-unit-bri.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-mobile-health-easy-private-hpv.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "100c698614ead7b2",
+  "roots": [
+   "brin",
+   "heal",
+   "home",
+   "mobi",
+   "priv",
+   "test",
+   "wome"
+  ],
+  "queued_at": "2026-12-17T18:32:17+00:00"
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-18/how-seabirds-could-help-track-maritime-crime/107479298",
+  "title": "Scientists tracking seabirds stumble across potential new surveillance weapon",
+  "title_ru": "Ученые случайно нашли способ выявлять морские преступления с помощью птиц",
+  "post": "Ученые, которые крепили миниатюрные аудиорекордеры на морских птиц для изучения их поведения, обнаружили, что устройства могут фиксировать звуки незаконной деятельности в море. Это неожиданное решение поможет лучше отслеживать преступления в океане.",
+  "summary": "Researchers who planted mini audio recorders on seabirds for conservation purposes might have unlocked a new way to detect maritime crime.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/601b40a75b8a2a4895248cf8fa812c2f?impolicy=wcms_crop_resize&cropH=864&cropW=1536&xPos=0&yPos=0&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-18/how-seabirds-could-help-track-maritime-crime/107479298",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "1a4f3eaff0f0f5f4",
+  "roots": [
+   "acro",
+   "pote",
+   "scie",
+   "seab",
+   "stum",
+   "surv",
+   "trac",
+   "weap"
+  ],
+  "queued_at": "2026-12-17T18:32:17+00:00"
  }
 ]
