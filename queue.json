@@ -1120,30 +1120,6 @@
   "queued_at": "2026-12-17T19:02:29+00:00"
  },
  {
-  "id": "https://naked-science.ru/?p=1235127",
-  "title": "Планетологи выяснили, почему молодая Луна так быстро отдалялась от Земли",
-  "title_ru": "",
-  "post": "Планетологи выяснили, что в первые миллионы лет своего существования Луна отдалялась от Земли гораздо быстрее, чем сейчас. Ключевую роль в этом процессе сыграл глобальный океан магмы, который покрывал поверхность спутника в ранний период.",
-  "summary": "Сегодня Луна ежегодно отдаляется от Земли всего на несколько сантиметров. Однако за первые миллионы лет ее существования расстояние между ними могло увеличиться на сотни тысяч километров, то есть на порядки быстрее. Решающую роль в этом должен был играть гипотетический глобальный океан магмы, покрывавший нашу планету.",
-  "image": "https://naked-science.ru/wp-content/uploads/2026/12/magma_ocean.jpg",
-  "link": "https://naked-science.ru/article/astronomy/planetologi-pochemu-molodaya",
-  "source": "Naked Science",
-  "lang": "ru",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "6febae0599aa5e75",
-  "roots": [
-   "быст",
-   "выяс",
-   "земл",
-   "моло",
-   "отда",
-   "план",
-   "поче"
-  ],
-  "queued_at": "2026-12-17T19:02:29+00:00"
- },
- {
   "id": "https://tass.ru/nauka/28429837",
   "title": "Журнал Science признал математические открытия ИИ главным научным прорывом года",
   "title_ru": "",
@@ -1213,5 +1189,75 @@
    "prev"
   ],
   "queued_at": "2026-12-17T19:32:25+00:00"
+ },
+ {
+  "id": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo#10",
+  "title": "The Spurs player who returned four months after brain surgery",
+  "title_ru": "Футболистка вернулась в спорт после операции на мозге",
+  "post": "Футболистка Ленна Ганнинг-Уильямс вернулась на поле спустя всего четыре месяца после сложной операции на черепе. Спортсменка уже выступает за «Тоттенхэм».",
+  "summary": "Lenna Gunning-Williams had major surgery to remove part of her skull - but recovered within four months to play for Tottenham.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27bf/live/e1ae38d0-f974-11f1-83aa-1be806eb3ef7.jpg",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "lang": "en",
+  "category": "медицина",
+  "score": 10.0,
+  "fingerprint": "e111018bc5526900",
+  "roots": [
+   "afte",
+   "brai",
+   "mont",
+   "play",
+   "retu",
+   "spur",
+   "surg"
+  ],
+  "queued_at": "2026-12-17T20:00:33+00:00"
+ },
+ {
+  "id": "news716740501",
+  "title": "AI system allows hospitals to share data on drug repurposing studies",
+  "title_ru": "ИИ поможет больницам обмениваться данными для поиска лекарств",
+  "post": "Новая система на базе искусственного интеллекта позволяет больницам обмениваться данными для изучения лекарств, не раскрывая личную информацию пациентов. Это помогает ученым проводить исследования быстрее и эффективнее без необходимости набирать новых участников.",
+  "summary": "A unique AI-powered framework developed by Penn Medicine researchers allows scientists to use data from multiple health systems to mimic clinical trials without sharing private patient information or recruiting new patients. In a test of the system, the researchers were able to identify several medications that could potentially be repurposed to reduce the risk of progression from mild cognitive impairment to dementia.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2023/medication.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-ai-hospitals-drug-repurposing.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "технологии",
+  "score": 8.0,
+  "fingerprint": "020d2d324dd16846",
+  "roots": [
+   "allo",
+   "hosp",
+   "repu",
+   "shar",
+   "stud",
+   "syst"
+  ],
+  "queued_at": "2026-12-17T20:00:33+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/australia/a-painter-removing-rust-from-one-of-australias-lighthouse-discovers-a-122-year-old-message-in-a-bottle-a-letter-hidden-in-1903-reveals-its-maritime-past/articleshow/136818635.cms",
+  "title": "Painter discovers 122-year-old message in a bottle at an Australian lighthouse",
+  "title_ru": "Художник нашел 122-летнее послание в бутылке",
+  "post": "Художник обнаружил бутылку с посланием, оставленным 122 года назад, возле австралийского маяка.",
+  "summary": "",
+  "image": "https://static.toiimg.com/photo/msid-136818927,imgsize-1072218.cms",
+  "link": "https://timesofindia.indiatimes.com/world/australia/a-painter-removing-rust-from-one-of-australias-lighthouse-discovers-a-122-year-old-message-in-a-bottle-a-letter-hidden-in-1903-reveals-its-maritime-past/articleshow/136818635.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "9118970d8a4754dc",
+  "roots": [
+   "aust",
+   "bott",
+   "disc",
+   "ligh",
+   "mess",
+   "pain"
+  ],
+  "queued_at": "2026-12-17T20:00:33+00:00"
  }
 ]
