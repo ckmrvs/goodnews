@@ -578,29 +578,6 @@
   "queued_at": "2026-12-17T09:47:06+00:00"
  },
  {
-  "id": "https://timesofindia.indiatimes.com/city/bhopal/madhya-pradeshs-tikamgarh-did-not-build-a-new-water-network-it-found-the-old-one-how-clearing-71-encroachments-and-restoring-nearly-10km-of-forgotten-channels-has-earned-the-district-national-water-award/articleshow/136817497.cms",
-  "title": "Tikamgarh’s lost water channels roar back to life and bring home a big national honour",
-  "title_ru": "В Индии восстановили древние каналы, вернув воду в засушливый регион",
-  "post": "В индийском округе Тикамгарх восстановили исторические каналы, которые десятилетиями были заброшены. Благодаря расчистке русел и прудов удалось вернуть воду в засушливый регион, за что проект получил национальное признание.",
-  "summary": "Once buried under silt and encroachments, Tikamgarh’s historic water channels are flowing again. See then-and-now photos of how the dry Bundelkhand district restored nearly 10 km of links to Chandeli and Bundeli-era ponds, removed 71 encroachments, used MGNREGA for excavation, and earned the second rank in the Western Zone at the 7th National Water Awards, 2025, for water resource management.",
-  "image": "https://static.toiimg.com/photo/msid-47529300.cms",
-  "link": "https://timesofindia.indiatimes.com/city/bhopal/madhya-pradeshs-tikamgarh-did-not-build-a-new-water-network-it-found-the-old-one-how-clearing-71-encroachments-and-restoring-nearly-10km-of-forgotten-channels-has-earned-the-district-national-water-award/articleshow/136817497.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "природа",
-  "score": 9.0,
-  "fingerprint": "9a7481a0ba86e852",
-  "roots": [
-   "brin",
-   "chan",
-   "hono",
-   "nati",
-   "tika",
-   "wate"
-  ],
-  "queued_at": "2026-12-17T11:16:58+00:00"
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/us/in-1988-nancy-martin-belitz-began-her-flying-career-with-southwest-airlines-38-years-later-the-airlines-longest-serving-female-pilot-has-completed-her-final-scheduled-passenger-flight-with-family-and-friends-onboard/articleshow/136756316.cms",
   "title": "Southwest's longest-serving female pilot completes final flight after 38 years",
   "title_ru": "Пилот с 38-летним стажем совершила свой последний рейс",
@@ -1098,5 +1075,95 @@
    "weap"
   ],
   "queued_at": "2026-12-17T18:32:17+00:00"
+ },
+ {
+  "id": "https://nplus1.ru/news/2026/12/17/no-more-malaria-in-bhutan",
+  "title": "Бутан искоренил малярию",
+  "title_ru": "",
+  "post": "Бутан официально объявил об искоренении малярии на своей территории. Это стало возможным благодаря многолетним усилиям системы здравоохранения по профилактике и лечению заболевания.",
+  "summary": "Бутан искоренил малярию",
+  "image": "https://minio.nplus1.ru/app-images/media-revisions/1165759/fcca728f-d986-43ea-b2fe-a4a456cd7e73/6b22ecc830c84_cover-share.png",
+  "link": "https://nplus1.ru/news/2026/12/17/no-more-malaria-in-bhutan",
+  "source": "N+1",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 10.0,
+  "fingerprint": "b952d33c63eb6f0d",
+  "roots": [
+   "бута",
+   "иско",
+   "маля"
+  ],
+  "queued_at": "2026-12-17T19:02:29+00:00"
+ },
+ {
+  "id": "https://nplus1.ru/news/2026/12/17/orforglipron-diabetes-go",
+  "title": "FDA одобрило первый низкомолекулярный оральный агонист ГПП-1 для лечения диабета",
+  "title_ru": "",
+  "post": "FDA одобрило первый оральный препарат для лечения диабета, который принимается в виде таблеток. Это упростит терапию для пациентов, которым раньше требовались инъекции.",
+  "summary": "FDA одобрило первый низкомолекулярный оральный агонист ГПП-1 для лечения диабета",
+  "image": "https://minio.nplus1.ru/app-images/media-revisions/1165791/af33ad0e-ec20-4cbc-b6b7-a8fecf6c1602/6b22ee4a13736_cover-share.png",
+  "link": "https://nplus1.ru/news/2026/12/17/orforglipron-diabetes-go",
+  "source": "N+1",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "a6e3bb36ed6f63ac",
+  "roots": [
+   "агон",
+   "диаб",
+   "лече",
+   "низк",
+   "одоб",
+   "орал"
+  ],
+  "queued_at": "2026-12-17T19:02:29+00:00"
+ },
+ {
+  "id": "3bbbe807713c75bc82ab728b55f8a1ae",
+  "title": "По древним текстам воссоздали духи Древнего Египта из лилии и мирры",
+  "title_ru": "",
+  "post": "Международная команда ученых воссоздала древнеегипетские духи по рецепту возрастом более двух тысяч лет. Для производства 300 миллилитров ароматного масла исследователям потребовалось переработать три тысячи цветков лилии.",
+  "summary": "Чтобы получить всего 300 мл золотистого ароматного масла по рецепту возрастом более двух тысячелетий, исследователи переработали 3 тыс. цветков. Международная команда историков, египтологов, ботаников и химиков из Чешской академии наук воссоздала легендарные древнеегипетские духи «сузинум» (susinum), рецепт которых известен по античным текстам возрастом более 2 тыс. лет. Работу возглавил специалист по греко-римской науке Шон Кофлин в рамках проекта Alchemies of Scent. В Древнем Египте благовония считали буквально «дыханием богов» и применяли не только как предмет роскоши, но и в медицине и ритуалах. В современной парфюмерии запах лилии почти всегда имитируют синтетическими молекулами, однако ученые решили повторить подлинную технологию древних мастеров. Специалисты изучили греческие медицинские и фармакологические трактаты, включая труды Теофраста и Диоскорида, чтобы расшифровать забытые названия растений и пропорции. Вместе с Пражским ботаническим садом исследователи вырастили белые лилии Мадонны, которые в Египте символизировали чистоту и возрождение. Летом 2026 года участники проекта всего за три дня собрали и переработали более 3 тыс. свежих бутонов. Поскольку спиртовой дистилляции в привычном виде тогда не существовало, лепестки вымачивали в теплых маслах и жирах методами мацерации и анфлеража, чтобы жировая основа впитала летучие ароматные вещества. В результате кропотливой работы из огромного объема цветов удалось получить лишь около 300 мл густого золотистого масла с нотами лилии, аира, кардамона, шафрана и смолистой мирры.",
+  "image": "https://resizer.mail.ru/p/30437fb3-0fe9-5ab5-b7a8-0e8514d48209/AQA1MYkpb72Cfiqn3ECAwHlg2gSaig-XIZ3L7p2Lx8CJ2cpTxtzf6tR3054rzDMVprvPD-vrKp6k8cx7lTIvPXSlxAc.jpg",
+  "link": "https://hi-tech.mail.ru/news/163803-dyhanie-bogov-himiki-po-drevnim-tekstam-vossozdali-duhi-drevnego-egipta-iz-lilii-i-mirry/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "033e4d156e67d73a",
+  "roots": [
+   "восс",
+   "древ",
+   "егип",
+   "лили",
+   "мирр",
+   "текс"
+  ],
+  "queued_at": "2026-12-17T19:02:29+00:00"
+ },
+ {
+  "id": "https://naked-science.ru/?p=1235127",
+  "title": "Планетологи выяснили, почему молодая Луна так быстро отдалялась от Земли",
+  "title_ru": "",
+  "post": "Планетологи выяснили, что в первые миллионы лет своего существования Луна отдалялась от Земли гораздо быстрее, чем сейчас. Ключевую роль в этом процессе сыграл глобальный океан магмы, который покрывал поверхность спутника в ранний период.",
+  "summary": "Сегодня Луна ежегодно отдаляется от Земли всего на несколько сантиметров. Однако за первые миллионы лет ее существования расстояние между ними могло увеличиться на сотни тысяч километров, то есть на порядки быстрее. Решающую роль в этом должен был играть гипотетический глобальный океан магмы, покрывавший нашу планету.",
+  "image": "https://naked-science.ru/wp-content/uploads/2026/12/magma_ocean.jpg",
+  "link": "https://naked-science.ru/article/astronomy/planetologi-pochemu-molodaya",
+  "source": "Naked Science",
+  "lang": "ru",
+  "category": "космос",
+  "score": 7.0,
+  "fingerprint": "6febae0599aa5e75",
+  "roots": [
+   "быст",
+   "выяс",
+   "земл",
+   "моло",
+   "отда",
+   "план",
+   "поче"
+  ],
+  "queued_at": "2026-12-17T19:02:29+00:00"
  }
 ]
