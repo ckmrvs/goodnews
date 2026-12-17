@@ -872,5 +872,54 @@
    "школ"
   ],
   "queued_at": "2026-12-16T23:52:24+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/science/nature/conservationists-used-low-cost-methods-including-imitation-beaver-dams-to-restore-parts-of-the-rio-grande-basin-five-projects-now-replenish-an-estimated-5-billion-gallons-of-water-a-year-and-benefit-90-native-species/articleshow/136785364.cms",
+  "title": "Rio Grande projects replenish an estimated 5bn gallons of water a year",
+  "title_ru": "Экологи восстанавливают реку Рио-Гранде с помощью искусственных плотин",
+  "post": "В бассейне реки Рио-Гранде успешно восстановили водные ресурсы благодаря необычным плотинам. Экологи используют конструкции из веток, камней и ила, имитирующие работу бобров, чтобы замедлить течение воды и вернуть жизнь в местные водно-болотные угодья.",
+  "summary": "WWF's five restoration projects in the Rio Grande basin have helped replenish nearly 5 billion gallons of water annually. Conservationists are using imitation beaver dams made from sticks, rocks and mud to slow water flow, restore wetlands and improve wildlife habitats. The projects have restored 148 acres, improved almost 400 miles of streams and benefited 90 native species.",
+  "image": "https://static.toiimg.com/photo/msid-136785663,imgsize-215620.cms",
+  "link": "https://timesofindia.indiatimes.com/science/nature/conservationists-used-low-cost-methods-including-imitation-beaver-dams-to-restore-parts-of-the-rio-grande-basin-five-projects-now-replenish-an-estimated-5-billion-gallons-of-water-a-year-and-benefit-90-native-species/articleshow/136785364.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "bc8c4ec0a77df956",
+  "roots": [
+   "esti",
+   "gall",
+   "gran",
+   "proj",
+   "repl",
+   "wate"
+  ],
+  "queued_at": "2026-12-17T00:51:10+00:00"
+ },
+ {
+  "id": "news716655361",
+  "title": "Adding just one electron to copper ions creates a versatile catalyst that remains stable even in water",
+  "title_ru": "Ученые создали устойчивый катализатор для химических реакций",
+  "post": "Ученые создали новый твердый катализатор, который остается стабильным даже при контакте с водой. Это открытие позволяет эффективнее проводить химические реакции и повторно использовать материалы, что делает производство более экологичным и экономичным.",
+  "summary": "A research team led by Professor Nak Cheon Jeong of the Department of Physics and Chemistry at DGIST has successfully transformed a water-sensitive porous material known as a metal–organic framework (MOF) into a solid catalyst that can be reused in chemical reactions—even those involving water.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/adding-just-one-electr.jpg",
+  "link": "https://phys.org/news/2026-12-adding-electron-copper-ions-versatile.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "880c3a53f61eea3c",
+  "roots": [
+   "addi",
+   "cata",
+   "copp",
+   "crea",
+   "elec",
+   "rema",
+   "stab",
+   "vers",
+   "wate"
+  ],
+  "queued_at": "2026-12-17T00:51:10+00:00"
  }
 ]
