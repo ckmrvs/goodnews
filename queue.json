@@ -1210,29 +1210,6 @@
   "queued_at": "2026-12-17T11:16:58+00:00"
  },
  {
-  "id": "https://tass.ru/obschestvo/28427587",
-  "title": "В Москве ветеринары спасли кота, удалив у него полстакана камней",
-  "title_ru": "",
-  "post": "Московские ветеринары спасли кота, проведя сложную операцию по удалению камней из мочевого пузыря. Сейчас жизни питомца ничего не угрожает, и он восстанавливается после вмешательства.",
-  "summary": "В ветклинике питомцу провели цистотомию",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28427587",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "животные",
-  "score": 9.0,
-  "fingerprint": "9039f918cb109ef3",
-  "roots": [
-   "вете",
-   "камн",
-   "моск",
-   "полс",
-   "спас",
-   "удал"
-  ],
-  "queued_at": "2026-12-17T11:47:09+00:00"
- },
- {
   "id": "https://tass.ru/obschestvo/28427469",
   "title": "В Оксфорде выяснили, что средства от ожирения помогут снизить парниковые выбросы",
   "title_ru": "",
@@ -1347,5 +1324,54 @@
    "само"
   ],
   "queued_at": "2026-12-17T11:47:09+00:00"
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/15/v-zabaykalie-vrachi-spasli-muzhchinu-s-gigantskoy-anevrizmoy/",
+  "title": "В Забайкалье врачи спасли мужчину с гигантской аневризмой",
+  "title_ru": "",
+  "post": "Врачи из Забайкалья успешно провели сложнейшую операцию, спасая пациента с гигантской аневризмой. Благодаря профессионализму медиков жизнь человека была сохранена.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/15/19/20261215193938772/pic_33650af815a9528262eb5d4833cb49a4.jpg",
+  "link": "https://lenta.ru/news/2026/12/15/v-zabaykalie-vrachi-spasli-muzhchinu-s-gigantskoy-anevrizmoy/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 10.0,
+  "fingerprint": "21c35996f077b3d3",
+  "roots": [
+   "анев",
+   "врач",
+   "гига",
+   "заба",
+   "мужч",
+   "спас"
+  ],
+  "queued_at": "2026-12-17T12:17:09+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/education/news/meet-nithya-raman-the-kerala-born-harvard-and-mit-graduate-who-returned-to-india-worked-with-slum-residents-and-went-on-to-become-los-angeless-first-south-asian-woman-mayor/articleshow/136810911.cms",
+  "title": "Kerala-born Nithya Raman becomes Los Angeles' first South Asian mayor",
+  "title_ru": "Первая женщина южноазиатского происхождения возглавила Лос-Анджелес",
+  "post": "Нитья Раман стала первой женщиной южноазиатского происхождения на посту мэра Лос-Анджелеса. Ее путь от учебы в Гарварде до руководства крупнейшим городом вдохновляет многих.",
+  "summary": "Kerala-born Nithya Raman became the 44th mayor of Los Angeles, making history as the first South Asian woman to lead the city. Her journey from kindergarten in Thrissur to Harvard University and MIT reflects an unconventional academic and professional path. After studying Social Studies and urban planning, she worked with marginalised communities in India, founded Transparent Chennai and entered Los Angeles politics. Her education and grassroots experience helped shape her approach to urban governance and public service.",
+  "image": "https://static.toiimg.com/photo/msid-136813088,imgsize-105174.cms",
+  "link": "https://timesofindia.indiatimes.com/education/news/meet-nithya-raman-the-kerala-born-harvard-and-mit-graduate-who-returned-to-india-worked-with-slum-residents-and-went-on-to-become-los-angeless-first-south-asian-woman-mayor/articleshow/136810911.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "0533c2bcb5b93fb9",
+  "roots": [
+   "ange",
+   "asia",
+   "beco",
+   "firs",
+   "kera",
+   "mayo",
+   "nith",
+   "rama",
+   "sout"
+  ],
+  "queued_at": "2026-12-17T12:17:09+00:00"
  }
 ]
