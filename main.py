@@ -16,6 +16,8 @@ from difflib import SequenceMatcher
 
 import re
 
+import subprocess
+
 import feedparser
 import requests
 
@@ -385,6 +387,33 @@ def publish(item: dict, token: str, chat_id: str) -> bool:
 
 
 # --------------------------------------------------------------------------- main
+def refresh_from_git() -> bool:
+    """Подтягивает свежее состояние: параллельный запуск мог уже опубликовать.
+
+    Возвращает True, если удалось обновиться.
+    """
+    try:
+        done = subprocess.run(["git", "pull", "--rebase", "--quiet"],
+                              capture_output=True, timeout=60)
+        return done.returncode == 0
+    except (subprocess.SubprocessError, OSError):
+        return False
+
+
+def already_published(item: dict) -> bool:
+    """Не публиковалась ли эта новость только что другим запуском."""
+    try:
+        with open(config.STATE_FILE, encoding="utf-8") as f:
+            state = json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return False
+    links = {p.get("link") for p in state.get("published", [])}
+    if item.get("link") in links:
+        return True
+    roots = [set(r) for r in state.get("published_roots", [])]
+    return dedup.is_duplicate(item.get("title_ru") or item["title"], roots)
+
+
 def state_last_post_time():
     """Когда ушёл последний пост — чтобы держать паузу между публикациями."""
     try:
@@ -523,6 +552,19 @@ def main() -> int:
     if args.dry_run:
         print("--dry-run: ничего не опубликовано, очередь не изменена.")
         return 0
+
+    # параллельный запуск мог опубликовать, пока мы собирали новости
+    if refresh_from_git():
+        last = state_last_post_time()
+        if last:
+            passed = (datetime.now(timezone.utc) - last).total_seconds() / 60
+            if passed < config.MIN_MINUTES_BETWEEN_POSTS:
+                print(f"Другой запуск только что опубликовал ({int(passed)} мин назад). Выходим.")
+                return 0
+        to_publish = [i for i in to_publish if not already_published(i)]
+        if not to_publish:
+            print("Всё отобранное уже опубликовано другим запуском. Выходим.")
+            return 0
 
     sent, published = 0, []
     for i, item in enumerate(to_publish):
