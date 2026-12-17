@@ -255,6 +255,10 @@ def select(items: list, state: dict) -> list:
             if c.get("lang") == "en" and not c.get("title_ru"):
                 print(f"  — пропускаю без перевода: {c['title'][:50]}")
                 continue
+            if not looks_russian(c.get("title_ru") or c["title"]) or \
+               not looks_russian(c.get("post", "")):
+                print(f"  — пропускаю, текст не на русском: {c['title'][:50]}")
+                continue
             chosen.append(c)
 
     # всё, что уже оценено, второй раз в модель не отправляем
@@ -322,6 +326,15 @@ def _send(url: str, payload: dict) -> tuple:
         return False, f"{type(e).__name__}: {e}"
 
 
+def looks_russian(text: str) -> bool:
+    """Защита от непереведённых текстов: модель иногда копирует английское описание."""
+    letters = [c for c in text if c.isalpha()]
+    if len(letters) < 20:
+        return True                      # слишком коротко, чтобы судить
+    cyrillic = sum(1 for c in letters if "а" <= c.lower() <= "я" or c.lower() == "ё")
+    return cyrillic / len(letters) >= 0.6
+
+
 def fetch_og_image(url: str) -> str:
     """Многие ленты картинку не отдают — берём её со страницы новости."""
     try:
@@ -341,6 +354,11 @@ def fetch_og_image(url: str) -> str:
 
 def publish(item: dict, token: str, chat_id: str) -> bool:
     """Картинка с подписью, если она есть; иначе текст без превью ссылки."""
+    if not looks_russian(item.get("post", "")) or \
+       not looks_russian(item.get("title_ru") or item.get("title", "")):
+        print(f"  ! не публикую, текст не переведён: {item.get('title','')[:50]}")
+        return False
+
     text = format_post(item)
     image = item.get("image", "") or fetch_og_image(item["link"])
 
