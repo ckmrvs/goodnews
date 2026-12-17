@@ -270,29 +270,6 @@
   "queued_at": "2026-12-16T19:44:48+00:00"
  },
  {
-  "id": "https://timesofindia.indiatimes.com/science/discovery/engineers-at-the-university-of-washington-have-built-a-helicopter-weighing-approximately-one-gram-that-can-lift-more-than-four-times-its-own-weight-potentially-paving-the-way-for-tiny-flying-robots-that-carry-their-own-batteries/articleshow/136752931.cms",
-  "title": "Engineers build 1-gram helicopter that lifts more than 4 times its own weight",
-  "title_ru": "Инженеры создали крошечный вертолет, поднимающий в 4 раза больше своего веса",
-  "post": "Инженеры создали миниатюрный вертолет весом всего один грамм, который способен поднимать груз в четыре раза тяжелее собственного веса. Это достижение демонстрирует новые возможности в области микроробототехники.",
-  "summary": "University of Washington engineers have built a one-gram helicopter capable of lifting four grams, using a single rotor and a folded carbon-fibre flybar to stay stable without bulky multi-motor systems. In tests, it recovered from tilts and climbed while tethered for power and control. The team is developing onboard electronics and a battery, with untethered flight targeted within a year; autonomous navigation remains a future challenge.",
-  "image": "https://static.toiimg.com/photo/msid-136753111,imgsize-75741.cms",
-  "link": "https://timesofindia.indiatimes.com/science/discovery/engineers-at-the-university-of-washington-have-built-a-helicopter-weighing-approximately-one-gram-that-can-lift-more-than-four-times-its-own-weight-potentially-paving-the-way-for-tiny-flying-robots-that-carry-their-own-batteries/articleshow/136752931.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "технологии",
-  "score": 8.0,
-  "fingerprint": "73e5b209b1d1b594",
-  "roots": [
-   "buil",
-   "engi",
-   "heli",
-   "lift",
-   "time",
-   "weig"
-  ],
-  "queued_at": "2026-12-16T19:44:48+00:00"
- },
- {
   "id": "https://tass.ru/obschestvo/28425031",
   "title": "Власти Сургутского района запустили круглогодичный ледовый каток в поселении Угут",
   "title_ru": "",
@@ -944,5 +921,29 @@
    "след"
   ],
   "queued_at": "2026-12-17T01:42:49+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/in-1976-gary-price-bought-272-acres-of-texas-farmland-and-later-expanded-his-ranch-by-acquiring-18-surrounding-properties-five-decades-later-his-family-has-permanently-protected-1450-acres-from-development/articleshow/136795669.cms",
+  "title": "Texas family protects 1,450-acre ranch from development after five decades",
+  "title_ru": "Семья из Техаса навсегда защитила свои земли от застройки",
+  "post": "Семья из Техаса передала под охрану 1450 акров земли, на которой они живут уже полвека. Теперь этот участок навсегда защищен от коммерческой застройки, что позволит сохранить местную экосистему и природные ландшафты в первозданном виде.",
+  "summary": "The Price family has placed 1,450 acres of its 77 Ranch under a permanent conservation easement, prohibiting commercial and residential development while allowing the owners to retain and manage the land. Gary and Sue Price began building the ranch in 1976. Today, it restores native grass, supports rotational grazing and beef production, and hosts wildlife workshops, protecting Blackland Prairie habitat, with less than one percent of its original vegetation remaining.",
+  "image": "https://static.toiimg.com/photo/msid-136797185,imgsize-92271.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/in-1976-gary-price-bought-272-acres-of-texas-farmland-and-later-expanded-his-ranch-by-acquiring-18-surrounding-properties-five-decades-later-his-family-has-permanently-protected-1450-acres-from-development/articleshow/136795669.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "природа",
+  "score": 9.0,
+  "fingerprint": "708de02121c124d8",
+  "roots": [
+   "afte",
+   "deca",
+   "deve",
+   "fami",
+   "prot",
+   "ranc",
+   "texa"
+  ],
+  "queued_at": "2026-12-17T02:30:20+00:00"
  }
 ]
