@@ -946,29 +946,6 @@
   "queued_at": "2026-12-17T17:32:29+00:00"
  },
  {
-  "id": "https://www.sports.ru/others/1117474867-v-98-let-25-otzhimanij-amerikanecz-bill-kober-ustanovil-mirovoj-rekord.html",
-  "title": "В 98 лет – 25 отжиманий: американец Билл Кобер установил мировой рекорд",
-  "title_ru": "",
-  "post": "Американец Билл Кобер доказал, что возраст — лишь цифра, установив мировой рекорд в 98 лет. Он смог выполнить 25 отжиманий за один подход, став примером невероятной физической формы для всех поколений.",
-  "summary": "",
-  "image": "",
-  "link": "https://www.sports.ru/others/1117474867-v-98-let-25-otzhimanij-amerikanecz-bill-kober-ustanovil-mirovoj-rekord.html",
-  "source": "Спортс.ру",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 9.0,
-  "fingerprint": "f13aa1a8386f87c6",
-  "roots": [
-   "амер",
-   "кобе",
-   "миро",
-   "отжи",
-   "реко",
-   "уста"
-  ],
-  "queued_at": "2026-12-17T17:32:29+00:00"
- },
- {
   "id": "https://www.sports.ru/football/1117474901-trener-zhenskogo-myu-olid-nikto-ne-veril-chto-zhenshhina-s-dlinnymi-no.html",
   "title": "Тренер женского «МЮ» Олид: «Никто не верил, что женщина с макияжем, длинными ногтями и волосами и способна тренировать. Это меня подстегнуло, я всегда буду бороться за равные права»",
   "title_ru": "",
@@ -1165,5 +1142,76 @@
    "поче"
   ],
   "queued_at": "2026-12-17T19:02:29+00:00"
+ },
+ {
+  "id": "https://tass.ru/nauka/28429837",
+  "title": "Журнал Science признал математические открытия ИИ главным научным прорывом года",
+  "title_ru": "",
+  "post": "Искусственный интеллект помог ученым найти доказательства для гипотезы Римана и уравнения Навье-Стокса. Журнал Science назвал использование нейросетей в фундаментальной математике главным прорывом года, отметив их способность решать задачи, которые оставались недоступными десятилетиями.",
+  "summary": "Языковые модели помогли найти доказательства, в частности, для гипотезы Римана и уравнения Навье-Стокса",
+  "image": "",
+  "link": "https://tass.ru/nauka/28429837",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "27d779fea4f4334b",
+  "roots": [
+   "scie",
+   "глав",
+   "журн",
+   "мате",
+   "науч",
+   "откр",
+   "приз",
+   "прор"
+  ],
+  "queued_at": "2026-12-17T19:32:25+00:00"
+ },
+ {
+  "id": "7d12407e06a1dbbb58842075dcbca177",
+  "title": "29 лет под водой: коллекционер выловил осьминога LEGO из потерянного в море груза",
+  "title_ru": "",
+  "post": "Коллекционер нашел редкую фигурку осьминога LEGO на пляже острова Гернси. Она была частью груза, который смыло в океан во время шторма 29 лет назад. Мужчина искал детали из этого контейнера два года, ежедневно выходя на берег.",
+  "summary": "В 1997 году волна-убийца смыла в море контейнер с примерно 5 млн деталей LEGO, шедший в Нью-Йорк. На пляже острова Гернси коллекционер Адам Бейли (Adam Bailey) нашел черного осьминога LEGO из груза, который 29 лет назад смыло в море. Об этом пишет Polygon . Около двух лет Бейли каждый день плавал и обследовал берег в поисках деталей из потерянной партии. Иногда ему попадались ласты и ружья для подводной охоты из наборов LEGO. В ноябре между двумя камнями на пляже он заметил осьминога. По словам Бейли, он никогда не рассчитывал найти такую фигурку. В 1997 году после удара волны-убийцы из транспортного контейнера в море высыпалось около 5 млн деталей LEGO. Груз предназначался для отправки в Нью-Йорк. С тех пор детали конструктора регулярно выносит на пляжи Великобритании. В контейнере могло быть несколько тысяч осьминогов. Такую фигурку LEGO выпустила в 1995 году в составе набора Crystal Explorers Club из серии Aquanauts. Черного осьминога до сих пор можно купить на eBay, но для коллекционеров особую ценность представляют экземпляры из потерянного груза. С 1997 года удалось найти несколько десятков осьминогов, и со временем черные фигурки стали попадаться все реже. Основательница проекта Lego Lost at Sea Трейси Уильямс (Tracey Williams) много лет отмечает на карте места, где находят детали из контейнера. За это время она получила сотни сообщений о находках, но призналась, что новость об осьминоге с Гернси ее удивила.",
+  "image": "https://resizer.mail.ru/p/c3164faa-f4d3-5c40-89d8-a490dcd0e7a9/AQAXJ-Z0IyTjdX6dc-OcewqCGRzVgODB1QG56i5R931t8kq7M0f_57rHsoe9WOnCMXcJULbxz0CD4Sj430mJ7w8zyqA.jpg",
+  "link": "https://hi-tech.mail.ru/news/163782-na-gernsi-nashli-osminoga-lego-iz-gruza-poteryannogo-v-more-29/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "afaf8341d08e3f88",
+  "roots": [
+   "водо",
+   "выло",
+   "груз",
+   "колл",
+   "осьм",
+   "поте"
+  ],
+  "queued_at": "2026-12-17T19:32:25+00:00"
+ },
+ {
+  "id": "news716720660",
+  "title": "Blood metabolites offer new insights into dementia risk and prevention",
+  "title_ru": "Анализ крови поможет выявить риск развития деменции",
+  "post": "Международная группа ученых обнаружила в крови молекулы, которые помогают точнее предсказывать риск развития деменции. Исследование объясняет, как именно факторы образа жизни влияют на возникновение болезни, что открывает новые возможности для ранней диагностики.",
+  "summary": "A large-scale study by an international research team has identified molecules in the blood that could help improve the prediction of dementia risk and explain how some established risk factors contribute to the development of the condition. The study, published in eBioMedicine, analyzed data from 269,284 UK Biobank participants to investigate the relationship between dementia and blood metabolites—small molecules involved in the body's metabolic processes.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/blood-metabolites-offe.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-blood-metabolites-insights-dementia.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "9cf5ecbe8b65d15d",
+  "roots": [
+   "bloo",
+   "deme",
+   "insi",
+   "meta",
+   "offe",
+   "prev"
+  ],
+  "queued_at": "2026-12-17T19:32:25+00:00"
  }
 ]
