@@ -261,6 +261,12 @@ def select(items: list, state: dict) -> list:
                not looks_russian(c.get("post", "")):
                 print(f"  — пропускаю, текст не на русском: {c['title'][:50]}")
                 continue
+            if not c.get("post", "").strip():
+                print(f"  — пропускаю, пустой текст: {c['title'][:50]}")
+                continue
+            if repeats_title(c["post"], c.get("title_ru") or c["title"]):
+                print(f"  — пропускаю, текст повторяет заголовок: {c['title'][:50]}")
+                continue
             chosen.append(c)
 
     # всё, что уже оценено, второй раз в модель не отправляем
@@ -328,6 +334,25 @@ def _send(url: str, payload: dict) -> tuple:
         return False, f"{type(e).__name__}: {e}"
 
 
+def repeats_title(post: str, title: str) -> bool:
+    """Пересказ, который дублирует заголовок, не несёт читателю ничего нового."""
+    if not post or not title:
+        return False
+    first = re.split(r"(?<=[.!?])\s", post.strip())[0]
+    a = " ".join(prefilter.tokens(first))
+    b = " ".join(prefilter.tokens(title))
+    if not a or not b:
+        return False
+    if SequenceMatcher(None, a, b).ratio() > 0.6:
+        return True
+    # или заголовок почти целиком содержится в первом предложении
+    words_title = set(prefilter.tokens(title))
+    words_first = set(prefilter.tokens(first))
+    if len(words_title) >= 4 and len(words_title & words_first) / len(words_title) > 0.8:
+        return True
+    return False
+
+
 def looks_russian(text: str) -> bool:
     """Защита от непереведённых текстов: модель иногда копирует английское описание."""
     letters = [c for c in text if c.isalpha()]
@@ -359,6 +384,10 @@ def publish(item: dict, token: str, chat_id: str) -> bool:
     if not looks_russian(item.get("post", "")) or \
        not looks_russian(item.get("title_ru") or item.get("title", "")):
         print(f"  ! не публикую, текст не переведён: {item.get('title','')[:50]}")
+        return False
+
+    if not item.get("post", "").strip():
+        print(f"  ! не публикую, пустой текст: {item.get('title','')[:50]}")
         return False
 
     text = format_post(item)
