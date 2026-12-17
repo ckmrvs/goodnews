@@ -975,29 +975,6 @@
   "queued_at": "2026-12-17T07:37:32+00:00"
  },
  {
-  "id": "https://nplus1.ru/news/2026/12/17/erra-epic",
-  "title": "Текст древней поэмы о боге чумы восстановили примерно на 90 процентов",
-  "title_ru": "",
-  "post": "Ученые восстановили около 120 ранее неизвестных строк вавилонского эпоса о боге Эрре. Это открытие позволило значительно дополнить один из важнейших литературных памятников Месопотамии.",
-  "summary": "Исследователи обнаружили и опубликовали около 120 ранее неизвестных строк так называемой поэмы об Эрре — одного из крупнейших литературных памятников Месопотамии, записанных в древности на аккадском языке. Теперь, по оценкам ученых, произведение, относящееся к первой половине I тысячелетия до нашей эры, восстановлено приблизительно на 90 процентов, о чем сообщается в книге «The Erra Epic», которая недавно вышла в Германии. Кратко о результатах проведенной работы рассказывается на сайте Мюнхенского университета.",
-  "image": "https://minio.nplus1.ru/app-images/media-revisions/1165933/eb9cd4c4-2536-459d-a0ee-7eb8f2d87610/6b237bbbe9875_cover-share.png",
-  "link": "https://nplus1.ru/news/2026/12/17/erra-epic",
-  "source": "N+1",
-  "lang": "ru",
-  "category": "культура",
-  "score": 8.0,
-  "fingerprint": "402075ab2d33554c",
-  "roots": [
-   "восс",
-   "древ",
-   "поэм",
-   "прим",
-   "проц",
-   "текс"
-  ],
-  "queued_at": "2026-12-17T07:37:32+00:00"
- },
- {
   "id": "https://tass.ru/obschestvo/28426087",
   "title": "Чебоксарский пенсионер получил льготные лекарства после \"Итогов года\" с Путиным",
   "title_ru": "",
@@ -1043,5 +1020,53 @@
    "эффе"
   ],
   "queued_at": "2026-12-17T08:16:57+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/science/wildlife/meet-claire-smith-the-australian-wildlife-advocate-who-founded-queenslands-first-24-hour-rescue-service-helped-establish-a-kangaroo-hospital-and-raised-600000-for-bushfire-affected-animals/articleshow/136778119.cms",
+  "title": "Australian woman founded 24-hour wildlife rescue, helped open kangaroo hospital",
+  "title_ru": "Австралийка основала круглосуточный центр спасения диких животных",
+  "post": "Австралийка открыла круглосуточный центр спасения диких животных и помогла запустить специализированную больницу для кенгуру. Теперь у пострадавших зверей есть место, где им окажут профессиональную помощь.",
+  "summary": "",
+  "image": "https://static.toiimg.com/photo/msid-136778236,imgsize-516539.cms",
+  "link": "https://timesofindia.indiatimes.com/science/wildlife/meet-claire-smith-the-australian-wildlife-advocate-who-founded-queenslands-first-24-hour-rescue-service-helped-establish-a-kangaroo-hospital-and-raised-600000-for-bushfire-affected-animals/articleshow/136778119.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "животные",
+  "score": 9.0,
+  "fingerprint": "7210e9f37ab95565",
+  "roots": [
+   "aust",
+   "foun",
+   "help",
+   "hosp",
+   "kang",
+   "resc",
+   "wild",
+   "woma"
+  ],
+  "queued_at": "2026-12-17T08:47:01+00:00"
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/17/ostanovki-v-rossiyskom-gorode-ukrasili-sovetskimi-novogodnimi-otkrytkami/",
+  "title": "Остановки в российском городе украсили советскими новогодними открытками",
+  "title_ru": "Городские остановки украсили советскими новогодними открытками",
+  "post": "В одном из российских городов остановки общественного транспорта украсили репродукциями советских новогодних открыток. Это добавило зимнего уюта и праздничной атмосферы городским улицам.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/16/16/20261216162243832/pic_b4837c38b1792d826ef9cab33f453244.jpg",
+  "link": "https://lenta.ru/news/2026/12/17/ostanovki-v-rossiyskom-gorode-ukrasili-sovetskimi-novogodnimi-otkrytkami/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "1c46b59b295326e9",
+  "roots": [
+   "горо",
+   "ново",
+   "оста",
+   "откр",
+   "сове",
+   "укра"
+  ],
+  "queued_at": "2026-12-17T08:47:01+00:00"
  }
 ]
