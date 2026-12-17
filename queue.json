@@ -465,32 +465,6 @@
   "queued_at": "2026-12-16T20:21:31+00:00"
  },
  {
-  "id": "news716655183",
-  "title": "Alternating cancer-killing viruses may help later doses get past antibodies and reach tumors",
-  "title_ru": "Новый метод доставки лекарств для борьбы с раком",
-  "post": "Ученые нашли способ обмануть иммунную систему, чтобы лечебные вирусы могли эффективнее бороться с опухолями. Этот метод поможет сделать терапию рака более результативной даже при повторных курсах лечения.",
-  "summary": "Mayo Clinic researchers have developed an experimental approach that could help cancer-killing viruses reach tumors even after the immune system has learned to block them. In preclinical studies, changing the virus's surface proteins helped overcome an immune barrier that can limit repeated treatment.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/study-explores-immune-1.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-alternating-cancer-viruses-doses-antibodies.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "наука",
-  "score": 9.0,
-  "fingerprint": "f1ff41de2b7ff37b",
-  "roots": [
-   "alte",
-   "anti",
-   "canc",
-   "dose",
-   "kill",
-   "late",
-   "reac",
-   "tumo",
-   "viru"
-  ],
-  "queued_at": "2026-12-16T21:11:18+00:00"
- },
- {
   "id": "news716654282",
   "title": "Restoring an autism risk gene in adulthood reverses social deficits in mice",
   "title_ru": "Восстановление социальных функций при аутизме возможно во взрослом возрасте",
@@ -921,5 +895,54 @@
    "wate"
   ],
   "queued_at": "2026-12-17T00:51:10+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/science/nature/london-uncovered-a-forgotten-stream-buried-beneath-firs-farm-park-and-created-wetlands-around-it-the-restored-landscape-can-now-store-30000-cubic-metres-of-floodwater/articleshow/136783227.cms",
+  "title": "London revives buried stream; wetlands hold 30,000 cubic metres of floodwater",
+  "title_ru": "В Лондоне восстановили ручей для защиты города от наводнений",
+  "post": "",
+  "summary": "",
+  "image": "https://static.toiimg.com/photo/msid-136783634,imgsize-148988.cms",
+  "link": "https://timesofindia.indiatimes.com/science/nature/london-uncovered-a-forgotten-stream-buried-beneath-firs-farm-park-and-created-wetlands-around-it-the-restored-landscape-can-now-store-30000-cubic-metres-of-floodwater/articleshow/136783227.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "5901091c402a572e",
+  "roots": [
+   "buri",
+   "cubi",
+   "floo",
+   "lond",
+   "metr",
+   "revi",
+   "stre",
+   "wetl"
+  ],
+  "queued_at": "2026-12-17T01:42:49+00:00"
+ },
+ {
+  "id": "https://tass.ru/nauka/28425473",
+  "title": "Разработан модуль, позволяющий дронам следовать за лидером без GPS и радиосвязи",
+  "title_ru": "",
+  "post": "Разработан модуль, который позволяет дронам летать группой без использования GPS или радиосвязи. Это решение поможет беспилотникам эффективнее работать в сложных условиях, где привычные сигналы могут быть недоступны.",
+  "summary": "Модуль собрали на маломощном одноплатном компьютере, летный прототип - на раме 13-дюймового FPV-квадрокоптера",
+  "image": "",
+  "link": "https://tass.ru/nauka/28425473",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "d08aa04e049f3d33",
+  "roots": [
+   "дрон",
+   "лиде",
+   "моду",
+   "позв",
+   "ради",
+   "разр",
+   "след"
+  ],
+  "queued_at": "2026-12-17T01:42:49+00:00"
  }
 ]
