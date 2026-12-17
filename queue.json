@@ -1189,27 +1189,6 @@
   "queued_at": "2026-12-17T20:00:33+00:00"
  },
  {
-  "id": "news716731801",
-  "title": "Tiny nanowires pave the way for ultrasensitive infrared imaging",
-  "title_ru": "Создан сверхчувствительный детектор для ночного видения",
-  "post": "Австралийские исследователи создали сверхчувствительный инфракрасный детектор на основе нанопроводов. Разработка поможет улучшить качество ночного видения и повысить эффективность оптической связи.",
-  "summary": "Researchers from the ARC Center of Excellence for Transformative Meta-Optical Systems (TMOS) at the Australian National University (ANU) have developed a highly sensitive infrared detector using an array of nanowires, opening new possibilities for low-light imaging, night vision and optical communications.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tiny-nanowires-pave-th.jpg",
-  "link": "https://phys.org/news/2026-12-tiny-nanowires-pave-ultrasensitive-infrared.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "технологии",
-  "score": 8.0,
-  "fingerprint": "a0900e2861343411",
-  "roots": [
-   "imag",
-   "infr",
-   "nano",
-   "ultr"
-  ],
-  "queued_at": "2026-12-17T21:03:03+00:00"
- },
- {
   "id": "23afcbe4336c0eab402fe998267d157a",
   "title": "Шведские инженеры Asko уместили стирку, сушку, глажку и шкаф на площади всего 0,76 кв. м",
   "title_ru": "Компактная система для ухода за одеждой на 0,76 кв. м",
