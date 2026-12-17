@@ -2,7 +2,8 @@
 """Настройки канала хороших новостей. Правьте этот файл — остальное трогать не нужно."""
 
 # --- Категории. Бот публикует их по очереди, чтобы подряд не шла одна тема. ---
-CATEGORIES = ["наука", "технологии", "общество", "природа", "спорт", "культура"]
+CATEGORIES = ["наука", "общество", "животные", "технологии", "культура",
+              "медицина", "природа", "спорт", "космос", "дети"]
 
 # --- Источники (RSS) ---
 # lang: "ru" — публикуем как есть, "en" — модель переводит заголовок и пишет текст по-русски.
@@ -40,10 +41,14 @@ SOURCES = [
     {"name": "Phys.org",      "url": "https://phys.org/rss-feed/",                       "lang": "en", "cat": "наука"},
     {"name": "Medical Xpress", "url": "https://medicalxpress.com/rss-feed/",             "lang": "en", "cat": "наука"},
     {"name": "New Scientist", "url": "https://www.newscientist.com/feed/home/",          "lang": "en", "cat": "наука"},
-    {"name": "NASA",          "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",   "lang": "en", "cat": "наука"},
+    {"name": "NASA",          "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",   "lang": "en", "cat": "космос"},
+    {"name": "Science Daily Здоровье", "url": "https://www.sciencedaily.com/rss/health_medicine.xml", "lang": "en", "cat": "медицина"},
+    {"name": "Space.com",     "url": "https://www.space.com/feeds/all",                  "lang": "en", "cat": "космос"},
+    {"name": "ESA",           "url": "https://www.esa.int/rssfeed/Our_Activities/Space_News", "lang": "en", "cat": "космос"},
 
     # ——— Природа ———
     {"name": "Mongabay",      "url": "https://news.mongabay.com/feed/",                  "lang": "en", "cat": "природа"},
+    {"name": "The Dodo",      "url": "https://www.thedodo.com/rss.xml",                  "lang": "en", "cat": "животные"},
 
     # ——— Технологии ———
     {"name": "The Verge",     "url": "https://www.theverge.com/rss/index.xml",           "lang": "en", "cat": "технологии"},
@@ -56,6 +61,10 @@ SOURCES = [
 
     # ——— Культура ———
     {"name": "Smithsonian",   "url": "https://www.smithsonianmag.com/rss/latest_articles/", "lang": "en", "cat": "культура"},
+    {"name": "Open Culture",  "url": "https://www.openculture.com/feed",                 "lang": "en", "cat": "культура"},
+    {"name": "The Art Newspaper", "url": "https://www.theartnewspaper.com/rss",          "lang": "en", "cat": "культура"},
+    {"name": "Hechinger Report", "url": "https://hechingerreport.org/feed/",             "lang": "en", "cat": "дети"},
+    {"name": "Olympics",      "url": "https://olympics.com/en/news/rss.xml",             "lang": "en", "cat": "спорт"},
     {"name": "Colossal",      "url": "https://www.thisiscolossal.com/feed/",             "lang": "en", "cat": "культура"},
 ]
 
