@@ -394,31 +394,6 @@
   "queued_at": "2026-12-16T19:44:48+00:00"
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/spacex-president-gwynne-shotwell-and-her-husband-pledged-shares-in-the-company-to-american-children-in-july-the-us-treasury-has-now-confirmed-that-the-first-deposits-reached-about-two-million-accounts/articleshow/136786251.cms",
-  "title": "SpaceX president and husband's share gift reaches around 2m children's accounts",
-  "title_ru": "Два миллиона детей получили в подарок акции SpaceX",
-  "post": "Президент SpaceX и ее супруг подарили акции компании двум миллионам детей из семей с невысоким доходом. Эти средства были направлены на инвестиционные счета, чтобы помочь молодежи в будущем и поддержать их финансовое благополучие.",
-  "summary": "Treasury said the Shotwells donated SpaceX shares to investment accounts benefiting about two million children aged 11 to 17 in communities with median incomes of $57,000 or less. Guardians had to claim accounts, and families, employers, and donors could add funds within annual limits. Treasury reported 70 million accounts opened, with 28 million receiving $10 billion. Musk’s expected contribution follows the June 2027 lockup, though share values may fluctuate.",
-  "image": "https://static.toiimg.com/photo/msid-136787277,imgsize-137174.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/spacex-president-gwynne-shotwell-and-her-husband-pledged-shares-in-the-company-to-american-children-in-july-the-us-treasury-has-now-confirmed-that-the-first-deposits-reached-about-two-million-accounts/articleshow/136786251.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "3974b95fda1da7d5",
-  "roots": [
-   "acco",
-   "arou",
-   "chil",
-   "husb",
-   "pres",
-   "reac",
-   "shar",
-   "spac"
-  ],
-  "queued_at": "2026-12-16T20:21:31+00:00"
- },
- {
   "id": "news716642104",
   "title": "More than 80 fungal species new to Finland and hundreds of unnamed fungi found",
   "title_ru": "В Финляндии нашли десятки новых видов грибов",
@@ -995,5 +970,25 @@
    "тыся"
   ],
   "queued_at": "2026-12-17T04:52:19+00:00"
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/17/v-sochi-spasli-sbivshegosya-s-puti-flamingo/",
+  "title": "В Сочи спасли сбившегося с пути фламинго",
+  "title_ru": "",
+  "post": "В Сочи спасли фламинго, который сбился с пути и оказался вдали от привычной среды обитания. Птицу нашли и передали специалистам, чтобы она могла окрепнуть и вернуться в дикую природу.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/17/08/20261217084106176/pic_11b311c74b1e543d2251d9868512ec97.jpg",
+  "link": "https://lenta.ru/news/2026/12/17/v-sochi-spasli-sbivshegosya-s-puti-flamingo/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "животные",
+  "score": 9.0,
+  "fingerprint": "ce4fa38de601478e",
+  "roots": [
+   "сбив",
+   "спас",
+   "флам"
+  ],
+  "queued_at": "2026-12-17T06:26:14+00:00"
  }
 ]
