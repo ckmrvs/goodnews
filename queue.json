@@ -1388,29 +1388,6 @@
   "queued_at": "2026-12-18T12:32:26+00:00"
  },
  {
-  "id": "https://www.bbc.co.uk/news/articles/cq8e00j065nro#1",
-  "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-  "title_ru": "ИИ предложил тысячи научных гипотез в биологии",
-  "post": "Компания Anthropic выделила 100 миллионов долларов на гранты для ученых, которые помогут проверить тысячи биологических гипотез, созданных искусственным интеллектом. Эти данные могут стать ключом к новым прорывам в науке.",
-  "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg",
-  "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-  "source": "BBC",
-  "lang": "en",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "da4ef9b5d13ef24d",
-  "roots": [
-   "anth",
-   "biol",
-   "disc",
-   "hund",
-   "pote",
-   "unve"
-  ],
-  "queued_at": "2026-12-18T13:02:32+00:00"
- },
- {
   "id": "news716793620",
   "title": "Parents give intensive stroke rehabilitation high marks for young children",
   "title_ru": "Родители оценили эффективность реабилитации детей после инсульта",
