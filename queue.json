@@ -988,30 +988,6 @@
   "queued_at": "2026-12-17T19:32:25+00:00"
  },
  {
-  "id": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo#10",
-  "title": "The Spurs player who returned four months after brain surgery",
-  "title_ru": "Футболистка вернулась в спорт после операции на мозге",
-  "post": "Футболистка Ленна Ганнинг-Уильямс вернулась на поле спустя всего четыре месяца после сложной операции на черепе. Спортсменка уже выступает за «Тоттенхэм».",
-  "summary": "Lenna Gunning-Williams had major surgery to remove part of her skull - but recovered within four months to play for Tottenham.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27bf/live/e1ae38d0-f974-11f1-83aa-1be806eb3ef7.jpg",
-  "link": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Sport",
-  "lang": "en",
-  "category": "медицина",
-  "score": 10.0,
-  "fingerprint": "e111018bc5526900",
-  "roots": [
-   "afte",
-   "brai",
-   "mont",
-   "play",
-   "retu",
-   "spur",
-   "surg"
-  ],
-  "queued_at": "2026-12-17T20:00:33+00:00"
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/australia/a-painter-removing-rust-from-one-of-australias-lighthouse-discovers-a-122-year-old-message-in-a-bottle-a-letter-hidden-in-1903-reveals-its-maritime-past/articleshow/136818635.cms",
   "title": "Painter discovers 122-year-old message in a bottle at an Australian lighthouse",
   "title_ru": "Художник нашел 122-летнее послание в бутылке",
@@ -1254,5 +1230,29 @@
    "pris"
   ],
   "queued_at": "2026-12-18T03:02:39+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/life-style/people/meet-zainab-bilal-the-visually-impaired-srinagar-girl-who-scored-475-out-of-500-in-cbse-class-10-she-wrote-her-examination-using-a-laptop-without-a-scribe-and-scored-100-in-computer-science/articleshow/136816852.cms",
+  "title": "Visually impaired Srinagar girl scores 475 in CBSE Class 10 without a scribe",
+  "title_ru": "Невидящая школьница блестяще сдала выпускные экзамены",
+  "post": "Девушка с нарушениями зрения из Сринагара успешно сдала выпускные экзамены, набрав 475 баллов из 500. Она готовилась самостоятельно и выполняла задания на ноутбуке, а теперь планирует поступать на факультет компьютерных технологий.",
+  "summary": "At Srinagar’s Delhi Public School, Zainab Bilal earned 475 marks in the 2026 CBSE Class 10 examinations. Visually impaired, she scored 100 in Computer Science and completed her papers on a laptop. With guidance from the school’s Learning Resource Centre, she hopes to study computer applications and enter information technology. She thanked her family, teachers and school, encouraging parents to support children with disabilities.",
+  "image": "https://static.toiimg.com/photo/msid-136816888,imgsize-152485.cms",
+  "link": "https://timesofindia.indiatimes.com/life-style/people/meet-zainab-bilal-the-visually-impaired-srinagar-girl-who-scored-475-out-of-500-in-cbse-class-10-she-wrote-her-examination-using-a-laptop-without-a-scribe-and-scored-100-in-computer-science/articleshow/136816852.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "дети",
+  "score": 10.0,
+  "fingerprint": "4047f128cef07d21",
+  "roots": [
+   "clas",
+   "impa",
+   "scor",
+   "scri",
+   "srin",
+   "visu",
+   "with"
+  ],
+  "queued_at": "2026-12-18T04:02:26+00:00"
  }
 ]
