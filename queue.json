@@ -1781,28 +1781,6 @@
   "queued_at": "2026-12-18T16:32:28+00:00"
  },
  {
-  "id": "https://tass.ru/novosti-regionov/28433707",
-  "title": "Академия хоккея \"Металлург\" открылась в Магнитогорске",
-  "title_ru": "",
-  "post": "В Магнитогорске заработала новая хоккейная академия, где под руководством 35 тренеров будут тренироваться более 600 юных спортсменов. Учреждение рассчитано на ребят в возрасте от 5 до 17 лет.",
-  "summary": "В Академии под руководством 35 тренеров занимаются более 600 юных спортсменов в возрасте от 5 до 17 лет",
-  "image": "",
-  "link": "https://tass.ru/novosti-regionov/28433707",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "дети",
-  "score": 8.0,
-  "fingerprint": "fd949179d47d3323",
-  "roots": [
-   "акад",
-   "магн",
-   "мета",
-   "откр",
-   "хокк"
-  ],
-  "queued_at": "2026-12-18T17:02:45+00:00"
- },
- {
   "id": "https://naked-science.ru/?p=1235543",
   "title": "Палеонтологи восстановили череп морской рептилии возрастом 242 миллиона лет",
   "title_ru": "",
@@ -2011,5 +1989,55 @@
    "хозя"
   ],
   "queued_at": "2026-12-18T18:02:44+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-ipo-gives-america-its-new-richest-self-made-woman-the-39-year-old-who-has-pledged-to-donate-80-of-her-wealth/articleshow/136829709.cms",
+  "title": "Anthropic IPO gives America its new richest self-made woman, to donate 80% of her wealth",
+  "title_ru": "Соосновательница Anthropic стала самой богатой self-made женщиной США и пообещала отдать 80% состояния",
+  "post": "Даниэла Амодей стала самой богатой женщиной США, заработавшей состояние самостоятельно. После выхода компании Anthropic на биржу она пообещала направить 80% своих активов на благотворительные цели.",
+  "summary": "Daniela Amodei's fortune rose after Anthropic listed, making her America's richest self-made woman, according to estimates. Anthropic listed in November 2026 at $1.5 trillion, and its market value later exceeded $1.7 trillion. Amodei holds about 1.4 per cent of Anthropic, with a fortune of roughly $32 billion. Anthropic's founders pledged 80 per cent of their company wealth to philanthropy through charitable donations.",
+  "image": "https://static.toiimg.com/photo/msid-136829736,imgsize-291808.cms",
+  "link": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-ipo-gives-america-its-new-richest-self-made-woman-the-39-year-old-who-has-pledged-to-donate-80-of-her-wealth/articleshow/136829709.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "d87547934a31d725",
+  "roots": [
+   "amer",
+   "anth",
+   "dona",
+   "give",
+   "rich",
+   "weal",
+   "woma"
+  ],
+  "queued_at": "2026-12-18T18:32:27+00:00"
+ },
+ {
+  "id": "https://tass.ru/ekonomika/28434051",
+  "title": "Claude помог найти критическую брешь в Google Chrome и \"Яндекс Браузере\"",
+  "title_ru": "",
+  "post": "Искусственный интеллект Claude помог специалистам обнаружить критическую уязвимость в популярных браузерах. Ошибка возникала при обработке файлов на устройстве, что могло поставить под угрозу данные пользователей.",
+  "summary": "Главная уязвимость связана с ошибкой при обработке веб-страницами файлов на устройстве",
+  "image": "",
+  "link": "https://tass.ru/ekonomika/28434051",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "beefa2145bc064b0",
+  "roots": [
+   "chro",
+   "clau",
+   "goog",
+   "брау",
+   "бреш",
+   "крит",
+   "найт",
+   "помо",
+   "янде"
+  ],
+  "queued_at": "2026-12-18T18:32:27+00:00"
  }
 ]
