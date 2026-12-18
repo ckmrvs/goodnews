@@ -1736,32 +1736,6 @@
   "queued_at": "2026-12-18T15:32:37+00:00"
  },
  {
-  "id": "https://www.sports.ru/football/1117477315-vpervye-v-istorii-myu-v-trenerskij-shtab-voshla-zhenshhina-silviya-tuy.html",
-  "title": "Впервые в истории «МЮ» в тренерский штаб вошла женщина. Сильвия Туя будет отвечать за физподготовку при Почеттино",
-  "title_ru": "",
-  "post": "В тренерский штаб «Манчестер Юнайтед» впервые вошла женщина. 33-летняя испанка Сильвия Туя будет отвечать за физическую подготовку игроков, работая в команде Маурисио Почеттино.",
-  "summary": "« Манчестер Юнайтед » объявил об историческом назначении. В тренерский штаб команды впервые вошла женщина – 33-летняя испанка Сильвия Туя. Она будет заниматься физподготовкой футболистов. Туя начала работать с Маурисио Почеттино с октября 2024 года – она помогала ему в сборной США . Она имеет докторскую степень (PhD) в области спортивных наук, ранее работала в клубе высшего дивизиона женского чемпионата Испании «Леванте Бадалона», а также преподавала в Национальном институте физической культуры Каталонии при Барселонском университете.",
-  "image": "",
-  "link": "https://www.sports.ru/football/1117477315-vpervye-v-istorii-myu-v-trenerskij-shtab-voshla-zhenshhina-silviya-tuy.html",
-  "source": "Спортс.ру",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 8.0,
-  "fingerprint": "67ed727f02ea8098",
-  "roots": [
-   "вошл",
-   "впер",
-   "женщ",
-   "исто",
-   "отве",
-   "поче",
-   "силь",
-   "трен",
-   "физп"
-  ],
-  "queued_at": "2026-12-18T16:32:28+00:00"
- },
- {
   "id": "https://tass.ru/nauka/28433671",
   "title": "В Швейцарии создали грибно-древесный материал, вырабатывающий свет годами",
   "title_ru": "",
@@ -1875,5 +1849,56 @@
    "репт"
   ],
   "queued_at": "2026-12-18T17:02:45+00:00"
+ },
+ {
+  "id": "news716809150",
+  "title": "Lab-grown brain cells reveal new clue to genetic epilepsy",
+  "title_ru": "Выращенные в лаборатории клетки мозга помогли раскрыть тайну эпилепсии",
+  "post": "Ученые создали трехмерные модели тканей мозга из стволовых клеток, чтобы изучить развитие эпилепсии. Этот метод позволил обнаружить новые детали того, как генетические особенности нарушают работу нейронов, что открывает путь к поиску новых способов лечения.",
+  "summary": "Researchers have developed a new way to study early brain development, revealing a potential clue as to how a genetic form of epilepsy disrupts brain activity. The Michigan Medicine team used human stem cells to grow small, three-dimensional models of developing brain tissue called organoids. These specific organoids produce interneurons, inhibitory cells that act as the brain's \"brakes,\" helping keep electrical activity under control.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/lab-grown-brain-cells.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-lab-grown-brain-cells-reveal.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "4babf1c5316711dc",
+  "roots": [
+   "brai",
+   "cell",
+   "epil",
+   "gene",
+   "grow",
+   "reve"
+  ],
+  "queued_at": "2026-12-18T17:32:40+00:00"
+ },
+ {
+  "id": "https://www.smithsonianmag.com/smithsonian-institution/this-magnificent-ankylosaurus-skull-is-among-the-most-complete-ever-discovered-it-could-be-key-to-revealing-some-of-the-armored-dinosaurs-secrets-180990082/",
+  "title": "This Magnificent Ankylosaurus Skull Is Among the Most Complete Ever Discovered. It Could Be Key to Revealing Some of the Armored Dinosaur’s Secrets",
+  "title_ru": "Найден один из самых полных черепов анкилозавра",
+  "post": "Уникальный череп анкилозавра, найденный учеными, стал одним из самых полных образцов в истории. Сейчас редкую находку выставили в Смитсоновском музее, где с помощью 3D-моделирования специалисты пытаются разгадать тайны жизни этого бронированного динозавра.",
+  "summary": "Now on display at the Smithsonian’s National Museum of Natural History, the fossil is only the fourth of its kind to be found. The museum is using 3D modeling of the skull to uncover its mysteries",
+  "image": "https://th-thumbnailer.cdn-si-edu.com/niEiEpOxO6zmhnfkJjhqiEWwoL0=/420x240/filters:focal(3900x2600:3901x2601)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/7b/b8/7bb8d01e-7d6f-4832-a3f9-e3cfdae4daf2/nmnh-2026-01815.jpg",
+  "link": "https://www.smithsonianmag.com/smithsonian-institution/this-magnificent-ankylosaurus-skull-is-among-the-most-complete-ever-discovered-it-could-be-key-to-revealing-some-of-the-armored-dinosaurs-secrets-180990082/",
+  "source": "Smithsonian",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "2fa0e8d3865f5eaf",
+  "roots": [
+   "amon",
+   "anky",
+   "armo",
+   "comp",
+   "coul",
+   "dino",
+   "disc",
+   "magn",
+   "reve",
+   "secr",
+   "skul"
+  ],
+  "queued_at": "2026-12-18T17:32:40+00:00"
  }
 ]
