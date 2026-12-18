@@ -232,7 +232,8 @@ def select(items: list, state: dict) -> list:
     REPORT["model"] = (f"НЕ РАБОТАЕТ ({llm.LAST_ERROR or 'причина неизвестна'}) — работал словарь"
                        if scored is None
                        else f"{(llm.MODEL_USED or [config.LLM_MODEL])[-1]}, "
-                            f"оценено {len(candidates)}")
+                            f"оценено {len(candidates)}"
+                            + (" — ОТВЕТ ОБРЕЗАН ПО ЛИМИТУ ТОКЕНОВ" if llm.TRUNCATED else ""))
 
     if scored is None:
         # откат: работаем по словарю, порог пересчитываем из его шкалы

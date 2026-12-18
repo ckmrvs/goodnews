@@ -15,6 +15,7 @@ import config
 
 LAST_ERROR = ""      # причина, если модель не ответила
 MODEL_USED = []      # какая модель в итоге сработала
+TRUNCATED = []       # ответ не поместился в лимит токенов
 
 API_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 MODELS_URL = "https://generativelanguage.googleapis.com/v1beta/models"
@@ -221,8 +222,13 @@ def evaluate(candidates: list) -> list:
             continue
         try:
             resp = _request(payload, api_key, model)
-            parts = resp["candidates"][0]["content"]["parts"]
+            candidate = resp["candidates"][0]
+            reason = candidate.get("finishReason", "")
+            parts = candidate["content"]["parts"]
             parsed = _extract_json("".join(p.get("text", "") for p in parts))
+            if reason == "MAX_TOKENS":
+                TRUNCATED.append(model)
+                print(f"  ! ответ модели обрезан по лимиту токенов ({model})")
             used_model = model
             break
         except urllib.error.HTTPError as e:
@@ -256,6 +262,7 @@ def evaluate(candidates: list) -> list:
         except (KeyError, TypeError, ValueError):
             continue
 
+    broken = 0
     for i, c in enumerate(candidates):
         item = by_index.get(i, {})
         try:
@@ -269,4 +276,18 @@ def evaluate(candidates: list) -> list:
         c["category"] = category if category in config.CATEGORIES else "общество"
         dup = item.get("duplicate_of")
         c["duplicate_of"] = int(dup) if isinstance(dup, (int, float)) and int(dup) != i else None
+
+        # обрыв ответа склеивает поля: в текст попадают имена полей,
+        # а заголовок распухает до целого абзаца
+        junk = ("title_ru:", "post:", "score:", "duplicate_of", "why:",
+                "category:", '"items"', "{", "}")
+        text = (c["post"] + " " + c["title_ru"]).lower()
+        if any(mark in text for mark in junk) or len(c["title_ru"]) > 160:
+            c["llm_score"] = 0.0
+            c["post"] = ""
+            c["title_ru"] = ""
+            broken += 1
+
+    if broken:
+        print(f"  ! повреждённых ответов отброшено: {broken}")
     return candidates
