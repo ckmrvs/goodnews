@@ -1415,29 +1415,6 @@
   "queued_at": "2026-12-18T12:32:26+00:00"
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=244998",
-  "title": "Christmas Lights Were This Pest Control Boss’ Chance to Keep His Team Employed in Winter",
-  "title_ru": "Бизнесмен нашел способ сохранить работу сотрудникам зимой",
-  "post": "Владелец компании по борьбе с вредителями в Нью-Джерси нашел способ сохранить рабочие места для своей команды зимой. Вместо уничтожения насекомых сотрудники теперь профессионально занимаются украшением домов праздничной иллюминацией.",
-  "summary": "A New Jersey pest control business owner has swapped bug lights for Christmas lights in a bid to keep his employees earning during the off-season. For about 7 years, Ticked Off Mosquito pest control has closed down between November and March, “and every year I’d say to my guys, ‘I hope you can come back.'” […] The post Christmas Lights Were This Pest Control Boss’ Chance to Keep His Team Employed in Winter appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/christmas-lights-were-this-pest-control-boss-chance-to-keep-his-team-employed-in-winter/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "9446bd6f696f2879",
-  "roots": [
-   "chan",
-   "chri",
-   "cont",
-   "empl",
-   "ligh",
-   "wint"
-  ],
-  "queued_at": "2026-12-18T13:02:32+00:00"
- },
- {
   "id": "https://www.bbc.co.uk/news/articles/cq8e00j065nro#1",
   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
   "title_ru": "ИИ предложил тысячи научных гипотез в биологии",
@@ -2013,5 +1990,33 @@
    "янде"
   ],
   "queued_at": "2026-12-18T18:32:27+00:00"
+ },
+ {
+  "id": "https://www.sports.ru/figure-skating/1117477707-davydov-o-lazareve-ispytyvayu-gordost-za-parnya-u-nego-byl-tyazhelyj-p.html",
+  "title": "Давыдов о Лазареве: «Испытываю гордость за парня, у него был тяжелый период после Китая. Он очень strong, очень»",
+  "title_ru": "",
+  "post": "17-летний фигурист Лев Лазарев стал чемпионом России, успешно исполнив пять четверных прыжков в произвольной программе. Тренер спортсмена отметил, что это достижение стало важным этапом после непростого периода в карьере парня.",
+  "summary": "Тренер фигуриста Льва Лазарева Сергей Давыдов заявил, что гордится своим учеником. 17-летний Лазарев выиграл чемпионат России, исполнив в произвольной программе пять четверных прыжков. Это первый сезон, когда фигурист выступает на взрослом уровне на внутрироссийских стартах. В начале декабря Лазарев победил в финале международной серии Гран-при среди юниоров в китайском Чунцине. «Конечно, испытываю гордость за парня. У него был очень тяжелый период после Китая – переезд, всего один день на то, чтобы переделать программы. Он очень strong парень, очень. Сейчас ему главное – грамотно все переварить. У него работа стоит на первом месте, поэтому, надеюсь, нам удастся это сделать. Конечно, этот титул перед полноценным переходом Льва во взрослые очень важен. Понимаете, это не наши соревнования были. Тут взрослые парни отбирались на Европу и Универсиаду, а мы были как бы с краю», – сказал Давыдов.",
+  "image": "",
+  "link": "https://www.sports.ru/figure-skating/1117477707-davydov-o-lazareve-ispytyvayu-gordost-za-parnya-u-nego-byl-tyazhelyj-p.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "1b343532db5fa1a2",
+  "roots": [
+   "stro",
+   "горд",
+   "давы",
+   "испы",
+   "кита",
+   "лаза",
+   "очен",
+   "парн",
+   "пери",
+   "посл",
+   "тяже"
+  ],
+  "queued_at": "2026-12-18T19:32:21+00:00"
  }
 ]
