@@ -1012,29 +1012,6 @@
   "queued_at": "2026-12-17T20:00:33+00:00"
  },
  {
-  "id": "news716740501",
-  "title": "AI system allows hospitals to share data on drug repurposing studies",
-  "title_ru": "ИИ поможет больницам обмениваться данными для поиска лекарств",
-  "post": "Новая система на базе искусственного интеллекта позволяет больницам обмениваться данными для изучения лекарств, не раскрывая личную информацию пациентов. Это помогает ученым проводить исследования быстрее и эффективнее без необходимости набирать новых участников.",
-  "summary": "A unique AI-powered framework developed by Penn Medicine researchers allows scientists to use data from multiple health systems to mimic clinical trials without sharing private patient information or recruiting new patients. In a test of the system, the researchers were able to identify several medications that could potentially be repurposed to reduce the risk of progression from mild cognitive impairment to dementia.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2023/medication.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-ai-hospitals-drug-repurposing.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "технологии",
-  "score": 8.0,
-  "fingerprint": "020d2d324dd16846",
-  "roots": [
-   "allo",
-   "hosp",
-   "repu",
-   "shar",
-   "stud",
-   "syst"
-  ],
-  "queued_at": "2026-12-17T20:00:33+00:00"
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/australia/a-painter-removing-rust-from-one-of-australias-lighthouse-discovers-a-122-year-old-message-in-a-bottle-a-letter-hidden-in-1903-reveals-its-maritime-past/articleshow/136818635.cms",
   "title": "Painter discovers 122-year-old message in a bottle at an Australian lighthouse",
   "title_ru": "Художник нашел 122-летнее послание в бутылке",
@@ -1231,5 +1208,51 @@
    "texa"
   ],
   "queued_at": "2026-12-18T02:02:33+00:00"
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28430211",
+  "title": "На Сахалине спасли обнаруженного у трассы детеныша нерпы",
+  "title_ru": "",
+  "post": "Детеныша нерпы, который оказался у дороги, успешно вернули в естественную среду обитания. Специалисты оперативно оказали помощь животному, после чего выпустили его в открытую воду.",
+  "summary": "Животное вернули в открытую воду",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28430211",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "животные",
+  "score": 9.0,
+  "fingerprint": "044743f1418e950c",
+  "roots": [
+   "дете",
+   "нерп",
+   "обна",
+   "саха",
+   "спас",
+   "трас"
+  ],
+  "queued_at": "2026-12-18T03:02:39+00:00"
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+  "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+  "title_ru": "Астрономы случайно нашли самую химически чистую галактику в истории",
+  "post": "Астрономы случайно обнаружили необычайно примитивную галактику, состоящую почти исключительно из водорода и гелия. Это открытие поможет ученым лучше понять процессы формирования первых звезд в молодой Вселенной.",
+  "summary": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+  "source": "Science Daily",
+  "lang": "en",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "75fc52d2a43320e8",
+  "roots": [
+   "acci",
+   "astr",
+   "chem",
+   "disc",
+   "gala",
+   "pris"
+  ],
+  "queued_at": "2026-12-18T03:02:39+00:00"
  }
 ]
