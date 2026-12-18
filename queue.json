@@ -525,33 +525,6 @@
   "queued_at": "2026-12-17T09:47:06+00:00"
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/in-1988-nancy-martin-belitz-began-her-flying-career-with-southwest-airlines-38-years-later-the-airlines-longest-serving-female-pilot-has-completed-her-final-scheduled-passenger-flight-with-family-and-friends-onboard/articleshow/136756316.cms",
-  "title": "Southwest's longest-serving female pilot completes final flight after 38 years",
-  "title_ru": "Пилот с 38-летним стажем совершила свой последний рейс",
-  "post": "Нэнси Мартин-Белиц совершила свой последний полет после 38 лет работы в авиации. Она стала самым опытным пилотом-женщиной в истории своей авиакомпании и помогла запустить программу наставничества для будущих летчиков.",
-  "summary": "After 38 years in the skies, Nancy Martin-Belitz completed her final Southwest Airlines passenger flight on December 11, 2026, traveling from Dallas to Phoenix alongside family, friends and passengers. As the airline’s longest-serving female pilot, she also helped launch Adopt-A-Pilot, inspiring fifth-grade students to connect classroom lessons with aviation careers. Now retired under the U.S. age limit, she may continue teaching and training.",
-  "image": "https://static.toiimg.com/photo/msid-136815745,imgsize-97458.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/in-1988-nancy-martin-belitz-began-her-flying-career-with-southwest-airlines-38-years-later-the-airlines-longest-serving-female-pilot-has-completed-her-final-scheduled-passenger-flight-with-family-and-friends-onboard/articleshow/136756316.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "515c59ef2d57a54f",
-  "roots": [
-   "afte",
-   "comp",
-   "fema",
-   "fina",
-   "flig",
-   "long",
-   "pilo",
-   "serv",
-   "sout",
-   "year"
-  ],
-  "queued_at": "2026-12-17T11:16:58+00:00"
- },
- {
   "id": "https://tass.ru/obschestvo/28427469",
   "title": "В Оксфорде выяснили, что средства от ожирения помогут снизить парниковые выбросы",
   "title_ru": "",
@@ -1249,5 +1222,32 @@
    "эффе"
   ],
   "queued_at": "2026-12-18T06:02:28+00:00"
+ },
+ {
+  "id": "https://www.sports.ru/basketball/1117476048-nikola-jokich-ispolnil-firmennoe-privetstvie-s-aaronom-gordonom-xotya-.html",
+  "title": "Никола Йокич исполнил фирменное приветствие с Аароном Гордоном, хотя того не было на матче и больше нет в команде",
+  "title_ru": "",
+  "post": "Даже после перехода напарника в другой клуб Никола Йокич продолжает исполнять их фирменное приветствие перед матчами. Баскетболисты играли вместе шесть сезонов, и этот жест стал символом их крепкой дружбы.",
+  "summary": "Хотя Аарона Гордона и обменяли из « Денвера », лидер «Наггетс» Никола Йокич не стал менять свой предматчевый ритуал. Перед игрой против «Атланты» Йокич исполнил фирменное приветствие так, будто Гордон был рядом с ним. Баскетболисты успели сблизиться за неполные 6 сезонов в «Денвере», где они вместе стали чемпионами-2023. В одном из межсезоний Гордон приезжал к Йокичу в его родной сербский Сомбор.",
+  "image": "",
+  "link": "https://www.sports.ru/basketball/1117476048-nikola-jokich-ispolnil-firmennoe-privetstvie-s-aaronom-gordonom-xotya-.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 7.0,
+  "fingerprint": "525ef844f31ebc32",
+  "roots": [
+   "ааро",
+   "боль",
+   "горд",
+   "испо",
+   "йоки",
+   "кома",
+   "матч",
+   "нико",
+   "прив",
+   "фирм"
+  ],
+  "queued_at": "2026-12-18T06:32:17+00:00"
  }
 ]
