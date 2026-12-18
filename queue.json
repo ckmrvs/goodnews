@@ -427,29 +427,6 @@
   "queued_at": "2026-12-16T23:10:55+00:00"
  },
  {
-  "id": "https://timesofindia.indiatimes.com/science/nature/conservationists-used-low-cost-methods-including-imitation-beaver-dams-to-restore-parts-of-the-rio-grande-basin-five-projects-now-replenish-an-estimated-5-billion-gallons-of-water-a-year-and-benefit-90-native-species/articleshow/136785364.cms",
-  "title": "Rio Grande projects replenish an estimated 5bn gallons of water a year",
-  "title_ru": "Экологи восстанавливают реку Рио-Гранде с помощью искусственных плотин",
-  "post": "В бассейне реки Рио-Гранде успешно восстановили водные ресурсы благодаря необычным плотинам. Экологи используют конструкции из веток, камней и ила, имитирующие работу бобров, чтобы замедлить течение воды и вернуть жизнь в местные водно-болотные угодья.",
-  "summary": "WWF's five restoration projects in the Rio Grande basin have helped replenish nearly 5 billion gallons of water annually. Conservationists are using imitation beaver dams made from sticks, rocks and mud to slow water flow, restore wetlands and improve wildlife habitats. The projects have restored 148 acres, improved almost 400 miles of streams and benefited 90 native species.",
-  "image": "https://static.toiimg.com/photo/msid-136785663,imgsize-215620.cms",
-  "link": "https://timesofindia.indiatimes.com/science/nature/conservationists-used-low-cost-methods-including-imitation-beaver-dams-to-restore-parts-of-the-rio-grande-basin-five-projects-now-replenish-an-estimated-5-billion-gallons-of-water-a-year-and-benefit-90-native-species/articleshow/136785364.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "bc8c4ec0a77df956",
-  "roots": [
-   "esti",
-   "gall",
-   "gran",
-   "proj",
-   "repl",
-   "wate"
-  ],
-  "queued_at": "2026-12-17T00:51:10+00:00"
- },
- {
   "id": "news716655361",
   "title": "Adding just one electron to copper ions creates a versatile catalyst that remains stable even in water",
   "title_ru": "Ученые создали устойчивый катализатор для химических реакций",
@@ -1305,5 +1282,28 @@
    "соци"
   ],
   "queued_at": "2026-12-17T23:32:12+00:00"
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/18/odarennaya-sobaka-god-morochila-golovu-hozyainu-radi-lakomstv/",
+  "title": "Одаренная собака год морочила голову хозяину ради лакомств",
+  "title_ru": "",
+  "post": "Умный пес научился имитировать хромоту, чтобы хозяин чаще давал ему лакомства. Обман раскрылся, когда собака забыла, на какую лапу нужно «хромать», и начала менять их местами.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/17/15/20261217154511575/pic_83bbe18f832c79c8a0a6d7f85a28988e.jpg",
+  "link": "https://lenta.ru/news/2026/12/18/odarennaya-sobaka-god-morochila-golovu-hozyainu-radi-lakomstv/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "животные",
+  "score": 7.0,
+  "fingerprint": "216821a6484b48a1",
+  "roots": [
+   "голо",
+   "лако",
+   "моро",
+   "одар",
+   "соба",
+   "хозя"
+  ],
+  "queued_at": "2026-12-18T00:02:42+00:00"
  }
 ]
