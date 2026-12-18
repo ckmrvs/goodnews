@@ -1437,28 +1437,6 @@
   "queued_at": "2026-12-18T10:32:40+00:00"
  },
  {
-  "id": "https://tass.ru/sport/28431287",
-  "title": "Сальников считает, что Корнев заслуженно стал спортсменом года в России",
-  "title_ru": "",
-  "post": "Егор Корнев признан спортсменом года в России после триумфального выступления на чемпионате мира по плаванию на короткой воде. На турнире в Пекине пловец завоевал три золотые медали.",
-  "summary": "Егор Корнев завоевал три золотых награды на чемпионате мира по плаванию на короткой воде",
-  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261218/9658281.jpg",
-  "link": "https://tass.ru/sport/28431287",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "41cd103259244069",
-  "roots": [
-   "засл",
-   "корн",
-   "саль",
-   "спор",
-   "счит"
-  ],
-  "queued_at": "2026-12-18T10:32:40+00:00"
- },
- {
   "id": "https://nplus1.ru/news/2026/12/18/micronutrient-supplementation-pregnancy",
   "title": "Витаминно-минеральные комплексы улучшили неонатальные исходы в развивающихся странах",
   "title_ru": "",
@@ -1600,5 +1578,75 @@
    "слеп"
   ],
   "queued_at": "2026-12-18T12:32:26+00:00"
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=244998",
+  "title": "Christmas Lights Were This Pest Control Boss’ Chance to Keep His Team Employed in Winter",
+  "title_ru": "Бизнесмен нашел способ сохранить работу сотрудникам зимой",
+  "post": "Владелец компании по борьбе с вредителями в Нью-Джерси нашел способ сохранить рабочие места для своей команды зимой. Вместо уничтожения насекомых сотрудники теперь профессионально занимаются украшением домов праздничной иллюминацией.",
+  "summary": "A New Jersey pest control business owner has swapped bug lights for Christmas lights in a bid to keep his employees earning during the off-season. For about 7 years, Ticked Off Mosquito pest control has closed down between November and March, “and every year I’d say to my guys, ‘I hope you can come back.'” […] The post Christmas Lights Were This Pest Control Boss’ Chance to Keep His Team Employed in Winter appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/christmas-lights-were-this-pest-control-boss-chance-to-keep-his-team-employed-in-winter/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "9446bd6f696f2879",
+  "roots": [
+   "chan",
+   "chri",
+   "cont",
+   "empl",
+   "ligh",
+   "wint"
+  ],
+  "queued_at": "2026-12-18T13:02:32+00:00"
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/cq8e00j065nro#1",
+  "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+  "title_ru": "ИИ предложил тысячи научных гипотез в биологии",
+  "post": "Компания Anthropic выделила 100 миллионов долларов на гранты для ученых, которые помогут проверить тысячи биологических гипотез, созданных искусственным интеллектом. Эти данные могут стать ключом к новым прорывам в науке.",
+  "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg",
+  "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+  "source": "BBC",
+  "lang": "en",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "da4ef9b5d13ef24d",
+  "roots": [
+   "anth",
+   "biol",
+   "disc",
+   "hund",
+   "pote",
+   "unve"
+  ],
+  "queued_at": "2026-12-18T13:02:32+00:00"
+ },
+ {
+  "id": "news716793620",
+  "title": "Parents give intensive stroke rehabilitation high marks for young children",
+  "title_ru": "Родители оценили эффективность реабилитации детей после инсульта",
+  "post": "Родители малышей, перенесших инсульт, высоко оценили эффективность интенсивной реабилитации. Исследование показало, что несмотря на сложный график и усталость, специализированные программы дают семьям надежду на восстановление детей.",
+  "summary": "For parents of babies and toddlers who have experienced a stroke, rehabilitation can bring hope for recovery—along with demanding schedules, fatigue and difficult decisions about treatment. A new study involving scientists at Virginia Tech's Fralin Biomedical Research Institute at VTC finds that parents whose children received an intensive rehabilitation therapy called I-ACQUIRE viewed the treatment more positively and expressed fewer concerns about its benefits than parents whose children received usual care.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/parents-give-intensive.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-parents-intensive-high-young-children.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "81eef53dfe59772f",
+  "roots": [
+   "chil",
+   "inte",
+   "mark",
+   "pare",
+   "reha",
+   "stro",
+   "youn"
+  ],
+  "queued_at": "2026-12-18T13:02:32+00:00"
  }
 ]
