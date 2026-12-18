@@ -1468,30 +1468,6 @@
   "queued_at": "2026-12-18T12:02:30+00:00"
  },
  {
-  "id": "543eb119dcc753d683525b1baf2cc8bd",
-  "title": "ИИ Google помог сократить число остановок на светофорах максимум на 30%",
-  "title_ru": "",
-  "post": "Система Green Light использует алгоритмы ИИ для оптимизации работы светофоров. Проект уже внедрен более чем в 100 городах мира, помогая сократить количество остановок транспорта и снизить вредные выбросы на перекрестках.",
-  "summary": "На перекрестках, где светофоры настроили по рекомендациям системы Green Light, объем выбросов снизился максимум на 10%. Проект работает более чем в 100 городах мира. Google запустила проект Green Light в 2021 году. Сейчас он работает более чем в 100 городах мира, в том числе в Бостоне, Рио-де-Жанейро, Бангкоке и Вильнюсе. Как объяснил инженер исследовательского подразделения Google Шай Ферстер, на городских перекрестках воздух загрязнен значительно сильнее, чем на открытых участках дорог. Одна из главных причин — частые остановки. Когда автомобиль тормозит перед красным сигналом, стоит с работающим двигателем, а затем снова разгоняется, он расходует больше топлива и производит больше выбросов. Чтобы подобрать длительность сигналов светофора, дорожным службам традиционно приходилось устанавливать дорогое оборудование или вручную считать проезжающие через перекресток машины. Поэтому во многих городах светофоры годами работают по одной и той же схеме, которая может уже не учитывать, как меняется интенсивность движения в течение дня. Green Light использует обобщенные и обезличенные данные Google Maps о поездках. На их основе искусственный интеллект моделирует движение транспорта на перекрестках и предлагает, как изменить работу светофоров. Например, когда машин мало, система может посоветовать сократить время ожидания на красный. Еще один вариант — синхронизировать соседние светофоры, чтобы водители могли проехать несколько перекрестков подряд на зеленый. Такую схему называют «зеленой волной» .",
-  "image": "https://resizer.mail.ru/p/71725e47-0839-5b7b-9372-09254737f997/AQAKCJi4ZlpXVfAe6ALEiohy_T3KpQDysMCuuHarZhKMs9RNhLiR-OGT-XaCpZdIDufmWaO_jzIns9szlTn-tltpHLg.jpg",
-  "link": "https://hi-tech.mail.ru/news/163907-ii-google-pomog-sokratit-chislo-ostanovok-na-svetoforah-maksimum/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 8.0,
-  "fingerprint": "f02def8d8d4089c5",
-  "roots": [
-   "goog",
-   "макс",
-   "оста",
-   "помо",
-   "свет",
-   "сокр",
-   "числ"
-  ],
-  "queued_at": "2026-12-18T12:32:26+00:00"
- },
- {
   "id": "e89381aec3436010a6c0b9af5f3c3905",
   "title": "Как один слепой инженер придумал круиз-контроль",
   "title_ru": "",
@@ -1716,5 +1692,97 @@
    "улуч"
   ],
   "queued_at": "2026-12-18T15:02:34+00:00"
+ },
+ {
+  "id": "news716803943",
+  "title": "Discovery reveals how two proteins fuel cancer, could alter treatment targets",
+  "title_ru": "Ученые нашли способ замедлить рост раковых клеток",
+  "post": "Ученые из Гавайского университета выяснили, как два белка совместно способствуют росту опухолей. Это открытие поможет разработать новые методы терапии и более точно воздействовать на развитие болезни.",
+  "summary": "Researchers at the University of Hawaiʻi Cancer Center have uncovered how two proteins work together to promote cancer growth, providing new insights into the relationship between genetics and asbestos exposure in mesothelioma. The findings could guide the development of new cancer treatments.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/discovery-reveals-how-1.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-discovery-reveals-proteins-fuel-cancer.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "476c0b69fb257525",
+  "roots": [
+   "alte",
+   "canc",
+   "coul",
+   "disc",
+   "prot",
+   "reve",
+   "targ",
+   "trea"
+  ],
+  "queued_at": "2026-12-18T15:32:37+00:00"
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
+  "title": "This australian frog has a hidden color-shifting superpower",
+  "title_ru": "Австралийские лягушки оказались мастерами оптической маскировки",
+  "post": "Ученые обнаружили, что редкий вид австралийских лягушек обладает уникальной способностью менять цвет кожи. Этот механизм помогает земноводным маскироваться и защищаться от хищников с помощью игры света.",
+  "summary": "An endangered Australian frog has been hiding a remarkable optical secret: color-shifting skin that shimmers between blue and green. The discovery may explain how frogs use sophisticated tricks of light to enhance their defenses against predators.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
+  "source": "Science Daily",
+  "lang": "en",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "8a3049c77a245970",
+  "roots": [
+   "aust",
+   "colo",
+   "hidd",
+   "shif",
+   "supe"
+  ],
+  "queued_at": "2026-12-18T15:32:37+00:00"
+ },
+ {
+  "id": "https://www.sports.ru/tennis/1117477275-alkaras-tretij-raz-vyigral-nagradu-atp-za-sportivnoe-povedenie-i-chest.html",
+  "title": "Алькарас третий раз выиграл награду ATP за спортивное поведение и честную игру",
+  "title_ru": "",
+  "post": "Карлос Алькарас получил престижную награду Стефана Эдберга за честную игру и уважительное отношение к соперникам. Испанец уже в третий раз признается лучшим в этой номинации по итогам голосования других теннисистов.",
+  "summary": "Третья ракетка мира Карлос Алькарас получил награду Стефана Эдберга за спортивное поведение и честную игру от ATP . В голосовании испанец обошел Гаэля Монфиса , Стэна Вавринку и Каспера Рууда . Ранее он побеждал в этой номинации в 2023 и 2025 годах. Рекордсменом по числу побед остается Роджер Федерер , получивший награду 13 раз. Рафаэль Надаль и Эдберг становились лауреатами по пять раз. Алькарас вернулся, чтобы править",
+  "image": "",
+  "link": "https://www.sports.ru/tennis/1117477275-alkaras-tretij-raz-vyigral-nagradu-atp-za-sportivnoe-povedenie-i-chest.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 7.0,
+  "fingerprint": "5b42bc0489dd1116",
+  "roots": [
+   "альк",
+   "выиг",
+   "нагр",
+   "пове",
+   "спор",
+   "трет",
+   "чест"
+  ],
+  "queued_at": "2026-12-18T15:32:37+00:00"
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+  "title": "How prehistoric poop may have changed life on Earth forever",
+  "title_ru": "Древние организмы могли изменить жизнь на Земле благодаря отходам",
+  "post": "Исследователи предположили, что массовое появление сложных форм жизни 540 миллионов лет назад могло быть спровоцировано накоплением продуктов жизнедеятельности древних организмов. Это открытие проливает свет на причины Кембрийского взрыва.",
+  "summary": "One of the most dramatic turning points in the history of life on Earth may have been fueled by something surprisingly ordinary: poop. Scientists propose that the accumulation of animal waste helped drive the Cambrian Explosion around 540 million years ago, when most major animal groups began to emerge.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+  "source": "Science Daily",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "c3aed5ba936f57e9",
+  "roots": [
+   "chan",
+   "eart",
+   "fore",
+   "preh"
+  ],
+  "queued_at": "2026-12-18T15:32:37+00:00"
  }
 ]
