@@ -1607,27 +1607,51 @@
   "queued_at": "2026-12-18T13:02:32+00:00"
  },
  {
-  "id": "https://tass.ru/obschestvo/28432839",
-  "title": "Спасшая ребенка студентка из Ленобласти хочет работать в полиции",
-  "title_ru": "",
-  "post": "Студентка из Ленинградской области, спасшая ребенка, планирует направить полученную премию на оплату своего обучения. Девушка мечтает о карьере в полиции и уже делает первые шаги к своей цели.",
-  "summary": "Премию имени Кеосаяна она планирует потратить на оплату обучения",
+  "id": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+  "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+  "title_ru": "Ученые нашли в Арктике уникальный микроб, который питается как животное и дышит как растение",
+  "post": "Ученые обнаружили в Арктике необычную бактерию, которая сочетает в себе черты растений и животных. Микроорганизм способен поглощать углекислый газ, используя энергию солнечного света, что является уникальной стратегией выживания.",
+  "summary": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combination may help it thrive in nutrient-poor Arctic waters.",
   "image": "",
-  "link": "https://tass.ru/obschestvo/28432839",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+  "source": "Science Daily",
+  "lang": "en",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "d3a54d53453ccca3",
+  "roots": [
+   "anim",
+   "arct",
+   "capt",
+   "carb",
+   "disc",
+   "micr",
+   "plan",
+   "scie",
+   "stra"
+  ],
+  "queued_at": "2026-12-18T14:32:22+00:00"
+ },
+ {
+  "id": "https://tass.ru/kultura/28433221",
+  "title": "Ансамбль госакадемии КЧР \"Снежные вершины\" стал народным",
+  "title_ru": "",
+  "post": "Ансамбль «Снежные вершины» из Карачаево-Черкесии получил почетное звание народного коллектива. Это достижение стало результатом многолетней работы артистов, их участия в конкурсах и преданности национальной культуре.",
+  "summary": "Ректор Руслан Кочкаров заявил, что за этим достижением стоят годы упорного труда, сотни репетиций, выступлений, конкурсных побед и искренняя любовь участников коллектива к национальной культуре",
+  "image": "",
+  "link": "https://tass.ru/kultura/28433221",
   "source": "ТАСС",
   "lang": "ru",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "b104980b85a22dae",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "6732d19f91003dc4",
   "roots": [
-   "лено",
-   "поли",
-   "рабо",
-   "ребе",
-   "спас",
-   "студ",
-   "хоче"
+   "анса",
+   "верш",
+   "госа",
+   "наро",
+   "снеж"
   ],
-  "queued_at": "2026-12-18T14:02:34+00:00"
+  "queued_at": "2026-12-18T14:32:22+00:00"
  }
 ]
