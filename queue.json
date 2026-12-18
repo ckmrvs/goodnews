@@ -1685,30 +1685,6 @@
   "queued_at": "2026-12-18T16:32:28+00:00"
  },
  {
-  "id": "https://tass.ru/obschestvo/28433689",
-  "title": "В Книгу рекордов Гиннесса внесли кота за самое громкое мяуканье",
-  "title_ru": "",
-  "post": "Кот по кличке Пончик официально стал рекордсменом Книги Гиннесса. Его мурлыканье достигло громкости в 82,7 децибела, что делает его самым громким котом в мире.",
-  "summary": "Кот по кличке Пончик мяукает с громкостью в 82,7 децибел",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28433689",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "животные",
-  "score": 8.0,
-  "fingerprint": "18a5631d95084c9c",
-  "roots": [
-   "внес",
-   "гинн",
-   "гром",
-   "книг",
-   "мяук",
-   "реко",
-   "само"
-  ],
-  "queued_at": "2026-12-18T16:32:28+00:00"
- },
- {
   "id": "https://tass.ru/sport/28433691",
   "title": "Андреева получила премию WTA за популяризацию женского тенниса",
   "title_ru": "",
@@ -2018,5 +1994,99 @@
    "тяже"
   ],
   "queued_at": "2026-12-18T19:32:21+00:00"
+ },
+ {
+  "id": "news716805195",
+  "title": "Researchers develop gel to protect implants from infection",
+  "title_ru": "Разработан гель для защиты имплантов от инфекций",
+  "post": "Ученые создали специальный гель, который защищает импланты от бактерий. Это поможет предотвратить инфекции после операций на костях и снизить необходимость в повторных вмешательствах и антибиотиках.",
+  "summary": "Infections following fracture surgery can have serious consequences, leading to further operations, prolonged antibiotic treatment and delayed bone healing. Bacteria can attach to orthopedic implants, such as metal plates and screws, and form biofilms: protective communities that are difficult to eliminate. Preventing bacteria from colonizing implant surfaces could help reduce these complications.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/korea-university-resea-2.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-gel-implants-infection.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "fe56a87003775798",
+  "roots": [
+   "deve",
+   "impl",
+   "infe",
+   "prot",
+   "rese"
+  ],
+  "queued_at": "2026-12-18T20:02:29+00:00"
+ },
+ {
+  "id": "https://naked-science.ru/?p=1235795",
+  "title": "Почему спустя почти 250 лет с открытия вакцинации люди по-прежнему боятся прививок?",
+  "title_ru": "",
+  "post": "За последние полвека массовая вакцинация помогла сохранить жизни 154 миллионов человек. Исследование, опубликованное в журнале Lancet, подтверждает, что большая часть спасенных — это дети в возрасте до пяти лет.",
+  "summary": "За последние полвека вакцинация спасла не менее 154 миллионов жизней, в том числе 146 миллионов детей младше пяти лет. К такому выводу пришли авторы работы, опубликованной в 2024 году в Lancet — одном из самых авторитетных научных журналов мира. Но многие люди по-прежнему продолжают видеть угрозу не в опасных инфекциях, а в прививках, которые их предотвращают. Так, опрос 2026 года показал, что только 19% жителей России полностью доверяют вакцинам. Большинство же — 57% — сомневаются и периодически меняют мнение, а 24% прививкам не доверяют. Причем за последнее время антипрививочные настроения выросли.",
+  "image": "https://naked-science.ru/wp-content/uploads/2026/12/Dr_Jenner_performing_his_first_vaccination-_1796_Wellcome_M0000144-1-.jpg",
+  "link": "https://naked-science.ru/article/column/pochemu-boyatsya-privivok",
+  "source": "Naked Science",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "6d8055f82b02a633",
+  "roots": [
+   "боят",
+   "вакц",
+   "откр",
+   "поче",
+   "почт",
+   "преж",
+   "прив",
+   "спус"
+  ],
+  "queued_at": "2026-12-18T20:02:29+00:00"
+ },
+ {
+  "id": "news716820902",
+  "title": "Forecasting tool could flag dominant SARS-CoV-2 mutations months in advance",
+  "title_ru": "Создан метод для прогнозирования мутаций коронавируса",
+  "post": "Новый метод компьютерного анализа позволяет предсказывать, какие мутации вируса SARS-CoV-2 станут доминирующими в будущем. Это поможет ученым заранее готовиться к новым штаммам и эффективнее бороться с инфекцией.",
+  "summary": "The Faculty of Medicine (CU Medicine) at The Chinese University of Hong Kong (CUHK) has developed Beth-2, a novel computational biology method that analyzes deep sequencing data of viral genomes from individuals infected with SARS-CoV-2 to identify mutations that may become predominant in the future.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/sars-cov-2-1.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-tool-flag-dominant-sars-cov.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "c3165ee6f041ff0a",
+  "roots": [
+   "adva",
+   "coul",
+   "domi",
+   "fore",
+   "mont",
+   "muta"
+  ],
+  "queued_at": "2026-12-18T20:02:29+00:00"
+ },
+ {
+  "id": "https://naked-science.ru/?p=1235588",
+  "title": "Спутники NASA сняли, как гигантский айсберг развернулся у берегов Антарктиды",
+  "title_ru": "",
+  "post": "Спутники NASA запечатлели, как огромный айсберг длиной более 30 километров откололся от ледника и начал движение в океане. Ученые наблюдали за этим процессом в течение нескольких месяцев.",
+  "summary": "На архивной записи NASA за 50 секунд можно проследить, как айсберг B31 длиной более 30 километров откололся от ледника и вышел из залива Пайн-Айленд. Ученые начали следить за этой глыбой льда еще за несколько месяцев до того, как она отправилась в плавание.",
+  "image": "https://naked-science.ru/wp-content/uploads/2026/12/b31-amundsen.webp",
+  "link": "https://naked-science.ru/article/video/b31-drift",
+  "source": "Naked Science",
+  "lang": "ru",
+  "category": "природа",
+  "score": 7.0,
+  "fingerprint": "6b688cee9fa0ed5b",
+  "roots": [
+   "айсб",
+   "анта",
+   "бере",
+   "гига",
+   "разв",
+   "снял",
+   "спут"
+  ],
+  "queued_at": "2026-12-18T20:02:29+00:00"
  }
 ]
