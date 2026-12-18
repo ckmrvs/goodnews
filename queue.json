@@ -124,33 +124,6 @@
   "queued_at": "2026-12-16T16:34:03+00:00"
  },
  {
-  "id": "https://www.smithsonianmag.com/smart-news/a-cougar-kitten-was-recently-spotted-in-michigan-marking-just-the-third-confirmed-cub-in-the-state-in-more-than-100-years-180990049/",
-  "title": "A Cougar Kitten Was Recently Spotted in Michigan, Marking Just the Third Confirmed Cub in the State in More Than 100 Years",
-  "title_ru": "В Мичигане впервые за век заметили детенышей пумы. Животные, которые считались исчезнувшими в этом штате, начали возвращаться в дикую природу. С марта 2025 года специалисты зафиксировали уже трех котя",
-  "post": "title_ru: В Мичигане впервые за век заметили детенышей пумы",
-  "summary": "Cougars were hunted to extinction in Michigan around the turn of the century. Now, at least one female appears to be breeding in the state, with three separate cubs spotted in the Upper Peninsula since March 2025",
-  "image": "https://th-thumbnailer.cdn-si-edu.com/lwbKvFGQ0cqOpd5XssH2Wkk6fhY=/420x240/filters:focal(1920x1097:1921x1098)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d9/5a/d95a8c94-08b6-4386-9ec6-14703a63ffd9/cougar_cub.jpg",
-  "link": "https://www.smithsonianmag.com/smart-news/a-cougar-kitten-was-recently-spotted-in-michigan-marking-just-the-third-confirmed-cub-in-the-state-in-more-than-100-years-180990049/",
-  "source": "Smithsonian",
-  "lang": "en",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "9737748512ded805",
-  "roots": [
-   "conf",
-   "coug",
-   "kitt",
-   "mark",
-   "mich",
-   "rece",
-   "spot",
-   "stat",
-   "thir",
-   "year"
-  ],
-  "queued_at": "2026-12-16T18:19:20+00:00"
- },
- {
   "id": "https://news.mongabay.com/?p=339342",
   "title": "Europe’s wildlife crosses borders. Conservation efforts need to do the same",
   "title_ru": "Защита дикой природы не знает границ. Экологи призывают к международному сотрудничеству для сохранения путей миграции животных в Альпах. Это поможет диким видам свободно перемещаться между странами и ",
@@ -1857,5 +1830,50 @@
    "тенн"
   ],
   "queued_at": "2026-12-18T16:32:28+00:00"
+ },
+ {
+  "id": "https://tass.ru/novosti-regionov/28433707",
+  "title": "Академия хоккея \"Металлург\" открылась в Магнитогорске",
+  "title_ru": "",
+  "post": "В Магнитогорске заработала новая хоккейная академия, где под руководством 35 тренеров будут тренироваться более 600 юных спортсменов. Учреждение рассчитано на ребят в возрасте от 5 до 17 лет.",
+  "summary": "В Академии под руководством 35 тренеров занимаются более 600 юных спортсменов в возрасте от 5 до 17 лет",
+  "image": "",
+  "link": "https://tass.ru/novosti-regionov/28433707",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "дети",
+  "score": 8.0,
+  "fingerprint": "fd949179d47d3323",
+  "roots": [
+   "акад",
+   "магн",
+   "мета",
+   "откр",
+   "хокк"
+  ],
+  "queued_at": "2026-12-18T17:02:45+00:00"
+ },
+ {
+  "id": "https://naked-science.ru/?p=1235543",
+  "title": "Палеонтологи восстановили череп морской рептилии возрастом 242 миллиона лет",
+  "title_ru": "",
+  "post": "Палеонтологи впервые создали точную трехмерную модель черепа гельветикозавра, жившего 242 миллиона лет назад. Выяснилось, что на старых реконструкциях строение челюсти было изображено неверно, а зубы располагались иначе, чем считалось ранее.",
+  "summary": "Палеонтологи впервые собрали трехмерную модель черепа морской рептилии, обитавшей 242 миллиона лет назад на территории современной Швейцарии. На старых рисунках из пасти гельветикозавра торчали целые ряды длинных зубов. Когда исследователи вернули разрозненные кости на место, выяснилось, что у большинства зубов корни были скрыты за тонкой стенкой челюсти.",
+  "image": "https://naked-science.ru/wp-content/uploads/2026/12/helveticosaurus-pople.webp",
+  "link": "https://naked-science.ru/article/paleontology/helveticosaurus",
+  "source": "Naked Science",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "b731471714a2c683",
+  "roots": [
+   "возр",
+   "восс",
+   "милл",
+   "морс",
+   "пале",
+   "репт"
+  ],
+  "queued_at": "2026-12-18T17:02:45+00:00"
  }
 ]
