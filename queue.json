@@ -1162,30 +1162,6 @@
   "queued_at": "2026-12-18T01:32:04+00:00"
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/a-texas-couple-bought-a-57-7-acre-ranch-in-1988-and-stopped-raising-cattle-in-2020-they-have-now-donated-development-rights-to-protect-the-land-and-nearly-1500-feet-of-creek-for-future-generations/articleshow/136830609.cms",
-  "title": "Texas couple protects 57.7-acre ranch and 1,500 feet of creek for future generations",
-  "title_ru": "Пара из Техаса навсегда защитила свои земли от застройки ради сохранения природы",
-  "post": "Семейная пара из Техаса передала под охрану более 23 гектаров своего ранчо. Теперь эта территория, включая участок ручья, будет защищена от застройки, что поможет сохранить местную экосистему и среду обитания диких животных для будущих поколений.",
-  "summary": "After decades on their 57.7-acre Texas ranch, Gene and Linda Lowenthal placed a conservation easement that preserves their ownership while protecting the land, wildlife habitat, and Branch Rocky Creek. Above the Edwards Aquifer Contributing Zone and within the Barton Creek watershed, the ranch is now shielded from development pressure. Linda had already supported wildlife with shelters, feeders, and water after cattle raising ended in 2020.",
-  "image": "https://static.toiimg.com/photo/msid-136831728,imgsize-2015081.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/a-texas-couple-bought-a-57-7-acre-ranch-in-1988-and-stopped-raising-cattle-in-2020-they-have-now-donated-development-rights-to-protect-the-land-and-nearly-1500-feet-of-creek-for-future-generations/articleshow/136830609.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "природа",
-  "score": 9.0,
-  "fingerprint": "47d4548a5bfa3dcb",
-  "roots": [
-   "coup",
-   "cree",
-   "futu",
-   "gene",
-   "prot",
-   "ranc",
-   "texa"
-  ],
-  "queued_at": "2026-12-18T02:02:33+00:00"
- },
- {
   "id": "https://tass.ru/obschestvo/28430211",
   "title": "На Сахалине спасли обнаруженного у трассы детеныша нерпы",
   "title_ru": "",
@@ -1254,5 +1230,29 @@
    "with"
   ],
   "queued_at": "2026-12-18T04:02:26+00:00"
+ },
+ {
+  "id": "https://tass.ru/sport/28430413",
+  "title": "\"Тампа\" обыграла \"Калгари\". Кучеров набрал очко в первой игре после травмы",
+  "title_ru": "",
+  "post": "Российский хоккеист Никита Кучеров успешно вернулся на лед после перерыва, связанного с травмой. В первом же матче за «Тампу» он отметился результативной передачей, внеся вклад в победу своей команды над «Калгари».",
+  "summary": "Российский хоккеист отметился результативной передачей",
+  "image": "",
+  "link": "https://tass.ru/sport/28430413",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 7.0,
+  "fingerprint": "02c9e1bfe2b853b7",
+  "roots": [
+   "калг",
+   "куче",
+   "набр",
+   "обыг",
+   "посл",
+   "тамп",
+   "трав"
+  ],
+  "queued_at": "2026-12-18T04:32:20+00:00"
  }
 ]
