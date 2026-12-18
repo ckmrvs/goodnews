@@ -1485,32 +1485,6 @@
   "queued_at": "2026-12-18T13:02:32+00:00"
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-  "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
-  "title_ru": "Ученые нашли в Арктике уникальный микроб, который питается как животное и дышит как растение",
-  "post": "Ученые обнаружили в Арктике необычную бактерию, которая сочетает в себе черты растений и животных. Микроорганизм способен поглощать углекислый газ, используя энергию солнечного света, что является уникальной стратегией выживания.",
-  "summary": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combination may help it thrive in nutrient-poor Arctic waters.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "d3a54d53453ccca3",
-  "roots": [
-   "anim",
-   "arct",
-   "capt",
-   "carb",
-   "disc",
-   "micr",
-   "plan",
-   "scie",
-   "stra"
-  ],
-  "queued_at": "2026-12-18T14:32:22+00:00"
- },
- {
   "id": "https://tass.ru/kultura/28433221",
   "title": "Ансамбль госакадемии КЧР \"Снежные вершины\" стал народным",
   "title_ru": "",
