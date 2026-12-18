@@ -1806,46 +1806,6 @@
   "queued_at": "2026-12-18T18:02:44+00:00"
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/uk/he-watched-michael-jackson-every-day-at-four-served-in-the-british-army-in-iraq-at-17-and-now-sells-150000-tickets-how-craig-harrison-turned-his-childhood-obsession-into-a-thriving-tribute-career/articleshow/136859302.cms",
-  "title": "https://timesofindia.indiatimes.com/world/uk/he-watched-michael-jackson-every-day-at-four-served-in-the-british-army-in-iraq-at-17-and-now-sells-150000-tickets-how-craig-harrison-turned-his-childhood-obsession-into-a-thriving-tribute-career/articleshow/136859302.cms",
-  "title_ru": "Бывший военный стал успешным трибьют-артистом Майкла Джексона",
-  "post": "Бывший британский военный Крейг Харрисон превратил детское увлечение Майклом Джексоном в успешную карьеру трибьют-артиста, чьи шоу собрали уже более 150 тысяч зрителей.",
-  "summary": "A childhood obsession with Michael Jackson turned former British soldier Craig Harrison into a successful tribute performer. After discovering Jackson at four and serving in Iraq, he began performing in local pubs before building his own production, Man in the Mirror. The show sold more than 150,000 tickets across 150 venues in 2026, with 70,000 tickets already sold for 2027.",
-  "image": "https://static.toiimg.com/photo/msid-136859616,imgsize-105305.cms",
-  "link": "https://timesofindia.indiatimes.com/world/uk/he-watched-michael-jackson-every-day-at-four-served-in-the-british-army-in-iraq-at-17-and-now-sells-150000-tickets-how-craig-harrison-turned-his-childhood-obsession-into-a-thriving-tribute-career/articleshow/136859302.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "культура",
-  "score": 7.0,
-  "fingerprint": "d5309e14a86150c6",
-  "roots": [
-   "1368",
-   "1500",
-   "arti",
-   "brit",
-   "care",
-   "chil",
-   "crai",
-   "ever",
-   "harr",
-   "http",
-   "indi",
-   "jack",
-   "mich",
-   "obse",
-   "sell",
-   "serv",
-   "thri",
-   "tick",
-   "time",
-   "trib",
-   "turn",
-   "watc",
-   "worl"
-  ],
-  "queued_at": "2026-12-18T18:02:44+00:00"
- },
- {
   "id": "news716798717",
   "title": "Sound waves and milling turn zinc and water into nanoparticles at ultra-high concentrations",
   "title_ru": "Ученые научились создавать наночастицы с помощью звуковых волн",
@@ -2109,5 +2069,28 @@
    "япон"
   ],
   "queued_at": "2026-12-18T20:32:24+00:00"
+ },
+ {
+  "id": "https://www.sports.ru/rugby/1117477785-dorofeev-stal-regbistom-goda-v-rossii-aleshina-luchshej-regbistkoj-i-d.html",
+  "title": "Дорофеев стал регбистом года в России, Алешина – лучшей регбисткой и другие номинации",
+  "title_ru": "Названы лучшие регбисты России по итогам сезона",
+  "post": "Федерация регби России назвала лучших игроков года. Ими стали Иван Дорофеев из «Динамо» и Кира Алешина из ЦСКА. Дорофеев в этом сезоне помог своей команде завоевать все три главных титула в классическом регби.",
+  "summary": "Федерация регби России подвела итоги сезона-2026. Голосование в части номинаций проходило совместно со Спортсом’‘. Лучшим регбистом года стал Иван Дорофеев (« Динамо »), лучшей регбисткой – Кира Алешина (ЦСКА). Дорофеев вместе с «Динамо» в этом сезоне выиграл все три титула в классическом регби – чемпионат России, Кубок и Суперкубок России. С командой по регби-7 взял чемпионат и Кубок России. Алешина набрала 124 очка: занесла 18 попыток и выполнила 17 реализаций. Вместе с ЦСКА стала чемпионом России по регби-7. В августе Алешина также выиграла золото Спартакиады народов России в составе сборной Москвы.",
+  "image": "",
+  "link": "https://www.sports.ru/rugby/1117477785-dorofeev-stal-regbistom-goda-v-rossii-aleshina-luchshej-regbistkoj-i-d.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 7.0,
+  "fingerprint": "7e6a5d2015c97a90",
+  "roots": [
+   "алеш",
+   "доро",
+   "друг",
+   "лучш",
+   "номи",
+   "регб"
+  ],
+  "queued_at": "2026-12-18T21:02:40+00:00"
  }
 ]
