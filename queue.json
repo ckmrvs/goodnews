@@ -1184,30 +1184,6 @@
   "queued_at": "2026-12-18T03:02:39+00:00"
  },
  {
-  "id": "https://timesofindia.indiatimes.com/life-style/people/meet-zainab-bilal-the-visually-impaired-srinagar-girl-who-scored-475-out-of-500-in-cbse-class-10-she-wrote-her-examination-using-a-laptop-without-a-scribe-and-scored-100-in-computer-science/articleshow/136816852.cms",
-  "title": "Visually impaired Srinagar girl scores 475 in CBSE Class 10 without a scribe",
-  "title_ru": "Невидящая школьница блестяще сдала выпускные экзамены",
-  "post": "Девушка с нарушениями зрения из Сринагара успешно сдала выпускные экзамены, набрав 475 баллов из 500. Она готовилась самостоятельно и выполняла задания на ноутбуке, а теперь планирует поступать на факультет компьютерных технологий.",
-  "summary": "At Srinagar’s Delhi Public School, Zainab Bilal earned 475 marks in the 2026 CBSE Class 10 examinations. Visually impaired, she scored 100 in Computer Science and completed her papers on a laptop. With guidance from the school’s Learning Resource Centre, she hopes to study computer applications and enter information technology. She thanked her family, teachers and school, encouraging parents to support children with disabilities.",
-  "image": "https://static.toiimg.com/photo/msid-136816888,imgsize-152485.cms",
-  "link": "https://timesofindia.indiatimes.com/life-style/people/meet-zainab-bilal-the-visually-impaired-srinagar-girl-who-scored-475-out-of-500-in-cbse-class-10-she-wrote-her-examination-using-a-laptop-without-a-scribe-and-scored-100-in-computer-science/articleshow/136816852.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "дети",
-  "score": 10.0,
-  "fingerprint": "4047f128cef07d21",
-  "roots": [
-   "clas",
-   "impa",
-   "scor",
-   "scri",
-   "srin",
-   "visu",
-   "with"
-  ],
-  "queued_at": "2026-12-18T04:02:26+00:00"
- },
- {
   "id": "https://tass.ru/sport/28430413",
   "title": "\"Тампа\" обыграла \"Калгари\". Кучеров набрал очко в первой игре после травмы",
   "title_ru": "",
@@ -1230,5 +1206,49 @@
    "трав"
   ],
   "queued_at": "2026-12-18T04:32:20+00:00"
+ },
+ {
+  "id": "https://tass.ru/nauka/28430449",
+  "title": "В Якутии провели учет краснокнижного снежного барана Аллена",
+  "title_ru": "",
+  "post": "В Якутии впервые за 40 лет провели перепись популяции снежного барана Аллена, занесенного в Красную книгу. Учет поможет оценить состояние редкого вида и принять меры для его сохранения.",
+  "summary": "Он прошел впервые после 40 лет перерыва",
+  "image": "",
+  "link": "https://tass.ru/nauka/28430449",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "aa9520a7138c06e1",
+  "roots": [
+   "алле",
+   "бара",
+   "крас",
+   "пров",
+   "снеж",
+   "якут"
+  ],
+  "queued_at": "2026-12-18T05:32:10+00:00"
+ },
+ {
+  "id": "https://nplus1.ru/material/2026/12/17/science-2026",
+  "title": "Гипотеза Римана, ядерные часы и древний лед",
+  "title_ru": "",
+  "post": "Журнал Science подвел итоги года, назвав искусственный интеллект главным прорывом. Технология уже помогает решать задачи, которые десятилетиями оставались неразрешимыми для человечества.",
+  "summary": "Редакция Science традиционно подвела итоги года в научных прорывах. В прошлый раз журнал поставил на первое место рост возобновляемой энергетики — спустя год список ожидаемо возглавляет искусственный интеллект, претендующий на решение задач, с которыми люди не могли справиться десятилетиями. Кроме того, в топ вошли лекарство от рака поджелудочной железы, новые способы общения для парализованных людей и поиски черных дыр в молодой Вселенной.",
+  "image": "https://minio.nplus1.ru/app-images/media-revisions/1166108/610afae9-3ff8-4b1e-8c3f-887844798327/0cde128709bf5b7f38aa24765fa15d19-share.png",
+  "link": "https://nplus1.ru/material/2026/12/17/science-2026",
+  "source": "N+1",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "a621477cd05abe15",
+  "roots": [
+   "гипо",
+   "древ",
+   "рима",
+   "ядер"
+  ],
+  "queued_at": "2026-12-18T05:32:10+00:00"
  }
 ]
