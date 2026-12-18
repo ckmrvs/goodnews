@@ -124,6 +124,56 @@
   "queued_at": "2026-12-16T16:34:03+00:00"
  },
  {
+  "id": "https://www.smithsonianmag.com/smart-news/a-cougar-kitten-was-recently-spotted-in-michigan-marking-just-the-third-confirmed-cub-in-the-state-in-more-than-100-years-180990049/",
+  "title": "A Cougar Kitten Was Recently Spotted in Michigan, Marking Just the Third Confirmed Cub in the State in More Than 100 Years",
+  "title_ru": "В Мичигане впервые за век заметили детенышей пумы. Животные, которые считались исчезнувшими в этом штате, начали возвращаться в дикую природу. С марта 2025 года специалисты зафиксировали уже трех котя",
+  "post": "title_ru: В Мичигане впервые за век заметили детенышей пумы",
+  "summary": "Cougars were hunted to extinction in Michigan around the turn of the century. Now, at least one female appears to be breeding in the state, with three separate cubs spotted in the Upper Peninsula since March 2025",
+  "image": "https://th-thumbnailer.cdn-si-edu.com/lwbKvFGQ0cqOpd5XssH2Wkk6fhY=/420x240/filters:focal(1920x1097:1921x1098)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d9/5a/d95a8c94-08b6-4386-9ec6-14703a63ffd9/cougar_cub.jpg",
+  "link": "https://www.smithsonianmag.com/smart-news/a-cougar-kitten-was-recently-spotted-in-michigan-marking-just-the-third-confirmed-cub-in-the-state-in-more-than-100-years-180990049/",
+  "source": "Smithsonian",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "9737748512ded805",
+  "roots": [
+   "conf",
+   "coug",
+   "kitt",
+   "mark",
+   "mich",
+   "rece",
+   "spot",
+   "stat",
+   "thir",
+   "year"
+  ],
+  "queued_at": "2026-12-16T18:19:20+00:00"
+ },
+ {
+  "id": "https://news.mongabay.com/?p=339342",
+  "title": "Europe’s wildlife crosses borders. Conservation efforts need to do the same",
+  "title_ru": "Защита дикой природы не знает границ. Экологи призывают к международному сотрудничеству для сохранения путей миграции животных в Альпах. Это поможет диким видам свободно перемещаться между странами и ",
+  "post": "title_ru: Защита дикой природы не знает границ",
+  "summary": "CAMPOROSSO, Italy — Red deer roared through the night in Val Bartolo, an Alpine valley high above the village of Camporosso in northeastern Italy’s Val Canale. At least five or six stags called across the valley toward females in the meadow: It was the autumn rut. Their guttural bellows carried through the darkness as branches […]",
+  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15144939/2.-Cervus_elaphus_Luc_Viatour_2-e1797346302688-768x512.jpg",
+  "link": "https://news.mongabay.com/2026/12/europes-wildlife-crosses-borders-conservation-efforts-need-to-do-the-same/",
+  "source": "Mongabay",
+  "lang": "en",
+  "category": "природа",
+  "score": 7.0,
+  "fingerprint": "1ec13e6475adda7b",
+  "roots": [
+   "bord",
+   "cons",
+   "cros",
+   "effo",
+   "euro",
+   "wild"
+  ],
+  "queued_at": "2026-12-16T18:19:20+00:00"
+ },
+ {
   "id": "https://naked-science.ru/?p=1235093",
   "title": "Ученые передали музыкальную композицию через бактерии",
   "title_ru": "",
@@ -1111,29 +1161,6 @@
   "queued_at": "2026-12-18T03:02:39+00:00"
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
-  "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
-  "title_ru": "Астрономы случайно нашли самую химически чистую галактику в истории",
-  "post": "Астрономы случайно обнаружили необычайно примитивную галактику, состоящую почти исключительно из водорода и гелия. Это открытие поможет ученым лучше понять процессы формирования первых звезд в молодой Вселенной.",
-  "summary": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "75fc52d2a43320e8",
-  "roots": [
-   "acci",
-   "astr",
-   "chem",
-   "disc",
-   "gala",
-   "pris"
-  ],
-  "queued_at": "2026-12-18T03:02:39+00:00"
- },
- {
   "id": "https://tass.ru/sport/28430413",
   "title": "\"Тампа\" обыграла \"Калгари\". Кучеров набрал очко в первой игре после травмы",
   "title_ru": "",
@@ -1200,5 +1227,27 @@
    "ядер"
   ],
   "queued_at": "2026-12-18T05:32:10+00:00"
+ },
+ {
+  "id": "https://naked-science.ru/?p=1235332",
+  "title": "Ученые из России придумали способ оценки эффективности химиотерапии",
+  "title_ru": "",
+  "post": "Российские исследователи нашли способ определять эффективность химиотерапии по уровню коллагена в опухоли. Метод позволяет заранее понять, будет ли лечение успешным, что поможет врачам быстрее подбирать подходящую терапию для пациентов.",
+  "summary": "Ученые выяснили, что в опухолях, чувствительных к химиотерапии, накапливается коллаген, тогда как в устойчивых новообразованиях этого не происходит. Такая особенность позволяет по структуре окружающего клетки опухоли вещества судить о том, насколько успешно проходит лечение. В перспективе такой подход может использоваться для ранней оценки ответа на терапию и ее своевременной корректировки.",
+  "image": "https://naked-science.ru/wp-content/uploads/2026/12/Risunok-1.Mikroskopicheskie-izobrazheniya-kollagenovyh-volokon.jpg",
+  "link": "https://naked-science.ru/article/column/otsenk-effektivnosti-himioterapii",
+  "source": "Naked Science",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "fbbbf15dec2468d8",
+  "roots": [
+   "оцен",
+   "прид",
+   "спос",
+   "хими",
+   "эффе"
+  ],
+  "queued_at": "2026-12-18T06:02:28+00:00"
  }
 ]
