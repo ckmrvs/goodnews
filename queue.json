@@ -914,29 +914,6 @@
   "queued_at": "2026-12-17T19:02:29+00:00"
  },
  {
-  "id": "news716720660",
-  "title": "Blood metabolites offer new insights into dementia risk and prevention",
-  "title_ru": "Анализ крови поможет выявить риск развития деменции",
-  "post": "Международная группа ученых обнаружила в крови молекулы, которые помогают точнее предсказывать риск развития деменции. Исследование объясняет, как именно факторы образа жизни влияют на возникновение болезни, что открывает новые возможности для ранней диагностики.",
-  "summary": "A large-scale study by an international research team has identified molecules in the blood that could help improve the prediction of dementia risk and explain how some established risk factors contribute to the development of the condition. The study, published in eBioMedicine, analyzed data from 269,284 UK Biobank participants to investigate the relationship between dementia and blood metabolites—small molecules involved in the body's metabolic processes.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/blood-metabolites-offe.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-blood-metabolites-insights-dementia.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "9cf5ecbe8b65d15d",
-  "roots": [
-   "bloo",
-   "deme",
-   "insi",
-   "meta",
-   "offe",
-   "prev"
-  ],
-  "queued_at": "2026-12-17T19:32:25+00:00"
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/australia/a-painter-removing-rust-from-one-of-australias-lighthouse-discovers-a-122-year-old-message-in-a-bottle-a-letter-hidden-in-1903-reveals-its-maritime-past/articleshow/136818635.cms",
   "title": "Painter discovers 122-year-old message in a bottle at an Australian lighthouse",
   "title_ru": "Художник нашел 122-летнее послание в бутылке",
