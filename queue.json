@@ -1838,31 +1838,6 @@
   "queued_at": "2026-12-19T04:02:34+00:00"
  },
  {
-  "id": "https://tass.ru/ekonomika/28434519",
-  "title": "Китайский робот-гуманоид впервые выполнил тройное сальто на месте",
-  "title_ru": "",
-  "post": "Китайские инженеры научили андроида выполнять сложный акробатический трюк. Робот самостоятельно сгруппировался в прыжке, совершил три полных оборота и уверенно приземлился на обе ноги.",
-  "summary": "Андроид подпрыгнул, сгруппировался, совершил вращение на 1 080 градусов и приземлился на две ноги",
-  "image": "",
-  "link": "https://tass.ru/ekonomika/28434519",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 8.0,
-  "fingerprint": "249f1dbefad1bd40",
-  "roots": [
-   "впер",
-   "выпо",
-   "гума",
-   "кита",
-   "мест",
-   "робо",
-   "саль",
-   "трой"
-  ],
-  "queued_at": "2026-12-19T04:33:07+00:00"
- },
- {
   "id": "https://tass.ru/sport/28434513",
   "title": "Пять четверных и балл перевеса. Как юниор Лазарев стал чемпионом России",
   "title_ru": "",
@@ -1883,5 +1858,52 @@
    "юнио"
   ],
   "queued_at": "2026-12-19T04:33:07+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/life-style/people/meet-robin-kanattu-thomas-the-kerala-engineer-inspired-by-his-grandfathers-disability-who-built-a-robotic-exoskeleton-that-has-helped-over-120-patients-walk-and-is-also-used-in-japans-elder-care-settings/articleshow/136848647.cms",
+  "title": "Kerala engineer's robotic exoskeleton helps 120 patients walk, reaches Japan",
+  "title_ru": "Индийский инженер создал экзоскелет, помогающий пациентам заново учиться ходить",
+  "post": "Инженер из Индии создал моторизованный экзоскелет для реабилитации пациентов с нарушениями опорно-двигательного аппарата. Устройство уже помогло 120 людям заново научиться ходить и начало поставляться в японские клиники.",
+  "summary": "After his grandfather’s recovery revealed gaps in India’s rehabilitation system, Robin Kanattu Thomas founded Kochi-based Astrek Innovations. The startup created UnikExo, a motorised lower-limb exoskeleton designed for gait training. It has supported 120 patients and is used by nine rehabilitation centres across Kerala and Okinawa, Japan. Adaptive, walking-data-based sessions ease therapists’ physical workload. Astrek holds one patent, has another pending, and awaits Indian certification under a test licence.",
+  "image": "https://static.toiimg.com/photo/msid-136848938,imgsize-150568.cms",
+  "link": "https://timesofindia.indiatimes.com/life-style/people/meet-robin-kanattu-thomas-the-kerala-engineer-inspired-by-his-grandfathers-disability-who-built-a-robotic-exoskeleton-that-has-helped-over-120-patients-walk-and-is-also-used-in-japans-elder-care-settings/articleshow/136848647.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "b48512838772bfa5",
+  "roots": [
+   "engi",
+   "exos",
+   "help",
+   "japa",
+   "kera",
+   "pati",
+   "reac",
+   "robo"
+  ],
+  "queued_at": "2026-12-19T05:02:27+00:00"
+ },
+ {
+  "id": "eb5a2cf349e1d11d601a2c425c20c81c",
+  "title": "FT назвала Дарио и Даниэлу Амодеи из Anthropic людьми года 2026",
+  "title_ru": "Основатели Anthropic признаны людьми года по версии Financial Times",
+  "post": "Издание Financial Times назвало соучредителей компании Anthropic Дарио и Даниэлу Амодеи людьми года. Эксперты отметили их значительный вклад в развитие искусственного интеллекта и активную работу над безопасностью новых технологий.",
+  "summary": "Дарио Амодеи руководит Anthropic как гендиректор, Даниэла Амодеи занимает пост президента и председателя совета. FT отметила их вклад в развитие ИИ и споры вокруг безопасности технологии. Газета Financial Times назвала соучредителей Anthropic Дарио и Даниэлу Амодеи людьми года. Брат и сестра руководят компанией вместе: Дарио занимает пост гендиректора, Даниэла — президента и председателя совета. FT отметила их роль в развитии одной из самых влиятельных технологий современности. Газета описывает основателей Anthropic как людей, которых одни считают гениями, а другие — безрассудными рисковыми игроками. Награда досталась обоим через восемь дней после того, как Time назвал Дарио Амодеи человеком года 2026. Даниэле Амодеи 39 лет. По данным FT, ей подчиняются все сотрудники Anthropic, кроме брата и руководителя его аппарата. Она защищает исходную идею компании: если бы основатели не верили, что могут безопасно создавать ИИ, они бы не стали этого делать. FT пишет и о финансовых успехах Anthropic. В ноябре компания вышла на биржу, а вместе с частной продажей акций привлекла $120 млрд. Это примерно столько, сколько все технологические компании привлекли на размещениях в США за семь лет первого интернет-бума. Акции разместили по $83, с тех пор они подорожали на 66%. Не все отзывы об основателях положительные. Исследователь безопасности ИИ Джеффри Ирвинг, работавший с Амодеи, сказал FT, что компания хочет как лучше, но идет на слишком большой риск и не контролирует его. Основатель Skype и ранний инвестор Anthropic Яан Таллинн поддерживает осторожный подход с проверками, но считает безрассудным спешить без теоретического понимания.",
+  "image": "https://resizer.mail.ru/p/778ca0ac-1c92-57aa-b0a7-cbfb6f899933/AQAK8c5-RWzFT0wIfXtPQ3HimFr71SSytoAu9YGG41ITK3EeRrYAyPp6wYVbLyNGChvyzS3zJLkzDDU-dtTWNM7txXk.png",
+  "link": "https://hi-tech.mail.ru/news/163949-ft-nazvala-dario-i-danielu-amodei-iz-anthropic-lyudmi-goda/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "c7a681f194308419",
+  "roots": [
+   "anth",
+   "амод",
+   "дани",
+   "дари",
+   "людь"
+  ],
+  "queued_at": "2026-12-19T05:02:27+00:00"
  }
 ]
