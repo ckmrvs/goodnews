@@ -265,28 +265,6 @@
   "queued_at": "2026-12-16T20:21:31+00:00"
  },
  {
-  "id": "news716653378",
-  "title": "Naked mole-rats can breathe through their skin as well as their lungs",
-  "title_ru": "Уникальная способность голых землекопов дышать кожей",
-  "post": "Голые землекопы обладают уникальной способностью дышать через кожу, что позволяет им выживать в экстремальных условиях. Эти удивительные грызуны также известны своей невероятной устойчивостью к болезням и долголетием.",
-  "summary": "Nature has given us many weird and wonderful creatures, and as far as mammals are concerned, naked mole-rats are about as strange as they come. These small, underground-dwelling rodents can live for more than 30 years, are remarkably resistant to cancer and can survive for up to 18 minutes without oxygen. And to this list of oddities, we can now add breathing through their skin.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/naked-mole-rats-can-br.jpg",
-  "link": "https://phys.org/news/2026-12-naked-mole-rats-skin-lungs.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "природа",
-  "score": 7.0,
-  "fingerprint": "ba919b10590a541a",
-  "roots": [
-   "brea",
-   "lung",
-   "nake",
-   "thei",
-   "thro"
-  ],
-  "queued_at": "2026-12-16T21:11:18+00:00"
- },
- {
   "id": "news716636587",
   "title": "Lower-cost nanomanufacturing may transform medical devices",
   "title_ru": "Новая технология удешевит производство медицинских устройств",
@@ -1859,5 +1837,26 @@
    "регб"
   ],
   "queued_at": "2026-12-18T21:02:40+00:00"
+ },
+ {
+  "id": "https://tass.ru/nauka/28434433",
+  "title": "В России нашли способ повышения экологичности ТЭЦ",
+  "title_ru": "",
+  "post": "Российские специалисты разработали технологию, повышающую экологичность теплоэлектростанций. Метод уже прошел промышленные испытания и успешно внедрен на нескольких крупных объектах в Новосибирске, Красноярске и Приморском крае.",
+  "summary": "Технология уже прошла промышленные испытания на Новосибирской ТЭЦ-3 и внедрена на Красноярской ТЭЦ-2 и Партизанской ГРЭС",
+  "image": "",
+  "link": "https://tass.ru/nauka/28434433",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "0dc3fb9bb00f559f",
+  "roots": [
+   "нашл",
+   "повы",
+   "спос",
+   "экол"
+  ],
+  "queued_at": "2026-12-19T02:32:31+00:00"
  }
 ]
