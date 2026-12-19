@@ -1448,30 +1448,6 @@
   "queued_at": "2026-12-19T11:32:18+00:00"
  },
  {
-  "id": "https://timesofindia.indiatimes.com/science/nature/australian-volunteers-diverted-more-than-1000-tonnes-of-discarded-oyster-shells-from-landfill-to-rebuild-underwater-reefs-researchers-later-found-an-average-of-2141-shellfish-in-each-basket-sampled-after-15-months/articleshow/136840598.cms",
-  "title": "Australian volunteers turn over 1,000 tonnes of discarded oyster shells into reefs",
-  "title_ru": "Волонтеры в Австралии восстанавливают рифы с помощью старых раковин устриц",
-  "post": "Австралийские волонтеры превратили тысячи тонн выброшенных раковин устриц в основу для новых рифов. Спустя 15 месяцев на искусственных конструкциях поселились тысячи моллюсков, которые помогают очищать воду в заливе.",
-  "summary": "In Moreton Bay, volunteers turned discarded oyster shells into building blocks for reef recovery. They gathered shells from local businesses, loaded them into baskets, and placed them underwater. Fifteen months later, researchers counted an average of 2,141 shellfish per basket. The reefs help filter water and shelter marine life. With OzFish earning a 2026 Queensland Landcare award, restoration is expanding toward a 100-hectare target.",
-  "image": "https://static.toiimg.com/photo/msid-136840747,imgsize-219838.cms",
-  "link": "https://timesofindia.indiatimes.com/science/nature/australian-volunteers-diverted-more-than-1000-tonnes-of-discarded-oyster-shells-from-landfill-to-rebuild-underwater-reefs-researchers-later-found-an-average-of-2141-shellfish-in-each-basket-sampled-after-15-months/articleshow/136840598.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "природа",
-  "score": 9.0,
-  "fingerprint": "26773aee4449490e",
-  "roots": [
-   "aust",
-   "disc",
-   "oyst",
-   "reef",
-   "shel",
-   "tonn",
-   "volu"
-  ],
-  "queued_at": "2026-12-19T17:01:50+00:00"
- },
- {
   "id": "f77921088b40223eb968d4b431bc1e26",
   "title": "ИИ помог разгадать загадку, над которой геймеры бились семь лет",
   "title_ru": "Игроки с помощью ИИ разгадали сложнейшую загадку в игре Noita",
@@ -1867,5 +1843,57 @@
    "пяти"
   ],
   "queued_at": "2026-12-19T20:02:27+00:00"
+ },
+ {
+  "id": "https://www.smithsonianmag.com/smart-news/grand-theft-auto-gta-vi-made-video-game-history-now-the-french-national-library-will-preserve-its-development-materials-like-a-writers-drafts-180990083/",
+  "title": "'Grand Theft Auto VI' Made Video Game History. Now, the French National Library Will Preserve Its Development Materials 'Like a Writer's Drafts'",
+  "title_ru": "Французская национальная библиотека сохранит историю создания GTA VI",
+  "post": "Национальная библиотека Франции включила материалы по разработке GTA VI в свои архивы. Теперь история создания игры будет храниться рядом с рукописями Гюго, Пруста и партитурами Моцарта как важный культурный артефакт.",
+  "summary": "The blockbuster game will be preserved among 25,000 other video game-related items, as well as archival works by the likes of Colette, Hugo, Mozart and Proust",
+  "image": "https://th-thumbnailer.cdn-si-edu.com/LBN5-qWmtgNCxBl-O8YFpmenhD0=/420x240/filters:focal(512x346:513x347)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/42/70/4270d7bd-1c7b-4b59-b649-118569d44474/gettyimages-2303996016.jpg",
+  "link": "https://www.smithsonianmag.com/smart-news/grand-theft-auto-gta-vi-made-video-game-history-now-the-french-national-library-will-preserve-its-development-materials-like-a-writers-drafts-180990083/",
+  "source": "Smithsonian",
+  "lang": "en",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "caba7195e8fc10d9",
+  "roots": [
+   "deve",
+   "draf",
+   "fren",
+   "gran",
+   "hist",
+   "libr",
+   "mate",
+   "nati",
+   "pres",
+   "thef",
+   "vide",
+   "writ"
+  ],
+  "queued_at": "2026-12-19T21:02:26+00:00"
+ },
+ {
+  "id": "https://tass.ru/kultura/28435779",
+  "title": "Концерт Басты в Петербурге собрал более 65 тыс. человек",
+  "title_ru": "Концерт Басты в Петербурге стал рекордным по посещаемости",
+  "post": "Концерт Басты в Санкт-Петербурге посетили более 65 тысяч человек. Это выступление стало самым масштабным сольным шоу артиста в городе за всю его карьеру.",
+  "summary": "Выступление побило личный рекорд посещаемости артиста в городе",
+  "image": "",
+  "link": "https://tass.ru/kultura/28435779",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "73ba8840720ff61b",
+  "roots": [
+   "баст",
+   "боле",
+   "конц",
+   "пете",
+   "собр",
+   "чело"
+  ],
+  "queued_at": "2026-12-19T21:02:26+00:00"
  }
 ]
