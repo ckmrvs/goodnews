@@ -1568,29 +1568,6 @@
   "queued_at": "2026-12-19T17:32:21+00:00"
  },
  {
-  "id": "74aafebf7f3d3614ad7b6c5881df2caa",
-  "title": "Ученые создали многоразовый пластырь для проверки свежести продуктов",
-  "title_ru": "",
-  "post": "Разработан миниатюрный сенсор, который определяет свежесть продуктов по мельчайшим частицам жидкости на их поверхности. Устройство помогает выявить порчу еды еще до того, как изменения станут заметны человеку.",
-  "summary": "Пластырь FOOD собирает мельчайшие капли жидкости с поверхности продукта. По показаниям датчиков алгоритм определяет степень порчи, даже если изменения трудно заметить на глаз. Ученые из Калифорнийского технологического института и южнокорейского Университета Сонгюнгван разработали миниатюрный сенсорный пластырь FOOD для проверки свежести продуктов. Чтобы взять пробу, достаточно приложить пластырь к поверхности продукта, пишет New Atlas . Пластырь собирает с поверхности продукта мельчайшие капли жидкости. Встроенная система микроканалов работает без электрического насоса. Крошечные столбики внутри нее обеспечивают непрерывное обновление пробы, поэтому пластырь можно использовать многократно. Химические датчики измеряют содержание веществ, связанных со вкусом продукта, а также соединений, указывающих на его порчу. Механический датчик определяет вязкость жидкости — один из показателей текстуры продукта. Алгоритм машинного обучения сопоставляет показания датчиков с биохимическим профилем конкретного вида продуктов. Так FOOD может определить, насколько сильно испортился продукт, даже если заметить изменения при осмотре трудно. Пластырь также умеет различать внешне похожие напитки и виды рыбы. Это может позволить проверять подлинность продуктов прямо на месте, без отправки образцов в лабораторию. В перспективе авторы разработки рассчитывают объединить FOOD с роботизированными системами, чтобы автоматически контролировать качество продуктов на всем пути от производства до потребителя.",
-  "image": "https://resizer.mail.ru/p/e626d81b-db8a-5069-a165-b4d6e59e4b55/AQA1GkFXwz618FKLIMojhmyd3EGdlunsIWrhLKZNaZyv7uvHuSdMGCG0rrLjBxLUpgjKrMnOFGg768gO5T8r-8eOlhI.png",
-  "link": "https://hi-tech.mail.ru/news/163961-uchenye-sozdali-mnogorazovyi-plastyr-dlya-proverki-svezhesti/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 8.0,
-  "fingerprint": "0b742d9348ef03b1",
-  "roots": [
-   "мног",
-   "плас",
-   "пров",
-   "прод",
-   "свеж",
-   "созд"
-  ],
-  "queued_at": "2026-12-19T17:32:21+00:00"
- },
- {
   "id": "513825fef18b7b66e3c397864e9d45a6",
   "title": "В Китае создали похожую на лапшу съедобную батарейку для имплантов",
   "title_ru": "",
@@ -1752,5 +1729,170 @@
    "shub"
   ],
   "queued_at": "2026-12-19T19:02:28+00:00"
+ },
+ {
+  "id": "news716819702",
+  "title": "Gliomas get their start through a twist in cell fate",
+  "title_ru": "Ученые нашли причину развития глиомы мозга",
+  "post": "Ученые выяснили, что мутация, вызывающая глиому, меняет судьбу клеток мозга. Это открытие может помочь в разработке новых методов лечения онкологии.",
+  "summary": "A mutation common in brain cancers known as gliomas drives their formation by switching cells' developmental fates, a preclinical study led by researchers in the Children's Medical Center Research Institute at UT Southwestern (CRI) shows. The findings, published in Science, could lead to new ways to fight gliomas, the most common primary brain cancers in adolescents and young adults.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/gliomas-get-their-star.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-gliomas-cell-fate.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "b38145fa0a69fb82",
+  "roots": [
+   "glio",
+   "star",
+   "thei",
+   "thro",
+   "twis"
+  ],
+  "queued_at": "2026-12-19T19:32:28+00:00"
+ },
+ {
+  "id": "https://naked-science.ru/?p=1235841",
+  "title": "Художники показали, как упаковать четырехэтажный лунный дом под обтекатель ракеты",
+  "title_ru": "Архитекторы придумали, как доставить на Луну складной четырехэтажный дом",
+  "post": "Архитекторы разработали проект четырехэтажного лунного дома, который может компактно складываться для транспортировки ракетой.",
+  "summary": "Архитекторы американского бюро SOM придумали, как доставить на Луну дом, который в полете будет гораздо уже, чем после посадки. На иллюстрациях студии Slashcube видно, как на четырех этажах модуля с надувными стенами разместятся спальни и лаборатории.",
+  "image": "https://naked-science.ru/wp-content/uploads/2026/12/som-moon-village-6.webp",
+  "link": "https://naked-science.ru/article/sci-fi/som-moon-village",
+  "source": "Naked Science",
+  "lang": "ru",
+  "category": "космос",
+  "score": 8.0,
+  "fingerprint": "44dde26050ba3778",
+  "roots": [
+   "лунн",
+   "обте",
+   "пока",
+   "раке",
+   "упак",
+   "худо",
+   "четы"
+  ],
+  "queued_at": "2026-12-19T19:32:28+00:00"
+ },
+ {
+  "id": "https://naked-science.ru/?p=1235831",
+  "title": "Орбитальная обсерватория сняла, как из-за края Солнца показались петли плазмы",
+  "title_ru": "NASA показало видео с петлями плазмы на Солнце",
+  "post": "Орбитальная обсерватория зафиксировала движение петель плазмы над краем Солнца, наглядно показав динамику солнечной короны.",
+  "summary": "На трехминутном видео NASA можно проследить, как за неделю изменилась солнечная корона. Пока Солнце поворачивается вокруг своей оси, одни светящиеся дуги скрываются за правым краем диска, а другие появляются слева. Лучше всего форму петель видно в тот момент, когда они выступают за край диска на фоне темного неба.",
+  "image": "https://naked-science.ru/wp-content/uploads/2026/12/sdo-loops-17-dec-2026.webp",
+  "link": "https://naked-science.ru/article/video/sdo-corona",
+  "source": "Naked Science",
+  "lang": "ru",
+  "category": "космос",
+  "score": 8.0,
+  "fingerprint": "c0479f8385e82374",
+  "roots": [
+   "обсе",
+   "орби",
+   "петл",
+   "плаз",
+   "пока",
+   "снял",
+   "солн"
+  ],
+  "queued_at": "2026-12-19T19:32:28+00:00"
+ },
+ {
+  "id": "https://www.theverge.com/?p=1059335",
+  "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+  "title_ru": "Новая игра Vampire Party доступна бесплатно в Steam",
+  "post": "Разработчики Vampire Survivors выпустили новую игру Vampire Party, которую можно забрать бесплатно в Steam до 20 декабря.",
+  "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]",
+  "image": "",
+  "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+  "source": "The Verge",
+  "lang": "en",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "c3c4fe438f11273f",
+  "roots": [
+   "part",
+   "spin",
+   "sund",
+   "surv",
+   "unti",
+   "vamp",
+   "wast"
+  ],
+  "queued_at": "2026-12-19T19:32:28+00:00"
+ },
+ {
+  "id": "https://www.sports.ru/figure-skating/1117479818-aleksandra-trusova-koleno-xorosho-sejchas-uzhe-dazhe-ne-bolno-dazhe-v-.html",
+  "title": "Александра Трусова: «Колено хорошо. Сейчас уже даже не больно, даже в аксель заходила – ничего не беспокоило»",
+  "title_ru": "Александра Трусова рассказала о восстановлении после операции на колене",
+  "post": "Двукратная чемпионка России поделилась, что успешно восстанавливается после операции на колене и уже вернулась к тренировкам.",
+  "summary": "Двукратная чемпионка России Александра Трусова рассказала о самочувствии после операции на колене, которую она перенесла три недели назад. «Что буду делать до чемпионата Европы? Пока не знаю. Давайте я приеду все-таки домой, надеюсь. Скорее всего, будет огромное количество съемок, репетиций, шоу. Но, надеюсь, хоть один день – ну вот два, надеюсь, на Новый год у меня есть, 31-е и 1-е для того, чтобы отдохнуть. Колено хорошо, все хорошо. Я уже даже толкаюсь в акселе – самое больное было. Правда, сальхов я не пробовала еще – в принципе, наверное, вот попробую дня через три, может, завтра, не знаю. И скажу уже точно. А так вот в зубцы было очень еще какое-то время больно после операции. Сейчас уже даже не больно, даже в аксель заходила – ничего не беспокоило», – сказала Трусова .",
+  "image": "",
+  "link": "https://www.sports.ru/figure-skating/1117479818-aleksandra-trusova-koleno-xorosho-sejchas-uzhe-dazhe-ne-bolno-dazhe-v-.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "0edc7238e11565e0",
+  "roots": [
+   "аксе",
+   "алек",
+   "бесп",
+   "боль",
+   "захо",
+   "коле",
+   "ниче",
+   "сейч",
+   "трус",
+   "хоро"
+  ],
+  "queued_at": "2026-12-19T19:32:28+00:00"
+ },
+ {
+  "id": "7baad216-fba2-11f1-baa2-17fe83286003",
+  "title": "In Cuba, solar power drive accelerates in face of US oil blockade",
+  "title_ru": "Куба активно переходит на солнечную энергетику",
+  "post": "На Кубе ускоряют переход на солнечную энергию, чтобы снизить зависимость от импорта топлива в условиях экономических ограничений.",
+  "summary": "The sun has become a lifeline in Cuba, where the transition to solar energy has been jumpstarted as the crisis-wracked Communist-run island tries to cope with the oil blockade imposed by Washington.",
+  "image": "https://s.france24.com/media/display/13568af6-fbb7-11f1-9a84-c96e65c7c051/w:1024/p:16x9/capture-772e69ea.jpg",
+  "link": "https://www.france24.com/en/in-cuba-solar-power-drive-accelerates-in-face-of-us-oil-blockade",
+  "source": "France 24",
+  "lang": "en",
+  "category": "природа",
+  "score": 7.0,
+  "fingerprint": "8a2e873e164328bb",
+  "roots": [
+   "acce",
+   "bloc",
+   "driv",
+   "powe",
+   "sola"
+  ],
+  "queued_at": "2026-12-19T19:32:28+00:00"
+ },
+ {
+  "id": "https://tass.ru/sport/28435719",
+  "title": "Свищев назвал отличными результаты российских сноубордистов на Кубке мира",
+  "title_ru": "Российские сноубордисты завоевали три медали на Кубке мира",
+  "post": "Российские сноубордисты успешно выступили на этапе Кубка мира в Давосе, завоевав три медали.",
+  "summary": "На соревнованиях в Давосе они завоевали три медали",
+  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261219/9661175.jpg",
+  "link": "https://tass.ru/sport/28435719",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 7.0,
+  "fingerprint": "40fdf83b7e66422a",
+  "roots": [
+   "кубк",
+   "отли",
+   "резу",
+   "свищ",
+   "сноу"
+  ],
+  "queued_at": "2026-12-19T19:32:28+00:00"
  }
 ]
