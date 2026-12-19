@@ -1,103 +1,5 @@
 [
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
-  "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
-  "title_ru": "Телескоп показал рождение звезд в туманности Ориона",
-  "post": "Телескоп NASA сделал невероятно детальные снимки туманности Ориона. На них видны рождение новых звезд и формирование планет, что помогает лучше понять устройство нашей Вселенной.",
-  "summary": "NASA’s Roman Space Telescope has pierced the dusty veil of the Orion Nebula, revealing newborn stars, planet-forming disks, and spectacular stellar jets across an unprecedented high-resolution panorama. Captured in just 10 hours, the image offers an extraordinary window into the birth of stars and planetary systems.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "400a1934008705e5",
-  "roots": [
-   "burs",
-   "nebu",
-   "newb",
-   "orio",
-   "reve",
-   "roma",
-   "star",
-   "tele"
-  ],
-  "queued_at": "2026-12-16T16:34:03+00:00"
- },
- {
-  "id": "https://www.smithsonianmag.com/smart-news/anthropics-ai-helped-an-astrophysycist-identify-a-new-dwarf-planet-candidate-in-our-solar-system-by-scouring-public-data-180990051/",
-  "title": "Anthropic's A.I. Helped an Astrophysicist Identify a New Dwarf Planet Candidate in Our Solar System by Scouring Public Data",
-  "title_ru": "ИИ помог найти новую карликовую планету",
-  "post": "Искусственный интеллект помог астрофизикам обнаружить кандидата в новую карликовую планету. Технологии делают научные открытия доступнее, позволяя быстрее анализировать огромные массивы данных.",
-  "summary": "Artificial intelligence seems to be dominating the field of theoretical mathematics. Now, it's entering new areas of science, making discoveries easier and more accessible, but also worrying experts about the future of their fields",
-  "image": "https://th-thumbnailer.cdn-si-edu.com/5Z1TaKx0_nYeg1ckirJ1du0LOGM=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/3d/a6/3da63fcd-7b04-445e-988b-958d122de6e7/smithsonian_feature_images_37.png",
-  "link": "https://www.smithsonianmag.com/smart-news/anthropics-ai-helped-an-astrophysycist-identify-a-new-dwarf-planet-candidate-in-our-solar-system-by-scouring-public-data-180990051/",
-  "source": "Smithsonian",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "b4c5d75e4fec1533",
-  "roots": [
-   "anth",
-   "astr",
-   "cand",
-   "dwar",
-   "help",
-   "iden",
-   "plan",
-   "publ",
-   "scou",
-   "sola",
-   "syst"
-  ],
-  "queued_at": "2026-12-16T16:34:03+00:00"
- },
- {
-  "id": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo#0",
-  "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-  "title_ru": "Для языка жестов придумали 100 терминов об ИИ",
-  "post": "Для пользователей британского жестового языка разработали 100 новых терминов, связанных с искусственным интеллектом. Это поможет глухим людям лучше ориентироваться в современных технологиях.",
-  "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg",
-  "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Наука",
-  "lang": "en",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "acdd87027d504734",
-  "roots": [
-   "amon",
-   "deep",
-   "deve",
-   "term",
-   "user"
-  ],
-  "queued_at": "2026-12-16T16:34:03+00:00"
- },
- {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
-  "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
-  "title_ru": "Древние люди оказались умнее, чем считалось ранее",
-  "post": "Ученые нашли древние каменные орудия, доказывающие, что люди 146 тысяч лет назад обладали продвинутыми технологиями. Это открытие меняет взгляд на способности наших предков в ледниковый период.",
-  "summary": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early human innovation and suggest that difficult conditions may have sparked remarkable bursts of creativity.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "b973c26398fec446",
-  "roots": [
-   "anci",
-   "disc",
-   "geni",
-   "hidd",
-   "huma",
-   "reve"
-  ],
-  "queued_at": "2026-12-16T16:34:03+00:00"
- },
- {
   "id": "https://naked-science.ru/?p=1235093",
   "title": "Ученые передали музыкальную композицию через бактерии",
   "title_ru": "",
@@ -1511,28 +1413,6 @@
   "queued_at": "2026-12-19T02:32:31+00:00"
  },
  {
-  "id": "https://tass.ru/sport/28434513",
-  "title": "Пять четверных и балл перевеса. Как юниор Лазарев стал чемпионом России",
-  "title_ru": "",
-  "post": "17-летний фигурист Лев Лазарев стал чемпионом России, исполнив пять четверных прыжков. В напряженной борьбе он опередил соперников всего на один балл.",
-  "summary": "Второе место занял Евгений Семененко, третий результат показал Владислав Дикиджи",
-  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261219/9659997.jpg",
-  "link": "https://tass.ru/sport/28434513",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "a574ef9607631515",
-  "roots": [
-   "лаза",
-   "пере",
-   "чемп",
-   "четв",
-   "юнио"
-  ],
-  "queued_at": "2026-12-19T04:33:07+00:00"
- },
- {
   "id": "https://timesofindia.indiatimes.com/life-style/people/meet-robin-kanattu-thomas-the-kerala-engineer-inspired-by-his-grandfathers-disability-who-built-a-robotic-exoskeleton-that-has-helped-over-120-patients-walk-and-is-also-used-in-japans-elder-care-settings/articleshow/136848647.cms",
   "title": "Kerala engineer's robotic exoskeleton helps 120 patients walk, reaches Japan",
   "title_ru": "Индийский инженер создал экзоскелет, помогающий пациентам заново учиться ходить",
@@ -1657,5 +1537,100 @@
    "word"
   ],
   "queued_at": "2026-12-19T11:32:18+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/meet-17-year-old-edwin-chen-who-saw-edible-food-going-to-waste-while-new-york-families-struggled-to-buy-groceries-he-co-founded-a-project-that-has-rescued-over-18000-pounds-and-now-reaches-over-900-families-monthly/articleshow/136859172.cms",
+  "title": "NY teen helps rescue over 18,000 pounds of food; project reaches 900+ families",
+  "title_ru": "Подростки из Нью-Йорка спасли 8 тонн продуктов для нуждающихся семей",
+  "post": "Двое подростков из Нью-Йорка запустили проект по спасению продуктов, которые могли отправиться на свалку. Они наладили поставки излишков еды из магазинов в благотворительные организации, помогая более чем 900 семьям.",
+  "summary": "After witnessing food waste alongside local hunger, students Edwin and Eason Chen launched re:Serve in 2025. The initiative connects businesses with nonprofits to rescue surplus produce, baked goods and other food. Volunteers distribute donations through choice-based markets at five sites, serving over 900 families monthly. Re:Serve has recovered 18,000 pounds of food and engaged about 120 student volunteers.",
+  "image": "https://static.toiimg.com/photo/msid-136859241,imgsize-731684.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/meet-17-year-old-edwin-chen-who-saw-edible-food-going-to-waste-while-new-york-families-struggled-to-buy-groceries-he-co-founded-a-project-that-has-rescued-over-18000-pounds-and-now-reaches-over-900-families-monthly/articleshow/136859172.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "410f95133177a61e",
+  "roots": [
+   "fami",
+   "help",
+   "poun",
+   "proj",
+   "reac",
+   "resc"
+  ],
+  "queued_at": "2026-12-19T17:01:50+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/science/nature/australian-volunteers-diverted-more-than-1000-tonnes-of-discarded-oyster-shells-from-landfill-to-rebuild-underwater-reefs-researchers-later-found-an-average-of-2141-shellfish-in-each-basket-sampled-after-15-months/articleshow/136840598.cms",
+  "title": "Australian volunteers turn over 1,000 tonnes of discarded oyster shells into reefs",
+  "title_ru": "Волонтеры в Австралии восстанавливают рифы с помощью старых раковин устриц",
+  "post": "Австралийские волонтеры превратили тысячи тонн выброшенных раковин устриц в основу для новых рифов. Спустя 15 месяцев на искусственных конструкциях поселились тысячи моллюсков, которые помогают очищать воду в заливе.",
+  "summary": "In Moreton Bay, volunteers turned discarded oyster shells into building blocks for reef recovery. They gathered shells from local businesses, loaded them into baskets, and placed them underwater. Fifteen months later, researchers counted an average of 2,141 shellfish per basket. The reefs help filter water and shelter marine life. With OzFish earning a 2026 Queensland Landcare award, restoration is expanding toward a 100-hectare target.",
+  "image": "https://static.toiimg.com/photo/msid-136840747,imgsize-219838.cms",
+  "link": "https://timesofindia.indiatimes.com/science/nature/australian-volunteers-diverted-more-than-1000-tonnes-of-discarded-oyster-shells-from-landfill-to-rebuild-underwater-reefs-researchers-later-found-an-average-of-2141-shellfish-in-each-basket-sampled-after-15-months/articleshow/136840598.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "природа",
+  "score": 9.0,
+  "fingerprint": "26773aee4449490e",
+  "roots": [
+   "aust",
+   "disc",
+   "oyst",
+   "reef",
+   "shel",
+   "tonn",
+   "volu"
+  ],
+  "queued_at": "2026-12-19T17:01:50+00:00"
+ },
+ {
+  "id": "f77921088b40223eb968d4b431bc1e26",
+  "title": "ИИ помог разгадать загадку, над которой геймеры бились семь лет",
+  "title_ru": "Игроки с помощью ИИ разгадали сложнейшую загадку в игре Noita",
+  "post": "Игроки в Noita семь лет пытались разгадать секрет Eye Puzzle. Оказалось, что изображения глаз в локациях были зашифрованными числами, которые в итоге удалось расшифровать с помощью нейросетей.",
+  "summary": "Сообщество поклонников Noita разгадало загадку Eye Puzzle: изображения глаз в игровом мире оказались числовым шифром. Сообщество поклонников Noita наконец разгадало одну из самых сложных загадок игры. На расшифровку зашифрованных посланий с изображениями глаз ушло около семи лет, а завершить работу помог искусственный интеллект. Об этом сообщает PC Gamer . Загадка получила название Eye Puzzle. В разных уголках игрового мира встречаются изображения глаз, направленных в разные стороны. Игроки предположили, что их расположение представляет собой шифр, однако долгое время не могли найти способ прочитать послания. Для совместной работы участники сообщества даже создали большой документ Google, куда семь лет добавляли результаты исследований. Как выяснилось, направление взгляда каждого глаза соответствует определенному числу. Символы нужно объединить в группы и обработать с помощью сложной системы шифрования. В результате удалось получить девять текстовых посланий с философскими размышлениями о золоте, жизни, счастье и познании. Финальный этап расшифровки удалось пройти с помощью большой языковой модели (LLM). Однако результат вызвал споры среди игроков. Одни считают применение ИИ впечатляющим достижением, другие недовольны тем, что нейросеть получила признание за работу, которую сообщество выполняло годами. Один из участников сравнил ситуацию с марафоном: люди пробежали 90% дистанции, а на финиш их привезли на гольф-каре.",
+  "image": "https://resizer.mail.ru/p/3130d80c-1e6e-5cc0-b973-524409348eeb/AQAKqRp3Ayp_1yfYG7tgQUOh0IjVLl1UcAE_1s9yzOJEwor-gFTbNdnSqt2njGhilA6BAQHVZA56syLAu-k18kpd3Ks.jpg",
+  "link": "https://hi-tech.mail.ru/news/163859-igroki-noita-pohozhe-razgadali-zagadku-pikselnyh-glaz-s/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 8.0,
+  "fingerprint": "ddbe68b2b0dc385b",
+  "roots": [
+   "били",
+   "гейм",
+   "зага",
+   "кото",
+   "помо",
+   "разг"
+  ],
+  "queued_at": "2026-12-19T17:01:50+00:00"
+ },
+ {
+  "id": "https://tass.ru/kosmos/28435405",
+  "title": "Студенты Самарского университета им. Королева создали малые космические аппараты",
+  "title_ru": "Студенты из Самары разработали технологию управления роем микроспутников",
+  "post": "Студенты Самарского университета имени Королева спроектировали малые космические аппараты. Помимо самих спутников, команда разработала систему управления роем, которая позволяет устройствам работать как единая сеть на орбите.",
+  "summary": "Они также разработали технологию управления роем микроспутников",
+  "image": "",
+  "link": "https://tass.ru/kosmos/28435405",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "66347b75cdd38084",
+  "roots": [
+   "аппа",
+   "коро",
+   "косм",
+   "малы",
+   "сама",
+   "созд",
+   "студ",
+   "унив"
+  ],
+  "queued_at": "2026-12-19T17:01:50+00:00"
  }
 ]
