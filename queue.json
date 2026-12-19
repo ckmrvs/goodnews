@@ -1248,27 +1248,6 @@
   "queued_at": "2026-12-18T08:32:12+00:00"
  },
  {
-  "id": "9.7466002",
-  "title": "How we stopped a global crypto scam powered by AI code",
-  "title_ru": "Разоблачена глобальная мошенническая схема с использованием ИИ",
-  "post": "Журналисты помогли пресечь деятельность глобальной крипто-аферы, работавшей на базе ИИ. Расследование выявило схему обмана, в которой использовались автоматизированные чаты для выманивания денег у жертв.",
-  "summary": "A crypto investment operation and associated accounts were shut down after CBC's visual investigations team discovered the code behind it, and found a Nigerian student's chats with AI as he scammed his victims.",
-  "image": "https://i.cbc.ca/ais/331f3b61-0f2a-4280-8847-3f9258787328,1797534921206/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
-  "link": "https://www.cbc.ca/news/canada/cbc-investigates-global-crypto-scam-powered-by-ai-code-9.7466002?cmp=rss",
-  "source": "CBC",
-  "lang": "en",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "9cb17c722a0aecfc",
-  "roots": [
-   "cryp",
-   "glob",
-   "powe",
-   "stop"
-  ],
-  "queued_at": "2026-12-18T09:35:44+00:00"
- },
- {
   "id": "5905dd962b68283ad8b8a05876202a0a",
   "title": "Нейросеть создала гоночную игру за 48 часов — в нее можно играть прямо в браузере",
   "title_ru": "",
