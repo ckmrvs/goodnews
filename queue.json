@@ -1,26 +1,5 @@
 [
  {
-  "id": "https://naked-science.ru/?p=1235093",
-  "title": "Ученые передали музыкальную композицию через бактерии",
-  "title_ru": "",
-  "post": "Ученые впервые смогли передать аудиосигнал с помощью бактерий. Оказалось, что некоторые микроорганизмы способны проводить электрический ток на большие расстояния, что открывает новые возможности для создания биологических электронных устройств в будущем.",
-  "summary": "Некоторые бактерии способны проводить электрический ток на расстояния, в тысячи раз превышающие размеры отдельной клетки, что делает их перспективным материалом для создания биологических электронных устройств. Ученые впервые продемонстрировали возможность передачи аудиосигнала через бактериальную нить, воспроизведя песню Bad Guy американской певицы Билли Айлиш.",
-  "image": "https://naked-science.ru/wp-content/uploads/2026/12/bacterial_music_experiment_no_qr_1200x675.webp",
-  "link": "https://naked-science.ru/article/biology/muzyka-na-bakterii",
-  "source": "Naked Science",
-  "lang": "ru",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "95b1697aa197654a",
-  "roots": [
-   "бакт",
-   "комп",
-   "музы",
-   "пере"
-  ],
-  "queued_at": "2026-12-16T18:19:20+00:00"
- },
- {
   "id": "b5f8a4a90012cad625e89671910e4a4e",
   "title": "«Место встречи» в космосе: астрономы придумали новый способ поймать сигнал инопланетян",
   "title_ru": "",
@@ -1517,29 +1496,6 @@
   "queued_at": "2026-12-19T11:32:18+00:00"
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/meet-17-year-old-edwin-chen-who-saw-edible-food-going-to-waste-while-new-york-families-struggled-to-buy-groceries-he-co-founded-a-project-that-has-rescued-over-18000-pounds-and-now-reaches-over-900-families-monthly/articleshow/136859172.cms",
-  "title": "NY teen helps rescue over 18,000 pounds of food; project reaches 900+ families",
-  "title_ru": "Подростки из Нью-Йорка спасли 8 тонн продуктов для нуждающихся семей",
-  "post": "Двое подростков из Нью-Йорка запустили проект по спасению продуктов, которые могли отправиться на свалку. Они наладили поставки излишков еды из магазинов в благотворительные организации, помогая более чем 900 семьям.",
-  "summary": "After witnessing food waste alongside local hunger, students Edwin and Eason Chen launched re:Serve in 2025. The initiative connects businesses with nonprofits to rescue surplus produce, baked goods and other food. Volunteers distribute donations through choice-based markets at five sites, serving over 900 families monthly. Re:Serve has recovered 18,000 pounds of food and engaged about 120 student volunteers.",
-  "image": "https://static.toiimg.com/photo/msid-136859241,imgsize-731684.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/meet-17-year-old-edwin-chen-who-saw-edible-food-going-to-waste-while-new-york-families-struggled-to-buy-groceries-he-co-founded-a-project-that-has-rescued-over-18000-pounds-and-now-reaches-over-900-families-monthly/articleshow/136859172.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "410f95133177a61e",
-  "roots": [
-   "fami",
-   "help",
-   "poun",
-   "proj",
-   "reac",
-   "resc"
-  ],
-  "queued_at": "2026-12-19T17:01:50+00:00"
- },
- {
   "id": "https://timesofindia.indiatimes.com/science/nature/australian-volunteers-diverted-more-than-1000-tonnes-of-discarded-oyster-shells-from-landfill-to-rebuild-underwater-reefs-researchers-later-found-an-average-of-2141-shellfish-in-each-basket-sampled-after-15-months/articleshow/136840598.cms",
   "title": "Australian volunteers turn over 1,000 tonnes of discarded oyster shells into reefs",
   "title_ru": "Волонтеры в Австралии восстанавливают рифы с помощью старых раковин устриц",
@@ -1703,5 +1659,27 @@
    "школ"
   ],
   "queued_at": "2026-12-19T17:32:21+00:00"
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-20/the-neighbourhood-effect/107189778",
+  "title": "The developer built apartments, but the people have made a village",
+  "title_ru": "Жильцы многоквартирного дома создали дружное сообщество, похожее на деревню",
+  "post": "Жильцы обычного многоквартирного комплекса смогли превратить жизнь в бетонных стенах в настоящее соседское сообщество. Люди начали общаться, помогать друг другу и проводить время вместе, создав атмосферу уюта и поддержки, которой часто не хватает в современных городах.",
+  "summary": "While social isolation is on the rise, neighbours in this apartment complex have created a village.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/9f41f53193f20581c22d7a928ee99c53?impolicy=wcms_crop_resize&cropH=675&cropW=1200&xPos=0&yPos=63&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-20/the-neighbourhood-effect/107189778",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "a92da099e27b77a4",
+  "roots": [
+   "apar",
+   "buil",
+   "deve",
+   "peop",
+   "vill"
+  ],
+  "queued_at": "2026-12-19T18:32:24+00:00"
  }
 ]
