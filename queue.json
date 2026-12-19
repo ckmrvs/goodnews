@@ -1739,28 +1739,6 @@
   "queued_at": "2026-12-19T05:02:27+00:00"
  },
  {
-  "id": "eb5a2cf349e1d11d601a2c425c20c81c",
-  "title": "FT назвала Дарио и Даниэлу Амодеи из Anthropic людьми года 2026",
-  "title_ru": "Основатели Anthropic признаны людьми года по версии Financial Times",
-  "post": "Издание Financial Times назвало соучредителей компании Anthropic Дарио и Даниэлу Амодеи людьми года. Эксперты отметили их значительный вклад в развитие искусственного интеллекта и активную работу над безопасностью новых технологий.",
-  "summary": "Дарио Амодеи руководит Anthropic как гендиректор, Даниэла Амодеи занимает пост президента и председателя совета. FT отметила их вклад в развитие ИИ и споры вокруг безопасности технологии. Газета Financial Times назвала соучредителей Anthropic Дарио и Даниэлу Амодеи людьми года. Брат и сестра руководят компанией вместе: Дарио занимает пост гендиректора, Даниэла — президента и председателя совета. FT отметила их роль в развитии одной из самых влиятельных технологий современности. Газета описывает основателей Anthropic как людей, которых одни считают гениями, а другие — безрассудными рисковыми игроками. Награда досталась обоим через восемь дней после того, как Time назвал Дарио Амодеи человеком года 2026. Даниэле Амодеи 39 лет. По данным FT, ей подчиняются все сотрудники Anthropic, кроме брата и руководителя его аппарата. Она защищает исходную идею компании: если бы основатели не верили, что могут безопасно создавать ИИ, они бы не стали этого делать. FT пишет и о финансовых успехах Anthropic. В ноябре компания вышла на биржу, а вместе с частной продажей акций привлекла $120 млрд. Это примерно столько, сколько все технологические компании привлекли на размещениях в США за семь лет первого интернет-бума. Акции разместили по $83, с тех пор они подорожали на 66%. Не все отзывы об основателях положительные. Исследователь безопасности ИИ Джеффри Ирвинг, работавший с Амодеи, сказал FT, что компания хочет как лучше, но идет на слишком большой риск и не контролирует его. Основатель Skype и ранний инвестор Anthropic Яан Таллинн поддерживает осторожный подход с проверками, но считает безрассудным спешить без теоретического понимания.",
-  "image": "https://resizer.mail.ru/p/778ca0ac-1c92-57aa-b0a7-cbfb6f899933/AQAK8c5-RWzFT0wIfXtPQ3HimFr71SSytoAu9YGG41ITK3EeRrYAyPp6wYVbLyNGChvyzS3zJLkzDDU-dtTWNM7txXk.png",
-  "link": "https://hi-tech.mail.ru/news/163949-ft-nazvala-dario-i-danielu-amodei-iz-anthropic-lyudmi-goda/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "c7a681f194308419",
-  "roots": [
-   "anth",
-   "амод",
-   "дани",
-   "дари",
-   "людь"
-  ],
-  "queued_at": "2026-12-19T05:02:27+00:00"
- },
- {
   "id": "https://tass.ru/kosmos/28434575",
   "title": "Кикина показала, как мыть длинные волосы в условиях невесомости",
   "title_ru": "",
@@ -1835,5 +1813,83 @@
    "серд"
   ],
   "queued_at": "2026-12-19T09:02:44+00:00"
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=244958",
+  "title": "She Received 500,000 Christmas Cards as a Dying Wish – Then Lived to Tell the Story 66 Years Later",
+  "title_ru": "Девочка, которой прислали полмиллиона открыток, жива спустя 66 лет",
+  "post": "В 1960 году девятилетняя Дороти Риджуэй, считавшаяся неизлечимо больной, попросила прислать ей рождественские открытки. Ей пришло более полумиллиона писем со всего мира, и спустя 66 лет выяснилось, что она жива и здорова.",
+  "summary": "In 1960, 9-year-old Dorothy Ridgeway was thought to be dying, and she said she wanted Christmas cards. More than half a million arrived from around the world. Sixty-six years later, Virginia WSLS 10 Anchor John Carlin, wondered what had become of Dorothy and asked viewers on Facebook if they knew. Her older sister, Polly Vincent, […] The post She Received 500,000 Christmas Cards as a Dying Wish – Then Lived to Tell the Story 66 Years Later appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "41e8ffd904e72caa",
+  "roots": [
+   "card",
+   "chri",
+   "dyin",
+   "late",
+   "live",
+   "rece",
+   "stor",
+   "year"
+  ],
+  "queued_at": "2026-12-19T11:32:18+00:00"
+ },
+ {
+  "id": "https://www.sports.ru/hockey/1117478865-ovechkin-vmeste-s-fanatami-vashingtona-sobral-pochti-700-igrushek-mens.html",
+  "title": "Овечкин вместе с фанатами «Вашингтона» собрал почти 700 игрушек меньше чем за час в рамках благотворительной акции",
+  "title_ru": "",
+  "post": "Александр Овечкин вместе с болельщиками «Вашингтона» собрал почти 700 подарков для детей из нуждающихся семей. Акция прошла в рамках сотрудничества с «Армией спасения» и заняла меньше часа.",
+  "summary": "Нападающий « Вашингтона » Александр Овечкин принял участие в благотворительной акции Santa Ovi Shopping Spree. 41-летний россиянин вместе с болельщиками «Кэпиталс» и благотворительной организацией «Армия спасения» меньше чем за час собрал почти 700 игрушек для детей из нуждающихся семей. Фанаты передавали Овечкину множество подарков: мягкие игрушки, машинки, куклы, книги и многое другое. «Очень нравится заниматься подобными вещами – благотворительностью, участвовать в самых разных мероприятиях. Видеть улыбки детей и взрослых – это то, что запомнится на всю жизнь. Когда люди говорят «спасибо» – это самое главное», – сказал Александр Овечкин. Хоккеист рассказал, что больше всего из выбранных товаров ему понравились наборы LEGO по мотивам «Покемонов». Фото: x.com/Capitals",
+  "image": "",
+  "link": "https://www.sports.ru/hockey/1117478865-ovechkin-vmeste-s-fanatami-vashingtona-sobral-pochti-700-igrushek-mens.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "19a9f0e8a961b297",
+  "roots": [
+   "акци",
+   "благ",
+   "ваши",
+   "вмес",
+   "игру",
+   "мень",
+   "овеч",
+   "почт",
+   "рамк",
+   "собр",
+   "фана"
+  ],
+  "queued_at": "2026-12-19T11:32:18+00:00"
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245004",
+  "title": "‘Built by Galileo’–the Newly-Discovered Words Changing the History of the Telescope",
+  "title_ru": "Найдены записи, меняющие историю изобретения телескопа",
+  "post": "Исследователи обнаружили описание четырехлинзового телескопа XVII века, которое указывает на то, что Галилео Галилей мог спроектировать его за десятилетия до того, как такие приборы стали массово использовать в Европе.",
+  "summary": "A potentially history-altering finding by researchers suggests that the famous astronomer Galileo Galilei built, or at least conceived of, the 4-lens telescope decades before its eventual adoption across Europe. The finding comes in the form of a previously unknown, 17th-century description of a 4-lens telescope attributed to Galileo, discovered in the National Archives of Spain. […] The post ‘Built by Galileo’–the Newly-Discovered Words Changing the History of the Telescope appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/built-by-galileo-the-newly-discovered-words-changing-the-history-of-the-telescope/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "67f648631720a226",
+  "roots": [
+   "buil",
+   "chan",
+   "disc",
+   "gali",
+   "hist",
+   "newl",
+   "tele",
+   "word"
+  ],
+  "queued_at": "2026-12-19T11:32:18+00:00"
  }
 ]
