@@ -723,30 +723,6 @@
   "queued_at": "2026-12-17T14:47:02+00:00"
  },
  {
-  "id": "news716707882",
-  "title": "Mobile health unit brings easy, private HPV self-testing to homeless women",
-  "title_ru": "Мобильная клиника помогает бездомным женщинам пройти обследование на рак",
-  "post": "Мобильный медицинский пункт в Тусоне начал предлагать бездомным женщинам возможность самостоятельно и конфиденциально пройти тест на ВПЧ. Инициатива помогает преодолеть барьеры в доступе к диагностике и предотвратить развитие рака шейки матки.",
-  "summary": "A team of Tucson-based health experts showed how breaking down barriers to cancer screenings can help homeless women take charge of their health and keep from developing cervical cancer.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/mobile-health-unit-bri.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-mobile-health-easy-private-hpv.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 9.0,
-  "fingerprint": "100c698614ead7b2",
-  "roots": [
-   "brin",
-   "heal",
-   "home",
-   "mobi",
-   "priv",
-   "test",
-   "wome"
-  ],
-  "queued_at": "2026-12-17T18:32:17+00:00"
- },
- {
   "id": "https://www.abc.net.au/news/2026-12-18/how-seabirds-could-help-track-maritime-crime/107479298",
   "title": "Scientists tracking seabirds stumble across potential new surveillance weapon",
   "title_ru": "Ученые случайно нашли способ выявлять морские преступления с помощью птиц",
