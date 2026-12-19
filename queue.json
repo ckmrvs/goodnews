@@ -242,29 +242,6 @@
   "queued_at": "2026-12-16T19:44:48+00:00"
  },
  {
-  "id": "news716642104",
-  "title": "More than 80 fungal species new to Finland and hundreds of unnamed fungi found",
-  "title_ru": "В Финляндии нашли десятки новых видов грибов",
-  "post": "В Финляндии обнаружили более 80 видов грибов, которые раньше не встречались в стране, и сотни видов, у которых пока нет научного названия. Это открытие стало возможным благодаря масштабному исследованию ДНК, которое помогает лучше понять разнообразие живой природы.",
-  "summary": "More than 80 fungal species have been recorded in Finland for the first time as part of a nationwide DNA survey coordinated by the University of Oulu. In addition, more than 250 fungi were found that do not yet have scientific names. DNA research is sharpening our picture of the fungal world and revealing the hidden machinery of nature.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/more-than-80-fungal-sp-3.jpg",
-  "link": "https://phys.org/news/2026-12-fungal-species-finland-hundreds-unnamed.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "природа",
-  "score": 7.0,
-  "fingerprint": "f679c7a73647701b",
-  "roots": [
-   "finl",
-   "foun",
-   "fung",
-   "hund",
-   "spec",
-   "unna"
-  ],
-  "queued_at": "2026-12-16T20:21:31+00:00"
- },
- {
   "id": "news716636587",
   "title": "Lower-cost nanomanufacturing may transform medical devices",
   "title_ru": "Новая технология удешевит производство медицинских устройств",
@@ -1882,5 +1859,59 @@
    "усло"
   ],
   "queued_at": "2026-12-19T05:32:27+00:00"
+ },
+ {
+  "id": "https://naked-science.ru/?p=1235692",
+  "title": "Необычный радиосигнал указал на существование неизвестной экзопланеты",
+  "title_ru": "",
+  "post": "Астрономы обнаружили необычный радиосигнал в звездной системе, расположенной в 12 световых годах от Земли. Подобные излучения обычно исходят от полярных сияний планет-гигантов, что указывает на наличие там ранее неизвестной экзопланеты.",
+  "summary": "Изучая Солнечную систему, астрономы узнали, что полярные сияния планет-гигантов порождают радиоизлучение, которое трудно с чем-либо перепутать. Теперь такой сигнал обнаружили и в звездной системе всего в дюжине световых лет от нас — причем от планеты, которую ранее там найти не удавалось.",
+  "image": "https://naked-science.ru/wp-content/uploads/2026/12/strue.jpg",
+  "link": "https://naked-science.ru/article/astronomy/neobychnyj-radiosignal-ukazal-na",
+  "source": "Naked Science",
+  "lang": "ru",
+  "category": "космос",
+  "score": 8.0,
+  "fingerprint": "00366e55968469f6",
+  "roots": [
+   "неиз",
+   "необ",
+   "ради",
+   "суще",
+   "указ",
+   "экзо"
+  ],
+  "queued_at": "2026-12-19T06:32:22+00:00"
+ },
+ {
+  "id": "https://www.sports.ru/hockey/1117478394-sorokin-otrazil-36-iz-38-broskov-v-matche-s-vegasom-v-tom-chisle-ostan.html",
+  "title": "Сорокин отразил 36 из 38 бросков в матче против «Вегаса», в том числе без блина и клюшки в конце 2-го периода. Победа – 14-я в 25 играх в сезоне",
+  "title_ru": "",
+  "post": "Российский вратарь Илья Сорокин помог своей команде одержать победу в матче НХЛ, отразив 36 бросков. В одном из ключевых моментов игры голкипер сумел остановить шайбу, даже потеряв клюшку и блин.",
+  "summary": "Вратарь « Айлендерс » Илья Сорокин вышел в старте на матч регулярного чемпионата НХЛ с « Вегасом » (3:2 ОТ). 31-летний россиянин отразил 36 из 38 бросков (94,7%). В конце второго периода при игре в меньшинстве ему удалось остановить шайбу, потеряв клюшку и блин по ходу эпизода. Победа стала для Сорокина 14-й в 25 играх в текущем сезоне (91,8% сэйвов, коэффициент надежности 2,41).",
+  "image": "",
+  "link": "https://www.sports.ru/hockey/1117478394-sorokin-otrazil-36-iz-38-broskov-v-matche-s-vegasom-v-tom-chisle-ostan.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 7.0,
+  "fingerprint": "dd8db55d4429655f",
+  "roots": [
+   "блин",
+   "брос",
+   "вега",
+   "игра",
+   "клюш",
+   "конц",
+   "матч",
+   "отра",
+   "пери",
+   "побе",
+   "прот",
+   "сезо",
+   "соро",
+   "числ"
+  ],
+  "queued_at": "2026-12-19T06:32:22+00:00"
  }
 ]
