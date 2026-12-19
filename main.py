@@ -391,6 +391,10 @@ def publish(item: dict, token: str, chat_id: str) -> bool:
         print(f"  ! не публикую, пустой текст: {item.get('title','')[:50]}")
         return False
 
+    if len(item.get("title_ru") or item.get("title", "")) > 140:
+        print(f"  ! не публикую, заголовок длиннее 140 знаков: {item.get('title','')[:50]}")
+        return False
+
     text = format_post(item)
     image = item.get("image", "") or fetch_og_image(item["link"])
 
@@ -591,10 +595,22 @@ def main() -> int:
             if passed < config.MIN_MINUTES_BETWEEN_POSTS:
                 print(f"Другой запуск только что опубликовал ({int(passed)} мин назад). Выходим.")
                 return 0
-        to_publish = [i for i in to_publish if not already_published(i)]
-        if not to_publish:
-            print("Всё отобранное уже опубликовано другим запуском. Выходим.")
-            return 0
+
+        # Новость, которая уже выходила, выбрасываем из очереди и берём следующую.
+        # Иначе она застревает в начале очереди и блокирует канал каждый запуск.
+        dropped = 0
+        while to_publish and already_published(to_publish[0]):
+            stale = to_publish.pop(0)
+            dropped += 1
+            print(f"  — уже публиковалась, убираю из очереди: "
+                  f"{(stale.get('title_ru') or stale['title'])[:60]}")
+            item, queue, how = queue_store.take(queue, last_category)
+            if item:
+                item["how"] = how
+                to_publish.append(item)
+                last_category = item.get("category", "")
+        if dropped:
+            REPORT["dropped_published"] = dropped
 
     sent, published = 0, []
     for i, item in enumerate(to_publish):
