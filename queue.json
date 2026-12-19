@@ -1,27 +1,5 @@
 [
  {
-  "id": "https://nplus1.ru/news/2026/12/17/ebola-vaccine-works-long",
-  "title": "Антитела к эболавирусу Заир сохранились через пять лет после вакцинации",
-  "title_ru": "",
-  "post": "Исследование показало, что антитела к вирусу Эбола сохраняются в организме человека спустя пять лет после прививки. Это подтверждает долгосрочную эффективность вакцинации и дает надежду на более надежную защиту от опасной болезни.",
-  "summary": "Антитела к эболавирусу Заир сохранились через пять лет после вакцинации",
-  "image": "https://minio.nplus1.ru/app-images/media-revisions/1165727/68096d15-ba72-4b4c-a3ce-8199e0912084/6b22b4ecaf658_cover-share.png",
-  "link": "https://nplus1.ru/news/2026/12/17/ebola-vaccine-works-long",
-  "source": "N+1",
-  "lang": "ru",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "9bd8013e72515d6d",
-  "roots": [
-   "анти",
-   "вакц",
-   "посл",
-   "сохр",
-   "эбол"
-  ],
-  "queued_at": "2026-12-16T22:33:40+00:00"
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/us/a-new-jersey-couple-started-a-small-christmas-display-outside-their-home-in-2018-and-eventually-won-50000-on-a-television-show-they-have-now-expanded-into-their-backyard-with-around-75-animated-figures-across-the-property/articleshow/136782146.cms",
   "title": "NJ couple won $50k for Christmas display; now have 75 animated figures at home",
   "title_ru": "Пара украсила дом к Рождеству и получила награду",
@@ -67,32 +45,6 @@
    "weat"
   ],
   "queued_at": "2026-12-16T23:10:55+00:00"
- },
- {
-  "id": "news716655361",
-  "title": "Adding just one electron to copper ions creates a versatile catalyst that remains stable even in water",
-  "title_ru": "Ученые создали устойчивый катализатор для химических реакций",
-  "post": "Ученые создали новый твердый катализатор, который остается стабильным даже при контакте с водой. Это открытие позволяет эффективнее проводить химические реакции и повторно использовать материалы, что делает производство более экологичным и экономичным.",
-  "summary": "A research team led by Professor Nak Cheon Jeong of the Department of Physics and Chemistry at DGIST has successfully transformed a water-sensitive porous material known as a metal–organic framework (MOF) into a solid catalyst that can be reused in chemical reactions—even those involving water.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/adding-just-one-electr.jpg",
-  "link": "https://phys.org/news/2026-12-adding-electron-copper-ions-versatile.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "880c3a53f61eea3c",
-  "roots": [
-   "addi",
-   "cata",
-   "copp",
-   "crea",
-   "elec",
-   "rema",
-   "stab",
-   "vers",
-   "wate"
-  ],
-  "queued_at": "2026-12-17T00:51:10+00:00"
  },
  {
   "id": "https://tass.ru/obschestvo/28425751",
