@@ -1625,30 +1625,6 @@
   "queued_at": "2026-12-18T18:02:44+00:00"
  },
  {
-  "id": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-ipo-gives-america-its-new-richest-self-made-woman-the-39-year-old-who-has-pledged-to-donate-80-of-her-wealth/articleshow/136829709.cms",
-  "title": "Anthropic IPO gives America its new richest self-made woman, to donate 80% of her wealth",
-  "title_ru": "Соосновательница Anthropic стала самой богатой self-made женщиной США и пообещала отдать 80% состояния",
-  "post": "Даниэла Амодей стала самой богатой женщиной США, заработавшей состояние самостоятельно. После выхода компании Anthropic на биржу она пообещала направить 80% своих активов на благотворительные цели.",
-  "summary": "Daniela Amodei's fortune rose after Anthropic listed, making her America's richest self-made woman, according to estimates. Anthropic listed in November 2026 at $1.5 trillion, and its market value later exceeded $1.7 trillion. Amodei holds about 1.4 per cent of Anthropic, with a fortune of roughly $32 billion. Anthropic's founders pledged 80 per cent of their company wealth to philanthropy through charitable donations.",
-  "image": "https://static.toiimg.com/photo/msid-136829736,imgsize-291808.cms",
-  "link": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-ipo-gives-america-its-new-richest-self-made-woman-the-39-year-old-who-has-pledged-to-donate-80-of-her-wealth/articleshow/136829709.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "d87547934a31d725",
-  "roots": [
-   "amer",
-   "anth",
-   "dona",
-   "give",
-   "rich",
-   "weal",
-   "woma"
-  ],
-  "queued_at": "2026-12-18T18:32:27+00:00"
- },
- {
   "id": "https://tass.ru/ekonomika/28434051",
   "title": "Claude помог найти критическую брешь в Google Chrome и \"Яндекс Браузере\"",
   "title_ru": "",
@@ -1836,5 +1812,52 @@
    "опух"
   ],
   "queued_at": "2026-12-19T03:32:12+00:00"
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/18/sledy-kolleg-vekovoy-davnosti-nashli-arheologi-pri-raskopkah-drevnego-gorodischa-v-rossii/",
+  "title": "Следы коллег вековой давности нашли археологи при раскопках древнего городища в России",
+  "title_ru": "",
+  "post": "Археологи обнаружили артефакты, оставленные их предшественниками сто лет назад во время раскопок древнего городища. Эта находка стала своеобразным приветом из прошлого для современных исследователей.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/18/20/20261218203038971/pic_544a6a7e2551625fc2a53579f825a86c.jpg",
+  "link": "https://lenta.ru/news/2026/12/18/sledy-kolleg-vekovoy-davnosti-nashli-arheologi-pri-raskopkah-drevnego-gorodischa-v-rossii/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "1524b55f40a3ffe2",
+  "roots": [
+   "архе",
+   "веко",
+   "горо",
+   "давн",
+   "древ",
+   "колл",
+   "нашл",
+   "раск",
+   "след"
+  ],
+  "queued_at": "2026-12-19T04:02:34+00:00"
+ },
+ {
+  "id": "https://tass.ru/kultura/28434483",
+  "title": "В Мехико открылась выставка российских платков",
+  "title_ru": "",
+  "post": "Выставка знакомит жителей Мексики с традициями русского декоративно-прикладного искусства. Экспозиция призвана стать площадкой для диалога культур двух стран.",
+  "summary": "Экспозицию посвятили диалогу культур двух стран",
+  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261219/9659985.jpg",
+  "link": "https://tass.ru/kultura/28434483",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "f5e87ba8ff2f0450",
+  "roots": [
+   "выст",
+   "мехи",
+   "откр",
+   "плат"
+  ],
+  "queued_at": "2026-12-19T04:02:34+00:00"
  }
 ]
