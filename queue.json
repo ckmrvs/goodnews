@@ -1,52 +1,5 @@
 [
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/a-new-jersey-couple-started-a-small-christmas-display-outside-their-home-in-2018-and-eventually-won-50000-on-a-television-show-they-have-now-expanded-into-their-backyard-with-around-75-animated-figures-across-the-property/articleshow/136782146.cms",
-  "title": "NJ couple won $50k for Christmas display; now have 75 animated figures at home",
-  "title_ru": "Пара украсила дом к Рождеству и получила награду",
-  "post": "Семейная пара из Нью-Джерси превратила свой дом в настоящую сказку, установив 75 анимированных фигур. За свое праздничное оформление они получили награду в 50 тысяч долларов.",
-  "summary": "A New Jersey couple who won $50,000 on ABC'sThe Great Christmas Light Fightin 2024 have expanded their Frostland Village Christmas display. Their Pitman home now features a Dickens-inspired front yard and a newly opened North Pole-themed backyard, with around 75 animated figures across the property.",
-  "image": "https://static.toiimg.com/photo/msid-136785094,imgsize-142662.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/a-new-jersey-couple-started-a-small-christmas-display-outside-their-home-in-2018-and-eventually-won-50000-on-a-television-show-they-have-now-expanded-into-their-backyard-with-around-75-animated-figures-across-the-property/articleshow/136782146.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "139b344afe19ad29",
-  "roots": [
-   "anim",
-   "chri",
-   "coup",
-   "disp",
-   "figu"
-  ],
-  "queued_at": "2026-12-16T23:10:55+00:00"
- },
- {
-  "id": "news716640095",
-  "title": "Semiconductor technology heads into space aboard new European weather satellite",
-  "title_ru": "Новые технологии помогут точнее предсказывать погоду",
-  "post": "На орбиту отправится новый европейский метеоспутник с передовыми полупроводниками. Эти технологии позволят собирать более точные данные об атмосфере Земли для качественных прогнозов погоды.",
-  "summary": "The European weather satellite Metop-SGB1 is set to launch in the coming days, carrying advanced semiconductor components developed and manufactured at Chalmers University of Technology. The technology will help collect vital data about Earth's atmosphere, contributing to more accurate weather forecasts and a better understanding of climate change.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-semiconductor-tech.jpg",
-  "link": "https://phys.org/news/2026-12-semiconductor-technology-space-aboard-european.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "eddf4b95b15c0c6e",
-  "roots": [
-   "aboa",
-   "euro",
-   "head",
-   "sate",
-   "semi",
-   "spac",
-   "tech",
-   "weat"
-  ],
-  "queued_at": "2026-12-16T23:10:55+00:00"
- },
- {
   "id": "https://tass.ru/obschestvo/28425751",
   "title": "Новогоднюю елку в Кремле бесплатно посетят несколько десятков тысяч детей",
   "title_ru": "",
@@ -1298,31 +1251,6 @@
    "усло"
   ],
   "queued_at": "2026-12-19T05:32:27+00:00"
- },
- {
-  "id": "https://www.goodnewsnetwork.org/?p=244958",
-  "title": "She Received 500,000 Christmas Cards as a Dying Wish – Then Lived to Tell the Story 66 Years Later",
-  "title_ru": "Девочка, которой прислали полмиллиона открыток, жива спустя 66 лет",
-  "post": "В 1960 году девятилетняя Дороти Риджуэй, считавшаяся неизлечимо больной, попросила прислать ей рождественские открытки. Ей пришло более полумиллиона писем со всего мира, и спустя 66 лет выяснилось, что она жива и здорова.",
-  "summary": "In 1960, 9-year-old Dorothy Ridgeway was thought to be dying, and she said she wanted Christmas cards. More than half a million arrived from around the world. Sixty-six years later, Virginia WSLS 10 Anchor John Carlin, wondered what had become of Dorothy and asked viewers on Facebook if they knew. Her older sister, Polly Vincent, […] The post She Received 500,000 Christmas Cards as a Dying Wish – Then Lived to Tell the Story 66 Years Later appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "41e8ffd904e72caa",
-  "roots": [
-   "card",
-   "chri",
-   "dyin",
-   "late",
-   "live",
-   "rece",
-   "stor",
-   "year"
-  ],
-  "queued_at": "2026-12-19T11:32:18+00:00"
  },
  {
   "id": "https://www.sports.ru/hockey/1117478865-ovechkin-vmeste-s-fanatami-vashingtona-sobral-pochti-700-igrushek-mens.html",
