@@ -1,27 +1,5 @@
 [
  {
-  "id": "news716636587",
-  "title": "Lower-cost nanomanufacturing may transform medical devices",
-  "title_ru": "Новая технология удешевит производство медицинских устройств",
-  "post": "Разработана новая технология производства, которая позволит значительно снизить стоимость медицинских датчиков и устройств. Это сделает современную диагностику и лечение доступнее для большего числа людей.",
-  "summary": "Researchers from RMIT University have helped map the future of a manufacturing technology that could dramatically reduce the cost of producing next-generation medical devices, sensors and optical technologies. Published in Nature Photonics, the article examines advances in upconversion laser nanofabrication (UC-LN), an approach that could enable ultraprecise nanoscale manufacturing using far less expensive methods than existing techniques.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/lower-cost-nanomanufac.jpg",
-  "link": "https://phys.org/news/2026-12-nanomanufacturing-medical-devices.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "777e19c825d92add",
-  "roots": [
-   "devi",
-   "lowe",
-   "medi",
-   "nano",
-   "tran"
-  ],
-  "queued_at": "2026-12-16T21:11:18+00:00"
- },
- {
   "id": "https://nplus1.ru/news/2026/12/17/ebola-vaccine-works-long",
   "title": "Антитела к эболавирусу Заир сохранились через пять лет после вакцинации",
   "title_ru": "",
@@ -1798,28 +1776,6 @@
    "driv",
    "powe",
    "sola"
-  ],
-  "queued_at": "2026-12-19T19:32:28+00:00"
- },
- {
-  "id": "https://tass.ru/sport/28435719",
-  "title": "Свищев назвал отличными результаты российских сноубордистов на Кубке мира",
-  "title_ru": "Российские сноубордисты завоевали три медали на Кубке мира",
-  "post": "Российские сноубордисты успешно выступили на этапе Кубка мира в Давосе, завоевав три медали.",
-  "summary": "На соревнованиях в Давосе они завоевали три медали",
-  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261219/9661175.jpg",
-  "link": "https://tass.ru/sport/28435719",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "40fdf83b7e66422a",
-  "roots": [
-   "кубк",
-   "отли",
-   "резу",
-   "свищ",
-   "сноу"
   ],
   "queued_at": "2026-12-19T19:32:28+00:00"
  },
