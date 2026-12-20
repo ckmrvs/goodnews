@@ -1172,27 +1172,6 @@
   "queued_at": "2026-12-20T12:02:29+00:00"
  },
  {
-  "id": "https://lenta.ru/news/2026/12/20/naydeny-tri-propavshie-sestry-iz-rossiyskogo-regiona/",
-  "title": "Найдены три пропавшие сестры из российского региона",
-  "title_ru": "",
-  "post": "В одном из российских регионов успешно завершились поиски трех пропавших сестер. Девочки найдены живыми, их жизни и здоровью ничего не угрожает.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/20/14/20261220144301806/pic_a2b35e462659bd0e0f1653b099c36407.jpg",
-  "link": "https://lenta.ru/news/2026/12/20/naydeny-tri-propavshie-sestry-iz-rossiyskogo-regiona/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "общество",
-  "score": 10.0,
-  "fingerprint": "a6a9fafa33028dff",
-  "roots": [
-   "найд",
-   "проп",
-   "реги",
-   "сест"
-  ],
-  "queued_at": "2026-12-20T13:32:24+00:00"
- },
- {
   "id": "https://lenta.ru/news/2026/12/20/manul-timofey-zavershil-zazhirovku/",
   "title": "Манул Тимофей завершил зажировку",
   "title_ru": "Манул Тимофей набрал зимний вес",
@@ -1262,5 +1241,26 @@
    "хозя"
   ],
   "queued_at": "2026-12-20T16:01:36+00:00"
+ },
+ {
+  "id": "news716791475",
+  "title": "New shrew found hiding out in the Rockies",
+  "title_ru": "В США впервые за 90 лет открыли новый вид млекопитающего",
+  "post": "В Скалистых горах США биологи обнаружили новый вид землеройки. Это первое открытие нового наземного млекопитающего в стране за последние 90 лет. Зверек весит меньше пятицентовой монеты и имеет длину всего 7,6 сантиметра.",
+  "summary": "All of 3 inches (7.6 centimeters) from nose to rump and lighter than a nickel, a tiny new species of shrew has been found in the southern Rocky Mountains, the first land mammal discovered in the United States in nearly nine decades.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/named-after-the-ute-wo.jpg",
+  "link": "https://phys.org/news/2026-12-shrew-rockies.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 9.0,
+  "fingerprint": "37056b5873b8a001",
+  "roots": [
+   "foun",
+   "hidi",
+   "rock",
+   "shre"
+  ],
+  "queued_at": "2026-12-20T16:32:18+00:00"
  }
 ]
