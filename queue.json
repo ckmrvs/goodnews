@@ -1125,5 +1125,49 @@
    "стра"
   ],
   "queued_at": "2026-12-20T22:32:26+00:00"
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o#1",
+  "title": "Ancient woodland purchase expands nature reserve",
+  "title_ru": "В Великобритании расширили площадь природного заповедника",
+  "post": "Фонд дикой природы Кента приобрел участок древнего леса для расширения заповедника. Это решение поможет местной экосистеме восстановиться и обеспечит животным больше пространства для жизни.",
+  "summary": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccb8/live/a9e5f310-fbc3-11f1-9370-d5018922a27d.jpg",
+  "link": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Наука",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "52a506279ffa5759",
+  "roots": [
+   "anci",
+   "expa",
+   "natu",
+   "purc",
+   "rese",
+   "wood"
+  ],
+  "queued_at": "2026-12-20T23:02:27+00:00"
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/20/manul-timofey-zavershil-zazhirovku/",
+  "title": "Манул Тимофей завершил зажировку",
+  "title_ru": "Манул Тимофей завершил подготовку к зиме",
+  "post": "Манул Тимофей из Московского зоопарка завершил процесс накопления жира перед зимой. Теперь он готов к холодам и переходит на зимний режим жизни.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/20/11/20261220115346729/pic_d21b013f1ee594d3f01e07cb0e77f862.jpg",
+  "link": "https://lenta.ru/news/2026/12/20/manul-timofey-zavershil-zazhirovku/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "животные",
+  "score": 7.0,
+  "fingerprint": "21d8f5cf56632a46",
+  "roots": [
+   "заве",
+   "зажи",
+   "ману",
+   "тимо"
+  ],
+  "queued_at": "2026-12-20T23:02:27+00:00"
  }
 ]
