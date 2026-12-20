@@ -1,30 +1,5 @@
 [
  {
-  "id": "23afcbe4336c0eab402fe998267d157a",
-  "title": "Шведские инженеры Asko уместили стирку, сушку, глажку и шкаф на площади всего 0,76 кв. м",
-  "title_ru": "Компактная система для ухода за одеждой на 0,76 кв. м",
-  "post": "Шведские инженеры разработали компактный модуль, который объединяет стиральную и сушильную машины, гладильную доску и шкаф. Вся система занимает менее одного квадратного метра, что удобно для владельцев небольших квартир.",
-  "summary": "Вертикальный модуль с выдвижной гладильной доской и сушильным шкафом рассчитан на тесные городские квартиры и небольшие ванные. Шведский производитель бытовой техники Asko представил модульную систему ухода за одеждой Scandinavian Laundry Care 2.0, которая объединяет все этапы обработки белья в одном вертикальном блоке. Инженеры скомпоновали стиральную и сушильную машины, сушильный шкаф и выдвижные аксессуары так, чтобы вся конструкция занимала всего 0,76 кв. м пола. Решение ориентировано на современные городские квартиры, где выделить отдельную хозяйственную комнату невозможно. Ключевым элементом комплекса стала стиральная машина с технологией Steel Seal, в которой полностью отсутствует привычная резиновая манжета люка. В обычных машинках именно в складках резины годами скапливаются влага, грязь и плесень, что особенно неприятно для аллергиков и людей с астмой. Шведские специалисты заменили резину прочным стальным уплотнением, а для снижения вибраций поставили усиленную подвеску Quattro Construction 2.0 и моторизованный замок, плотно притягивающий дверцу. Второй ярус занимает сушильная машина с системой Butterfly Drying, в барабане которой специальные лопасти аккуратно перекладывают вещи по траектории восьмерки. Если датчики влажности замечают, что простыни или пододеяльники сбились в ком, система Bundle Guard временно меняет направление вращения и распутывает белье. Нижний ворсовый фильтр очищается самостоятельно, смывая скопившуюся пыль конденсатом, собранным во время цикла сушки. Для деликатных тканей вроде шелка, а также тяжелых зимних курток, перчаток и мокрой обуви в состав комплекса включили отдельный сушильный шкаф со съемными полками и держателями. Между установленными в колонну машинами или под ними прячутся выдвижные модули Hidden Helpers. Среди них есть складная гладильная доска, полка для сортировки чистых вещей, корзины для белья и ящики для хранения моющих средств.",
-  "image": "https://resizer.mail.ru/p/5d8232f7-5092-5713-89a1-a9f70a158cdd/AQAXY2JskVm_abny7BsV37EpWrnoE0CegKwKFdkhCeZ4l2VZVqvpjjJbw_iA1bvJV2yoEYoIiYm94kEBuYVp7TpBCsg.jpg",
-  "link": "https://hi-tech.mail.ru/news/163802-shvedskie-inzhenery-asko-umestili-stirku-sushku-glazhku-i-shkaf-na-ploshadi-vsego-076-kv-m/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "c507c8b96f707a64",
-  "roots": [
-   "всег",
-   "глаж",
-   "инже",
-   "площ",
-   "стир",
-   "сушк",
-   "умес",
-   "швед"
-  ],
-  "queued_at": "2026-12-17T21:03:03+00:00"
- },
- {
   "id": "news716707304",
   "title": "Combining treatments may help patients gain quicker control of lupus",
   "title_ru": "Новый метод лечения волчанки помогает снизить прием стероидов",
@@ -1103,5 +1078,53 @@
    "снеж"
   ],
   "queued_at": "2026-12-20T19:59:21+00:00"
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-21/girl-wins-humanitarian-award-for-helping-crocodile-attack-victim/107476948",
+  "title": "Darwin girl wins humanitarian award for helping croc attack survivor open up",
+  "title_ru": "Девочка получила награду за помощь сверстнику, пережившему нападение крокодила",
+  "post": "Девятилетняя девочка из Дарвина получила гуманитарную награду за помощь 13-летнему подростку. Она помогла ему преодолеть психологическую травму после нападения крокодила, просто став для него надежным другом.",
+  "summary": "A nine-year-old Darwin girl has been recognised with a humanitarian award for helping a crocodile attack survivor, aged 13, open up about the trauma of his ordeal.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/50a07b8e50405443fac21396f046f2bd?impolicy=wcms_crop_resize&cropH=1152&cropW=2048&xPos=0&yPos=101&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-21/girl-wins-humanitarian-award-for-helping-crocodile-attack-victim/107476948",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "d8a3547a20a039e4",
+  "roots": [
+   "atta",
+   "awar",
+   "darw",
+   "help",
+   "huma",
+   "surv"
+  ],
+  "queued_at": "2026-12-20T21:05:24+00:00"
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245076",
+  "title": "Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars",
+  "title_ru": "NASA показало космические объекты, похожие на новогодние украшения",
+  "post": "NASA опубликовало праздничную подборку снимков из космоса. На кадрах, сделанных телескопом «Чандра», запечатлены области звездообразования, которые по форме напоминают рождественскую елку, ангела и оленя.",
+  "summary": "A festive new collection of images unveiled from NASA’s Chandra and other telescopes is providing cheerful greetings of the season. The seasonal showcase released Wednesday features four star-forming regions of the universe that resemble familiar Christmas sights. The four cosmic images evoke a snow angel, a red-nosed reindeer, and a Christmas tree, with their unusual […] The post Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "космос",
+  "score": 8.0,
+  "fingerprint": "0df9d554bee490db",
+  "roots": [
+   "ange",
+   "chri",
+   "eart",
+   "gree",
+   "rein",
+   "seas",
+   "star",
+   "unve"
+  ],
+  "queued_at": "2026-12-20T21:05:24+00:00"
  }
 ]
