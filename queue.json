@@ -1580,26 +1580,71 @@
   "queued_at": "2026-12-20T00:32:55+00:00"
  },
  {
-  "id": "https://www.abc.net.au/news/2026-12-20/unmarked-veteran-graves-margaret-river/107489504",
-  "title": "Unknown no more, war veterans honoured with plaques on their bare graves",
-  "title_ru": "В Австралии установили имена 19 ветеранов на безымянных могилах",
-  "post": "Исследовательница обнаружила 19 могил участников мировых войн, которые оставались безымянными. Теперь на местах захоронений на кладбище Маргарет-Ривер установили памятные таблички с именами героев.",
-  "summary": "Pauline Graves was researching the Margaret River Cemetery and its records when she discovered 19 veterans of the world wars in unmarked plots.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/428390a630bb8af9b9be1f38beace788?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=2&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2026-12-20/unmarked-veteran-graves-margaret-river/107489504",
-  "source": "ABC Australia",
+  "id": "https://www.bbc.co.uk/news/articles/credq33yx69vo#1",
+  "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+  "title_ru": "Бывший ребенок-рабочий представил коллекцию на Неделе моды в Париже",
+  "post": "Аббас Мандегар, в детстве работавший на тяжелом производстве, представил свои работы на Неделе моды в Париже. Дизайнер создает необычные наряды из инструментов, которыми пользовался в юности, когда пытался выбраться из нищеты.",
+  "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45c6/live/b0dffca0-f95d-11f1-a11e-7d1d67700488.jpg",
+  "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC",
   "lang": "en",
-  "category": "общество",
+  "category": "культура",
   "score": 9.0,
-  "fingerprint": "4b0ec15a107243a9",
+  "fingerprint": "3370f5a104dcfe78",
   "roots": [
-   "grav",
-   "hono",
-   "plaq",
-   "thei",
-   "unkn",
-   "vete"
+   "chil",
+   "labo",
+   "outf",
+   "spik",
+   "tool",
+   "unse"
   ],
-  "queued_at": "2026-12-20T02:32:21+00:00"
+  "queued_at": "2026-12-20T03:32:21+00:00"
+ },
+ {
+  "id": "https://nplus1.ru/news/2026/12/18/mites-vs-cancer",
+  "title": "Кожные клещи помогли мышам ответить на иммунотерапию",
+  "title_ru": "Кожные клещи помогли мышам лучше реагировать на иммунотерапию",
+  "post": "Исследователи выяснили, что присутствие определенных клещей на коже может повышать эффективность иммунотерапии у мышей. Это открытие может помочь в разработке новых методов лечения онкологических заболеваний в будущем.",
+  "summary": "Кожные клещи помогли мышам ответить на иммунотерапию",
+  "image": "https://minio.nplus1.ru/app-images/media-revisions/1166517/809b02b2-ca9f-485f-87dc-5ee02ee2a241/6b2526352e5de_cover-share.png",
+  "link": "https://nplus1.ru/news/2026/12/18/mites-vs-cancer",
+  "source": "N+1",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "e168c60c221761ed",
+  "roots": [
+   "имму",
+   "клещ",
+   "кожн",
+   "мыша",
+   "отве",
+   "помо"
+  ],
+  "queued_at": "2026-12-20T03:32:21+00:00"
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po#1",
+  "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+  "title_ru": "Сидней примет экологическую премию Earthshot Prize в 2027 году",
+  "post": "Премия Earthshot Prize, учрежденная принцем Уильямом, пройдет в Сиднее в 2027 году. Награда вручается за лучшие решения в области защиты окружающей среды и борьбы с климатическими изменениями.",
+  "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg",
+  "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+  "source": "BBC",
+  "lang": "en",
+  "category": "природа",
+  "score": 7.0,
+  "fingerprint": "daf41bb09bfdb3fe",
+  "roots": [
+   "eart",
+   "envi",
+   "priz",
+   "sydn",
+   "will"
+  ],
+  "queued_at": "2026-12-20T03:32:21+00:00"
  }
 ]
