@@ -726,29 +726,6 @@
   "queued_at": "2026-12-18T17:02:45+00:00"
  },
  {
-  "id": "news716809150",
-  "title": "Lab-grown brain cells reveal new clue to genetic epilepsy",
-  "title_ru": "Выращенные в лаборатории клетки мозга помогли раскрыть тайну эпилепсии",
-  "post": "Ученые создали трехмерные модели тканей мозга из стволовых клеток, чтобы изучить развитие эпилепсии. Этот метод позволил обнаружить новые детали того, как генетические особенности нарушают работу нейронов, что открывает путь к поиску новых способов лечения.",
-  "summary": "Researchers have developed a new way to study early brain development, revealing a potential clue as to how a genetic form of epilepsy disrupts brain activity. The Michigan Medicine team used human stem cells to grow small, three-dimensional models of developing brain tissue called organoids. These specific organoids produce interneurons, inhibitory cells that act as the brain's \"brakes,\" helping keep electrical activity under control.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/lab-grown-brain-cells.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-lab-grown-brain-cells-reveal.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "4babf1c5316711dc",
-  "roots": [
-   "brai",
-   "cell",
-   "epil",
-   "gene",
-   "grow",
-   "reve"
-  ],
-  "queued_at": "2026-12-18T17:32:40+00:00"
- },
- {
   "id": "news716798717",
   "title": "Sound waves and milling turn zinc and water into nanoparticles at ultra-high concentrations",
   "title_ru": "Ученые научились создавать наночастицы с помощью звуковых волн",
@@ -1267,5 +1244,27 @@
    "shor"
   ],
   "queued_at": "2026-12-20T17:02:05+00:00"
+ },
+ {
+  "id": "news716821175",
+  "title": "New and long-lost sea slug species discovered beneath the waters of a busy Sicilian port",
+  "title_ru": "В оживленном порту Сицилии нашли новые виды морских слизней",
+  "post": "Ученые обнаружили несколько видов морских слизней в оживленном порту Сиракуз на Сицилии. Исследование показало, что даже в местах с активным судоходством сохраняется удивительное биологическое разнообразие.",
+  "summary": "Syracuse is a busy port on the southeastern coast of Sicily with commercial ships, pleasure yachts and fishing boats all passing through its waters. There is plenty going on beneath the waves too, as a recent survey of the port's sea slugs revealed.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-and-long-lost-sea.jpg",
+  "link": "https://phys.org/news/2026-12-lost-sea-slug-species-beneath.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "животные",
+  "score": 7.0,
+  "fingerprint": "45336600c137c807",
+  "roots": [
+   "bene",
+   "disc",
+   "sici",
+   "spec",
+   "wate"
+  ],
+  "queued_at": "2026-12-20T17:32:09+00:00"
  }
 ]
