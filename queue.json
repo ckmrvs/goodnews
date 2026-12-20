@@ -1,30 +1,5 @@
 [
  {
-  "id": "https://tass.ru/obschestvo/28427681",
-  "title": "Программу выплат на жилье молодым семьям расширили в Смоленской области",
-  "title_ru": "",
-  "post": "В Смоленской области расширили программу поддержки молодых семей. В этом году помощь в улучшении жилищных условий получили 41 семья, среди которых многодетные и семьи участников СВО.",
-  "summary": "В 2026 году поддержку получила 41 семья, включая 13 многодетных и 8 семей участников СВО",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28427681",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "fa9aef1c2ff4557b",
-  "roots": [
-   "выпл",
-   "жиль",
-   "моло",
-   "обла",
-   "прог",
-   "расш",
-   "семь",
-   "смол"
-  ],
-  "queued_at": "2026-12-17T11:47:09+00:00"
- },
- {
   "id": "news716707457",
   "title": "Weight loss success takes more than medication, study finds",
   "title_ru": "Успешное похудение зависит не только от таблеток",
@@ -1508,25 +1483,26 @@
   "queued_at": "2026-12-20T09:05:24+00:00"
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/meet-simran-kaur-the-minnesota-student-who-maintained-a-4-0-gpa-skipped-sixth-grade-and-won-second-place-at-the-regeneron-international-science-and-engineering-fair-how-she-secured-admission-to-mit-at-17/articleshow/136878567.cms",
-  "title": "Minnesota teen skipped sixth grade, maintained 4.0 GPA; gets into MIT at 17",
-  "title_ru": "17-летняя школьница поступила в MIT благодаря разработке ИИ для помощи людям с аутизмом",
-  "post": "17-летняя Симран Каур из Миннесоты поступила в MIT, пропустив шестой класс и сохранив высший балл в учебе. Девушка также разработала ИИ-технологию для помощи людям с аутизмом, вдохновившись примером своей сестры.",
-  "summary": "Simran Kaur chose Minnetonka High School for its research opportunities and developed AI-based assistive technology for people with autism, inspired by her sister Amrita. Her project earned second place in behavioural and social sciences at the Regeneron International Science Fair, helping her gain admission to MIT. This autumn, she will study artificial intelligence and decision-making, with hopes of using AI to tackle climate change.",
-  "image": "https://static.toiimg.com/photo/msid-136878689,imgsize-107030.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/meet-simran-kaur-the-minnesota-student-who-maintained-a-4-0-gpa-skipped-sixth-grade-and-won-second-place-at-the-regeneron-international-science-and-engineering-fair-how-she-secured-admission-to-mit-at-17/articleshow/136878567.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "дети",
-  "score": 9.0,
-  "fingerprint": "0d1b95eaf0a5aaba",
+  "id": "https://tass.ru/obschestvo/28436575",
+  "title": "Путин подарил PlayStation мальчику - участнику \"Елки желаний\"",
+  "title_ru": "",
+  "post": "Президент исполнил желание мальчика, подарив ему игровую приставку. Подарок был вручен в рамках благотворительной акции Елка желаний.",
+  "summary": "Глава государства поговорил с мальчиком по телефону 16 декабря",
+  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261220/9661851.jpg",
+  "link": "https://tass.ru/obschestvo/28436575",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "de6bbaac03c31c55",
   "roots": [
-   "grad",
-   "main",
-   "minn",
-   "sixt",
-   "skip"
+   "play",
+   "жела",
+   "маль",
+   "пода",
+   "пути",
+   "учас"
   ],
-  "queued_at": "2026-12-20T10:00:06+00:00"
+  "queued_at": "2026-12-20T12:02:29+00:00"
  }
 ]
