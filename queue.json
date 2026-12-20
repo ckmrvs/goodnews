@@ -1081,31 +1081,6 @@
   "queued_at": "2026-12-20T21:05:24+00:00"
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=245076",
-  "title": "Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars",
-  "title_ru": "NASA показало космические объекты, похожие на новогодние украшения",
-  "post": "NASA опубликовало праздничную подборку снимков из космоса. На кадрах, сделанных телескопом «Чандра», запечатлены области звездообразования, которые по форме напоминают рождественскую елку, ангела и оленя.",
-  "summary": "A festive new collection of images unveiled from NASA’s Chandra and other telescopes is providing cheerful greetings of the season. The seasonal showcase released Wednesday features four star-forming regions of the universe that resemble familiar Christmas sights. The four cosmic images evoke a snow angel, a red-nosed reindeer, and a Christmas tree, with their unusual […] The post Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "космос",
-  "score": 8.0,
-  "fingerprint": "0df9d554bee490db",
-  "roots": [
-   "ange",
-   "chri",
-   "eart",
-   "gree",
-   "rein",
-   "seas",
-   "star",
-   "unve"
-  ],
-  "queued_at": "2026-12-20T21:05:24+00:00"
- },
- {
   "id": "https://lenta.ru/news/2026/12/21/ispanskie-uchenye-50-dney-shli-vglub-antarktidy-i-natknulis-na-byust-lenina/",
   "title": "Испанские ученые 50 дней шли вглубь Антарктиды и наткнулись на бюст Ленина",
   "title_ru": "",
@@ -1126,5 +1101,29 @@
    "натк"
   ],
   "queued_at": "2026-12-20T21:32:12+00:00"
+ },
+ {
+  "id": "https://tass.ru/mezhdunarodnaya-panorama/28437079",
+  "title": "Венгрия стала самой оптимистичной страной Европы в 2026 году по опросу Ipsos",
+  "title_ru": "",
+  "post": "Согласно опросу Ipsos, 84% жителей Венгрии с оптимизмом смотрят в будущее и ожидают, что наступающий год станет для них лучше предыдущего.",
+  "summary": "Согласно исследованию, 84% венгров ожидают, что 2027 год \"станет лично для них лучше уходящего\"",
+  "image": "",
+  "link": "https://tass.ru/mezhdunarodnaya-panorama/28437079",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "35d9ff9f65bc17f5",
+  "roots": [
+   "ipso",
+   "венг",
+   "евро",
+   "опро",
+   "опти",
+   "само",
+   "стра"
+  ],
+  "queued_at": "2026-12-20T22:32:26+00:00"
  }
 ]
