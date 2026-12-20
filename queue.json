@@ -1,80 +1,5 @@
 [
  {
-  "id": "news716707304",
-  "title": "Combining treatments may help patients gain quicker control of lupus",
-  "title_ru": "Новый метод лечения волчанки помогает снизить прием стероидов",
-  "post": "Комбинированная терапия помогает быстрее взять под контроль симптомы волчанки. Новый подход позволяет пациентам эффективнее справляться с болезнью и при этом снизить дозировку стероидных препаратов.",
-  "summary": "Combining two existing treatments commonly used for severe lupus provides improved control of the illness and allows for reduced steroid exposure, suggests new UCL and UCLH-led research.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/anti-inflammatory-drug.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-combining-treatments-patients-gain-quicker.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "242c21ccc3e95971",
-  "roots": [
-   "comb",
-   "cont",
-   "lupu",
-   "pati",
-   "quic",
-   "trea"
-  ],
-  "queued_at": "2026-12-17T23:32:12+00:00"
- },
- {
-  "id": "news716744041",
-  "title": "Fossil burrow in Germany yields nearly complete tetrapod skeleton from 294 million years ago",
-  "title_ru": "В Германии нашли скелет древнего ящера в его норе",
-  "post": "В Германии нашли почти полный скелет диадекта возрастом 294 миллиона лет. Останки метрового существа обнаружили внутри окаменевшей норы, что дает ученым уникальную возможность изучить поведение древних наземных позвоночных.",
-  "summary": "An extraordinary fossil discovery at the Bromacker fossil site in Thuringia offers new insights into the behavior of early tetrapods: the skeleton of an approximately one-meter-long Diadectes absitus was discovered in the fossilized fill of a burrow. The find shows that large terrestrial vertebrates were using burrows and underground chambers as early as 294 million years ago—around 40 million years earlier than previously documented by comparable fossils.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/bromacker-early-tetrap-1.jpg",
-  "link": "https://phys.org/news/2026-12-fossil-burrow-germany-yields-tetrapod.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "5ffe45f7d47fffa4",
-  "roots": [
-   "burr",
-   "comp",
-   "foss",
-   "germ",
-   "mill",
-   "near",
-   "skel",
-   "tetr",
-   "year",
-   "yiel"
-  ],
-  "queued_at": "2026-12-17T23:32:12+00:00"
- },
- {
-  "id": "https://tass.ru/obschestvo/28430053",
-  "title": "\"Совет матерей\" предложил обеспечить одиноким родителям право на социальных нянь",
-  "title_ru": "Одиноким родителям предложили помощь социальных нянь",
-  "post": "В России предложили ввести право на социальных нянь для одиноких родителей. Также обсуждается инициатива по предоставлению путевок в санатории, где родитель сможет отдыхать и проходить оздоровление вместе с ребенком.",
-  "summary": "Председатель организации Татьяна Буцкая также считает, что необходимо выдавать путевки в санаторий для родителя вместе с ребенком",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28430053",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "38756f4ce7184c37",
-  "roots": [
-   "мате",
-   "обес",
-   "один",
-   "прав",
-   "пред",
-   "роди",
-   "сове",
-   "соци"
-  ],
-  "queued_at": "2026-12-17T23:32:12+00:00"
- },
- {
   "id": "https://lenta.ru/news/2026/12/18/nayden-sposob-lecheniya-zabolevaniy-glaz-bez-ukolov/",
   "title": "Найден способ лечения заболеваний глаз без уколов",
   "title_ru": "",
@@ -1009,30 +934,6 @@
    "wate"
   ],
   "queued_at": "2026-12-20T17:32:09+00:00"
- },
- {
-  "id": "3ed6f83552619ce83c2987e2c8577524",
-  "title": "На Северном Кавказе обнаружено поселение бронзового века с двухкомнатными землянками",
-  "title_ru": "",
-  "post": "В Карачаево-Черкесии археологи раскопали крупнейшее поселение майкопской культуры, датируемое IV тысячелетием до нашей эры. Специалисты обнаружили уникальные дома в форме восьмерки и тысячи фрагментов древней посуды.",
-  "summary": "Дома в форме восьмерки, 9000 фрагментов посуды и загадочные «дырявые» фишки. Что обнаружили археологи под будущим аэропортом «Архыз»? В Карачаево-Черкесии археологи обнаружили крупнейшее из известных на сегодняшний день поселений майкопской культуры. Люди жили здесь еще в IV тысячелетии до нашей эры. Находка может рассказать не только об их повседневной жизни, но и о связях Северного Кавказа с древними цивилизациями Месопотамии. Открытие сделали специалисты Института археологии РАН во время спасательных раскопок перед строительством аэропорта «Архыз». На территории более 150 тыс. кв. м исследователи изучили около 300 археологических объектов. Примерно 100 из них оказались остатками жилищ. Для сравнения: прежде археологам были известны около 20 поселений майкопской культуры, где обнаружили в общей сложности 62 постройки. При этом большинство памятников исследовали на сравнительно небольших участках площадью от 100 до 600 кв. м. Дома с двумя комнатами напоминали цифру 8 Раскопки у хутора Фроловский начались в июле 2026 года. Здесь нашли полуземлянки, хозяйственные ямы и производственные комплексы. Большинство жилищ состояло из одного помещения. Диаметр таких построек сверху достигал 3,6–4,6 м, а на уровне пола составлял 1,8–2,6 м. Пол находился на глубине от 0,4 до 1,2 м. Предположительно, жилые помещения заглубляли сильнее, чем хозяйственные. Особый интерес представляют двухзальные землянки. Они состояли из двух соединенных округлых помещений и действительно напоминали восьмерку. В первое, более компактное помещение диаметром 2,9–3,5 м, вел вход. Второе имело диаметр 3,2–4,6 м. Между комнатами находился проем, иногда дополненный каменной перегородкой.",
-  "image": "https://resizer.mail.ru/p/569f805a-81cf-5930-81e0-b76b1c2d4497/AQAK5rJFKGJZ9igm1ivXDWSxjbbEetlK4qbmnQNY19V8mfrKRmCIR0ExCPM9FKJwsoL7-zdA4ChthDn10xPqBvHlzv0.jpg",
-  "link": "https://hi-tech.mail.ru/news/163966-na-severnom-kavkaze-obnaruzheno-poselenie-bronzovogo-veka-s-dvuhkomnatnymi-zemlyankami/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "eb70e22dd77f6579",
-  "roots": [
-   "брон",
-   "двух",
-   "земл",
-   "кавк",
-   "обна",
-   "посе",
-   "севе"
-  ],
-  "queued_at": "2026-12-20T18:02:25+00:00"
  },
  {
   "id": "https://tass.ru/kosmos/28437057",
