@@ -1,27 +1,5 @@
 [
  {
-  "id": "6c62b4f8d56c51bcb04dd246bf4f128d",
-  "title": "Ученые связали время засыпания с притяжением Луны и Солнца",
-  "title_ru": "",
-  "post": "Ученые выяснили, что фазы Луны и Солнца могут влиять на наш сон. В дни пикового притяжения небесных тел время засыпания у людей может сдвигаться на несколько минут или даже десятков минут.",
-  "summary": "В дни, близкие к пику суммарного притяжения Луны и Солнца, участники исследования засыпали позже обычного. У некоторых время засыпания сдвигалось на десятки минут. В течение лунного месяца время засыпания у участников исследования сдвигалось на несколько минут, а у некоторых — на десятки минут, сообщает Space.com со ссылкой на ученых из Вашингтонского университета. За девять лет исследователи собрали данные о сне жителей нескольких общин коренного народа тоба (ком) в Аргентине и студентов в американском Сиэтле. Связь между режимом сна и лунным циклом прослеживалась и в общинах с электрическим освещением, и там, где его не было. Ученые заметили ту же закономерность даже в ярко освещенном по ночам Сиэтле. Многие участники спали меньше обычного как перед полнолунием, так и перед новолунием. Объяснить это одним лишь лунным светом не получалось, ведь в новолуние Луна не освещает Землю. Зато в обе эти фазы Солнце, Земля и Луна выстраиваются в одну линию, а их взаимное расположение усиливает гравитационное воздействие Луны и Солнца на Землю. Ученые рассчитали силу притяжения Луны и Солнца для каждого места и времени наблюдений. Затем проверили, повторяются ли изменения в режиме сна раз в лунный месяц и раз в половину лунного месяца. Исследователи также сравнили, насколько точно изменения времени засыпания совпадали с колебаниями силы притяжения и лунной освещенности.",
-  "image": "https://resizer.mail.ru/p/225b3bf0-2232-5c29-94e7-d0d5f32b3914/AQA4K6HTf0X4SqAvv9J_fnaZ86QTjEPwt2Hc8gBv5hOGrRr3hHEWq_YiW_PHsiA3CuFbligt6BMM8OQmGU25B3E7Ouw.jpg",
-  "link": "https://hi-tech.mail.ru/news/163702-uchenye-svyazali-vremya-zasypaniya-s-prityazheniem-luny-i-solntsa/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "06a34445356ee9f3",
-  "roots": [
-   "врем",
-   "засы",
-   "прит",
-   "связ",
-   "солн"
-  ],
-  "queued_at": "2026-12-17T09:47:06+00:00"
- },
- {
   "id": "https://tass.ru/obschestvo/28427681",
   "title": "Программу выплат на жилье молодым семьям расширили в Смоленской области",
   "title_ru": "",
@@ -1299,28 +1277,6 @@
   "queued_at": "2026-12-19T19:02:28+00:00"
  },
  {
-  "id": "news716819702",
-  "title": "Gliomas get their start through a twist in cell fate",
-  "title_ru": "Ученые нашли причину развития глиомы мозга",
-  "post": "Ученые выяснили, что мутация, вызывающая глиому, меняет судьбу клеток мозга. Это открытие может помочь в разработке новых методов лечения онкологии.",
-  "summary": "A mutation common in brain cancers known as gliomas drives their formation by switching cells' developmental fates, a preclinical study led by researchers in the Children's Medical Center Research Institute at UT Southwestern (CRI) shows. The findings, published in Science, could lead to new ways to fight gliomas, the most common primary brain cancers in adolescents and young adults.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/gliomas-get-their-star.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-gliomas-cell-fate.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "b38145fa0a69fb82",
-  "roots": [
-   "glio",
-   "star",
-   "thei",
-   "thro",
-   "twis"
-  ],
-  "queued_at": "2026-12-19T19:32:28+00:00"
- },
- {
   "id": "https://www.sports.ru/figure-skating/1117479818-aleksandra-trusova-koleno-xorosho-sejchas-uzhe-dazhe-ne-bolno-dazhe-v-.html",
   "title": "Александра Трусова: «Колено хорошо. Сейчас уже даже не больно, даже в аксель заходила – ничего не беспокоило»",
   "title_ru": "Александра Трусова рассказала о восстановлении после операции на колене",
@@ -1598,5 +1554,55 @@
    "эком"
   ],
   "queued_at": "2026-12-20T09:05:24+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/meet-simran-kaur-the-minnesota-student-who-maintained-a-4-0-gpa-skipped-sixth-grade-and-won-second-place-at-the-regeneron-international-science-and-engineering-fair-how-she-secured-admission-to-mit-at-17/articleshow/136878567.cms",
+  "title": "Minnesota teen skipped sixth grade, maintained 4.0 GPA; gets into MIT at 17",
+  "title_ru": "17-летняя школьница поступила в MIT благодаря разработке ИИ для помощи людям с аутизмом",
+  "post": "17-летняя Симран Каур из Миннесоты поступила в MIT, пропустив шестой класс и сохранив высший балл в учебе. Девушка также разработала ИИ-технологию для помощи людям с аутизмом, вдохновившись примером своей сестры.",
+  "summary": "Simran Kaur chose Minnetonka High School for its research opportunities and developed AI-based assistive technology for people with autism, inspired by her sister Amrita. Her project earned second place in behavioural and social sciences at the Regeneron International Science Fair, helping her gain admission to MIT. This autumn, she will study artificial intelligence and decision-making, with hopes of using AI to tackle climate change.",
+  "image": "https://static.toiimg.com/photo/msid-136878689,imgsize-107030.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/meet-simran-kaur-the-minnesota-student-who-maintained-a-4-0-gpa-skipped-sixth-grade-and-won-second-place-at-the-regeneron-international-science-and-engineering-fair-how-she-secured-admission-to-mit-at-17/articleshow/136878567.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "дети",
+  "score": 9.0,
+  "fingerprint": "0d1b95eaf0a5aaba",
+  "roots": [
+   "grad",
+   "main",
+   "minn",
+   "sixt",
+   "skip"
+  ],
+  "queued_at": "2026-12-20T10:00:06+00:00"
+ },
+ {
+  "id": "https://www.sports.ru/hockey/1117480920-doch-marshanda-sygrala-na-arene-floridy-vo-vremya-pereryva-matcha-nxl-.html",
+  "title": "Дочь Маршанда сыграла на арене «Флориды» во время перерыва матча НХЛ. Нападающий «Пантерс» наблюдал за ней со скамейки",
+  "title_ru": "Хоккеист НХЛ поддержал дочь во время её выступления на льду в перерыве матча",
+  "post": "Во время перерыва матча НХЛ нападающий «Флориды» Брэд Маршанд вышел на скамейку, чтобы поддержать свою дочь. Девочка участвовала в детском показательном выступлении на льду, а отец наблюдал за её игрой прямо во время рабочего дня.",
+  "summary": "Нападающий «Флориды» Брэд Маршанд воспользовался вторым перерывом матча НХЛ с « Калгари » (4:1), чтобы посмотреть игру своей дочери. Во время паузы хоккеист вернулся на скамейку и наблюдал за выступлением дочери в детском показательном матче в рамках программы Mites on Ice. Ру играла под номером 63, как и ее отец. Фото: скриншот трансляции",
+  "image": "",
+  "link": "https://www.sports.ru/hockey/1117480920-doch-marshanda-sygrala-na-arene-floridy-vo-vremya-pereryva-matcha-nxl-.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "5aece76bd43d0066",
+  "roots": [
+   "арен",
+   "врем",
+   "марш",
+   "матч",
+   "набл",
+   "напа",
+   "пант",
+   "пере",
+   "скам",
+   "сыгр",
+   "флор"
+  ],
+  "queued_at": "2026-12-20T10:00:06+00:00"
  }
 ]
