@@ -1,30 +1,5 @@
 [
  {
-  "id": "https://www.abc.net.au/news/2026-12-18/how-seabirds-could-help-track-maritime-crime/107479298",
-  "title": "Scientists tracking seabirds stumble across potential new surveillance weapon",
-  "title_ru": "Ученые случайно нашли способ выявлять морские преступления с помощью птиц",
-  "post": "Ученые, которые крепили миниатюрные аудиорекордеры на морских птиц для изучения их поведения, обнаружили, что устройства могут фиксировать звуки незаконной деятельности в море. Это неожиданное решение поможет лучше отслеживать преступления в океане.",
-  "summary": "Researchers who planted mini audio recorders on seabirds for conservation purposes might have unlocked a new way to detect maritime crime.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/601b40a75b8a2a4895248cf8fa812c2f?impolicy=wcms_crop_resize&cropH=864&cropW=1536&xPos=0&yPos=0&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2026-12-18/how-seabirds-could-help-track-maritime-crime/107479298",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "1a4f3eaff0f0f5f4",
-  "roots": [
-   "acro",
-   "pote",
-   "scie",
-   "seab",
-   "stum",
-   "surv",
-   "trac",
-   "weap"
-  ],
-  "queued_at": "2026-12-17T18:32:17+00:00"
- },
- {
   "id": "https://nplus1.ru/news/2026/12/17/orforglipron-diabetes-go",
   "title": "FDA одобрило первый низкомолекулярный оральный агонист ГПП-1 для лечения диабета",
   "title_ru": "",
@@ -678,29 +653,6 @@
    "preh"
   ],
   "queued_at": "2026-12-18T15:32:37+00:00"
- },
- {
-  "id": "https://tass.ru/sport/28433691",
-  "title": "Андреева получила премию WTA за популяризацию женского тенниса",
-  "title_ru": "",
-  "post": "Российская теннисистка Мирра Андреева получила престижную награду WTA. Организаторы отметили её активное участие в благотворительных и рекламных проектах, которые помогают привлекать к теннису внимание новых болельщиков.",
-  "summary": "Теннисистка удостоена награды за популяризацию женского тенниса среди болельщиков, СМИ и местных сообществ посредством участия в рекламных и благотворительных мероприятиях",
-  "image": "",
-  "link": "https://tass.ru/sport/28433691",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "fc86d5ce0c7fcb61",
-  "roots": [
-   "андр",
-   "женс",
-   "полу",
-   "попу",
-   "прем",
-   "тенн"
-  ],
-  "queued_at": "2026-12-18T16:32:28+00:00"
  },
  {
   "id": "https://naked-science.ru/?p=1235543",
