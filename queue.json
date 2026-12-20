@@ -1,28 +1,5 @@
 [
  {
-  "id": "https://nplus1.ru/news/2026/12/17/orforglipron-diabetes-go",
-  "title": "FDA одобрило первый низкомолекулярный оральный агонист ГПП-1 для лечения диабета",
-  "title_ru": "",
-  "post": "FDA одобрило первый оральный препарат для лечения диабета, который принимается в виде таблеток. Это упростит терапию для пациентов, которым раньше требовались инъекции.",
-  "summary": "FDA одобрило первый низкомолекулярный оральный агонист ГПП-1 для лечения диабета",
-  "image": "https://minio.nplus1.ru/app-images/media-revisions/1165791/af33ad0e-ec20-4cbc-b6b7-a8fecf6c1602/6b22ee4a13736_cover-share.png",
-  "link": "https://nplus1.ru/news/2026/12/17/orforglipron-diabetes-go",
-  "source": "N+1",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "a6e3bb36ed6f63ac",
-  "roots": [
-   "агон",
-   "диаб",
-   "лече",
-   "низк",
-   "одоб",
-   "орал"
-  ],
-  "queued_at": "2026-12-17T19:02:29+00:00"
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/australia/a-painter-removing-rust-from-one-of-australias-lighthouse-discovers-a-122-year-old-message-in-a-bottle-a-letter-hidden-in-1903-reveals-its-maritime-past/articleshow/136818635.cms",
   "title": "Painter discovers 122-year-old message in a bottle at an Australian lighthouse",
   "title_ru": "Художник нашел 122-летнее послание в бутылке",
@@ -1106,51 +1083,6 @@
    "хозя"
   ],
   "queued_at": "2026-12-20T16:01:36+00:00"
- },
- {
-  "id": "news716791475",
-  "title": "New shrew found hiding out in the Rockies",
-  "title_ru": "В США впервые за 90 лет открыли новый вид млекопитающего",
-  "post": "В Скалистых горах США биологи обнаружили новый вид землеройки. Это первое открытие нового наземного млекопитающего в стране за последние 90 лет. Зверек весит меньше пятицентовой монеты и имеет длину всего 7,6 сантиметра.",
-  "summary": "All of 3 inches (7.6 centimeters) from nose to rump and lighter than a nickel, a tiny new species of shrew has been found in the southern Rocky Mountains, the first land mammal discovered in the United States in nearly nine decades.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/named-after-the-ute-wo.jpg",
-  "link": "https://phys.org/news/2026-12-shrew-rockies.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 9.0,
-  "fingerprint": "37056b5873b8a001",
-  "roots": [
-   "foun",
-   "hidi",
-   "rock",
-   "shre"
-  ],
-  "queued_at": "2026-12-20T16:32:18+00:00"
- },
- {
-  "id": "https://timesofindia.indiatimes.com/world/uk/volunteers-in-somerset-spent-years-clearing-a-canal-that-once-carried-100000-tons-of-coal-a-year-after-heavy-rain-the-first-restored-stretch-filled-in-just-12-hours-the-first-time-it-has-held-water-in-123-years/articleshow/136899725.cms",
-  "title": "UK volunteers restore old coal canal; it holds water for first time in 123 years",
-  "title_ru": "Волонтеры в Британии восстановили старинный канал спустя 123 года",
-  "post": "В британском Сомерсете добровольцы восстановили участок старинного канала, который пустовал 123 года. После ремонта моста и шлюзов вода наконец заполнила 200-метровый отрезок пути, по которому раньше перевозили уголь.",
-  "summary": "After 123 years without water, heavy rain has filled a 200-metre stretch of Somerset’s canal near Paulton. Volunteers repaired a bridge and sluice gate, allowing water to enter the restored section in a controlled way. Once carrying 100,000 tons of coal each year, the canal closed in 1898 as railways took over its trade. Volunteers now safeguard its surviving structures and hope to restore more of the northern branch.",
-  "image": "https://static.toiimg.com/photo/msid-136899972,imgsize-1877793.cms",
-  "link": "https://timesofindia.indiatimes.com/world/uk/volunteers-in-somerset-spent-years-clearing-a-canal-that-once-carried-100000-tons-of-coal-a-year-after-heavy-rain-the-first-restored-stretch-filled-in-just-12-hours-the-first-time-it-has-held-water-in-123-years/articleshow/136899725.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "1eebf3b7aba13ad3",
-  "roots": [
-   "cana",
-   "firs",
-   "hold",
-   "rest",
-   "volu",
-   "wate",
-   "year"
-  ],
-  "queued_at": "2026-12-20T17:02:05+00:00"
  },
  {
   "id": "https://timesofindia.indiatimes.com/city/ghaziabad/ghaziabad-retired-bel-employee-fights-10-year-legal-battle-over-rs-63-monthly-pension-shortfall-consumer-commission-orders-bel-and-sbi-life-to-pay-arrears-with-6-annual-interest/articleshow/136898233.cms",
