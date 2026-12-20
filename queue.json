@@ -749,34 +749,6 @@
   "queued_at": "2026-12-18T17:32:40+00:00"
  },
  {
-  "id": "https://www.smithsonianmag.com/smithsonian-institution/this-magnificent-ankylosaurus-skull-is-among-the-most-complete-ever-discovered-it-could-be-key-to-revealing-some-of-the-armored-dinosaurs-secrets-180990082/",
-  "title": "This Magnificent Ankylosaurus Skull Is Among the Most Complete Ever Discovered. It Could Be Key to Revealing Some of the Armored Dinosaur’s Secrets",
-  "title_ru": "Найден один из самых полных черепов анкилозавра",
-  "post": "Уникальный череп анкилозавра, найденный учеными, стал одним из самых полных образцов в истории. Сейчас редкую находку выставили в Смитсоновском музее, где с помощью 3D-моделирования специалисты пытаются разгадать тайны жизни этого бронированного динозавра.",
-  "summary": "Now on display at the Smithsonian’s National Museum of Natural History, the fossil is only the fourth of its kind to be found. The museum is using 3D modeling of the skull to uncover its mysteries",
-  "image": "https://th-thumbnailer.cdn-si-edu.com/niEiEpOxO6zmhnfkJjhqiEWwoL0=/420x240/filters:focal(3900x2600:3901x2601)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/7b/b8/7bb8d01e-7d6f-4832-a3f9-e3cfdae4daf2/nmnh-2026-01815.jpg",
-  "link": "https://www.smithsonianmag.com/smithsonian-institution/this-magnificent-ankylosaurus-skull-is-among-the-most-complete-ever-discovered-it-could-be-key-to-revealing-some-of-the-armored-dinosaurs-secrets-180990082/",
-  "source": "Smithsonian",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "2fa0e8d3865f5eaf",
-  "roots": [
-   "amon",
-   "anky",
-   "armo",
-   "comp",
-   "coul",
-   "dino",
-   "disc",
-   "magn",
-   "reve",
-   "secr",
-   "skul"
-  ],
-  "queued_at": "2026-12-18T17:32:40+00:00"
- },
- {
   "id": "news716798717",
   "title": "Sound waves and milling turn zinc and water into nanoparticles at ultra-high concentrations",
   "title_ru": "Ученые научились создавать наночастицы с помощью звуковых волн",
@@ -1266,5 +1238,29 @@
    "хокк"
   ],
   "queued_at": "2026-12-20T15:32:19+00:00"
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/18/sobaka-pomogla-hozyainu-vyigrat-v-lotereyu-83-milliona-rubley/",
+  "title": "Собака помогла хозяину выиграть в лотерею 83 миллиона рублей",
+  "title_ru": "",
+  "post": "Житель Великобритании сорвал джекпот в лотерею после того, как его собака случайно выбрала счастливые числа. Мужчина признался, что питомец помог ему выбрать комбинацию, которая принесла крупный выигрыш.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/18/12/20261218121005285/pic_283a81c44ea549f3c5dd184c7da9b282.jpg",
+  "link": "https://lenta.ru/news/2026/12/18/sobaka-pomogla-hozyainu-vyigrat-v-lotereyu-83-milliona-rubley/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "a1c362d0789f6b97",
+  "roots": [
+   "выиг",
+   "лоте",
+   "милл",
+   "помо",
+   "рубл",
+   "соба",
+   "хозя"
+  ],
+  "queued_at": "2026-12-20T16:01:36+00:00"
  }
 ]
