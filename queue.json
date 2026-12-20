@@ -1,30 +1,5 @@
 [
  {
-  "id": "https://tass.ru/obschestvo/28426087",
-  "title": "Чебоксарский пенсионер получил льготные лекарства после \"Итогов года\" с Путиным",
-  "title_ru": "",
-  "post": "Пенсионер из Чебоксар получил необходимые льготные лекарства после обращения в Народный фронт. Мужчине не только выдали препараты на три месяца вперед, но и подробно объяснили порядок их получения.",
-  "summary": "Народный фронт обратился в Министерство здравоохранения Чувашии, где мужчине не только объяснили, как получить препарат, но и помогли получить лекарство на три месяца вперед",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28426087",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "35c60e19f6cd5ed5",
-  "roots": [
-   "итог",
-   "лека",
-   "льго",
-   "пенс",
-   "полу",
-   "посл",
-   "пути",
-   "чебо"
-  ],
-  "queued_at": "2026-12-17T07:37:32+00:00"
- },
- {
   "id": "6c62b4f8d56c51bcb04dd246bf4f128d",
   "title": "Ученые связали время засыпания с притяжением Луны и Солнца",
   "title_ru": "",
@@ -1481,30 +1456,6 @@
    "will"
   ],
   "queued_at": "2026-12-20T03:32:21+00:00"
- },
- {
-  "id": "https://timesofindia.indiatimes.com/world/us/a-philadelphia-college-student-used-50-leftover-meal-credits-to-feed-people-in-need-rather-than-let-them-expire-eight-years-later-the-nonprofit-he-founded-has-completed-a-rescue-of-17-5-million-pounds-of-potatoes/articleshow/136872706.cms",
-  "title": "Philadelphia student turns 50 meal credits into nonprofit rescuing 17.5m pounds",
-  "title_ru": "Студент создал проект, спасший миллионы фунтов еды от утилизации",
-  "post": "Эван Элерс начал с того, что отдавал неиспользованные талоны на питание нуждающимся, а теперь его организация спасает тонны продуктов от утилизации. В 2026 году проект помог распределить более 17 миллионов фунтов картофеля, обеспечив едой тысячи людей.",
-  "summary": "Sharing Excess grew from Drexel student Evan Ehlers’s effort to redirect unused meal-swipe food to people in need. Today, the Philadelphia nonprofit rescues surplus from farms, retailers and wholesalers for hunger-relief groups. In 2026, it coordinated a 17.5-million-pound potato recovery across nine Idaho and Montana farms, matching 300-plus truckloads with food banks and community groups. Separately, a Surrey event served 35,000-plus people and set a Guinness World Record.",
-  "image": "https://static.toiimg.com/photo/msid-136872766,imgsize-243392.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/a-philadelphia-college-student-used-50-leftover-meal-credits-to-feed-people-in-need-rather-than-let-them-expire-eight-years-later-the-nonprofit-he-founded-has-completed-a-rescue-of-17-5-million-pounds-of-potatoes/articleshow/136872706.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 10.0,
-  "fingerprint": "eb62455a09236c38",
-  "roots": [
-   "cred",
-   "nonp",
-   "phil",
-   "poun",
-   "resc",
-   "stud",
-   "turn"
-  ],
-  "queued_at": "2026-12-20T04:02:36+00:00"
  },
  {
   "id": "https://timesofindia.indiatimes.com/city/kolkata/a-mother-watched-her-son-fall-from-a-moving-local-train-while-vomiting-near-compartment-entrance-in-2013-13-years-later-calcutta-hc-awards-his-family-rs-8-lakh-ruling-that-a-missing-railway-ticket-cannot-deny-compensation/articleshow/136888863.cms",
