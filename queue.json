@@ -1504,31 +1504,6 @@
   "queued_at": "2026-12-20T05:02:23+00:00"
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/a-punjab-born-18-year-old-student-in-california-built-smart-glasses-that-vibrate-to-warn-blind-people-of-obstacles-after-a-friend-lost-her-sight-in-a-crash-each-pair-costs-about-50-and-he-has-donated-every-pair-he-made/articleshow/136890262.cms",
-  "title": "Punjab-born teen builds $50 smart glasses to help blind people avoid obstacles",
-  "title_ru": "Подросток создал доступные умные очки для незрячих людей",
-  "post": "Подросток из Индии разработал умные очки, которые помогают незрячим людям ориентироваться в пространстве. Устройство с камерой распознает препятствия и подает вибросигналы, а себестоимость одной пары составляет всего 50 долларов. Все созданные очки изобретатель передает нуждающимся бесплатно.",
-  "summary": "After Kapoor developed EchoPath glasses when a friend lost her sight in a car accident. A camera detects obstacles, while vibrations tell wearers their direction and distance. Kapoor builds each pair himself using 3D-printed frames and components that cost about $50. He has donated every pair, and two people with vision loss use them. His team won a regional Startup World Cup competition and is seeking manufacturing partners.",
-  "image": "https://static.toiimg.com/photo/msid-136890330,imgsize-89498.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/a-punjab-born-18-year-old-student-in-california-built-smart-glasses-that-vibrate-to-warn-blind-people-of-obstacles-after-a-friend-lost-her-sight-in-a-crash-each-pair-costs-about-50-and-he-has-donated-every-pair-he-made/articleshow/136890262.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "технологии",
-  "score": 10.0,
-  "fingerprint": "b1a66e2212e5a8c5",
-  "roots": [
-   "avoi",
-   "blin",
-   "buil",
-   "glas",
-   "obst",
-   "peop",
-   "punj",
-   "smar"
-  ],
-  "queued_at": "2026-12-20T08:32:20+00:00"
- },
- {
   "id": "https://www.abc.net.au/news/2026-12-20/the-89-year-old-knitter-defying-gender-roles/107496026",
   "title": "The 89-year-old knitter defying gender roles and using his skills for charity",
   "title_ru": "89-летний мужчина вяжет одеяла для больных детей",
@@ -1596,5 +1571,55 @@
    "тимо"
   ],
   "queued_at": "2026-12-20T08:32:20+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/mississippi-farmer-sledge-taylor-first-planted-cover-crops-on-100-acres-in-1979-and-47-years-later-his-familys-panola-county-farm-has-won-the-states-leopold-conservation-award-and-10000/articleshow/136873710.cms",
+  "title": "Mississippi farmer planted cover crops in 1979; wins $10k award 47 years later",
+  "title_ru": "Фермер получил награду за 47 лет заботы о земле",
+  "post": "Фермер из Миссисипи Слэдж Тейлор получил престижную награду за сохранение земель. Еще в 1979 году он начал использовать методы, которые помогают предотвращать эрозию почвы и поддерживать экосистему, и с тех пор его семья продолжает следовать этим принципам.",
+  "summary": "The Taylor family received the 2026 Mississippi Leopold Conservation Award for decades of farmland stewardship. Sledge Taylor began planting cover crops in 1979, shaping the family's approach for generations. At Buckeye Farms, crops, cattle, timber, grazing and land controls help curb erosion and flooding. Research found these practices increased cotton and corn profits by cutting input costs, while Taylor shared lessons with farmers to support land for the future.",
+  "image": "https://static.toiimg.com/photo/msid-136873738,imgsize-693396.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/mississippi-farmer-sledge-taylor-first-planted-cover-crops-on-100-acres-in-1979-and-47-years-later-his-familys-panola-county-farm-has-won-the-states-leopold-conservation-award-and-10000/articleshow/136873710.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "7477b16c5a542891",
+  "roots": [
+   "awar",
+   "cove",
+   "crop",
+   "farm",
+   "late",
+   "miss",
+   "plan",
+   "year"
+  ],
+  "queued_at": "2026-12-20T09:05:24+00:00"
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28436185",
+  "title": "В нацпарке \"Великий луг\" создадут систему экомониторинга и охраны редких видов",
+  "title_ru": "В нацпарке Великий луг усилят охрану редких видов",
+  "post": "В национальном парке «Великий луг» внедряют систему мониторинга для защиты редких видов растений и животных. Также для посетителей готовят интерактивный сайт, который позволит совершать виртуальные экскурсии по заповедным местам.",
+  "summary": "Специалисты также разработают интерактивный сайт с виртуальными экскурсиями по парку в прифронтовом Васильевском округе Запорожской области",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28436185",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "природа",
+  "score": 7.0,
+  "fingerprint": "0f20bfa29db51431",
+  "roots": [
+   "вели",
+   "видо",
+   "нацп",
+   "охра",
+   "редк",
+   "сист",
+   "созд",
+   "эком"
+  ],
+  "queued_at": "2026-12-20T09:05:24+00:00"
  }
 ]
