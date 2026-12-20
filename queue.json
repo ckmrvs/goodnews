@@ -1444,30 +1444,6 @@
   "queued_at": "2026-12-19T19:32:28+00:00"
  },
  {
-  "id": "https://naked-science.ru/?p=1235831",
-  "title": "Орбитальная обсерватория сняла, как из-за края Солнца показались петли плазмы",
-  "title_ru": "NASA показало видео с петлями плазмы на Солнце",
-  "post": "Орбитальная обсерватория зафиксировала движение петель плазмы над краем Солнца, наглядно показав динамику солнечной короны.",
-  "summary": "На трехминутном видео NASA можно проследить, как за неделю изменилась солнечная корона. Пока Солнце поворачивается вокруг своей оси, одни светящиеся дуги скрываются за правым краем диска, а другие появляются слева. Лучше всего форму петель видно в тот момент, когда они выступают за край диска на фоне темного неба.",
-  "image": "https://naked-science.ru/wp-content/uploads/2026/12/sdo-loops-17-dec-2026.webp",
-  "link": "https://naked-science.ru/article/video/sdo-corona",
-  "source": "Naked Science",
-  "lang": "ru",
-  "category": "космос",
-  "score": 8.0,
-  "fingerprint": "c0479f8385e82374",
-  "roots": [
-   "обсе",
-   "орби",
-   "петл",
-   "плаз",
-   "пока",
-   "снял",
-   "солн"
-  ],
-  "queued_at": "2026-12-19T19:32:28+00:00"
- },
- {
   "id": "https://www.theverge.com/?p=1059335",
   "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
   "title_ru": "Новая игра Vampire Party доступна бесплатно в Steam",
@@ -1627,5 +1603,28 @@
    "явле"
   ],
   "queued_at": "2026-12-20T00:32:55+00:00"
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-20/unmarked-veteran-graves-margaret-river/107489504",
+  "title": "Unknown no more, war veterans honoured with plaques on their bare graves",
+  "title_ru": "В Австралии установили имена 19 ветеранов на безымянных могилах",
+  "post": "Исследовательница обнаружила 19 могил участников мировых войн, которые оставались безымянными. Теперь на местах захоронений на кладбище Маргарет-Ривер установили памятные таблички с именами героев.",
+  "summary": "Pauline Graves was researching the Margaret River Cemetery and its records when she discovered 19 veterans of the world wars in unmarked plots.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/428390a630bb8af9b9be1f38beace788?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=2&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-20/unmarked-veteran-graves-margaret-river/107489504",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "4b0ec15a107243a9",
+  "roots": [
+   "grav",
+   "hono",
+   "plaq",
+   "thei",
+   "unkn",
+   "vete"
+  ],
+  "queued_at": "2026-12-20T02:32:21+00:00"
  }
 ]
