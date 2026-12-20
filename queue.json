@@ -1,28 +1,5 @@
 [
  {
-  "id": "https://timesofindia.indiatimes.com/world/australia/a-painter-removing-rust-from-one-of-australias-lighthouse-discovers-a-122-year-old-message-in-a-bottle-a-letter-hidden-in-1903-reveals-its-maritime-past/articleshow/136818635.cms",
-  "title": "Painter discovers 122-year-old message in a bottle at an Australian lighthouse",
-  "title_ru": "Художник нашел 122-летнее послание в бутылке",
-  "post": "Художник обнаружил бутылку с посланием, оставленным 122 года назад, возле австралийского маяка.",
-  "summary": "",
-  "image": "https://static.toiimg.com/photo/msid-136818927,imgsize-1072218.cms",
-  "link": "https://timesofindia.indiatimes.com/world/australia/a-painter-removing-rust-from-one-of-australias-lighthouse-discovers-a-122-year-old-message-in-a-bottle-a-letter-hidden-in-1903-reveals-its-maritime-past/articleshow/136818635.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "9118970d8a4754dc",
-  "roots": [
-   "aust",
-   "bott",
-   "disc",
-   "ligh",
-   "mess",
-   "pain"
-  ],
-  "queued_at": "2026-12-17T20:00:33+00:00"
- },
- {
   "id": "23afcbe4336c0eab402fe998267d157a",
   "title": "Шведские инженеры Asko уместили стирку, сушку, глажку и шкаф на площади всего 0,76 кв. м",
   "title_ru": "Компактная система для ухода за одеждой на 0,76 кв. м",
@@ -654,32 +631,6 @@
    "wave"
   ],
   "queued_at": "2026-12-18T18:02:44+00:00"
- },
- {
-  "id": "https://tass.ru/ekonomika/28434051",
-  "title": "Claude помог найти критическую брешь в Google Chrome и \"Яндекс Браузере\"",
-  "title_ru": "",
-  "post": "Искусственный интеллект Claude помог специалистам обнаружить критическую уязвимость в популярных браузерах. Ошибка возникала при обработке файлов на устройстве, что могло поставить под угрозу данные пользователей.",
-  "summary": "Главная уязвимость связана с ошибкой при обработке веб-страницами файлов на устройстве",
-  "image": "",
-  "link": "https://tass.ru/ekonomika/28434051",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "beefa2145bc064b0",
-  "roots": [
-   "chro",
-   "clau",
-   "goog",
-   "брау",
-   "бреш",
-   "крит",
-   "найт",
-   "помо",
-   "янде"
-  ],
-  "queued_at": "2026-12-18T18:32:27+00:00"
  },
  {
   "id": "https://naked-science.ru/?p=1235795",
