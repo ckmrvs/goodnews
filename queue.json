@@ -922,28 +922,6 @@
   "queued_at": "2026-12-18T18:32:27+00:00"
  },
  {
-  "id": "news716805195",
-  "title": "Researchers develop gel to protect implants from infection",
-  "title_ru": "Разработан гель для защиты имплантов от инфекций",
-  "post": "Ученые создали специальный гель, который защищает импланты от бактерий. Это поможет предотвратить инфекции после операций на костях и снизить необходимость в повторных вмешательствах и антибиотиках.",
-  "summary": "Infections following fracture surgery can have serious consequences, leading to further operations, prolonged antibiotic treatment and delayed bone healing. Bacteria can attach to orthopedic implants, such as metal plates and screws, and form biofilms: protective communities that are difficult to eliminate. Preventing bacteria from colonizing implant surfaces could help reduce these complications.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/korea-university-resea-2.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-gel-implants-infection.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "fe56a87003775798",
-  "roots": [
-   "deve",
-   "impl",
-   "infe",
-   "prot",
-   "rese"
-  ],
-  "queued_at": "2026-12-18T20:02:29+00:00"
- },
- {
   "id": "https://naked-science.ru/?p=1235795",
   "title": "Почему спустя почти 250 лет с открытия вакцинации люди по-прежнему боятся прививок?",
   "title_ru": "",
