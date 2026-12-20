@@ -847,28 +847,6 @@
   "queued_at": "2026-12-19T20:02:27+00:00"
  },
  {
-  "id": "4473438f3107c521fccdbcbc4da73a30",
-  "title": "Как выглядят природные баги: кадры редких природных явлений",
-  "title_ru": "",
-  "post": "В сети обсуждают необычные кадры природных явлений, которые выглядят как ошибки в компьютерной программе. Все снимки подлинные и сделаны без помощи нейросетей.",
-  "summary": "Кажется, природа тоже может ошибаться и выдавать неожиданные результаты — посмотрите на картинки, доказывающие это. Важно: кадры сделаны без участия искусственного интеллекта. Многие интернет-пользователи делятся в соцсетях кадрами с редкими природными явлениями и объектами. Когда смотришь на них, удивляешься, как такое может существовать в реальности. Оцените сами: А еще посмотрите на 14 загадочных мест на нашей планете, которые привлекают не только туристов, но и ученых. Среди них есть светящийся пляж, долина песчаных дюн и многое другое. Листайте галерею, читайте описание и удивляйтесь:",
-  "image": "https://resizer.mail.ru/p/bec32f90-b266-5aca-8682-791842e77a06/AQAKqXDFfFN4EOVOiplE8g8n5ojiZSY1-0WR6R1sT-WaDG7DdGYc_5LatROrrUYJy7v0rNYDmAGdWL4GVsv6vhB7S5Y.png",
-  "link": "https://hi-tech.mail.ru/news/53381-kak-vyglyadyat-prirodnye-bagi-foto/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "природа",
-  "score": 7.0,
-  "fingerprint": "a6001b01b7068991",
-  "roots": [
-   "выгл",
-   "кадр",
-   "прир",
-   "редк",
-   "явле"
-  ],
-  "queued_at": "2026-12-20T00:32:55+00:00"
- },
- {
   "id": "https://timesofindia.indiatimes.com/city/kolkata/a-mother-watched-her-son-fall-from-a-moving-local-train-while-vomiting-near-compartment-entrance-in-2013-13-years-later-calcutta-hc-awards-his-family-rs-8-lakh-ruling-that-a-missing-railway-ticket-cannot-deny-compensation/articleshow/136888863.cms",
   "title": "Mother witnessed son's train fall; HC says missing ticket cannot deny compensation",
   "title_ru": "Суд обязал выплатить компенсацию семье погибшего пассажира",
@@ -1126,5 +1104,27 @@
    "unve"
   ],
   "queued_at": "2026-12-20T21:05:24+00:00"
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/21/ispanskie-uchenye-50-dney-shli-vglub-antarktidy-i-natknulis-na-byust-lenina/",
+  "title": "Испанские ученые 50 дней шли вглубь Антарктиды и наткнулись на бюст Ленина",
+  "title_ru": "",
+  "post": "Испанские исследователи во время экспедиции вглубь ледяного континента обнаружили неожиданный объект. Бюст Ленина стоял в безлюдной местности, куда ученые добирались 50 дней.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/21/00/20261221001443148/pic_0b7eb89b10d0d10ee2ff6f3b22ae7376.jpg",
+  "link": "https://lenta.ru/news/2026/12/21/ispanskie-uchenye-50-dney-shli-vglub-antarktidy-i-natknulis-na-byust-lenina/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "c6aefb96921c819c",
+  "roots": [
+   "анта",
+   "вглу",
+   "испа",
+   "лени",
+   "натк"
+  ],
+  "queued_at": "2026-12-20T21:32:12+00:00"
  }
 ]
