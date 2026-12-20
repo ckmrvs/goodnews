@@ -1536,28 +1536,6 @@
   "queued_at": "2026-12-19T21:02:26+00:00"
  },
  {
-  "id": "https://lenta.ru/news/2026/12/19/vnezapno/",
-  "title": "Считавшуюся вымершей акулу нашли в интернете",
-  "title_ru": "",
-  "post": "Редкий вид акулы, который долгое время считался вымершим, удалось обнаружить благодаря фотографиям в интернете. Ученые подтвердили, что популяция все еще существует.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/19/15/20261219153951425/pic_06681dbb62f425d9b1ade11540a5a80a.jpg",
-  "link": "https://lenta.ru/news/2026/12/19/vnezapno/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "животные",
-  "score": 8.0,
-  "fingerprint": "120e1f2c7eecf0c3",
-  "roots": [
-   "акул",
-   "выме",
-   "инте",
-   "нашл",
-   "счит"
-  ],
-  "queued_at": "2026-12-20T00:32:55+00:00"
- },
- {
   "id": "4473438f3107c521fccdbcbc4da73a30",
   "title": "Как выглядят природные баги: кадры редких природных явлений",
   "title_ru": "",
@@ -1646,5 +1624,51 @@
    "will"
   ],
   "queued_at": "2026-12-20T03:32:21+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/a-philadelphia-college-student-used-50-leftover-meal-credits-to-feed-people-in-need-rather-than-let-them-expire-eight-years-later-the-nonprofit-he-founded-has-completed-a-rescue-of-17-5-million-pounds-of-potatoes/articleshow/136872706.cms",
+  "title": "Philadelphia student turns 50 meal credits into nonprofit rescuing 17.5m pounds",
+  "title_ru": "Студент создал проект, спасший миллионы фунтов еды от утилизации",
+  "post": "Эван Элерс начал с того, что отдавал неиспользованные талоны на питание нуждающимся, а теперь его организация спасает тонны продуктов от утилизации. В 2026 году проект помог распределить более 17 миллионов фунтов картофеля, обеспечив едой тысячи людей.",
+  "summary": "Sharing Excess grew from Drexel student Evan Ehlers’s effort to redirect unused meal-swipe food to people in need. Today, the Philadelphia nonprofit rescues surplus from farms, retailers and wholesalers for hunger-relief groups. In 2026, it coordinated a 17.5-million-pound potato recovery across nine Idaho and Montana farms, matching 300-plus truckloads with food banks and community groups. Separately, a Surrey event served 35,000-plus people and set a Guinness World Record.",
+  "image": "https://static.toiimg.com/photo/msid-136872766,imgsize-243392.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/a-philadelphia-college-student-used-50-leftover-meal-credits-to-feed-people-in-need-rather-than-let-them-expire-eight-years-later-the-nonprofit-he-founded-has-completed-a-rescue-of-17-5-million-pounds-of-potatoes/articleshow/136872706.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 10.0,
+  "fingerprint": "eb62455a09236c38",
+  "roots": [
+   "cred",
+   "nonp",
+   "phil",
+   "poun",
+   "resc",
+   "stud",
+   "turn"
+  ],
+  "queued_at": "2026-12-20T04:02:36+00:00"
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o#0",
+  "title": "Wales' longest drought in 20 years comes to an end",
+  "title_ru": "В Уэльсе закончилась самая долгая за 20 лет засуха",
+  "post": "В Уэльсе завершился самый длительный период засухи за последние 20 лет. В некоторых районах страны статус засухи действовал на протяжении 148 дней, что серьезно влияло на местную экосистему.",
+  "summary": "Parts of the country were under drought status for a total of 148 days.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b68/live/37bfd650-8654-11f1-8bc3-95f8c3a93002.jpg",
+  "link": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Наука",
+  "lang": "en",
+  "category": "природа",
+  "score": 7.0,
+  "fingerprint": "52750c3d8349696c",
+  "roots": [
+   "come",
+   "drou",
+   "long",
+   "wale",
+   "year"
+  ],
+  "queued_at": "2026-12-20T04:02:36+00:00"
  }
 ]
