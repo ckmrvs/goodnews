@@ -1389,51 +1389,6 @@
   "queued_at": "2026-12-20T05:02:23+00:00"
  },
  {
-  "id": "https://www.abc.net.au/news/2026-12-20/the-89-year-old-knitter-defying-gender-roles/107496026",
-  "title": "The 89-year-old knitter defying gender roles and using his skills for charity",
-  "title_ru": "89-летний мужчина вяжет одеяла для больных детей",
-  "post": "89-летний Джим Вудс с детства увлекается вязанием и теперь использует свое мастерство, чтобы помогать другим. Он создает яркие лоскутные одеяла для детей, которые проходят лечение в больницах.",
-  "summary": "Jim Woods learned to knit as a young boy. He now uses his needle skills to make colourful quilts for sick children.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/66394d3fc529778c86fb596d96d0a94d?impolicy=wcms_crop_resize&cropH=2160&cropW=3840&xPos=0&yPos=0&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2026-12-20/the-89-year-old-knitter-defying-gender-roles/107496026",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "1414fc3e5deff8b7",
-  "roots": [
-   "char",
-   "defy",
-   "gend",
-   "knit",
-   "role",
-   "skil",
-   "usin"
-  ],
-  "queued_at": "2026-12-20T08:32:20+00:00"
- },
- {
-  "id": "news716791475",
-  "title": "New shrew found hiding out in the Rockies",
-  "title_ru": "В США впервые за 90 лет открыли новый вид наземного млекопитающего",
-  "post": "В Скалистых горах США ученые обнаружили новый вид землеройки. Это крошечное животное весит меньше монеты, а его открытие стало первым случаем обнаружения нового вида наземных млекопитающих в стране за последние 90 лет.",
-  "summary": "All of 3 inches (7.6 centimeters) from nose to rump and lighter than a nickel, a tiny new species of shrew has been found in the southern Rocky Mountains, the first land mammal discovered in the United States in nearly nine decades.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/named-after-the-ute-wo.jpg",
-  "link": "https://phys.org/news/2026-12-shrew-rockies.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "37056b5873b8a001",
-  "roots": [
-   "foun",
-   "hidi",
-   "rock",
-   "shre"
-  ],
-  "queued_at": "2026-12-20T08:32:20+00:00"
- },
- {
   "id": "https://tass.ru/obschestvo/28436283",
   "title": "Манул Тимофей из Московского зоопарка достиг идеального зимнего веса",
   "title_ru": "Манул Тимофей из Московского зоопарка набрал идеальный зимний вес",
