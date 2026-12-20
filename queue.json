@@ -1,28 +1,5 @@
 [
  {
-  "id": "news716707457",
-  "title": "Weight loss success takes more than medication, study finds",
-  "title_ru": "Успешное похудение зависит не только от таблеток",
-  "post": "Исследование показало, что для эффективного снижения веса недостаточно только лекарств. Важную роль играют доверительные отношения с врачом и активное участие пациента в процессе лечения.",
-  "summary": "New research from the University of California, Irvine, suggests that successful weight loss involves much more than taking medication. Patients who actively participate in their treatment, build trusting relationships with health care providers and feel confident in their ability to make lifestyle changes are more likely to lose weight and be satisfied with their care.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/weight-management.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-weight-loss-success-medication.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "db7af44b70f34342",
-  "roots": [
-   "find",
-   "medi",
-   "stud",
-   "succ",
-   "take",
-   "weig"
-  ],
-  "queued_at": "2026-12-17T12:46:57+00:00"
- },
- {
   "id": "https://tass.ru/nauka/28428045",
   "title": "В РФ почти вдвое сократили расход памяти на обучение рекомендательных моделей",
   "title_ru": "",
@@ -1389,30 +1366,6 @@
   "queued_at": "2026-12-20T05:02:23+00:00"
  },
  {
-  "id": "https://tass.ru/obschestvo/28436283",
-  "title": "Манул Тимофей из Московского зоопарка достиг идеального зимнего веса",
-  "title_ru": "Манул Тимофей из Московского зоопарка набрал идеальный зимний вес",
-  "post": "Знаменитый манул Тимофей из Московского зоопарка успешно подготовился к холодам. К зиме пушистый обитатель набрал идеальный вес — 6,7 килограмма.",
-  "summary": "Его масса составляет 6,7 кг",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28436283",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "животные",
-  "score": 7.0,
-  "fingerprint": "d13261ca030df247",
-  "roots": [
-   "дост",
-   "зимн",
-   "зооп",
-   "идеа",
-   "ману",
-   "моск",
-   "тимо"
-  ],
-  "queued_at": "2026-12-20T08:32:20+00:00"
- },
- {
   "id": "https://tass.ru/obschestvo/28436185",
   "title": "В нацпарке \"Великий луг\" создадут систему экомониторинга и охраны редких видов",
   "title_ru": "В нацпарке Великий луг усилят охрану редких видов",
@@ -1459,5 +1412,31 @@
    "учас"
   ],
   "queued_at": "2026-12-20T12:02:29+00:00"
+ },
+ {
+  "id": "https://naked-science.ru/?p=1235925",
+  "title": "Live: 16-й запуск Starship и новая попытка впервые вернуть обе ступени космической ракеты",
+  "title_ru": "",
+  "post": "Компания SpaceX готовится к очередному испытательному полету ракеты Starship. Главная цель миссии — отработать технологию возвращения обеих ступеней носителя на стартовую площадку для их повторного использования.",
+  "summary": "SpaceX готовится к испытанию, которое может стать важной вехой в создании полностью многоразовой космической ракеты. На этот раз компания Илона Маска намерена не только вывести корабль на орбиту, но и вновь попытаться вернуть обе ступени на площадку Pad 2 космодрома Старбейз в Южном Техасе.",
+  "image": "https://naked-science.ru/wp-content/uploads/2026/12/2026-12-20-15.14.08-compressed.jpeg",
+  "link": "https://naked-science.ru/article/live/16-j-zapusk-starship",
+  "source": "Naked Science",
+  "lang": "ru",
+  "category": "космос",
+  "score": 8.0,
+  "fingerprint": "b798b14f8edbbc19",
+  "roots": [
+   "star",
+   "верн",
+   "впер",
+   "запу",
+   "косм",
+   "нова",
+   "попы",
+   "раке",
+   "ступ"
+  ],
+  "queued_at": "2026-12-20T13:02:23+00:00"
  }
 ]
