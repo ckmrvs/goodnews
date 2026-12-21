@@ -509,30 +509,6 @@
   "queued_at": "2026-12-18T17:02:45+00:00"
  },
  {
-  "id": "news716798717",
-  "title": "Sound waves and milling turn zinc and water into nanoparticles at ultra-high concentrations",
-  "title_ru": "Ученые научились создавать наночастицы с помощью звуковых волн",
-  "post": "Исследователи из Университета Тохоку разработали способ получения наночастиц оксида цинка с помощью звуковых волн, что позволяет избежать использования сложных химических реагентов.",
-  "summary": "Zinc oxide nanoparticles are useful in everything from UV-blocking materials to electronics and sensors. Yet producing large quantities of these tiny particles can involve multiple chemical reagents and washing steps. Researchers at Tohoku University have developed a way to make zinc oxide nanopowder directly from zinc powder and pure water by combining ultrasound with mechanical milling. The study was published in Ultrasonics Sonochemistry.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/sound-waves-and-millin.jpg",
-  "link": "https://phys.org/news/2026-12-milling-zinc-nanoparticles-ultra-high.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "d2891897c8cf461c",
-  "roots": [
-   "conc",
-   "mill",
-   "nano",
-   "soun",
-   "ultr",
-   "wate",
-   "wave"
-  ],
-  "queued_at": "2026-12-18T18:02:44+00:00"
- },
- {
   "id": "https://naked-science.ru/?p=1235795",
   "title": "Почему спустя почти 250 лет с открытия вакцинации люди по-прежнему боятся прививок?",
   "title_ru": "",
@@ -1048,5 +1024,27 @@
    "пото"
   ],
   "queued_at": "2026-12-21T00:32:14+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/life-style/people/he-started-birdwatching-at-six-travelled-across-indian-states-to-photograph-birds-punes-8-year-old-arpit-akshay-choudhary-now-holds-an-india-book-of-records-title-for-identifying-763-birds-in-just-31-minutes-and-45-seconds/articleshow/136890872.cms",
+  "title": "Pune boy, 8, sets record by identifying 763 birds in under 32 minutes",
+  "title_ru": "Восьмилетний мальчик установил рекорд по распознаванию птиц",
+  "post": "Восьмилетний Арпит Чоудхари из индийского города Пуна установил рекорд, распознав по фотографиям 763 птицы менее чем за 32 минуты. Мальчик с раннего детства изучает орнитологию и ведет наблюдения в полевых условиях.",
+  "summary": "At just eight, Pune’s Arpit Choudhary has identified more than 420 bird species in their natural habitats and named 763 birds from photographs in 31 minutes and 45 seconds. Inspired by nature books, he began birding with his father and now logs sightings on eBird and iNaturalist, where he has over 1,000 observations. He also leads park walks, sharing facts and quizzes.",
+  "image": "https://static.toiimg.com/photo/msid-136891382,imgsize-1005586.cms",
+  "link": "https://timesofindia.indiatimes.com/life-style/people/he-started-birdwatching-at-six-travelled-across-indian-states-to-photograph-birds-punes-8-year-old-arpit-akshay-choudhary-now-holds-an-india-book-of-records-title-for-identifying-763-birds-in-just-31-minutes-and-45-seconds/articleshow/136890872.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "дети",
+  "score": 8.0,
+  "fingerprint": "36d562609f896e6d",
+  "roots": [
+   "bird",
+   "iden",
+   "minu",
+   "reco",
+   "unde"
+  ],
+  "queued_at": "2026-12-21T01:02:43+00:00"
  }
 ]
