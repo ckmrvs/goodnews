@@ -1,8 +1,8 @@
-# Последний запуск — 21.12.2026 16:17 МСК
+# Последний запуск — 21.12.2026 16:32 МСК
 
-- собрано свежих новостей: 787
-- отсеяно: уже видели — 320, стоп-слово — 6, низкая оценка — 10, дубль — 23
-- дошло до оценки: 428
+- собрано свежих новостей: 788
+- отсеяно: уже видели — 312, стоп-слово — 6, низкая оценка — 8, дубль — 24
+- дошло до оценки: 438
 - модель: НЕ РАБОТАЕТ (gemini-3.1-flash-lite → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.5-flash-lite → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.8-flash → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-2.5-flash-lite → HTTP 404: This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the lates; gemini-2.5-flash → HTTP 404: This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fea. Доступны ключу: gemini-2.5-flash-preview-tts, gemini-flash-latest, gemini-flash-lite-latest, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-flash-lite-preview) — работал словарь
 - добавлено в очередь: 0
 - опубликовано: 0, осталось в запасе: 59
@@ -66,31 +66,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 3 | Scientists discover a bizarre worm that deletes 61% of its own DNA | Science Daily | плюсы: discover |
-| 3 | Scientists discover a better way to make materials glow in the dark | Science Daily | плюсы: discover |
-| 3 | Japanese scientists discover a powerful anti-aging compound in aged garlic | Science Daily Здоровье | плюсы: discover |
-| 3 | Scientists discover a hidden cause of diabetes in a long-ignored part of our DNA | Science Daily Здоровье | плюсы: discover |
-| 2 | Эксклюзивные устройства из магазинов Apple Store начали продавать | Hi-Tech Mail | нейтрально |
-| 2 | Scientists found the missing nutrients bees need, boosting colonies up to 15-fold | Science Daily | нейтрально |
-| 2 | На Украине построили мини-копию Крымского моста. На ней будут отрабатываться удары по | Лента.ру | плюсы: построил |
-| 2 | Федоров отреагировал на поддержку Гретцки решения Канады не пускать россиян на ЧМ | Лента.ру | плюсы: поддерж |
-| 2 | Норвегия осталась без медалей чемпионата Европы по гандболу | Лента.ру | плюсы: чемпион |
-| 2 | Сборная России по водному поло вернулась домой после отмены матчей | Лента.ру | плюсы: вернул |
-| 2 | Scientists discover a hidden weakness in “forever chemicals” | Science Daily | плюсы: discover |
-| 1 | Кристиан Фиттипальди о Ферстаппене в Дайтоне: «Все в выигрыше» | Спортс.ру | нейтрально |
-| 1 | Why do some people develop an irregular heartbeat 40 years too early? | Science Daily Здоровье | плюсы: develop; минусы: threat |
-| 1 | В России предложили проводить турниры по созданию ИИ-контента по модели киберспорта | Hi-Tech Mail | плюсы: создан; скучное: в сезоне |
-| 1 | Конгрессмен Смит выступил за отказ от одного из компонентов ядерной триады США | ТАСС | нейтрально |
-| 1 | Germany: Resistance is mounting against the far-right AfD's measures | Deutsche Welle | нейтрально |
-| 1 | El Niño flooding raises a tough question: should communities move? | NPR | нейтрально |
-| 1 | One of the biggest ozone holes in nearly 50 years has formed over Antarctica | Science Daily | нейтрально |
-| 1 | Two natural molecules could rival Ozempic with fewer side effects | Science Daily Здоровье | нейтрально |
-| 1 | Fifteen Fascinating Finds Revealed in 2026, From an Unopened Wardrobe in Pompeii to a | Smithsonian | нейтрально |
-| 0 | «Мстители» и «Дюна» установили рекорд на фоне жесткой критики | Лента.ру | плюсы: рекорд; минусы: критик |
-| 0 | Президент РАН Красников заявил, что каждый день пользуется ИИ | ТАСС | нейтрально |
-| 0 | "Газпром нефть" планирует добыть первую нефть на крупнейшем за 30 лет месторождении | ТАСС | нейтрально |
-| 0 | В Самарской области четыре новых спортобъекта введут в эксплуатацию в 2027 году | ТАСС | нейтрально |
-| 0 | "Газпром нефть" продолжает реализацию проектов повышения глубины переработки на МНПЗ | ТАСС | нейтрально |
+| 4 | Герой России привел подробности о спасении девятерых жителей Константиновки | Лента.ру | плюсы: спас, спасен |
+| 2 | Противораковый препарат помог при наследственной геморрагической телеангиэктазии | N+1 | плюсы: помог |
+| 2 | МИД РФ: у России и США появился импульс восстановить экономические отношения | ТАСС | плюсы: восстанов |
+| 2 | PSMA PET/CT associated with improved long-term outcomes in prostate cancer patients | Medical Xpress | плюсы: improve |
+| 2 | a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld | TechCrunch | плюсы: success |
+| 2 | Игорь Никитин: «Тарасов создал уровень требований, ответственности, философию. Хоккей | Спортс.ру | плюсы: создал |
+| 1 | Эксперимент показал, почему мы тянемся к статусным людям, даже когда они проигрывают | Naked Science | нейтрально |
+| 1 | Пассажиры сами находят фейковую поддержку авиакомпаний: в чем подвох | Hi-Tech Mail | плюсы: поддерж; минусы: мошенн |
+| 1 | Российские ИТ-компании стали почти в пять раз чаще посвящать новости ИИ | Hi-Tech Mail | нейтрально |
+| 1 | "Деловая Россия" ожидает роста спроса бизнеса на меры господдержки в 2027 году | ТАСС | нейтрально |
+| 1 | Посол РФ заявил о росте товарооборота России и Вьетнама | ТАСС | нейтрально |
+| 1 | Росатом начал тестирование робособаки для радиационного мониторинга территорий | ТАСС | нейтрально |
+| 1 | Путин ознакомился с работой онкоофтальмологического комплекса "ЛУЧ-ОКО" | ТАСС | нейтрально |
+| 1 | AI-powered hacking kits supercharge cybercriminals | The Japan Times | нейтрально |
+| 1 | Saturn's moon Titan: How its icy clouds could form complex organic molecules | Phys.org | нейтрально |
+| 1 | 'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision | BBC Sport | нейтрально |
+| 1 | Head of design Leon: «Последние исследования показывают положительную динамику по узн | Спортс.ру | нейтрально |
+| 0 | Откуда в пещерах слепые креветки и другие странные существа: ответ ученых | Hi-Tech Mail | нейтрально |
+| 0 | В Болгарии назначен новый начальник штаба обороны | ТАСС | нейтрально |
+| 0 | Захарова прокомментировала вручение Мерцем фрагмента Берлинской стены Кушнеру | ТАСС | нейтрально |
+| 0 | В Армении отправили на лечение осквернившего таблички советских городов-героев | ТАСС | нейтрально |
+| 0 | Путин отметил первое место Ленобласти по вводу жилья в России | ТАСС | нейтрально |
+| 0 | Сенников считает, что опыт Бердыева может помочь "Локомотиву" | ТАСС | нейтрально |
+| 0 | Путин похвалил развертывание производства газовых турбин в Ленобласти | ТАСС | нейтрально |
+| 0 | Путин провел рабочую встречу с главой Курчатовского института Ковальчуком | ТАСС | нейтрально |
 
 </details>
 
@@ -100,6 +100,7 @@
 
 - Positive News (HTTPError)
 - New Scientist (HTTPError)
+- NASA (HTTPError)
 - ESA (HTTPError)
 - The Dodo (HTTPError)
 - The Art Newspaper (HTTPError)
