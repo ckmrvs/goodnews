@@ -910,28 +910,6 @@
   "queued_at": "2026-12-20T22:32:26+00:00"
  },
  {
-  "id": "https://tass.ru/kosmos/28437175",
-  "title": "Новый год начнется с мощного метеорного потока - Квадрантиды",
-  "title_ru": "",
-  "post": "В ночь на 4 января можно будет увидеть метеорный поток Квадрантиды. Это одно из самых ярких астрономических событий начала года, которое будет доступно для наблюдения при ясной погоде.",
-  "summary": "Его можно будет увидеть в ночь на 4 января, сообщил инженер учебной астрономической обсерватории УрФУ Владилен Санакоев",
-  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261221/9662541.jpg",
-  "link": "https://tass.ru/kosmos/28437175",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "космос",
-  "score": 8.0,
-  "fingerprint": "a87f06af4f2f63cf",
-  "roots": [
-   "квад",
-   "мете",
-   "мощн",
-   "начн",
-   "пото"
-  ],
-  "queued_at": "2026-12-21T00:32:14+00:00"
- },
- {
   "id": "https://timesofindia.indiatimes.com/life-style/people/he-started-birdwatching-at-six-travelled-across-indian-states-to-photograph-birds-punes-8-year-old-arpit-akshay-choudhary-now-holds-an-india-book-of-records-title-for-identifying-763-birds-in-just-31-minutes-and-45-seconds/articleshow/136890872.cms",
   "title": "Pune boy, 8, sets record by identifying 763 birds in under 32 minutes",
   "title_ru": "Восьмилетний мальчик установил рекорд по распознаванию птиц",
@@ -952,5 +930,27 @@
    "unde"
   ],
   "queued_at": "2026-12-21T01:02:43+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/uk/a-98-year-old-british-man-who-was-evacuated-as-a-child-in-the-second-world-war-has-become-the-first-guinness-record-holder-for-the-oldest-man-to-do-25-press-ups-in-a-row-and-says-it-was-easy/articleshow/136893951.cms",
+  "title": "British man, 98, sets Guinness record as oldest to do 25 press-ups in a row",
+  "title_ru": "98-летний британец установил мировой рекорд по отжиманиям",
+  "post": "98-летний Билл Кобер из Великобритании отжался 25 раз подряд и попал в Книгу рекордов Гиннесса. Бывший инженер всю жизнь поддерживал форму с помощью ежедневных упражнений и долгих прогулок.",
+  "summary": "At 98, Bill Kober completed 25 consecutive press-ups in Suffolk on November 25, 2026, earning a Guinness record as the oldest person to do so. Guinness learned about his routine through BBC Suffolk. The former engineer kept fit with regular press-ups and walks into town. Evacuated to the Cotswolds during World War II at age 11, Kober said the challenge felt easy, despite difficulty hearing the cheering crowd's count.",
+  "image": "https://static.toiimg.com/photo/msid-136894076,imgsize-95806.cms",
+  "link": "https://timesofindia.indiatimes.com/world/uk/a-98-year-old-british-man-who-was-evacuated-as-a-child-in-the-second-world-war-has-become-the-first-guinness-record-holder-for-the-oldest-man-to-do-25-press-ups-in-a-row-and-says-it-was-easy/articleshow/136893951.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "спорт",
+  "score": 9.0,
+  "fingerprint": "25a749f40dd590a7",
+  "roots": [
+   "brit",
+   "guin",
+   "olde",
+   "pres",
+   "reco"
+  ],
+  "queued_at": "2026-12-21T03:02:38+00:00"
  }
 ]
