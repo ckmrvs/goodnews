@@ -901,6 +901,73 @@
   "queued_at": "2026-12-21T11:32:15+00:00"
  },
  {
+  "id": "https://lenta.ru/news/2026/12/21/rossiyskie-vrachi-spasli-patsientku-s-pulsom-13-udarov-v-minutu/",
+  "title": "Российские врачи спасли пациентку с пульсом 13 ударов в минуту",
+  "title_ru": "Российские врачи спасли пациентку с критически низким пульсом",
+  "post": "Пациентка поступила в критическом состоянии с экстремально низким пульсом. Врачи провели экстренную операцию, установив кардиостимулятор, что позволило стабилизировать работу сердца и спасти женщину.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/21/14/20261221143007347/pic_359be7cf14584360864b826dce11127e.jpg",
+  "link": "https://lenta.ru/news/2026/12/21/rossiyskie-vrachi-spasli-patsientku-s-pulsom-13-udarov-v-minutu/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 10.0,
+  "fingerprint": "c0665d78748507e6",
+  "roots": [
+   "врач",
+   "крит",
+   "низк",
+   "паци",
+   "пуль",
+   "спас"
+  ],
+  "queued_at": "2026-12-21T11:46:53+00:00"
+ },
+ {
+  "id": "news716721650",
+  "title": "Turning physical activity into power for wearable health monitoring",
+  "title_ru": "Носимые гаджеты смогут заряжаться от движений человека",
+  "post": "Ученые разработали систему, которая преобразует энергию движения человека в электричество для работы носимых датчиков здоровья. Это позволит устройствам работать без подзарядки от сети.",
+  "summary": "What if exercising could not only improve your health but also generate the electricity needed to monitor it? Researchers led by Distinguished Professor Zong-Hong Lin at National Taiwan University's Department of Biomedical Engineering have developed a wearable sensing system that brings this idea a step closer to reality. The findings are published in Advanced Science.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/turning-physical-activ.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-physical-power-wearable-health.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "3aa6ca398b476c8d",
+  "roots": [
+   "гадж",
+   "движ",
+   "заря",
+   "носи",
+   "смог",
+   "чело"
+  ],
+  "queued_at": "2026-12-21T11:46:53+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/legal/news/insurer-rejected-widows-rs-37-5-lakh-claim-after-her-husband-died-of-tongue-cancer-citing-non-disclosure-of-pre-existing-disease-andhra-pradesh-consumer-commission-finds-no-proof-of-suppression-orders-full-refund-with-rs-60000-compensation/articleshow/136919905.cms",
+  "title": "Widow wins Rs 37.5 lakh claim after insurer fails to prove husband hid tongue cancer",
+  "title_ru": "Вдова добилась выплаты страховки через суд",
+  "post": "Комиссия по защите прав потребителей обязала страховую компанию выплатить компенсацию вдове. Страховщик пытался отказать в выплате, утверждая, что супруг скрыл диагноз, но доказательств этому не нашлось.",
+  "summary": "An Andhra Pradesh consumer commission ordered Niva Bupa to pay a widow her Rs 37.50 lakh insurance claim. The insurer had rejected it, alleging her husband concealed tongue cancer before coverage began. But the commission found no sufficient proof of deliberate nondisclosure. It awarded six percent interest, Rs 50,000 compensation and Rs 10,000 legal costs, payable within 45 days. Related bank and individual claims were dismissed.",
+  "image": "https://static.toiimg.com/photo/msid-136920248,imgsize-1279466.cms",
+  "link": "https://timesofindia.indiatimes.com/legal/news/insurer-rejected-widows-rs-37-5-lakh-claim-after-her-husband-died-of-tongue-cancer-citing-non-disclosure-of-pre-existing-disease-andhra-pradesh-consumer-commission-finds-no-proof-of-suppression-orders-full-refund-with-rs-60000-compensation/articleshow/136919905.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "e465fb532248ab0a",
+  "roots": [
+   "вдов",
+   "выпл",
+   "доби",
+   "стра"
+  ],
+  "queued_at": "2026-12-21T11:46:53+00:00"
+ },
+ {
   "id": "https://www.sports.ru/figure-skating/1117482362-lev-lazarev-vozmozhnost-posorevnovatsya-s-semenenko-i-ostalnymi-vzrosl.html",
   "title": "Лев Лазарев: «Возможность посоревноваться с Семененко и остальными взрослыми ребятами стала для меня большой честью. Я не ставил перед собой задачи обойти кого-то из них»",
   "title_ru": "",
