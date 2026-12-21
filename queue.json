@@ -1291,30 +1291,6 @@
   "queued_at": "2026-12-21T17:02:52+00:00"
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
-  "title": "Scientists discover a hidden weakness in “forever chemicals”",
-  "title_ru": "Ученые нашли способ уничтожать «вечные химикаты» с помощью тепла",
-  "post": "Новый метод поможет уничтожать стойкие загрязнения с меньшими затратами энергии и минимальным количеством побочных продуктов.",
-  "summary": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful byproducts, energy consumption, and treatment costs.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "1d27fee422a50061",
-  "roots": [
-   "вечн",
-   "нашл",
-   "помо",
-   "спос",
-   "тепл",
-   "унич",
-   "хими"
-  ],
-  "queued_at": "2026-12-21T17:02:52+00:00"
- },
- {
   "id": "news717071701",
   "title": "Insulin release hinges on direct contact between two cell structures",
   "title_ru": "Ученые раскрыли механизм высвобождения инсулина в организме",
