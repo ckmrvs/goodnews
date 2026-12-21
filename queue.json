@@ -561,29 +561,6 @@
   "queued_at": "2026-12-21T08:02:41+00:00"
  },
  {
-  "id": "fc2dc7ebd7ea3a696253d67652a6aadf",
-  "title": "В Канаде Macintosh Classic загрузился после двух лет на крыше дома",
-  "title_ru": "",
-  "post": "Владелец компьютера Macintosh Classic провел необычный эксперимент, оставив устройство на крыше дома на два года. Несмотря на суровые перепады температур от -30 до +40 градусов, техника успешно включилась после возвращения в помещение.",
-  "summary": "Владелец оставил компьютер под открытым небом, чтобы проверить, как тот перенесет местный климат. Зимой температура в Камлупсе опускается до −30 °C, а летом поднимается до +40 °C. Через два года после начала эксперимента владелец Macintosh Classic поднялся на крышу с удлинителем и включил компьютер, сообщает Hackaday . Система загрузилась, хотя при повторных попытках это удавалось не каждый раз. Об эксперименте рассказал на форуме любителей старых компьютеров пользователь под ником NeXT. Он живет в канадском городе Камлупс в провинции Британская Колумбия. Владелец хотел проверить, как Macintosh перенесет местный климат. Зимой температура в Камлупсе опускается до −30 °C, а летом поднимается до +40 °C. Еще до эксперимента Macintosh Classic годами простоял в сыром подвале. Компьютер достался энтузиасту в октябре 2024 года. За первую неделю NeXT заменил конденсаторы, установил системную плату с меньшими повреждениями и почистил дисковод. Жесткий диск заработал только после удара. Владелец отформатировал его и установил операционную систему System 7. Компьютер закрепили на крыше рядом с неработающим дымоходом. Щель дисковода прикрыли куском ламинированного картона. К 9 октября 2025 года на разноцветном логотипе Apple остались в основном синий и розовый цвета. За два года пластик корпуса посветлел как минимум на тон, но, по наблюдениям владельца, заметно более хрупким не стал. Надписи и наклейки сохранились.",
-  "image": "https://resizer.mail.ru/p/3a0f05fb-7664-5e62-9075-91ae656fe749/AQA63y2RayR9M0hxXRTioSmXlmXf_EwY_zaWFipdQgeWRJrlbpAXmNf70GpFkR4Z5yZm2shgXwWytbbKfDcaKzDRhnc.png",
-  "link": "https://hi-tech.mail.ru/news/164026-v-kanade-macintosh-classic-zagruzilsya-posle-dvuh-let-na-kryshe/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 8.0,
-  "fingerprint": "f4aa3bef9aa3050f",
-  "roots": [
-   "clas",
-   "maci",
-   "загр",
-   "кана",
-   "крыш",
-   "посл"
-  ],
-  "queued_at": "2026-12-21T08:32:16+00:00"
- },
- {
   "id": "cdfd9a2d2588016716e08ea3fab35ca9",
   "title": "Российские генетики нашли призрачную ДНК горных баранов",
   "title_ru": "",
@@ -1429,5 +1406,121 @@
    "шипа"
   ],
   "queued_at": "2026-12-21T18:32:36+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/sports/boxing/never-lost-hope-nikhat-zareens-golden-comeback-after-knee-surgery/articleshow/136927050.cms",
+  "title": "'Never lost hope’: Nikhat Zareen’s golden comeback after knee surgery",
+  "title_ru": "Боксерша Нихат Зарин триумфально вернулась на ринг после операции",
+  "post": "После тяжелой травмы колена и операции спортсменка успешно реабилитировалась в Дохе, полностью сменив тренировочный подход. В финале национального чемпионата она одолела соперницу со счетом 3:2.",
+  "summary": "After knee surgery, Nikhat Zareen won the 54kg title at the national women's boxing championships. Missing selection for major events, she rehabilitated in Doha and altered her training and style. She beat Commonwealth champion Preeti Pawar 3-2, claiming her fourth national title across four weight classes and qualifying for next year's World Championships in Astana, a Los Angeles 2028 Olympic qualifier. Preeti and Sakshi Chaudhary later called for judging transparency.",
+  "image": "https://static.toiimg.com/photo/msid-136927168,imgsize-475195.cms",
+  "link": "https://timesofindia.indiatimes.com/sports/boxing/never-lost-hope-nikhat-zareens-golden-comeback-after-knee-surgery/articleshow/136927050.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "66216e550f9c7bc7",
+  "roots": [
+   "бокс",
+   "верн",
+   "зари",
+   "ниха",
+   "опер",
+   "посл",
+   "триу"
+  ],
+  "queued_at": "2026-12-21T19:21:55+00:00"
+ },
+ {
+  "id": "https://news.mongabay.com/?p=340168",
+  "title": "How a Galápagos flycatcher is winning the battle against habitat loss",
+  "title_ru": "На Галапагосах спасли от вымирания редкую птицу-мухоловку",
+  "post": "Эндемичная птица с Галапагосских островов была на грани исчезновения на острове Санта-Крус. Благодаря совместной работе экологов и ученых популяцию удалось вернуть к росту.",
+  "summary": "A few years ago, the brujo flycatcher (Pyrocephalus nanus), a small bird endemic to the Galápagos Archipelago, in Ecuador, was close to extinction on Santa Cruz Island. Now, the species’ population is starting to recover with the help of scientists and conservationists. Although the results are encouraging, the bird’s survival still depends on protecting the […]",
+  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18181232/01-brujo-galapagos-MaraSpeece-01605-768x512.jpg",
+  "link": "https://news.mongabay.com/2026/12/how-a-galapagos-flycatcher-is-winning-the-battle-against-habitat-loss/",
+  "source": "Mongabay",
+  "lang": "en",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "b8adfafd0e335f9b",
+  "roots": [
+   "выми",
+   "гала",
+   "мухо",
+   "птиц",
+   "редк",
+   "спас"
+  ],
+  "queued_at": "2026-12-21T19:21:55+00:00"
+ },
+ {
+  "id": "https://news.mongabay.com/?p=340086",
+  "title": "Tiny Colorado shrew is the first new US land mammal named in 88 years",
+  "title_ru": "В США впервые за 88 лет открыли новый вид мелкого млекопитающего",
+  "post": "В горах штата Колорадо обнаружили крошечную землеройку размером с палец и легче мяча для пинг-понга. Это первое новое наземное млекопитающее, открытое в стране за 88 лет.",
+  "summary": "For the first time in 88 years, scientists have named a new-to-science mammal from the United States. It’s a tiny shrew from the mountains of southwestern Colorado state, about as long as an index finger and lighter than a ping-pong ball. “It’s incredibly exciting to find a new species, especially a mammal, right here in […]",
+  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/20204546/Sorex_iNaturalist_130860386b-768x512.jpg",
+  "link": "https://news.mongabay.com/2026/12/tiny-colorado-shrew-is-the-first-new-us-land-mammal-named-in-88-years/",
+  "source": "Mongabay",
+  "lang": "en",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "349ec3d9a82c71fa",
+  "roots": [
+   "впер",
+   "мелк",
+   "млек",
+   "откр"
+  ],
+  "queued_at": "2026-12-21T19:21:55+00:00"
+ },
+ {
+  "id": "news717081121",
+  "title": "Light offers a new way to control how semiconductors deform",
+  "title_ru": "Ученые научились менять прочность полупроводников с помощью света",
+  "post": "Специалисты из Осакского университета обнаружили способ менять твердость материала с помощью светового излучения. Это открывает новые возможности для работы со сверхпрочными структурами.",
+  "summary": "The strength of a solid is usually determined by its composition and internal structure. Once the material has been made, changing its strength on demand is difficult. However, scientists have long known that light can change the hardness of some semiconductors. Researchers at The University of Osaka have now shown that light can control not only how easily a semiconductor crystal deforms but also which crystal planes are involved when deformation begins. This discovery opens up the possibility of programming the strength of semiconductors using light, an approach that is particularly appealing because light can be applied remotely, reversibly and with precise spatial and temporal control.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/programming-the-streng.jpg",
+  "link": "https://phys.org/news/2026-12-semiconductors-deform.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "be94ec20ff088c1a",
+  "roots": [
+   "меня",
+   "науч",
+   "полу",
+   "помо",
+   "проч",
+   "свет"
+  ],
+  "queued_at": "2026-12-21T19:21:55+00:00"
+ },
+ {
+  "id": "news717074101",
+  "title": "One AI dreams up next-generation quantum materials, while another screens them",
+  "title_ru": "Искусственный интеллект помог в создании квантовых материалов нового поколения",
+  "post": "Две разные нейросети объединили усилия: одна генерирует концепты квантовых материалов следующего поколения, а вторая автоматически отбирает лучшие варианты.",
+  "summary": "\"Errare humanum est (To err is human).\" As expressed in this ancient Roman proverb, the idea that imperfect beings can overcome their limitations through collaboration has now been applied to artificial intelligence (AI)-based materials research. Although individual AI models can solve many everyday problems, they still struggle to independently discover next-generation quantum materials that require calculations of subtle electronic behavior.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/two-is-better-than-one-4.jpg",
+  "link": "https://phys.org/news/2026-12-ai-generation-quantum-materials-screens.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "fa1c8d6d5de19e36",
+  "roots": [
+   "инте",
+   "иску",
+   "кван",
+   "мате",
+   "ново",
+   "поко",
+   "помо",
+   "созд"
+  ],
+  "queued_at": "2026-12-21T19:21:55+00:00"
  }
 ]
