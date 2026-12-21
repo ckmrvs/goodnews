@@ -334,26 +334,6 @@
   "queued_at": "2026-12-21T04:02:31+00:00"
  },
  {
-  "id": "https://tass.ru/kosmos/28437395",
-  "title": "Луна будет на 16% ярче во время суперлуния в ночь на 24 декабря",
-  "title_ru": "",
-  "post": "В ночь на 24 декабря спутник Земли станет заметно ярче обычного. Пик этого явления придется на 04:28 по московскому времени.",
-  "summary": "Пик фазы наступит в 04:28 мск",
-  "image": "",
-  "link": "https://tass.ru/kosmos/28437395",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "космос",
-  "score": 8.0,
-  "fingerprint": "2c62aed605fb823b",
-  "roots": [
-   "врем",
-   "дека",
-   "супе"
-  ],
-  "queued_at": "2026-12-21T04:32:09+00:00"
- },
- {
   "id": "https://tass.ru/obschestvo/28437429",
   "title": "В Крыму эксперимент по выездной торговле лекарствами впервые охватит 357 сел",
   "title_ru": "В Крыму запустят передвижные аптеки для жителей 357 сел",
@@ -1672,5 +1652,48 @@
    "прил"
   ],
   "queued_at": "2026-12-21T21:02:31+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/city/gurgaon/a-gurgaon-woman-buys-rs-85-91-lakh-commercial-property-in-m3m-broadway-waits-nearly-22-months-for-refund-after-allotment-cancellation-consumer-panel-orders-developers-to-pay-9-interest-rs-6-40-lakh-refund-and-rs-1-55-lakh-compensation/articleshow/136923809.cms",
+  "title": "Gurgaon woman wins Rs 7.95 lakh relief after 22-month wait for cancelled property refund",
+  "title_ru": "Женщина добилась возврата денег за недвижимость через суд",
+  "post": "Жительница индийского города Гургаон добилась справедливости после почти двух лет споров с застройщиком. Комиссия обязала компанию вернуть деньги за отмененную сделку с недвижимостью и выплатить проценты за задержку.",
+  "summary": "A Gurgaon commission ordered developers to pay interest after they delayed refunding a buyer whose commercial-unit allotment they had cancelled. Anita paid Rs 40.89 lakh but missed instalments when she could not secure the proposed bank loan. The developers cancelled her allotment in October 2023 and returned Rs 31.86 lakh in August 2025 after deductions. The commission also awarded Rs 1 lakh compensation and Rs 55,000 in litigation costs.",
+  "image": "https://static.toiimg.com/photo/msid-136925193,imgsize-1212222.cms",
+  "link": "https://timesofindia.indiatimes.com/city/gurgaon/a-gurgaon-woman-buys-rs-85-91-lakh-commercial-property-in-m3m-broadway-waits-nearly-22-months-for-refund-after-allotment-cancellation-consumer-panel-orders-developers-to-pay-9-interest-rs-6-40-lakh-refund-and-rs-1-55-lakh-compensation/articleshow/136923809.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "0fcd206caf3dd9fc",
+  "roots": [
+   "возв",
+   "дене",
+   "доби",
+   "женщ",
+   "недв"
+  ],
+  "queued_at": "2026-12-21T21:32:25+00:00"
+ },
+ {
+  "id": "https://tass.ru/kultura/28440489",
+  "title": "В алжирской опере прошел концерт \"Музыкальный диалог Россия - Алжир\"",
+  "title_ru": "В Алжире прошел первый совместный концерт с Россией",
+  "post": "В Алжире состоялся концерт, ставший первым проектом такого формата в истории культурного сотрудничества двух стран. Музыкальный диалог позволил зрителям познакомиться с традициями и творчеством артистов.",
+  "summary": "Мероприятие стало первым проектом такого формата в истории культурного сотрудничества двух стран",
+  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261222/9666155.jpg",
+  "link": "https://tass.ru/kultura/28440489",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "3cfc4ac808711607",
+  "roots": [
+   "алжи",
+   "конц",
+   "прош",
+   "совм"
+  ],
+  "queued_at": "2026-12-21T21:32:25+00:00"
  }
 ]
