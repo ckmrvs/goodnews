@@ -1451,28 +1451,6 @@
   "queued_at": "2026-12-21T20:32:19+00:00"
  },
  {
-  "id": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno#0",
-  "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-  "title_ru": "В Греции нашли редкую античную мозаику",
-  "post": "В Греции на территории школы, где когда-то преподавал Аристотель, нашли уникальную мозаику классической эпохи. Эксперты называют ее одной из самых красивых находок последних лет.",
-  "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
-  "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-  "source": "BBC",
-  "lang": "en",
-  "category": "культура",
-  "score": 8.0,
-  "fingerprint": "fe7ac2eddf874b10",
-  "roots": [
-   "анти",
-   "грец",
-   "моза",
-   "нашл",
-   "редк"
-  ],
-  "queued_at": "2026-12-21T20:32:19+00:00"
- },
- {
   "id": "https://www.abc.net.au/news/2026-12-22/hay-community-dinners-combat-isolation-loneliness/107500716",
   "title": "Why wait til Christmas? Town's monthly dinners tackle 'crippling' isolation",
   "title_ru": "Городские обеды помогают жителям победить одиночество",
@@ -1671,5 +1649,72 @@
    "черв"
   ],
   "queued_at": "2026-12-21T22:32:15+00:00"
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/21/ogromnuyu-otkrytku-na-ldu-narisuyut-v-rossii/",
+  "title": "Огромную открытку на льду нарисуют в России",
+  "title_ru": "",
+  "post": "Жители страны смогут принять участие в создании масштабного рисунка на льду. Организаторы приглашают всех желающих предложить свои идеи для главного зимнего изображения, которое украсит один из водоемов.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/21/19/20261221192421101/pic_26b0b3a204337075cf7836286fb683f1.jpg",
+  "link": "https://lenta.ru/news/2026/12/21/ogromnuyu-otkrytku-na-ldu-narisuyut-v-rossii/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "e9238a9e19d37ded",
+  "roots": [
+   "нари",
+   "огро",
+   "откр"
+  ],
+  "queued_at": "2026-12-21T23:32:21+00:00"
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/22/104-letnyaya-zhenschina-ispolnila-mechtu-vsey-zhizni-i-vyzvala-striptizera/",
+  "title": "104-летняя женщина исполнила мечту всей жизни и вызвала стриптизера",
+  "title_ru": "",
+  "post": "Жительница Великобритании отметила свой 104-й день рождения необычным способом. Женщина решила исполнить давнюю мечту и пригласила стриптизера на праздник.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/21/14/20261221144208107/pic_1eca010f69f40cb7a68b4df5e2edb013.jpg",
+  "link": "https://lenta.ru/news/2026/12/22/104-letnyaya-zhenschina-ispolnila-mechtu-vsey-zhizni-i-vyzvala-striptizera/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "442fd8ab3cf2cf15",
+  "roots": [
+   "вызв",
+   "женщ",
+   "жизн",
+   "испо",
+   "летн",
+   "мечт",
+   "стри"
+  ],
+  "queued_at": "2026-12-21T23:32:21+00:00"
+ },
+ {
+  "id": "https://tass.ru/nauka/28440589",
+  "title": "На Алтае в пещере обнаружили находки возрастом не менее 100 тыс. лет",
+  "title_ru": "",
+  "post": "В пещерах Алтая исследователи обнаружили каменные отщепы, возраст которых составляет не менее 100 тысяч лет. Эти находки являются заготовками для древних орудий труда.",
+  "summary": "Ученые нашли каменные отщепы - заготовки для орудий",
+  "image": "",
+  "link": "https://tass.ru/nauka/28440589",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "937d4872386562ce",
+  "roots": [
+   "алта",
+   "возр",
+   "мене",
+   "нахо",
+   "обна",
+   "пеще"
+  ],
+  "queued_at": "2026-12-21T23:32:21+00:00"
  }
 ]
