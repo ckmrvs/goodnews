@@ -1,27 +1,5 @@
 [
  {
-  "id": "https://naked-science.ru/?p=1235332",
-  "title": "Ученые из России придумали способ оценки эффективности химиотерапии",
-  "title_ru": "",
-  "post": "Российские исследователи нашли способ определять эффективность химиотерапии по уровню коллагена в опухоли. Метод позволяет заранее понять, будет ли лечение успешным, что поможет врачам быстрее подбирать подходящую терапию для пациентов.",
-  "summary": "Ученые выяснили, что в опухолях, чувствительных к химиотерапии, накапливается коллаген, тогда как в устойчивых новообразованиях этого не происходит. Такая особенность позволяет по структуре окружающего клетки опухоли вещества судить о том, насколько успешно проходит лечение. В перспективе такой подход может использоваться для ранней оценки ответа на терапию и ее своевременной корректировки.",
-  "image": "https://naked-science.ru/wp-content/uploads/2026/12/Risunok-1.Mikroskopicheskie-izobrazheniya-kollagenovyh-volokon.jpg",
-  "link": "https://naked-science.ru/article/column/otsenk-effektivnosti-himioterapii",
-  "source": "Naked Science",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "fbbbf15dec2468d8",
-  "roots": [
-   "оцен",
-   "прид",
-   "спос",
-   "хими",
-   "эффе"
-  ],
-  "queued_at": "2026-12-18T06:02:28+00:00"
- },
- {
   "id": "https://www.sports.ru/basketball/1117476048-nikola-jokich-ispolnil-firmennoe-privetstvie-s-aaronom-gordonom-xotya-.html",
   "title": "Никола Йокич исполнил фирменное приветствие с Аароном Гордоном, хотя того не было на матче и больше нет в команде",
   "title_ru": "",
@@ -915,28 +893,6 @@
    "стат"
   ],
   "queued_at": "2026-12-21T04:32:09+00:00"
- },
- {
-  "id": "https://timesofindia.indiatimes.com/world/uk/staff-at-an-oxfam-bookshop-in-wales-found-a-300-year-old-book-on-freemasonry-at-the-bottom-of-a-mouldy-dusty-donation-box-one-of-the-earliest-printed-works-on-the-subject-it-has-now-sold-for-8450/articleshow/136894057.cms",
-  "title": "300-year-old book found in mouldy donation box at UK charity sells for £8,450",
-  "title_ru": "В британском благотворительном магазине нашли редкую книгу 1723 года",
-  "post": "Сотрудники благотворительного магазина в Кардиффе обнаружили в коробке с пожертвованиями редкое издание 1723 года о масонстве. Книгу продали на аукционе за 8450 фунтов, а все деньги направят на борьбу с бедностью.",
-  "summary": "A Cardiff Oxfam bookshop uncovered a rare 1723 Freemasonry volume in a dusty donation box. Written by James Anderson, it was spotted by manager Diana Wood, who noticed its leather binding and hand-bound pages. Sold at auction for £8,450, the book’s proceeds will support Oxfam’s work against poverty and injustice worldwide. Published six years after England’s first Grand Lodge, it served as a reference for more than 150 years.",
-  "image": "https://static.toiimg.com/photo/msid-136894523,imgsize-123934.cms",
-  "link": "https://timesofindia.indiatimes.com/world/uk/staff-at-an-oxfam-bookshop-in-wales-found-a-300-year-old-book-on-freemasonry-at-the-bottom-of-a-mouldy-dusty-donation-box-one-of-the-earliest-printed-works-on-the-subject-it-has-now-sold-for-8450/articleshow/136894057.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "культура",
-  "score": 8.0,
-  "fingerprint": "a9a37b56ed125970",
-  "roots": [
-   "char",
-   "dona",
-   "foun",
-   "moul",
-   "sell"
-  ],
-  "queued_at": "2026-12-21T05:03:01+00:00"
  },
  {
   "id": "https://tass.ru/obschestvo/28437429",
