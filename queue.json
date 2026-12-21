@@ -698,29 +698,6 @@
   "queued_at": "2026-12-21T11:32:15+00:00"
  },
  {
-  "id": "https://lenta.ru/news/2026/12/21/rossiyskie-vrachi-spasli-patsientku-s-pulsom-13-udarov-v-minutu/",
-  "title": "Российские врачи спасли пациентку с пульсом 13 ударов в минуту",
-  "title_ru": "Российские врачи спасли пациентку с критически низким пульсом",
-  "post": "Пациентка поступила в критическом состоянии с экстремально низким пульсом. Врачи провели экстренную операцию, установив кардиостимулятор, что позволило стабилизировать работу сердца и спасти женщину.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/21/14/20261221143007347/pic_359be7cf14584360864b826dce11127e.jpg",
-  "link": "https://lenta.ru/news/2026/12/21/rossiyskie-vrachi-spasli-patsientku-s-pulsom-13-udarov-v-minutu/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 10.0,
-  "fingerprint": "c0665d78748507e6",
-  "roots": [
-   "врач",
-   "крит",
-   "низк",
-   "паци",
-   "пуль",
-   "спас"
-  ],
-  "queued_at": "2026-12-21T11:46:53+00:00"
- },
- {
   "id": "news716721650",
   "title": "Turning physical activity into power for wearable health monitoring",
   "title_ru": "Носимые гаджеты смогут заряжаться от движений человека",
@@ -1562,5 +1539,95 @@
    "нахо"
   ],
   "queued_at": "2026-12-21T20:02:34+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/australia/a-cheetah-cub-was-born-via-emergency-caesarean-section-at-an-australian-zoo-and-had-to-be-hand-raised-by-keepers-they-introduced-her-to-a-puppy-and-the-two-developed-an-unusual-bond-becoming-best-friends/articleshow/136914061.cms",
+  "title": "Hand-raised cheetah cub finds an unlikely best friend in a puppy at Aussie zoo",
+  "title_ru": "Детеныш гепарда подружился со щенком в австралийском зоопарке",
+  "post": "В австралийском зоопарке осиротевший детеныш гепарда нашел неожиданного друга — щенка. Теперь они неразлучны и вместе познают мир, помогая малышу быстрее адаптироваться.",
+  "summary": "",
+  "image": "https://static.toiimg.com/photo/msid-136914234,imgsize-1811623.cms",
+  "link": "https://timesofindia.indiatimes.com/world/australia/a-cheetah-cub-was-born-via-emergency-caesarean-section-at-an-australian-zoo-and-had-to-be-hand-raised-by-keepers-they-introduced-her-to-a-puppy-and-the-two-developed-an-unusual-bond-becoming-best-friends/articleshow/136914061.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "животные",
+  "score": 9.0,
+  "fingerprint": "1a40870522ff6964",
+  "roots": [
+   "авст",
+   "гепа",
+   "дете",
+   "зооп",
+   "подр",
+   "щенк"
+  ],
+  "queued_at": "2026-12-21T20:32:19+00:00"
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno#0",
+  "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+  "title_ru": "В Греции нашли редкую античную мозаику",
+  "post": "В Греции на территории школы, где когда-то преподавал Аристотель, нашли уникальную мозаику классической эпохи. Эксперты называют ее одной из самых красивых находок последних лет.",
+  "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
+  "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+  "source": "BBC",
+  "lang": "en",
+  "category": "культура",
+  "score": 8.0,
+  "fingerprint": "fe7ac2eddf874b10",
+  "roots": [
+   "анти",
+   "грец",
+   "моза",
+   "нашл",
+   "редк"
+  ],
+  "queued_at": "2026-12-21T20:32:19+00:00"
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-22/hay-community-dinners-combat-isolation-loneliness/107500716",
+  "title": "Why wait til Christmas? Town's monthly dinners tackle 'crippling' isolation",
+  "title_ru": "Городские обеды помогают жителям победить одиночество",
+  "post": "В одном из городов организовали ежемесячные обеды для местных жителей, чтобы помочь людям справиться с одиночеством. Для многих участников это единственная возможность пообщаться с другими людьми.",
+  "summary": "Plates overflow with donated food, children play on the lawn, and for some people this monthly event is the only time they will speak with another person.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/c8e52e34151e47f15acbda38efe714fc?impolicy=wcms_crop_resize&cropH=2533&cropW=4503&xPos=0&yPos=0&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-22/hay-community-dinners-combat-isolation-loneliness/107500716",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "5304312cfa7f1dc2",
+  "roots": [
+   "горо",
+   "жите",
+   "обед",
+   "один",
+   "побе",
+   "помо"
+  ],
+  "queued_at": "2026-12-21T20:32:19+00:00"
+ },
+ {
+  "id": "news717058253",
+  "title": "Extinct human relative Homo naledi offers a new clue to the evolution of upright walking",
+  "title_ru": "Ученые раскрыли секрет прямохождения древних людей",
+  "post": "Исследование останков Homo naledi помогло ученым лучше понять, как древние люди учились ходить на двух ногах. Это открытие раскрывает важные детали эволюции нашего вида.",
+  "summary": "Standing upright and walking on two legs is an evolutionary marvel that requires tightly coordinated collaboration between muscles and bones. Billions of people today share this ability, and so did one of our extinct human relatives, Homo naledi. Discovered in 2013 in South Africa's Rising Star Cave system, in Gauteng province's Cradle of Humankind, this archaic human species lived between 335,000 and 236,000 years ago, during the Middle Pleistocene.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/extinct-human-relative.jpg",
+  "link": "https://phys.org/news/2026-12-extinct-human-homo-naledi-clue.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "22d9e5ef159342d6",
+  "roots": [
+   "древ",
+   "люде",
+   "прям",
+   "раск",
+   "секр"
+  ],
+  "queued_at": "2026-12-21T20:32:19+00:00"
  }
 ]
