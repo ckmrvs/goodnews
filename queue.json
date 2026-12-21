@@ -1,53 +1,5 @@
 [
  {
-  "id": "https://tass.ru/sport/28430879",
-  "title": "У Шурочкиной хорошая динамика по восстановлению тканей после операции",
-  "title_ru": "",
-  "post": "Двукратная олимпийская чемпионка, пострадавшая при пожаре в ноябре, идет на поправку. Врачи отмечают положительную динамику восстановления тканей после проведенной операции.",
-  "summary": "В ноябре двукратная олимпийская чемпионка пострадала при пожаре в квартире и была доставлена в НИИ скорой помощи имени Склифосовского в отделение реанимации и интенсивной терапии",
-  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261218/9657307.jpg",
-  "link": "https://tass.ru/sport/28430879",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "4dbca2e144f7d8f4",
-  "roots": [
-   "восс",
-   "дина",
-   "опер",
-   "посл",
-   "ткан",
-   "хоро",
-   "шуро"
-  ],
-  "queued_at": "2026-12-18T07:32:18+00:00"
- },
- {
-  "id": "news716734712",
-  "title": "Study links endothelin-2 to hypertension-induced retinal degeneration",
-  "title_ru": "Ученые нашли причину потери зрения при гипертонии",
-  "post": "Ученые из Гонконга обнаружили белок, который играет ключевую роль в развитии глазных заболеваний на фоне гипертонии. Это открытие поможет лучше понять причины потери зрения и найти новые способы лечения.",
-  "summary": "Hypertension is a known risk factor for glaucoma, but the exact mechanism by which it leads to vision loss has remained unclear. A research team at The Hong Kong Polytechnic University (PolyU) has identified endothelin-2 (EDN2), a signaling protein that affects vascular function, as a key factor. Uncovering this vascular signaling pathway offers hope for reducing the risk of permanent blindness in hypertensive patients.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/polyu-study-reveals-mo.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-links-endothelin-hypertension-retinal-degeneration.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "34f6bd9d3af13030",
-  "roots": [
-   "dege",
-   "endo",
-   "hype",
-   "indu",
-   "link",
-   "reti",
-   "stud"
-  ],
-  "queued_at": "2026-12-18T07:32:18+00:00"
- },
- {
   "id": "02b5d3273bcb4d94c96aa110f6294a71",
   "title": "Что на самом деле делает людей счастливыми? Ученые дали ответ",
   "title_ru": "",
@@ -682,53 +634,6 @@
    "стра"
   ],
   "queued_at": "2026-12-20T22:32:26+00:00"
- },
- {
-  "id": "https://timesofindia.indiatimes.com/world/uk/a-98-year-old-british-man-who-was-evacuated-as-a-child-in-the-second-world-war-has-become-the-first-guinness-record-holder-for-the-oldest-man-to-do-25-press-ups-in-a-row-and-says-it-was-easy/articleshow/136893951.cms",
-  "title": "British man, 98, sets Guinness record as oldest to do 25 press-ups in a row",
-  "title_ru": "98-летний британец установил мировой рекорд по отжиманиям",
-  "post": "98-летний Билл Кобер из Великобритании отжался 25 раз подряд и попал в Книгу рекордов Гиннесса. Бывший инженер всю жизнь поддерживал форму с помощью ежедневных упражнений и долгих прогулок.",
-  "summary": "At 98, Bill Kober completed 25 consecutive press-ups in Suffolk on November 25, 2026, earning a Guinness record as the oldest person to do so. Guinness learned about his routine through BBC Suffolk. The former engineer kept fit with regular press-ups and walks into town. Evacuated to the Cotswolds during World War II at age 11, Kober said the challenge felt easy, despite difficulty hearing the cheering crowd's count.",
-  "image": "https://static.toiimg.com/photo/msid-136894076,imgsize-95806.cms",
-  "link": "https://timesofindia.indiatimes.com/world/uk/a-98-year-old-british-man-who-was-evacuated-as-a-child-in-the-second-world-war-has-become-the-first-guinness-record-holder-for-the-oldest-man-to-do-25-press-ups-in-a-row-and-says-it-was-easy/articleshow/136893951.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "спорт",
-  "score": 9.0,
-  "fingerprint": "25a749f40dd590a7",
-  "roots": [
-   "brit",
-   "guin",
-   "olde",
-   "pres",
-   "reco"
-  ],
-  "queued_at": "2026-12-21T03:02:38+00:00"
- },
- {
-  "id": "news716808519",
-  "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
-  "title_ru": "Телескоп Gaia помог обнаружить тысячи новых планет за пределами Солнечной системы",
-  "post": "Телескоп Gaia передал данные, позволившие астрономам выявить тысячи новых кандидатов в экзопланеты. Это крупнейшее обновление каталога миров за пределами Солнечной системы, которое поможет лучше понять устройство Вселенной.",
-  "summary": "Every year, astronomers use observatories in space to discover hundreds of exoplanets—planets outside our solar system. But on Dec. 2, 2026, something special happened.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/thousands-of-new-poten.jpg",
-  "link": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "космос",
-  "score": 9.0,
-  "fingerprint": "fef07b39260754f2",
-  "roots": [
-   "anno",
-   "outs",
-   "plan",
-   "pote",
-   "sola",
-   "syst",
-   "tele",
-   "thou"
-  ],
-  "queued_at": "2026-12-21T03:32:19+00:00"
  },
  {
   "id": "https://tass.ru/nacionalnye-proekty/28437337",
