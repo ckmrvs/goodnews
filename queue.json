@@ -910,28 +910,6 @@
   "queued_at": "2026-12-20T22:32:26+00:00"
  },
  {
-  "id": "https://timesofindia.indiatimes.com/life-style/people/he-started-birdwatching-at-six-travelled-across-indian-states-to-photograph-birds-punes-8-year-old-arpit-akshay-choudhary-now-holds-an-india-book-of-records-title-for-identifying-763-birds-in-just-31-minutes-and-45-seconds/articleshow/136890872.cms",
-  "title": "Pune boy, 8, sets record by identifying 763 birds in under 32 minutes",
-  "title_ru": "Восьмилетний мальчик установил рекорд по распознаванию птиц",
-  "post": "Восьмилетний Арпит Чоудхари из индийского города Пуна установил рекорд, распознав по фотографиям 763 птицы менее чем за 32 минуты. Мальчик с раннего детства изучает орнитологию и ведет наблюдения в полевых условиях.",
-  "summary": "At just eight, Pune’s Arpit Choudhary has identified more than 420 bird species in their natural habitats and named 763 birds from photographs in 31 minutes and 45 seconds. Inspired by nature books, he began birding with his father and now logs sightings on eBird and iNaturalist, where he has over 1,000 observations. He also leads park walks, sharing facts and quizzes.",
-  "image": "https://static.toiimg.com/photo/msid-136891382,imgsize-1005586.cms",
-  "link": "https://timesofindia.indiatimes.com/life-style/people/he-started-birdwatching-at-six-travelled-across-indian-states-to-photograph-birds-punes-8-year-old-arpit-akshay-choudhary-now-holds-an-india-book-of-records-title-for-identifying-763-birds-in-just-31-minutes-and-45-seconds/articleshow/136890872.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "дети",
-  "score": 8.0,
-  "fingerprint": "36d562609f896e6d",
-  "roots": [
-   "bird",
-   "iden",
-   "minu",
-   "reco",
-   "unde"
-  ],
-  "queued_at": "2026-12-21T01:02:43+00:00"
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/uk/a-98-year-old-british-man-who-was-evacuated-as-a-child-in-the-second-world-war-has-become-the-first-guinness-record-holder-for-the-oldest-man-to-do-25-press-ups-in-a-row-and-says-it-was-easy/articleshow/136893951.cms",
   "title": "British man, 98, sets Guinness record as oldest to do 25 press-ups in a row",
   "title_ru": "98-летний британец установил мировой рекорд по отжиманиям",
@@ -952,5 +930,30 @@
    "reco"
   ],
   "queued_at": "2026-12-21T03:02:38+00:00"
+ },
+ {
+  "id": "news716808519",
+  "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
+  "title_ru": "Телескоп Gaia помог обнаружить тысячи новых планет за пределами Солнечной системы",
+  "post": "Телескоп Gaia передал данные, позволившие астрономам выявить тысячи новых кандидатов в экзопланеты. Это крупнейшее обновление каталога миров за пределами Солнечной системы, которое поможет лучше понять устройство Вселенной.",
+  "summary": "Every year, astronomers use observatories in space to discover hundreds of exoplanets—planets outside our solar system. But on Dec. 2, 2026, something special happened.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/thousands-of-new-poten.jpg",
+  "link": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "космос",
+  "score": 9.0,
+  "fingerprint": "fef07b39260754f2",
+  "roots": [
+   "anno",
+   "outs",
+   "plan",
+   "pote",
+   "sola",
+   "syst",
+   "tele",
+   "thou"
+  ],
+  "queued_at": "2026-12-21T03:32:19+00:00"
  }
 ]
