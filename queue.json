@@ -1,53 +1,5 @@
 [
  {
-  "id": "https://naked-science.ru/?p=1235795",
-  "title": "Почему спустя почти 250 лет с открытия вакцинации люди по-прежнему боятся прививок?",
-  "title_ru": "",
-  "post": "За последние полвека массовая вакцинация помогла сохранить жизни 154 миллионов человек. Исследование, опубликованное в журнале Lancet, подтверждает, что большая часть спасенных — это дети в возрасте до пяти лет.",
-  "summary": "За последние полвека вакцинация спасла не менее 154 миллионов жизней, в том числе 146 миллионов детей младше пяти лет. К такому выводу пришли авторы работы, опубликованной в 2024 году в Lancet — одном из самых авторитетных научных журналов мира. Но многие люди по-прежнему продолжают видеть угрозу не в опасных инфекциях, а в прививках, которые их предотвращают. Так, опрос 2026 года показал, что только 19% жителей России полностью доверяют вакцинам. Большинство же — 57% — сомневаются и периодически меняют мнение, а 24% прививкам не доверяют. Причем за последнее время антипрививочные настроения выросли.",
-  "image": "https://naked-science.ru/wp-content/uploads/2026/12/Dr_Jenner_performing_his_first_vaccination-_1796_Wellcome_M0000144-1-.jpg",
-  "link": "https://naked-science.ru/article/column/pochemu-boyatsya-privivok",
-  "source": "Naked Science",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "6d8055f82b02a633",
-  "roots": [
-   "боят",
-   "вакц",
-   "откр",
-   "поче",
-   "почт",
-   "преж",
-   "прив",
-   "спус"
-  ],
-  "queued_at": "2026-12-18T20:02:29+00:00"
- },
- {
-  "id": "news716820902",
-  "title": "Forecasting tool could flag dominant SARS-CoV-2 mutations months in advance",
-  "title_ru": "Создан метод для прогнозирования мутаций коронавируса",
-  "post": "Новый метод компьютерного анализа позволяет предсказывать, какие мутации вируса SARS-CoV-2 станут доминирующими в будущем. Это поможет ученым заранее готовиться к новым штаммам и эффективнее бороться с инфекцией.",
-  "summary": "The Faculty of Medicine (CU Medicine) at The Chinese University of Hong Kong (CUHK) has developed Beth-2, a novel computational biology method that analyzes deep sequencing data of viral genomes from individuals infected with SARS-CoV-2 to identify mutations that may become predominant in the future.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/sars-cov-2-1.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-tool-flag-dominant-sars-cov.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "c3165ee6f041ff0a",
-  "roots": [
-   "adva",
-   "coul",
-   "domi",
-   "fore",
-   "mont",
-   "muta"
-  ],
-  "queued_at": "2026-12-18T20:02:29+00:00"
- },
- {
   "id": "https://tass.ru/nedvizhimost/28434167",
   "title": "Калмыкия до 2029 года направит около 280 млн рублей на жилье для детей-сирот",
   "title_ru": "",
@@ -877,28 +829,6 @@
   "queued_at": "2026-12-21T12:13:07+00:00"
  },
  {
-  "id": "bd2d309369dff442ccbffe6ec0eed0f9",
-  "title": "Создатель Resident Evil убедил Capcom издать GTA 3 в Японии",
-  "title_ru": "Как создатель Resident Evil помог выпустить GTA 3 в Японии",
-  "post": "Создатель серии Resident Evil Синдзи Миками настолько впечатлился игрой GTA 3, что лично убедил руководство Capcom заняться её изданием в Японии. Он записал прохождение на кассету и показал её президенту компании.",
-  "summary": "Синдзи Миками заказал копию игры из-за границы. Она так увлекла разработчика, что он записал игровой процесс на VHS-кассету и отправился с ней к президенту компании. В эссе 2008 года создатель Resident Evil Синдзи Миками рассказал, как пытался убедить президента Capcom разрешить локализацию Grand Theft Auto III для Японии. Английский перевод эссе опубликовал архивный проект Shmuplations. В то время Миками работал в Capcom. Чтобы поиграть в GTA III до ее официального выхода в Японии, он заказал копию из-за границы. Игра настолько увлекла разработчика, что он записал игровой процесс на VHS-кассету и отправился с ней к главе компании. GTA III вошла и в число игр, которые Миками в разные годы называл лучшими по итогам года. Чем закончилась встреча с президентом, Миками не уточнил. Как пишет GamesRadar+, в 2003 году Capcom выпустила GTA III в Японии — спустя два года после премьеры в США и Европе. Позже в сотрудничестве с Rockstar и Take-Two компания издала в Японии еще две части серии — Grand Theft Auto: Vice City и Grand Theft Auto: San Andreas. По данным GamesRadar+, подготовка к японскому релизу GTA III могла отчасти способствовать появлению в стране независимой организации CERO, которая присваивает играм возрастные рейтинги. Основатель Capcom выступал за то, чтобы игровая индустрия сама регулировала содержание игр.",
-  "image": "https://resizer.mail.ru/p/05f87dfb-e3f9-5b3f-af59-fb4bb5651ee5/AQAKkYsTdpVx5mIEd51QN6cfjkE97IlUK4lDAf_k60gDVWiTguE_AuZlWgt9aN9VPF0suSvxnaYVE6Vqd8Q8OxxRru0.png",
-  "link": "https://hi-tech.mail.ru/news/164032-sozdatel-resident-evil-prosil-capcom-vypustit-gta-iii-v-yaponii/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "культура",
-  "score": 7.0,
-  "fingerprint": "20020b2026812cc8",
-  "roots": [
-   "resi",
-   "выпу",
-   "помо",
-   "созд",
-   "япон"
-  ],
-  "queued_at": "2026-12-21T12:13:07+00:00"
- },
- {
   "id": "https://tass.ru/kosmos/28438875",
   "title": "В РАН заявили, что новый подход позволит \"Спектру-РГ\" вести обзорные наблюдения",
   "title_ru": "",
@@ -1522,5 +1452,115 @@
    "созд"
   ],
   "queued_at": "2026-12-21T19:21:55+00:00"
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28440333",
+  "title": "Фестиваль Дедов Морозов в Ярославской области посетили 20 тыс. человек",
+  "title_ru": "Фестиваль Дедов Морозов в Ярославской области собрал 20 тысяч человек",
+  "post": "Рекордное количество гостей собрал фестиваль в Ярославской области. Тысячи людей приехали, чтобы увидеть сказочных персонажей и принять участие в зимних гуляньях, что стало самым масштабным событием такого рода в регионе.",
+  "summary": "Число гостей мероприятия стало рекордным",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28440333",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "bc1cd409ee0f78d7",
+  "roots": [
+   "дедо",
+   "моро",
+   "обла",
+   "собр",
+   "тыся",
+   "фест",
+   "чело",
+   "ярос"
+  ],
+  "queued_at": "2026-12-21T20:02:34+00:00"
+ },
+ {
+  "id": "news717081901",
+  "title": "Scientists develop machine-learning technique to align the mirrors of future large telescopes",
+  "title_ru": "ИИ поможет быстрее настраивать зеркала гигантских телескопов",
+  "post": "Команда исследователей разработала алгоритм машинного обучения, который позволяет мгновенно определять перекосы в зеркалах телескопов. Это поможет быстрее настраивать сложные оптические системы для получения четких снимков далекого космоса.",
+  "summary": "A team from the Instituto de Astrofísica de Canarias (IAC) has developed a machine learning technique capable of rapidly estimating how the different mirrors of a distributed-aperture telescope are misaligned. The work, carried out at the Laboratorio para la Innovación en Optomecánica (LIOM) and applied to the SELF (Small ExoLife Finder) telescope, represents a further step toward systems capable of coordinating multiple mirrors so that they operate together as a single large aperture.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-iac-develops-a-mac.jpg",
+  "link": "https://phys.org/news/2026-12-scientists-machine-technique-align-mirrors.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "6b15d9035d4e28aa",
+  "roots": [
+   "быст",
+   "гига",
+   "зерк",
+   "помо",
+   "теле"
+  ],
+  "queued_at": "2026-12-21T20:02:34+00:00"
+ },
+ {
+  "id": "news717081661",
+  "title": "Tiny laser system on a chip delivers extreme precision with potential for broad tuning",
+  "title_ru": "Ученые создали высокоточный лазер на чипе",
+  "post": "Шведские инженеры уместили высокоточную лазерную систему на крошечный чип. Разработка сочетает в себе исключительную точность и гибкость настроек, что открывает новые возможности для компактных датчиков и измерительных приборов.",
+  "summary": "Ultrastable laser light is essential for applications ranging from high-precision measurements to advanced sensing. A research group led by Chalmers University of Technology in Sweden has now developed a laser system that combines exceptional precision and great flexibility, all on a small chip. This discovery could pave the way for moving advanced laser technology out of the laboratory and into applications such as future self-driving cars, space communication systems and portable measuring instruments.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-laser-system-on-a.jpg",
+  "link": "https://phys.org/news/2026-12-tiny-laser-chip-extreme-precision.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "756847722a45d23b",
+  "roots": [
+   "высо",
+   "лазе",
+   "созд"
+  ],
+  "queued_at": "2026-12-21T20:02:34+00:00"
+ },
+ {
+  "id": "news717075923",
+  "title": "Routine blood test could help predict risk of serious pregnancy complication",
+  "title_ru": "Анализ крови поможет предсказать осложнения при беременности",
+  "post": "Обычный анализ крови в первые месяцы беременности поможет врачам заранее выявить риск развития преэклампсии. Это опасное состояние сопровождается высоким давлением, и ранняя диагностика позволит вовремя принять меры для защиты здоровья матери и ребенка.",
+  "summary": "A routine blood test taken in the first months of pregnancy could help assess the risk of preeclampsia, a pregnancy-related condition characterized by high blood pressure that can cause serious complications, according to an analysis by researchers at Semmelweis University. The study, which examined data from more than 15,000 pregnant women, found that those who later developed the condition had significantly larger blood platelets than women whose blood pressure remained normal. Published in Acta Obstetricia et Gynecologica Scandinavica, the findings could eventually help identify women at risk more accurately and prevent unnecessary medication.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2025/blood-test-1.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-routine-blood-pregnancy-complication.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "caa0d5a2b837a48c",
+  "roots": [
+   "анал",
+   "бере",
+   "кров",
+   "осло",
+   "помо",
+   "пред"
+  ],
+  "queued_at": "2026-12-21T20:02:34+00:00"
+ },
+ {
+  "id": "https://www.smithsonianmag.com/history/fifteen-fascinating-finds-revealed-in-2026-from-an-unopened-wardrobe-in-pompeii-to-a-lost-georgia-okeeffe-masterpiece-180990053/",
+  "title": "Fifteen Fascinating Finds Revealed in 2026, From an Unopened Wardrobe in Pompeii to a Lost Georgia O'Keeffe Masterpiece",
+  "title_ru": "Главные археологические находки 2026 года",
+  "post": "Уходящий год принес множество удивительных открытий: от нетронутого гардероба в Помпеях до редчайших копий исторических документов и древних кладов. Эти находки помогают ученым лучше понять быт и культуру людей прошлых эпох.",
+  "summary": "The year's most intriguing discoveries included a Viking coin hoard, a rare copy of the Declaration of Independence and what may be the world's oldest shipwreck",
+  "image": "https://th-thumbnailer.cdn-si-edu.com/IfdQYq5hLO1OAikd8UbvoJDTgy4=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/24/c2/24c26e01-dc03-4925-86c8-6b69f81076ba/fascinating-finds-2026.png",
+  "link": "https://www.smithsonianmag.com/history/fifteen-fascinating-finds-revealed-in-2026-from-an-unopened-wardrobe-in-pompeii-to-a-lost-georgia-okeeffe-masterpiece-180990053/",
+  "source": "Smithsonian",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "70fe1b57619d71fd",
+  "roots": [
+   "архе",
+   "глав",
+   "нахо"
+  ],
+  "queued_at": "2026-12-21T20:02:34+00:00"
  }
 ]
