@@ -1,29 +1,5 @@
 [
  {
-  "id": "news716793620",
-  "title": "Parents give intensive stroke rehabilitation high marks for young children",
-  "title_ru": "Родители оценили эффективность реабилитации детей после инсульта",
-  "post": "Родители малышей, перенесших инсульт, высоко оценили эффективность интенсивной реабилитации. Исследование показало, что несмотря на сложный график и усталость, специализированные программы дают семьям надежду на восстановление детей.",
-  "summary": "For parents of babies and toddlers who have experienced a stroke, rehabilitation can bring hope for recovery—along with demanding schedules, fatigue and difficult decisions about treatment. A new study involving scientists at Virginia Tech's Fralin Biomedical Research Institute at VTC finds that parents whose children received an intensive rehabilitation therapy called I-ACQUIRE viewed the treatment more positively and expressed fewer concerns about its benefits than parents whose children received usual care.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/parents-give-intensive.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-parents-intensive-high-young-children.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "81eef53dfe59772f",
-  "roots": [
-   "chil",
-   "inte",
-   "mark",
-   "pare",
-   "reha",
-   "stro",
-   "youn"
-  ],
-  "queued_at": "2026-12-18T13:02:32+00:00"
- },
- {
   "id": "08323e68a8359ebed26e48bf251c9850",
   "title": "Жирный сыр полезен мозгу: неожиданное открытие ученых",
   "title_ru": "",
@@ -1305,6 +1281,48 @@
    "сист"
   ],
   "queued_at": "2026-12-21T12:47:12+00:00"
+ },
+ {
+  "id": "71b1ae62c8222eda150f7e2c690f0340",
+  "title": "Все параметры нейросети для синтеза английской речи уместили в QR-код",
+  "title_ru": "Параметры нейросети для синтеза речи уместили в один QR-код",
+  "post": "Создатели самой компактной модели sanoTTS уместили все 8979 параметров модели в один QR-код размером всего 2795 байт. Теперь браузер может восстанавливать их прямо в памяти смартфона без скачивания с сервера.",
+  "summary": "Самая компактная модель sanoTTS занимает 2795 байт. После сканирования QR-кода браузер восстановит в памяти смартфона все 8979 параметров нейросети, не скачивая их с сервера. Разработчики из Ampixa Labs уместили все параметры нейросети для синтеза английской речи в один QR-код. Самая компактная голосовая модель семейства sanoTTS занимает 2795 байт, сообщили авторы проекта на GitHub. QR-код можно распечатать на бумаге и отсканировать камерой смартфона. В браузере откроется страница, которая восстановит в памяти устройства все 8979 параметров нейросети и 80 значений, необходимых для настройки синтезатора звука. Скачивать параметры модели с сервера не придется. Сами программы для озвучивания текста в QR-код не входят. Сначала программа espeak-ng разбивает английский текст на фонемы — звуковые единицы речи. Затем нейросеть определяет длительность каждого звука и предсказывает высоту и тембр голоса. По этим данным синтезатор создает аудиозапись. Все вычисления проходят на устройстве, текст на сервер не отправляется. Чтобы выяснить, как сжатие повлияло на разборчивость речи, разработчики озвучили 200 английских предложений, которые не использовали при обучении. Затем записи расшифровали с помощью системы распознавания речи Qwen3-ASR и сравнили результат с исходным текстом. У версии с теми же 8979 параметрами, но с 16-битной точностью их хранения, доля ошибок при распознавании слов составила 6,09%. Эта модель занимала 18,3 КБ. После сжатия модели для записи в QR-код доля ошибок выросла до 11,04%, а автоматическая оценка естественности речи по метрике UTMOS снизилась с 2,92 до 2,46 балла.",
+  "image": "https://resizer.mail.ru/p/c8b78554-3c8c-54ca-bf03-9dec783a91be/AQA4DVxlmPhc3yXYQm4C2US1bwJCNN10EUcNlnvhh7M1QTxez56B9eOMnmEjGTCzLSANHqoHHjyqSCU1dpTui1YPgE4.jpg",
+  "link": "https://hi-tech.mail.ru/news/164120-vse-parametry-neiroseti-dlya-sinteza-angliiskoi-rechi-umestili-v/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "e3526a384cf0e1bf",
+  "roots": [
+   "нейр",
+   "пара",
+   "синт",
+   "умес"
+  ],
+  "queued_at": "2026-12-21T13:03:22+00:00"
+ },
+ {
+  "id": "https://tass.ru/nauka/28439249",
+  "title": "Путин принял участие в запуске комплекса исследовательских станций реактора ПИК",
+  "title_ru": "Запущен новый комплекс станций реактора ПИК",
+  "post": "Новый объект объединяет целый набор уникальных станций, которые полностью закрывают спектр прикладных задач для исследователей.",
+  "summary": "Комплекс станций закрывает полный спектр прикладных задач",
+  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250128/8033157.jpg",
+  "link": "https://tass.ru/nauka/28439249",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "c2a6a257ae040a74",
+  "roots": [
+   "запу",
+   "комп",
+   "реак",
+   "стан"
+  ],
+  "queued_at": "2026-12-21T13:03:22+00:00"
  },
  {
   "id": "https://www.sports.ru/figure-skating/1117482362-lev-lazarev-vozmozhnost-posorevnovatsya-s-semenenko-i-ostalnymi-vzrosl.html",
