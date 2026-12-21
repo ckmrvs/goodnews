@@ -387,27 +387,28 @@ def fetch_og_image(url: str) -> str:
     return ""
 
 
-def publish(item: dict, token: str, chat_id: str) -> bool:
-    """Картинка с подписью, если она есть; иначе текст без превью ссылки."""
+def publish(item: dict, token: str, chat_id: str) -> str:
+    """Отправляет пост. Возвращает "sent", "rejected" (новость негодная,
+    выбросить) или "error" (связь подвела, попробуем позже)."""
     if not looks_russian(item.get("post", "")) or \
        not looks_russian(item.get("title_ru") or item.get("title", "")):
         print(f"  ! не публикую, текст не переведён: {item.get('title','')[:50]}")
-        return False
+        return "rejected"
 
     if not item.get("post", "").strip():
         print(f"  ! не публикую, пустой текст: {item.get('title','')[:50]}")
-        return False
+        return "rejected"
 
     if len(item.get("title_ru") or item.get("title", "")) > 140:
         print(f"  ! не публикую, заголовок длиннее 140 знаков: {item.get('title','')[:50]}")
-        return False
+        return "rejected"
 
     final = prefilter.score(item.get("title_ru") or item.get("title", ""),
                             item.get("post", ""))
     if final["blocked"]:
         print(f"  ! не публикую, {final['reason']}: "
               f"{(item.get('title_ru') or item.get('title',''))[:50]}")
-        return False
+        return "rejected"
 
     text = format_post(item)
     image = item.get("image", "") or fetch_og_image(item["link"])
@@ -420,7 +421,7 @@ def publish(item: dict, token: str, chat_id: str) -> bool:
             "parse_mode": "HTML",
         })
         if ok:
-            return True
+            return "sent"
         print(f"  ! картинка не отправилась ({error}), шлю текстом")
 
     ok, error = _send(TELEGRAM_MESSAGE.format(token=token), {
@@ -431,7 +432,8 @@ def publish(item: dict, token: str, chat_id: str) -> bool:
     })
     if not ok:
         print(f"  ! Telegram: {error}")
-    return ok
+        return "error"
+    return "sent"
 
 
 # --------------------------------------------------------------------------- main
@@ -626,9 +628,25 @@ def main() -> int:
         if dropped:
             REPORT["dropped_published"] = dropped
 
-    sent, published = 0, []
-    for i, item in enumerate(to_publish):
-        if publish(item, token, chat_id):
+    sent, published, rejected = 0, [], 0
+    attempts = 0
+    while to_publish and sent < config.MAX_POSTS_PER_RUN and attempts < 8:
+        item = to_publish.pop(0)
+        attempts += 1
+        result = publish(item, token, chat_id)
+
+        if result == "rejected":
+            # негодная новость: в очередь не возвращаем, иначе застрянет навсегда
+            rejected += 1
+            nxt, queue, how = queue_store.take(queue, last_category)
+            if nxt:
+                nxt["how"] = how
+                to_publish.append(nxt)
+            continue
+        if result == "error":
+            queue.append(item)      # связь подвела — попробуем в следующий раз
+            break
+        if result == "sent":
             sent += 1
             published.append(item)
             state["fingerprints"].append(item.get("fingerprint", ""))
@@ -641,14 +659,16 @@ def main() -> int:
                 "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             })
             state["last_category"] = item.get("category", "")
-        else:
-            queue.append(item)       # не ушло — вернём в запас, попробуем позже
-        if i < len(to_publish) - 1:
-            time.sleep(config.PAUSE_BETWEEN_POSTS)
+            if sent < config.MAX_POSTS_PER_RUN:
+                time.sleep(config.PAUSE_BETWEEN_POSTS)
+
+    if rejected:
+        print(f"  Выброшено негодных новостей: {rejected}")
+        REPORT["rejected"] = rejected
 
     state["published_roots"] = state["published_roots"][-300:]
     REPORT["queue_left"] = len(queue)
-    write_report(len(items), to_publish, sent, queue)
+    write_report(len(items), published, sent, queue)
     queue_store.save(queue)
     save_state(state)
     print(f"Опубликовано: {sent} из {len(to_publish)}. В запасе осталось: {len(queue)}")
