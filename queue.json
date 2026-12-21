@@ -795,28 +795,6 @@
   "queued_at": "2026-12-20T17:02:05+00:00"
  },
  {
-  "id": "news716821175",
-  "title": "New and long-lost sea slug species discovered beneath the waters of a busy Sicilian port",
-  "title_ru": "В оживленном порту Сицилии нашли новые виды морских слизней",
-  "post": "Ученые обнаружили несколько видов морских слизней в оживленном порту Сиракуз на Сицилии. Исследование показало, что даже в местах с активным судоходством сохраняется удивительное биологическое разнообразие.",
-  "summary": "Syracuse is a busy port on the southeastern coast of Sicily with commercial ships, pleasure yachts and fishing boats all passing through its waters. There is plenty going on beneath the waves too, as a recent survey of the port's sea slugs revealed.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-and-long-lost-sea.jpg",
-  "link": "https://phys.org/news/2026-12-lost-sea-slug-species-beneath.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "животные",
-  "score": 7.0,
-  "fingerprint": "45336600c137c807",
-  "roots": [
-   "bene",
-   "disc",
-   "sici",
-   "spec",
-   "wate"
-  ],
-  "queued_at": "2026-12-20T17:32:09+00:00"
- },
- {
   "id": "https://tass.ru/kosmos/28437057",
   "title": "Кикина показала космические кадры снежных Гималаев",
   "title_ru": "",
@@ -1001,5 +979,50 @@
    "стат"
   ],
   "queued_at": "2026-12-21T04:32:09+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/uk/staff-at-an-oxfam-bookshop-in-wales-found-a-300-year-old-book-on-freemasonry-at-the-bottom-of-a-mouldy-dusty-donation-box-one-of-the-earliest-printed-works-on-the-subject-it-has-now-sold-for-8450/articleshow/136894057.cms",
+  "title": "300-year-old book found in mouldy donation box at UK charity sells for £8,450",
+  "title_ru": "В британском благотворительном магазине нашли редкую книгу 1723 года",
+  "post": "Сотрудники благотворительного магазина в Кардиффе обнаружили в коробке с пожертвованиями редкое издание 1723 года о масонстве. Книгу продали на аукционе за 8450 фунтов, а все деньги направят на борьбу с бедностью.",
+  "summary": "A Cardiff Oxfam bookshop uncovered a rare 1723 Freemasonry volume in a dusty donation box. Written by James Anderson, it was spotted by manager Diana Wood, who noticed its leather binding and hand-bound pages. Sold at auction for £8,450, the book’s proceeds will support Oxfam’s work against poverty and injustice worldwide. Published six years after England’s first Grand Lodge, it served as a reference for more than 150 years.",
+  "image": "https://static.toiimg.com/photo/msid-136894523,imgsize-123934.cms",
+  "link": "https://timesofindia.indiatimes.com/world/uk/staff-at-an-oxfam-bookshop-in-wales-found-a-300-year-old-book-on-freemasonry-at-the-bottom-of-a-mouldy-dusty-donation-box-one-of-the-earliest-printed-works-on-the-subject-it-has-now-sold-for-8450/articleshow/136894057.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "культура",
+  "score": 8.0,
+  "fingerprint": "a9a37b56ed125970",
+  "roots": [
+   "char",
+   "dona",
+   "foun",
+   "moul",
+   "sell"
+  ],
+  "queued_at": "2026-12-21T05:03:01+00:00"
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28437429",
+  "title": "В Крыму эксперимент по выездной торговле лекарствами впервые охватит 357 сел",
+  "title_ru": "В Крыму запустят передвижные аптеки для жителей 357 сел",
+  "post": "В селах запустят передвижные аптечные пункты на базе автомобилей с изолированными модулями. Это позволит жителям 357 населенных пунктов покупать необходимые лекарства, не выезжая в райцентры.",
+  "summary": "Для этого задействуют передвижной аптечный пункт с изолированным модулем на автомобильной платформе",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28437429",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "23ef117340c9ff47",
+  "roots": [
+   "впер",
+   "выез",
+   "крым",
+   "лека",
+   "охва",
+   "торг"
+  ],
+  "queued_at": "2026-12-21T05:03:01+00:00"
  }
 ]
