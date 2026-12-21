@@ -21,11 +21,24 @@ def tokens(text: str) -> list:
 
 
 def _matches(words: list, pattern: str) -> bool:
-    """Шаблон из одного или нескольких корней подряд."""
+    """Шаблон из одного или нескольких корней подряд.
+
+    Корень с "=" впереди требует точного слова: "=умер" не поймает «умеренный».
+    """
     parts = pattern.split()
     n = len(parts)
     for i in range(len(words) - n + 1):
-        if all(words[i + k].startswith(parts[k]) for k in range(n)):
+        ok = True
+        for k, part in enumerate(parts):
+            word = words[i + k]
+            if part.startswith("="):
+                if word != part[1:]:
+                    ok = False
+                    break
+            elif not word.startswith(part):
+                ok = False
+                break
+        if ok:
             return True
     return False
 

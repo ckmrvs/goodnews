@@ -351,27 +351,6 @@
   "queued_at": "2026-12-18T15:02:34+00:00"
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
-  "title": "How prehistoric poop may have changed life on Earth forever",
-  "title_ru": "Древние организмы могли изменить жизнь на Земле благодаря отходам",
-  "post": "Исследователи предположили, что массовое появление сложных форм жизни 540 миллионов лет назад могло быть спровоцировано накоплением продуктов жизнедеятельности древних организмов. Это открытие проливает свет на причины Кембрийского взрыва.",
-  "summary": "One of the most dramatic turning points in the history of life on Earth may have been fueled by something surprisingly ordinary: poop. Scientists propose that the accumulation of animal waste helped drive the Cambrian Explosion around 540 million years ago, when most major animal groups began to emerge.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "c3aed5ba936f57e9",
-  "roots": [
-   "chan",
-   "eart",
-   "fore",
-   "preh"
-  ],
-  "queued_at": "2026-12-18T15:32:37+00:00"
- },
- {
   "id": "https://naked-science.ru/?p=1235543",
   "title": "Палеонтологи восстановили череп морской рептилии возрастом 242 миллиона лет",
   "title_ru": "",
@@ -1002,5 +981,26 @@
    "givi"
   ],
   "queued_at": "2026-12-21T05:32:13+00:00"
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+  "title": "How prehistoric poop may have changed life on Earth forever",
+  "title_ru": "Древние организмы могли изменить жизнь на Земле благодаря отходам",
+  "post": "Исследователи предположили, что массовое появление сложных форм жизни 540 миллионов лет назад могло быть спровоцировано накоплением продуктов жизнедеятельности древних организмов. Это открытие проливает свет на причины Кембрийского взрыва.",
+  "summary": "One of the most dramatic turning points in the history of life on Earth may have been fueled by something surprisingly ordinary: poop. Scientists propose that the accumulation of animal waste helped drive the Cambrian Explosion around 540 million years ago, when most major animal groups began to emerge.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+  "source": "Science Daily",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "c3aed5ba936f57e9",
+  "roots": [
+   "chan",
+   "eart",
+   "fore",
+   "preh"
+  ],
+  "queued_at": "2026-12-18T15:32:37+00:00"
  }
 ]

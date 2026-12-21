@@ -186,6 +186,16 @@ def _extract_json(text: str) -> dict:
     return json.loads(text[start:end + 1])
 
 
+def recent_titles(limit: int = 30) -> list:
+    """Заголовки последних публикаций — чтобы модель не предлагала их снова."""
+    try:
+        with open(config.STATE_FILE, encoding="utf-8") as f:
+            published = json.load(f).get("published", [])
+    except (FileNotFoundError, json.JSONDecodeError):
+        return []
+    return [p.get("title", "") for p in published[-limit:] if p.get("title")]
+
+
 def evaluate(candidates: list) -> list:
     """candidates: [{'title','summary','source',...}] -> тот же список с полями llm_score/llm_why/duplicate_of.
 
@@ -210,6 +220,14 @@ def evaluate(candidates: list) -> list:
         mark = " (en)" if c.get("lang") == "en" else ""
         lines.append(f"[{i}]{mark} {c['title']}\nОписание: {summary}\nИсточник: {c['source']}")
     user_text = "Оцени новости:\n\n" + "\n\n".join(lines)
+
+    recent = recent_titles()
+    if recent:
+        user_text += ("\n\nЭти новости канал уже публиковал за последние дни:\n"
+                      + "\n".join(f"— {t}" for t in recent)
+                      + "\n\nЕсли новость из списка выше рассказывает о том же событии, "
+                        "что и оцениваемая — даже другими словами, с другой стороны "
+                        "или со ссылкой на другое издание — ставь ей score 0.")
 
     prompt = SYSTEM_PROMPT.replace("{categories}", ", ".join(config.CATEGORIES))
     payload = {

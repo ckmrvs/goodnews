@@ -268,6 +268,13 @@ def select(items: list, state: dict) -> list:
             if repeats_title(c["post"], c.get("title_ru") or c["title"]):
                 print(f"  — пропускаю, текст повторяет заголовок: {c['title'][:50]}")
                 continue
+            # перевод мог вскрыть то, чего не было в оригинале:
+            # "victim" по-английски словарь не знает, а "погибший" знает
+            ru_check = prefilter.score(c.get("title_ru") or c["title"], c.get("post", ""))
+            if ru_check["blocked"]:
+                print(f"  — пропускаю, {ru_check['reason']}: "
+                      f"{(c.get('title_ru') or c['title'])[:50]}")
+                continue
             chosen.append(c)
 
     # всё, что уже оценено, второй раз в модель не отправляем
@@ -393,6 +400,13 @@ def publish(item: dict, token: str, chat_id: str) -> bool:
 
     if len(item.get("title_ru") or item.get("title", "")) > 140:
         print(f"  ! не публикую, заголовок длиннее 140 знаков: {item.get('title','')[:50]}")
+        return False
+
+    final = prefilter.score(item.get("title_ru") or item.get("title", ""),
+                            item.get("post", ""))
+    if final["blocked"]:
+        print(f"  ! не публикую, {final['reason']}: "
+              f"{(item.get('title_ru') or item.get('title',''))[:50]}")
         return False
 
     text = format_post(item)
@@ -552,7 +566,7 @@ def main() -> int:
     # пополняем запас
     queue = queue_store.load()
     queue, stale = queue_store.drop_stale(queue)
-    added = queue_store.add(queue, fresh)
+    added = queue_store.add(queue, fresh, state.get("published_roots", [])[-60:])
     if stale:
         print(f"  Протухло в очереди: {stale}")
     print(f"  Добавлено в очередь: {added}, всего в запасе: {len(queue)}")

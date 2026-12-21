@@ -39,10 +39,12 @@ def drop_stale(items: list) -> tuple:
     return fresh, len(items) - len(fresh)
 
 
-def add(items: list, candidates: list) -> int:
-    """Кладёт новые новости в очередь, пропуская те, что уже там лежат."""
+def add(items: list, candidates: list, published_roots: list = None) -> int:
+    """Кладёт новые новости в очередь, пропуская те, что уже там лежат или вышли."""
     known_ids = {i["id"] for i in items}
     known_roots = [set(i.get("roots", [])) for i in items]
+    if published_roots:
+        known_roots = known_roots + [set(r) for r in published_roots]
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     added = 0
 
@@ -51,7 +53,9 @@ def add(items: list, candidates: list) -> int:
             continue
         if dedup.is_duplicate(c["title"], known_roots):
             continue
-        roots = sorted(dedup.roots(c["title"]))
+        # по русскому заголовку: именно его увидит читатель, и именно
+        # по нему видно, что два издания написали об одном событии
+        roots = sorted(dedup.roots(c.get("title_ru") or c["title"]))
         items.append({
             "id": c["id"],
             "title": c["title"],
