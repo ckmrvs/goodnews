@@ -1,29 +1,5 @@
 [
  {
-  "id": "https://tass.ru/nedvizhimost/28434167",
-  "title": "Калмыкия до 2029 года направит около 280 млн рублей на жилье для детей-сирот",
-  "title_ru": "",
-  "post": "В Калмыкии продолжается программа обеспечения жильем детей-сирот. До 2029 года на эти цели направят около 280 миллионов рублей, что позволит многим молодым людям получить собственные квартиры.",
-  "summary": "В 2026 году с помощью социальных выплат приобрели жилье 47 человек",
-  "image": "",
-  "link": "https://tass.ru/nedvizhimost/28434167",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "03acbc9d7478abc1",
-  "roots": [
-   "дете",
-   "жиль",
-   "калм",
-   "напр",
-   "окол",
-   "рубл",
-   "сиро"
-  ],
-  "queued_at": "2026-12-18T20:32:24+00:00"
- },
- {
   "id": "https://www.sports.ru/hockey/1117478865-ovechkin-vmeste-s-fanatami-vashingtona-sobral-pochti-700-igrushek-mens.html",
   "title": "Овечкин вместе с фанатами «Вашингтона» собрал почти 700 игрушек меньше чем за час в рамках благотворительной акции",
   "title_ru": "",
@@ -1315,30 +1291,6 @@
   "queued_at": "2026-12-21T18:32:36+00:00"
  },
  {
-  "id": "https://timesofindia.indiatimes.com/sports/boxing/never-lost-hope-nikhat-zareens-golden-comeback-after-knee-surgery/articleshow/136927050.cms",
-  "title": "'Never lost hope’: Nikhat Zareen’s golden comeback after knee surgery",
-  "title_ru": "Боксерша Нихат Зарин триумфально вернулась на ринг после операции",
-  "post": "После тяжелой травмы колена и операции спортсменка успешно реабилитировалась в Дохе, полностью сменив тренировочный подход. В финале национального чемпионата она одолела соперницу со счетом 3:2.",
-  "summary": "After knee surgery, Nikhat Zareen won the 54kg title at the national women's boxing championships. Missing selection for major events, she rehabilitated in Doha and altered her training and style. She beat Commonwealth champion Preeti Pawar 3-2, claiming her fourth national title across four weight classes and qualifying for next year's World Championships in Astana, a Los Angeles 2028 Olympic qualifier. Preeti and Sakshi Chaudhary later called for judging transparency.",
-  "image": "https://static.toiimg.com/photo/msid-136927168,imgsize-475195.cms",
-  "link": "https://timesofindia.indiatimes.com/sports/boxing/never-lost-hope-nikhat-zareens-golden-comeback-after-knee-surgery/articleshow/136927050.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "спорт",
-  "score": 8.0,
-  "fingerprint": "66216e550f9c7bc7",
-  "roots": [
-   "бокс",
-   "верн",
-   "зари",
-   "ниха",
-   "опер",
-   "посл",
-   "триу"
-  ],
-  "queued_at": "2026-12-21T19:21:55+00:00"
- },
- {
   "id": "https://news.mongabay.com/?p=340168",
   "title": "How a Galápagos flycatcher is winning the battle against habitat loss",
   "title_ru": "На Галапагосах спасли от вымирания редкую птицу-мухоловку",
@@ -1629,5 +1581,96 @@
    "секр"
   ],
   "queued_at": "2026-12-21T20:32:19+00:00"
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28440433",
+  "title": "В Нижнем Новгороде запустили проект \"Семейный аэропорт\"",
+  "title_ru": "",
+  "post": "В нижегородском аэропорту открыли пространство для комфортного ожидания рейсов. Теперь пассажиры с детьми могут воспользоваться приоритетной регистрацией, бесплатными колясками и круглосуточной комнатой матери и ребенка.",
+  "summary": "Он включает приоритетную регистрацию на рейс, помощь с багажом, бесплатный прокат детских колясок, круглосуточную комнату матери и ребенка и другое",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28440433",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "81fc72a7bf023c84",
+  "roots": [
+   "аэро",
+   "запу",
+   "нижн",
+   "новг",
+   "прое",
+   "семе"
+  ],
+  "queued_at": "2026-12-21T21:02:31+00:00"
+ },
+ {
+  "id": "3f1715035f7dd8814038a064760a02d6",
+  "title": "Крошечный оболочник помог по-новому взглянуть на размножение и старение",
+  "title_ru": "Морское существо помогло ученым в изучении старения",
+  "post": "Ученые обнаружили морское существо, способное еженедельно обновлять репродуктивную систему. Изучение этого процесса может помочь в поиске способов борьбы с возрастным бесплодием у людей.",
+  "summary": "Это пятисантиметровое морское существо каждую неделю отращивает новые половые органы. И может подсказать, почему стареет репродуктивная система человека. Один из возможных ключей к пониманию возрастного бесплодия человека ученые обнаружили на морском дне. В центре внимания исследователей оказался крошечный (не более 5 см) беспозвоночный организм ботриллус Шлосера (Botryllus schlosseri) из класса асцидий (Ascidiacea) семейства оболочников (Tunicata). Он способен каждую неделю заново формировать половые органы, а его стволовые клетки могут помочь разобраться, почему с возрастом ухудшается репродуктивная функция. Результаты исследования опубликованы в журнале Nature Communications. Оболочники — группа морских животных, которая считается ближайшей к позвоночным среди ныне живущих беспозвоночных. По оценке исследователей, человек разделяет с этими существами около 75% генов. Они живут колониями на морском дне, размножаются как половым, так и бесполым путем и отличаются необычайно быстрым обновлением поколений. Но главное их достоинство для науки — необычная репродуктивная система. Каждую неделю — новые половые органы В отличие от млекопитающих, у которых половые железы формируются еще на эмбриональной стадии, ботриллусы постоянно обновляют их в течение жизни. Каждую неделю колония проходит очередной цикл бесполого размножения и выращивает новые поколения организмов. В одной колонии одновременно существуют три поколения: взрослые особи, первичные почки и более молодые вторичные почки. Стволовые клетки зародышевой линии мигрируют между ними и становятся источником новых половых органов.",
+  "image": "https://resizer.mail.ru/p/90552870-d835-5295-a5f4-1395f19b7210/AQAKiFv_mxSPdRCMncf302IZtqvDTG4N-S2HpPYSQ1SZFITCnGOpnGGdtkSEP8_Pwh1YA_H2-rLIIbbho_3PmVpgv3U.jpg",
+  "link": "https://hi-tech.mail.ru/news/164144-kroshechnyj-obolochnik-pomog-po-novomu-vzglyanut-na-razmnozhenie-i-starenie/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "ce3541244b4bdf05",
+  "roots": [
+   "изуч",
+   "морс",
+   "помо",
+   "стар",
+   "суще"
+  ],
+  "queued_at": "2026-12-21T21:02:31+00:00"
+ },
+ {
+  "id": "news717078102",
+  "title": "Lifestyle guidance before treatment helps atrial fibrillation patients recover faster",
+  "title_ru": "Lifestyle-сопровождение помогает пациентам быстрее восстанавливаться",
+  "post": "Исследование показало, что персональное сопровождение и рекомендации по образу жизни помогают людям с мерцательной аритмией быстрее возвращаться к привычной активности после терапии.",
+  "summary": "Climbing the stairs again without worries. Shopping without immediately running out of breath. Or regaining confidence in your own body. For people with atrial fibrillation, this can take time after treatment. Research at Catharina Hospital shows that patients who received personal lifestyle guidance began to feel noticeably better within just a few months.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/lifestyle-guidance-bef.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-lifestyle-guidance-treatment-atrial-fibrillation.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "7377f486342123e8",
+  "roots": [
+   "life",
+   "быст",
+   "восс",
+   "паци",
+   "помо",
+   "сопр"
+  ],
+  "queued_at": "2026-12-21T21:02:31+00:00"
+ },
+ {
+  "id": "news717070921",
+  "title": "PlaqueSAM—an AI-powered smartphone system for efficient dental plaque detection in preschool children",
+  "title_ru": "ИИ-приложение научили выявлять зубной налет у детей",
+  "post": "Разработчики создали мобильное приложение, которое с помощью искусственного интеллекта помогает выявлять зубной налет у дошкольников по обычным фотографиям. Это упрощает профилактику стоматологических заболеваний.",
+  "summary": "A research team from the Faculty of Dentistry of the University of Hong Kong (HKU) has developed PlaqueSAM, an artificial intelligence (AI)-powered system that can detect dental plaque in preschool children using intraoral photographs taken with a smartphone. The system can also generate a detailed oral hygiene report. The findings have been published in npj Digital Medicine.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/hku-dentistry-develops.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-plaquesam-ai-powered-smartphone-efficient.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "2ced28cf70ef083f",
+  "roots": [
+   "выяв",
+   "дете",
+   "зубн",
+   "нале",
+   "науч",
+   "прил"
+  ],
+  "queued_at": "2026-12-21T21:02:31+00:00"
  }
 ]
