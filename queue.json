@@ -1,27 +1,5 @@
 [
  {
-  "id": "https://lenta.ru/news/2026/12/18/nayden-sposob-lecheniya-zabolevaniy-glaz-bez-ukolov/",
-  "title": "Найден способ лечения заболеваний глаз без уколов",
-  "title_ru": "",
-  "post": "Новый метод позволит пациентам проходить терапию с большим комфортом и без инвазивных процедур.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/17/14/20261217145511124/pic_8c19d28cbd703445c92452b5c0e071d0.jpg",
-  "link": "https://lenta.ru/news/2026/12/18/nayden-sposob-lecheniya-zabolevaniy-glaz-bez-ukolov/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "95ecb234c6fcd162",
-  "roots": [
-   "забо",
-   "лече",
-   "найд",
-   "спос",
-   "укол"
-  ],
-  "queued_at": "2026-12-18T01:32:04+00:00"
- },
- {
   "id": "https://nplus1.ru/material/2026/12/17/science-2026",
   "title": "Гипотеза Римана, ядерные часы и древний лед",
   "title_ru": "",
@@ -414,31 +392,6 @@
    "отве"
   ],
   "queued_at": "2026-12-18T15:02:34+00:00"
- },
- {
-  "id": "news716803943",
-  "title": "Discovery reveals how two proteins fuel cancer, could alter treatment targets",
-  "title_ru": "Ученые нашли способ замедлить рост раковых клеток",
-  "post": "Ученые из Гавайского университета выяснили, как два белка совместно способствуют росту опухолей. Это открытие поможет разработать новые методы терапии и более точно воздействовать на развитие болезни.",
-  "summary": "Researchers at the University of Hawaiʻi Cancer Center have uncovered how two proteins work together to promote cancer growth, providing new insights into the relationship between genetics and asbestos exposure in mesothelioma. The findings could guide the development of new cancer treatments.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/discovery-reveals-how-1.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-discovery-reveals-proteins-fuel-cancer.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "476c0b69fb257525",
-  "roots": [
-   "alte",
-   "canc",
-   "coul",
-   "disc",
-   "prot",
-   "reve",
-   "targ",
-   "trea"
-  ],
-  "queued_at": "2026-12-18T15:32:37+00:00"
  },
  {
   "id": "https://www.sports.ru/tennis/1117477275-alkaras-tretij-raz-vyigral-nagradu-atp-za-sportivnoe-povedenie-i-chest.html",
