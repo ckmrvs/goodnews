@@ -515,30 +515,6 @@
   "queued_at": "2026-12-21T09:17:11+00:00"
  },
  {
-  "id": "https://tass.ru/sport/28438381",
-  "title": "Дегтярев исполнит мечты пяти детей в рамках акции \"Елка желаний\"",
-  "title_ru": "",
-  "post": "Губернатор Михаил Дегтярев присоединился к всероссийской акции «Елка желаний». Он исполнит мечты пяти детей, подарив им подарки, о которых они давно мечтали.",
-  "summary": "Всероссийская благотворительная акция проводится с 2018 года",
-  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250620/8302773.jpg",
-  "link": "https://tass.ru/sport/28438381",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "926a47b4983bc610",
-  "roots": [
-   "акци",
-   "дегт",
-   "дете",
-   "жела",
-   "испо",
-   "мечт",
-   "рамк"
-  ],
-  "queued_at": "2026-12-21T09:47:09+00:00"
- },
- {
   "id": "https://tass.ru/obschestvo/28438517",
   "title": "Окладникова исполнит новогодние желания восьми детей",
   "title_ru": "",
@@ -1294,27 +1270,6 @@
   "queued_at": "2026-12-21T19:21:55+00:00"
  },
  {
-  "id": "https://news.mongabay.com/?p=340086",
-  "title": "Tiny Colorado shrew is the first new US land mammal named in 88 years",
-  "title_ru": "В США впервые за 88 лет открыли новый вид мелкого млекопитающего",
-  "post": "В горах штата Колорадо обнаружили крошечную землеройку размером с палец и легче мяча для пинг-понга. Это первое новое наземное млекопитающее, открытое в стране за 88 лет.",
-  "summary": "For the first time in 88 years, scientists have named a new-to-science mammal from the United States. It’s a tiny shrew from the mountains of southwestern Colorado state, about as long as an index finger and lighter than a ping-pong ball. “It’s incredibly exciting to find a new species, especially a mammal, right here in […]",
-  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/20204546/Sorex_iNaturalist_130860386b-768x512.jpg",
-  "link": "https://news.mongabay.com/2026/12/tiny-colorado-shrew-is-the-first-new-us-land-mammal-named-in-88-years/",
-  "source": "Mongabay",
-  "lang": "en",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "349ec3d9a82c71fa",
-  "roots": [
-   "впер",
-   "мелк",
-   "млек",
-   "откр"
-  ],
-  "queued_at": "2026-12-21T19:21:55+00:00"
- },
- {
   "id": "news717081121",
   "title": "Light offers a new way to control how semiconductors deform",
   "title_ru": "Ученые научились менять прочность полупроводников с помощью света",
@@ -1695,5 +1650,27 @@
    "совм"
   ],
   "queued_at": "2026-12-21T21:32:25+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/science/wildlife/a-utah-owl-rescued-from-a-concrete-mixer-could-no-longer-fly-silently-seven-months-later-carers-fitted-11-donor-feathers-from-another-owl-that-had-died-and-watched-him-fly-back-into-the-wild/articleshow/136912113.cms",
+  "title": "Owl lost ability to fly silently; 11 donor feathers help it return to wild",
+  "title_ru": "Пострадавшая сова вернулась в небо благодаря пересадке перьев",
+  "post": "Сова, пострадавшая в бетономешалке, вернулась в дикую природу после семи месяцев реабилитации. Чтобы птица снова смогла летать бесшумно, ветеринары провели операцию по пересадке перьев от донора.",
+  "summary": "After seven months of care at a Utah sanctuary, an owl returned to the wild. Rescuers had found him trapped in a concrete mixer, with concrete coating his body and feathers. Caregivers cleaned him and grafted feathers from another owl onto eleven shafts on his right wing. Following flight and noise tests, he launched from the aviary; the replacements should last until moulting.",
+  "image": "https://static.toiimg.com/photo/msid-136912316,imgsize-926405.cms",
+  "link": "https://timesofindia.indiatimes.com/science/wildlife/a-utah-owl-rescued-from-a-concrete-mixer-could-no-longer-fly-silently-seven-months-later-carers-fitted-11-donor-feathers-from-another-owl-that-had-died-and-watched-him-fly-back-into-the-wild/articleshow/136912113.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "животные",
+  "score": 10.0,
+  "fingerprint": "494c73acb0af35fc",
+  "roots": [
+   "благ",
+   "верн",
+   "пере",
+   "перь",
+   "пост"
+  ],
+  "queued_at": "2026-12-21T22:02:30+00:00"
  }
 ]
