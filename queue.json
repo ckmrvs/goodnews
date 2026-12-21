@@ -1586,29 +1586,6 @@
   "queued_at": "2026-12-21T21:02:31+00:00"
  },
  {
-  "id": "news717070921",
-  "title": "PlaqueSAM—an AI-powered smartphone system for efficient dental plaque detection in preschool children",
-  "title_ru": "ИИ-приложение научили выявлять зубной налет у детей",
-  "post": "Разработчики создали мобильное приложение, которое с помощью искусственного интеллекта помогает выявлять зубной налет у дошкольников по обычным фотографиям. Это упрощает профилактику стоматологических заболеваний.",
-  "summary": "A research team from the Faculty of Dentistry of the University of Hong Kong (HKU) has developed PlaqueSAM, an artificial intelligence (AI)-powered system that can detect dental plaque in preschool children using intraoral photographs taken with a smartphone. The system can also generate a detailed oral hygiene report. The findings have been published in npj Digital Medicine.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/hku-dentistry-develops.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-plaquesam-ai-powered-smartphone-efficient.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "2ced28cf70ef083f",
-  "roots": [
-   "выяв",
-   "дете",
-   "зубн",
-   "нале",
-   "науч",
-   "прил"
-  ],
-  "queued_at": "2026-12-21T21:02:31+00:00"
- },
- {
   "id": "https://timesofindia.indiatimes.com/city/gurgaon/a-gurgaon-woman-buys-rs-85-91-lakh-commercial-property-in-m3m-broadway-waits-nearly-22-months-for-refund-after-allotment-cancellation-consumer-panel-orders-developers-to-pay-9-interest-rs-6-40-lakh-refund-and-rs-1-55-lakh-compensation/articleshow/136923809.cms",
   "title": "Gurgaon woman wins Rs 7.95 lakh relief after 22-month wait for cancelled property refund",
   "title_ru": "Женщина добилась возврата денег за недвижимость через суд",
