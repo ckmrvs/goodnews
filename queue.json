@@ -783,29 +783,6 @@
   "queued_at": "2026-12-21T12:17:05+00:00"
  },
  {
-  "id": "news717051323",
-  "title": "PSMA PET/CT associated with improved long-term outcomes in prostate cancer patients",
-  "title_ru": "Новый метод диагностики рака простаты повышает шансы на выздоровление",
-  "post": "Новое исследование показало, что использование метода PSMA PET/CT при диагностике рака простаты значительно увеличивает выживаемость пациентов. Технология позволяет точнее определять стадию болезни и эффективнее планировать лечение.",
-  "summary": "The use of prostate-specific membrane antigen (PSMA) PET/CT in the primary staging of prostate cancer is associated with a longer time to biochemical recurrence, longer cancer-specific survival and longer overall survival, according to new research published in The Journal of Nuclear Medicine.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/male-patient-3.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-psma-petct-term-outcomes-prostate.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 9.0,
-  "fingerprint": "fb2718c62dfc7c1c",
-  "roots": [
-   "вызд",
-   "диаг",
-   "мето",
-   "повы",
-   "прос",
-   "шанс"
-  ],
-  "queued_at": "2026-12-21T12:32:26+00:00"
- },
- {
   "id": "cba18a2ded0d188873bcbc1d7606da73",
   "title": "Новый китайский вездеход Snow Leopard испытали в Антарктиде",
   "title_ru": "Китайский вездеход Snow Leopard проходит испытания в Антарктиде",
@@ -1716,5 +1693,28 @@
    "пеще"
   ],
   "queued_at": "2026-12-21T23:32:21+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/meet-tarun-batchu-the-18-year-old-indian-origin-entrepreneur-from-ohio-who-began-building-energy-technology-at-12-and-left-college-to-co-found-a-california-startup-that-has-raised-over-11-million/articleshow/136913851.cms",
+  "title": "Indian-origin teen left college to build energy startup that raised $11m",
+  "title_ru": "Подросток основал энергетический стартап с инвестициями в 11 млн долларов",
+  "post": "Восемнадцатилетний выходец из Индии основал энергетический стартап, который привлек 11 миллионов долларов инвестиций. Тарун Батчу начал разрабатывать технологии еще в 12 лет, а позже оставил учебу в университете ради реализации своего проекта.",
+  "summary": "Ohio-based Indian-origin entrepreneur Tarun Batchu, 18, began developing energy technology at 12. He later left Berkeley's M.E.T. programme to co-found Vela Energy, a California startup using AI to simplify power infrastructure development. The company has raised over $11 million, according to Forbes, and Batchu features in its 2027 30 Under 30 Energy list.",
+  "image": "https://static.toiimg.com/photo/msid-136914480,imgsize-60950.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/meet-tarun-batchu-the-18-year-old-indian-origin-entrepreneur-from-ohio-who-began-building-energy-technology-at-12-and-left-college-to-co-found-a-california-startup-that-has-raised-over-11-million/articleshow/136913851.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "технологии",
+  "score": 8.0,
+  "fingerprint": "5166f5b9916feab8",
+  "roots": [
+   "долл",
+   "инве",
+   "осно",
+   "подр",
+   "стар",
+   "энер"
+  ],
+  "queued_at": "2026-12-21T23:59:57+00:00"
  }
 ]
