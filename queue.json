@@ -1652,25 +1652,47 @@
   "queued_at": "2026-12-21T21:32:25+00:00"
  },
  {
-  "id": "https://timesofindia.indiatimes.com/science/wildlife/a-utah-owl-rescued-from-a-concrete-mixer-could-no-longer-fly-silently-seven-months-later-carers-fitted-11-donor-feathers-from-another-owl-that-had-died-and-watched-him-fly-back-into-the-wild/articleshow/136912113.cms",
-  "title": "Owl lost ability to fly silently; 11 donor feathers help it return to wild",
-  "title_ru": "Пострадавшая сова вернулась в небо благодаря пересадке перьев",
-  "post": "Сова, пострадавшая в бетономешалке, вернулась в дикую природу после семи месяцев реабилитации. Чтобы птица снова смогла летать бесшумно, ветеринары провели операцию по пересадке перьев от донора.",
-  "summary": "After seven months of care at a Utah sanctuary, an owl returned to the wild. Rescuers had found him trapped in a concrete mixer, with concrete coating his body and feathers. Caregivers cleaned him and grafted feathers from another owl onto eleven shafts on his right wing. Following flight and noise tests, he launched from the aviary; the replacements should last until moulting.",
-  "image": "https://static.toiimg.com/photo/msid-136912316,imgsize-926405.cms",
-  "link": "https://timesofindia.indiatimes.com/science/wildlife/a-utah-owl-rescued-from-a-concrete-mixer-could-no-longer-fly-silently-seven-months-later-carers-fitted-11-donor-feathers-from-another-owl-that-had-died-and-watched-him-fly-back-into-the-wild/articleshow/136912113.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "животные",
+  "id": "https://lenta.ru/news/2026/12/21/rossiyanin-spas-naglotavshuyusya-vody-v-basseyne-devochku/",
+  "title": "Россиянин спас наглотавшуюся воды в бассейне девочку",
+  "title_ru": "Россиянин спас девочку, которая начала тонуть в бассейне",
+  "post": "Мужчина вовремя заметил тонущую девочку в бассейне и пришел ей на помощь. Благодаря его быстрой реакции ребенок остался жив.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/21/19/20261221195830374/pic_cbf5ceab4e545906b3c5b818890e841f.jpg",
+  "link": "https://lenta.ru/news/2026/12/21/rossiyanin-spas-naglotavshuyusya-vody-v-basseyne-devochku/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "общество",
   "score": 10.0,
-  "fingerprint": "494c73acb0af35fc",
+  "fingerprint": "2d6ed3ef64328331",
   "roots": [
-   "благ",
-   "верн",
-   "пере",
-   "перь",
-   "пост"
+   "басс",
+   "дево",
+   "кото",
+   "нача",
+   "тону"
   ],
-  "queued_at": "2026-12-21T22:02:30+00:00"
+  "queued_at": "2026-12-21T22:32:15+00:00"
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+  "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+  "title_ru": "Ученые нашли червя, который удаляет 61% собственного ДНК",
+  "post": "Ученые обнаружили червя, который в процессе развития удаляет более половины своего генетического кода. Изучение этого необычного механизма может помочь в создании новых методов редактирования генома.",
+  "summary": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the way for powerful new genome-editing technologies.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+  "source": "Science Daily",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "a58cf66324b36e5e",
+  "roots": [
+   "кото",
+   "нашл",
+   "собс",
+   "удал",
+   "черв"
+  ],
+  "queued_at": "2026-12-21T22:32:15+00:00"
  }
 ]
