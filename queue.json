@@ -1325,6 +1325,54 @@
   "queued_at": "2026-12-21T13:03:22+00:00"
  },
  {
+  "id": "news717064801",
+  "title": "Discovery at brain cell junctions sheds light on a rare form of childhood epilepsy",
+  "title_ru": "Открытие на клеточном уровне помогло понять редкую форму эпилепсии у детей",
+  "post": "Маленькая Харпер начала страдать от приступов уже через несколько часов после рождения, что привело врачей к важному открытию на клеточном уровне.",
+  "summary": "Scotty Sims worked for many years as a crisis counselor, but nothing could have prepared her for what happened when she gave birth to her daughter, Harper. Not yet a few hours old, Harper had already suffered multiple seizures. Nurses quickly rushed her to receive a spinal tap, then an MRI scan, an EEG and a host of genetic tests. Harper's initial diagnosis was Ohtahara syndrome, a rare form of infant epilepsy with a grim outlook.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/discovery-at-brain-cel-1.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-discovery-brain-cell-junctions-rare.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "7962c9f991b94f4b",
+  "roots": [
+   "дете",
+   "клет",
+   "откр",
+   "помо",
+   "поня",
+   "редк",
+   "уров",
+   "форм",
+   "эпил"
+  ],
+  "queued_at": "2026-12-21T14:47:08+00:00"
+ },
+ {
+  "id": "https://tass.ru/nauka/28439647",
+  "title": "Найден способ ускорить рост осетров более чем на 20%",
+  "title_ru": "Ученые нашли способ ускорить рост осетров более чем на 20%",
+  "post": "Добавка на основе бактерий Enterococcus faecium помогла улучшить показатели выращивания рыбы в СПбГАУ.",
+  "summary": "Это возможно благодаря добавлению в корм пробиотика на основе бактерий Enterococcus faecium, выяснили ученые СПбГАУ",
+  "image": "",
+  "link": "https://tass.ru/nauka/28439647",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "a1243ceb4026fa10",
+  "roots": [
+   "боле",
+   "нашл",
+   "осет",
+   "спос",
+   "уско"
+  ],
+  "queued_at": "2026-12-21T14:47:08+00:00"
+ },
+ {
   "id": "https://www.sports.ru/figure-skating/1117482362-lev-lazarev-vozmozhnost-posorevnovatsya-s-semenenko-i-ostalnymi-vzrosl.html",
   "title": "Лев Лазарев: «Возможность посоревноваться с Семененко и остальными взрослыми ребятами стала для меня большой честью. Я не ставил перед собой задачи обойти кого-то из них»",
   "title_ru": "",
