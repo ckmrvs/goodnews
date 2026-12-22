@@ -30,6 +30,9 @@ import queue_store
 BROWSER_UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
               "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 
+# честное имя — для лент с пометкой "ua": "bot"
+BOT_UA = "goodnews-bot/1.0 (+https://github.com/ckmrvs/goodnews; RSS reader)"
+
 TELEGRAM_MESSAGE = "https://api.telegram.org/bot{token}/sendMessage"
 TELEGRAM_PHOTO = "https://api.telegram.org/bot{token}/sendPhoto"
 
@@ -45,13 +48,15 @@ def load_state() -> dict:
     state.setdefault("fingerprints", [])
     state.setdefault("published", [])
     state.setdefault("published_roots", [])
+    state.setdefault("served", {})      # когда источник последний раз был у модели
+    state.setdefault("stats", {})       # счётчик по источникам: день → источник → числа
     return state
 
 
 def save_state(state: dict) -> None:
     state["seen_ids"] = state["seen_ids"][-config.STATE_KEEP:]
     state["fingerprints"] = state["fingerprints"][-config.STATE_KEEP:]
-    state["published"] = state["published"][-200:]
+    state["published"] = state["published"][-500:]
     with open(config.STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(state, f, ensure_ascii=False, indent=1)
 
@@ -118,17 +123,29 @@ def entry_time(entry) -> datetime:
     return datetime.now(timezone.utc)
 
 
+def clean_link(link: str) -> str:
+    """Убирает из ссылки незаполненные метки рассылки вида ?id={{ subscriber.email }}."""
+    return link.split("?", 1)[0] if "{{" in link or "%7B%7B" in link.upper() else link
+
+
+def feed_error(e: Exception) -> str:
+    """Понятная причина для отчёта: код ответа, если он был."""
+    resp = getattr(e, "response", None)
+    return f"HTTP {resp.status_code}" if resp is not None else type(e).__name__
+
+
 def collect() -> list:
-    cutoff = datetime.now(timezone.utc) - timedelta(hours=config.LOOKBACK_HOURS)
+    now = datetime.now(timezone.utc)
     items = []
     for source in config.SOURCES:
+        cutoff = now - timedelta(hours=source.get("hours", config.LOOKBACK_HOURS))
         raw = None
         for attempt in (1, 2):
             try:
                 raw = requests.get(
                     source["url"],
                     timeout=config.REQUEST_TIMEOUT,
-                    headers={"User-Agent": BROWSER_UA,
+                    headers={"User-Agent": BOT_UA if source.get("ua") == "bot" else BROWSER_UA,
                              "Accept": "application/rss+xml, application/xml, text/xml, */*"},
                 )
                 raw.raise_for_status()
@@ -144,8 +161,8 @@ def collect() -> list:
                 raise last_error
             feed = feedparser.parse(raw.content)
         except requests.RequestException as e:
-            print(f"  ! {source['name']}: не отвечает ({type(e).__name__})")
-            REPORT["dead_feeds"].append(f"{source['name']} ({type(e).__name__})")
+            print(f"  ! {source['name']}: не отвечает ({feed_error(e)})")
+            REPORT["dead_feeds"].append(f"{source['name']} ({feed_error(e)})")
             continue
 
         count = 0
@@ -154,12 +171,12 @@ def collect() -> list:
             if published < cutoff:
                 continue
             title = (getattr(entry, "title", "") or "").strip()
-            link = (getattr(entry, "link", "") or "").strip()
+            link = clean_link((getattr(entry, "link", "") or "").strip())
             if not title or not link:
                 continue
             raw_summary = (getattr(entry, "summary", "") or "").strip()
             items.append({
-                "id": (getattr(entry, "id", "") or link).strip(),
+                "id": clean_link((getattr(entry, "id", "") or link).strip()),
                 "title": html.unescape(title),
                 "summary": clean_summary(raw_summary),
                 "image": extract_image(entry, raw_summary),
@@ -170,27 +187,84 @@ def collect() -> list:
                 "published": published.isoformat(),
             })
             count += 1
+        REPORT["fresh"][source["name"]] = count
         print(f"  {source['name']}: {count} свежих")
     return items
 
 
 # --------------------------------------------------------------------------- отбор
-REPORT = {"model": "не вызывалась", "candidates": [], "dead_feeds": []}
+REPORT = {"model": "не вызывалась", "candidates": [], "dead_feeds": [], "fresh": {}}
 
 
-def select(items: list, state: dict) -> list:
+def pick_candidates(items: list, state: dict, stock: dict, limit: int) -> list:
+    """Делит места у модели между источниками по кругу.
+
+    Раньше кандидатов сортировал словарь, но почти все заголовки получали ноль,
+    и при равенстве всё забирали первые ленты из config.py. Теперь за круг каждый
+    источник отдаёт одну новость. Первыми идут источники категорий, которых мало
+    в запасе, затем те, кто дольше всех не был у модели.
+    """
+    lexicon_sources = {s["name"] for s in config.SOURCES if s.get("by_lexicon")}
+    piles = {}
+    for item in items:
+        piles.setdefault(item["source"], []).append(item)
+    for name, pile in piles.items():
+        pile.sort(key=lambda x: x["published"], reverse=True)          # свежее — вперёд
+        if name in lexicon_sources:
+            pile.sort(key=lambda x: x["pre_score"], reverse=True)
+
+    served = state.setdefault("served", {})
+
+    def turn(name: str) -> tuple:
+        thin = stock.get(piles[name][0]["category"], 0) < config.THIN_CATEGORY
+        return (not thin, served.get(name, ""))
+
+    order = sorted(piles, key=turn)
+    picked = []
+    while len(picked) < limit and any(piles.values()):
+        for name in order:
+            if piles[name] and len(picked) < limit:
+                picked.append(piles[name].pop(0))
+    return picked
+
+
+def bump(state: dict, source: str, field: str) -> None:
+    """Счётчик по источникам за последние дни: оценено, годных, опубликовано."""
+    day = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    stats = state.setdefault("stats", {})
+    row = stats.setdefault(day, {}).setdefault(source, {})
+    row[field] = row.get(field, 0) + 1
+    for old in sorted(stats)[:-config.STATS_DAYS]:
+        del stats[old]
+
+
+def select(items: list, state: dict, stock: dict = None) -> list:
+    """stock — сколько новостей каждой категории уже лежит в запасе."""
     seen_ids = set(state["seen_ids"])
+
+    def remember(item_id: str) -> None:
+        # порядок важен: при обрезке state.json забывать надо самое старое
+        if item_id not in seen_ids:
+            seen_ids.add(item_id)
+            state["seen_ids"].append(item_id)
+
     known_fps = set(state["fingerprints"])
     # корни заголовков последних опубликованных — чтобы не повторить вчерашнюю новость
     published_roots = [set(r) for r in state.get("published_roots", [])]
 
     stage1 = []
-    skipped = {"уже видели": 0, "стоп-слово": 0, "низкая оценка": 0, "дубль": 0}
+    skipped = {"уже видели": 0, "стоп-слово": 0, "дубль": 0}
+    in_batch = set()
+    published_links = {p.get("link") for p in state.get("published", [])}
 
     for item in items:
-        if item["id"] in seen_ids:
+        if item["id"] in seen_ids or item["link"] in published_links:
             skipped["уже видели"] += 1
             continue
+        if item["id"] in in_batch:      # одна новость в двух рубриках издания
+            skipped["дубль"] += 1
+            continue
+        in_batch.add(item["id"])
         fp = dedup.fingerprint(item["title"])
         if fp in known_fps:
             skipped["дубль"] += 1
@@ -199,11 +273,7 @@ def select(items: list, state: dict) -> list:
         verdict = prefilter.score(item["title"], item["summary"])
         if verdict["blocked"]:
             skipped["стоп-слово"] += 1
-            seen_ids.add(item["id"])
-            continue
-        if verdict["score"] < config.PREFILTER_MIN:
-            skipped["низкая оценка"] += 1
-            seen_ids.add(item["id"])
+            remember(item["id"])
             continue
 
         item["pre_score"] = verdict["score"]
@@ -226,7 +296,7 @@ def select(items: list, state: dict) -> list:
     REPORT["skipped"] = skipped
     REPORT["after_prefilter"] = len(unique)
 
-    candidates = unique[:config.LLM_CANDIDATES]
+    candidates = pick_candidates(unique, state, stock or {}, config.LLM_CANDIDATES)
     scored = llm.evaluate(candidates)
 
     REPORT["model"] = (f"НЕ РАБОТАЕТ ({llm.LAST_ERROR or 'причина неизвестна'}) — работал словарь"
@@ -277,9 +347,17 @@ def select(items: list, state: dict) -> list:
                 continue
             chosen.append(c)
 
-    # всё, что уже оценено, второй раз в модель не отправляем
-    for c in candidates:
-        seen_ids.add(c["id"])
+    # всё, что уже оценено, второй раз в модель не отправляем;
+    # если модель не ответила, непрочитанное подождёт следующего запуска
+    for c in (chosen if scored is None else candidates):
+        remember(c["id"])
+    if scored is not None:
+        moment = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        for c in candidates:
+            state.setdefault("served", {})[c["source"]] = moment
+            bump(state, c["source"], "seen")
+        for c in chosen:
+            bump(state, c["source"], "good")
 
     REPORT["candidates"] = [
         {"score": c.get("final_score", c.get("pre_score", 0)),
@@ -289,7 +367,6 @@ def select(items: list, state: dict) -> list:
     ]
 
     chosen.sort(key=lambda x: x["final_score"], reverse=True)
-    state["seen_ids"] = list(seen_ids)
     return chosen
 
 
@@ -477,7 +554,26 @@ def state_last_post_time():
         return None
 
 
-def write_report(collected: int, to_publish: list, sent: int, queue: list) -> None:
+def source_table(state: dict) -> list:
+    """Кто из источников кормит канал, а кто молчит."""
+    total = {}
+    for day in state.get("stats", {}).values():
+        for name, row in day.items():
+            mine = total.setdefault(name, {})
+            for field, value in row.items():
+                mine[field] = mine.get(field, 0) + value
+    lines = ["", f"<details><summary>Источники за {config.STATS_DAYS} дней</summary>", "",
+             "| Источник | Свежих сейчас | Оценено | Годных | Опубликовано |", "|---|---:|---:|---:|---:|"]
+    names = [s["name"] for s in config.SOURCES]
+    for name in sorted(names, key=lambda n: -total.get(n, {}).get("good", 0)):
+        row = total.get(name, {})
+        fresh = REPORT["fresh"].get(name, "—")
+        lines.append(f"| {name} | {fresh} | {row.get('seen', 0)} | {row.get('good', 0)} | {row.get('posted', 0)} |")
+    return lines + ["", "</details>"]
+
+
+def write_report(collected: int, to_publish: list, sent: int, queue: list,
+                 state: dict, path: str = "last_run.md") -> None:
     """Короткий отчёт о запуске — чтобы видеть, как бот рассуждал, не открывая логи."""
     now = datetime.now(timezone(timedelta(hours=3))).strftime("%d.%m.%Y %H:%M")
     lines = [f"# Последний запуск — {now} МСК", ""]
@@ -517,6 +613,8 @@ def write_report(collected: int, to_publish: list, sent: int, queue: list) -> No
             lines.append(f'| {c["score"]:.0f} | {title} | {c["source"]} | {verdict[:80]} |')
         lines += ["", "</details>"]
 
+    lines += source_table(state)
+
     if REPORT["dead_feeds"]:
         lines += ["", "## Ленты, которые не ответили", "",
                   "Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.", ""]
@@ -525,7 +623,7 @@ def write_report(collected: int, to_publish: list, sent: int, queue: list) -> No
     if not sent and not to_publish:
         lines += ["", "Публиковать было нечего: ни свежих хороших новостей, ни запаса."]
 
-    with open("last_run.md", "w", encoding="utf-8") as f:
+    with open(path, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
 
 
@@ -563,11 +661,11 @@ def main() -> int:
     items = collect()
     print(f"\nВсего свежих: {len(items)}")
 
-    fresh = select(items, state)
-
-    # пополняем запас
     queue = queue_store.load()
     queue, stale = queue_store.drop_stale(queue)
+    fresh = select(items, state, queue_store.by_category(queue))
+
+    # пополняем запас
     added = queue_store.add(queue, fresh, state.get("published_roots", [])[-60:])
     if stale:
         print(f"  Протухло в очереди: {stale}")
@@ -578,7 +676,10 @@ def main() -> int:
     if not queue:
         print("\nЗапас пуст и свежих хороших новостей нет — ждём следующего запуска.")
         REPORT["queue_left"] = 0
-        write_report(len(items), [], 0, [])
+        write_report(len(items), [], 0, [], state,
+                     "dry_run.md" if args.dry_run else "last_run.md")
+        if args.dry_run:
+            return 0
         queue_store.save(queue)
         save_state(state)
         return 0
@@ -600,7 +701,9 @@ def main() -> int:
         print(f"        {item['how']} · {item['source']}\n")
 
     if args.dry_run:
-        print("--dry-run: ничего не опубликовано, очередь не изменена.")
+        REPORT["queue_left"] = len(queue)
+        write_report(len(items), [], 0, queue, state, "dry_run.md")
+        print("--dry-run: ничего не опубликовано, очередь не изменена. Отчёт — в dry_run.md")
         return 0
 
     # параллельный запуск мог опубликовать, пока мы собирали новости
@@ -651,9 +754,11 @@ def main() -> int:
             published.append(item)
             state["fingerprints"].append(item.get("fingerprint", ""))
             state["published_roots"].append(item.get("roots", []))
+            bump(state, item["source"], "posted")
             state["published"].append({
                 "title": item.get("title_ru") or item["title"],
                 "link": item["link"],
+                "source": item["source"],
                 "score": item["score"],
                 "category": item.get("category", ""),
                 "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -666,9 +771,9 @@ def main() -> int:
         print(f"  Выброшено негодных новостей: {rejected}")
         REPORT["rejected"] = rejected
 
-    state["published_roots"] = state["published_roots"][-300:]
+    state["published_roots"] = state["published_roots"][-500:]
     REPORT["queue_left"] = len(queue)
-    write_report(len(items), published, sent, queue)
+    write_report(len(items), published, sent, queue, state)
     queue_store.save(queue)
     save_state(state)
     print(f"Опубликовано: {sent} из {len(to_publish)}. В запасе осталось: {len(queue)}")

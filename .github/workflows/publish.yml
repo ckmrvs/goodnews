@@ -7,6 +7,11 @@ on:
     # Чаще нельзя — встроенное расписание начинает гоняться с внешним.
     - cron: "33 * * * *"
   workflow_dispatch:          # и кнопка ручного запуска во вкладке Actions
+    inputs:
+      dry_run:
+        description: "Пробный запуск: ничего не публиковать"
+        type: boolean
+        default: false
 
 permissions:
   contents: write             # сохранять state.json обратно в репозиторий
@@ -36,9 +41,17 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python main.py
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          if [ "$DRY_RUN" = "true" ]; then
+            python main.py --dry-run
+            cat dry_run.md
+          else
+            python main.py
+          fi
 
       - name: Запомнить опубликованное и записать отчёт
+        if: ${{ !inputs.dry_run }}
         run: |
           if [ -n "$(git status --porcelain state.json last_run.md queue.json)" ]; then
             git config user.name "good-news-bot"

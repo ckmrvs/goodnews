@@ -15,7 +15,7 @@ HARD_BLOCK = [
     "пытк", "истяза", "избил", "избиен",
     "наркот", "передозиров",
     # английские
-    "killed", "dead", "death", "died", "murder", "shooting", "massacre",
+    "killed", "=dead", "death", "died", "murder", "shooting", "massacre",
     "terror", "bombing", "airstrike", "war crime", "rape", "abuse victim",
     "crash kill", "suicide", "body found",
 ]

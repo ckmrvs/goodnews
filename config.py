@@ -8,27 +8,29 @@ CATEGORIES = ["наука", "общество", "животные", "техно�
 # --- Источники (RSS) ---
 # lang: "ru" — публикуем как есть, "en" — модель переводит заголовок и пишет текст по-русски.
 # cat — подсказка категории; окончательную ставит модель по содержанию новости.
+# hours — своё окно свежести для лент, которые выходят редко (иначе LOOKBACK_HOURS).
+# ua: "bot" — представляться ботом, а не браузером: часть сайтов пускает только так.
+# by_lexicon — внутри этой ленты сначала брать новости с плюсами словаря. Помогает
+#   только в больших смешанных лентах (ТАСС, Лента); в остальных словарь не угадывает.
 SOURCES = [
     # ——— Россия ———
     {"name": "N+1",            "url": "https://nplus1.ru/rss",                   "cat": "наука"},
     {"name": "Naked Science",  "url": "https://naked-science.ru/feed",           "cat": "наука"},
-    {"name": "ТАСС Наука",     "url": "https://nauka.tass.ru/rss/v2.xml",        "cat": "наука"},
     {"name": "Такие дела",     "url": "https://takiedela.live/feed/",            "cat": "общество"},
     {"name": "Hi-Tech Mail",   "url": "https://hi-tech.mail.ru/rss/all/",        "cat": "технологии"},
-    {"name": "ТАСС",           "url": "https://tass.ru/rss/v2.xml",              "cat": "общество"},
-    {"name": "Лента.ру",       "url": "https://lenta.ru/rss/news",               "cat": "общество"},
+    {"name": "ТАСС",           "url": "https://tass.ru/rss/v2.xml",              "cat": "общество", "by_lexicon": True},
+    {"name": "Лента.ру",       "url": "https://lenta.ru/rss/news",               "cat": "общество", "by_lexicon": True},
 
     # ——— Хорошие новости со всего мира ———
     {"name": "Good News Network",      "url": "https://www.goodnewsnetwork.org/feed/",   "lang": "en", "cat": "общество"},
-    {"name": "Positive News",          "url": "https://www.positive.news/feed/",         "lang": "en", "cat": "общество"},
-    {"name": "Reasons to be Cheerful", "url": "https://reasonstobecheerful.world/feed/", "lang": "en", "cat": "общество"},
+    {"name": "Positive News",          "url": "https://www.positive.news/feed/",         "lang": "en", "cat": "общество", "hours": 168, "ua": "bot"},
+    {"name": "Reasons to be Cheerful", "url": "https://reasonstobecheerful.world/feed/", "lang": "en", "cat": "общество", "hours": 168},
 
     # ——— Крупные мировые СМИ ———
     {"name": "BBC",           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",              "lang": "en", "cat": "общество"},
     {"name": "BBC Наука",     "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml", "lang": "en", "cat": "наука"},
     {"name": "Al Jazeera",    "url": "https://www.aljazeera.com/xml/rss/all.xml",                "lang": "en", "cat": "общество"},
     {"name": "Deutsche Welle", "url": "https://rss.dw.com/rdf/rss-en-all",                       "lang": "en", "cat": "общество"},
-    {"name": "NPR",           "url": "https://feeds.npr.org/1001/rss.xml",                       "lang": "en", "cat": "общество"},
     {"name": "CBC",           "url": "https://www.cbc.ca/webfeed/rss/rss-world",                 "lang": "en", "cat": "общество"},
     {"name": "ABC Australia", "url": "https://www.abc.net.au/news/feed/51120/rss.xml",           "lang": "en", "cat": "общество"},
     {"name": "France 24",     "url": "https://www.france24.com/en/rss",                          "lang": "en", "cat": "общество"},
@@ -40,37 +42,37 @@ SOURCES = [
     {"name": "Science Daily", "url": "https://www.sciencedaily.com/rss/top/science.xml", "lang": "en", "cat": "наука"},
     {"name": "Phys.org",      "url": "https://phys.org/rss-feed/",                       "lang": "en", "cat": "наука"},
     {"name": "Medical Xpress", "url": "https://medicalxpress.com/rss-feed/",             "lang": "en", "cat": "наука"},
-    {"name": "New Scientist", "url": "https://www.newscientist.com/feed/home/",          "lang": "en", "cat": "наука"},
     {"name": "NASA",          "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",   "lang": "en", "cat": "космос"},
     {"name": "Science Daily Здоровье", "url": "https://www.sciencedaily.com/rss/health_medicine.xml", "lang": "en", "cat": "медицина"},
     {"name": "Space.com",     "url": "https://www.space.com/feeds/all",                  "lang": "en", "cat": "космос"},
-    {"name": "ESA",           "url": "https://www.esa.int/rssfeed/Our_Activities/Space_News", "lang": "en", "cat": "космос"},
+    {"name": "ESA",           "url": "https://www.esa.int/rssfeed/TopNews",             "lang": "en", "cat": "космос", "hours": 168},
 
     # ——— Природа ———
-    {"name": "Mongabay",      "url": "https://news.mongabay.com/feed/",                  "lang": "en", "cat": "природа"},
-    {"name": "The Dodo",      "url": "https://www.thedodo.com/rss.xml",                  "lang": "en", "cat": "животные"},
+    {"name": "Mongabay",      "url": "https://news.mongabay.com/feed/",                  "lang": "en", "cat": "природа", "hours": 72},
+    {"name": "Good News Network Земля",    "url": "https://www.goodnewsnetwork.org/category/news/earth/feed/",   "lang": "en", "cat": "природа",  "hours": 168},
+    {"name": "Good News Network Животные", "url": "https://www.goodnewsnetwork.org/category/news/animals/feed/", "lang": "en", "cat": "животные", "hours": 168},
+
+    # ——— Дети ———
+    {"name": "Good News Network Дети",     "url": "https://www.goodnewsnetwork.org/category/news/kids/feed/",    "lang": "en", "cat": "дети",     "hours": 168},
 
     # ——— Технологии ———
     {"name": "The Verge",     "url": "https://www.theverge.com/rss/index.xml",           "lang": "en", "cat": "технологии"},
-    {"name": "TechCrunch",    "url": "https://techcrunch.com/feed/",                     "lang": "en", "cat": "технологии"},
 
     # ——— Спорт ———
     {"name": "BBC Sport",     "url": "https://feeds.bbci.co.uk/sport/rss.xml",           "lang": "en", "cat": "спорт"},
-    {"name": "ESPN",          "url": "https://www.espn.com/espn/rss/news",               "lang": "en", "cat": "спорт"},
     {"name": "Спортс.ру",     "url": "https://www.sports.ru/rss/all_news.xml",               "cat": "спорт"},
 
     # ——— Культура ———
     {"name": "Smithsonian",   "url": "https://www.smithsonianmag.com/rss/latest_articles/", "lang": "en", "cat": "культура"},
-    {"name": "Open Culture",  "url": "https://www.openculture.com/feed",                 "lang": "en", "cat": "культура"},
-    {"name": "The Art Newspaper", "url": "https://www.theartnewspaper.com/rss",          "lang": "en", "cat": "культура"},
-    {"name": "Hechinger Report", "url": "https://hechingerreport.org/feed/",             "lang": "en", "cat": "дети"},
-    {"name": "Olympics",      "url": "https://olympics.com/en/news/rss.xml",             "lang": "en", "cat": "спорт"},
-    {"name": "Colossal",      "url": "https://www.thisiscolossal.com/feed/",             "lang": "en", "cat": "культура"},
+    {"name": "Open Culture",  "url": "https://www.openculture.com/feed",                 "lang": "en", "cat": "культура", "hours": 72},
+    {"name": "The Art Newspaper", "url": "https://www.theartnewspaper.com/rss.xml",      "lang": "en", "cat": "культура", "hours": 72},
+    {"name": "Colossal",      "url": "https://www.thisiscolossal.com/feed/",             "lang": "en", "cat": "культура", "hours": 168},
+    {"name": "My Modern Met", "url": "https://mymodernmet.com/feed/",                    "lang": "en", "cat": "культура", "hours": 72},
 ]
 
 # --- Сколько и как часто публиковать ---
 MAX_POSTS_PER_RUN = 1        # максимум постов за один запуск
-MIN_MINUTES_BETWEEN_POSTS = 25   # не чаще этого; запуски идут каждые 10 минут,
+MIN_MINUTES_BETWEEN_POSTS = 25   # не чаще этого; запуски идут каждые 15 минут,
                                  # лишние просто ничего не делают
 QUIET_HOURS = None           # None — постим круглосуточно.
                              # Чтобы канал ночью молчал, поставьте, например, (23, 8)
@@ -78,9 +80,11 @@ LOOKBACK_HOURS = 36          # новости старше — игнориру�
 PAUSE_BETWEEN_POSTS = 3      # секунд между постами
 
 # --- Этап 1: словарный фильтр (бесплатный) ---
-PREFILTER_MIN = 0.0          # ниже этой оценки новость не доходит до LLM
-                             # (0 = отсекаем только отрицательные; лучших выбирает сортировка)
-LLM_CANDIDATES = 25          # сколько лучших кандидатов отдавать модели за запуск
+# Стоп-слова отсекают негатив. Баллы словаря на отбор не влияют: места у модели
+# делятся между источниками по кругу (см. pick_candidates в main.py).
+LLM_CANDIDATES = 25          # сколько новостей отдавать модели за запуск
+THIN_CATEGORY = 3            # меньше стольких новостей в запасе — категория «пустая»,
+                             # её источники идут к модели первыми
 
 # --- Этап 2: оценка моделью ---
 USE_LLM = True               # False — работать только на словаре
@@ -108,5 +112,6 @@ HASHTAGS = ["#хорошиеновости"]
 
 # --- Технические ---
 STATE_FILE = "state.json"
-STATE_KEEP = 2000
+STATE_KEEP = 8000            # сколько просмотренных новостей помнить
+STATS_DAYS = 7               # за сколько дней показывать счётчик по источникам
 REQUEST_TIMEOUT = 20
