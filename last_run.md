@@ -1,27 +1,27 @@
-# Последний запуск — 22.12.2026 19:01 МСК
+# Последний запуск — 22.12.2026 19:31 МСК
 
-- собрано свежих новостей: 882
-- отсеяно: уже видели — 419, стоп-слово — 11, дубль — 20
-- дошло до оценки: 432
+- собрано свежих новостей: 892
+- отсеяно: уже видели — 430, стоп-слово — 6, дубль — 16
+- дошло до оценки: 440
 - модель: gemini-3.1-flash-lite, оценено 25
-- добавлено в очередь: 4
+- переписано неудачных текстов: 1 из 1
+- добавлено в очередь: 3
 - опубликовано: 1, осталось в запасе: 119
 
 ## Что опубликовано
 
-- **Вышел первый трейлер экранизации The Legend of Zelda** (The Verge, культура) — категория «культура» по очереди
-- картинка: 1200×627
+- **Экспериментальная терапия шизофрении показала многообещающие результаты** (Medical Xpress, медицина) — категория «медицина» по очереди
+- картинка: без картинки (мелкая, 800×266; мелкая, 90×90)
 
 ## Запас по категориям
 
-общество — 29, наука — 28, медицина — 16, животные — 14, технологии — 14, космос — 7, природа — 5, спорт — 4, культура — 2
+общество — 30, наука — 28, животные — 14, технологии — 14, медицина — 13, космос — 9, природа — 5, спорт — 4, культура — 2
 
 <details><summary>Что лежит в очереди</summary>
 
 | Оценка | Новость | Категория | Источник |
 |---:|---|---|---|
 | 10 | В Колумбии выпустили в реку 19 редких крокодилов | животные | Good News Network Животные |
-| 9 | Экспериментальная терапия шизофрении показала многообещающие результаты | медицина | Medical Xpress |
 | 9 | Школьники собрали деньги для учительницы, чей муж борется с раком | общество | Good News Network |
 | 9 | Российские ученые создали VR-программу для реабилитации после инсульта | медицина | Naked Science |
 | 9 | Собраны средства на спасение исторического поместья в Уэльсе | общество | BBC Наука |
@@ -34,6 +34,7 @@
 | 9 | Девятилетний мальчик отказался от подарков ради спасения собак | животные | Times of India |
 | 9 | Фламинго из Волгограда привыкает к впервые изготовленному в РФ протезу | животные | ТАСС |
 | 9 | Благотворители открыли бесплатный магазин игрушек для нуждающихся семей | общество | ABC Australia |
+| 8 | Сверхмассивные черные дыры могут покидать свои галактики | космос | Science Daily |
 | 8 | Найден способ борьбы с агрессивным видом рака груди | медицина | Science Daily Здоровье |
 | 8 | В Истре открыли первый в регионе лыжно-биатлонный комплекс | спорт | ТАСС |
 | 8 | Ученые обнаружили общие признаки радости у разных видов животных | животные | Phys.org |
@@ -67,31 +68,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | Scientists discover a hidden weakness in one of the deadliest forms of breast cancer | Science Daily Здоровье | Важная медицинская новость о поиске уязвимости в лечении рака. |
-| 7 | Stanford scientists discover a surprising seafood that may reverse signs of aging | Science Daily | Интересное исследование о влиянии природных соединений на когнитивные функции. |
-| 7 | From fishing to cleaning rivers: How pollution changed lives of Pune fisherfolk | Mongabay | Вдохновляющая история о том, как люди меняют отношение к экологии. |
-| 7 | Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth | Science Daily | Интересное научное открытие, расширяющее знания о космосе. |
-| 6 | Ученые создали компьютер на бактериях: он становится мощнее по мере своего роста | Hi-Tech Mail | Любопытное технологическое достижение, хотя и звучит как ранняя стадия разработк |
-| 6 | Fluorescent dye turns fish cells into biocompatible lasers | Phys.org | Интересное научное применение биологических материалов. |
-| 6 | В Китае испытали крупнейший метановый двигатель открытого цикла с тягой 91,3 тонны | Hi-Tech Mail | Технологическое достижение в аэрокосмической отрасли. |
-| 5 | Refik Anadol Uses AI to Transform 60 Years of NASA Space Imagery Into Immersive Art | My Modern Met | Культурно-технологическая новость, но не несет прямой пользы или радостного собы |
-| 5 | Лихачев: Росатом работает над созданием принципиально новых источников энергии | ТАСС | Научно-исследовательские планы, пока без конкретного результата. |
-| 4 | В МЭИ открыли обновленный учебно-лабораторный корпус | ТАСС | Корпоративная новость об открытии учебного корпуса, не несет широкой общественно |
-| 3 | Евгения Медведева: «Тутберидзе абсолютно по-другому стала вести себя в работе. Возмож | Спортс.ру | Спортивные сплетни и цитаты, не является значимым событием. |
-| 3 | Smriti Mandhana scripts history, sets world record for most international hundreds | Times of India | Рядовое спортивное достижение, статистика. |
-| 3 | Chronic stress takes greater physical toll on women of color with familial cancer ris | Medical Xpress | Научное исследование о проблемах, не несет позитивного решения. |
-| 3 | УЕФА может создать 4-й еврокубок. Среди вариантов – аналог Лиги конференций, турнир д | Спортс.ру | Спортивная бюрократия, планы. |
-| 3 | Ирина Шейк с дочерью от Брэдли Купера посетила русскую православную церковь | Лента.ру | Светская хроника. |
-| 2 | В Сибири сотрудники ДПС спасли мужчину и котенка из замерзающей на трассе машины | Лента.ру | В новости не уточняется состояние пострадавших, подача через происшествие. |
-| 2 | Rangers hit with ticket sanctions over fans' pyro use | BBC Sport | Спортивный скандал, санкции. |
-| 2 | Senegal secures $2 billion IMF bailout amid unpaid Olympic wages | Al Jazeera | Экономический кризис, долги. |
-| 2 | 14yo boy who left man convulsing in Hungry Jacks attack spared detention | ABC Australia | Криминальная хроника, неоднозначное судебное решение. |
-| 2 | Japan takes step to curb spying with proposed agent registration system | The Japan Times | Политика, шпионаж. |
-| 2 | Saddam Haftar named eastern Libya’s army chief, replacing his father | Africanews | Политика, смена власти. |
-| 2 | Watch: Towering fireball, thick smoke as explosion rocks Indonesia electric station | Times of India | Происшествие, авария. |
-| 1 | Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire | BBC | Военная тематика. |
-| 1 | ‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine | France 24 | Разрушение культурных объектов в ходе конфликта. |
-| 1 | Iran-US conflict: Will tensions escalate again in 2027? | Deutsche Welle | Политика, международная напряженность. |
+| 8 | Supermassive black holes may be hurtling through galaxies at millions of miles an hou | Science Daily | Важное астрономическое открытие, объясняющее устройство галактик. |
+| 7 | Space Out in the Large Magellanic Cloud | NASA | Красивое научное наблюдение, качественный визуальный контент. |
+| 7 | In Nigeria, Lagos residents embrace Christmas spirit despite economic struggles | Africanews | Трогательная история о сохранении праздничного настроения в трудных условиях. |
+| 6 | How hepatitis C evades the immune system with a decoy, shield and now a 'viral dial' | Medical Xpress | Медицинское исследование, полезная информация о вирусе. |
+| 6 | Bellingham on 'unconditional love' for hometown Dudley | BBC Sport | Трогательная история о признании заслуг и любви к родному городу. |
+| 5 | New Discoveries in Dentistry, Violence and Species Interbreeding Are Among 2026’s Big | Smithsonian | Научно-популярный обзор, не является новостью о конкретном событии. |
+| 5 | Как не попасть на обед к рыбе: биологи посмотрели на мир глазами рачка дафнии | Hi-Tech Mail | Любопытное исследование поведения животных, но без значимого события. |
+| 5 | Simple trick can fool the AI cameras guiding farm robots | Phys.org | Технологическая заметка о потенциальной уязвимости систем. |
+| 5 | UN appoints first interim secretary-general in 65 years | Deutsche Welle | Кадровое назначение в международной организации. |
+| 4 | Let's take a 'marvel-ous' journey across multiverse science for 'Avengers: Doomsday' | Space.com | Рекламный материал к фильму, не является новостью. |
+| 4 | Центр "Шум" расширит обучение для молодых медиаспециалистов в 2027 году | ТАСС | Корпоративный анонс образовательной программы. |
+| 4 | Diego Maradona: The people’s anti-colonial footballer | Al Jazeera | Аналитическая статья о личности, не является новостью. |
+| 4 | Papua’s ‘noken mothers’ fear loss of customary forests could threaten cultural herita | Mongabay | Экологическая и социальная проблема, нет решения. |
+| 3 | Amazon is now knocking more than 80 percent off select streaming services | The Verge | Рекламная акция, не является новостью. |
+| 3 | Депутат Свищев об отклонении законопроекта о пиве на стадионах: «Я не согласен. Не по | Спортс.ру | Политическая дискуссия, не является свершившимся событием. |
+| 3 | 'Spaceballs: The New One' mocks 'Avengers: Doomsday' and Infinity Vision with latest  | Space.com | Кликбейт, обсуждение трейлера. |
+| 3 | Представлен Xiaomi Redmi Note 18: смартфон-жертва кризиса памяти | Hi-Tech Mail | Рекламный обзор гаджета. |
+| 2 | Trump meets new Israeli PM — and may find more agreement with him than Netanyahu | CBC | Политическая новость, международные отношения. |
+| 2 | В МИД России предупредили Японию о последствиях помощи Украине | Лента.ру | Политика, международный конфликт. |
+| 2 | Cray Zone: India’s AI ambitions meet US export control red lines | Times of India | Политика, торговые ограничения. |
+| 2 | US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child s | BBC | Судебный иск, скандал. |
+| 2 | Fears for jailed Hong Kong tycoon Jimmy Lai after reported hospitalisation | ABC Australia | Негативная новость о состоянии здоровья заключенного. |
+| 2 | Knesset to probe claims of Iran strike | France 24 | Политика, внутренние расследования. |
+| 2 | Chinese buyers behind almost half of foreign property acquisitions in sensitive areas | The Japan Times | Политика, национальная безопасность. |
+| 2 | Activists in France sound alarm over country's far-right media machine | CBC | Политический протест, конфликт. |
 
 </details>
 
@@ -99,42 +100,42 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Hi-Tech Mail | 50 | 25 | 7 | 2 |
+| Hi-Tech Mail | 50 | 27 | 7 | 2 |
 | Good News Network | 10 | 9 | 6 | 2 |
-| ТАСС | 99 | 25 | 5 | 0 |
-| Phys.org | 30 | 14 | 5 | 1 |
-| Mongabay | 18 | 12 | 5 | 1 |
-| Лента.ру | 200 | 22 | 3 | 0 |
+| ТАСС | 99 | 26 | 5 | 0 |
+| Phys.org | 30 | 15 | 5 | 1 |
+| Mongabay | 19 | 13 | 5 | 1 |
+| Лента.ру | 200 | 23 | 3 | 0 |
 | BBC Наука | 18 | 9 | 3 | 0 |
-| France 24 | 24 | 18 | 3 | 1 |
+| France 24 | 24 | 19 | 3 | 1 |
+| Science Daily | 10 | 4 | 3 | 0 |
 | Good News Network Животные | 2 | 4 | 3 | 1 |
 | My Modern Met | 9 | 11 | 3 | 3 |
 | Naked Science | 14 | 6 | 2 | 1 |
 | Reasons to be Cheerful | 4 | 4 | 2 | 0 |
-| ABC Australia | 25 | 15 | 2 | 0 |
-| Science Daily | 10 | 3 | 2 | 0 |
-| Medical Xpress | 30 | 18 | 2 | 0 |
+| ABC Australia | 25 | 16 | 2 | 0 |
+| Medical Xpress | 30 | 19 | 2 | 1 |
+| NASA | 10 | 7 | 2 | 0 |
 | ESA | 8 | 9 | 2 | 0 |
 | Good News Network Дети | 4 | 2 | 2 | 1 |
-| Smithsonian | 10 | 7 | 2 | 0 |
+| Smithsonian | 10 | 8 | 2 | 0 |
 | N+1 | 10 | 5 | 1 | 0 |
-| Al Jazeera | 25 | 15 | 1 | 0 |
-| CBC | 13 | 6 | 1 | 0 |
-| Times of India | 45 | 23 | 1 | 0 |
-| NASA | 10 | 6 | 1 | 0 |
+| Al Jazeera | 25 | 16 | 1 | 0 |
+| CBC | 16 | 8 | 1 | 0 |
+| Times of India | 45 | 24 | 1 | 0 |
+| Africanews | 30 | 16 | 1 | 0 |
 | Science Daily Здоровье | 5 | 1 | 1 | 0 |
-| Space.com | 14 | 12 | 1 | 1 |
+| Space.com | 16 | 14 | 1 | 1 |
 | Good News Network Земля | 2 | 2 | 1 | 0 |
-| The Verge | 10 | 12 | 1 | 1 |
+| The Verge | 10 | 13 | 1 | 1 |
 | The Art Newspaper | 8 | 7 | 1 | 1 |
 | Colossal | 10 | 11 | 1 | 0 |
 | Такие дела | 0 | 0 | 0 | 0 |
-| BBC | 25 | 17 | 0 | 0 |
-| Deutsche Welle | 22 | 15 | 0 | 0 |
-| The Japan Times | 30 | 16 | 0 | 0 |
-| Africanews | 28 | 15 | 0 | 0 |
-| BBC Sport | 37 | 20 | 0 | 0 |
-| Спортс.ру | 20 | 27 | 0 | 1 |
+| BBC | 25 | 18 | 0 | 0 |
+| Deutsche Welle | 22 | 16 | 0 | 0 |
+| The Japan Times | 30 | 17 | 0 | 0 |
+| BBC Sport | 39 | 21 | 0 | 0 |
+| Спортс.ру | 20 | 28 | 0 | 1 |
 | Open Culture | 3 | 2 | 0 | 0 |
 
 </details>

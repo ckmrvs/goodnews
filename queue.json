@@ -21,28 +21,6 @@
   "queued_at": "2026-12-22T08:31:25+00:00"
  },
  {
-  "id": "news717156901",
-  "title": "Experimental mRNA therapy for schizophrenia shows promise",
-  "title_ru": "Экспериментальная терапия шизофрении показала многообещающие результаты",
-  "post": "Ученые разработали экспериментальный препарат на основе мРНК для лечения редкого генетического заболевания, вызывающего тяжелые психические расстройства. В доклинических исследованиях лекарство показало высокую эффективность.",
-  "summary": "Investigators from the Icahn School of Medicine at Mount Sinai have identified a rare genetic variant causing severe mental illness in a family and used this discovery to develop an experimental messenger RNA (mRNA) lipid nanoparticle drug. In preclinical studies, the drug successfully passed the blood-brain barrier and reversed certain behavioral abnormalities in mice, providing proof of concept for a new genetically informed treatment strategy for schizophrenia. The findings from the study in Biological Psychiatry are an important step toward bridging the gene-to-drug gap.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/experimental-mrna-ther.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-experimental-mrna-therapy-schizophrenia.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 9.0,
-  "fingerprint": "bedac281a0cd0be0",
-  "roots": [
-   "мног",
-   "пока",
-   "резу",
-   "тера",
-   "шизо"
-  ],
-  "queued_at": "2026-12-22T15:31:48+00:00"
- },
- {
   "id": "https://www.goodnewsnetwork.org/?p=244967",
   "title": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
   "title_ru": "Школьники собрали деньги для учительницы, чей муж борется с раком",
@@ -316,6 +294,28 @@
    "givi"
   ],
   "queued_at": "2026-12-21T05:32:13+00:00"
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm",
+  "title": "Supermassive black holes may be hurtling through galaxies at millions of miles an hour",
+  "title_ru": "Сверхмассивные черные дыры могут покидать свои галактики",
+  "post": "Астрономы нашли доказательства того, что сверхмассивные черные дыры могут выбрасываться из центров своих галактик после столкновений. Это происходит из-за мощных гравитационных волн, которые буквально выталкивают объект в открытый космос.",
+  "summary": "Astronomers analyzing nearly 100,000 quasars have uncovered compelling evidence that supermassive black holes can be violently kicked out of the centers of their galaxies following powerful cosmic collisions. When two black holes merge, unevenly emitted gravitational waves can propel the resulting black hole at speeds of several million kilometers per hour, potentially sending it swinging through its galaxy like a giant cosmic pendulum.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm",
+  "source": "Science Daily",
+  "lang": "en",
+  "category": "космос",
+  "score": 8.0,
+  "fingerprint": "095fffdeff185c7c",
+  "roots": [
+   "гала",
+   "могу",
+   "поки",
+   "свер",
+   "черн"
+  ],
+  "queued_at": "2026-12-22T16:31:40+00:00"
  },
  {
   "id": "https://www.sciencedaily.com/releases/2026/12/261212075355.htm",
@@ -1144,6 +1144,58 @@
    "vill"
   ],
   "queued_at": "2026-12-19T18:32:24+00:00"
+ },
+ {
+  "id": "https://www.nasa.gov/?post_type=image-article&p=1075445",
+  "title": "Space Out in the Large Magellanic Cloud",
+  "title_ru": "Телескоп «Нэнси Грейс Роман» сделал детальный снимок Большого Магелланова облака",
+  "post": "Эта соседняя галактика находится так близко к Млечному Пути, что на небе занимает площадь в 20 раз больше полной Луны. Изображение было опубликовано специалистами NASA в декабре 2026 года.",
+  "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]",
+  "image": "",
+  "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+  "source": "NASA",
+  "lang": "en",
+  "category": "космос",
+  "score": 7.0,
+  "fingerprint": "e58f7f79f8a0e27e",
+  "roots": [
+   "боль",
+   "грей",
+   "дета",
+   "маге",
+   "нэнс",
+   "обла",
+   "рома",
+   "сдел",
+   "сним",
+   "теле"
+  ],
+  "queued_at": "2026-12-22T16:31:40+00:00"
+ },
+ {
+  "id": "http://www.africanews.com/2026/12/22/in-nigeria-lagos-residents-embrace-christmas-spirit-despite-economic-struggles/",
+  "title": "In Nigeria, Lagos residents embrace Christmas spirit despite economic struggles",
+  "title_ru": "Жители Лагоса создали праздничную атмосферу вопреки экономическим трудностям",
+  "post": "Жители Лагоса украсили город к Рождеству, несмотря на экономические сложности. Праздничная атмосфера помогает горожанам отвлечься от повседневных проблем и поддержать друг друга.",
+  "summary": "Lagos has fully entered the holiday season, with Christmas decorations transforming the city and offering some respite to residents grappling with economic difficulties.",
+  "image": "http://images.euronews.com/articles/stories/10/04/51/12/640x360_cmsv2_95a33ce4-06c7-51d1-8404-d5725056e3b2-10045112.jpg?1797938794",
+  "link": "http://www.africanews.com/2026/12/22/in-nigeria-lagos-residents-embrace-christmas-spirit-despite-economic-struggles/",
+  "source": "Africanews",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "36092779c0387bb4",
+  "roots": [
+   "атмо",
+   "вопр",
+   "жите",
+   "лаго",
+   "праз",
+   "созд",
+   "труд",
+   "экон"
+  ],
+  "queued_at": "2026-12-22T16:31:40+00:00"
  },
  {
   "id": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
@@ -2651,50 +2703,5 @@
    "хими"
   ],
   "queued_at": "2026-12-21T07:02:42+00:00"
- },
- {
-  "id": "https://lenta.ru/news/2026/12/21/pobedivshiy-rak-komik-raskryl-vliyanie-bolezni-na-nego/",
-  "title": "Победивший рак комик раскрыл влияние болезни на него",
-  "title_ru": "",
-  "post": "Комик, успешно справившийся с онкологическим заболеванием, поделился своим опытом. Он рассказал, как именно борьба с болезнью изменила его взгляды на жизнь и творчество.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/18/18/20261218183824918/pic_e13dbf27ff77d01b84be013af727e172.jpg",
-  "link": "https://lenta.ru/news/2026/12/21/pobedivshiy-rak-komik-raskryl-vliyanie-bolezni-na-nego/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "bbb210bb3973b9d5",
-  "roots": [
-   "боле",
-   "влия",
-   "коми",
-   "побе",
-   "раск"
-  ],
-  "queued_at": "2026-12-21T06:32:20+00:00"
- },
- {
-  "id": "https://tass.ru/obschestvo/28437429",
-  "title": "В Крыму эксперимент по выездной торговле лекарствами впервые охватит 357 сел",
-  "title_ru": "В Крыму запустят передвижные аптеки для жителей 357 сел",
-  "post": "В селах запустят передвижные аптечные пункты на базе автомобилей с изолированными модулями. Это позволит жителям 357 населенных пунктов покупать необходимые лекарства, не выезжая в райцентры.",
-  "summary": "Для этого задействуют передвижной аптечный пункт с изолированным модулем на автомобильной платформе",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28437429",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "23ef117340c9ff47",
-  "roots": [
-   "впер",
-   "выез",
-   "крым",
-   "лека",
-   "охва",
-   "торг"
-  ],
-  "queued_at": "2026-12-21T05:03:01+00:00"
  }
 ]
