@@ -1,27 +1,27 @@
-# Последний запуск — 22.12.2026 22:01 МСК
+# Последний запуск — 22.12.2026 22:31 МСК
 
-- собрано свежих новостей: 897
-- отсеяно: уже видели — 444, стоп-слово — 5, дубль — 14
-- дошло до оценки: 434
+- собрано свежих новостей: 904
+- отсеяно: уже видели — 461, стоп-слово — 1, дубль — 17
+- дошло до оценки: 425
 - модель: gemini-3.1-flash-lite, оценено 25
-- добавлено в очередь: 2, протухло: 1
+- добавлено в очередь: 3
 - опубликовано: 1, осталось в запасе: 119
 
 ## Что опубликовано
 
-- **На Титане нашли ледяные облака-лаборатории** (Hi-Tech Mail, наука) — категория «наука» — в предыдущих новостей не было
-- картинка: 1200×675
+- **Воины масаи сменили охоту на львов на спортивные игры** (Mongabay, общество) — категория «общество» по очереди
+- картинка: 768×512
 
 ## Запас по категориям
 
-общество — 30, наука — 26, медицина — 17, животные — 14, технологии — 13, космос — 9, природа — 5, спорт — 3, культура — 2
+общество — 30, наука — 27, медицина — 17, животные — 13, технологии — 12, космос — 9, природа — 6, спорт — 3, культура — 2
 
 <details><summary>Что лежит в очереди</summary>
 
 | Оценка | Новость | Категория | Источник |
 |---:|---|---|---|
-| 10 | В Колумбии выпустили в реку 19 редких крокодилов | животные | Good News Network Животные |
 | 10 | Найден способ очистки мозга от бляшек при Альцгеймере | медицина | Science Daily |
+| 10 | В Колумбии выпустили в реку 19 редких крокодилов | животные | Good News Network Животные |
 | 9 | Раскрыта тайна маскировки возбудителя сонной болезни | медицина | Hi-Tech Mail |
 | 9 | Затопленные древние леса стали процветающими рифами | природа | Science Daily |
 | 9 | Школьники собрали деньги для учительницы, чей муж борется с раком | общество | Good News Network |
@@ -35,6 +35,7 @@
 | 9 | Девятилетний мальчик отказался от подарков ради спасения собак | животные | Times of India |
 | 9 | Фламинго из Волгограда привыкает к впервые изготовленному в РФ протезу | животные | ТАСС |
 | 9 | Благотворители открыли бесплатный магазин игрушек для нуждающихся семей | общество | ABC Australia |
+| 8 | Бывшую ферму в Техасе превратили в природный заповедник | природа | Times of India |
 | 8 | Создан живой компьютер на основе бактерий | технологии | Science Daily |
 | 8 | Анонимы жертвуют золотые монеты на благотворительность | общество | Good News Network |
 | 8 | Сверхмассивные черные дыры могут покидать свои галактики | космос | Science Daily |
@@ -59,7 +60,6 @@
 | 8 | Внуки китайского солдата в Индии получили документы спустя десятилетия | общество | Times of India |
 | 8 | Огромную открытку на льду нарисуют в России | общество | Лента.ру |
 | 8 | 104-летняя женщина исполнила мечту всей жизни и вызвала стриптизера | общество | Лента.ру |
-| 8 | Городские обеды помогают жителям победить одиночество | общество | ABC Australia |
 
 </details>
 
@@ -67,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 10 | Boosting one protein helps the brain clear its own Alzheimer’s plaques | Science Daily | Прорыв в лечении болезни Альцгеймера |
-| 7 | Кавказская горная обсерватория помогла проследить за движением облаков на Венере | ТАСС | Интересное научное наблюдение |
-| 6 | The magnetic navigation of turtle hatchlings shifts over time, study finds | Phys.org | Интересное наблюдение о природе |
-| 5 | Disease risk in horses changes with the seasons, scientists discover | Phys.org | Научное исследование, но узкоспециальное |
-| 5 | UN Security Council taps first interim secretary-general in 65 years | Deutsche Welle | Административное назначение |
-| 5 | How immune cells turn the volume down on harmful bacteria | Medical Xpress | Научное исследование |
-| 4 | On this day in space! Dec. 22, 1966: The experimental HL-10 Lifting Body aircaft take | Space.com | Историческая справка, не является актуальной хорошей новостью |
-| 4 | Почему мы болезненно реагируем на свои ошибки? Ученые нашли ответ | Hi-Tech Mail | Научно-популярная заметка, не является новостью |
-| 3 | Brook to come out of retirement to face Eubank in Manchester | BBC Sport | Спортивный трансфер/анонс боя |
-| 3 | Авербух о Загитовой в роли ведущей «Ледникового периода»: «Алина потрясающе смотрится | Спортс.ру | Обсуждение персоналий в шоу |
-| 3 | Nadal to face Shelton as MGM Slam announces 2027 field | The Japan Times | Спортивный анонс |
-| 3 | Почему недосып так опасен для здоровья: открытие ученых пугает | Hi-Tech Mail | Предупреждение о вреде недосыпа |
-| 2 | Comment / Censorship of art criticising Ice reflected a troubling trend in the US in  | The Art Newspaper | Политика и цензура |
-| 2 | Два женских фонда вернули Артемию Лебедеву его пожертвования после скандального видео | Лента.ру | Скандал и конфликт |
-| 2 | Childhood abuse associated with arthritis in Canadian adults decades later | Medical Xpress | Негативная новость о последствиях насилия |
-| 2 | NDIS agency spends record $70m on external lawyers to fight participants | ABC Australia | Конфликт и судебные тяжбы |
-| 2 | MC Stan throws Bigg Boss 16's winner trophy into toilet; Deletes BB memories | Times of India | Скандал в шоу-бизнесе |
-| 2 | Sixth man jailed for sexual abuse of British woman in Pelicot-like case | Al Jazeera | Криминальная хроника |
-| 2 | French families brace for heated holiday debates as election looms | France 24 | Политическая напряженность |
-| 2 | Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss | BBC | Судебный приговор |
-| 2 | Tripoli rejects Saddam Haftar's appointment as head of east Libya army | Africanews | Политический конфликт |
-| 2 | Трамп причислил к своим достижениям переговоры России и Украины | Лента.ру | Политика |
-| 2 | ТАСС: силовики подтвердили объявление голодовки спасшей узников пыточной "Азова" | ТАСС | Трагическая ситуация, конфликт |
-| 2 | Antisemitism envoy defends report after 'whitewash', 'deficient' comments | ABC Australia | Политический скандал |
-| 2 | US tightens green card rules, could trigger 10-year ban for immigrants | Times of India | Миграционная политика |
+| 9 | Young Maasai warriors swap lion-killing for Olympic sports to test prowess | Mongabay | Вдохновляющая история о смене традиций на экологичные и спортивные. |
+| 8 | Texas poor farm dating to 1893 becomes nature preserve after mum's dying wish | Times of India | Хорошая новость о сохранении природы и исполнении воли человека. |
+| 7 | Не болит голова у дятла: ученые объяснили, почему | Hi-Tech Mail | Интересное научное объяснение известного факта. |
+| 6 | A new human reference genome for diagnostics and research | Medical Xpress | Научное достижение, полезное для медицины, но подано суховато. |
+| 6 | How sociality shapes genetic structure among hyena clans | Phys.org | Любопытное исследование поведения животных. |
+| 6 | Where bile duct cancer starts offers clues to which mutations drive its growth | Medical Xpress | Медицинское исследование, полезное для борьбы с раком. |
+| 5 | Step Into Mika Ninagawa’s Surreal World of Color, Light, and Shadow at This Paris Exh | My Modern Met | Анонс художественной выставки, нейтральная новость. |
+| 5 | Wander Through Zhongwen Hu’s Meditative, Dreamlike Landscape Paintings | Colossal | Рассказ о художнике, нейтральная новость. |
+| 5 | NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command an | Space.com | Любопытная новость о космосе, но без конкретного события. |
+| 4 | As He Ascended to the Presidency, John F. Kennedy Carried This Crocodile Hermès Brief | Smithsonian | Это новость об аукционе личной вещи исторической личности, не несет общественной |
+| 3 | Милош Павичевич сообщил об уходе Владислава Коновалова из тренерского штаба «Самары» | Спортс.ру | Спортивная кадровая новость, не представляет интереса для широкой аудитории. |
+| 3 | МВФ выделил Украине $1,6 млрд в рамках программы кредитной поддержки | ТАСС | Финансовая новость, политика. |
+| 3 | Kerr to rejoin Chelsea - just six months after leaving | BBC Sport | Рядовая новость о трансфере в спорте. |
+| 3 | Independent grocers welcome Christmas rush amid Woolworths cyber attack | ABC Australia | Экономическая новость, последствия кибератаки. |
+| 3 | Germany women's handball is on a run but lack vital league structures | Deutsche Welle | Спортивная аналитика, не является выдающимся событием. |
+| 3 | Alysson brace gives Emery’s 10-man Villa early Christmas present at Chelsea | The Japan Times | Рядовой результат футбольного матча. |
+| 3 | Israel and Morocco deepen ties with historic exchange of first ambassadors | Africanews | Политика, дипломатия. |
+| 3 | Woman won fight over mum's farm; court backs her in £300k costs dispute | Times of India | Судебный спор о наследстве. |
+| 2 | More than 80 artists face eviction as former Vancouver motel converted to studios is  | The Art Newspaper | Негативная новость о выселении художников и нехватке пространств. |
+| 2 | Severe storm to cause major holiday disruption in the US | BBC Наука | Предупреждение о стихийном бедствии, не является хорошей новостью. |
+| 2 | В российском регионе 15-летняя девочка три дня назад ушла из дома и не вернулась | Лента.ру | Негативная новость о пропаже ребенка. |
+| 2 | Serbian ex-PM arrested for alleged corruption: Could Vucic be next? | Al Jazeera | Политика, аресты, коррупция. |
+| 2 | How the Nvidia scandal rattled the US in the AI race with China | France 24 | Скандал, политика, шпионаж. |
+| 2 | Iran blames US for deadly drone strike in Iraq | BBC | Военная тема, жертвы. |
+| 2 | Экс-судья Захаров: «В большинстве видов спорта наших боятся – значит, уважают. России | Спортс.ру | Мнение, политика в спорте. |
 
 </details>
 
@@ -99,42 +99,42 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Hi-Tech Mail | 50 | 33 | 8 | 3 |
+| Hi-Tech Mail | 50 | 34 | 9 | 3 |
 | Good News Network | 11 | 10 | 7 | 2 |
-| ТАСС | 100 | 32 | 6 | 1 |
+| ТАСС | 100 | 33 | 6 | 1 |
 | Science Daily | 10 | 7 | 6 | 0 |
-| Phys.org | 30 | 20 | 6 | 2 |
-| Mongabay | 19 | 13 | 5 | 1 |
-| Medical Xpress | 30 | 25 | 4 | 1 |
-| Лента.ру | 200 | 27 | 3 | 0 |
-| BBC Наука | 20 | 9 | 3 | 0 |
-| France 24 | 24 | 22 | 3 | 1 |
+| Phys.org | 30 | 21 | 6 | 2 |
+| Mongabay | 20 | 14 | 6 | 2 |
+| Medical Xpress | 30 | 27 | 4 | 1 |
+| Лента.ру | 200 | 28 | 3 | 0 |
+| BBC Наука | 21 | 10 | 3 | 0 |
+| France 24 | 24 | 23 | 3 | 1 |
 | Good News Network Животные | 2 | 4 | 3 | 1 |
-| My Modern Met | 10 | 12 | 3 | 3 |
+| My Modern Met | 10 | 13 | 3 | 3 |
 | Naked Science | 13 | 6 | 2 | 1 |
 | Reasons to be Cheerful | 4 | 4 | 2 | 0 |
-| ABC Australia | 25 | 20 | 2 | 0 |
+| ABC Australia | 25 | 21 | 2 | 0 |
+| Times of India | 45 | 32 | 2 | 0 |
 | NASA | 10 | 7 | 2 | 0 |
 | ESA | 8 | 9 | 2 | 0 |
 | Good News Network Дети | 4 | 2 | 2 | 1 |
-| Smithsonian | 10 | 9 | 2 | 0 |
+| Smithsonian | 10 | 10 | 2 | 0 |
 | N+1 | 10 | 5 | 1 | 0 |
-| Al Jazeera | 25 | 19 | 1 | 0 |
+| Al Jazeera | 25 | 20 | 1 | 0 |
 | CBC | 17 | 9 | 1 | 0 |
-| Times of India | 42 | 30 | 1 | 0 |
-| Africanews | 31 | 19 | 1 | 0 |
+| Africanews | 31 | 20 | 1 | 0 |
 | Science Daily Здоровье | 5 | 1 | 1 | 0 |
-| Space.com | 17 | 15 | 1 | 1 |
+| Space.com | 18 | 16 | 1 | 1 |
 | Good News Network Земля | 2 | 2 | 1 | 1 |
 | The Verge | 10 | 14 | 1 | 1 |
-| The Art Newspaper | 9 | 8 | 1 | 1 |
-| Colossal | 10 | 12 | 1 | 0 |
+| The Art Newspaper | 10 | 9 | 1 | 1 |
+| Colossal | 10 | 13 | 1 | 0 |
 | Такие дела | 0 | 0 | 0 | 0 |
-| BBC | 24 | 21 | 0 | 0 |
-| Deutsche Welle | 24 | 19 | 0 | 0 |
-| The Japan Times | 30 | 20 | 0 | 0 |
-| BBC Sport | 38 | 25 | 0 | 0 |
-| Спортс.ру | 20 | 33 | 0 | 1 |
+| BBC | 24 | 22 | 0 | 0 |
+| Deutsche Welle | 24 | 20 | 0 | 0 |
+| The Japan Times | 30 | 21 | 0 | 0 |
+| BBC Sport | 38 | 26 | 0 | 0 |
+| Спортс.ру | 20 | 35 | 0 | 1 |
 | Open Culture | 3 | 2 | 0 | 0 |
 
 </details>

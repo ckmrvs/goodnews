@@ -1,5 +1,28 @@
 [
  {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+  "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+  "title_ru": "Найден способ очистки мозга от бляшек при Альцгеймере",
+  "post": "Ученые обнаружили механизм, позволяющий мозгу самостоятельно очищаться от опасных бляшек. Открытие, сделанное на примере мышей, может стать основой для новых методов терапии, сохраняющих когнитивные функции человека.",
+  "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+  "source": "Science Daily",
+  "lang": "en",
+  "category": "медицина",
+  "score": 10.0,
+  "fingerprint": "e8067c912eb33d31",
+  "roots": [
+   "альц",
+   "бляш",
+   "мозг",
+   "найд",
+   "очис",
+   "спос"
+  ],
+  "queued_at": "2026-12-22T19:01:42+00:00"
+ },
+ {
   "id": "https://www.goodnewsnetwork.org/?p=245009",
   "title": "Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’",
   "title_ru": "В Колумбии выпустили в реку 19 редких крокодилов",
@@ -315,6 +338,29 @@
    "givi"
   ],
   "queued_at": "2026-12-21T05:32:13+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/a-texas-county-opened-a-poor-farm-on-this-land-in-1893-and-auctioned-it-in-1937-to-a-family-who-moved-in-a-mothers-dying-wish-has-now-turned-its-25-acres-into-a-public-nature-preserve/articleshow/136924269.cms",
+  "title": "Texas poor farm dating to 1893 becomes nature preserve after mum's dying wish",
+  "title_ru": "Бывшую ферму в Техасе превратили в природный заповедник",
+  "post": "Землю, на которой раньше располагалась ферма, передали под охрану государства. Это решение помогло защитить 25 акров территории от застройки, исполнив давнее желание матери нынешнего владельца.",
+  "summary": "Phillips donated 25 acres to Seguin to fulfill his mother Harriet’s wish to preserve the land. A county poor farm once operated there, before the Schmidt family bought the property in 1937. Harriet grew up on it. Phillips acquired the acreage in 2017 to prevent residential development. Seguin plans trails, picnic areas, and signs, with construction expected within five years.",
+  "image": "https://static.toiimg.com/photo/msid-136924516,imgsize-161473.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/a-texas-county-opened-a-poor-farm-on-this-land-in-1893-and-auctioned-it-in-1937-to-a-family-who-moved-in-a-mothers-dying-wish-has-now-turned-its-25-acres-into-a-public-nature-preserve/articleshow/136924269.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "41ac9269a8eb7205",
+  "roots": [
+   "бывш",
+   "запо",
+   "прев",
+   "прир",
+   "теха",
+   "ферм"
+  ],
+  "queued_at": "2026-12-22T19:31:39+00:00"
  },
  {
   "id": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
@@ -1142,6 +1188,49 @@
    "пост"
   ],
   "queued_at": "2026-12-21T04:02:31+00:00"
+ },
+ {
+  "id": "e09250afb593d523fc06e269c185a6c7",
+  "title": "Не болит голова у дятла: ученые объяснили, почему",
+  "title_ru": "Ученые выяснили, почему у дятлов не болит голова от ударов",
+  "post": "Исследователи выяснили, что секрет дятлов не только в амортизации ударов, но и в особом строении клюва и черепа, которые распределяют нагрузку. Это открытие помогает лучше понять эволюционные адаптации птиц.",
+  "summary": "Дятлы наносят по дереву тысячи ударов в день с такой силой, которая разрушила бы череп любой другой птицы. Десятилетиями ученые объясняли эту способность прежде всего амортизацией — дескать, кости черепа и мягкие ткани головы поглощают ударную энергию, как своеобразная подушка безопасности. Теперь специалисты выяснили , что все устроено гораздо сложнее и интереснее. Оказывается, дятел не столько гасит удары, сколько управляет тем, как силы распределяются по черепу. Авторы новой работы — группа орнитологов из Национального университета Ла-Платы и Университета Джонса Хопкинса сравнили стратегию дятла с техникой боксера. Когда боксер прижимает подбородок и напрягает шею, принимая удар, сила проходит вдоль стабильных осей, не вызывая опасного вращения головы. Дятел добивается того же эффекта, но не каким-то особым поведением, а самой архитектурой черепа. «Череп дятла не предназначен для поглощения ударов, — объясняет руководитель исследования Себастьян Лайонс. — Его форма управляет направлением силы, снижая вращательные нагрузки, которые могли бы вызвать дестабилизацию суставов и смещение костей». У птиц, в отличие от млекопитающих, нижняя челюсть соединена с черепной коробкой не напрямую, а через отдельную, так называемую квадратную кость. Это дает подвижность, но создает потенциальную нестабильность при сильных ударах. У дятлов ключевые элементы черепа — верхний клюв и квадратная кость — имеют уменьшенную вертикальную высоту по сравнению с другими птицами. Благодаря этому нижняя челюсть приподнимается, и клюв оказываются на одной оси с черепом. Благодаря «соосной» геометрии клюва и головы дятла, удар распространяется строго вдоль оси, не вызывая скручивания. Это позволяет птице выдерживать экстремальные нагрузки без травм.",
+  "image": "https://resizer.mail.ru/p/2e110989-70f8-5938-9f37-edf18a44cad2/AQAK0GGHQozlEjsATNHULS96MWgEWk-ct0W-iQnfOb-3ab-G3QkHz4FVFHXWXk67cvNDM1tRynHWsLo0wJJoDiyKP10.jpg",
+  "link": "https://hi-tech.mail.ru/news/143902-ne-bolit-golova-u-dyatla-uchenye-obyasnili-pochemu/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "e1e6a552cbdcfa70",
+  "roots": [
+   "боли",
+   "выяс",
+   "голо",
+   "дятл",
+   "поче",
+   "удар"
+  ],
+  "queued_at": "2026-12-22T19:31:39+00:00"
+ },
+ {
+  "id": "https://tass.ru/kosmos/28443889",
+  "title": "Кавказская горная обсерватория помогла проследить за движением облаков на Венере",
+  "title_ru": "Российские ученые изучили облака на Венере",
+  "post": "Российские специалисты использовали инфракрасную камеру на телескопе SAI25, чтобы изучить структуру облаков на Венере. Это помогло лучше понять динамику атмосферных процессов на соседней планете.",
+  "summary": "Российские ученые изучили неоднородность структуры ее облачного покрова при помощи инфракрасной камеры, установленной на телескоп SAI25",
+  "image": "",
+  "link": "https://tass.ru/kosmos/28443889",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "космос",
+  "score": 7.0,
+  "fingerprint": "3b3064f3b22b1d4c",
+  "roots": [
+   "вене",
+   "изуч",
+   "обла"
+  ],
+  "queued_at": "2026-12-22T19:01:42+00:00"
  },
  {
   "id": "news717161302",
@@ -2611,92 +2700,5 @@
    "стра"
   ],
   "queued_at": "2026-12-21T11:46:53+00:00"
- },
- {
-  "id": "https://naked-science.ru/?p=1236103",
-  "title": "Биологи выяснили, как кошки привыкают к незнакомым людям",
-  "title_ru": "",
-  "post": "Японские биологи установили, что кошки ведут себя с незнакомцами иначе, чем с хозяевами. Это объясняет, почему первое впечатление о характере питомца часто бывает ошибочным.",
-  "summary": "Японские биологи выяснили причину, по которой люди при первом знакомстве с кошкой могут легко ошибиться в оценке ее характера. Оказалось, что поведение этих животных по отношению к незнакомцам эволюционирует совсем не так, как при постоянном контакте с одним и тем же человеком.",
-  "image": "https://naked-science.ru/wp-content/uploads/2026/12/FELIWAY.jpeg",
-  "link": "https://naked-science.ru/article/biology/biologi-kak-koshki-privykayut",
-  "source": "Naked Science",
-  "lang": "ru",
-  "category": "животные",
-  "score": 7.0,
-  "fingerprint": "8339febde5530ea9",
-  "roots": [
-   "биол",
-   "выяс",
-   "кошк",
-   "людя",
-   "незн",
-   "прив"
-  ],
-  "queued_at": "2026-12-21T11:32:15+00:00"
- },
- {
-  "id": "1d264a89a18cfab21e193a0229383810",
-  "title": "Старые игры SNES теперь можно запустить в 3D",
-  "title_ru": "",
-  "post": "Энтузиаст разработал эмулятор Mesen3D, который в реальном времени превращает плоские спрайты из классических игр Super Nintendo в объемные модели. Первым проектом, получившим такую визуализацию, стала культовая RPG Chrono Trigger.",
-  "summary": "Энтузиаст представил эмулятор Mesen3D, который заменяет двумерные спрайты Super Nintendo объемными моделями. Эмулятор Mesen3D научился превращать классические игры для Super Nintendo в трехмерные проекты. Первую демонстрацию опубликовали на примере Chrono Trigger. Об этом сообщает DSOGaming . Mesen3D запускает оригинальные игры с помощью эмуляции, но заменяет привычные двумерные спрайты и декорации трехмерными моделями. Для каждого проекта потребуется отдельный графический набор: универсального преобразования всех игр пока нет. Первый демонстрационный набор создан для Chrono Trigger. Он охватывает несколько локаций в начале игры. В остальных сценах пока сохраняется оригинальная графика Super Nintendo. Переключаться между двумя вариантами изображения можно прямо во время игры. Кроме того, Mesen3D позволяет менять положение камеры и рассматривать трехмерные локации под разными углами. В отличие от эмулятора 3dSen, который придает старым играм объем за счет вокселей, Mesen3D использует полноценные трехмерные модели. Это позволяет создавать более детализированные сцены, но требует отдельной работы над каждой игрой. Проект появился на GitHub в середине декабря. Его автор опубликовал первые демонстрации Chrono Trigger на Reddit. Пока Mesen3D остается экспериментальной разработкой, а перспективы появления наборов графики для других популярных игр Super Nintendo зависят от интереса сообщества. Исходный код Mesen3D доступен открыто.",
-  "image": "https://resizer.mail.ru/p/7be06b9b-4f4e-52ff-9663-c248126c1115/AQAKShqBim3ob2GbX8wV6c9NYG8DdzUaJq3WZyvl_4MFK6Pd8Y80JowMWXrrREbFaLtpVEK26OXGa49j3vitiYidh68.jpg",
-  "link": "https://hi-tech.mail.ru/news/164057-starye-igry-snes-teper-mozhno-zapustit-v-3d/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "0dd395e1d4b9d370",
-  "roots": [
-   "запу",
-   "можн",
-   "стар",
-   "тепе"
-  ],
-  "queued_at": "2026-12-21T10:47:04+00:00"
- },
- {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
-  "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
-  "title_ru": "Найден способ очистки мозга от бляшек при Альцгеймере",
-  "post": "Ученые обнаружили механизм, позволяющий мозгу самостоятельно очищаться от опасных бляшек. Открытие, сделанное на примере мышей, может стать основой для новых методов терапии, сохраняющих когнитивные функции человека.",
-  "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "медицина",
-  "score": 10.0,
-  "fingerprint": "e8067c912eb33d31",
-  "roots": [
-   "альц",
-   "бляш",
-   "мозг",
-   "найд",
-   "очис",
-   "спос"
-  ],
-  "queued_at": "2026-12-22T19:01:42+00:00"
- },
- {
-  "id": "https://tass.ru/kosmos/28443889",
-  "title": "Кавказская горная обсерватория помогла проследить за движением облаков на Венере",
-  "title_ru": "Российские ученые изучили облака на Венере",
-  "post": "Российские специалисты использовали инфракрасную камеру на телескопе SAI25, чтобы изучить структуру облаков на Венере. Это помогло лучше понять динамику атмосферных процессов на соседней планете.",
-  "summary": "Российские ученые изучили неоднородность структуры ее облачного покрова при помощи инфракрасной камеры, установленной на телескоп SAI25",
-  "image": "",
-  "link": "https://tass.ru/kosmos/28443889",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "3b3064f3b22b1d4c",
-  "roots": [
-   "вене",
-   "изуч",
-   "обла"
-  ],
-  "queued_at": "2026-12-22T19:01:42+00:00"
  }
 ]
