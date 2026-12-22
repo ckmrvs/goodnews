@@ -2482,7 +2482,43 @@
   "https://www.sports.ru/tennis/1117485702-ruud-zamenit-fricza-na-shleme-shesti-korolej.html",
   "news717156901",
   "https://tass.ru/politika/28443625",
-  "https://timesofindia.indiatimes.com/business/india-business/us-house-passes-chip-bill-331-0-what-trumps-china-crackdown-means-for-india/articleshow/136955373.cms"
+  "https://timesofindia.indiatimes.com/business/india-business/us-house-passes-chip-bill-331-0-what-trumps-china-crackdown-means-for-india/articleshow/136955373.cms",
+  "https://nplus1.ru/news/2026/12/22/middle-pleistocene-mammalian-dna",
+  "https://tass.ru/proisshestviya/28443707",
+  "https://tass.ru/proisshestviya/28443683",
+  "https://tass.ru/proisshestviya/28443623",
+  "https://lenta.ru/news/2026/12/22/ustanovlen-vinovnyy-v-smerti-byvshego-prezidenta-vserossiyskoy-federatsii-legkoy-atletiki/",
+  "https://lenta.ru/news/2026/12/22/rossiyanin-zabil-do-smerti-spravlyavshego-nuzhdu-mimo-slepogo-testya/",
+  "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o#0",
+  "https://www.aljazeera.com/?t=1797954249",
+  "https://www.abc.net.au/news/2026-12-23/diego-maradona-medical-team-guilty-homicide-negligent/107530082",
+  "61b4a642-fe1e-11f1-87ea-f9b65e1c0ea3",
+  "https://www.sports.ru/hockey/1117485754-kuzneczov-o-sravnenii-s-soboj-obrazcza-2018-goda-na-golovu-silnee-tolk.html",
+  "https://www.sciencedaily.com/releases/2026/12/261212075355.htm",
+  "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+  "https://mymodernmet.com/?p=864916",
+  "b84351c4ed8150babbfe4e13d1e600fa",
+  "https://www.sports.ru/figure-skating/1117485739-evgeniya-medvedeva-tutberidze-absolyutno-po-drugomu-stala-vesti-sebya-.html",
+  "https://tass.ru/nauka/28443677",
+  "https://lenta.ru/news/2026/12/22/v-sibiri-sotrudniki-dps-spasli-muzhchinu-i-kotenka-iz-zamerzayuschey-na-trasse-mashiny/",
+  "https://timesofindia.indiatimes.com/sports/cricket/news/smriti-mandhana-scripts-history-sets-world-record-for-most-international-hundreds-in-womens-cricket/articleshow/136956614.cms",
+  "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo#12",
+  "news717065942",
+  "https://www.bbc.co.uk/news/articles/cre33wvjq8qno#0",
+  "https://www.aljazeera.com/?t=1797951331",
+  "80d78848-fdea-11f1-8a2d-9760f3fd586c",
+  "news717061262",
+  "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-all-1573-rdf",
+  "https://www.abc.net.au/news/2026-12-22/teen-who-left-tradie-unconscious-convulsing-avoids-detention/107528514",
+  "https://www.japantimes.co.jp/article/650637/",
+  "http://www.africanews.com/2026/12/21/saddam-haftar-named-eastern-libyas-army-chief-replacing-his-father/",
+  "https://news.mongabay.com/?p=340210",
+  "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+  "85528cf5e01602b66efac704a0cc1da8",
+  "https://www.sports.ru/football/1117485730-uefa-mozhet-sozdat-4-j-evrokubkovyj-turnir-sredi-variantov-analog-ligi.html",
+  "https://tass.ru/ekonomika/28443709",
+  "https://lenta.ru/news/2026/12/22/irina-sheyk-s-docheryu-ot-bredli-kupera-posetila-russkuyu-pravoslavnuyu-tserkov/",
+  "https://timesofindia.indiatimes.com/world/rest-of-world/watch-towering-fireball-thick-smoke-as-explosion-rocks-indonesia-electric-station/articleshow/136956213.cms"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -2739,7 +2775,8 @@
   "846fdc2ef221563f",
   "1885916872e07f47",
   "4e217e87db72aeda",
-  "7c5d68fdad83b4a3"
+  "7c5d68fdad83b4a3",
+  "40464bf58f95734f"
  ],
  "published": [
   {
@@ -4269,6 +4306,14 @@
    "score": 8.0,
    "category": "технологии",
    "at": "2026-12-22T15:31:52+00:00"
+  },
+  {
+   "title": "Вышел первый трейлер экранизации The Legend of Zelda",
+   "link": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+   "source": "The Verge",
+   "score": 7.0,
+   "category": "культура",
+   "at": "2026-12-22T16:01:50+00:00"
   }
  ],
  "published_roots": [
@@ -6446,45 +6491,53 @@
    "мышц",
    "робо",
    "сили"
+  ],
+  [
+   "lege",
+   "zeld",
+   "выше",
+   "трей",
+   "экра"
   ]
  ],
- "last_category": "технологии",
+ "last_category": "культура",
  "served": {
   "Smithsonian": "2026-12-22T15:31:48+00:00",
-  "My Modern Met": "2026-12-22T12:31:32+00:00",
+  "My Modern Met": "2026-12-22T16:01:48+00:00",
   "The Art Newspaper": "2026-12-22T12:01:41+00:00",
-  "Mongabay": "2026-12-22T15:31:48+00:00",
+  "Mongabay": "2026-12-22T16:01:48+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-22T10:31:32+00:00",
   "Colossal": "2026-12-22T15:01:55+00:00",
-  "ТАСС": "2026-12-22T15:31:48+00:00",
-  "Лента.ру": "2026-12-22T15:31:48+00:00",
-  "Hi-Tech Mail": "2026-12-22T15:31:48+00:00",
-  "Спортс.ру": "2026-12-22T15:31:48+00:00",
+  "ТАСС": "2026-12-22T16:01:48+00:00",
+  "Лента.ру": "2026-12-22T16:01:48+00:00",
+  "Hi-Tech Mail": "2026-12-22T16:01:48+00:00",
+  "Спортс.ру": "2026-12-22T16:01:48+00:00",
   "Reasons to be Cheerful": "2026-12-22T09:31:44+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
-  "France 24": "2026-12-22T15:31:48+00:00",
-  "Times of India": "2026-12-22T15:31:48+00:00",
-  "Phys.org": "2026-12-22T15:31:48+00:00",
-  "Medical Xpress": "2026-12-22T15:31:48+00:00",
+  "France 24": "2026-12-22T16:01:48+00:00",
+  "Times of India": "2026-12-22T16:01:48+00:00",
+  "Phys.org": "2026-12-22T16:01:48+00:00",
+  "Medical Xpress": "2026-12-22T16:01:48+00:00",
   "Naked Science": "2026-12-22T13:01:45+00:00",
   "Good News Network": "2026-12-22T14:31:33+00:00",
-  "BBC": "2026-12-22T15:31:48+00:00",
+  "BBC": "2026-12-22T16:01:48+00:00",
   "BBC Наука": "2026-12-22T15:31:48+00:00",
-  "Al Jazeera": "2026-12-22T15:31:48+00:00",
-  "Deutsche Welle": "2026-12-22T15:31:48+00:00",
-  "BBC Sport": "2026-12-22T15:31:48+00:00",
+  "Al Jazeera": "2026-12-22T16:01:48+00:00",
+  "Deutsche Welle": "2026-12-22T16:01:48+00:00",
+  "BBC Sport": "2026-12-22T16:01:48+00:00",
   "N+1": "2026-12-22T14:31:33+00:00",
   "CBC": "2026-12-22T15:01:55+00:00",
-  "ABC Australia": "2026-12-22T15:31:48+00:00",
-  "The Japan Times": "2026-12-22T15:31:48+00:00",
-  "Africanews": "2026-12-22T15:31:48+00:00",
-  "Science Daily": "2026-12-22T08:31:25+00:00",
+  "ABC Australia": "2026-12-22T16:01:48+00:00",
+  "The Japan Times": "2026-12-22T16:01:48+00:00",
+  "Africanews": "2026-12-22T16:01:48+00:00",
+  "Science Daily": "2026-12-22T16:01:48+00:00",
   "NASA": "2026-12-22T15:01:55+00:00",
   "Space.com": "2026-12-22T15:31:48+00:00",
-  "The Verge": "2026-12-22T15:31:48+00:00"
+  "The Verge": "2026-12-22T15:31:48+00:00",
+  "Science Daily Здоровье": "2026-12-22T16:01:48+00:00"
  },
  "stats": {
   "2026-12-22": {
@@ -6493,7 +6546,7 @@
     "good": 2
    },
    "My Modern Met": {
-    "seen": 10,
+    "seen": 11,
     "good": 3,
     "posted": 3
    },
@@ -6503,8 +6556,8 @@
     "posted": 1
    },
    "Mongabay": {
-    "seen": 11,
-    "good": 4,
+    "seen": 12,
+    "good": 5,
     "posted": 1
    },
    "Good News Network Земля": {
@@ -6524,20 +6577,20 @@
     "good": 1
    },
    "ТАСС": {
-    "seen": 23,
+    "seen": 25,
     "good": 5
    },
    "Лента.ру": {
-    "seen": 20,
+    "seen": 22,
     "good": 3
    },
    "Hi-Tech Mail": {
-    "seen": 23,
+    "seen": 25,
     "good": 7,
     "posted": 2
    },
    "Спортс.ру": {
-    "seen": 25,
+    "seen": 27,
     "posted": 1
    },
    "Reasons to be Cheerful": {
@@ -6554,21 +6607,21 @@
     "good": 2
    },
    "France 24": {
-    "seen": 17,
+    "seen": 18,
     "good": 3,
     "posted": 1
    },
    "Times of India": {
-    "seen": 21,
+    "seen": 23,
     "good": 1
    },
    "Phys.org": {
-    "seen": 13,
+    "seen": 14,
     "posted": 1,
     "good": 5
    },
    "Medical Xpress": {
-    "seen": 17,
+    "seen": 18,
     "good": 2
    },
    "Naked Science": {
@@ -6582,21 +6635,21 @@
     "posted": 2
    },
    "BBC": {
-    "seen": 16
+    "seen": 17
    },
    "BBC Наука": {
     "seen": 9,
     "good": 3
    },
    "Al Jazeera": {
-    "seen": 14,
+    "seen": 15,
     "good": 1
    },
    "Deutsche Welle": {
-    "seen": 14
+    "seen": 15
    },
    "BBC Sport": {
-    "seen": 19
+    "seen": 20
    },
    "N+1": {
     "seen": 5,
@@ -6607,17 +6660,18 @@
     "good": 1
    },
    "ABC Australia": {
-    "seen": 14,
+    "seen": 15,
     "good": 2
    },
    "The Japan Times": {
-    "seen": 15
+    "seen": 16
    },
    "Africanews": {
-    "seen": 14
+    "seen": 15
    },
    "Science Daily": {
-    "seen": 1
+    "seen": 3,
+    "good": 2
    },
    "NASA": {
     "seen": 6,
@@ -6630,6 +6684,11 @@
    },
    "The Verge": {
     "seen": 12,
+    "good": 1,
+    "posted": 1
+   },
+   "Science Daily Здоровье": {
+    "seen": 1,
     "good": 1
    }
   }

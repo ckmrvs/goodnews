@@ -318,6 +318,29 @@
   "queued_at": "2026-12-21T05:32:13+00:00"
  },
  {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261212075355.htm",
+  "title": "Scientists discover a hidden weakness in one of the deadliest forms of breast cancer",
+  "title_ru": "Найден способ борьбы с агрессивным видом рака груди",
+  "post": "Исследователи нашли способ предотвратить превращение спящих раковых клеток в опасные вторичные опухоли. Оказалось, что препарат, уже применяемый в терапии других видов рака, может быть эффективен и против этой формы заболевания.",
+  "summary": "Researchers have uncovered a hidden vulnerability in triple-negative breast cancer that could help prevent dormant cancer cells from developing into deadly secondary tumors. Remarkably, a drug already used to treat other forms of breast cancer showed promising results against this vulnerability in laboratory models.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261212075355.htm",
+  "source": "Science Daily Здоровье",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "f827c5428796fff6",
+  "roots": [
+   "агре",
+   "борь",
+   "видо",
+   "груд",
+   "найд",
+   "спос"
+  ],
+  "queued_at": "2026-12-22T16:01:48+00:00"
+ },
+ {
   "id": "https://tass.ru/obschestvo/28443631",
   "title": "В Истре открыли первый в регионе специализированный лыжно-биатлонный комплекс",
   "title_ru": "В Истре открыли первый в регионе лыжно-биатлонный комплекс",
@@ -1123,6 +1146,74 @@
   "queued_at": "2026-12-19T18:32:24+00:00"
  },
  {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+  "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+  "title_ru": "Морские организмы могут помочь в борьбе со старением мозга",
+  "post": "Ученые обнаружили, что вещества из морских асцидий помогают улучшить память и стимулируют рост волос у подопытных мышей. Это открытие может стать основой для новых методов борьбы с возрастными изменениями мозга.",
+  "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+  "source": "Science Daily",
+  "lang": "en",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "3027a0f1f3036f07",
+  "roots": [
+   "борь",
+   "могу",
+   "мозг",
+   "морс",
+   "орга",
+   "помо",
+   "стар"
+  ],
+  "queued_at": "2026-12-22T16:01:48+00:00"
+ },
+ {
+  "id": "https://news.mongabay.com/?p=340210",
+  "title": "From fishing to cleaning rivers: How pollution changed lives of Pune fisherfolk",
+  "title_ru": "Индийские рыбаки спасли загрязненную реку",
+  "post": "Рыбаки из индийского города Пуна сменили привычный промысел на очистку местной реки от мусора. Их инициатива помогла восстановить экосистему водоема, который раньше страдал от сильного загрязнения.",
+  "summary": "One afternoon in Pune, a city in India’s Maharashtra state, a group of fishers along the Pawna riverside worked together beside the water, though this time they were not fishing. The Pawna River is an upstream tributary of the Mula River, which then joins the Mutha River to form the Mula-Mutha River. As the city’s […]",
+  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18130052/Rajesh_going_to_middle_river_for_cleaning-768x512.jpg",
+  "link": "https://news.mongabay.com/2026/12/from-fishing-to-cleaning-rivers-how-pollution-changed-lives-of-pune-fisherfolk/",
+  "source": "Mongabay",
+  "lang": "en",
+  "category": "природа",
+  "score": 7.0,
+  "fingerprint": "72eb1f385bcd3afb",
+  "roots": [
+   "загр",
+   "инди",
+   "рыба",
+   "спас"
+  ],
+  "queued_at": "2026-12-22T16:01:48+00:00"
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+  "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+  "title_ru": "Лунная порода хранит тайны древней атмосферы",
+  "post": "Анализ образцов грунта, доставленных миссией «Аполлон-17», выявил уникальный химический состав серы. Эти данные могут пролить свет на то, как выглядела атмосфера Луны в далеком прошлом и как именно сформировался спутник Земли.",
+  "summary": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+  "source": "Science Daily",
+  "lang": "en",
+  "category": "космос",
+  "score": 7.0,
+  "fingerprint": "8c100f70cb3203c8",
+  "roots": [
+   "атмо",
+   "древ",
+   "лунн",
+   "поро",
+   "тайн",
+   "хран"
+  ],
+  "queued_at": "2026-12-22T16:01:48+00:00"
+ },
+ {
   "id": "https://www.abc.net.au/news/2026-12-22/landslip-hit-land-in-new-lambton-to-be-bought-back-and-fixed/107524092",
   "title": "Long wait for landslip relief pays off with $50m package announced",
   "title_ru": "В Австралии выделили 50 млн долларов на помощь жителям зоны оползня",
@@ -1167,28 +1258,6 @@
    "спор"
   ],
   "queued_at": "2026-12-22T15:01:55+00:00"
- },
- {
-  "id": "https://www.theverge.com/?p=1060930",
-  "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-  "title_ru": "Вышел первый трейлер экранизации The Legend of Zelda",
-  "post": "В ролике к 40-летию серии показали королевство Хайрул, Трифорс и горонцев. Nintendo готовит фильм в формате лайв-экшн.",
-  "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the […]",
-  "image": "",
-  "link": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
-  "source": "The Verge",
-  "lang": "en",
-  "category": "культура",
-  "score": 7.0,
-  "fingerprint": "40464bf58f95734f",
-  "roots": [
-   "lege",
-   "zeld",
-   "выше",
-   "трей",
-   "экра"
-  ],
-  "queued_at": "2026-12-22T14:31:33+00:00"
  },
  {
   "id": "https://www.aljazeera.com/?t=1797944702",
@@ -2627,76 +2696,5 @@
    "торг"
   ],
   "queued_at": "2026-12-21T05:03:01+00:00"
- },
- {
-  "id": "https://tass.ru/mezhdunarodnaya-panorama/28437079",
-  "title": "Венгрия стала самой оптимистичной страной Европы в 2026 году по опросу Ipsos",
-  "title_ru": "",
-  "post": "Согласно опросу Ipsos, 84% жителей Венгрии с оптимизмом смотрят в будущее и ожидают, что наступающий год станет для них лучше предыдущего.",
-  "summary": "Согласно исследованию, 84% венгров ожидают, что 2027 год \"станет лично для них лучше уходящего\"",
-  "image": "",
-  "link": "https://tass.ru/mezhdunarodnaya-panorama/28437079",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "35d9ff9f65bc17f5",
-  "roots": [
-   "ipso",
-   "венг",
-   "евро",
-   "опро",
-   "опти",
-   "само",
-   "стра"
-  ],
-  "queued_at": "2026-12-20T22:32:26+00:00"
- },
- {
-  "id": "https://timesofindia.indiatimes.com/city/ghaziabad/ghaziabad-retired-bel-employee-fights-10-year-legal-battle-over-rs-63-monthly-pension-shortfall-consumer-commission-orders-bel-and-sbi-life-to-pay-arrears-with-6-annual-interest/articleshow/136898233.cms",
-  "title": "Ghaziabad BEL retiree wins 10-year fight over Rs 63 monthly pension shortfall",
-  "title_ru": "Индийский пенсионер добился справедливости в споре о пенсии",
-  "post": "Пенсионер из Индии добился перерасчета выплат после 10 лет споров с работодателем. Комиссия по защите прав потребителей обязала компанию вернуть недополученные средства и компенсировать судебные издержки.",
-  "summary": "Jagdish Kumar Ken challenged a Rs 63 monthly pension shortfall after retiring from Bharat Electronics. The Ghaziabad consumer commission ordered Bharat Electronics and SBI Life to pay arrears with interest. It restored his monthly pension to Rs 1,864 and awarded Rs 5,000 in litigation costs. Ken complained in 2016 that SBI Life paid Rs 1,801 instead of BEL's Rs 1,864.",
-  "image": "https://static.toiimg.com/photo/msid-136898687,imgsize-215456.cms",
-  "link": "https://timesofindia.indiatimes.com/city/ghaziabad/ghaziabad-retired-bel-employee-fights-10-year-legal-battle-over-rs-63-monthly-pension-shortfall-consumer-commission-orders-bel-and-sbi-life-to-pay-arrears-with-6-annual-interest/articleshow/136898233.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "3d840f838256f83a",
-  "roots": [
-   "figh",
-   "ghaz",
-   "mont",
-   "pens",
-   "reti",
-   "shor"
-  ],
-  "queued_at": "2026-12-20T17:02:05+00:00"
- },
- {
-  "id": "https://lenta.ru/news/2026/12/18/sobaka-pomogla-hozyainu-vyigrat-v-lotereyu-83-milliona-rubley/",
-  "title": "Собака помогла хозяину выиграть в лотерею 83 миллиона рублей",
-  "title_ru": "",
-  "post": "Житель Великобритании сорвал джекпот в лотерею после того, как его собака случайно выбрала счастливые числа. Мужчина признался, что питомец помог ему выбрать комбинацию, которая принесла крупный выигрыш.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/18/12/20261218121005285/pic_283a81c44ea549f3c5dd184c7da9b282.jpg",
-  "link": "https://lenta.ru/news/2026/12/18/sobaka-pomogla-hozyainu-vyigrat-v-lotereyu-83-milliona-rubley/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "a1c362d0789f6b97",
-  "roots": [
-   "выиг",
-   "лоте",
-   "милл",
-   "помо",
-   "рубл",
-   "соба",
-   "хозя"
-  ],
-  "queued_at": "2026-12-20T16:01:36+00:00"
  }
 ]
