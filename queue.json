@@ -459,28 +459,6 @@
   "queued_at": "2026-12-22T21:31:52+00:00"
  },
  {
-  "id": "f07d4a9e8b13e489be49fb8e097e9c67",
-  "title": "Астероид Фаэтон: почему у него голубой цвет и откуда берется хвост",
-  "title_ru": "Ученые раскрыли тайну голубого астероида Фаэтон",
-  "post": "Астрономы выяснили, почему астероид Фаэтон имеет необычный голубой оттенок и ведет себя как комета. Оказалось, что при сближении с Солнцем с его поверхности испаряется натрий, создавая эффект хвоста.",
-  "summary": "Загадочный Фаэтон ведет себя как комета, но кометой не является. Этот астероид уже давно удивляет научное сообщество своими тайнами. Рассказывамем, как специалистам NASA удалось раскрыть одну из них. Астероид 3200 Фаэтон — один из самых необычных объектов в окрестностях Земли. У него голубая поверхность, собственный хвост, как у кометы, и именно он каждый год дарит нам метеорный поток Геминиды. В 2022 году ученые из Калифорнийского технологического института выяснили , что хвост Фаэтона состоит вовсе не из пыли, как считалось раньше, — а из испаряющегося натрия. Почему Фаэтон голубой Большинство астероидов имеют серый или красноватый оттенок, так как их поверхность покрыта органическими соединениями, темнеющими под воздействием солнечной радиации. Фаэтон выглядит иначе: его поверхность отражает свет с заметным голубым оттенком. Ученые связывают это с экстремальным нагревом при сближении с Солнцем. Температура поверхности превышает 700 °C, что выжигает темные органические вещества и обнажает более светлые минеральные породы. Откуда берется хвост При каждом сближении с Солнцем Фаэтон выбрасывает хвост, как настоящая комета. Долгое время считалось, что хвост состоит из пылевых частиц. Наблюдения через коронограф SOHO в мае 2022 года показали другое: хвост образован парами натрия. При экстремальном нагреве натрий, содержащийся в породах Фаэтона, испаряется и выбрасывается в пространство солнечным давлением. Это объясняет, почему хвост такой яркий и почему Фаэтон ведет себя иначе, чем обычные астероиды.",
-  "image": "https://resizer.mail.ru/p/1204027a-d155-58cd-9ab5-0f010803b7f3/AQAKXZe_En31OGFuNdUaxAOSbWFlnHcJ4U8hxTRkqi_utTIUIa7bpcb5oZS8qI9GF7Zp-wz8cO2VnSj9iCB3Y8bx3Uo.jpg",
-  "link": "https://hi-tech.mail.ru/news/63162-raskryta-tayna-golubogo-asteroida/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "6b198bd9847ba7d8",
-  "roots": [
-   "асте",
-   "голу",
-   "раск",
-   "тайн",
-   "фаэт"
-  ],
-  "queued_at": "2026-12-22T21:31:52+00:00"
- },
- {
   "id": "https://www.nasa.gov/?post_type=press-release&p=1075692",
   "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
   "title_ru": "NASA подвело итоги исторического 2026 года в освоении космоса",
@@ -2686,5 +2664,51 @@
    "созд"
   ],
   "queued_at": "2026-12-22T23:00:03+00:00"
+ },
+ {
+  "id": "news717161641",
+  "title": "Three time crystals on a chip lock into a shared rhythm",
+  "title_ru": "Три временных кристалла на чипе начали работать в едином ритме",
+  "post": "Исследователи из PDI и CAB-IB выяснили, что кристаллы способны чувствовать друг друга. Направление их вращения теперь можно настраивать с помощью мощности лазера.",
+  "summary": "A time crystal is matter that never comes to rest: It keeps oscillating in a steady rhythm, even though nothing drives it in that rhythm. In 2024, researchers at the Paul-Drude-Institut für Festkörperelektronik (PDI) and the Centro Atómico Bariloche and Instituto Balseiro (CAB-IB) created such a time crystal on a semiconductor chip. Now the same team has placed multiple time crystals close to one another and watched what happens when they meet. The time crystals sense each other and pull each other into a shared rhythm, and the laser power decides how their rotations align.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/abstract-painting-of-a.jpg",
+  "link": "https://phys.org/news/2026-12-crystals-chip-rhythm.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "abd83af599a7e5e9",
+  "roots": [
+   "врем",
+   "един",
+   "крис",
+   "нача",
+   "рабо",
+   "ритм"
+  ],
+  "queued_at": "2026-12-22T23:31:29+00:00"
+ },
+ {
+  "id": "news717162721",
+  "title": "Noninvasive liver assessment at time of screening colonoscopy is feasible, effective",
+  "title_ru": "Состояние печени можно проверять во время колоноскопии",
+  "post": "Согласно исследованию в American Journal of Gastroenterology, такой метод позволяет находить скрытые патологии без лишних визитов к врачу. Пациенты положительно оценили возможность пройти комплексное обследование за один раз.",
+  "summary": "Opportunistic liver assessment at the time of screening colonoscopy is feasible and well accepted, and it identifies previously undetected liver disease, according to a study published in the December issue of the American Journal of Gastroenterology.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/noninvasive-liver-asse.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-noninvasive-liver-screening-colonoscopy-feasible.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "ae50194148281ca8",
+  "roots": [
+   "врем",
+   "коло",
+   "можн",
+   "пече",
+   "пров",
+   "сост"
+  ],
+  "queued_at": "2026-12-22T23:31:29+00:00"
  }
 ]

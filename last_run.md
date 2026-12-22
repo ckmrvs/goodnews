@@ -1,20 +1,21 @@
-# Последний запуск — 23.12.2026 02:00 МСК
+# Последний запуск — 23.12.2026 02:31 МСК
 
-- собрано свежих новостей: 895
-- отсеяно: уже видели — 531, стоп-слово — 1, дубль — 27
-- дошло до оценки: 336
+- собрано свежих новостей: 903
+- отсеяно: уже видели — 553, стоп-слово — 1, дубль — 24
+- дошло до оценки: 325
 - модель: gemini-3.1-flash-lite, оценено 25
-- добавлено в очередь: 1
-- опубликовано: 1, осталось в запасе: 118
+- переписано неудачных текстов: 2 из 2
+- добавлено в очередь: 2
+- опубликовано: 1, осталось в запасе: 119
 
 ## Что опубликовано
 
-- **Студенты помогают сверстникам справляться с нехваткой еды** (Medical Xpress, дети) — категория «дети» по очереди
-- картинка: 800×530
+- **Ученые раскрыли тайну голубого астероида Фаэтон** (Hi-Tech Mail, наука) — категория «наука» по очереди
+- картинка: 1200×675
 
 ## Запас по категориям
 
-общество — 30, наука — 26, медицина — 23, животные — 12, космос — 9, природа — 8, технологии — 8, культура — 2
+общество — 30, наука — 26, медицина — 24, животные — 12, космос — 9, природа — 8, технологии — 8, культура — 2
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -40,7 +41,6 @@
 | 8 | Разработан способ снижения вреда от авиаперелетов для климата | природа | Phys.org |
 | 8 | Разработан ИИ для подбора индивидуального лечения сердечно-сосудистых заболеваний | медицина | Medical Xpress |
 | 8 | Собаки помогут спасать деревья от вредителей | животные | ABC Australia |
-| 8 | Ученые раскрыли тайну голубого астероида Фаэтон | наука | Hi-Tech Mail |
 | 8 | NASA подвело итоги исторического 2026 года в освоении космоса | космос | NASA |
 | 8 | Группа поддержки помогает мужчинам справляться с жизненными трудностями | общество | ABC Australia |
 | 8 | Маск рассказал о технологии для восстановления зрения | медицина | Лента.ру |
@@ -60,6 +60,7 @@
 | 8 | Российские школьники спасли редкое растение | природа | Лента.ру |
 | 8 | В Уэльсе собрали 13 миллионов фунтов на спасение исторического поместья | общество | BBC Наука |
 | 8 | Россиянка сняла фильм на вершине Эвереста и попала в Книгу рекордов | общество | Лента.ру |
+| 8 | Ученые воссоздали звуки лесов юрского периода | наука | Mongabay |
 
 </details>
 
@@ -67,31 +68,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 7 | Language and toolmaking may share a common evolutionary origin in the brain | Phys.org | Интересное научное открытие о развитии человеческого мозга. |
-| 6 | South Gippsland boy excited to finally feel earthquake after months of tremors | ABC Australia | Забавная и добрая история о ребенке, который дождался землетрясения. |
-| 5 | Раскрыты характеристики Moto AI Pin — кулона Motorola с камерой Qira | Hi-Tech Mail | Технологический анонс, нейтральная информация. |
-| 5 | Компании из-за кибератак возвращаются к бумаге: акции Xerox взлетели на 43% | Hi-Tech Mail | Любопытный факт о влиянии киберугроз на бизнес-процессы. |
-| 5 | Samsung представила Exynos 2700 с улучшенным охлаждением для Galaxy S27 | Hi-Tech Mail | Технологический анонс, нейтральная информация. |
-| 4 | Q&A: How social factors influence genetic risk predictions for heart disease | Medical Xpress | Узкоспециальная медицинская информация, предупреждение. |
-| 4 | Study: Raising flood insurance subsidies for homeowners would save the government mon | Phys.org | Экономическое исследование, советы по политике. |
-| 4 | Tobacco smoke residue may enter young children's bodies through skin | Medical Xpress | Научное предупреждение о вреде курения. |
-| 3 | Вашингтон – Торонто: смотреть онлайн прямую трансляцию матча, 23 декабря 2026 | Спортс.ру | Рядовой анонс матча, не является новостью о свершившемся событии. |
-| 3 | Grammarly settles lawsuit from authors over its AI ‘expert review’ feature | The Verge | Судебное урегулирование, корпоративный скандал. |
-| 3 | Tensions rise over nursing change in isolated community | ABC Australia | Локальный конфликт, жалоба жителей. |
-| 3 | It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like? | BBC Sport | Аналитика, рассуждения о будущем спортивном событии. |
-| 3 | Винисиус Жуниор: «Я задира, хочу, чтобы фанаты соперника расстраивались, когда я заби | Спортс.ру | Цитата спортсмена, не является событием. |
-| 3 | Куренков назвал число спасенных в 2026 году при ЧС, пожарах и ДТП | ТАСС | Статистический отчет ведомства, не является новостью о конкретном спасении. |
-| 3 | Scotland forward Davidson to join Tottenham | BBC Sport | Спортивный трансфер, рядовое событие. |
-| 3 | Венесуэла подписала соглашения в сфере углеводородов с Shell и Eneva | ТАСС | Бизнес-соглашение, корпоративная новость. |
-| 2 | Rangers hit with ticket sanctions over fans' pyro use | BBC Sport | Спортивная дисциплинарная санкция, негативный контекст. |
-| 2 | Трамп заявил, что в США обсудят прекращение военной помощи Израилю | ТАСС | Политическое заявление, международные отношения. |
-| 2 | Congress submits list of 90-100 seats, SP to assess chance of winning | Times of India | Политическая рутина, выборы. |
-| 2 | ВМС Ирана сообщили о подрыве танкера | Лента.ру | Криминал, происшествие, негатив. |
-| 2 | US approves $12bn ballistic warning system for Saudi Arabia: What we know | Al Jazeera | Военная сделка, политика. |
-| 2 | As airlines keep going under, MPs take ministry to task | Times of India | Политика, экономические проблемы. |
-| 2 | Трамп назвал нового премьера Израиля «довольно жестким» | Лента.ру | Политика, высказывания. |
-| 2 | UN raises Palestinian aid appeal as Israeli barriers hike costs | Al Jazeera | Политика, гуманитарный кризис. |
-| 2 | Фазель о недопуске России: «Мое сердце кровью обливается, когда я вижу, что происходи | Спортс.ру | Политика, конфликт в спорте. |
+| 7 | Three time crystals on a chip lock into a shared rhythm | Phys.org | Интересное научное достижение в области физики материи. |
+| 7 | Noninvasive liver assessment at time of screening colonoscopy is feasible, effective | Medical Xpress | Медицинская новость о полезном методе диагностики. |
+| 6 | Queensland reclaims mango crown from NT for first time in decade | ABC Australia | Забавная и позитивная новость о смене лидера в производстве фруктов. |
+| 6 | Gravitational wave simulations can now start with chosen energy and angular momentum | Phys.org | Научное достижение, упрощающее моделирование сложных физических процессов. |
+| 5 | NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season | CBC | Бизнес-новость, расширение лиги, не несет прямой пользы или радости для широкой  |
+| 5 | NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage | NASA | Технический этап подготовки, не является завершенным событием или прорывом. |
+| 5 | Nvidia впервые включили в мировой индекс космических компаний | ТАСС | Бизнес-новость, включение в индекс, не является прорывом. |
+| 5 | Турция испытала баллистическую ракету F1 с гибридным ракетным двигателем | Hi-Tech Mail | Техническое испытание оружия, не является хорошей новостью. |
+| 4 | The coach leaving his hometown club for the unknown in Romania | BBC Sport | Спортивная новость о переходе тренера, не несет широкой ценности. |
+| 3 | Trotman succeeds Smith as GB's Davis Cup captain | BBC Sport | Спортивная кадровая перестановка, не представляет интереса для широкой аудитории |
+| 3 | Нелепость от Де Поля на своей свадьбе: зачем-то пожал руку священнику, когда тот чита | Спортс.ру | Светская хроника, не является хорошей новостью. |
+| 3 | 55 out of 62 roads along India-China border completed with 100% connectivity: PAC rep | Times of India | Инфраструктурный отчет, не является новостью о событии. |
+| 3 | Estrogen face cream is all over social media. Does it really work? | Medical Xpress | Предупреждение о неэффективности косметики, не является хорошей новостью. |
+| 3 | Эксперты посоветовали срочно обновить все iPhone | Hi-Tech Mail | Инструкция по безопасности, не является хорошей новостью. |
+| 3 | Коламбус – Монреаль: смотреть онлайн прямую трансляцию матча, 23 декабря 2026 | Спортс.ру | Анонс спортивного матча. |
+| 2 | Landslide kills at least 23 in Peru as El Niño brings heavy rains | Mongabay | Трагедия с погибшими людьми. |
+| 2 | США и Бразилия договорились восстановить дипсвязи на уровне послов | ТАСС | Политика и дипломатия. |
+| 2 | Трамп пообещал обсудить с новым премьером Израиля прекращение военной помощи | Лента.ру | Политика. |
+| 2 | Eisenkot arrives at Mar-a-Lago for first meeting with Trump | Al Jazeera | Политика. |
+| 2 | Trump is caught between China and Congress on chip control bill | CBC | Политика и торговые споры. |
+| 2 | В Самарской области мужчина на сутки забаррикадировался в доме с тремя детьми. При по | Лента.ру | Криминальная хроника. |
+| 2 | First Ukrainian-made missile used to strike Russian target | ABC Australia | Военная тематика. |
+| 2 | Government rebuts Pak’s claim of Indian involvement in Balochistan attack | Times of India | Политика и конфликт. |
+| 2 | Hegseth summoned to answer for Iran war when Democrats take Senate control | Al Jazeera | Политика. |
+| 2 | Newcastle centre Hutchison retires aged 28 | BBC Sport | Спортивная новость о завершении карьеры из-за травмы. |
 
 </details>
 
@@ -99,20 +100,20 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Phys.org | 30 | 35 | 13 | 2 |
-| Hi-Tech Mail | 50 | 49 | 12 | 3 |
-| Medical Xpress | 30 | 41 | 11 | 2 |
+| Phys.org | 30 | 37 | 14 | 2 |
+| Hi-Tech Mail | 50 | 51 | 12 | 4 |
+| Medical Xpress | 30 | 43 | 12 | 2 |
 | Good News Network | 11 | 11 | 8 | 2 |
-| ТАСС | 100 | 46 | 7 | 2 |
-| Mongabay | 22 | 16 | 7 | 2 |
-| Science Daily | 8 | 7 | 6 | 2 |
-| Лента.ру | 200 | 40 | 4 | 0 |
-| ABC Australia | 25 | 31 | 4 | 1 |
+| ТАСС | 100 | 48 | 7 | 2 |
+| Mongabay | 23 | 17 | 7 | 2 |
+| Science Daily | 7 | 7 | 6 | 2 |
+| Лента.ру | 200 | 42 | 4 | 0 |
+| ABC Australia | 25 | 33 | 4 | 1 |
 | Naked Science | 8 | 7 | 3 | 1 |
 | BBC Наука | 22 | 13 | 3 | 0 |
 | France 24 | 24 | 28 | 3 | 1 |
-| Times of India | 43 | 42 | 3 | 0 |
-| NASA | — | 9 | 3 | 0 |
+| Times of India | 43 | 44 | 3 | 0 |
+| NASA | 10 | 10 | 3 | 0 |
 | Good News Network Животные | 2 | 4 | 3 | 2 |
 | Smithsonian | 10 | 12 | 3 | 1 |
 | My Modern Met | 10 | 14 | 3 | 3 |
@@ -120,12 +121,12 @@
 | ESA | 8 | 9 | 2 | 0 |
 | Good News Network Дети | 3 | 2 | 2 | 1 |
 | N+1 | 10 | 6 | 1 | 0 |
-| Al Jazeera | 25 | 30 | 1 | 0 |
-| Deutsche Welle | 28 | 28 | 1 | 0 |
-| CBC | 18 | 14 | 1 | 0 |
+| Al Jazeera | 25 | 32 | 1 | 0 |
+| Deutsche Welle | 27 | 28 | 1 | 0 |
+| CBC | 19 | 16 | 1 | 0 |
 | Africanews | 30 | 24 | 1 | 0 |
 | Science Daily Здоровье | 5 | 1 | 1 | 0 |
-| Space.com | 19 | 17 | 1 | 1 |
+| Space.com | 18 | 17 | 1 | 1 |
 | Good News Network Земля | 2 | 2 | 1 | 1 |
 | The Verge | 10 | 16 | 1 | 1 |
 | The Art Newspaper | 10 | 9 | 1 | 1 |
@@ -133,14 +134,8 @@
 | Такие дела | 1 | 0 | 0 | 0 |
 | BBC | 26 | 28 | 0 | 0 |
 | The Japan Times | 30 | 26 | 0 | 0 |
-| BBC Sport | 38 | 38 | 0 | 0 |
-| Спортс.ру | 20 | 51 | 0 | 1 |
+| BBC Sport | 37 | 41 | 0 | 0 |
+| Спортс.ру | 20 | 53 | 0 | 1 |
 | Open Culture | 3 | 2 | 0 | 0 |
 
 </details>
-
-## Ленты, которые не ответили
-
-Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.
-
-- NASA (HTTP 429)

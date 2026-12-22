@@ -2877,7 +2877,33 @@
   "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo#7",
   "https://www.sports.ru/hockey/1117486561-fazel-o-nedopuske-rossii-moe-serdcze-krovyu-oblivaetsya-kogda-ya-vizhu.html",
   "8fc6f9f4c4b39243e59b6c81a9b4dbd0",
-  "https://tass.ru/ekonomika/28444339"
+  "https://tass.ru/ekonomika/28444339",
+  "https://tass.ru/proisshestviya/28444455",
+  "https://www.bbc.co.uk/sport/tennis/articles/c6lyy7zwykpvo#5",
+  "https://www.sports.ru/football/1117486204-nelepost-ot-de-polya-na-svoej-svadbe-zachem-to-pozhal-ruku-svyashhenni.html",
+  "9.7472562",
+  "https://news.mongabay.com/?post_type=short-article&p=340364",
+  "https://www.nasa.gov/?post_type=press-release&p=1075871",
+  "https://tass.ru/mezhdunarodnaya-panorama/28444449",
+  "https://lenta.ru/news/2026/12/23/tramp-poobeschal-obsudit-s-novym-premierom-izrailya-prekraschenie-voennoy-pomoschi/",
+  "https://www.abc.net.au/news/2026-12-23/queensland-reclaims-mango-crown-producing-more-fruit-than-nt/107529068",
+  "https://timesofindia.indiatimes.com/defence/news/55-out-of-62-roads-along-india-china-border-completed-with-100-connectivity-pac-report/articleshow/136965442.cms",
+  "news717161641",
+  "news717162715",
+  "f8ebee5b65092604339711eab3b8b189",
+  "https://www.aljazeera.com/?t=1797978899",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/cwdrrl74mkj6o#5",
+  "https://www.sports.ru/hockey/1117486034-kolambus-monreal-smotret-onlajn-pryamuyu-translyacziyu-matcha-23-dekab.html",
+  "9.7472479",
+  "https://tass.ru/ekonomika/28444441",
+  "https://lenta.ru/news/2026/12/23/long-v-samarskoy-oblasti-muzhchina-na-sutki-zabarrikadirovalsya-v-dome-s-tremya-detmi-pri-popytke-shturma-on-brosil-granatu-v-boytsov-sobra/",
+  "https://www.abc.net.au/news/2026-12-23/first-ukrainian-ballistic-missile-used-to-strike-russian-target/107530634",
+  "https://timesofindia.indiatimes.com/india/government-rebuts-paks-claim-of-indian-involvement-in-balochistan-attack/articleshow/136965420.cms",
+  "news717158355",
+  "news717162721",
+  "8b2453bac1e046b4df56bf3b323284cc",
+  "https://www.aljazeera.com/?t=1797968676",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/cmvgglp261x9o#7"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -3148,7 +3174,8 @@
   "e8067c912eb33d31",
   "6f6c2325fc098354",
   "bb7ff9676ec831c3",
-  "ba7707a2f6a779b2"
+  "ba7707a2f6a779b2",
+  "6b198bd9847ba7d8"
  ],
  "published": [
   {
@@ -4790,6 +4817,14 @@
    "score": 8.0,
    "category": "дети",
    "at": "2026-12-22T23:00:04+00:00"
+  },
+  {
+   "title": "Ученые раскрыли тайну голубого астероида Фаэтон",
+   "link": "https://hi-tech.mail.ru/news/63162-raskryta-tayna-golubogo-asteroida/",
+   "source": "Hi-Tech Mail",
+   "score": 8.0,
+   "category": "наука",
+   "at": "2026-12-22T23:31:33+00:00"
   }
  ],
  "published_roots": [
@@ -7067,43 +7102,50 @@
    "свер",
    "спра",
    "студ"
+  ],
+  [
+   "асте",
+   "голу",
+   "раск",
+   "тайн",
+   "фаэт"
   ]
  ],
- "last_category": "дети",
+ "last_category": "наука",
  "served": {
   "Smithsonian": "2026-12-22T21:31:52+00:00",
   "My Modern Met": "2026-12-22T20:31:27+00:00",
   "The Art Newspaper": "2026-12-22T19:31:39+00:00",
-  "Mongabay": "2026-12-22T21:31:52+00:00",
+  "Mongabay": "2026-12-22T23:31:29+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-22T10:31:32+00:00",
   "Colossal": "2026-12-22T19:31:39+00:00",
-  "ТАСС": "2026-12-22T23:00:03+00:00",
-  "Лента.ру": "2026-12-22T23:00:03+00:00",
-  "Hi-Tech Mail": "2026-12-22T23:00:03+00:00",
-  "Спортс.ру": "2026-12-22T23:00:03+00:00",
+  "ТАСС": "2026-12-22T23:31:29+00:00",
+  "Лента.ру": "2026-12-22T23:31:29+00:00",
+  "Hi-Tech Mail": "2026-12-22T23:31:29+00:00",
+  "Спортс.ру": "2026-12-22T23:31:29+00:00",
   "Reasons to be Cheerful": "2026-12-22T09:31:44+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
   "France 24": "2026-12-22T22:01:46+00:00",
-  "Times of India": "2026-12-22T23:00:03+00:00",
-  "Phys.org": "2026-12-22T23:00:03+00:00",
-  "Medical Xpress": "2026-12-22T23:00:03+00:00",
+  "Times of India": "2026-12-22T23:31:29+00:00",
+  "Phys.org": "2026-12-22T23:31:29+00:00",
+  "Medical Xpress": "2026-12-22T23:31:29+00:00",
   "Naked Science": "2026-12-22T20:01:45+00:00",
   "Good News Network": "2026-12-22T20:01:45+00:00",
   "BBC": "2026-12-22T22:01:46+00:00",
   "BBC Наука": "2026-12-22T22:01:46+00:00",
-  "Al Jazeera": "2026-12-22T23:00:03+00:00",
+  "Al Jazeera": "2026-12-22T23:31:29+00:00",
   "Deutsche Welle": "2026-12-22T22:31:36+00:00",
-  "BBC Sport": "2026-12-22T23:00:03+00:00",
+  "BBC Sport": "2026-12-22T23:31:29+00:00",
   "N+1": "2026-12-22T20:01:45+00:00",
-  "CBC": "2026-12-22T21:31:52+00:00",
-  "ABC Australia": "2026-12-22T23:00:03+00:00",
+  "CBC": "2026-12-22T23:31:29+00:00",
+  "ABC Australia": "2026-12-22T23:31:29+00:00",
   "The Japan Times": "2026-12-22T22:01:46+00:00",
   "Africanews": "2026-12-22T22:31:36+00:00",
   "Science Daily": "2026-12-22T19:01:42+00:00",
-  "NASA": "2026-12-22T22:31:36+00:00",
+  "NASA": "2026-12-22T23:31:29+00:00",
   "Space.com": "2026-12-22T21:31:52+00:00",
   "The Verge": "2026-12-22T23:00:03+00:00",
   "Science Daily Здоровье": "2026-12-22T16:01:48+00:00"
@@ -7126,7 +7168,7 @@
     "posted": 1
    },
    "Mongabay": {
-    "seen": 16,
+    "seen": 17,
     "good": 7,
     "posted": 2
    },
@@ -7148,21 +7190,21 @@
     "good": 1
    },
    "ТАСС": {
-    "seen": 46,
+    "seen": 48,
     "good": 7,
     "posted": 2
    },
    "Лента.ру": {
-    "seen": 40,
+    "seen": 42,
     "good": 4
    },
    "Hi-Tech Mail": {
-    "seen": 49,
+    "seen": 51,
     "good": 12,
-    "posted": 3
+    "posted": 4
    },
    "Спортс.ру": {
-    "seen": 51,
+    "seen": 53,
     "posted": 1
    },
    "Reasons to be Cheerful": {
@@ -7184,17 +7226,17 @@
     "posted": 1
    },
    "Times of India": {
-    "seen": 42,
+    "seen": 44,
     "good": 3
    },
    "Phys.org": {
-    "seen": 35,
+    "seen": 37,
     "posted": 2,
-    "good": 13
+    "good": 14
    },
    "Medical Xpress": {
-    "seen": 41,
-    "good": 11,
+    "seen": 43,
+    "good": 12,
     "posted": 2
    },
    "Naked Science": {
@@ -7215,7 +7257,7 @@
     "good": 3
    },
    "Al Jazeera": {
-    "seen": 30,
+    "seen": 32,
     "good": 1
    },
    "Deutsche Welle": {
@@ -7223,18 +7265,18 @@
     "good": 1
    },
    "BBC Sport": {
-    "seen": 38
+    "seen": 41
    },
    "N+1": {
     "seen": 6,
     "good": 1
    },
    "CBC": {
-    "seen": 14,
+    "seen": 16,
     "good": 1
    },
    "ABC Australia": {
-    "seen": 31,
+    "seen": 33,
     "good": 4,
     "posted": 1
    },
@@ -7251,7 +7293,7 @@
     "posted": 2
    },
    "NASA": {
-    "seen": 9,
+    "seen": 10,
     "good": 3
    },
    "Space.com": {
