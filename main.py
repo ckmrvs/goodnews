@@ -620,7 +620,7 @@ def write_report(collected: int, to_publish: list, sent: int, queue: list,
                   "Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.", ""]
         lines += [f"- {feed}" for feed in REPORT["dead_feeds"]]
 
-    if not sent and not to_publish:
+    if not sent and not to_publish and not queue:
         lines += ["", "Публиковать было нечего: ни свежих хороших новостей, ни запаса."]
 
     with open(path, "w", encoding="utf-8") as f:

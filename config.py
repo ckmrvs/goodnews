@@ -23,7 +23,6 @@ SOURCES = [
 
     # ——— Хорошие новости со всего мира ———
     {"name": "Good News Network",      "url": "https://www.goodnewsnetwork.org/feed/",   "lang": "en", "cat": "общество"},
-    {"name": "Positive News",          "url": "https://www.positive.news/feed/",         "lang": "en", "cat": "общество", "hours": 168, "ua": "bot"},
     {"name": "Reasons to be Cheerful", "url": "https://reasonstobecheerful.world/feed/", "lang": "en", "cat": "общество", "hours": 168},
 
     # ——— Крупные мировые СМИ ———
