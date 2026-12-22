@@ -17,8 +17,8 @@ UA = {"User-Agent": "good-news-bot/1.0"}
 MAX_BYTES = 15_000_000
 Image.MAX_IMAGE_PIXELS = 80_000_000
 
-# заглушки изданий: логотип вместо фотографии
-STUB_RE = re.compile(r"lenta_og|placeholder|no[-_]?image|default[-_](?:image|og|share)|"
+# не фотографии: логотип-заглушка или плашка издания с заголовком поверх снимка
+STUB_RE = re.compile(r"lenta_og|lenta\.ru/.*/share_|placeholder|no[-_]?image|default[-_](?:image|og|share)|"
                      r"(?:^|[/_-])logo(?:[._-]|$)|/favicon", re.I)
 
 OG_PATTERNS = (
@@ -35,15 +35,22 @@ def larger(url: str) -> str:
     return re.sub(r"(scx\d\.b-cdn\.net/csz/news)/tmb/", r"\1/800a/", url)
 
 
-def page_images(link: str) -> list:
-    """Картинки, которые издание само предлагает для соцсетей."""
+def page_images(link: str, feed_image: str = "") -> list:
+    """Картинки со страницы новости: сначала тот же снимок в других размерах,
+    затем то, что издание предлагает для соцсетей."""
     try:
         resp = requests.get(link, timeout=10, headers=UA)
         resp.raise_for_status()
-        head = resp.text[:400_000]
+        head = resp.text[:600_000]
     except requests.RequestException:
         return []
     found = []
+    # у Ленты размеры одного снимка лежат в одной папке, рядом с миниатюрой
+    if "icdn.lenta.ru/images/" in feed_image or "://lenta.ru/" in link:
+        photos = re.findall(r"https://icdn\.lenta\.ru/images/[\w/]+/(?:owl_)?(?:detail|wide)_[\w.]+\.(?:jpg|png)", head)
+        folder = feed_image.rsplit("/", 1)[0]
+        same = [p for p in photos if folder and p.startswith(folder)]
+        found += list(dict.fromkeys(same or photos[:1]))
     for pattern in OG_PATTERNS:
         for m in re.finditer(pattern, head, re.I):
             url = html.unescape(m.group(2)).strip()
@@ -65,25 +72,83 @@ def download(url: str) -> bytes:
         return data
 
 
-def measure(img: Image.Image) -> dict:
-    """Размер, резкость, доля настоящих деталей и сила «квадратиков» JPEG."""
+def problem(img: Image.Image) -> str:
+    """Почему картинка не годится. Пустая строка — всё в порядке."""
     w, h = img.size
-    g = np.asarray(img.convert("L"), dtype=np.float32)
-    # резкость на общей ширине, чтобы сравнивать картинки разного размера
-    small = img.convert("L")
+    if max(w, h) < config.IMAGE_MIN_LONG or min(w, h) < config.IMAGE_MIN_SHORT:
+        return f"мелкая, {w}×{h}"
+    if max(w, h) / min(w, h) > config.IMAGE_MAX_RATIO:
+        return f"слишком вытянутая, {w}×{h}"
+    gray = img.convert("L")
+    g = np.asarray(gray, dtype=np.float32)
+    if g.std() < 4:
+        return "пустая, один цвет"
+    # Резкость меряем на общей ширине, чтобы сравнивать картинки разного размера.
     if w > 640:
-        small = small.resize((640, max(1, round(h * 640 / w))), Image.LANCZOS)
-    s = np.asarray(small, dtype=np.float32)
+        gray = gray.resize((640, max(3, round(h * 640 / w))), Image.LANCZOS)
+    s = np.asarray(gray, dtype=np.float32)
     lap = 4 * s[1:-1, 1:-1] - s[:-2, 1:-1] - s[2:, 1:-1] - s[1:-1, :-2] - s[1:-1, 2:]
-    # растянутая картинка почти не меняется, если сжать её вдвое и вернуть
-    half = img.convert("L").resize((max(1, w // 2), max(1, h // 2)), Image.LANCZOS).resize((w, h), Image.BICUBIC)
-    lost = np.abs(g - np.asarray(half, dtype=np.float32))
-    grad = np.abs(np.diff(g, axis=1))
-    # квадратики: на границах 8×8 перепад заметно больше, чем внутри
-    steps = grad.mean(axis=0)
+    sharp = float(lap.std())
+    # «Квадратики» JPEG: на границах блоков 8×8 перепад больше, чем внутри.
+    steps = np.abs(np.diff(g, axis=1)).mean(axis=0)
     edge = np.arange(len(steps)) % 8 == 7
-    return {"w": w, "h": h,
-            "sharp": float(lap.std()),
-            "detail": float(lost.mean() / (grad.mean() + 0.5)),
-            "block": float((steps[edge].mean() + 0.3) / (steps[~edge].mean() + 0.3)) if w > 16 else 9.0,
-            "colors": float(g.std())}
+    blocks = float((steps[edge].mean() + 0.3) / (steps[~edge].mean() + 0.3))
+    # Порознь признаки врут: закат мягкий, а ночное небо «в квадратиках», хотя оба
+    # снимка хорошие. Плохая картинка — и размытая, и пережатая сразу.
+    if sharp < 3 or (sharp < 8 and blocks > 1.5):
+        return f"размытая (резкость {sharp:.1f}, квадратики {blocks:.2f})"
+    return ""
+
+
+def pack(data: bytes, img: Image.Image) -> tuple:
+    """Файл для Telegram: до 10 МБ и до 10000 точек по сумме сторон."""
+    if img.format in ("JPEG", "PNG") and len(data) < 9_500_000 and sum(img.size) < 10_000:
+        return data, "photo." + ("jpg" if img.format == "JPEG" else "png")
+    flat = Image.new("RGB", img.size, "white")
+    rgba = img.convert("RGBA")
+    flat.paste(rgba, mask=rgba.getchannel("A"))
+    flat.thumbnail((2560, 2560), Image.LANCZOS)
+    out = io.BytesIO()
+    flat.save(out, "JPEG", quality=92)
+    return out.getvalue(), "photo.jpg"
+
+
+def check(url: str) -> tuple:
+    """(файл, имя, описание) или (None, "", причина отказа)."""
+    if STUB_RE.search(url):
+        return None, "", "заглушка или плашка издания"
+    try:
+        data = download(url)
+        img = Image.open(io.BytesIO(data))
+        img.load()
+        bad = problem(img)
+        if bad:
+            return None, "", bad
+        body, name = pack(data, img)
+        return body, name, f"{img.width}×{img.height}"
+    except (requests.RequestException, OSError, ValueError, SyntaxError,
+            Image.DecompressionBombError) as e:
+        return None, "", f"не открылась ({type(e).__name__})"
+
+
+def choose(item: dict) -> tuple:
+    """Лучшая картинка новости: (файл, имя, пояснение). Файла нет — (None, "", причина)."""
+    feed = html.unescape(item.get("image", "") or "")
+    reasons, tried = [], set()
+
+    def attempt(urls):
+        for url in urls:
+            if not url or url in tried:
+                continue
+            tried.add(url)
+            body, name, note = check(url)
+            if body:
+                return body, name, note
+            reasons.append(note)
+        return None
+
+    # снимок из ленты обычно чище: без логотипов; страницу открываем, если он плох
+    found = attempt([larger(feed), feed]) or attempt(page_images(item["link"], feed)[:5])
+    if found:
+        return found
+    return None, "", "; ".join(dict.fromkeys(reasons)) or "картинки нет"
