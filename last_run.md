@@ -1,20 +1,19 @@
-# Последний запуск — 22.12.2026 14:31 МСК
+# Последний запуск — 22.12.2026 15:01 МСК
 
 - собрано свежих новостей: 862
-- отсеяно: уже видели — 334, стоп-слово — 6, дубль — 20
-- дошло до оценки: 502
+- отсеяно: уже видели — 346, стоп-слово — 5, дубль — 18
+- дошло до оценки: 493
 - модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 2 из 2
-- добавлено в очередь: 5
-- опубликовано: 1, осталось в запасе: 108
+- добавлено в очередь: 5, протухло: 1
+- опубликовано: 1, осталось в запасе: 111
 
 ## Что опубликовано
 
-- **Франция возвращает культурные ценности африканским странам** (The Art Newspaper, культура) — категория «культура» по очереди
+- **Найден антибиотик против устойчивого туберкулеза** (Hi-Tech Mail, медицина) — категория «медицина» по очереди
 
 ## Запас по категориям
 
-общество — 31, наука — 26, медицина — 13, технологии — 13, животные — 13, космос — 5, природа — 3, спорт — 2, культура — 2
+общество — 31, наука — 27, медицина — 13, технологии — 13, животные — 13, космос — 5, природа — 4, спорт — 3, культура — 2
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -29,11 +28,11 @@
 | 9 | Поющий курьер получил поддержку от незнакомцев после вирусного видео | общество | Good News Network |
 | 9 | В Бразилии создали коридор для свободного перемещения ягуаров | природа | Good News Network Земля |
 | 9 | В США разрешили передавать приютам товары с истекающим сроком годности | общество | Good News Network Животные |
-| 9 | Найден антибиотик против устойчивого туберкулеза | медицина | Hi-Tech Mail |
 | 9 | Рисунки детей превратили в праздничную иллюминацию | общество | Good News Network |
 | 9 | Бобры вернулись в поместье Касл-Ховард | животные | BBC Наука |
 | 9 | В Египте нашли саркофаги сына и жены фараона Рамсеса II | наука | France 24 |
-| 8 | Овечкин вместе с фанатами «Вашингтона» собрал почти 700 игрушек меньше чем за час в р | общество | Спортс.ру |
+| 9 | Мальчик помог сопернику во время баскетбольного матча | спорт | My Modern Met |
+| 9 | Собраны средства на спасение исторического поместья в Уэльсе | общество | BBC Наука |
 | 8 | Жильцы многоквартирного дома создали дружное сообщество, похожее на деревню | общество | ABC Australia |
 | 8 | На Камчатке в краевую детскую больницу поступило 118 единиц оборудования | медицина | ТАСС |
 | 8 | Российские генетики нашли призрачную ДНК горных баранов | наука | Hi-Tech Mail |
@@ -67,31 +66,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 10 | World’s Largest Wildlife Crossing Opens in Los Angeles Over a 10-Lane Freeway | My Modern Met | Отличная новость: экология, спасение животных, инфраструктура. |
-| 9 | New archeological discovery in Egypt | France 24 | Важное археологическое открытие. |
-| 8 | 'Extraordinary response' as charity raises £13m to save historic estate | BBC Наука | Благотворительность, спасение исторического наследия. |
-| 7 | Hera closes in on worldlet in motion | ESA | Космическая миссия, детальные снимки. |
-| 7 | Mixing two elements activates the idle surface of an atomically thin catalyst | Phys.org | Научное открытие в области химии и энергетики. |
-| 5 | OpenAI shuts down AI model after it created virtual world for 'wedding' | BBC | Любопытный случай с ИИ, но не прорыв. |
-| 5 | Many times, many ways: How Berlin says 'Merry Christmas' | Deutsche Welle | Культурная заметка, не новость. |
-| 5 | Hubble watches a star explode / Space photo of the day for Dec. 21, 2026 | Space.com | Красивое фото, но рядовое событие для астрономии. |
-| 5 | In Nine U.K. Cities, Nan Goldin’s Intimate Photos Loom Over the Streets | Colossal | Культурная акция, не новость. |
-| 4 | Ten of the best exhibitions of 2026 and one of the worst (spoiler, it was at Tate) | The Art Newspaper | Обзор выставок, не является новостью о событии. |
-| 4 | В России подешевел популярный деликатес | Лента.ру | Нет конкретики, кликбейт-заголовок. |
-| 3 | Карлос Алькарас: «Больше всего хочу выиграть Кубок Дэвиса и Олимпиаду» | Спортс.ру | Рядовые спортивные амбиции и цитаты игрока. |
-| 3 | Injured Lawlor can be 'better than before' | BBC Sport | Рядовая новость о восстановлении спортсмена после травмы. |
-| 3 | 'Which direction they want to go': Selectors' 'thinking' questioned after Samson omis | Times of India | Спортивная аналитика, состав команды. |
-| 3 | The limitations of using large, publicly available databases for studying delirium | Medical Xpress | Узкоспециальное научное исследование. |
-| 3 | Court slaps vegetable supplier with $12m fine after 'egregious' cartel conduct | ABC Australia | Новость о штрафе за картельный сговор. |
-| 3 | The Philippines is planning more than 80 offshore wind farms. Fishers are alarmed | Mongabay | Экологический конфликт, протест. |
-| 3 | The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas | The Verge | Рекламная акция, скидки. |
-| 3 | Лука Дончич верит, что выдержит свой энергозатратный стиль игры благодаря новой диете | Спортс.ру | Спортивная диета и тренировки. |
-| 3 | Patriots beat Chiefs after dramatic late touchdown | BBC Sport | Рядовой спортивный результат. |
-| 2 | Блогеры спрятали AirTag на британском авианосце и пытались продать координаты Китаю | Hi-Tech Mail | Криминал, скандал, угроза безопасности. |
-| 2 | Путин наградил Фетисова орденом "За заслуги перед Отечеством" I степени | ТАСС | Политика и награждения. |
-| 2 | Japan says U.S. chip curbs could hurt other nations’ sovereignty | The Japan Times | Политика, торговые ограничения. |
-| 2 | Iran to refer UAE to UN Security Council over official’s claim on strikes | Al Jazeera | Политика, международный конфликт. |
-| 2 | Burundi opposition leader Agathon Rwasa files final appeal over election ban | Africanews | Политика, выборы. |
+| 9 | Boy Gives Basketball Back to Opponent Who Lost His Glasses During Gameplay | My Modern Met | Трогательная история о спортивном поведении и доброте. |
+| 9 | 'Extraordinary response' as charity raises £13m to save historic estate | BBC Наука | Успешный сбор средств на сохранение исторического наследия. |
+| 8 | Российские школьники нашли в детском лагере редкое растение и спасли его | Лента.ру | Хорошая история о детях и бережном отношении к природе. |
+| 7 | Glowing bacteria pick out toxic impact of naphthenic acids in oil sands wastewater | Phys.org | Научное открытие с прикладной пользой для экологии. |
+| 7 | Women are more resilient to age-related brain changes, study suggests | Medical Xpress | Важное медицинское исследование. |
+| 6 | ESA Member States make historic decision for Europe’s future in space exploration | ESA | Важное событие для космической отрасли. |
+| 5 | Nice’s contemporary art museum reopens following controversial redevelopment | The Art Newspaper | Нейтральная новость о ремонте музея. |
+| 5 | Birds Take Flight Over Unifying Rivers in the First Major Euro Banknote Redesign | Colossal | Информационная заметка о дизайне банкнот. |
+| 5 | NASA заключило контракт на $160 млн в рамках проекта создания лунной базы | ТАСС | Корпоративный контракт, узкоспециальная новость. |
+| 5 | Watch the 1st epic trailer for 'Einstein's Incredible Universe' (exclusive) | Space.com | Анонс документального фильма. |
+| 4 | Симулятор ремонта электроники ReStory вышел на iOS и Android | Hi-Tech Mail | Рекламный анонс игры. |
+| 3 | How AI is raising cybersecurity risks for digital banking | Deutsche Welle | Предупреждение об угрозах, не новость. |
+| 3 | AU, IGAD and UN step up peace efforts in South Sudan ahead of 2027 elections | Africanews | Политика, международные усилия. |
+| 3 | Thailand’s million-rooftop solar push runs up against cost and other constraints | Mongabay | Экономические сложности, предупреждение. |
+| 3 | The smart home in 2026 was all talk | The Verge | Личный опыт, не новость. |
+| 3 | Ротенберг и Ковальчук указом Путина награждены орденом Александра Невского, Фетисов – | Спортс.ру | Официальные награждения, политика. |
+| 3 | With Smith set to return, what are England's options? | BBC Sport | Спортивная аналитика, составы команд. |
+| 2 | Колосков о переходе в Азию: «Сможем играть в Кубке Азии, но с кем? С Бахрейном? Зачем | Спортс.ру | Политика и спортивные конфликты. |
+| 2 | Legia Warsaw fans given suspended jail terms over Villa clashes | BBC Sport | Криминальная хроника, столкновения, суд. |
+| 2 | Ecuador: Town buried in mud after flash flood | France 24 | Трагедия, стихийное бедствие. |
+| 2 | Trump’s ‘energy dominance’ doctrine clashes with reality | The Japan Times | Политика, аналитика. |
+| 2 | ‘World knows your track record’: India’s blunt response to Pak’s Reko Diq claims | Times of India | Политика, международный конфликт. |
+| 2 | Beirut port blast judge issues new arrest warrants for former senior officials | BBC | Политика, скандал, уголовное дело. |
+| 2 | China decries US disruption of its Latin America ties after visas revoked | Al Jazeera | Политика, международные отношения. |
+| 2 | Teens sentenced over fatal ambush of intellectually disabled man | ABC Australia | Криминальная хроника. |
 
 </details>
 
@@ -100,41 +99,41 @@
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
 | Good News Network | 7 | 6 | 4 | 1 |
-| Hi-Tech Mail | 50 | 8 | 3 | 0 |
-| Phys.org | 30 | 5 | 3 | 1 |
-| Mongabay | 15 | 7 | 3 | 0 |
+| Phys.org | 30 | 6 | 4 | 1 |
+| Hi-Tech Mail | 50 | 9 | 3 | 1 |
+| BBC Наука | 16 | 7 | 3 | 0 |
+| Mongabay | 15 | 8 | 3 | 0 |
 | Good News Network Животные | 3 | 4 | 3 | 1 |
-| ТАСС | 99 | 8 | 2 | 0 |
+| My Modern Met | 10 | 9 | 3 | 1 |
+| ТАСС | 99 | 9 | 2 | 0 |
+| Лента.ру | 200 | 9 | 2 | 0 |
 | Reasons to be Cheerful | 4 | 4 | 2 | 0 |
-| BBC Наука | 17 | 6 | 2 | 0 |
-| France 24 | 24 | 6 | 2 | 0 |
-| ESA | 9 | 8 | 2 | 0 |
+| France 24 | 24 | 7 | 2 | 0 |
+| ESA | 9 | 9 | 2 | 0 |
 | Good News Network Дети | 3 | 2 | 2 | 1 |
-| My Modern Met | 10 | 8 | 2 | 1 |
 | N+1 | 10 | 3 | 1 | 0 |
 | Naked Science | 14 | 4 | 1 | 1 |
-| Лента.ру | 200 | 8 | 1 | 0 |
 | CBC | 12 | 4 | 1 | 0 |
+| Medical Xpress | 30 | 8 | 1 | 0 |
 | NASA | 10 | 5 | 1 | 0 |
 | Good News Network Земля | 2 | 2 | 1 | 0 |
 | Smithsonian | 9 | 4 | 1 | 0 |
-| The Art Newspaper | 7 | 6 | 1 | 1 |
-| Colossal | 10 | 8 | 1 | 0 |
+| The Art Newspaper | 8 | 7 | 1 | 1 |
+| Colossal | 10 | 9 | 1 | 0 |
 | Такие дела | 0 | 0 | 0 | 0 |
-| BBC | 25 | 7 | 0 | 0 |
-| Al Jazeera | 25 | 6 | 0 | 0 |
-| Deutsche Welle | 21 | 6 | 0 | 0 |
-| ABC Australia | 25 | 5 | 0 | 0 |
-| The Japan Times | 30 | 7 | 0 | 0 |
-| Times of India | 45 | 8 | 0 | 0 |
-| Africanews | 23 | 5 | 0 | 0 |
+| BBC | 25 | 8 | 0 | 0 |
+| Al Jazeera | 25 | 7 | 0 | 0 |
+| Deutsche Welle | 21 | 7 | 0 | 0 |
+| ABC Australia | 25 | 6 | 0 | 0 |
+| The Japan Times | 30 | 8 | 0 | 0 |
+| Times of India | 45 | 9 | 0 | 0 |
+| Africanews | 23 | 6 | 0 | 0 |
 | Science Daily | 5 | 1 | 0 | 0 |
-| Medical Xpress | 30 | 7 | 0 | 0 |
 | Science Daily Здоровье | 3 | 0 | 0 | 0 |
-| Space.com | 11 | 6 | 0 | 0 |
-| The Verge | 10 | 5 | 0 | 0 |
-| BBC Sport | 41 | 9 | 0 | 0 |
-| Спортс.ру | 20 | 10 | 0 | 1 |
+| Space.com | 11 | 7 | 0 | 0 |
+| The Verge | 10 | 6 | 0 | 0 |
+| BBC Sport | 41 | 11 | 0 | 0 |
+| Спортс.ру | 20 | 12 | 0 | 1 |
 | Open Culture | 3 | 2 | 0 | 0 |
 
 </details>
