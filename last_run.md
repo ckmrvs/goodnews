@@ -1,27 +1,28 @@
-# Последний запуск — 22.12.2026 20:47 МСК
+# Последний запуск — 22.12.2026 21:18 МСК
 
-- собрано свежих новостей: 895
-- отсеяно: уже видели — 419, стоп-слово — 8, дубль — 18
-- дошло до оценки: 450
+- собрано свежих новостей: 698
+- отсеяно: уже видели — 412, стоп-слово — 3, дубль — 13
+- дошло до оценки: 270
 - модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 0 из 1
-- добавлено в очередь: 3
+- переписано неудачных текстов: 1 из 1
+- добавлено в очередь: 4
 - опубликовано: 1, осталось в запасе: 119
 
 ## Что опубликовано
 
-- **В Истре открыли первый в регионе лыжно-биатлонный комплекс** (ТАСС, спорт) — категория «спорт» по очереди
-- картинка: без картинки (картинки нет)
+- **Астрономы составили новую карту туманности Лагуна** (Phys.org, космос) — категория «космос» по очереди
+- картинка: 800×530
 
 ## Запас по категориям
 
-общество — 31, наука — 28, животные — 14, медицина — 14, технологии — 14, космос — 8, природа — 5, спорт — 3, культура — 2
+общество — 31, наука — 27, медицина — 16, животные — 14, технологии — 13, космос — 8, природа — 5, спорт — 3, культура — 2
 
 <details><summary>Что лежит в очереди</summary>
 
 | Оценка | Новость | Категория | Источник |
 |---:|---|---|---|
 | 10 | В Колумбии выпустили в реку 19 редких крокодилов | животные | Good News Network Животные |
+| 9 | Раскрыта тайна маскировки возбудителя сонной болезни | медицина | Hi-Tech Mail |
 | 9 | Затопленные древние леса стали процветающими рифами | природа | Science Daily |
 | 9 | Школьники собрали деньги для учительницы, чей муж борется с раком | общество | Good News Network |
 | 9 | Российские ученые создали VR-программу для реабилитации после инсульта | медицина | Naked Science |
@@ -34,6 +35,7 @@
 | 9 | Девятилетний мальчик отказался от подарков ради спасения собак | животные | Times of India |
 | 9 | Фламинго из Волгограда привыкает к впервые изготовленному в РФ протезу | животные | ТАСС |
 | 9 | Благотворители открыли бесплатный магазин игрушек для нуждающихся семей | общество | ABC Australia |
+| 8 | Создан живой компьютер на основе бактерий | технологии | Science Daily |
 | 8 | Анонимы жертвуют золотые монеты на благотворительность | общество | Good News Network |
 | 8 | Сверхмассивные черные дыры могут покидать свои галактики | космос | Science Daily |
 | 8 | Найден способ борьбы с агрессивным видом рака груди | медицина | Science Daily Здоровье |
@@ -59,8 +61,6 @@
 | 8 | Огромную открытку на льду нарисуют в России | общество | Лента.ру |
 | 8 | 104-летняя женщина исполнила мечту всей жизни и вызвала стриптизера | общество | Лента.ру |
 | 8 | Городские обеды помогают жителям победить одиночество | общество | ABC Australia |
-| 8 | Фестиваль Дедов Морозов в Ярославской области собрал 20 тысяч человек | общество | ТАСС |
-| 8 | На Галапагосах спасли от вымирания редкую птицу-мухоловку | животные | Mongabay |
 
 </details>
 
@@ -68,31 +68,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 9 | Ancient forests swallowed by the ocean have become thriving underwater reefs | Science Daily | Важное экологическое открытие, показывающее способность природы к восстановлению |
-| 8 | Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 i | Good News Network | Трогательная история о доброй традиции и анонимной помощи. |
-| 8 | Scientists turn ordinary gut bacteria into longevity boosters for fruit flies | Phys.org | Медицинское открытие с потенциалом для продления жизни. |
-| 7 | Could a grocery prescription help lower blood pressure? A pilot program shows early p | Medical Xpress | Интересный социальный эксперимент в медицине. |
-| 5 | German Museum Brings Gym Equipment Into Its Galleries for a Creative Workout | My Modern Met | Любопытная инициатива, но не несет значимой пользы или радости. |
-| 5 | Meta* разрешила ИИ-агентам Muse общаться между собой и планировать общие дела | Hi-Tech Mail | Технологическая новость, но не несет выраженного позитивного эффекта для широкой |
-| 5 | Имя важного для города в России героя из 1930-х попытаются восстановить | Лента.ру | Нейтральная новость о восстановлении исторической справедливости. |
-| 4 | The Ten Most Significant Science Stories of 2026 | Smithsonian | Это обзорный материал, а не конкретная новость. |
-| 4 | Real Madrid's Bellingham given freedom of Dudley | BBC Sport | Церемониальное событие, не имеющее широкого значения. |
-| 3 | Five ways to make people living with dementia comfortable at Christmas | Medical Xpress | Советы и инструкции не являются новостями. |
-| 3 | Пэдди Пимблетт назвал свой актуальный вес в день боя: «Я набираю 16 кг за 36 часов по | Спортс.ру | Спортивная статистика и личные заявления бойца, не имеющие общественной значимос |
-| 3 | Indian-origin scientists warn UK immigration changes could hurt research ecosystem | Times of India | Корпоративно-политическая новость, жалоба на правила. |
-| 3 | India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine | Al Jazeera | Рядовой спортивный результат. |
-| 3 | India finds trade allies in West to counter China’s dominance | The Japan Times | Политика, экономические сводки. |
-| 3 | Senegal president welcomes $2 billion IMF bailout loan | Africanews | Экономические сводки, политика. |
-| 3 | «Зенит» и «Спартак» выступили против проекта расширения РПЛ до 20 команд. Часть клубо | Спортс.ру | Спортивные споры, административные вопросы. |
-| 3 | Врач раскрыл три неприятных факта о здоровье после 30 лет | Лента.ру | Предупреждения и советы о здоровье не являются новостями. |
-| 3 | Court upholds transfer of woman's share in 25-acre land, reverses mowing charge | Times of India | Судебная тяжба, узкоспециальная тема. |
-| 2 | В Киеве закрыли выставку о Киево-Печерской лавре из-за участия УПЦ в ее создании | ТАСС | Конфликтная тема, политика и религия. |
-| 2 | Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill | BBC | Конфликт, скандал, административные проблемы. |
-| 2 | Hezbollah's protests grow as Lebanon, Israel push disarmament | Deutsche Welle | Политика, конфликт. |
-| 2 | Man found guilty of threatening former prince Andrew Mountbatten-Windsor | ABC Australia | Криминальная хроника. |
-| 2 | Lebanon: French president has vowed to support government | France 24 | Политика, международные отношения. |
-| 2 | ГД с 2022 года приняла 185 законов по обеспечению СВО и поддержке участников | ТАСС | Политика, отчетность госорганов. |
-| -0 | SpaceX поймала Super Heavy в 16-м полете Starship и ждет возвращения корабля | Hi-Tech Mail | дубль другой новости |
+| 9 | Раскрыта многолетняя тайна сонной болезни | Hi-Tech Mail | Важное научное открытие, которое поможет в лечении опасной болезни. |
+| 8 | This bacteria-powered computer gets more powerful as it grows | Science Daily | Инновационное научное достижение в области биокомпьютинга. |
+| 8 | New map of Lagoon Nebula solves decades-old cosmic mystery | Phys.org | Важное научное открытие в астрофизике. |
+| 7 | Pomeranian gene variant could provide the first natural dog model for an inherited hu | Medical Xpress | Важное медицинское открытие, которое поможет в изучении наследственных заболеван |
+| 6 | Researchers develop DANCE, an AI tool for filtering out 'false signals' in the brain | Phys.org | Технологическое достижение в области нейробиологии. |
+| 5 | Carson Teal’s Stained-Glass Sculptures Illuminate Ties Between Nature and Technology | Colossal | Интересная заметка об искусстве, но не является выдающейся новостью. |
+| 5 | What doing the dishes can mean to someone with cancer-related fatigue | Medical Xpress | Трогательная история, но скорее эссе, чем новость. |
+| 4 | IN PHOTOS / Christmas season sights | CBC | Это просто описание праздничной атмосферы, не является новостью. |
+| 3 | Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026 | The Verge | Рекламная информация о распродаже, не является новостью. |
+| 3 | «Теория офисного воздуха»: почему волосы и кожа меняются в течение рабочего дня | Hi-Tech Mail | Это развлекательный контент, основанный на мнении блогера, а не новость. |
+| 3 | Hood sees off Noppert again to reach third round | BBC Sport | Рядовой спортивный результат. |
+| 3 | РПЛ предложила клубам оценить последствия и потенциал расширения с сезона-30/31. Част | Спортс.ру | Обсуждение планов на будущее, не является свершившимся событием. |
+| 3 | India script history as Abhishek, Sooryavanshi firepower seals record-breaking win | Times of India | Рядовой спортивный результат. |
+| 3 | Brook to come out of retirement to face Eubank in Manchester | BBC Sport | Рядовой спортивный анонс. |
+| 3 | «Автодор» объявил о подписании Данило Анджушича | Спортс.ру | Рядовой спортивный трансфер. |
+| 2 | Минобороны Израиля заявило об открытии завода ракетных двигателей | ТАСС | Военная тематика. |
+| 2 | Woman left home seven months pregnant; court keeps $40k out of divorce estate | Times of India | Судебные разбирательства, личные дела. |
+| 2 | ‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’ | Al Jazeera | Конфликт, скандал. |
+| 2 | NDIS provider slammed over failure to pay workers properly | ABC Australia | Негативная новость о нарушении трудовых прав. |
+| 2 | Macron pledges support for Lebanese reconstruction | France 24 | Политика. |
+| 2 | Houthis and Yemen government trade blame after strike kills 17 | BBC | Военный конфликт, жертвы. |
+| 2 | Sudan and Ethiopia: Is a broader war looming at the Horn of Africa? | Deutsche Welle | Политика, угроза конфликта. |
+| 2 | ‘Like a bad film’: Latin Americans deported by Trump to the Central African Republic  | The Japan Times | Политика, депортация. |
+| 2 | Security Council picks top official Pollard as interim UN chief | Africanews | Политика. |
+| 2 | Хинштейн поблагодарил Путина и Белоусова за поддержку Курской области | ТАСС | Политика. |
 
 </details>
 
@@ -100,42 +100,48 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Hi-Tech Mail | 50 | 29 | 7 | 2 |
+| Hi-Tech Mail | 50 | 31 | 8 | 2 |
 | Good News Network | 11 | 10 | 7 | 2 |
-| ТАСС | 99 | 28 | 5 | 1 |
-| Phys.org | 30 | 16 | 5 | 1 |
+| Phys.org | 30 | 18 | 6 | 2 |
+| ТАСС | 100 | 30 | 5 | 1 |
+| Science Daily | 10 | 6 | 5 | 0 |
 | Mongabay | 19 | 13 | 5 | 1 |
-| Science Daily | 10 | 5 | 4 | 0 |
-| Лента.ру | 200 | 25 | 3 | 0 |
+| Medical Xpress | 30 | 23 | 4 | 1 |
+| Лента.ру | — | 25 | 3 | 0 |
 | BBC Наука | 20 | 9 | 3 | 0 |
-| France 24 | 24 | 20 | 3 | 1 |
-| Medical Xpress | 30 | 21 | 3 | 1 |
+| France 24 | 24 | 21 | 3 | 1 |
 | Good News Network Животные | 2 | 4 | 3 | 1 |
 | My Modern Met | 10 | 12 | 3 | 3 |
 | Naked Science | 13 | 6 | 2 | 1 |
 | Reasons to be Cheerful | 4 | 4 | 2 | 0 |
-| ABC Australia | 25 | 17 | 2 | 0 |
+| ABC Australia | 25 | 18 | 2 | 0 |
 | NASA | 10 | 7 | 2 | 0 |
 | ESA | 8 | 9 | 2 | 0 |
 | Good News Network Дети | 4 | 2 | 2 | 1 |
 | Smithsonian | 10 | 9 | 2 | 0 |
 | N+1 | 10 | 5 | 1 | 0 |
-| Al Jazeera | 25 | 17 | 1 | 0 |
-| CBC | 16 | 8 | 1 | 0 |
-| Times of India | 43 | 26 | 1 | 0 |
-| Africanews | 31 | 17 | 1 | 0 |
+| Al Jazeera | 25 | 18 | 1 | 0 |
+| CBC | 17 | 9 | 1 | 0 |
+| Times of India | 45 | 28 | 1 | 0 |
+| Africanews | 30 | 18 | 1 | 0 |
 | Science Daily Здоровье | 5 | 1 | 1 | 0 |
 | Space.com | 16 | 14 | 1 | 1 |
 | Good News Network Земля | 2 | 2 | 1 | 1 |
-| The Verge | 10 | 13 | 1 | 1 |
+| The Verge | 10 | 14 | 1 | 1 |
 | The Art Newspaper | 8 | 7 | 1 | 1 |
-| Colossal | 10 | 11 | 1 | 0 |
+| Colossal | 10 | 12 | 1 | 0 |
 | Такие дела | 0 | 0 | 0 | 0 |
-| BBC | 25 | 19 | 0 | 0 |
-| Deutsche Welle | 24 | 17 | 0 | 0 |
-| The Japan Times | 30 | 18 | 0 | 0 |
-| BBC Sport | 38 | 22 | 0 | 0 |
-| Спортс.ру | 20 | 30 | 0 | 1 |
+| BBC | 25 | 20 | 0 | 0 |
+| Deutsche Welle | 24 | 18 | 0 | 0 |
+| The Japan Times | 30 | 19 | 0 | 0 |
+| BBC Sport | 38 | 24 | 0 | 0 |
+| Спортс.ру | 20 | 32 | 0 | 1 |
 | Open Culture | 3 | 2 | 0 | 0 |
 
 </details>
+
+## Ленты, которые не ответили
+
+Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.
+
+- Лента.ру (ConnectTimeout)
