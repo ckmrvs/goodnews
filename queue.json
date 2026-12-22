@@ -2418,29 +2418,6 @@
   "queued_at": "2026-12-22T11:31:30+00:00"
  },
  {
-  "id": "https://mymodernmet.com/?p=864355",
-  "title": "Boy Gives Basketball Back to Opponent Who Lost His Glasses During Gameplay",
-  "title_ru": "Мальчик помог сопернику во время баскетбольного матча",
-  "post": "Восьмилетний Джордан Шотвелл прервал напряженный матч, заметив, что соперник потерял очки. Мальчик не только помог найти их, но и вернул мяч оппоненту, проявив редкое для детского спорта благородство.",
-  "summary": "Boy Gives Basketball Back to Opponent Who Lost His Glasses During Gameplay A young boy is at the center of one of the biggest displays of sportsmanship in recent memory. Eight-year-old Jordan Shotwell was in the middle of a tight basketball match when he noticed something off. After a shot hit the rim and bounced, it struck one of his opponents in the face, knocking his glasses […]",
-  "image": "",
-  "link": "https://mymodernmet.com/basketball-opponent-lost-glasses-sportsmanship/",
-  "source": "My Modern Met",
-  "lang": "en",
-  "category": "спорт",
-  "score": 9.0,
-  "fingerprint": "d495d7953de8c258",
-  "roots": [
-   "баск",
-   "врем",
-   "маль",
-   "матч",
-   "помо",
-   "сопе"
-  ],
-  "queued_at": "2026-12-22T12:01:41+00:00"
- },
- {
   "id": "https://www.bbc.co.uk/news/articles/c85yy395w999o#1",
   "title": "'Extraordinary response' as charity raises £13m to save historic estate",
   "title_ru": "Собраны средства на спасение исторического поместья в Уэльсе",
@@ -2572,5 +2549,90 @@
    "суда"
   ],
   "queued_at": "2026-12-22T12:31:32+00:00"
+ },
+ {
+  "id": "993f4f7c4ee79799433b5bc5c14bfa59",
+  "title": "Инженеры предложили построить на Луне жилую пирамиду из реголита",
+  "title_ru": "Инженеры предложили строить жилье на Луне из реголита",
+  "post": "Инженеры разработали проект жилой пирамиды из 361 блока лунного реголита. Особая форма элементов позволяет собирать конструкцию без клея и крепежа, сохраняя устойчивость даже при потере одного из блоков.",
+  "summary": "Для сборки понадобится 361 блок. Благодаря особой форме блоки сцепляются друг с другом без цемента, клея и металлического крепежа. По расчетам инженеров, пирамида сохранит устойчивость даже при потере одного блока. В препринте на arXiv инженеры описали конструкцию жилой пирамиды из 361 блока лунного грунта и привели результаты компьютерного моделирования. Стройматериалы предлагают изготавливать прямо на Луне, чтобы сократить расходы на доставку грузов с Земли. Мелкий лунный грунт — реголит — можно спекать с помощью солнечной энергии . По свойствам полученный материал напоминает пористую керамику. Чтобы обойтись без дефицитных воды и клея, блокам придали форму морской звезды. Выступы входят в выемки соседних элементов и удерживают конструкцию от смещения. Нижний ряд дополнительно закрепят в грунте. Пирамидальную форму выбрали из-за давления воздуха внутри модуля: на наклонные стены оно действует снизу вверх, а вес блоков частично компенсирует нагрузку. Проект предусматривает высоту 6,1 м, основание шириной 8,6 м и жилую площадь около 29 м². Инженеры проверили конструкцию компьютерным моделированием при лунной гравитации и внутреннем давлении 0,8 атмосферы. Даже при удалении одного блока соседние элементы сохраняли сцепление. Снаружи пирамиду предлагают покрыть рыхлым реголитом для дополнительной устойчивости и защиты от радиации. Однако проект пока остается теоретическим. Расчеты основаны на свойствах земных имитаторов лунного грунта, которые могут отличаться от настоящего реголита. Кроме того, конструкцию потребуется герметизировать внутренней мембраной, а шлюз для выхода на поверхность в проекте пока не предусмотрен.",
+  "image": "https://resizer.mail.ru/p/d1d96053-fa37-5752-b3ab-d4c512b94b1a/AQAK0kjdwPo4lWpugqgl_IbFsZ1WmeAGHee41ddmAWQ1oW7OqugTHw9-0BX3btMjVX7xqi2HGFg2akl1lUXwG5K-lps.jpg",
+  "link": "https://hi-tech.mail.ru/news/164254-inzhenery-predlozhili-postroit-na-lune-zhiluyu-piramidu-iz/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "космос",
+  "score": 8.0,
+  "fingerprint": "ad1ea529dc5d99ea",
+  "roots": [
+   "жиль",
+   "инже",
+   "пред",
+   "рего",
+   "стро"
+  ],
+  "queued_at": "2026-12-22T13:01:45+00:00"
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/22/zhitelnitsa-yakutii-pomogla-zamerzshemu-koreyskomu-blogeru-i-proslavilas/",
+  "title": "Жительница Якутии помогла замерзшему корейскому блогеру и прославилась",
+  "title_ru": "Жительница Якутии спасла замерзшего блогера",
+  "post": "Жительница Якутии помогла иностранному блогеру, который замерзал на трассе в сильный мороз. Ее поступок вызвал волну благодарности в сети, а сама женщина стала примером доброты для многих.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/22/11/20261222115500772/pic_eaff7aa06238be877f6be72e3de7242a.jpg",
+  "link": "https://lenta.ru/news/2026/12/22/zhitelnitsa-yakutii-pomogla-zamerzshemu-koreyskomu-blogeru-i-proslavilas/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "379aee19f909de5d",
+  "roots": [
+   "блог",
+   "жите",
+   "заме",
+   "спас",
+   "якут"
+  ],
+  "queued_at": "2026-12-22T13:01:45+00:00"
+ },
+ {
+  "id": "https://tass.ru/nauka/28442617",
+  "title": "Открытие ученых РФ повысит надежность имплантов, стимулирующих рост костей",
+  "title_ru": "Ученые повысят надежность костных имплантов",
+  "post": "Материаловеды выяснили, как толщина танталового покрытия влияет на прочность титановых имплантатов. Это открытие поможет сделать конструкции для сращивания костей более надежными и долговечными.",
+  "summary": "Материаловеды впервые изучили, как толщина танталового покрытия на титановых имплантатах влияет на характер формирования и исчезновения дефектов при обработке",
+  "image": "",
+  "link": "https://tass.ru/nauka/28442617",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "9d45c35735a07346",
+  "roots": [
+   "импл",
+   "кост",
+   "наде",
+   "повы"
+  ],
+  "queued_at": "2026-12-22T13:01:45+00:00"
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-22/bbl-record-breaking-century-renegades-sixers-fraser-mcgurk/107530158",
+  "title": "Renegades's Fraser-McGurk hits 32-ball century to break BBL record",
+  "title_ru": "Рекордный результат в крикете",
+  "post": "Беттер Джейк Фрейзер-Макгерк установил исторический рекорд, набрав сотню очков всего за 32 мяча. Это самый быстрый результат за все время проведения турнира Big Bash League.",
+  "summary": "The opener blasted his way to the fastest century in the competition's history, scoring his ton off 32 balls against the Sydney Sixers.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/fa4657873e37394c6037f19888d4550e?impolicy=wcms_crop_resize&cropH=1956&cropW=3477&xPos=0&yPos=223&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-22/bbl-record-breaking-century-renegades-sixers-fraser-mcgurk/107530158",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "спорт",
+  "score": 7.0,
+  "fingerprint": "bb7ff9676ec831c3",
+  "roots": [
+   "крик",
+   "резу",
+   "реко"
+  ],
+  "queued_at": "2026-12-22T13:01:45+00:00"
  }
 ]
