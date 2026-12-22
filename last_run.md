@@ -1,21 +1,20 @@
-# Последний запуск — 22.12.2026 19:31 МСК
+# Последний запуск — 22.12.2026 20:02 МСК
 
-- собрано свежих новостей: 892
-- отсеяно: уже видели — 430, стоп-слово — 6, дубль — 16
-- дошло до оценки: 440
-- модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 1 из 1
-- добавлено в очередь: 3
-- опубликовано: 1, осталось в запасе: 119
+- собрано свежих новостей: 894
+- отсеяно: уже видели — 454, стоп-слово — 4, дубль — 17
+- дошло до оценки: 419
+- модель: НЕ РАБОТАЕТ (gemini-3.1-flash-lite → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.5-flash-lite → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.8-flash → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-2.5-flash-lite → HTTP 404: This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the lates; gemini-2.5-flash → HTTP 404: This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fea. Доступны ключу: gemini-2.5-flash-preview-tts, gemini-flash-latest, gemini-flash-lite-latest, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-flash-lite-preview) — работал словарь
+- добавлено в очередь: 0
+- опубликовано: 1, осталось в запасе: 118
 
 ## Что опубликовано
 
-- **Экспериментальная терапия шизофрении показала многообещающие результаты** (Medical Xpress, медицина) — категория «медицина» по очереди
-- картинка: без картинки (мелкая, 800×266; мелкая, 90×90)
+- **В Бразилии создали коридор для свободного перемещения ягуаров** (Good News Network Земля, природа) — категория «природа» по очереди
+- картинка: 1128×750
 
 ## Запас по категориям
 
-общество — 30, наука — 28, животные — 14, технологии — 14, медицина — 13, космос — 9, природа — 5, спорт — 4, культура — 2
+общество — 30, наука — 28, животные — 14, технологии — 14, медицина — 13, космос — 9, спорт — 4, природа — 4, культура — 2
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -28,7 +27,6 @@
 | 9 | Рисунки детей превратили в праздничную иллюминацию | общество | Good News Network |
 | 9 | Бобры вернулись в поместье Касл-Ховард | животные | BBC Наука |
 | 9 | В США разрешили передавать приютам товары с истекающим сроком годности | общество | Good News Network Животные |
-| 9 | В Бразилии создали коридор для свободного перемещения ягуаров | природа | Good News Network Земля |
 | 9 | Поющий курьер получил поддержку от незнакомцев после вирусного видео | общество | Good News Network |
 | 9 | В российском регионе спустя две недели домой вернулась собака из угнанной машины | животные | Лента.ру |
 | 9 | Девятилетний мальчик отказался от подарков ради спасения собак | животные | Times of India |
@@ -61,6 +59,7 @@
 | 8 | Городские обеды помогают жителям победить одиночество | общество | ABC Australia |
 | 8 | Фестиваль Дедов Морозов в Ярославской области собрал 20 тысяч человек | общество | ТАСС |
 | 8 | На Галапагосах спасли от вымирания редкую птицу-мухоловку | животные | Mongabay |
+| 8 | В данных МРТ нашли ранние сигналы развития аутизма | медицина | ТАСС |
 
 </details>
 
@@ -68,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | Supermassive black holes may be hurtling through galaxies at millions of miles an hou | Science Daily | Важное астрономическое открытие, объясняющее устройство галактик. |
-| 7 | Space Out in the Large Magellanic Cloud | NASA | Красивое научное наблюдение, качественный визуальный контент. |
-| 7 | In Nigeria, Lagos residents embrace Christmas spirit despite economic struggles | Africanews | Трогательная история о сохранении праздничного настроения в трудных условиях. |
-| 6 | How hepatitis C evades the immune system with a decoy, shield and now a 'viral dial' | Medical Xpress | Медицинское исследование, полезная информация о вирусе. |
-| 6 | Bellingham on 'unconditional love' for hometown Dudley | BBC Sport | Трогательная история о признании заслуг и любви к родному городу. |
-| 5 | New Discoveries in Dentistry, Violence and Species Interbreeding Are Among 2026’s Big | Smithsonian | Научно-популярный обзор, не является новостью о конкретном событии. |
-| 5 | Как не попасть на обед к рыбе: биологи посмотрели на мир глазами рачка дафнии | Hi-Tech Mail | Любопытное исследование поведения животных, но без значимого события. |
-| 5 | Simple trick can fool the AI cameras guiding farm robots | Phys.org | Технологическая заметка о потенциальной уязвимости систем. |
-| 5 | UN appoints first interim secretary-general in 65 years | Deutsche Welle | Кадровое назначение в международной организации. |
-| 4 | Let's take a 'marvel-ous' journey across multiverse science for 'Avengers: Doomsday' | Space.com | Рекламный материал к фильму, не является новостью. |
-| 4 | Центр "Шум" расширит обучение для молодых медиаспециалистов в 2027 году | ТАСС | Корпоративный анонс образовательной программы. |
-| 4 | Diego Maradona: The people’s anti-colonial footballer | Al Jazeera | Аналитическая статья о личности, не является новостью. |
-| 4 | Papua’s ‘noken mothers’ fear loss of customary forests could threaten cultural herita | Mongabay | Экологическая и социальная проблема, нет решения. |
-| 3 | Amazon is now knocking more than 80 percent off select streaming services | The Verge | Рекламная акция, не является новостью. |
-| 3 | Депутат Свищев об отклонении законопроекта о пиве на стадионах: «Я не согласен. Не по | Спортс.ру | Политическая дискуссия, не является свершившимся событием. |
-| 3 | 'Spaceballs: The New One' mocks 'Avengers: Doomsday' and Infinity Vision with latest  | Space.com | Кликбейт, обсуждение трейлера. |
-| 3 | Представлен Xiaomi Redmi Note 18: смартфон-жертва кризиса памяти | Hi-Tech Mail | Рекламный обзор гаджета. |
-| 2 | Trump meets new Israeli PM — and may find more agreement with him than Netanyahu | CBC | Политическая новость, международные отношения. |
-| 2 | В МИД России предупредили Японию о последствиях помощи Украине | Лента.ру | Политика, международный конфликт. |
-| 2 | Cray Zone: India’s AI ambitions meet US export control red lines | Times of India | Политика, торговые ограничения. |
-| 2 | US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child s | BBC | Судебный иск, скандал. |
-| 2 | Fears for jailed Hong Kong tycoon Jimmy Lai after reported hospitalisation | ABC Australia | Негативная новость о состоянии здоровья заключенного. |
-| 2 | Knesset to probe claims of Iran strike | France 24 | Политика, внутренние расследования. |
-| 2 | Chinese buyers behind almost half of foreign property acquisitions in sensitive areas | The Japan Times | Политика, национальная безопасность. |
-| 2 | Activists in France sound alarm over country's far-right media machine | CBC | Политический протест, конфликт. |
+| 3 | Минобороны Израиля заявило об открытии завода ракетных двигателей | ТАСС | плюсы: открыт |
+| 3 | Хинштейн поблагодарил Путина и Белоусова за поддержку Курской области | ТАСС | плюсы: поддерж |
+| 2 | One diagnosis, two developmental routes: Brain charts reveal hidden diversity in ADHD | Medical Xpress | плюсы: develop |
+| 2 | Имя важного для города в России героя из 1930-х попытаются восстановить | Лента.ру | плюсы: восстанов |
+| 1 | Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 i | Good News Network | нейтрально |
+| 1 | Защитник «Боруссии» Антон дисквалифицирован на 3 игры Бундеслиги после прямой красной | Спортс.ру | нейтрально |
+| 1 | Раскрыта многолетняя тайна сонной болезни | Hi-Tech Mail | нейтрально |
+| 1 | Единая лига ВТБ. ЦСКА играет против «Самары», «Зенит» встречается с «Динамо-Владивост | Спортс.ру | нейтрально |
+| 1 | India’s coal mine disaster: Families clash with government over delays | Al Jazeera | нейтрально |
+| 1 | This bacteria-powered computer gets more powerful as it grows | Science Daily | нейтрально |
+| 0 | «Теория офисного воздуха»: почему волосы и кожа меняются в течение рабочего дня | Hi-Tech Mail | нейтрально |
+| 0 | Homemade tank carried 8 across Iron Curtain in 1953; now returns to Czechia | Times of India | нейтрально |
+| 0 | Brook to come out of retirement to face Eubank in Manchester | BBC Sport | нейтрально |
+| 0 | Mystery drone attack kills one Iraqi and three Iranians: What do we know? | Al Jazeera | нейтрально |
+| 0 | Ancient forests swallowed by the ocean have become thriving underwater reefs | Science Daily | нейтрально |
+| 0 | Why parasitic space aliens could be the real Grinches | Phys.org | нейтрально |
+| 0 | 'They want to traumatise a generation': Iranians tell of escalating torture and execu | BBC | нейтрально |
+| 0 | Why Israel's new PM is heading to the White House | ABC Australia | нейтрально |
+| 0 | India finds trade allies in West to counter China’s dominance | The Japan Times | нейтрально |
+| 0 | Security Council picks top official Pollard as interim UN chief | Africanews | нейтрально |
+| 0 | CDC releases a measles-response plan, but it's short on specifics | Medical Xpress | нейтрально |
+| 0 | В Киеве раздались взрывы | Лента.ру | нейтрально |
+| 0 | DNA from 1931 spotted cat shows Africa's elusive marozi wasn't a new species | Times of India | нейтрально |
+| 0 | Kerr to rejoin Chelsea - just six months after leaving | BBC Sport | нейтрально |
+| -2 | Sudan and Ethiopia: Is a broader war looming at the Horn of Africa? | Deutsche Welle | минусы: threat |
 
 </details>
 
@@ -101,7 +100,7 @@
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
 | Hi-Tech Mail | 50 | 27 | 7 | 2 |
-| Good News Network | 10 | 9 | 6 | 2 |
+| Good News Network | 11 | 9 | 6 | 2 |
 | ТАСС | 99 | 26 | 5 | 0 |
 | Phys.org | 30 | 15 | 5 | 1 |
 | Mongabay | 19 | 13 | 5 | 1 |
@@ -122,17 +121,17 @@
 | N+1 | 10 | 5 | 1 | 0 |
 | Al Jazeera | 25 | 16 | 1 | 0 |
 | CBC | 16 | 8 | 1 | 0 |
-| Times of India | 45 | 24 | 1 | 0 |
+| Times of India | 44 | 24 | 1 | 0 |
 | Africanews | 30 | 16 | 1 | 0 |
 | Science Daily Здоровье | 5 | 1 | 1 | 0 |
 | Space.com | 16 | 14 | 1 | 1 |
-| Good News Network Земля | 2 | 2 | 1 | 0 |
+| Good News Network Земля | 2 | 2 | 1 | 1 |
 | The Verge | 10 | 13 | 1 | 1 |
 | The Art Newspaper | 8 | 7 | 1 | 1 |
 | Colossal | 10 | 11 | 1 | 0 |
 | Такие дела | 0 | 0 | 0 | 0 |
 | BBC | 25 | 18 | 0 | 0 |
-| Deutsche Welle | 22 | 16 | 0 | 0 |
+| Deutsche Welle | 24 | 16 | 0 | 0 |
 | The Japan Times | 30 | 17 | 0 | 0 |
 | BBC Sport | 39 | 21 | 0 | 0 |
 | Спортс.ру | 20 | 28 | 0 | 1 |

@@ -2549,7 +2549,11 @@
   "https://news.mongabay.com/?p=340306",
   "9.7470338",
   "CjsJeRAgWpWuzkctYVy6sR",
-  "88f6e5c5535e1c81ba98655953625eed"
+  "88f6e5c5535e1c81ba98655953625eed",
+  "https://tass.ru/politika/28443929",
+  "https://www.aljazeera.com/?t=1797955256",
+  "https://www.dw.com/en/maradona-death-probe-doctor-sentenced-to-10-years-prison/a-80280952?maca=en-rss-en-all-1573-rdf",
+  "https://www.sports.ru/hockey/1117485894-kuzneczov-o-detstve-v-chelyabinske-vchetverom-na-3700-rublej-v-mesyacz.html"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -2808,7 +2812,8 @@
   "4e217e87db72aeda",
   "7c5d68fdad83b4a3",
   "40464bf58f95734f",
-  "bedac281a0cd0be0"
+  "bedac281a0cd0be0",
+  "04cb37cacb0995e0"
  ],
  "published": [
   {
@@ -4354,6 +4359,14 @@
    "score": 9.0,
    "category": "медицина",
    "at": "2026-12-22T16:31:42+00:00"
+  },
+  {
+   "title": "В Бразилии создали коридор для свободного перемещения ягуаров",
+   "link": "https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/",
+   "source": "Good News Network Земля",
+   "score": 9.0,
+   "category": "природа",
+   "at": "2026-12-22T17:02:07+00:00"
   }
  ],
  "published_roots": [
@@ -6545,9 +6558,17 @@
    "резу",
    "тера",
    "шизо"
+  ],
+  [
+   "браз",
+   "кори",
+   "пере",
+   "своб",
+   "созд",
+   "ягуа"
   ]
  ],
- "last_category": "медицина",
+ "last_category": "природа",
  "served": {
   "Smithsonian": "2026-12-22T16:31:40+00:00",
   "My Modern Met": "2026-12-22T16:01:48+00:00",
@@ -6609,7 +6630,8 @@
    },
    "Good News Network Земля": {
     "seen": 2,
-    "good": 1
+    "good": 1,
+    "posted": 1
    },
    "Good News Network Дети": {
     "seen": 2,
