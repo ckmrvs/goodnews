@@ -1470,27 +1470,6 @@
   "queued_at": "2026-12-21T21:32:25+00:00"
  },
  {
-  "id": "https://tass.ru/kultura/28440489",
-  "title": "В алжирской опере прошел концерт \"Музыкальный диалог Россия - Алжир\"",
-  "title_ru": "В Алжире прошел первый совместный концерт с Россией",
-  "post": "В Алжире состоялся концерт, ставший первым проектом такого формата в истории культурного сотрудничества двух стран. Музыкальный диалог позволил зрителям познакомиться с традициями и творчеством артистов.",
-  "summary": "Мероприятие стало первым проектом такого формата в истории культурного сотрудничества двух стран",
-  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261222/9666155.jpg",
-  "link": "https://tass.ru/kultura/28440489",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "культура",
-  "score": 7.0,
-  "fingerprint": "3cfc4ac808711607",
-  "roots": [
-   "алжи",
-   "конц",
-   "прош",
-   "совм"
-  ],
-  "queued_at": "2026-12-21T21:32:25+00:00"
- },
- {
   "id": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
   "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
   "title_ru": "Ученые нашли червя, который удаляет 61% собственного ДНК",
@@ -1696,5 +1675,53 @@
    "спас"
   ],
   "queued_at": "2026-12-22T03:02:47+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/city/bhopal/grandkids-of-pla-soldier-jailed-for-spying-in-1963-win-obc-battle-after-years-of-struggle-in-mp/articleshow/136932449.cms",
+  "title": "Grandkids of Chinese soldier jailed for spying in 1963 get OBC certificates",
+  "title_ru": "Внуки китайского солдата в Индии получили документы спустя десятилетия",
+  "post": "Внуки китайского солдата, застрявшего в Индии после войны 1962 года, наконец получили официальные документы. Семья десятилетиями жила в разлуке, но теперь смогла восстановить свои права и связь с корнями.",
+  "summary": "Wang Qi, a Chinese soldier, settled in Balaghat after detention following the 1962 India-China war. He married Sushila Mohite in 1974, raised children, and remained separated from relatives for decades. In 2017, he reunited with relatives in China, then returned to wife after three months. His grandchildren Kanak and Praneet received OBC certificates based on grandmother’s Kunbi community after delays.",
+  "image": "https://static.toiimg.com/photo/msid-136936242,imgsize-1483100.cms",
+  "link": "https://timesofindia.indiatimes.com/city/bhopal/grandkids-of-pla-soldier-jailed-for-spying-in-1963-win-obc-battle-after-years-of-struggle-in-mp/articleshow/136932449.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "2f5693224cf74a02",
+  "roots": [
+   "внук",
+   "деся",
+   "доку",
+   "инди",
+   "кита",
+   "полу",
+   "солд",
+   "спус"
+  ],
+  "queued_at": "2026-12-22T03:32:17+00:00"
+ },
+ {
+  "id": "https://tass.ru/nauka/28440805",
+  "title": "Создан компактный датчик пота для контроля функций печени",
+  "title_ru": "Создан компактный датчик для контроля работы печени через пот",
+  "post": "Устройство крепится на кожу и позволяет постоянно следить за состоянием печени без необходимости сдавать анализы крови. Это упростит жизнь пациентам с хроническими недугами, которым требуется регулярный мониторинг показателей.",
+  "summary": "Он может стать базовым устройством для неинвазивного непрерывного наблюдения за хроническими заболеваниями органа",
+  "image": "",
+  "link": "https://tass.ru/nauka/28440805",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "6a282cd304a9b7d2",
+  "roots": [
+   "датч",
+   "комп",
+   "конт",
+   "пече",
+   "рабо",
+   "созд"
+  ],
+  "queued_at": "2026-12-22T03:32:17+00:00"
  }
 ]
