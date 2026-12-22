@@ -1062,31 +1062,6 @@
   "queued_at": "2026-12-21T18:32:36+00:00"
  },
  {
-  "id": "https://www.sports.ru/hockey/1117483435-gusev-otdal-500-j-golevoj-pas-v-kxl-eto-sdelali-tolko-shipachev-radulo.html",
-  "title": "Гусев отдал 500-й голевой пас в КХЛ. Это делали только Шипачев, Радулов и Мозякин",
-  "title_ru": "",
-  "post": "Юбилейную передачу игрок оформил в матче против шанхайской команды.",
-  "summary": "Нападающий « Сочи » Никита Гусев достиг исторической отметки в матче FONBET Чемпионат КХЛ против « Шанхай Дрэгонс » (3:0, третий период). Во втором периоде 34-летний россиянин с разницей в две с половиной минуты дважды ассистировал защитнику Тимуру Ахиярову. Пас на второй гол стал юбилейным для Никиты. Гусев стал четвертым игроком в истории КХЛ, отдавшим 500 голевых передач в лиге. Ранее это сделали Вадим Шипачев (722), Александр Радулов (531) и Сергей Мозякин (509). В этом сезоне Гусев провел 28 матчей и набрал 25 (3+22) очка при показателе полезности «минус 18». Его подробная статистика – здесь .",
-  "image": "",
-  "link": "https://www.sports.ru/hockey/1117483435-gusev-otdal-500-j-golevoj-pas-v-kxl-eto-sdelali-tolko-shipachev-radulo.html",
-  "source": "Спортс.ру",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "784b050c8f8932e9",
-  "roots": [
-   "голе",
-   "гусе",
-   "дела",
-   "мозя",
-   "отда",
-   "раду",
-   "толь",
-   "шипа"
-  ],
-  "queued_at": "2026-12-21T18:32:36+00:00"
- },
- {
   "id": "https://news.mongabay.com/?p=340168",
   "title": "How a Galápagos flycatcher is winning the battle against habitat loss",
   "title_ru": "На Галапагосах спасли от вымирания редкую птицу-мухоловку",
@@ -1817,5 +1792,76 @@
    "узор"
   ],
   "queued_at": "2026-12-22T07:32:27+00:00"
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=244845",
+  "title": "Teen Cancer Survivor Gives Away Make-A-Wish Wish to Help the Unhoused, Inspiring Others to Pay It Forward",
+  "title_ru": "Подросток потратил свое желание от фонда на помощь бездомным",
+  "post": "Четырнадцатилетний подросток, победивший рак, отказался от исполнения собственного желания в пользу помощи бездомным. Вместо подарка для себя он организовал питание и раздачу необходимых вещей для 300 нуждающихся людей.",
+  "summary": "After beating cancer, 14-year-old Jude Baker of Summerville, Georgia, could have wished for anything when Make-A-Wish came knocking. Instead, he chose to feed and supply more than 300 people experiencing homelessness with the essentials many take for granted. Baker was 12 when he was diagnosed with Ewing sarcoma, a rare and aggressive cancer, according to […] The post Teen Cancer Survivor Gives Away Make-A-Wish Wish to Help the Unhoused, Inspiring Others to Pay It Forward appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/teen-make-a-wish-feeds-homeless-gofundme/",
+  "source": "Good News Network Дети",
+  "lang": "en",
+  "category": "дети",
+  "score": 10.0,
+  "fingerprint": "f35b07186c1e726a",
+  "roots": [
+   "безд",
+   "жела",
+   "подр",
+   "помо",
+   "потр",
+   "фонд"
+  ],
+  "queued_at": "2026-12-22T08:01:41+00:00"
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245145",
+  "title": "Singing Amazon Driver Receives More than $5,000 After Viral Video",
+  "title_ru": "Поющий курьер получил поддержку от незнакомцев после вирусного видео",
+  "post": "Водитель службы доставки Amazon, который спел рождественскую песню у двери клиента, получил более 5000 долларов в качестве благодарности. Видео с его выступлением стало вирусным, и люди со всего мира решили поддержать талантливого курьера.",
+  "summary": "The Amazon driver whose Christmas carol rang out from a Georgia family’s doorbell camera has received more than $5,170 from the family and strangers who were touched by his song. Richard and Natasha Dunn, along with their daughter, Bailey, had set out snacks on their porch in Canton, Georgia, beside a sign that challenged delivery […] The post Singing Amazon Driver Receives More than $5,000 After Viral Video appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "d00a06750160856e",
+  "roots": [
+   "виде",
+   "виру",
+   "курь",
+   "незн",
+   "подд",
+   "полу",
+   "посл",
+   "поющ"
+  ],
+  "queued_at": "2026-12-22T08:01:41+00:00"
+ },
+ {
+  "id": "https://reasonstobecheerful.world/?p=29751",
+  "title": "How Bogotá Took Back Its Streets With Paint and Plants",
+  "title_ru": "В Боготе сделали улицы безопаснее с помощью дизайна",
+  "post": "В Боготе превратили опасный перекресток в безопасное пространство для пешеходов с помощью яркой разметки и озеленения. Раньше водители игнорировали правила, но теперь движение стало спокойным, а район — комфортным для прогулок.",
+  "summary": "The junction between Calle 75 and Carrera 22 used to be a pedestrian’s nightmare, recalls Johanna Morales. In Bogotá’s bohemian San Felipe neighborhood, reckless driving and insufficient speed restrictions had made crossing the road a quasi-religious experience. Not anymore, though. “Today, traffic feels more considerate, and drivers seem to have... The post How Bogotá Took Back Its Streets With Paint and Plants appeared first on Reasons to be Cheerful .",
+  "image": "",
+  "link": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
+  "source": "Reasons to be Cheerful",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "676b37bea761e2d1",
+  "roots": [
+   "безо",
+   "бого",
+   "диза",
+   "помо",
+   "сдел",
+   "улиц"
+  ],
+  "queued_at": "2026-12-22T08:01:41+00:00"
  }
 ]

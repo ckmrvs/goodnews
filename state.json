@@ -1999,7 +1999,40 @@
   "https://timesofindia.indiatimes.com/business/india-business/govt-explores-desi-operating-system-for-smartphones-pcs/articleshow/136903928.cms",
   "https://tass.ru/obschestvo/28439971",
   "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o#1",
-  "news716821175"
+  "news716821175",
+  "https://naked-science.ru/?p=1236191",
+  "https://tass.ru/proisshestviya/28441549",
+  "https://tass.ru/proisshestviya/28441491",
+  "https://tass.ru/proisshestviya/28441483",
+  "https://lenta.ru/news/2026/12/22/moskvichka-zayavila-ob-otkaze-v-vozbuzhdenii-dela-posle-iznasilovaniya-12-letney-docheri/",
+  "https://www.bbc.co.uk/news/articles/c6y88941pj2vo#1",
+  "https://timesofindia.indiatimes.com/city/gurgaon/73-flats-sealed-after-deadly-fire-at-gurgaons-ild-greens-claims-womans-life-2-builder-employees-detained-as-police-hunt-for-missing-builder/articleshow/136942263.cms",
+  "https://www.theartnewspaper.com/2026/12/21/alex-da-corte-marisol-the-party-opera-film-exhibition",
+  "https://www.smithsonianmag.com/smart-news/this-fragile-3300-year-old-ostrich-feather-fan-was-crafted-for-tutankhamun-himself-to-hold-its-a-rare-look-at-the-pharaoh-everyday-life-180990095/",
+  "https://mymodernmet.com/?p=865936",
+  "https://www.theartnewspaper.com/2026/12/21/soscuba-documentary-freedom-of-expression-artistic-censorship-cuba",
+  "https://news.mongabay.com/?post_type=short-article&p=340226",
+  "https://www.goodnewsnetwork.org/?p=244945",
+  "https://www.goodnewsnetwork.org/?p=244845",
+  "https://www.openculture.com/?p=1129244",
+  "https://www.thisiscolossal.com/?p=480424",
+  "https://tass.ru/nauka/28441511",
+  "https://lenta.ru/news/2026/12/22/elistratov-i-krylova-vyigrali-distantsiyu-1500-metrov-na-chempionate-rossii/",
+  "6bc08515b38f5818b925a6894cd259df",
+  "https://www.sports.ru/basketball/1117484718-nike-vypustit-krossovki-kd20-iz-linejki-kevina-dyurenta-soglasno-grafi.html",
+  "https://reasonstobecheerful.world/?p=29751",
+  "https://www.goodnewsnetwork.org/?p=245009",
+  "dataobject_161771",
+  "51a71bfa-fdb9-11f1-8417-d32c0beb0760",
+  "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ind-vs-sl-everyone-is-watching-vaibhav-sooryavanshi-in-focus-as-first-international-match-in-india-awaits/articleshow/136943758.cms",
+  "news717128677",
+  "news717078050",
+  "https://naked-science.ru/?p=1236155",
+  "https://www.goodnewsnetwork.org/?p=245145",
+  "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo#0",
+  "https://www.bbc.co.uk/news/articles/crlyy43184q7o#2",
+  "https://www.aljazeera.com/?t=1797875864",
+  "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -2240,7 +2273,8 @@
   "e4fd2907fbf60733",
   "21e5d024454dc8f3",
   "3cd887ea25ab67fb",
-  "1f38b7d31728e282"
+  "1f38b7d31728e282",
+  "784b050c8f8932e9"
  ],
  "published": [
   {
@@ -3642,6 +3676,14 @@
    "score": 9.0,
    "category": "медицина",
    "at": "2026-12-22T07:32:27+00:00"
+  },
+  {
+   "title": "Гусев отдал 500-й голевой пас в КХЛ. Это делали только Шипачев, Радулов и Мозякин",
+   "link": "https://www.sports.ru/hockey/1117483435-gusev-otdal-500-j-golevoj-pas-v-kxl-eto-sdelali-tolko-shipachev-radulo.html",
+   "source": "Спортс.ру",
+   "score": 7.0,
+   "category": "спорт",
+   "at": "2026-12-22T08:01:44+00:00"
   }
  ],
  "published_roots": [
@@ -5686,7 +5728,127 @@
    "теле",
    "токс",
    "эффе"
+  ],
+  [
+   "голе",
+   "гусе",
+   "дела",
+   "мозя",
+   "отда",
+   "раду",
+   "толь",
+   "шипа"
   ]
  ],
- "last_category": "медицина"
+ "last_category": "спорт",
+ "served": {
+  "Smithsonian": "2026-12-22T08:01:41+00:00",
+  "My Modern Met": "2026-12-22T08:01:41+00:00",
+  "The Art Newspaper": "2026-12-22T08:01:41+00:00",
+  "Mongabay": "2026-12-22T08:01:41+00:00",
+  "Good News Network Земля": "2026-12-22T08:01:41+00:00",
+  "Good News Network Дети": "2026-12-22T08:01:41+00:00",
+  "Open Culture": "2026-12-22T08:01:41+00:00",
+  "Colossal": "2026-12-22T08:01:41+00:00",
+  "ТАСС": "2026-12-22T08:01:41+00:00",
+  "Лента.ру": "2026-12-22T08:01:41+00:00",
+  "Hi-Tech Mail": "2026-12-22T08:01:41+00:00",
+  "Спортс.ру": "2026-12-22T08:01:41+00:00",
+  "Reasons to be Cheerful": "2026-12-22T08:01:41+00:00",
+  "Good News Network Животные": "2026-12-22T08:01:41+00:00",
+  "ESA": "2026-12-22T08:01:41+00:00",
+  "France 24": "2026-12-22T08:01:41+00:00",
+  "Times of India": "2026-12-22T08:01:41+00:00",
+  "Phys.org": "2026-12-22T08:01:41+00:00",
+  "Medical Xpress": "2026-12-22T08:01:41+00:00",
+  "Naked Science": "2026-12-22T08:01:41+00:00",
+  "Good News Network": "2026-12-22T08:01:41+00:00",
+  "BBC": "2026-12-22T08:01:41+00:00",
+  "BBC Наука": "2026-12-22T08:01:41+00:00",
+  "Al Jazeera": "2026-12-22T08:01:41+00:00",
+  "Deutsche Welle": "2026-12-22T08:01:41+00:00"
+ },
+ "stats": {
+  "2026-12-22": {
+   "Smithsonian": {
+    "seen": 1
+   },
+   "My Modern Met": {
+    "seen": 1
+   },
+   "The Art Newspaper": {
+    "seen": 1
+   },
+   "Mongabay": {
+    "seen": 1
+   },
+   "Good News Network Земля": {
+    "seen": 1
+   },
+   "Good News Network Дети": {
+    "seen": 1,
+    "good": 1
+   },
+   "Open Culture": {
+    "seen": 1
+   },
+   "Colossal": {
+    "seen": 1
+   },
+   "ТАСС": {
+    "seen": 1
+   },
+   "Лента.ру": {
+    "seen": 1
+   },
+   "Hi-Tech Mail": {
+    "seen": 1
+   },
+   "Спортс.ру": {
+    "seen": 1,
+    "posted": 1
+   },
+   "Reasons to be Cheerful": {
+    "seen": 1,
+    "good": 1
+   },
+   "Good News Network Животные": {
+    "seen": 1
+   },
+   "ESA": {
+    "seen": 1
+   },
+   "France 24": {
+    "seen": 1
+   },
+   "Times of India": {
+    "seen": 1
+   },
+   "Phys.org": {
+    "seen": 1
+   },
+   "Medical Xpress": {
+    "seen": 1
+   },
+   "Naked Science": {
+    "seen": 1
+   },
+   "Good News Network": {
+    "seen": 1,
+    "good": 1
+   },
+   "BBC": {
+    "seen": 1
+   },
+   "BBC Наука": {
+    "seen": 1
+   },
+   "Al Jazeera": {
+    "seen": 1
+   },
+   "Deutsche Welle": {
+    "seen": 1
+   }
+  }
+ }
 }
