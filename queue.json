@@ -1699,32 +1699,6 @@
   "queued_at": "2026-12-22T06:33:09+00:00"
  },
  {
-  "id": "https://naked-science.ru/?p=1236065",
-  "title": "В порту Сиракуз нашли новый вид морского слизня и обнаружили моллюска, которого не видели 160 лет",
-  "title_ru": "",
-  "post": "У берегов Сицилии ученые обнаружили 34 вида моллюсков, включая ранее неизвестный науке вид. Также исследователям удалось встретить редкого обитателя, которого не видели в этих водах с 1864 года.",
-  "summary": "На юго-востоке Сицилии ученые обнаружили 34 вида брюхоногих моллюсков. Среди них — ранее неизвестный вид, три могут оказаться новыми для науки видами, а также моллюск, которого не видели с момента его описания в 1864 году. Многие из этих животных попали в Средиземное море из других регионов.",
-  "image": "https://naked-science.ru/wp-content/uploads/2026/12/oo_1857450.jpg",
-  "link": "https://naked-science.ru/article/biology/v-portu-sirakuz-nashli",
-  "source": "Naked Science",
-  "lang": "ru",
-  "category": "наука",
-  "score": 9.0,
-  "fingerprint": "4d400c24506bda6a",
-  "roots": [
-   "виде",
-   "кото",
-   "молл",
-   "морс",
-   "нашл",
-   "обна",
-   "порт",
-   "сира",
-   "слиз"
-  ],
-  "queued_at": "2026-12-22T07:02:34+00:00"
- },
- {
   "id": "news717128491",
   "title": "Mykonos celebrates the enduring legacy of Petros the Pelican, its most famous resident",
   "title_ru": "На греческом Миконосе отметили историю легендарного пеликана",
@@ -2020,5 +1994,120 @@
    "учас"
   ],
   "queued_at": "2026-12-22T09:02:13+00:00"
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=244952",
+  "title": "Congress Clears Way for Pet Shelters to Receive Donations That Would Otherwise Be Thrown Out",
+  "title_ru": "В США разрешили передавать приютам товары с истекающим сроком годности",
+  "post": "Новый федеральный закон защищает бизнес от юридической ответственности при пожертвовании кормов и аксессуаров. Это позволит компаниям направлять излишки продукции на помощь животным вместо утилизации.",
+  "summary": "Animal shelters are celebrating the passage of a bill that clears legal hurdles to donating pet food and other supplies. The federal law will guarantee liability protections for those looking to make good faith donations of expired or second hand products, and will particularly empower large businesses to divert expired goods to those in need. […] The post Congress Clears Way for Pet Shelters to Receive Donations That Would Otherwise Be Thrown Out appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
+  "source": "Good News Network Животные",
+  "lang": "en",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "ef74463162b48df5",
+  "roots": [
+   "годн",
+   "исте",
+   "пере",
+   "прию",
+   "разр",
+   "срок",
+   "това"
+  ],
+  "queued_at": "2026-12-22T09:31:44+00:00"
+ },
+ {
+  "id": "https://naked-science.ru/?p=1236140",
+  "title": "Астрономы выяснили происхождение самой яркой красной новой",
+  "title_ru": "Астрономы объяснили природу самой яркой красной новой звезды",
+  "post": "Астрономы разгадали загадку необычайно яркой вспышки, произошедшей в 2021 году. Выяснилось, что она была вызвана редким типом слияния звезд, который оказался гораздо мощнее, чем предполагали существующие модели для красных новых звезд.",
+  "summary": "Вспышки, возникающие при слиянии звезд, в норме намного менее яркие, чем взрывы сверхновых. Но осенью 2021 года астрономы зарегистрировали событие, сломавшее эту норму — как минимум для красных новых.",
+  "image": "https://naked-science.ru/wp-content/uploads/2026/12/nova-1-.jpg",
+  "link": "https://naked-science.ru/article/astronomy/vyyasnili-proishozhdenie-sa",
+  "source": "Naked Science",
+  "lang": "ru",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "8319e8ba2df05f65",
+  "roots": [
+   "астр",
+   "звез",
+   "крас",
+   "ново",
+   "объя",
+   "прир",
+   "само",
+   "ярко"
+  ],
+  "queued_at": "2026-12-22T09:31:44+00:00"
+ },
+ {
+  "id": "https://www.smithsonianmag.com/smart-news/see-the-worlds-smallest-christmas-tree-a-single-molecule-made-of-56-atoms-that-twinkles-thanks-to-quantum-physics-180990086/",
+  "title": "See the World's Smallest Christmas Tree, a Single Molecule Made of 56 Atoms That Twinkles Thanks to Quantum Physics",
+  "title_ru": "Ученые собрали новогоднюю елку из 56 атомов",
+  "post": "Разглядеть конструкцию можно только под микроскопом. При смене напряжения в приборе молекула меняет квантовые состояния, имитируя мерцание праздничных огней.",
+  "summary": "The Christmascene molecule can only be seen with specialized tools. Changing the voltage between a microscope's tip and the structure can reveal different quantum states, which, when each is represented by a distinct color, make the tiny tree \"light up\"",
+  "image": "https://th-thumbnailer.cdn-si-edu.com/x5Omnbs-2EDacKQUukp6_62Zqe0=/420x240/filters:focal(1113x562:1114x563)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/99/94/99942fdc-ccb7-4aa3-9b47-7312a8589df1/screenshot_2026-12-18_at_14258pm.png",
+  "link": "https://www.smithsonianmag.com/smart-news/see-the-worlds-smallest-christmas-tree-a-single-molecule-made-of-56-atoms-that-twinkles-thanks-to-quantum-physics-180990086/",
+  "source": "Smithsonian",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "4d802b4ceb8802a2",
+  "roots": [
+   "атом",
+   "ново",
+   "собр"
+  ],
+  "queued_at": "2026-12-22T09:31:44+00:00"
+ },
+ {
+  "id": "9.7470004",
+  "title": "Prince William, Catherine share Christmas message in festive family photos",
+  "title_ru": "Принц и принцесса Уэльские поделились семейными фото к Рождеству",
+  "post": "Принц Уильям и Кейт Миддлтон поделились праздничными фотографиями с семьей и собаками. На снимках, сделанных в лесу, королевская чета запечатлена во время подготовки к Рождеству вместе с детьми.",
+  "summary": "The Prince and Princess of Wales sent season's greetings in a festive social media post Sunday — one which included the two family dogs, who made their Christmas photo debut. The post featured a series of photos in a forest, and included members of the family hauling a large Christmas tree.",
+  "image": "https://i.cbc.ca/ais/9d2a8c02-8c45-46b4-b775-47d9de242a57,1797880454695/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C57%2C626%2C352%29%3B",
+  "link": "https://www.cbc.ca/news/entertainment/will-and-kate-christmas-message-2026-dogs-9.7470004?cmp=rss",
+  "source": "CBC",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "42d92ccffe3d37a4",
+  "roots": [
+   "поде",
+   "прин",
+   "рожд",
+   "семе",
+   "уэль"
+  ],
+  "queued_at": "2026-12-22T09:31:44+00:00"
+ },
+ {
+  "id": "1a7d8eec619a584eb27f4c2ee2ed59e4",
+  "title": "Электромобили научат самостоятельно уезжать из гаража при угрозе пожара",
+  "title_ru": "Электромобили научат самостоятельно покидать гараж при угрозе пожара",
+  "post": "General Motors предложила оснастить электромобили системой автоматического выезда из гаража при угрозе пожара. Если датчики зафиксируют критический нагрев батареи, машина сама откроет ворота и отъедет на безопасное расстояние.",
+  "summary": "При резком скачке температуры батареи автопилот сможет вывести электромобиль из гаража и отогнать его подальше от дома. Для этого бортовую систему предложили связать с приводом гаражных ворот. Автоконцерн General Motors предложил научить электромобили самостоятельно выезжать из гаража при угрозе возгорания батареи . Так можно было бы уберечь дом от пожара, пишет The Drive. Если огонь угрожает самой машине, она тоже сможет уехать в безопасное место. В первом случае сигналом для автопилота станет резкий скачок температуры, который зафиксируют датчики внутри аккумулятора. Чтобы электромобиль мог выехать из закрытого гаража и отъехать подальше от дома, в General Motors предусмотрели возможность связать бортовую систему с приводом гаражных ворот. Заметить пожар снаружи помогут парковочные камеры. Например, если в их поле зрения попадет дым от соседнего автомобиля, автопилот сможет увезти электромобиль с опасного места. Одна из главных задач для автопилота — определить, куда отогнать машину, чтобы в случае пожара огонь не перекинулся на здания и другие автомобили. По мнению автора The Drive, место для такой остановки можно было бы задать заранее, а при маневре учитывать показания датчиков приближения. Самостоятельное движение машины с перегретой батареей тоже сопряжено с риском, отмечает автор. Если по пути огонь быстро распространится, электромобиль может потерять управление и выехать на оживленную дорогу.",
+  "image": "https://resizer.mail.ru/p/aabf414e-0bdf-5f95-9736-18d69565ec62/AQA48VvTdbUYuC020-fDFoe55h3D2wzGfPuHRuZg2BsLFfqOw-vi8kYJSNBf9U-HR2dgTGljRGm-F_SucKlAv4f2c48.jpg",
+  "link": "https://hi-tech.mail.ru/news/164188-general-motors-predlozhila-sposob-zaschitit-dom-ot-pozhara-iz-za/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "77cc6570b70b1be1",
+  "roots": [
+   "гара",
+   "науч",
+   "пожа",
+   "поки",
+   "само",
+   "угро",
+   "элек"
+  ],
+  "queued_at": "2026-12-22T09:31:44+00:00"
  }
 ]
