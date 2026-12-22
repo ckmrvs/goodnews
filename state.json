@@ -2324,7 +2324,38 @@
   "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo#0",
   "https://www.abc.net.au/news/2026-12-22/bbl-record-breaking-century-renegades-sixers-fraser-mcgurk/107530158",
   "06ebabaa-fde9-11f1-8e95-79c528f00357",
-  "https://timesofindia.indiatimes.com/sports/football/offside/offside-2026-the-year-football-lost-its-gods-and-nearly-sold-its-soul/articleshow/136951719.cms"
+  "https://timesofindia.indiatimes.com/sports/football/offside/offside-2026-the-year-football-lost-its-gods-and-nearly-sold-its-soul/articleshow/136951719.cms",
+  "https://tass.ru/mezhdunarodnaya-panorama/28442059",
+  "https://tass.ru/sport/28443037",
+  "https://lenta.ru/news/2026/12/22/zvezda-kazanovy-ushla-iz-zhizni-spustya-neskolko-let-posle-smerti-docheri/",
+  "https://lenta.ru/news/2026/12/22/podrostok-izbil-oskorbivshuyu-mat-rossiyskuyu-shkolnitsu/",
+  "https://www.bbc.co.uk/news/articles/cm5yy961lk41o#0",
+  "https://www.aljazeera.com/?t=1797939463",
+  "https://www.smithsonianmag.com/smart-news/these-two-very-good-dogs-are-sniffing-out-pests-in-museum-collections-they-screened-more-than-25000-items-so-far-180990096/",
+  "https://www.bbc.co.uk/weather/articles/crly5zexykv0o#0",
+  "https://www.theverge.com/?p=1060907",
+  "https://tass.ru/nauka/28443041",
+  "698b511338acc49378e70e16cde8ae73",
+  "https://www.sports.ru/football/1117485397-klopp-ob-igre-s-bolee-silnymi-sopernikami-v-etom-krasota-taktiki-my-op.html",
+  "https://lenta.ru/news/2026/12/22/gollivudskuyu-zvezdu-nulevyh-snyali-na-ulitse-s-otkrytoy-ranoy/",
+  "a534954a-fe09-11f1-9335-8508e5295199",
+  "https://timesofindia.indiatimes.com/india/rajya-sabha-passes-bill-extending-protection-to-unauthorised-delhi-colonies-till-2030/articleshow/136952461.cms",
+  "news717139946",
+  "aHwJV4a5dCn85Z3CEiNiGG",
+  "https://www.bbc.co.uk/news/articles/ck0jjwgley8do#2",
+  "news717143595",
+  "https://www.aljazeera.com/?t=1797927973",
+  "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o#0",
+  "https://www.dw.com/en/australia-says-offshore-cybercriminals-are-behind-series-of-hacks/a-80273372?maca=en-rss-en-all-1573-rdf",
+  "https://www.abc.net.au/news/2026-12-22/driver-dash-cam-caught-pata-bushfire/107528038",
+  "https://www.japantimes.co.jp/article/650632/",
+  "http://www.africanews.com/2026/12/22/irans-guards-claim-missile-strike-on-us-military-base-in-kuwait/",
+  "https://www.smithsonianmag.com/innovation/could-environmental-dna-help-identify-people-at-crime-scenes-180990097/",
+  "https://tass.ru/sport/28443097",
+  "8778fb9775532b8944d26a0189d0d331",
+  "https://www.sports.ru/figure-skating/1117485432-navka-o-kondratyuke-neveroyatno-talantlivyj-sportsmen-no-emu-ne-dayut-.html",
+  "https://lenta.ru/news/2026/12/22/yaponiya-potratit-rekordnuyu-summu-na-voennyh-ssha/",
+  "d382524a-fdfd-11f1-a7ce-5b8bb315bf8b"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -2576,7 +2607,8 @@
   "dc3bc24c344b6f34",
   "56b51ac59ade7614",
   "7e623a64a99d55a0",
-  "d495d7953de8c258"
+  "d495d7953de8c258",
+  "7ba7eab16d72b9d6"
  ],
  "published": [
   {
@@ -4066,6 +4098,14 @@
    "score": 9.0,
    "category": "спорт",
    "at": "2026-12-22T13:01:47+00:00"
+  },
+  {
+   "title": "Астрономы нашли древнюю звезду, раскрывающую тайны рождения Вселенной",
+   "link": "https://www.space.com/astronomy/stars/this-newly-discovered-ancient-star-is-a-mysterious-christmas-present-for-astronomers",
+   "source": "Space.com",
+   "score": 8.0,
+   "category": "космос",
+   "at": "2026-12-22T13:31:23+00:00"
   }
  ],
  "published_roots": [
@@ -6205,11 +6245,21 @@
    "матч",
    "помо",
    "сопе"
+  ],
+  [
+   "астр",
+   "всел",
+   "древ",
+   "звез",
+   "нашл",
+   "раск",
+   "рожд",
+   "тайн"
   ]
  ],
- "last_category": "спорт",
+ "last_category": "космос",
  "served": {
-  "Smithsonian": "2026-12-22T09:31:44+00:00",
+  "Smithsonian": "2026-12-22T13:31:22+00:00",
   "My Modern Met": "2026-12-22T12:31:32+00:00",
   "The Art Newspaper": "2026-12-22T12:01:41+00:00",
   "Mongabay": "2026-12-22T12:31:32+00:00",
@@ -6217,39 +6267,39 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-22T10:31:32+00:00",
   "Colossal": "2026-12-22T12:31:32+00:00",
-  "ТАСС": "2026-12-22T13:01:45+00:00",
-  "Лента.ру": "2026-12-22T13:01:45+00:00",
-  "Hi-Tech Mail": "2026-12-22T13:01:45+00:00",
-  "Спортс.ру": "2026-12-22T13:01:45+00:00",
+  "ТАСС": "2026-12-22T13:31:22+00:00",
+  "Лента.ру": "2026-12-22T13:31:22+00:00",
+  "Hi-Tech Mail": "2026-12-22T13:31:22+00:00",
+  "Спортс.ру": "2026-12-22T13:31:22+00:00",
   "Reasons to be Cheerful": "2026-12-22T09:31:44+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
-  "France 24": "2026-12-22T13:01:45+00:00",
-  "Times of India": "2026-12-22T13:01:45+00:00",
-  "Phys.org": "2026-12-22T13:01:45+00:00",
-  "Medical Xpress": "2026-12-22T13:01:45+00:00",
+  "France 24": "2026-12-22T13:31:22+00:00",
+  "Times of India": "2026-12-22T13:31:22+00:00",
+  "Phys.org": "2026-12-22T13:31:22+00:00",
+  "Medical Xpress": "2026-12-22T13:31:22+00:00",
   "Naked Science": "2026-12-22T13:01:45+00:00",
   "Good News Network": "2026-12-22T12:31:32+00:00",
-  "BBC": "2026-12-22T13:01:45+00:00",
-  "BBC Наука": "2026-12-22T12:01:41+00:00",
-  "Al Jazeera": "2026-12-22T13:01:45+00:00",
-  "Deutsche Welle": "2026-12-22T13:01:45+00:00",
-  "BBC Sport": "2026-12-22T13:01:45+00:00",
+  "BBC": "2026-12-22T13:31:22+00:00",
+  "BBC Наука": "2026-12-22T13:31:22+00:00",
+  "Al Jazeera": "2026-12-22T13:31:22+00:00",
+  "Deutsche Welle": "2026-12-22T13:31:22+00:00",
+  "BBC Sport": "2026-12-22T13:31:22+00:00",
   "N+1": "2026-12-22T10:31:32+00:00",
   "CBC": "2026-12-22T10:31:32+00:00",
-  "ABC Australia": "2026-12-22T13:01:45+00:00",
-  "The Japan Times": "2026-12-22T13:01:45+00:00",
-  "Africanews": "2026-12-22T13:01:45+00:00",
+  "ABC Australia": "2026-12-22T13:31:22+00:00",
+  "The Japan Times": "2026-12-22T13:31:22+00:00",
+  "Africanews": "2026-12-22T13:31:22+00:00",
   "Science Daily": "2026-12-22T08:31:25+00:00",
   "NASA": "2026-12-22T10:31:32+00:00",
-  "Space.com": "2026-12-22T13:01:45+00:00",
-  "The Verge": "2026-12-22T12:31:32+00:00"
+  "Space.com": "2026-12-22T13:31:22+00:00",
+  "The Verge": "2026-12-22T13:31:22+00:00"
  },
  "stats": {
   "2026-12-22": {
    "Smithsonian": {
-    "seen": 4,
-    "good": 1
+    "seen": 6,
+    "good": 2
    },
    "My Modern Met": {
     "seen": 10,
@@ -6283,20 +6333,20 @@
     "good": 1
    },
    "ТАСС": {
-    "seen": 13,
+    "seen": 15,
     "good": 4
    },
    "Лента.ру": {
-    "seen": 12,
+    "seen": 14,
     "good": 3
    },
    "Hi-Tech Mail": {
-    "seen": 13,
-    "good": 4,
+    "seen": 15,
+    "good": 5,
     "posted": 1
    },
    "Спортс.ру": {
-    "seen": 16,
+    "seen": 18,
     "posted": 1
    },
    "Reasons to be Cheerful": {
@@ -6313,19 +6363,19 @@
     "good": 2
    },
    "France 24": {
-    "seen": 10,
+    "seen": 12,
     "good": 2
    },
    "Times of India": {
-    "seen": 12
+    "seen": 13
    },
    "Phys.org": {
-    "seen": 8,
+    "seen": 9,
     "posted": 1,
     "good": 4
    },
    "Medical Xpress": {
-    "seen": 10,
+    "seen": 11,
     "good": 1
    },
    "Naked Science": {
@@ -6339,20 +6389,20 @@
     "posted": 1
    },
    "BBC": {
-    "seen": 11
+    "seen": 12
    },
    "BBC Наука": {
-    "seen": 7,
+    "seen": 8,
     "good": 3
    },
    "Al Jazeera": {
-    "seen": 9
+    "seen": 10
    },
    "Deutsche Welle": {
-    "seen": 9
+    "seen": 10
    },
    "BBC Sport": {
-    "seen": 13
+    "seen": 14
    },
    "N+1": {
     "seen": 3,
@@ -6363,14 +6413,14 @@
     "good": 1
    },
    "ABC Australia": {
-    "seen": 9,
+    "seen": 10,
     "good": 1
    },
    "The Japan Times": {
-    "seen": 10
+    "seen": 11
    },
    "Africanews": {
-    "seen": 8
+    "seen": 9
    },
    "Science Daily": {
     "seen": 1
@@ -6380,10 +6430,12 @@
     "good": 1
    },
    "Space.com": {
-    "seen": 9
+    "seen": 10,
+    "good": 1,
+    "posted": 1
    },
    "The Verge": {
-    "seen": 7
+    "seen": 8
    }
   }
  },

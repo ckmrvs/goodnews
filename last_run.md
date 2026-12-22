@@ -1,19 +1,19 @@
-# Последний запуск — 22.12.2026 16:01 МСК
+# Последний запуск — 22.12.2026 16:31 МСК
 
-- собрано свежих новостей: 864
-- отсеяно: уже видели — 355, стоп-слово — 3, дубль — 16
-- дошло до оценки: 490
+- собрано свежих новостей: 873
+- отсеяно: уже видели — 362, стоп-слово — 6, дубль — 24
+- дошло до оценки: 481
 - модель: gemini-3.1-flash-lite, оценено 25
-- добавлено в очередь: 4
-- опубликовано: 1, осталось в запасе: 116
+- добавлено в очередь: 3
+- опубликовано: 1, осталось в запасе: 118
 
 ## Что опубликовано
 
-- **Мальчик помог сопернику во время баскетбольного матча** (My Modern Met, спорт) — категория «спорт» по очереди
+- **Астрономы нашли древнюю звезду, раскрывающую тайны рождения Вселенной** (Space.com, космос) — категория «космос» по очереди
 
 ## Запас по категориям
 
-общество — 33, наука — 27, медицина — 15, технологии — 13, животные — 13, космос — 6, природа — 4, спорт — 3, культура — 2
+общество — 33, наука — 27, медицина — 15, технологии — 14, животные — 14, космос — 6, природа — 4, спорт — 3, культура — 2
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -66,31 +66,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | Инженеры предложили построить на Луне жилую пирамиду из реголита | Hi-Tech Mail | Интересное инженерное решение для освоения космоса. |
-| 8 | Жительница Якутии помогла замерзшему корейскому блогеру и прославилась | Лента.ру | Добрая история о человеческой отзывчивости. |
-| 7 | Открытие ученых РФ повысит надежность имплантов, стимулирующих рост костей | ТАСС | Полезное прикладное исследование в медицине, повышающее качество имплантов. |
-| 7 | Renegades's Fraser-McGurk hits 32-ball century to break BBL record | ABC Australia | Спортивный рекорд, интересное достижение. |
-| 6 | Hotter and cooler temperatures determine when trees leaf and bloom | Phys.org | Любопытное исследование о влиянии климата на природу. |
-| 6 | Hikone Castle in Shiga Prefecture to be nominated as World Cultural Heritage site | The Japan Times | Культурное событие, номинация на статус наследия ЮНЕСКО. |
-| 5 | Стресс-тест за несколько часов выявил слабые мембраны промышленных накопителей энерги | Naked Science | Узкоспециализированная техническая новость о тестировании компонентов. |
-| 5 | New report calls for classifying foods by how they're made, not just what's in them | Medical Xpress | Дискуссия экспертов, не является свершившимся событием. |
-| 4 | За пределами технологий: какую роль сыграли ИТ-сообщества в 2026 году | Hi-Tech Mail | Нейтральная аналитическая статья о профессиональных сообществах, не является нов |
-| 4 | Winter solstice 2026 marks the shortest day of the year in the Northern Hemisphere to | Space.com | Астрономический факт, не является новостью. |
-| 4 | В Роскачестве поддержали закон о квоте вин РФ в магазинах и ресторанах в 20% | ТАСС | Административная новость, поддержка квот. |
-| 4 | UN Security Council picks interim chief | France 24 | Назначение чиновника, нейтральная новость. |
-| 3 | ‘I let you down’: Nvidia CEO Jensen Huang apologises to staff in year-end note | Times of India | Корпоративный скандал и извинения руководителя. |
-| 3 | Buying salmon? Here's what the label doesn't tell you | Deutsche Welle | Предупреждение потребителям, не является хорошей новостью. |
-| 3 | Глава ФНЛ Измайлов о Fan ID в Первой лиге: «Решение принимается не лигой и даже не фе | Спортс.ру | Обсуждение административных ограничений в спорте. |
-| 3 | 2026: The year football lost its gods and nearly sold its soul | Times of India | Итоговый обзор года, не является новостью. |
-| 2 | Ротенберг о том, что Юрзинов предложил сделать его главой всех сборных России: «Влади | Спортс.ру | Спортивная политика и цитаты функционеров. |
-| 2 | Бывший вице-премьер оказался замешан в афере под видом сбора помощи бойцам СВО | Лента.ру | Криминальная хроника. |
-| 2 | New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda | BBC | Политика и международные отношения. |
-| 2 | Breaking: Leave now bushfire warning for Launceston suburb | ABC Australia | Предупреждение об опасности и эвакуация. |
-| 2 | US House approves chip export controls | France 24 | Политика и торговые ограничения. |
-| 2 | Legia Warsaw fans sentenced over Villa clashes | BBC Sport | Уголовное дело и беспорядки. |
-| 2 | Migrant recounts ordeal at traffickers’ detention camp on Thai island | Al Jazeera | Криминал и трагическая история. |
-| 2 | South Africa’s top court rejects Zambian victims’ appeal against Anglo American over  | Africanews | Судебный отказ в справедливости, негатив. |
-| 2 | US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child s | BBC | Судебный иск против компании. |
+| 8 | These Two Very Good Dogs Are Sniffing Out Pests in Museum Collections. They've Screen | Smithsonian | Интересная и добрая история о том, как специально обученные собаки помогают сохр |
+| 8 | This newly discovered ancient star is a mysterious Christmas present for astronomers | Space.com | Важное научное открытие, которое помогает понять историю Вселенной. |
+| 7 | Эксперты придумали, как приглушить дорожный шум с помощью датчиков подвески | Hi-Tech Mail | Интересная технология, которая делает жизнь комфортнее. |
+| 6 | Christmas Eve supermoon to light up UK night sky | BBC Наука | Красивое астрономическое событие, которое интересно широкой аудитории. |
+| 5 | Создан универсальный тест для сравнения геномных нейросетей | ТАСС | Нейтральная новость о разработке, польза которой понятна только специалистам. |
+| 5 | Could Environmental DNA Help Identify People at Crime Scenes? | Smithsonian | Любопытная технология, но пока на стадии тестирования, не является свершившимся  |
+| 4 | Approaches to supporting student success among nontraditional learners | Phys.org | Узкоспециальное исследование об образовании, не является новостью. |
+| 3 | Клопп об игре с более сильными соперниками: «В этом красота тактики: мы опускаем их д | Спортс.ру | Цитата тренера о тактике и уровне игроков, не является хорошей новостью. |
+| 3 | Rajya Sabha passes bill extending protection to unauthorised Delhi colonies till 2030 | Times of India | Административное решение, бюрократия, не является хорошей новостью. |
+| 3 | Real Madrid's Bellingham given freedom of Dudley | BBC Sport | Церемониальное событие, не является значимой хорошей новостью. |
+| 3 | Conversations with friends, parents shape young athletes' views on performance-enhanc | Medical Xpress | Предупреждение о влиянии окружения на спортсменов, не является хорошей новостью. |
+| 3 | DeVito snatches crucial late win for Patriots at Chiefs | The Japan Times | Рядовой спортивный результат, трансферы и матчи не подходят. |
+| 2 | Google admits AI search is making ‘far fewer people’ visit websites | The Verge | Негативная новость о бизнесе и технологиях, не подходит для канала с хорошими но |
+| 2 | Ethereum обгонит Bitcoin и другие сценарии рынка криптовалют 2027 года | Hi-Tech Mail | Биржевые прогнозы и финансовые спекуляции не являются хорошими новостями. |
+| 2 | US pacific northwest hit by snowstorm | France 24 | Стихийное бедствие, разрушения, отмена рейсов — негативная новость. |
+| 2 | China warns the US over threats to Cuba. What can it do? | Al Jazeera | Политика и международные конфликты. |
+| 2 | Australia says 'offshore' cybercriminals are behind series of hacks | Deutsche Welle | Киберпреступность и хакерские атаки. |
+| 2 | Storms blow across SA as Riverland fires remains uncontrolled | ABC Australia | Природные пожары — негативная новость. |
+| 2 | Чемпионка мира по ММА Кузнецова временно отстранена за допинг | ТАСС | Допинговый скандал, негатив. |
+| 2 | Навка о Кондратюке: «Невероятно талантливый спортсмен, но ему не дают выступать на ме | Спортс.ру | Политика в спорте, жалобы, негатив. |
+| 2 | Япония потратит рекордную сумму на американских военных | Лента.ру | Военные расходы, политика. |
+| 2 | Increasing data breaches in France | France 24 | Утечки данных, киберпреступность. |
+| 1 | Голливудскую звезду нулевых сняли на улице с открытой раной | Лента.ру | Желтая пресса, негатив, обсуждение внешности. |
+| 1 | Iran blames US for deadly drone strike in Iraq | BBC | Военный конфликт, гибель людей. |
+| 1 | Iran's Guards claim missile strike on US military base in Kuwait | Africanews | Военная тематика, конфликт. |
 
 </details>
 
@@ -98,42 +98,42 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Hi-Tech Mail | 50 | 13 | 4 | 1 |
-| ТАСС | 100 | 13 | 4 | 0 |
+| Hi-Tech Mail | 50 | 15 | 5 | 1 |
+| ТАСС | 100 | 15 | 4 | 0 |
 | Good News Network | 8 | 7 | 4 | 1 |
-| Phys.org | 30 | 8 | 4 | 1 |
+| Phys.org | 30 | 9 | 4 | 1 |
 | Mongabay | 15 | 9 | 4 | 1 |
-| Лента.ру | 200 | 12 | 3 | 0 |
-| BBC Наука | 16 | 7 | 3 | 0 |
+| Лента.ру | 200 | 14 | 3 | 0 |
+| BBC Наука | 17 | 8 | 3 | 0 |
 | Good News Network Животные | 2 | 4 | 3 | 1 |
 | My Modern Met | 10 | 10 | 3 | 2 |
 | Naked Science | 16 | 6 | 2 | 1 |
 | Reasons to be Cheerful | 4 | 4 | 2 | 0 |
-| France 24 | 24 | 10 | 2 | 0 |
+| France 24 | 24 | 12 | 2 | 0 |
 | ESA | 9 | 9 | 2 | 0 |
 | Good News Network Дети | 3 | 2 | 2 | 1 |
+| Smithsonian | 10 | 6 | 2 | 0 |
 | N+1 | 10 | 3 | 1 | 0 |
 | CBC | 12 | 4 | 1 | 0 |
-| ABC Australia | 25 | 9 | 1 | 0 |
-| Medical Xpress | 30 | 10 | 1 | 0 |
+| ABC Australia | 25 | 10 | 1 | 0 |
+| Medical Xpress | 30 | 11 | 1 | 0 |
 | NASA | 10 | 5 | 1 | 0 |
+| Space.com | 12 | 10 | 1 | 1 |
 | Good News Network Земля | 2 | 2 | 1 | 0 |
-| Smithsonian | 9 | 4 | 1 | 0 |
 | The Art Newspaper | 8 | 7 | 1 | 1 |
 | Colossal | 10 | 10 | 1 | 0 |
 | Такие дела | 0 | 0 | 0 | 0 |
-| BBC | 22 | 11 | 0 | 0 |
-| Al Jazeera | 25 | 9 | 0 | 0 |
-| Deutsche Welle | 21 | 9 | 0 | 0 |
-| The Japan Times | 30 | 10 | 0 | 0 |
-| Times of India | 45 | 12 | 0 | 0 |
-| Africanews | 23 | 8 | 0 | 0 |
+| BBC | 27 | 12 | 0 | 0 |
+| Al Jazeera | 25 | 10 | 0 | 0 |
+| Deutsche Welle | 21 | 10 | 0 | 0 |
+| The Japan Times | 30 | 11 | 0 | 0 |
+| Times of India | 45 | 13 | 0 | 0 |
+| Africanews | 25 | 9 | 0 | 0 |
 | Science Daily | 5 | 1 | 0 | 0 |
-| Science Daily Здоровье | 3 | 0 | 0 | 0 |
-| Space.com | 11 | 9 | 0 | 0 |
-| The Verge | 10 | 7 | 0 | 0 |
-| BBC Sport | 43 | 13 | 0 | 0 |
-| Спортс.ру | 20 | 16 | 0 | 1 |
+| Science Daily Здоровье | 2 | 0 | 0 | 0 |
+| The Verge | 10 | 8 | 0 | 0 |
+| BBC Sport | 43 | 14 | 0 | 0 |
+| Спортс.ру | 20 | 18 | 0 | 1 |
 | Open Culture | 3 | 2 | 0 | 0 |
 
 </details>

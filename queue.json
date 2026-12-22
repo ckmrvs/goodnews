@@ -2634,5 +2634,51 @@
    "реко"
   ],
   "queued_at": "2026-12-22T13:01:45+00:00"
+ },
+ {
+  "id": "https://www.smithsonianmag.com/smart-news/these-two-very-good-dogs-are-sniffing-out-pests-in-museum-collections-they-screened-more-than-25000-items-so-far-180990096/",
+  "title": "These Two Very Good Dogs Are Sniffing Out Pests in Museum Collections. They've Screened More Than 25,000 Items So Far",
+  "title_ru": "Собаки-ищейки помогают спасать музейные экспонаты от вредителей",
+  "post": "В музеях Смитсоновского института работают необычные сотрудники — собаки Тарли и Стэн. Они натренированы находить вредителей, которые портят исторические ткани, шерсть и мех, и уже проверили более 25 тысяч предметов коллекции.",
+  "summary": "Tarlie and Stan have been trained to detect pheromones emitted by the larvae of carpet beetles and webbing clothes moths, which feed on protein-rich materials like wool, fur, feathers, silk, leather and taxidermy animals",
+  "image": "https://th-thumbnailer.cdn-si-edu.com/2D0ZLYzjiE75IKnCFMdmhnvWgrQ=/420x240/filters:focal(2848x1899:2849x1900)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/df/f5/dff5cf3e-238b-404f-9442-85d25ff6fa5d/261106_detectordog-14.jpg",
+  "link": "https://www.smithsonianmag.com/smart-news/these-two-very-good-dogs-are-sniffing-out-pests-in-museum-collections-they-screened-more-than-25000-items-so-far-180990096/",
+  "source": "Smithsonian",
+  "lang": "en",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "c17205cfe6308678",
+  "roots": [
+   "вред",
+   "ищей",
+   "музе",
+   "помо",
+   "соба",
+   "спас"
+  ],
+  "queued_at": "2026-12-22T13:31:22+00:00"
+ },
+ {
+  "id": "8778fb9775532b8944d26a0189d0d331",
+  "title": "Эксперты придумали, как приглушить дорожный шум с помощью датчиков подвески",
+  "title_ru": "Новая технология поможет сделать поездки в машине тише",
+  "post": "Инженеры разработали систему, которая улавливает вибрации от дороги и подавляет шум в салоне с помощью аудиосистемы. Технология позволяет сделать поездки в автомобиле значительно тише.",
+  "summary": "Датчики в шаровых опорах улавливают вибрации от дороги, а штатная аудиосистема воспроизводит звук в противофазе с гулом. По данным ZF, так можно снизить уровень шума более чем на 5 дБ. Производитель автокомпонентов ZF представил функцию Road Noise Control, которая помогает приглушить дорожный шум в салоне автомобиля. Для этого она использует датчики в шаровых опорах подвески и штатную аудиосистему, сообщает The Drive . По данным ZF, технология позволяет снизить уровень шума более чем на 5 дБ. Шаровая опора — это подвижный шарнир, который соединяет поворотный кулак колеса с рычагом подвески. В шаровой палец инженеры ZF встроили магнит, а измерительную электронику герметично закрыли в корпусе опоры. В датчики Smart Chassis Sensor нового поколения инженеры добавили трехосевой акселерометр. Акселерометр улавливает вибрации от дороги в диапазоне от 20 до 500 Гц. По этим данным бортовой компьютер определяет частоту и громкость гула в салоне. Затем через динамики аудиосистемы он воспроизводит звук в противофазе с гулом. Звуковые волны частично гасят друг друга. Как отмечает The Drive, такая функция может быть особенно полезна в электромобилях. В отсутствие звука двигателя внутреннего сгорания в салоне отчетливее слышен шум шин и дороги. Первым серийным автомобилем с датчиками Smart Chassis Sensor стал электромобиль Cadillac Celestiq 2025 модельного года. Датчики установлены на всех четырех колесах и отслеживают их вертикальные перемещения и дорожный просвет. Эти данные используют активные амортизаторы, система контроля кренов и автоматический корректор фар.",
+  "image": "https://resizer.mail.ru/p/c80664cb-58bf-5a44-9cdf-40e38db4e67d/AQAK7Ji6swECcWZXNncLTrWFqEMUcZ1RtdjX1d1G_PCTtK11CqcWG3lZcgDCv8oGZUFOjzM1kyL0KdsTDFMMxRaBgfc.jpg",
+  "link": "https://hi-tech.mail.ru/news/164257-zf-pridumala-kak-priglushit-dorozhnyi-shum-s-pomoschyu-datchikov/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "336bc6f2c58e90c6",
+  "roots": [
+   "маши",
+   "нова",
+   "поез",
+   "помо",
+   "сдел",
+   "техн"
+  ],
+  "queued_at": "2026-12-22T13:31:22+00:00"
  }
 ]
