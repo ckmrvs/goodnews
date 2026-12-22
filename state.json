@@ -2761,7 +2761,38 @@
   "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo#0",
   "news717175622",
   "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf",
-  "9.7470044"
+  "9.7470044",
+  "https://tass.ru/proisshestviya/28444313",
+  "https://lenta.ru/news/2026/12/23/long-afini/",
+  "https://www.abc.net.au/news/2026-12-23/beruit-blast-indictment-50-officials-of-murder/107530478",
+  "https://www.abc.net.au/news/2026-12-23/ryan-bayldon-lumsden-murder-trial-not-guilty/107529606",
+  "news717177001",
+  "https://www.sports.ru/hockey/1117486467-orexovskij-o-21-vstrechi-dinamo-so-spartakom-vsegda-emoczionalnye-ponr.html",
+  "https://www.smithsonianmag.com/smart-news/archaeologists-in-egypt-unearthed-a-3200-year-old-burial-shaft-and-three-sarcophagi-linked-to-the-royal-family-of-ramses-ii-180990106/",
+  "https://www.sports.ru/basketball/1117485474-nba-golden-stejt-primet-dallas-oklaxoma-sygraet-s-detrojtom.html",
+  "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo#12",
+  "https://news.mongabay.com/?p=340280",
+  "wLDj7db2Nr8q7cvgMrsXWP",
+  "news717175441",
+  "97bde31de5c738996fb967ede4c6e8fb",
+  "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf",
+  "news717173581",
+  "https://tass.ru/politika/28444301",
+  "https://www.bbc.co.uk/news/articles/ck799nqplw8eo#1",
+  "https://www.abc.net.au/news/2026-12-23/detection-dogs-to-help-slow-spread-of-shot-hole-borer/107497610",
+  "https://timesofindia.indiatimes.com/india/government-summons-meta-over-takedown-of-fb-insta-posts/articleshow/136962572.cms",
+  "https://www.bbc.co.uk/news/videos/cq988yn96773o#0",
+  "https://www.aljazeera.com/?t=1797968297",
+  "https://lenta.ru/news/2026/12/23/stalo-izvestno-o-trudnostyah-vsu-iz-za-razrushennyh-mostov-v-zaporozhie/",
+  "9.7472136",
+  "https://www.japantimes.co.jp/article/650616/",
+  "4be180c0-fe45-11f1-a7f3-b30db70da5a9",
+  "https://www.sports.ru/basketball/1117484847-evroliga-beshiktash-primet-fenerbaxche-xapoel-tel-aviv-sygraet-s-parti.html",
+  "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o#3",
+  "https://news.mongabay.com/?post_type=podcasts&p=340353",
+  "news717175802",
+  "f07d4a9e8b13e489be49fb8e097e9c67",
+  "news717160261"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -3028,7 +3059,8 @@
   "c70d926afbadcc50",
   "f61f3c3001178df9",
   "e748e09b5d8ef6bb",
-  "cc10c7b83a37dd7a"
+  "cc10c7b83a37dd7a",
+  "e8067c912eb33d31"
  ],
  "published": [
   {
@@ -4638,6 +4670,14 @@
    "score": 7.0,
    "category": "культура",
    "at": "2026-12-22T21:02:03+00:00"
+  },
+  {
+   "title": "Найден способ очистки мозга от бляшек при Альцгеймере",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+   "source": "Science Daily",
+   "score": 10.0,
+   "category": "медицина",
+   "at": "2026-12-22T21:32:04+00:00"
   }
  ],
  "published_roots": [
@@ -6889,51 +6929,59 @@
    "петр",
    "пода",
    "редк"
+  ],
+  [
+   "альц",
+   "бляш",
+   "мозг",
+   "найд",
+   "очис",
+   "спос"
   ]
  ],
- "last_category": "культура",
+ "last_category": "медицина",
  "served": {
-  "Smithsonian": "2026-12-22T20:31:27+00:00",
+  "Smithsonian": "2026-12-22T21:31:52+00:00",
   "My Modern Met": "2026-12-22T20:31:27+00:00",
   "The Art Newspaper": "2026-12-22T19:31:39+00:00",
-  "Mongabay": "2026-12-22T19:31:39+00:00",
+  "Mongabay": "2026-12-22T21:31:52+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-22T10:31:32+00:00",
   "Colossal": "2026-12-22T19:31:39+00:00",
-  "ТАСС": "2026-12-22T21:02:00+00:00",
-  "Лента.ру": "2026-12-22T21:02:00+00:00",
-  "Hi-Tech Mail": "2026-12-22T21:02:00+00:00",
-  "Спортс.ру": "2026-12-22T21:02:00+00:00",
+  "ТАСС": "2026-12-22T21:31:52+00:00",
+  "Лента.ру": "2026-12-22T21:31:52+00:00",
+  "Hi-Tech Mail": "2026-12-22T21:31:52+00:00",
+  "Спортс.ру": "2026-12-22T21:31:52+00:00",
   "Reasons to be Cheerful": "2026-12-22T09:31:44+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
-  "France 24": "2026-12-22T21:02:00+00:00",
-  "Times of India": "2026-12-22T21:02:00+00:00",
-  "Phys.org": "2026-12-22T21:02:00+00:00",
-  "Medical Xpress": "2026-12-22T21:02:00+00:00",
+  "France 24": "2026-12-22T21:31:52+00:00",
+  "Times of India": "2026-12-22T21:31:52+00:00",
+  "Phys.org": "2026-12-22T21:31:52+00:00",
+  "Medical Xpress": "2026-12-22T21:31:52+00:00",
   "Naked Science": "2026-12-22T20:01:45+00:00",
   "Good News Network": "2026-12-22T20:01:45+00:00",
-  "BBC": "2026-12-22T21:02:00+00:00",
-  "BBC Наука": "2026-12-22T21:02:00+00:00",
-  "Al Jazeera": "2026-12-22T21:02:00+00:00",
-  "Deutsche Welle": "2026-12-22T21:02:00+00:00",
-  "BBC Sport": "2026-12-22T21:02:00+00:00",
+  "BBC": "2026-12-22T21:31:52+00:00",
+  "BBC Наука": "2026-12-22T21:31:52+00:00",
+  "Al Jazeera": "2026-12-22T21:31:52+00:00",
+  "Deutsche Welle": "2026-12-22T21:31:52+00:00",
+  "BBC Sport": "2026-12-22T21:31:52+00:00",
   "N+1": "2026-12-22T20:01:45+00:00",
-  "CBC": "2026-12-22T21:02:00+00:00",
-  "ABC Australia": "2026-12-22T21:02:00+00:00",
-  "The Japan Times": "2026-12-22T21:02:00+00:00",
+  "CBC": "2026-12-22T21:31:52+00:00",
+  "ABC Australia": "2026-12-22T21:31:52+00:00",
+  "The Japan Times": "2026-12-22T21:31:52+00:00",
   "Africanews": "2026-12-22T21:02:00+00:00",
   "Science Daily": "2026-12-22T19:01:42+00:00",
   "NASA": "2026-12-22T21:02:00+00:00",
-  "Space.com": "2026-12-22T19:31:39+00:00",
+  "Space.com": "2026-12-22T21:31:52+00:00",
   "The Verge": "2026-12-22T20:01:45+00:00",
   "Science Daily Здоровье": "2026-12-22T16:01:48+00:00"
  },
  "stats": {
   "2026-12-22": {
    "Smithsonian": {
-    "seen": 11,
+    "seen": 12,
     "good": 3,
     "posted": 1
    },
@@ -6948,8 +6996,8 @@
     "posted": 1
    },
    "Mongabay": {
-    "seen": 14,
-    "good": 6,
+    "seen": 16,
+    "good": 7,
     "posted": 2
    },
    "Good News Network Земля": {
@@ -6970,21 +7018,21 @@
     "good": 1
    },
    "ТАСС": {
-    "seen": 38,
+    "seen": 39,
     "good": 7,
     "posted": 2
    },
    "Лента.ру": {
-    "seen": 33,
+    "seen": 34,
     "good": 4
    },
    "Hi-Tech Mail": {
-    "seen": 40,
-    "good": 9,
+    "seen": 42,
+    "good": 11,
     "posted": 3
    },
    "Спортс.ру": {
-    "seen": 40,
+    "seen": 42,
     "posted": 1
    },
    "Reasons to be Cheerful": {
@@ -7001,21 +7049,21 @@
     "good": 2
    },
    "France 24": {
-    "seen": 26,
+    "seen": 27,
     "good": 3,
     "posted": 1
    },
    "Times of India": {
-    "seen": 35,
+    "seen": 36,
     "good": 2
    },
    "Phys.org": {
-    "seen": 27,
+    "seen": 29,
     "posted": 2,
-    "good": 9
+    "good": 10
    },
    "Medical Xpress": {
-    "seen": 33,
+    "seen": 35,
     "good": 9,
     "posted": 1
    },
@@ -7030,37 +7078,37 @@
     "posted": 2
    },
    "BBC": {
-    "seen": 26
+    "seen": 27
    },
    "BBC Наука": {
-    "seen": 11,
+    "seen": 12,
     "good": 3
    },
    "Al Jazeera": {
-    "seen": 23,
+    "seen": 24,
     "good": 1
    },
    "Deutsche Welle": {
-    "seen": 25,
+    "seen": 26,
     "good": 1
    },
    "BBC Sport": {
-    "seen": 29
+    "seen": 31
    },
    "N+1": {
     "seen": 6,
     "good": 1
    },
    "CBC": {
-    "seen": 13,
+    "seen": 14,
     "good": 1
    },
    "ABC Australia": {
-    "seen": 24,
-    "good": 3
+    "seen": 25,
+    "good": 4
    },
    "The Japan Times": {
-    "seen": 24
+    "seen": 25
    },
    "Africanews": {
     "seen": 23,
@@ -7068,14 +7116,15 @@
    },
    "Science Daily": {
     "seen": 7,
-    "good": 6
+    "good": 6,
+    "posted": 1
    },
    "NASA": {
     "seen": 8,
     "good": 3
    },
    "Space.com": {
-    "seen": 16,
+    "seen": 17,
     "good": 1,
     "posted": 1
    },

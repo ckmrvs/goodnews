@@ -25,29 +25,6 @@
   "queued_at": "2026-12-22T20:01:45+00:00"
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
-  "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
-  "title_ru": "Найден способ очистки мозга от бляшек при Альцгеймере",
-  "post": "Ученые обнаружили механизм, позволяющий мозгу самостоятельно очищаться от опасных бляшек. Открытие, сделанное на примере мышей, может стать основой для новых методов терапии, сохраняющих когнитивные функции человека.",
-  "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "медицина",
-  "score": 10.0,
-  "fingerprint": "e8067c912eb33d31",
-  "roots": [
-   "альц",
-   "бляш",
-   "мозг",
-   "найд",
-   "очис",
-   "спос"
-  ],
-  "queued_at": "2026-12-22T19:01:42+00:00"
- },
- {
   "id": "news717171302",
   "title": "Blood markers point to a new way to assess pulmonary hypertension risk",
   "title_ru": "Новый метод ранней диагностики легочной гипертензии",
@@ -411,6 +388,50 @@
    "givi"
   ],
   "queued_at": "2026-12-21T05:32:13+00:00"
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-23/detection-dogs-to-help-slow-spread-of-shot-hole-borer/107497610",
+  "title": "Man's best friend to detect tree-killing pest in world-first",
+  "title_ru": "Собаки помогут спасать деревья от вредителей",
+  "post": "Специально обученные собаки помогают искать жуков-вредителей, которые уничтожают деревья. Это первый в мире опыт использования животных для борьбы с этим конкретным видом насекомых.",
+  "summary": "As experts try to find new ways of containing the shot-hole borer beetle, man's best friend has been called up to slow the spread of the tree-killing pest in a world-first approach.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/53e77b074450efc1dd41890766624065?impolicy=wcms_crop_resize&cropH=3942&cropW=7008&xPos=0&yPos=365&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-23/detection-dogs-to-help-slow-spread-of-shot-hole-borer/107497610",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "22528ce8d54fb03d",
+  "roots": [
+   "вред",
+   "дере",
+   "помо",
+   "соба",
+   "спас"
+  ],
+  "queued_at": "2026-12-22T21:31:52+00:00"
+ },
+ {
+  "id": "f07d4a9e8b13e489be49fb8e097e9c67",
+  "title": "Астероид Фаэтон: почему у него голубой цвет и откуда берется хвост",
+  "title_ru": "Ученые раскрыли тайну голубого астероида Фаэтон",
+  "post": "Астрономы выяснили, почему астероид Фаэтон имеет необычный голубой оттенок и ведет себя как комета. Оказалось, что при сближении с Солнцем с его поверхности испаряется натрий, создавая эффект хвоста.",
+  "summary": "Загадочный Фаэтон ведет себя как комета, но кометой не является. Этот астероид уже давно удивляет научное сообщество своими тайнами. Рассказывамем, как специалистам NASA удалось раскрыть одну из них. Астероид 3200 Фаэтон — один из самых необычных объектов в окрестностях Земли. У него голубая поверхность, собственный хвост, как у кометы, и именно он каждый год дарит нам метеорный поток Геминиды. В 2022 году ученые из Калифорнийского технологического института выяснили , что хвост Фаэтона состоит вовсе не из пыли, как считалось раньше, — а из испаряющегося натрия. Почему Фаэтон голубой Большинство астероидов имеют серый или красноватый оттенок, так как их поверхность покрыта органическими соединениями, темнеющими под воздействием солнечной радиации. Фаэтон выглядит иначе: его поверхность отражает свет с заметным голубым оттенком. Ученые связывают это с экстремальным нагревом при сближении с Солнцем. Температура поверхности превышает 700 °C, что выжигает темные органические вещества и обнажает более светлые минеральные породы. Откуда берется хвост При каждом сближении с Солнцем Фаэтон выбрасывает хвост, как настоящая комета. Долгое время считалось, что хвост состоит из пылевых частиц. Наблюдения через коронограф SOHO в мае 2022 года показали другое: хвост образован парами натрия. При экстремальном нагреве натрий, содержащийся в породах Фаэтона, испаряется и выбрасывается в пространство солнечным давлением. Это объясняет, почему хвост такой яркий и почему Фаэтон ведет себя иначе, чем обычные астероиды.",
+  "image": "https://resizer.mail.ru/p/1204027a-d155-58cd-9ab5-0f010803b7f3/AQAKXZe_En31OGFuNdUaxAOSbWFlnHcJ4U8hxTRkqi_utTIUIa7bpcb5oZS8qI9GF7Zp-wz8cO2VnSj9iCB3Y8bx3Uo.jpg",
+  "link": "https://hi-tech.mail.ru/news/63162-raskryta-tayna-golubogo-asteroida/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "6b198bd9847ba7d8",
+  "roots": [
+   "асте",
+   "голу",
+   "раск",
+   "тайн",
+   "фаэт"
+  ],
+  "queued_at": "2026-12-22T21:31:52+00:00"
  },
  {
   "id": "https://www.nasa.gov/?post_type=press-release&p=1075692",
@@ -1421,6 +1442,71 @@
    "пост"
   ],
   "queued_at": "2026-12-21T04:02:31+00:00"
+ },
+ {
+  "id": "97bde31de5c738996fb967ede4c6e8fb",
+  "title": "Как заброшенный Boeing 737 превратили в шикарную виллу (фото)",
+  "title_ru": "Заброшенный Boeing 737 на Бали превратили в роскошную виллу",
+  "post": "Предприниматель Феликс Демин установил корпус самолета на утесе над пляжем Ньянг-Ньянг. Внутри оборудовали спальни и ванную комнату, а рядом с объектом появились бассейн и вертолетная площадка.",
+  "summary": "Огромный самолет, расположенный на крутом утесе над пляжем Ньянг-Ньянг на Бали, претерпел радикальные изменения и превратился в роскошное место для отдыха. Показываем, как он выглядит внутри и снаружи. На Бали есть вилла, в которой можно переночевать в корпусе настоящего Boeing 737. Заброшенный самолет индонезийской авиакомпании Mandala Air предприниматель Феликс Демин превратил в частную резиденцию прямо на утесе над пляжем Ньянг-Ньянг. Внутри нее есть все необходимое для комфортной жизни, включая спальню (и даже не одну!) с огромной кроватью и впечатляющую ванную комнату. Неподалеку также расположены бассейн и собственная вертолетная площадка. Где стоит самолет Борт установлен на скалистом утесе в южной части Бали — над пляжем Ньянг-Ньянг. Местоположение дает панорамный вид на Индийский океан: из иллюминаторов и с бассейна на борту открывается широкий морской горизонт. Сам пляж Ньянг-Ньянг считается одним из наименее многолюдных на юге острова. Как его переделали Строительная бригада разобрала самолет и собрала его заново на новом месте. Все кресла и приборы управления демонтированы, кабина пилотов была переоборудована в ванную комнату с элементами оригинального интерьера. Сколько стоит аренда Ночь на борту начинается от $4000. За эти деньги гости получают эксклюзивное пространство внутри фюзеляжа с видом на Индийский океан — без соседей и с полной приватностью утеса.",
+  "image": "https://resizer.mail.ru/p/69e7438a-e9a6-5d2b-aeff-d34b8f486c51/AQAKGAf9nhCaWfc-Ak2zYGHLYXgu0t5K6u-eBjy8MbIijHIAEfla4nleWLUaZkfpqZ6KittIBxNDexX92thZX7Ib82Y.jpg",
+  "link": "https://hi-tech.mail.ru/news/61508-zabroshennyy-boeing-737-prevratili-v-shikarnuyu-villu-foto/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "7afddd6afdd9bff1",
+  "roots": [
+   "boei",
+   "вилл",
+   "забр",
+   "прев",
+   "роск"
+  ],
+  "queued_at": "2026-12-22T21:31:52+00:00"
+ },
+ {
+  "id": "https://news.mongabay.com/?post_type=podcasts&p=340353",
+  "title": "What’s in a name? For little-known kelp forests, the chance at protection",
+  "title_ru": "Защита уникальных лесов ламинарии",
+  "post": "Организация, созданная авторами фильма Мой учитель — осьминог, добивается официального статуса защиты для лесов ламинарии. Эти подводные заросли играют ключевую роль в поддержании биоразнообразия океана.",
+  "summary": "Swati Thiyagarajan and Craig Foster are two of the filmmakers behind the Oscar-winning documentary feature My Octopus Teacher, which won for Best Documentary Feature at the 93rd Academy Awards in 2020. Their organization, the Sea Change Project, has been documenting the biodiversity of the Great African Seaforest, one of only a few named kelp forests […]",
+  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22210346/Kelp-1-Helen-Walne-768x512.jpg",
+  "link": "https://news.mongabay.com/podcast/2026/12/whats-in-a-name-for-little-known-kelp-forests-the-chance-at-protection/",
+  "source": "Mongabay",
+  "lang": "en",
+  "category": "природа",
+  "score": 7.0,
+  "fingerprint": "b52c76c500b5cf6d",
+  "roots": [
+   "защи",
+   "лами",
+   "лесо",
+   "уник"
+  ],
+  "queued_at": "2026-12-22T21:31:52+00:00"
+ },
+ {
+  "id": "news717160261",
+  "title": "Physicists predict 'magic angles' in new family of twisted materials",
+  "title_ru": "Физики нашли новые материалы с уникальными свойствами",
+  "post": "Физики обнаружили, что новые ультратонкие материалы могут обладать уникальными свойствами, похожими на магические углы графена. Это открытие может помочь в создании сверхпроводников нового поколения.",
+  "summary": "Loughborough University physicists have shown that a recently made class of ultrathin materials could share the remarkable \"magic angle\" properties of twisted graphene.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-uncover-mag.jpg",
+  "link": "https://phys.org/news/2026-12-physicists-magic-angles-family-materials.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "87690178a6eb87c5",
+  "roots": [
+   "мате",
+   "нашл",
+   "свой",
+   "уник",
+   "физи"
+  ],
+  "queued_at": "2026-12-22T21:31:52+00:00"
  },
  {
   "id": "news717160081",
@@ -2613,102 +2699,5 @@
    "нахо"
   ],
   "queued_at": "2026-12-21T20:02:34+00:00"
- },
- {
-  "id": "news717081121",
-  "title": "Light offers a new way to control how semiconductors deform",
-  "title_ru": "Ученые научились менять прочность полупроводников с помощью света",
-  "post": "Специалисты из Осакского университета обнаружили способ менять твердость материала с помощью светового излучения. Это открывает новые возможности для работы со сверхпрочными структурами.",
-  "summary": "The strength of a solid is usually determined by its composition and internal structure. Once the material has been made, changing its strength on demand is difficult. However, scientists have long known that light can change the hardness of some semiconductors. Researchers at The University of Osaka have now shown that light can control not only how easily a semiconductor crystal deforms but also which crystal planes are involved when deformation begins. This discovery opens up the possibility of programming the strength of semiconductors using light, an approach that is particularly appealing because light can be applied remotely, reversibly and with precise spatial and temporal control.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/programming-the-streng.jpg",
-  "link": "https://phys.org/news/2026-12-semiconductors-deform.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "be94ec20ff088c1a",
-  "roots": [
-   "меня",
-   "науч",
-   "полу",
-   "помо",
-   "проч",
-   "свет"
-  ],
-  "queued_at": "2026-12-21T19:21:55+00:00"
- },
- {
-  "id": "news717074101",
-  "title": "One AI dreams up next-generation quantum materials, while another screens them",
-  "title_ru": "Искусственный интеллект помог в создании квантовых материалов нового поколения",
-  "post": "Две разные нейросети объединили усилия: одна генерирует концепты квантовых материалов следующего поколения, а вторая автоматически отбирает лучшие варианты.",
-  "summary": "\"Errare humanum est (To err is human).\" As expressed in this ancient Roman proverb, the idea that imperfect beings can overcome their limitations through collaboration has now been applied to artificial intelligence (AI)-based materials research. Although individual AI models can solve many everyday problems, they still struggle to independently discover next-generation quantum materials that require calculations of subtle electronic behavior.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/two-is-better-than-one-4.jpg",
-  "link": "https://phys.org/news/2026-12-ai-generation-quantum-materials-screens.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "fa1c8d6d5de19e36",
-  "roots": [
-   "инте",
-   "иску",
-   "кван",
-   "мате",
-   "ново",
-   "поко",
-   "помо",
-   "созд"
-  ],
-  "queued_at": "2026-12-21T19:21:55+00:00"
- },
- {
-  "id": "https://lenta.ru/news/2026/12/21/rossiyanka-nashla-v-pole-odnogo-iz-samyh-agressivnyh-zverey-pozhalela-ego-i-priyutila/",
-  "title": "Россиянка нашла в поле одного из самых агрессивных зверей, пожалела его и приютила",
-  "title_ru": "",
-  "post": "Женщина обнаружила хищника в поле, пожалела его и решила приютить у себя.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/21/11/20261221113632238/pic_6afa8ea8eb0c8910626463e8b10d24c2.jpg",
-  "link": "https://lenta.ru/news/2026/12/21/rossiyanka-nashla-v-pole-odnogo-iz-samyh-agressivnyh-zverey-pozhalela-ego-i-priyutila/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "животные",
-  "score": 7.0,
-  "fingerprint": "3827875786433ee4",
-  "roots": [
-   "агре",
-   "звер",
-   "нашл",
-   "одно",
-   "пожа",
-   "прию",
-   "самы"
-  ],
-  "queued_at": "2026-12-21T18:32:36+00:00"
- },
- {
-  "id": "292e389df1d4beec732c195881977ac6",
-  "title": "Ученые нашли способ вызвать у макак образы лиц с помощью стимуляции мозга",
-  "title_ru": "",
-  "post": "Для эксперимента специалисты стимулировали отдельные участки коры головного мозга животных.",
-  "summary": "Судя по реконструкциям, обезьяны видели лица даже на картинках с изображениями предметов. Цвет и черты лица зависели от того, какой участок коры стимулировали ученые. Ученые из Национального института психического здоровья США нашли способ вызвать у макак зрительные образы, стимулируя отдельные участки мозга. Судя по результатам экспериментов, обезьяны видели лица даже на картинках, где их не было, сообщает Science. В перспективе исследователи рассчитывают с помощью этого метода вызвать у незрячих людей зрительные образы близких. Обычные корковые зрительные протезы передают изображение с камер на очках в зрительную кору головного мозга. Человек видит картинку из отдельных точек. По ней трудно оценить глубину пространства, различить перспективу и узнать предметы. Араш Афраз и Элия Шахбази предложили задействовать еще один участок мозга — нижневисочную кору. Здесь мозг сопоставляет зрительную информацию с тем, что человек уже знает и помнит об увиденном. В ноябре ученые представили результаты опытов на конференции Общества нейронаук. Чтобы выяснить, что видят обезьяны при стимуляции мозга, исследователи разработали метод, который назвали перцептографией. В первых опытах, о которых команда рассказала в 2024 году, ученые генетически изменили нейроны обезьяны по кличке Сайфер, чтобы те реагировали на свет. Сайфера научили взглядом указывать, почувствовал ли он стимуляцию. Иногда Сайфер сообщал о стимуляции, хотя ученые лишь меняли картинку на экране. По таким ошибкам искусственный интеллект подбирал изменения, которые обезьяне было все труднее отличить от эффекта стимуляции. Так ученые постепенно восстанавливали предполагаемый зрительный образ . На одну реконструкцию уходило до месяца и 40 000 испытаний.",
-  "image": "https://resizer.mail.ru/p/e227877c-2106-5db5-bf53-fb0524f190f7/AQAKAPqFcc0bE7WLizu4HND4xqoF4rwLGu2LCebcTP4pX0HbqvuK8m2d5l3VorGz9TwVuLHiC2Qrj-hzI3MSk0qLjRA.jpg",
-  "link": "https://hi-tech.mail.ru/news/164136-uchenye-nashli-sposob-vyzvat-u-makak-obrazy-lits-s-pomoschyu/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "5feaa3425799f866",
-  "roots": [
-   "вызв",
-   "мака",
-   "мозг",
-   "нашл",
-   "обра",
-   "помо",
-   "спос",
-   "стим"
-  ],
-  "queued_at": "2026-12-21T18:32:36+00:00"
  }
 ]

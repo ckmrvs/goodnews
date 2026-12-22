@@ -1,28 +1,27 @@
-# Последний запуск — 23.12.2026 00:02 МСК
+# Последний запуск — 23.12.2026 00:32 МСК
 
-- собрано свежих новостей: 905
-- отсеяно: уже видели — 465, стоп-слово — 7, дубль — 22
-- дошло до оценки: 411
+- собрано свежих новостей: 908
+- отсеяно: уже видели — 489, стоп-слово — 6, дубль — 22
+- дошло до оценки: 391
 - модель: gemini-3.1-flash-lite, оценено 25
 - переписано неудачных текстов: 1 из 1
-- добавлено в очередь: 7
+- добавлено в очередь: 5
 - опубликовано: 1, осталось в запасе: 119
 
 ## Что опубликовано
 
-- **Газпром подарил Петергофу редкую книгу петровских времен** (ТАСС, культура) — категория «культура» по очереди
-- картинка: без картинки (картинки нет)
+- **Найден способ очистки мозга от бляшек при Альцгеймере** (Science Daily, медицина) — категория «медицина» по очереди
+- картинка: 1920×1080
 
 ## Запас по категориям
 
-общество — 29, наука — 25, медицина — 23, животные — 12, космос — 10, технологии — 9, природа — 7, культура — 2, дети — 1, спорт — 1
+общество — 29, наука — 25, медицина — 22, животные — 12, космос — 10, технологии — 9, природа — 8, культура — 2, дети — 1, спорт — 1
 
 <details><summary>Что лежит в очереди</summary>
 
 | Оценка | Новость | Категория | Источник |
 |---:|---|---|---|
 | 10 | SpaceX впервые вернула обе ступени ракеты Starship на стартовую площадку | космос | Naked Science |
-| 10 | Найден способ очистки мозга от бляшек при Альцгеймере | медицина | Science Daily |
 | 9 | Новый метод ранней диагностики легочной гипертензии | медицина | Medical Xpress |
 | 9 | Анализ крови научились предсказывать развитие рака за месяцы до появления симптомов | медицина | Medical Xpress |
 | 9 | Ученые научились восстанавливать донорские органы перед пересадкой | медицина | Medical Xpress |
@@ -39,6 +38,8 @@
 | 9 | Девятилетний мальчик отказался от подарков ради спасения собак | животные | Times of India |
 | 9 | Фламинго из Волгограда привыкает к впервые изготовленному в РФ протезу | животные | ТАСС |
 | 9 | Благотворители открыли бесплатный магазин игрушек для нуждающихся семей | общество | ABC Australia |
+| 8 | Собаки помогут спасать деревья от вредителей | животные | ABC Australia |
+| 8 | Ученые раскрыли тайну голубого астероида Фаэтон | наука | Hi-Tech Mail |
 | 8 | NASA подвело итоги исторического 2026 года в освоении космоса | космос | NASA |
 | 8 | Группа поддержки помогает мужчинам справляться с жизненными трудностями | общество | ABC Australia |
 | 8 | Маск рассказал о технологии для восстановления зрения | медицина | Лента.ру |
@@ -60,7 +61,6 @@
 | 8 | В Уэльсе собрали 13 миллионов фунтов на спасение исторического поместья | общество | BBC Наука |
 | 8 | Россиянка сняла фильм на вершине Эвереста и попала в Книгу рекордов | общество | Лента.ру |
 | 8 | Ученые воссоздали звуки лесов юрского периода | наука | Mongabay |
-| 8 | Миссия Hera отправится к новому астероиду | космос | ESA |
 
 </details>
 
@@ -68,31 +68,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 9 | Blood markers point to a new way to assess pulmonary hypertension risk | Medical Xpress | Важное медицинское открытие, которое поможет в ранней диагностике опасного забол |
-| 8 | NASA’s Golden Age: Historic 2026, From Moon to Mars | NASA | Важное достижение в освоении космоса, вдохновляющая новость о прогрессе человече |
-| 8 | Remote NT support group helps locals 'learn to become better men' | ABC Australia | Социальная инициатива, помогающая людям справляться с проблемами и улучшать жизн |
-| 8 | Маск рассказал о возвращающей зрение технологии | Лента.ру | Технологический прорыв в медицине, дающий надежду на восстановление зрения. |
-| 8 | Student-led outreach helps food-insecure students use campus food aid | Medical Xpress | Помощь студентам, социальная поддержка, борьба с продовольственной небезопасност |
-| 8 | Christmas comes early for Spain's El Gordo lottery winners | Deutsche Welle | Традиционный праздник, радостное событие для большого количества людей. |
-| 7 | What makes a cat keep purring—math may have the answer | Phys.org | Любопытное научное исследование, объясняющее поведение животных. |
-| 6 | How bystander intervention training can make science more inclusive | Phys.org | Инициатива по улучшению рабочей среды в науке, борьба с дискриминацией. |
-| 3 | Разин о СКА: «В обороне у нас пока черная дыра. Чтобы действовать как «Локомотив», на | Спортс.ру | Спортивная аналитика, критика команды, не является вдохновляющей историей. |
-| 3 | Google проговорилась о падении трафика и удалила пост | Hi-Tech Mail | Корпоративный скандал, негатив, не является хорошей новостью. |
-| 3 | NHRC junks ‘parents nod for Xmas’ order | Times of India | Административное решение, не является хорошей новостью. |
-| 3 | Ireland's Sharpe appeals for return of stolen medals | BBC Sport | Криминальная хроника, кража личных вещей. |
-| 3 | Кравцов назвал приоритеты Минпросвещения | ТАСС | Чиновничий анонс, канцелярит. |
-| 3 | Kenyan aviation workers suspend strike notice until January | Africanews | Трудовой спор, забастовка. |
-| 3 | Чемпионат Италии. Мемола лидирует после короткой программы, Грассль – 2-й, Франджипан | Спортс.ру | Рядовые спортивные результаты, турнирная таблица. |
-| 3 | В интернете ежедневно голосуют, какую страну стереть с карты мира. Кто выбыл сегодня? | Hi-Tech Mail | Виртуальная игра, не является реальным событием. |
-| 3 | Trump confirms deal to sell historic building near White House to his library foundat | BBC | Политический скандал, сделка с недвижимостью. |
-| 3 | What's Yotpo, the company at the centre of a wide-reaching global data breach? | CBC | Кибербезопасность, утечка данных, негатив. |
-| 2 | Severe weather threatens busy US holiday travel | BBC Наука | Негативная новость о погодных условиях и угрозах для путешественников. |
-| 2 | What we know about Ukraine's new ballistic missile | BBC | Военная тематика, конфликт. |
-| 2 | Could Russia-Ukraine Christmas truce lead to a longer ceasefire? | Deutsche Welle | Политическая тема, обсуждение конфликта. |
-| 2 | U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba | CBC | Военные учения, напряженность, политика. |
-| 2 | 🔴 SpaceX completes historic Starship double-catch in major breakthrough | France 24 | дубль другой новости |
-| 2 | Eisenkot lands in Florida as Netanyahu takes to Fox News | Al Jazeera | Политическая встреча, международные отношения. |
-| 2 | Kim stresses nuclear red line after Trump’s overture | The Japan Times | Политика, международные отношения. |
+| 8 | Man's best friend to detect tree-killing pest in world-first | ABC Australia | необычное использование животных для спасения природы |
+| 8 | Астероид Фаэтон: почему у него голубой цвет и откуда берется хвост | Hi-Tech Mail | научное открытие |
+| 7 | Как заброшенный Boeing 737 превратили в шикарную виллу (фото) | Hi-Tech Mail | интересное переоборудование старой техники |
+| 7 | What’s in a name? For little-known kelp forests, the chance at protection | Mongabay | защита экосистемы |
+| 7 | Physicists predict 'magic angles' in new family of twisted materials | Phys.org | новое открытие в физике материалов |
+| 4 | 'Dune: Part Three' confirms it: Denis Villeneuve's trilogy really is the 'Star Wars'  | Space.com | мнение о кино |
+| 4 | Even the most accurate AI model misses nearly half of protein fragments in benchmark  | Phys.org | научное уточнение, не новость |
+| 3 | Ipswich close to appointing England assistant Barry | BBC Sport | спортивные назначения |
+| 3 | Volunteer fire brigades face hurdles and funding gaps as Brazil’s Amazon burns | Mongabay | проблемы и сложности, а не решение |
+| 3 | 'Tis the season for sharp rise in drinking and hangover symptoms, study finds | Medical Xpress | предупреждение о вреде алкоголя |
+| 3 | Fewer Americans anticipate increased holiday stress, but grief and gift concerns pers | Medical Xpress | опрос о стрессе |
+| 2 | SpaceX achieves historic milestone in bid for fully reusable rockets | Deutsche Welle | дубль другой новости |
+| 2 | НБА. «Голден Стэйт» примет «Даллас», «Оклахома» сыграет с «Детройтом» | Спортс.ру | рядовой спортивный матч |
+| 2 | Кабмин обсудит дороги, поддержку регионов и перераспределение субсидий | ТАСС | бюрократическая повестка |
+| 2 | Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss | BBC | судебный процесс |
+| 2 | Government summons Meta over takedown of FB, Insta posts | Times of India | конфликт с соцсетями |
+| 2 | Ethiopia seeks $22.5bn compensation from Egypt over Nile projects | Al Jazeera | международный конфликт |
+| 2 | Стало известно о трудностях ВСУ из-за разрушенных мостов в Запорожье | Лента.ру | военная тематика |
+| 2 | Kevin Durant's attorney slams Nike decision to terminate deal | CBC | скандал в спорте |
+| 2 | NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount | The Japan Times | военная тематика |
+| 2 | France faces drug 'crisis' amid record cocaine seizures | France 24 | криминальная хроника |
+| 2 | Евролига. 33 очка Карлика Джонса не спасли «Партизан» от поражения «Хапоэлю», «Бешикт | Спортс.ру | спортивные результаты |
+| 2 | Ruiz leaves Brighton after only four months | BBC Sport | спортивные перестановки |
+| 1 | SpaceX makes historic double catch of Starship rocket | BBC Наука | дубль другой новости |
+| 1 | Archaeologists in Egypt Unearthed a 3,200-Year-Old Burial Shaft and Three Sarcophagi  | Smithsonian | дубль другой новости |
 
 </details>
 
@@ -100,42 +100,42 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Hi-Tech Mail | 50 | 40 | 9 | 3 |
-| Phys.org | 30 | 27 | 9 | 2 |
-| Medical Xpress | 30 | 33 | 9 | 1 |
+| Hi-Tech Mail | 50 | 42 | 11 | 3 |
+| Phys.org | 30 | 29 | 10 | 2 |
+| Medical Xpress | 30 | 35 | 9 | 1 |
 | Good News Network | 11 | 11 | 8 | 2 |
-| ТАСС | 100 | 38 | 7 | 2 |
-| Science Daily | 9 | 7 | 6 | 0 |
-| Mongabay | 20 | 14 | 6 | 2 |
-| Лента.ру | 200 | 33 | 4 | 0 |
-| Naked Science | 11 | 7 | 3 | 1 |
-| BBC Наука | 23 | 11 | 3 | 0 |
-| ABC Australia | 25 | 24 | 3 | 0 |
-| France 24 | 24 | 26 | 3 | 1 |
+| ТАСС | 100 | 39 | 7 | 2 |
+| Mongabay | 22 | 16 | 7 | 2 |
+| Science Daily | 9 | 7 | 6 | 1 |
+| Лента.ру | 200 | 34 | 4 | 0 |
+| ABC Australia | 25 | 25 | 4 | 0 |
+| Naked Science | 10 | 7 | 3 | 1 |
+| BBC Наука | 23 | 12 | 3 | 0 |
+| France 24 | 24 | 27 | 3 | 1 |
 | NASA | 10 | 8 | 3 | 0 |
 | Good News Network Животные | 2 | 4 | 3 | 2 |
-| Smithsonian | 10 | 11 | 3 | 1 |
+| Smithsonian | 10 | 12 | 3 | 1 |
 | My Modern Met | 10 | 14 | 3 | 3 |
 | Reasons to be Cheerful | 4 | 4 | 2 | 0 |
-| Times of India | 44 | 35 | 2 | 0 |
+| Times of India | 45 | 36 | 2 | 0 |
 | ESA | 8 | 9 | 2 | 0 |
 | Good News Network Дети | 3 | 2 | 2 | 1 |
 | N+1 | 10 | 6 | 1 | 0 |
-| Al Jazeera | 25 | 23 | 1 | 0 |
-| Deutsche Welle | 25 | 25 | 1 | 0 |
-| CBC | 18 | 13 | 1 | 0 |
-| Africanews | 31 | 23 | 1 | 0 |
+| Al Jazeera | 25 | 24 | 1 | 0 |
+| Deutsche Welle | 26 | 26 | 1 | 0 |
+| CBC | 18 | 14 | 1 | 0 |
+| Africanews | 30 | 23 | 1 | 0 |
 | Science Daily Здоровье | 5 | 1 | 1 | 0 |
-| Space.com | 18 | 16 | 1 | 1 |
+| Space.com | 19 | 17 | 1 | 1 |
 | Good News Network Земля | 2 | 2 | 1 | 1 |
 | The Verge | 10 | 15 | 1 | 1 |
 | The Art Newspaper | 10 | 9 | 1 | 1 |
 | Colossal | 10 | 13 | 1 | 0 |
 | Такие дела | 1 | 0 | 0 | 0 |
-| BBC | 25 | 26 | 0 | 0 |
-| The Japan Times | 30 | 24 | 0 | 0 |
-| BBC Sport | 38 | 29 | 0 | 0 |
-| Спортс.ру | 20 | 40 | 0 | 1 |
+| BBC | 25 | 27 | 0 | 0 |
+| The Japan Times | 30 | 25 | 0 | 0 |
+| BBC Sport | 38 | 31 | 0 | 0 |
+| Спортс.ру | 20 | 42 | 0 | 1 |
 | Open Culture | 3 | 2 | 0 | 0 |
 
 </details>
