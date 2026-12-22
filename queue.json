@@ -1540,31 +1540,6 @@
   "queued_at": "2026-12-22T01:32:11+00:00"
  },
  {
-  "id": "https://tass.ru/obschestvo/28440715",
-  "title": "На Чукотке более 287 млн рублей направили на покупку жилья детям-сиротам",
-  "title_ru": "",
-  "post": "На Чукотке продолжается программа обеспечения жильем детей-сирот. С начала года собственные квартиры получили уже 46 человек, на эти цели было направлено более 287 миллионов рублей.",
-  "summary": "С начала 2026 года собственные квартиры получили уже 46 человек",
-  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261222/9666489.jpg",
-  "link": "https://tass.ru/obschestvo/28440715",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "e4fd2907fbf60733",
-  "roots": [
-   "боле",
-   "детя",
-   "жиль",
-   "напр",
-   "поку",
-   "рубл",
-   "сиро",
-   "чуко"
-  ],
-  "queued_at": "2026-12-22T02:02:27+00:00"
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/us/a-west-virginia-boy-asked-for-animal-shelter-donations-instead-of-presents-on-his-ninth-birthday-the-rescue-his-mother-founded-has-now-saved-four-dogs-facing-euthanasia-including-one-it-had-rehomed-before/articleshow/136914643.cms",
   "title": "West Virginia boy, 9, skips birthday gifts to help shelter save four dogs",
   "title_ru": "Девятилетний мальчик отказался от подарков ради спасения собак",
@@ -1746,5 +1721,27 @@
    "эффе"
   ],
   "queued_at": "2026-12-22T05:32:35+00:00"
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28441171",
+  "title": "В Волгограде фламинго с первым в РФ протезом ноги оставят в центре реабилитации",
+  "title_ru": "Фламинго с протезом ноги останется в центре реабилитации",
+  "post": "Птица, получившая первый в России протез ноги, останется под присмотром специалистов. Сейчас для фламинго готовят все необходимые документы, чтобы обеспечить ей комфортную жизнь в центре реабилитации.",
+  "summary": "На птицу оформляют разрешительные документы",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28441171",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "животные",
+  "score": 9.0,
+  "fingerprint": "21e5d024454dc8f3",
+  "roots": [
+   "оста",
+   "прот",
+   "реаб",
+   "флам",
+   "цент"
+  ],
+  "queued_at": "2026-12-22T06:02:47+00:00"
  }
 ]
