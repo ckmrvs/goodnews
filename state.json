@@ -2414,7 +2414,42 @@
   "https://www.sports.ru/football/1117485536-orlov-o-kerzhakove-v-politike-sasha-iz-oblasti-narod-ego-znaet-lyubit-.html",
   "https://tass.ru/mezhdunarodnaya-panorama/28443347",
   "https://lenta.ru/news/2026/12/22/rossiyanam-raskryli-podrobnosti-podderzhki-bezrabotnyh-i-nahodyaschihsya-pod-ugrozoy-uvolneniya/",
-  "https://timesofindia.indiatimes.com/business/india-business/sebi-announces-key-reforms-for-smes-ipo-application-size-halved-to-rs-1-lakh-single-share-trading-allowed/articleshow/136953502.cms"
+  "https://timesofindia.indiatimes.com/business/india-business/sebi-announces-key-reforms-for-smes-ipo-application-size-halved-to-rs-1-lakh-single-share-trading-allowed/articleshow/136953502.cms",
+  "https://tass.ru/proisshestviya/28443427",
+  "https://tass.ru/proisshestviya/28443425",
+  "https://tass.ru/proisshestviya/28443387",
+  "https://tass.ru/proisshestviya/28443385",
+  "https://tass.ru/proisshestviya/28443367",
+  "https://tass.ru/politika/28443323",
+  "https://tass.ru/proisshestviya/28443283",
+  "https://timesofindia.indiatimes.com/india/mha-tells-parliament-10-wanted-terrorists-linked-to-26/11-attacks-have-active-red-corner-notices/articleshow/136954735.cms",
+  "https://timesofindia.indiatimes.com/world/us/james-browns-estate-was-sold-in-2021-for-a-reported-90-million-to-help-fund-scholarships-yet-the-trusts-2025-tax-return-shows-no-charitable-grants-and-no-assets-its-long-running-legal-dispute-has-delayed-his-wishes/articleshow/136948082.cms",
+  "news717151139",
+  "9.7471385",
+  "https://www.nasa.gov/?p=1075154",
+  "https://news.mongabay.com/?post_type=short-article&p=340224",
+  "https://www.thisiscolossal.com/?p=480433",
+  "e59c4156e90376b788f9e884db4ef3f9",
+  "https://tass.ru/obschestvo/28443469",
+  "https://timesofindia.indiatimes.com/sports/cricket/news/smriti-mandhana-scripts-history-with-15th-odi-hundred-joins-meg-lanning-at-the-top-of-all-time-list/articleshow/136954962.cms",
+  "http://www.africanews.com/2026/12/22/nigerias-state-police-law-brings-hope-of-crackdown-on-widespread-violence/",
+  "news717146676",
+  "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo#4",
+  "https://www.sports.ru/automoto/1117485642-ferrari-i-kadillak-edinstvennye-komandy-ne-priblizivshiesya-k-mersedes.html",
+  "https://www.aljazeera.com/?t=1797945488",
+  "news717142095",
+  "https://lenta.ru/news/2026/12/22/v-rossii-otsenili-situatsiyu-s-zapasami-zolota/",
+  "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo#1",
+  "https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793?maca=en-rss-en-all-1573-rdf",
+  "https://www.abc.net.au/news/2026-12-23/resale-profits-erode-australia-housing-downturn-property-sales/107526716",
+  "74d60860-fde7-11f1-80fa-db0724532a65",
+  "https://www.japantimes.co.jp/article/650644/",
+  "https://www.theverge.com/?p=1059105",
+  "9.7471311",
+  "bcb004d9ae6881534ec4b6ddd623cdc3",
+  "https://tass.ru/politika/28443377",
+  "https://timesofindia.indiatimes.com/city/kochi/punes-gym-sent-him-to-kochi-vyttilas-franchise-and-the-franchise-sent-him-back-to-pune-caught-between-two-gyms-one-member-never-trained-again-and-ernakulams-commission-has-now-told-both-to-repay-him/articleshow/136952411.cms",
+  "http://www.africanews.com/2026/12/21/bee-invasion-brings-benin-football-match-to-a-dramatic-halt/"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -2669,7 +2704,8 @@
   "d495d7953de8c258",
   "7ba7eab16d72b9d6",
   "846fdc2ef221563f",
-  "1885916872e07f47"
+  "1885916872e07f47",
+  "4e217e87db72aeda"
  ],
  "published": [
   {
@@ -4183,6 +4219,14 @@
    "score": 10.0,
    "category": "общество",
    "at": "2026-12-22T14:31:35+00:00"
+  },
+  {
+   "title": "В Лос-Анджелесе построили крупнейший в мире экодук над десятиполосной трассой",
+   "link": "https://mymodernmet.com/wallis-annenberg-wildlife-crossing/",
+   "source": "My Modern Met",
+   "score": 10.0,
+   "category": "животные",
+   "at": "2026-12-22T15:01:58+00:00"
   }
  ],
  "published_roots": [
@@ -6346,45 +6390,53 @@
    "маль",
    "спас",
    "шест"
+  ],
+  [
+   "андж",
+   "деся",
+   "круп",
+   "пост",
+   "трас",
+   "экод"
   ]
  ],
- "last_category": "общество",
+ "last_category": "животные",
  "served": {
   "Smithsonian": "2026-12-22T13:31:22+00:00",
   "My Modern Met": "2026-12-22T12:31:32+00:00",
   "The Art Newspaper": "2026-12-22T12:01:41+00:00",
-  "Mongabay": "2026-12-22T12:31:32+00:00",
+  "Mongabay": "2026-12-22T15:01:55+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-22T10:31:32+00:00",
-  "Colossal": "2026-12-22T12:31:32+00:00",
-  "ТАСС": "2026-12-22T14:31:33+00:00",
-  "Лента.ру": "2026-12-22T14:31:33+00:00",
-  "Hi-Tech Mail": "2026-12-22T14:31:33+00:00",
-  "Спортс.ру": "2026-12-22T14:31:33+00:00",
+  "Colossal": "2026-12-22T15:01:55+00:00",
+  "ТАСС": "2026-12-22T15:01:55+00:00",
+  "Лента.ру": "2026-12-22T15:01:55+00:00",
+  "Hi-Tech Mail": "2026-12-22T15:01:55+00:00",
+  "Спортс.ру": "2026-12-22T15:01:55+00:00",
   "Reasons to be Cheerful": "2026-12-22T09:31:44+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
-  "France 24": "2026-12-22T14:31:33+00:00",
-  "Times of India": "2026-12-22T14:31:33+00:00",
-  "Phys.org": "2026-12-22T14:31:33+00:00",
-  "Medical Xpress": "2026-12-22T14:31:33+00:00",
+  "France 24": "2026-12-22T15:01:55+00:00",
+  "Times of India": "2026-12-22T15:01:55+00:00",
+  "Phys.org": "2026-12-22T15:01:55+00:00",
+  "Medical Xpress": "2026-12-22T15:01:55+00:00",
   "Naked Science": "2026-12-22T13:01:45+00:00",
   "Good News Network": "2026-12-22T14:31:33+00:00",
-  "BBC": "2026-12-22T14:31:33+00:00",
+  "BBC": "2026-12-22T15:01:55+00:00",
   "BBC Наука": "2026-12-22T13:31:22+00:00",
-  "Al Jazeera": "2026-12-22T14:31:33+00:00",
-  "Deutsche Welle": "2026-12-22T14:31:33+00:00",
-  "BBC Sport": "2026-12-22T14:31:33+00:00",
+  "Al Jazeera": "2026-12-22T15:01:55+00:00",
+  "Deutsche Welle": "2026-12-22T15:01:55+00:00",
+  "BBC Sport": "2026-12-22T15:01:55+00:00",
   "N+1": "2026-12-22T14:31:33+00:00",
-  "CBC": "2026-12-22T10:31:32+00:00",
-  "ABC Australia": "2026-12-22T14:31:33+00:00",
-  "The Japan Times": "2026-12-22T14:31:33+00:00",
-  "Africanews": "2026-12-22T14:31:33+00:00",
+  "CBC": "2026-12-22T15:01:55+00:00",
+  "ABC Australia": "2026-12-22T15:01:55+00:00",
+  "The Japan Times": "2026-12-22T15:01:55+00:00",
+  "Africanews": "2026-12-22T15:01:55+00:00",
   "Science Daily": "2026-12-22T08:31:25+00:00",
-  "NASA": "2026-12-22T10:31:32+00:00",
+  "NASA": "2026-12-22T15:01:55+00:00",
   "Space.com": "2026-12-22T14:31:33+00:00",
-  "The Verge": "2026-12-22T14:31:33+00:00"
+  "The Verge": "2026-12-22T15:01:55+00:00"
  },
  "stats": {
   "2026-12-22": {
@@ -6395,7 +6447,7 @@
    "My Modern Met": {
     "seen": 10,
     "good": 3,
-    "posted": 2
+    "posted": 3
    },
    "The Art Newspaper": {
     "seen": 7,
@@ -6403,7 +6455,7 @@
     "posted": 1
    },
    "Mongabay": {
-    "seen": 9,
+    "seen": 10,
     "good": 4,
     "posted": 1
    },
@@ -6420,24 +6472,24 @@
     "seen": 2
    },
    "Colossal": {
-    "seen": 10,
+    "seen": 11,
     "good": 1
    },
    "ТАСС": {
-    "seen": 19,
+    "seen": 21,
     "good": 4
    },
    "Лента.ру": {
-    "seen": 18,
+    "seen": 19,
     "good": 3
    },
    "Hi-Tech Mail": {
-    "seen": 19,
-    "good": 6,
+    "seen": 21,
+    "good": 7,
     "posted": 1
    },
    "Спортс.ру": {
-    "seen": 22,
+    "seen": 23,
     "posted": 1
    },
    "Reasons to be Cheerful": {
@@ -6454,20 +6506,21 @@
     "good": 2
    },
    "France 24": {
-    "seen": 15,
+    "seen": 16,
     "good": 3,
     "posted": 1
    },
    "Times of India": {
-    "seen": 17
+    "seen": 19,
+    "good": 1
    },
    "Phys.org": {
-    "seen": 11,
+    "seen": 12,
     "posted": 1,
     "good": 4
    },
    "Medical Xpress": {
-    "seen": 14,
+    "seen": 15,
     "good": 1
    },
    "Naked Science": {
@@ -6481,45 +6534,45 @@
     "posted": 2
    },
    "BBC": {
-    "seen": 14
+    "seen": 15
    },
    "BBC Наука": {
     "seen": 8,
     "good": 3
    },
    "Al Jazeera": {
-    "seen": 12,
+    "seen": 13,
     "good": 1
    },
    "Deutsche Welle": {
-    "seen": 12
+    "seen": 13
    },
    "BBC Sport": {
-    "seen": 17
+    "seen": 18
    },
    "N+1": {
     "seen": 5,
     "good": 1
    },
    "CBC": {
-    "seen": 4,
+    "seen": 6,
     "good": 1
    },
    "ABC Australia": {
-    "seen": 12,
+    "seen": 13,
     "good": 1
    },
    "The Japan Times": {
-    "seen": 13
+    "seen": 14
    },
    "Africanews": {
-    "seen": 11
+    "seen": 13
    },
    "Science Daily": {
     "seen": 1
    },
    "NASA": {
-    "seen": 5,
+    "seen": 6,
     "good": 1
    },
    "Space.com": {
@@ -6528,7 +6581,7 @@
     "posted": 1
    },
    "The Verge": {
-    "seen": 10,
+    "seen": 11,
     "good": 1
    }
   }

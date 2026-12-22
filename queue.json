@@ -1,28 +1,5 @@
 [
  {
-  "id": "https://mymodernmet.com/?p=863243",
-  "title": "World’s Largest Wildlife Crossing Opens in Los Angeles Over a 10-Lane Freeway",
-  "title_ru": "В Лос-Анджелесе построили крупнейший в мире экодук над десятиполосной трассой",
-  "post": "Сооружение возвели в рамках инфраструктурной программы губернатора Гэвина Ньюсома. Мост позволит животным безопасно перемещаться между частями заповедника, разделенными оживленной магистралью.",
-  "summary": "World’s Largest Wildlife Crossing Opens in Los Angeles Over a 10-Lane Freeway With urban expansion comes a reduction in wildlife’s ability to get where they need to go. As freeways and roads expand, many animals in urban areas find themselves stranded. That is why part of California Governor Gavin Newsom’s infrastructure agenda is to increase the number of wildlife crossings across the state. Among these efforts is […]",
-  "image": "",
-  "link": "https://mymodernmet.com/wallis-annenberg-wildlife-crossing/",
-  "source": "My Modern Met",
-  "lang": "en",
-  "category": "животные",
-  "score": 10.0,
-  "fingerprint": "4e217e87db72aeda",
-  "roots": [
-   "андж",
-   "деся",
-   "круп",
-   "пост",
-   "трас",
-   "экод"
-  ],
-  "queued_at": "2026-12-22T11:31:30+00:00"
- },
- {
   "id": "https://www.goodnewsnetwork.org/?p=245009",
   "title": "Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’",
   "title_ru": "В Колумбии выпустили в реку 19 редких крокодилов",
@@ -317,6 +294,28 @@
    "givi"
   ],
   "queued_at": "2026-12-21T05:32:13+00:00"
+ },
+ {
+  "id": "e59c4156e90376b788f9e884db4ef3f9",
+  "title": "На Титане обнаружили ледяные облака-лаборатории",
+  "title_ru": "На Титане нашли ледяные облака-лаборатории",
+  "post": "На спутнике Сатурна обнаружили необычные ледяные облака. Под воздействием ультрафиолета кристаллы бензольного льда в них работают как химические лаборатории, создавая сложные соединения.",
+  "summary": "Ученые выяснили, что под воздействием солнечного ультрафиолета кристаллы бензольного льда превращаются в своеобразные химические лаборатории, где образуются более сложные соединения. В атмосфере Титана, крупнейшего спутника Сатурна, происходят необычные химические процессы: ледяные частицы могут не только переносить органические вещества, но и участвовать в создании новых молекул. К такому выводу пришли исследователи из Гавайского университета в Маноа. Результаты их работы опубликованы в журнале Science Advances. Ученые установили, что под воздействием ультрафиолетового излучения молекулы бензола внутри ледяных кристаллов объединяются, формируя более сложные соединения. Среди продуктов реакции обнаружены нафталин и бифенил. Одновременно в окружающую газовую среду выделяются другие углеводороды, включая ацетилен и винилацетилен. Чтобы изучить этот процесс, специалисты воспроизвели отдельные условия атмосферы Титана в лаборатории. Кристаллы бензола поместили в охлажденную камеру с азотом и удерживали в воздухе с помощью звуковых волн. Затем образцы облучили ультрафиолетом, после чего проанализировали образовавшиеся вещества. Бензол присутствует в атмосфере Титана и при низких температурах замерзает, формируя кристаллы. Ранее космический аппарат Cassini обнаружил признаки облаков с замерзшим бензолом в стратосфере южного полюса спутника. Теперь исследователи показали, что внутри таких частиц могут протекать реакции, приводящие к появлению сложных органических соединений. По мнению ученых, часть образовавшихся молекул способна оставаться в атмосфере, а часть постепенно оседает на поверхности Титана. Это может быть одним из механизмов накопления органических веществ на спутнике.",
+  "image": "https://resizer.mail.ru/p/5f1d672d-bb13-54d1-b27e-c5679850549d/AQAKljcNWqL2uxz0zBBnDv0W9m-wX2p1-c54XBy7CtZp6FNE-aonaqskTIsOsrMopYwxqz9iYP5vQgCfnS-5CJ52GBc.png",
+  "link": "https://hi-tech.mail.ru/news/164191-na-titane-obnaruzhili-ledyanye-oblaka-laboratorii/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "40006be10ea63bd9",
+  "roots": [
+   "лабо",
+   "ледя",
+   "нашл",
+   "обла",
+   "тита"
+  ],
+  "queued_at": "2026-12-22T15:01:55+00:00"
  },
  {
   "id": "https://www.smithsonianmag.com/smart-news/these-two-very-good-dogs-are-sniffing-out-pests-in-museum-collections-they-screened-more-than-25000-items-so-far-180990096/",
@@ -1074,6 +1073,29 @@
    "vill"
   ],
   "queued_at": "2026-12-19T18:32:24+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/city/kochi/punes-gym-sent-him-to-kochi-vyttilas-franchise-and-the-franchise-sent-him-back-to-pune-caught-between-two-gyms-one-member-never-trained-again-and-ernakulams-commission-has-now-told-both-to-repay-him/articleshow/136952411.cms",
+  "title": "Pune gym sent him to Kochi, franchise sent him back: Panel orders both to repay member",
+  "title_ru": "Клиенту вернули деньги за неработающий абонемент в спортзал",
+  "post": "Комиссия по защите прав потребителей обязала сеть спортзалов вернуть деньги клиенту. Мужчина не смог воспользоваться абонементом в другом городе, несмотря на обещания компании о доступе во всех филиалах.",
+  "summary": "After moving from Pune to Ernakulam, a gym member could not use his membership at the Vyttila branch. He had paid Rs 15,500 for a year, relying on advertising that promised access across centres. The Pune gym and franchise blamed each other. The commission found service undelivered, ordering both to refund Rs 4,400 and pay Rs 5,000 costs within 45 days, with nine per cent interest; it declined compensation.",
+  "image": "https://static.toiimg.com/photo/msid-136952661,imgsize-118998.cms",
+  "link": "https://timesofindia.indiatimes.com/city/kochi/punes-gym-sent-him-to-kochi-vyttilas-franchise-and-the-franchise-sent-him-back-to-pune-caught-between-two-gyms-one-member-never-trained-again-and-ernakulams-commission-has-now-told-both-to-repay-him/articleshow/136952411.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "cd0fd3f30d23f733",
+  "roots": [
+   "абон",
+   "верн",
+   "день",
+   "клие",
+   "нера",
+   "спор"
+  ],
+  "queued_at": "2026-12-22T15:01:55+00:00"
  },
  {
   "id": "https://www.theverge.com/?p=1060930",
@@ -2676,26 +2698,5 @@
    "play"
   ],
   "queued_at": "2026-12-20T05:02:23+00:00"
- },
- {
-  "id": "https://tass.ru/obschestvo/28435683",
-  "title": "В Пятигорске на главной елке города зажгли огни",
-  "title_ru": "",
-  "post": "В Пятигорске официально открыли новогодний сезон. На центральной площади города прошла праздничная программа, кульминацией которой стало зажжение огней на главной елке.",
-  "summary": "На центральной площади прошла театрализованная программа \"Новогодняя карусель\"",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28435683",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "20c4303e14f98d12",
-  "roots": [
-   "глав",
-   "горо",
-   "зажг",
-   "пяти"
-  ],
-  "queued_at": "2026-12-19T20:02:27+00:00"
  }
 ]
