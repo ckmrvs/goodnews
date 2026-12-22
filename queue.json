@@ -2111,31 +2111,6 @@
   "queued_at": "2026-12-22T09:31:44+00:00"
  },
  {
-  "id": "https://mymodernmet.com/?p=864332",
-  "title": "Innovative Tactile Maps Help Blind People Navigate Public Restrooms With Dignity",
-  "title_ru": "Система GuideDot помогает незрячим людям находить общественные туалеты",
-  "post": "Разработчик Бхавья Шах создал тактильные карты, которые позволяют людям с нарушениями зрения самостоятельно ориентироваться в помещениях. Инструмент упрощает доступ к общественным уборным, делая городскую среду более инклюзивной.",
-  "summary": "Innovative Tactile Maps Help Blind People Navigate Public Restrooms With Dignity Using public restrooms with ease is something that not everyone has to think about, but for those who face inaccessibility at every turn, it can be a huge roadblock. This is why Bhavya Shah co-created GuideDot, an accessibility tool to help visually impaired people who need to use a public restroom. GuideDot features a tactile […]",
-  "image": "",
-  "link": "https://mymodernmet.com/guidedot-tactile-maps-restrooms/",
-  "source": "My Modern Met",
-  "lang": "en",
-  "category": "технологии",
-  "score": 9.0,
-  "fingerprint": "d3e921f1b8733453",
-  "roots": [
-   "guid",
-   "людя",
-   "нахо",
-   "незр",
-   "обще",
-   "помо",
-   "сист",
-   "туал"
-  ],
-  "queued_at": "2026-12-22T10:01:42+00:00"
- },
- {
   "id": "f1e19c7bb6e2d90951d4ff0d872ecc58",
   "title": "Природный антибиотик борется с туберкулезом, атакуя новую мишень",
   "title_ru": "Найден антибиотик против устойчивого туберкулеза",
@@ -2331,5 +2306,74 @@
    "собо"
   ],
   "queued_at": "2026-12-22T10:31:32+00:00"
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/22/rossiyanka-v-odinochku-snyala-film-na-vershine-everesta-i-popala-v-knigu-rekordov/",
+  "title": "Россиянка в одиночку сняла фильм на вершине Эвереста и попала в Книгу рекордов",
+  "title_ru": "Россиянка сняла фильм на вершине Эвереста и попала в Книгу рекордов",
+  "post": "Альпинистка выполнила съемку в одиночку на высоте 8848 метров. Достижение официально зафиксировано в международном реестре.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/22/13/20261222130943697/pic_2cda60241af15b89d3839611c90f46eb.jpg",
+  "link": "https://lenta.ru/news/2026/12/22/rossiyanka-v-odinochku-snyala-film-na-vershine-everesta-i-popala-v-knigu-rekordov/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "d7400f62c341248b",
+  "roots": [
+   "верш",
+   "книг",
+   "попа",
+   "реко",
+   "снял",
+   "филь",
+   "эвер"
+  ],
+  "queued_at": "2026-12-22T11:01:44+00:00"
+ },
+ {
+  "id": "https://news.mongabay.com/?post_type=short-article&p=340152",
+  "title": "We now know what the Jurassic era sounded like",
+  "title_ru": "Ученые воссоздали звуки лесов юрского периода",
+  "post": "Ученые смогли воссоздать звуковую среду юрского периода, используя данные об ископаемых насекомых, найденных в Китае. Теперь можно услышать, как звучал лес миллионы лет назад.",
+  "summary": "Scientists used fossilized insects found in China’s Inner Mongolia to recreate the sounds of a Jurassic-era forest.",
+  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21172642/Mongabay_Thumbnail_Jurasik_Featured-338x512.jpg",
+  "link": "https://news.mongabay.com/short-article/2026/12/we-now-know-what-the-jurassic-era-sounded-like/",
+  "source": "Mongabay",
+  "lang": "en",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "20273bf1359cea8c",
+  "roots": [
+   "восс",
+   "звук",
+   "лесо",
+   "пери",
+   "юрск"
+  ],
+  "queued_at": "2026-12-22T11:01:44+00:00"
+ },
+ {
+  "id": "news717081062",
+  "title": "New tissue culture method sheds light on how trees make wood",
+  "title_ru": "Ученые раскрыли секрет того, как древние деревья гинкго строят свою древесину",
+  "post": "Японские исследователи выяснили, что гинкго — живые ископаемые — используют для построения системы транспортировки воды генетические программы, схожие с современными цветковыми растениями. Это открытие помогает лучше понять эволюцию деревьев.",
+  "summary": "Ginkgo trees have long been considered unique for being the last surviving members of a lineage older than flowering plants. But now, researchers from Japan have shown that these living fossils build their water-transporting system using genetic programming similar to that of flowering plants.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-tissue-culture-met-1.jpg",
+  "link": "https://phys.org/news/2026-12-tissue-culture-method-trees-wood.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "9c478a1b5c8d199f",
+  "roots": [
+   "гинк",
+   "дере",
+   "древ",
+   "раск",
+   "секр",
+   "стро"
+  ],
+  "queued_at": "2026-12-22T11:01:44+00:00"
  }
 ]

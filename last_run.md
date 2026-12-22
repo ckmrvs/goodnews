@@ -1,20 +1,20 @@
-# Последний запуск — 22.12.2026 13:31 МСК
+# Последний запуск — 22.12.2026 14:01 МСК
 
-- собрано свежих новостей: 848
-- отсеяно: уже видели — 316, стоп-слово — 6, дубль — 20
-- дошло до оценки: 506
+- собрано свежих новостей: 861
+- отсеяно: уже видели — 334, стоп-слово — 2, дубль — 22
+- дошло до оценки: 503
 - модель: gemini-3.1-flash-lite, оценено 25
 - переписано неудачных текстов: 1 из 1
-- добавлено в очередь: 6
-- опубликовано: 1, осталось в запасе: 102
+- добавлено в очередь: 3
+- опубликовано: 1, осталось в запасе: 104
 
 ## Что опубликовано
 
-- **Собака динго привела водителя к засыпанному щенку** (Good News Network Животные, животные) — категория «животные» по очереди
+- **Система GuideDot помогает незрячим людям находить общественные туалеты** (My Modern Met, технологии) — категория «технологии» по очереди
 
 ## Запас по категориям
 
-общество — 29, наука — 22, технологии — 14, медицина — 13, животные — 12, космос — 4, природа — 3, культура — 3, спорт — 2
+общество — 30, наука — 24, медицина — 13, технологии — 13, животные — 12, космос — 4, природа — 3, культура — 3, спорт — 2
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -28,7 +28,6 @@
 | 9 | Поющий курьер получил поддержку от незнакомцев после вирусного видео | общество | Good News Network |
 | 9 | В Бразилии создали коридор для свободного перемещения ягуаров | природа | Good News Network Земля |
 | 9 | В США разрешили передавать приютам товары с истекающим сроком годности | общество | Good News Network Животные |
-| 9 | Система GuideDot помогает незрячим людям находить общественные туалеты | технологии | My Modern Met |
 | 9 | Найден антибиотик против устойчивого туберкулеза | медицина | Hi-Tech Mail |
 | 9 | Рисунки детей превратили в праздничную иллюминацию | общество | Good News Network |
 | 9 | Бобры вернулись в поместье Касл-Ховард | животные | BBC Наука |
@@ -59,7 +58,8 @@
 | 8 | Франция возвращает культурные ценности африканским странам | культура | The Art Newspaper |
 | 8 | Миссия Hera отправится к новому астероиду | космос | ESA |
 | 8 | Искусственные мышцы для роботов из силикона | технологии | Hi-Tech Mail |
-| 7 | Паслер исполнит четыре желания школьников Свердловской области | общество | ТАСС |
+| 8 | Россиянка сняла фильм на вершине Эвереста и попала в Книгу рекордов | общество | Лента.ру |
+| 8 | Ученые воссоздали звуки лесов юрского периода | наука | Mongabay |
 
 </details>
 
@@ -67,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 9 | Prague Reproduces Kindergarten Christmas Drawings as Festive Lights–12 in All | Good News Network | Трогательная и добрая новость. |
-| 9 | Beavers return to Castle Howard estate | BBC Наука | Возвращение редких животных в природу. |
-| 8 | Extended Hera mission will go to unknown asteroid | ESA | Научная миссия по исследованию астероидов — интересная новость. |
-| 8 | Жидкие электроды в силиконовых трубках позволят создать умные мышцы для роботов | Hi-Tech Mail | Технологический прорыв в робототехнике. |
-| 7 | NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior | NASA | Интересное научное открытие о карликовой планете. |
-| 7 | Guadalupe Maravilla Transforms a New York Hall into a Glowing Sanctuary for Healing | Colossal | Красивая культурная инициатива, создающая пространство для исцеления. |
-| 6 | New Exhibition Brings Together More Than a Century of California Art, Connecting Work | My Modern Met | Культурное событие, объединяющее историю искусства. |
-| 5 | The Brooklyn Bridge Should Have Been Impossible in 1870: The Extraordinary Engineerin | Open Culture | Исторический очерк, не является новостью. |
-| 5 | Начальникам досталось меньше эмоциональной поддержки, чем подчиненным | Naked Science | Психологическое исследование, нейтральная информация. |
-| 5 | В РФ с 2019 года создали более 1 тыс. катков по программе благоустройства | ТАСС | Статистика по благоустройству, нейтрально. |
-| 5 | Традиционная китайская медицина немного помогла при бессоннице, депрессии и тревожнос | N+1 | Медицинское исследование с неоднозначными результатами. |
-| 5 | Achieving transcendence with VR | Medical Xpress | Психологический эффект, нейтрально. |
-| 3 | «Реалу», «ПСЖ» и «МЮ» интересен Кобель. «Боруссия» хочет продлить контракт с вратарем | Спортс.ру | Спортивный трансферный слух, не является свершившимся событием. |
-| 3 | Man Utd target Watkins has 'no interest' in Premier League return | BBC Sport | Спортивный слух, не является хорошей новостью. |
-| 3 | Anthropic debuts new models with controversial restrictions on AI research | The Verge | Корпоративные ограничения, не является хорошей новостью. |
-| 3 | Yamanashi to collect fees for off-season Mount Fuji helicopter rescues | The Japan Times | Введение платы за спасение, негатив. |
-| 2 | Kinshasa accuses Rwanda of using mercenaries as rebels approach key city | Africanews | Политический конфликт, военная тематика. |
-| 2 | A copper mine is still spilling contaminated water into a Chilean river, official say | Mongabay | Экологическая катастрофа, негатив. |
-| 2 | Бизнес в России столкнулся с рекордно низким со времен пандемии спросом | Лента.ру | Экономический негатив. |
-| 2 | China: 'Dune: Part Three' cancellations over Dalai Lama mention | France 24 | Скандал, отмена культурного события. |
-| 2 | Low water reserves, slow Rabi sowing raise concerns over food inflation in coming mon | Times of India | Экономические риски, негатив. |
-| 2 | Singapore jails man who punched passenger for reclining seat on flight | BBC | Криминал, насилие. |
-| 2 | Canadian firm declares force majeure at Pakistan mine after deadly attack | Al Jazeera | Нападение, остановка работы предприятия. |
-| 2 | Empty shelves in Australia after cyberattacks target retailers, banks | CBC | Кибератаки, пустые полки, негатив. |
-| 0 | Rare, massive mosaic unearthed at Alexander the Great's school | Deutsche Welle | дубль другой новости |
+| 8 | Россиянка в одиночку сняла фильм на вершине Эвереста и попала в Книгу рекордов | Лента.ру | Вдохновляющая история личного достижения и рекорда. |
+| 8 | We now know what the Jurassic era sounded like | Mongabay | Увлекательное научное открытие, позволяющее услышать звуки прошлого. |
+| 7 | New tissue culture method sheds light on how trees make wood | Phys.org | Интересное научное открытие о механизмах жизни древних растений. |
+| 6 | Meta Muses can now talk to each other | The Verge | Технологическая новость о развитии ИИ-агентов. |
+| 5 | Weight-loss drugs trim costs and racial gaps, while surgery lasts longer | Medical Xpress | Сравнение методов лечения, носит информационный характер, не является радостной  |
+| 5 | Artemis solar wing controller tested in Europe | ESA | Техническое испытание оборудования, нейтральная новость. |
+| 5 | Good News in History, December 21 | Good News Network | Астрономическое явление, но подано как историческая справка. |
+| 5 | Sunlit Reads and Relaxing Beverages Glow in Leah Gardner’s Luminous Paintings | Colossal | Обзор творчества художника, нейтральная новость. |
+| 4 | WWE выпустила официальную игру в Roblox с известными рестлерами | Hi-Tech Mail | Корпоративный анонс игры, не является значимым событием. |
+| 3 | The Arsenal youngster stepping out of his comfort zone to make a name for himself | BBC Sport | Обычная спортивная заметка о карьере игрока, не является выдающимся событием. |
+| 3 | Learn To Draw a Winter Wonderland by Hand When You Sketch Snowy Architecture | My Modern Met | Инструкция по рисованию, не является новостью. |
+| 3 | Why Canada is asking citizens to keep cash on hand | BBC | Предупреждение о киберугрозах, не является хорошей новостью. |
+| 3 | How to watch the Ursid meteor shower | BBC Наука | Инструкция по наблюдению за метеорами, не является новостью. |
+| 3 | Червоткин о победе в «разделке»: «Доволен состоянием и лыжами. На последнем круге пос | Спортс.ру | Рядовая спортивная победа, не является выдающимся событием для широкой аудитории |
+| 3 | Lyon overlooked again as Australia call up Murphy | BBC Sport | Спортивная новость о составе команды, не является хорошей новостью. |
+| 2 | Депутат Милонов о переходе в Азию: «Пусть лучше наши там играют, чем вообще не играют | Спортс.ру | Политическая дискуссия о спорте, не является хорошей новостью. |
+| 2 | SpaceX will try to recover Starship upper stage today, wrapping up epic double-catch  | Space.com | дубль другой новости |
+| 2 | Adelaide United sacks men's head coach | ABC Australia | Увольнение тренера — рядовое событие в спорте, не является хорошей новостью. |
+| 2 | Путин наградил президента Туркмении орденом Почета | ТАСС | Политическое событие, не подходит для канала с хорошими новостями. |
+| 2 | The EU or Moscow? How Armenia's proposed referendums could reshape its geopolitical t | France 24 | Политическая новость о референдумах и геополитике. |
+| 2 | Bill to reduce Lower House seats nears passage after Senate debate | The Japan Times | Политическая новость о законодательных изменениях. |
+| 2 | 'They were making reels to mock me': PM Modi hits out at Congress, SP over Trump carp | Times of India | Политический скандал и обмен колкостями между политиками. |
+| 2 | Is Japan’s $410bn defence overhaul aimed at countering China? | Al Jazeera | Военная новость о наращивании оборонного бюджета. |
+| 2 | Germany: Two arrested over plot to attack weapons factory | Deutsche Welle | Криминальная новость о предотвращении теракта. |
+| 2 | Somalia accuses foreign powers of trying to undermine national security | Africanews | Политическое обвинение, конфликтная тема. |
 
 </details>
 
@@ -99,48 +99,42 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Good News Network | 7 | 5 | 4 | 1 |
-| Hi-Tech Mail | 50 | 6 | 3 | 0 |
+| Good News Network | 7 | 6 | 4 | 1 |
+| Hi-Tech Mail | 50 | 7 | 3 | 0 |
+| Mongabay | 15 | 6 | 3 | 0 |
 | Good News Network Животные | 3 | 4 | 3 | 1 |
-| ТАСС | 100 | 6 | 2 | 0 |
+| ТАСС | 100 | 7 | 2 | 0 |
 | Reasons to be Cheerful | 4 | 4 | 2 | 0 |
-| Mongabay | 15 | 5 | 2 | 0 |
+| Phys.org | 30 | 4 | 2 | 1 |
 | Good News Network Дети | 3 | 2 | 2 | 1 |
 | N+1 | 10 | 3 | 1 | 0 |
 | Naked Science | 14 | 4 | 1 | 1 |
-| BBC Наука | 15 | 4 | 1 | 0 |
+| Лента.ру | 200 | 7 | 1 | 0 |
+| BBC Наука | 16 | 5 | 1 | 0 |
 | CBC | 12 | 4 | 1 | 0 |
-| France 24 | 24 | 4 | 1 | 0 |
-| Phys.org | 30 | 3 | 1 | 1 |
+| France 24 | 24 | 5 | 1 | 0 |
 | NASA | 10 | 5 | 1 | 0 |
-| ESA | 9 | 6 | 1 | 0 |
+| ESA | 9 | 7 | 1 | 0 |
 | Good News Network Земля | 2 | 2 | 1 | 0 |
 | Smithsonian | 9 | 4 | 1 | 0 |
 | The Art Newspaper | 6 | 5 | 1 | 0 |
-| Colossal | 10 | 6 | 1 | 0 |
-| My Modern Met | 9 | 6 | 1 | 0 |
+| Colossal | 10 | 7 | 1 | 0 |
+| My Modern Met | 10 | 7 | 1 | 1 |
 | Такие дела | 0 | 0 | 0 | 0 |
-| Лента.ру | 200 | 6 | 0 | 0 |
-| BBC | 25 | 5 | 0 | 0 |
-| Al Jazeera | 25 | 4 | 0 | 0 |
-| Deutsche Welle | 21 | 4 | 0 | 0 |
-| ABC Australia | 25 | 3 | 0 | 0 |
-| The Japan Times | 30 | 5 | 0 | 0 |
-| Times of India | 45 | 6 | 0 | 0 |
-| Africanews | 23 | 3 | 0 | 0 |
+| BBC | 25 | 6 | 0 | 0 |
+| Al Jazeera | 25 | 5 | 0 | 0 |
+| Deutsche Welle | 21 | 5 | 0 | 0 |
+| ABC Australia | 25 | 4 | 0 | 0 |
+| The Japan Times | 30 | 6 | 0 | 0 |
+| Times of India | 45 | 7 | 0 | 0 |
+| Africanews | 23 | 4 | 0 | 0 |
 | Science Daily | 5 | 1 | 0 | 0 |
-| Medical Xpress | 30 | 5 | 0 | 0 |
+| Medical Xpress | 30 | 6 | 0 | 0 |
 | Science Daily Здоровье | 3 | 0 | 0 | 0 |
-| Space.com | — | 4 | 0 | 0 |
-| The Verge | 10 | 3 | 0 | 0 |
-| BBC Sport | 41 | 5 | 0 | 0 |
-| Спортс.ру | 20 | 6 | 0 | 1 |
+| Space.com | 11 | 5 | 0 | 0 |
+| The Verge | 10 | 4 | 0 | 0 |
+| BBC Sport | 41 | 7 | 0 | 0 |
+| Спортс.ру | 20 | 8 | 0 | 1 |
 | Open Culture | 3 | 2 | 0 | 0 |
 
 </details>
-
-## Ленты, которые не ответили
-
-Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.
-
-- Space.com (HTTP 403)

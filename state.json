@@ -2177,7 +2177,34 @@
   "https://www.bbc.co.uk/news/articles/c6ly7yg24ddwo#1",
   "https://www.aljazeera.com/?t=1797921629",
   "https://www.dw.com/en/rare-massive-mosaic-unearthed-at-alexander-the-great-s-school/a-80273925?maca=en-rss-en-all-1573-rdf",
-  "9.7469869"
+  "9.7469869",
+  "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf",
+  "https://www.sports.ru/hockey/1117485120-kuzneczov-ob-uxode-iz-sibiri-podoshel-k-direktoru-mne-nekomfortno-ya-m.html",
+  "https://www.sports.ru/football/1117485144-deputat-milonov-o-perexode-v-aziyu-pust-luchshe-nashi-tam-igrayut-chem.html",
+  "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo#4",
+  "khDPao2BsKCLSFRQGu3BhM",
+  "https://www.abc.net.au/news/2026-12-22/adelaide-united-terminates-contract-of-men-head-coach-andrioli/107530054",
+  "news717081062",
+  "34a6c2ef9b576a83e8df81bfa1b9e689",
+  "https://tass.ru/obschestvo/28442177",
+  "https://lenta.ru/news/2026/12/22/rossiyanka-v-odinochku-snyala-film-na-vershine-everesta-i-popala-v-knigu-rekordov/",
+  "86adc48e-fd23-11f1-8648-8984d09e2be6",
+  "https://www.japantimes.co.jp/article/650635/",
+  "https://timesofindia.indiatimes.com/india/they-were-making-reels-to-mock-me-pm-modi-hits-out-at-congress-sp-over-trump-carpet-video/articleshow/136948156.cms",
+  "https://mymodernmet.com/?p=865939",
+  "news717081325",
+  "dataobject_161841",
+  "https://www.goodnewsnetwork.org/events061221/",
+  "https://www.bbc.co.uk/news/articles/cm3eejk80n51o#3",
+  "https://www.bbc.co.uk/news/videos/c32l5y4l7kn2o#2",
+  "https://www.aljazeera.com/?t=1797846816",
+  "https://www.dw.com/en/germany-two-arrested-over-plot-to-attack-weapons-factory/a-80275113?maca=en-rss-en-all-1573-rdf",
+  "http://www.africanews.com/2026/12/21/somalia-accuses-foreign-powers-of-trying-to-undermine-national-security/",
+  "https://news.mongabay.com/?post_type=short-article&p=340152",
+  "https://www.theverge.com/?p=1060822",
+  "https://www.thisiscolossal.com/?p=480330",
+  "https://www.sports.ru/skiing/1117485153-chervotkin-o-pobede-v-razdelke-dovolen-sostoyaniem-i-lyzhami-na-posled.html",
+  "https://www.bbc.co.uk/sport/cricket/articles/c6lyylrkzxmgo#1"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -2424,7 +2451,8 @@
   "f35b07186c1e726a",
   "4d400c24506bda6a",
   "e03d65b8436b8f78",
-  "cd9434b0a9297d14"
+  "cd9434b0a9297d14",
+  "d3e921f1b8733453"
  ],
  "published": [
   {
@@ -3874,6 +3902,14 @@
    "score": 10.0,
    "category": "животные",
    "at": "2026-12-22T10:31:33+00:00"
+  },
+  {
+   "title": "Система GuideDot помогает незрячим людям находить общественные туалеты",
+   "link": "https://mymodernmet.com/guidedot-tactile-maps-restrooms/",
+   "source": "My Modern Met",
+   "score": 9.0,
+   "category": "технологии",
+   "at": "2026-12-22T11:01:46+00:00"
   }
  ],
  "published_roots": [
@@ -5971,45 +6007,55 @@
    "прив",
    "соба",
    "щенк"
+  ],
+  [
+   "guid",
+   "людя",
+   "нахо",
+   "незр",
+   "обще",
+   "помо",
+   "сист",
+   "туал"
   ]
  ],
- "last_category": "животные",
+ "last_category": "технологии",
  "served": {
   "Smithsonian": "2026-12-22T09:31:44+00:00",
-  "My Modern Met": "2026-12-22T10:31:32+00:00",
+  "My Modern Met": "2026-12-22T11:01:44+00:00",
   "The Art Newspaper": "2026-12-22T10:01:42+00:00",
-  "Mongabay": "2026-12-22T10:31:32+00:00",
+  "Mongabay": "2026-12-22T11:01:44+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-22T10:31:32+00:00",
-  "Colossal": "2026-12-22T10:31:32+00:00",
-  "ТАСС": "2026-12-22T10:31:32+00:00",
-  "Лента.ру": "2026-12-22T10:31:32+00:00",
-  "Hi-Tech Mail": "2026-12-22T10:31:32+00:00",
-  "Спортс.ру": "2026-12-22T10:31:32+00:00",
+  "Colossal": "2026-12-22T11:01:44+00:00",
+  "ТАСС": "2026-12-22T11:01:44+00:00",
+  "Лента.ру": "2026-12-22T11:01:44+00:00",
+  "Hi-Tech Mail": "2026-12-22T11:01:44+00:00",
+  "Спортс.ру": "2026-12-22T11:01:44+00:00",
   "Reasons to be Cheerful": "2026-12-22T09:31:44+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
-  "ESA": "2026-12-22T10:31:32+00:00",
-  "France 24": "2026-12-22T10:31:32+00:00",
-  "Times of India": "2026-12-22T10:31:32+00:00",
-  "Phys.org": "2026-12-22T10:01:42+00:00",
-  "Medical Xpress": "2026-12-22T10:31:32+00:00",
+  "ESA": "2026-12-22T11:01:44+00:00",
+  "France 24": "2026-12-22T11:01:44+00:00",
+  "Times of India": "2026-12-22T11:01:44+00:00",
+  "Phys.org": "2026-12-22T11:01:44+00:00",
+  "Medical Xpress": "2026-12-22T11:01:44+00:00",
   "Naked Science": "2026-12-22T10:31:32+00:00",
-  "Good News Network": "2026-12-22T10:31:32+00:00",
-  "BBC": "2026-12-22T10:31:32+00:00",
-  "BBC Наука": "2026-12-22T10:31:32+00:00",
-  "Al Jazeera": "2026-12-22T10:31:32+00:00",
-  "Deutsche Welle": "2026-12-22T10:31:32+00:00",
-  "BBC Sport": "2026-12-22T10:31:32+00:00",
+  "Good News Network": "2026-12-22T11:01:44+00:00",
+  "BBC": "2026-12-22T11:01:44+00:00",
+  "BBC Наука": "2026-12-22T11:01:44+00:00",
+  "Al Jazeera": "2026-12-22T11:01:44+00:00",
+  "Deutsche Welle": "2026-12-22T11:01:44+00:00",
+  "BBC Sport": "2026-12-22T11:01:44+00:00",
   "N+1": "2026-12-22T10:31:32+00:00",
   "CBC": "2026-12-22T10:31:32+00:00",
-  "ABC Australia": "2026-12-22T10:01:42+00:00",
-  "The Japan Times": "2026-12-22T10:31:32+00:00",
-  "Africanews": "2026-12-22T10:31:32+00:00",
+  "ABC Australia": "2026-12-22T11:01:44+00:00",
+  "The Japan Times": "2026-12-22T11:01:44+00:00",
+  "Africanews": "2026-12-22T11:01:44+00:00",
   "Science Daily": "2026-12-22T08:31:25+00:00",
   "NASA": "2026-12-22T10:31:32+00:00",
-  "Space.com": "2026-12-22T10:01:42+00:00",
-  "The Verge": "2026-12-22T10:31:32+00:00"
+  "Space.com": "2026-12-22T11:01:44+00:00",
+  "The Verge": "2026-12-22T11:01:44+00:00"
  },
  "stats": {
   "2026-12-22": {
@@ -6018,16 +6064,17 @@
     "good": 1
    },
    "My Modern Met": {
-    "seen": 6,
-    "good": 1
+    "seen": 7,
+    "good": 1,
+    "posted": 1
    },
    "The Art Newspaper": {
     "seen": 5,
     "good": 1
    },
    "Mongabay": {
-    "seen": 5,
-    "good": 2
+    "seen": 6,
+    "good": 3
    },
    "Good News Network Земля": {
     "seen": 2,
@@ -6042,22 +6089,23 @@
     "seen": 2
    },
    "Colossal": {
-    "seen": 6,
+    "seen": 7,
     "good": 1
    },
    "ТАСС": {
-    "seen": 6,
+    "seen": 7,
     "good": 2
    },
    "Лента.ру": {
-    "seen": 6
+    "seen": 7,
+    "good": 1
    },
    "Hi-Tech Mail": {
-    "seen": 6,
+    "seen": 7,
     "good": 3
    },
    "Спортс.ру": {
-    "seen": 6,
+    "seen": 8,
     "posted": 1
    },
    "Reasons to be Cheerful": {
@@ -6070,23 +6118,23 @@
     "posted": 1
    },
    "ESA": {
-    "seen": 6,
+    "seen": 7,
     "good": 1
    },
    "France 24": {
-    "seen": 4,
+    "seen": 5,
     "good": 1
    },
    "Times of India": {
-    "seen": 6
+    "seen": 7
    },
    "Phys.org": {
-    "seen": 3,
+    "seen": 4,
     "posted": 1,
-    "good": 1
+    "good": 2
    },
    "Medical Xpress": {
-    "seen": 5
+    "seen": 6
    },
    "Naked Science": {
     "seen": 4,
@@ -6094,25 +6142,25 @@
     "posted": 1
    },
    "Good News Network": {
-    "seen": 5,
+    "seen": 6,
     "good": 4,
     "posted": 1
    },
    "BBC": {
-    "seen": 5
+    "seen": 6
    },
    "BBC Наука": {
-    "seen": 4,
+    "seen": 5,
     "good": 1
    },
    "Al Jazeera": {
-    "seen": 4
+    "seen": 5
    },
    "Deutsche Welle": {
-    "seen": 4
+    "seen": 5
    },
    "BBC Sport": {
-    "seen": 5
+    "seen": 7
    },
    "N+1": {
     "seen": 3,
@@ -6123,13 +6171,13 @@
     "good": 1
    },
    "ABC Australia": {
-    "seen": 3
+    "seen": 4
    },
    "The Japan Times": {
-    "seen": 5
+    "seen": 6
    },
    "Africanews": {
-    "seen": 3
+    "seen": 4
    },
    "Science Daily": {
     "seen": 1
@@ -6139,10 +6187,10 @@
     "good": 1
    },
    "Space.com": {
-    "seen": 4
+    "seen": 5
    },
    "The Verge": {
-    "seen": 3
+    "seen": 4
    }
   }
  },
