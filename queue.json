@@ -1580,29 +1580,6 @@
   "queued_at": "2026-12-21T23:32:21+00:00"
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/meet-tarun-batchu-the-18-year-old-indian-origin-entrepreneur-from-ohio-who-began-building-energy-technology-at-12-and-left-college-to-co-found-a-california-startup-that-has-raised-over-11-million/articleshow/136913851.cms",
-  "title": "Indian-origin teen left college to build energy startup that raised $11m",
-  "title_ru": "Подросток основал энергетический стартап с инвестициями в 11 млн долларов",
-  "post": "Восемнадцатилетний выходец из Индии основал энергетический стартап, который привлек 11 миллионов долларов инвестиций. Тарун Батчу начал разрабатывать технологии еще в 12 лет, а позже оставил учебу в университете ради реализации своего проекта.",
-  "summary": "Ohio-based Indian-origin entrepreneur Tarun Batchu, 18, began developing energy technology at 12. He later left Berkeley's M.E.T. programme to co-found Vela Energy, a California startup using AI to simplify power infrastructure development. The company has raised over $11 million, according to Forbes, and Batchu features in its 2027 30 Under 30 Energy list.",
-  "image": "https://static.toiimg.com/photo/msid-136914480,imgsize-60950.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/meet-tarun-batchu-the-18-year-old-indian-origin-entrepreneur-from-ohio-who-began-building-energy-technology-at-12-and-left-college-to-co-found-a-california-startup-that-has-raised-over-11-million/articleshow/136913851.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "технологии",
-  "score": 8.0,
-  "fingerprint": "5166f5b9916feab8",
-  "roots": [
-   "долл",
-   "инве",
-   "осно",
-   "подр",
-   "стар",
-   "энер"
-  ],
-  "queued_at": "2026-12-21T23:59:57+00:00"
- },
- {
   "id": "fa6460441aa68eca026ec19d8c99b07f",
   "title": "Ученые раскрыли секрет крошечных искр, положивших начало жизни на Земле",
   "title_ru": "",
@@ -1696,5 +1673,28 @@
    "чуко"
   ],
   "queued_at": "2026-12-22T02:02:27+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/a-west-virginia-boy-asked-for-animal-shelter-donations-instead-of-presents-on-his-ninth-birthday-the-rescue-his-mother-founded-has-now-saved-four-dogs-facing-euthanasia-including-one-it-had-rehomed-before/articleshow/136914643.cms",
+  "title": "West Virginia boy, 9, skips birthday gifts to help shelter save four dogs",
+  "title_ru": "Девятилетний мальчик отказался от подарков ради спасения собак",
+  "post": "Девятилетний мальчик попросил подарить ему на день рождения не игрушки, а деньги для приюта. На эти средства была создана организация, которая помогает собакам найти новый дом, а сам ребенок теперь помогает ухаживать за питомцами.",
+  "summary": "Reston asked his mother to direct his ninth-birthday money to animal shelters instead of receiving presents. His request encouraged Sydney Cavender to establish Two Hearts Four Paws Rescue on January 1, 2026. The organisation uses foster homes to care for dogs, while Reston helps walk, train and comfort them. The rescue recently helped four dogs facing euthanasia at a Wyoming County shelter, and all found foster homes.",
+  "image": "https://static.toiimg.com/photo/msid-136916021,imgsize-116920.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/a-west-virginia-boy-asked-for-animal-shelter-donations-instead-of-presents-on-his-ninth-birthday-the-rescue-his-mother-founded-has-now-saved-four-dogs-facing-euthanasia-including-one-it-had-rehomed-before/articleshow/136914643.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "животные",
+  "score": 9.0,
+  "fingerprint": "2a649f1f0fbc1981",
+  "roots": [
+   "девя",
+   "маль",
+   "отка",
+   "пода",
+   "соба",
+   "спас"
+  ],
+  "queued_at": "2026-12-22T03:02:47+00:00"
  }
 ]
