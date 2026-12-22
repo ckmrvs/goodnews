@@ -117,27 +117,6 @@
   "queued_at": "2026-12-22T18:18:26+00:00"
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
-  "title": "Ancient forests swallowed by the ocean have become thriving underwater reefs",
-  "title_ru": "Затопленные древние леса стали процветающими рифами",
-  "post": "Древние леса, затопленные океаном тысячи лет назад, превратились в уникальные подводные экосистемы. Эти торфяные рифы стали домом для множества рыб и теперь играют важную роль в сохранении биоразнообразия и удержании углерода.",
-  "summary": "Ancient forests swallowed by rising seas thousands of years ago have become extraordinary underwater ecosystems that rival coral reefs in fish biodiversity. These hidden peat reefs may also harbor significant reserves of ancient carbon and provide critical refuges for marine life as coral reefs decline.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "природа",
-  "score": 9.0,
-  "fingerprint": "6f6c2325fc098354",
-  "roots": [
-   "древ",
-   "зато",
-   "проц",
-   "рифа"
-  ],
-  "queued_at": "2026-12-22T17:47:34+00:00"
- },
- {
   "id": "https://www.goodnewsnetwork.org/?p=244967",
   "title": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
   "title_ru": "Школьники собрали деньги для учительницы, чей муж борется с раком",
@@ -388,6 +367,30 @@
    "givi"
   ],
   "queued_at": "2026-12-21T05:32:13+00:00"
+ },
+ {
+  "id": "news717178141",
+  "title": "Researchers develop AI tool to help doctors personalize treatment plans",
+  "title_ru": "Разработан ИИ для подбора индивидуального лечения сердечно-сосудистых заболеваний",
+  "post": "Система анализирует тысячи медицинских карт, находя пациентов со схожим анамнезом и более низкими рисками. Это помогает врачам определять реалистичные цели терапии для людей с гипертонией и высоким уровнем холестерина.",
+  "summary": "A patient in his early 50s walks into his doctor's office with elevated blood pressure and cholesterol, putting him at high risk of a heart attack or stroke. By entering the patient's information into an artificial intelligence tool, his doctor could search thousands of patient records for people with similar medical histories but a lower predicted risk of cardiovascular disease. Their health measurements and medications could help the doctor determine what treatment goals are realistic for his patient.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-develop-ai-21.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-ai-tool-doctors-personalize-treatment.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "2a61cae6fd326114",
+  "roots": [
+   "забо",
+   "инди",
+   "лече",
+   "подб",
+   "разр",
+   "серд",
+   "сосу"
+  ],
+  "queued_at": "2026-12-22T22:01:46+00:00"
  },
  {
   "id": "https://www.abc.net.au/news/2026-12-23/detection-dogs-to-help-slow-spread-of-shot-hole-borer/107497610",
@@ -1442,6 +1445,29 @@
    "пост"
   ],
   "queued_at": "2026-12-21T04:02:31+00:00"
+ },
+ {
+  "id": "news717161221",
+  "title": "A phase of matter discovered more than a century ago could help make computers more energy efficient",
+  "title_ru": "Жидкие кристаллы помогут сделать компьютеры энергоэффективнее",
+  "post": "Физики нашли способ использовать жидкие кристаллы, привычные нам по экранам смартфонов, для создания более энергоэффективных компьютеров. Это открытие может существенно снизить потребление энергии цифровыми устройствами в будущем.",
+  "summary": "The liquid crystals that beam us the images on our smartphone and television screens may someday be used in an entirely new way to make computers more energy efficient. A team of physicists led by CU Boulder physics professor Ivan Smalyukh has discovered that the crystals, a microscopic state of matter between a solid and a liquid discovered in the late 1800s, can be manipulated with lasers to potentially store massive amounts of information.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-phase-of-matter-disc.jpg",
+  "link": "https://phys.org/news/2026-12-phase-century-energy-efficient.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "1cc7642ad56c1287",
+  "roots": [
+   "жидк",
+   "комп",
+   "крис",
+   "помо",
+   "сдел",
+   "энер"
+  ],
+  "queued_at": "2026-12-22T22:01:46+00:00"
  },
  {
   "id": "97bde31de5c738996fb967ede4c6e8fb",
@@ -2677,26 +2703,6 @@
    "осло",
    "помо",
    "пред"
-  ],
-  "queued_at": "2026-12-21T20:02:34+00:00"
- },
- {
-  "id": "https://www.smithsonianmag.com/history/fifteen-fascinating-finds-revealed-in-2026-from-an-unopened-wardrobe-in-pompeii-to-a-lost-georgia-okeeffe-masterpiece-180990053/",
-  "title": "Fifteen Fascinating Finds Revealed in 2026, From an Unopened Wardrobe in Pompeii to a Lost Georgia O'Keeffe Masterpiece",
-  "title_ru": "Главные археологические находки 2026 года",
-  "post": "Уходящий год принес множество удивительных открытий: от нетронутого гардероба в Помпеях до редчайших копий исторических документов и древних кладов. Эти находки помогают ученым лучше понять быт и культуру людей прошлых эпох.",
-  "summary": "The year's most intriguing discoveries included a Viking coin hoard, a rare copy of the Declaration of Independence and what may be the world's oldest shipwreck",
-  "image": "https://th-thumbnailer.cdn-si-edu.com/IfdQYq5hLO1OAikd8UbvoJDTgy4=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/24/c2/24c26e01-dc03-4925-86c8-6b69f81076ba/fascinating-finds-2026.png",
-  "link": "https://www.smithsonianmag.com/history/fifteen-fascinating-finds-revealed-in-2026-from-an-unopened-wardrobe-in-pompeii-to-a-lost-georgia-okeeffe-masterpiece-180990053/",
-  "source": "Smithsonian",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "70fe1b57619d71fd",
-  "roots": [
-   "архе",
-   "глав",
-   "нахо"
   ],
   "queued_at": "2026-12-21T20:02:34+00:00"
  }

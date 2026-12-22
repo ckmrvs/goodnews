@@ -1,21 +1,21 @@
-# Последний запуск — 23.12.2026 00:32 МСК
+# Последний запуск — 23.12.2026 01:01 МСК
 
-- собрано свежих новостей: 908
-- отсеяно: уже видели — 489, стоп-слово — 6, дубль — 22
-- дошло до оценки: 391
+- собрано свежих новостей: 896
+- отсеяно: уже видели — 496, стоп-слово — 4, дубль — 21
+- дошло до оценки: 375
 - модель: gemini-3.1-flash-lite, оценено 25
 - переписано неудачных текстов: 1 из 1
-- добавлено в очередь: 5
+- добавлено в очередь: 2
 - опубликовано: 1, осталось в запасе: 119
 
 ## Что опубликовано
 
-- **Найден способ очистки мозга от бляшек при Альцгеймере** (Science Daily, медицина) — категория «медицина» по очереди
+- **Затопленные древние леса стали процветающими рифами** (Science Daily, природа) — категория «природа» по очереди
 - картинка: 1920×1080
 
 ## Запас по категориям
 
-общество — 29, наука — 25, медицина — 22, животные — 12, космос — 10, технологии — 9, природа — 8, культура — 2, дети — 1, спорт — 1
+общество — 29, наука — 25, медицина — 23, животные — 12, космос — 10, технологии — 9, природа — 7, культура — 2, дети — 1, спорт — 1
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -26,7 +26,6 @@
 | 9 | Анализ крови научились предсказывать развитие рака за месяцы до появления симптомов | медицина | Medical Xpress |
 | 9 | Ученые научились восстанавливать донорские органы перед пересадкой | медицина | Medical Xpress |
 | 9 | Раскрыта тайна маскировки возбудителя сонной болезни | медицина | Hi-Tech Mail |
-| 9 | Затопленные древние леса стали процветающими рифами | природа | Science Daily |
 | 9 | Школьники собрали деньги для учительницы, чей муж борется с раком | общество | Good News Network |
 | 9 | Российские ученые создали VR-программу для реабилитации после инсульта | медицина | Naked Science |
 | 9 | Собраны средства на спасение исторического поместья в Уэльсе | общество | BBC Наука |
@@ -38,6 +37,7 @@
 | 9 | Девятилетний мальчик отказался от подарков ради спасения собак | животные | Times of India |
 | 9 | Фламинго из Волгограда привыкает к впервые изготовленному в РФ протезу | животные | ТАСС |
 | 9 | Благотворители открыли бесплатный магазин игрушек для нуждающихся семей | общество | ABC Australia |
+| 8 | Разработан ИИ для подбора индивидуального лечения сердечно-сосудистых заболеваний | медицина | Medical Xpress |
 | 8 | Собаки помогут спасать деревья от вредителей | животные | ABC Australia |
 | 8 | Ученые раскрыли тайну голубого астероида Фаэтон | наука | Hi-Tech Mail |
 | 8 | NASA подвело итоги исторического 2026 года в освоении космоса | космос | NASA |
@@ -68,31 +68,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | Man's best friend to detect tree-killing pest in world-first | ABC Australia | необычное использование животных для спасения природы |
-| 8 | Астероид Фаэтон: почему у него голубой цвет и откуда берется хвост | Hi-Tech Mail | научное открытие |
-| 7 | Как заброшенный Boeing 737 превратили в шикарную виллу (фото) | Hi-Tech Mail | интересное переоборудование старой техники |
-| 7 | What’s in a name? For little-known kelp forests, the chance at protection | Mongabay | защита экосистемы |
-| 7 | Physicists predict 'magic angles' in new family of twisted materials | Phys.org | новое открытие в физике материалов |
-| 4 | 'Dune: Part Three' confirms it: Denis Villeneuve's trilogy really is the 'Star Wars'  | Space.com | мнение о кино |
-| 4 | Even the most accurate AI model misses nearly half of protein fragments in benchmark  | Phys.org | научное уточнение, не новость |
-| 3 | Ipswich close to appointing England assistant Barry | BBC Sport | спортивные назначения |
-| 3 | Volunteer fire brigades face hurdles and funding gaps as Brazil’s Amazon burns | Mongabay | проблемы и сложности, а не решение |
-| 3 | 'Tis the season for sharp rise in drinking and hangover symptoms, study finds | Medical Xpress | предупреждение о вреде алкоголя |
-| 3 | Fewer Americans anticipate increased holiday stress, but grief and gift concerns pers | Medical Xpress | опрос о стрессе |
-| 2 | SpaceX achieves historic milestone in bid for fully reusable rockets | Deutsche Welle | дубль другой новости |
-| 2 | НБА. «Голден Стэйт» примет «Даллас», «Оклахома» сыграет с «Детройтом» | Спортс.ру | рядовой спортивный матч |
-| 2 | Кабмин обсудит дороги, поддержку регионов и перераспределение субсидий | ТАСС | бюрократическая повестка |
-| 2 | Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss | BBC | судебный процесс |
-| 2 | Government summons Meta over takedown of FB, Insta posts | Times of India | конфликт с соцсетями |
-| 2 | Ethiopia seeks $22.5bn compensation from Egypt over Nile projects | Al Jazeera | международный конфликт |
-| 2 | Стало известно о трудностях ВСУ из-за разрушенных мостов в Запорожье | Лента.ру | военная тематика |
-| 2 | Kevin Durant's attorney slams Nike decision to terminate deal | CBC | скандал в спорте |
-| 2 | NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount | The Japan Times | военная тематика |
-| 2 | France faces drug 'crisis' amid record cocaine seizures | France 24 | криминальная хроника |
-| 2 | Евролига. 33 очка Карлика Джонса не спасли «Партизан» от поражения «Хапоэлю», «Бешикт | Спортс.ру | спортивные результаты |
-| 2 | Ruiz leaves Brighton after only four months | BBC Sport | спортивные перестановки |
+| 8 | Researchers develop AI tool to help doctors personalize treatment plans | Medical Xpress | Полезное применение ИИ в медицине для персонализированного лечения. |
+| 7 | A phase of matter discovered more than a century ago could help make computers more e | Phys.org | Научное открытие с потенциальной пользой для энергоэффективности техники. |
+| 4 | Блогер рассказал, как Claude сообщил подрядчику о планах его заменить | Hi-Tech Mail | Любопытный технический казус, но не является хорошей новостью. |
+| 4 | 6 years on, government eases e-visa regime for Chinese business travellers | Times of India | Бюрократическая новость, не является событием для широкой аудитории. |
+| 3 | Исаков о 6:4 со СКА: «Торпедо» слишком легко пропускало, первый же визит соперника в  | Спортс.ру | Рядовой спортивный матч, не подходит под критерии исключительности. |
+| 3 | "Лацио" в шестой раз выиграл Суперкубок Италии по футболу | ТАСС | Рядовая спортивная победа. |
+| 3 | Роналду – 60-й в рейтинге лучших игроков года от The Guardian. Виртц – 66-й, Салах –  | Спортс.ру | Рейтинги игроков не являются хорошей новостью. |
+| 3 | Sunderland want Amad return - Wednesday's gossip | BBC Sport | Спортивные слухи и трансферы. |
+| 3 | New report warns against defining Jewish identity through the fight against antisemit | Phys.org | Аналитический отчет, не является событием. |
+| 3 | «Каждый тренер в «Спартаке» начинает ярко, а потом что-то идет не так. Точно ничего н | Спортс.ру | Мнение эксперта о спортивной команде. |
+| 2 | Arsenal and Palace last U21 sides to exit EFL Trophy | BBC Sport | Спортивная новость о выбывании команд из турнира, не несет позитива. |
+| 2 | New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda | BBC | Политика. |
+| 2 | Are Hezbollah protests an existential fight? | Al Jazeera | Политика и конфликт. |
+| 2 | Launceston historic mill damaged in overnight bushfire emergency | ABC Australia | Трагедия, разрушение исторического здания. |
+| 2 | США атаковали судно в Оманском заливе | Лента.ру | Военная тема. |
+| 2 | Surveillance tools and intelligence build-out boost U.S. immigration enforcement | The Japan Times | Политика и контроль. |
+| 2 | Nigeria partially shuts Niger border over refugee influx | France 24 | Кризис, беженцы, угрозы. |
+| 2 | Q&A: 1 in 10 adults face partner gun threats; holidays add risk | Medical Xpress | Социальная проблема, насилие. |
+| 2 | У игрового ноутбука Gigabyte за ночь расплавились клавиши (фото) | Hi-Tech Mail | Негатив, поломка техники. |
+| 2 | Beta назвало возможного победителя первого тура президентских выборов в Сербии | ТАСС | Политика. |
+| 2 | Blackouts and high prices dim Christmas in Cuba | Al Jazeera | Негатив, экономические проблемы. |
+| 2 | Spanish court upholds Rubiales conviction for non-consensual World Cup kiss | ABC Australia | Скандал, судебное решение. |
+| 2 | Couple ignored order to fix £500 gutter; now face £60k in fines and costs | Times of India | Бытовой конфликт, штрафы. |
+| 2 | Стали известны подробности о забаррикадировавшемся с детьми мужчине в Самарской облас | Лента.ру | Криминальная хроника. |
 | 1 | SpaceX makes historic double catch of Starship rocket | BBC Наука | дубль другой новости |
-| 1 | Archaeologists in Egypt Unearthed a 3,200-Year-Old Burial Shaft and Three Sarcophagi  | Smithsonian | дубль другой новости |
 
 </details>
 
@@ -100,28 +100,28 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Hi-Tech Mail | 50 | 42 | 11 | 3 |
-| Phys.org | 30 | 29 | 10 | 2 |
-| Medical Xpress | 30 | 35 | 9 | 1 |
+| Hi-Tech Mail | 50 | 44 | 11 | 3 |
+| Phys.org | 30 | 31 | 11 | 2 |
+| Medical Xpress | 30 | 37 | 10 | 1 |
 | Good News Network | 11 | 11 | 8 | 2 |
-| ТАСС | 100 | 39 | 7 | 2 |
+| ТАСС | 100 | 41 | 7 | 2 |
 | Mongabay | 22 | 16 | 7 | 2 |
-| Science Daily | 9 | 7 | 6 | 1 |
-| Лента.ру | 200 | 34 | 4 | 0 |
-| ABC Australia | 25 | 25 | 4 | 0 |
-| Naked Science | 10 | 7 | 3 | 1 |
-| BBC Наука | 23 | 12 | 3 | 0 |
-| France 24 | 24 | 27 | 3 | 1 |
-| NASA | 10 | 8 | 3 | 0 |
+| Science Daily | 9 | 7 | 6 | 2 |
+| Лента.ру | 200 | 36 | 4 | 0 |
+| ABC Australia | 25 | 27 | 4 | 0 |
+| Naked Science | 9 | 7 | 3 | 1 |
+| BBC Наука | 23 | 13 | 3 | 0 |
+| France 24 | 24 | 28 | 3 | 1 |
+| NASA | — | 8 | 3 | 0 |
 | Good News Network Животные | 2 | 4 | 3 | 2 |
 | Smithsonian | 10 | 12 | 3 | 1 |
 | My Modern Met | 10 | 14 | 3 | 3 |
 | Reasons to be Cheerful | 4 | 4 | 2 | 0 |
-| Times of India | 45 | 36 | 2 | 0 |
+| Times of India | 43 | 38 | 2 | 0 |
 | ESA | 8 | 9 | 2 | 0 |
 | Good News Network Дети | 3 | 2 | 2 | 1 |
 | N+1 | 10 | 6 | 1 | 0 |
-| Al Jazeera | 25 | 24 | 1 | 0 |
+| Al Jazeera | 25 | 26 | 1 | 0 |
 | Deutsche Welle | 26 | 26 | 1 | 0 |
 | CBC | 18 | 14 | 1 | 0 |
 | Africanews | 30 | 23 | 1 | 0 |
@@ -132,10 +132,16 @@
 | The Art Newspaper | 10 | 9 | 1 | 1 |
 | Colossal | 10 | 13 | 1 | 0 |
 | Такие дела | 1 | 0 | 0 | 0 |
-| BBC | 25 | 27 | 0 | 0 |
-| The Japan Times | 30 | 25 | 0 | 0 |
-| BBC Sport | 38 | 31 | 0 | 0 |
-| Спортс.ру | 20 | 42 | 0 | 1 |
+| BBC | 26 | 28 | 0 | 0 |
+| The Japan Times | 30 | 26 | 0 | 0 |
+| BBC Sport | 38 | 33 | 0 | 0 |
+| Спортс.ру | 20 | 45 | 0 | 1 |
 | Open Culture | 3 | 2 | 0 | 0 |
 
 </details>
+
+## Ленты, которые не ответили
+
+Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.
+
+- NASA (HTTP 429)
