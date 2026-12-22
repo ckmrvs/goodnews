@@ -24,3 +24,5 @@ for p in range(0,len(ims),16):
         X,Y=(q%4)*410,(q//4)*330; im=r[4]; m=r[3]; s=min(400/im.width,290/im.height); im=im.resize((max(1,int(im.width*s)),max(1,int(im.height*s))),Image.BICUBIC); S.paste(im,(X,Y+28))
         d.text((X+2,Y),f"#{i} {r[1]} {m['w']}x{m['h']} {m['kb']}kb\nsh{m['sharp']:.1f} de{m['detail']:.2f} bl{m['block']:.2f} co{m['colors']:.0f}",fill='black')
     S.save(f'sheet/s{p//16:02}.jpg',quality=88)
+for i,(x,k,u,m,_) in enumerate(rows):
+    print('IMG',i,k,x['source'][:14],'|','-' if not m else m.get('err') or f"{m['w']}x{m['h']} {m['kb']}kb {m['fmt']} sh{m['sharp']:.1f} de{m['detail']:.2f} bl{m['block']:.2f} co{m['colors']:.0f}",'|',x['title'][:38],'|',u[:110])
