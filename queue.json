@@ -1033,28 +1033,6 @@
   "queued_at": "2026-12-21T17:02:52+00:00"
  },
  {
-  "id": "https://www.smithsonianmag.com/smart-news/meet-the-rottweiler-of-raptor-dinosaurs-a-stocky-canadian-cousin-of-velociraptor-that-sported-a-thick-short-snout-180990085/",
-  "title": "Meet the Rottweiler of Raptor Dinosaurs: a Stocky, Canadian Cousin of Velociraptor That Sported a Thick, Short Snout",
-  "title_ru": "Ученые описали нового мелкого динозавра из Канады",
-  "post": "Небольшой хищник жил на территории современной Канады около 70 миллионов лет назад и отличался необычным строением черепа.",
-  "summary": "Newly discovered fossils reveal additional details about Atrociraptor marshalli, a carnivore about as big as a medium-size dog that lived in what's now Alberta roughly 70 million years ago",
-  "image": "https://th-thumbnailer.cdn-si-edu.com/eymEMed3hLCIfhLWtcvdnVxQLcc=/420x240/filters:focal(1000x800:1001x801)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/05/a9/05a9c745-86fa-4cde-825d-fcc1968a64cb/1_atrociraptor__by_julius_csotonyi.jpg",
-  "link": "https://www.smithsonianmag.com/smart-news/meet-the-rottweiler-of-raptor-dinosaurs-a-stocky-canadian-cousin-of-velociraptor-that-sported-a-thick-short-snout-180990085/",
-  "source": "Smithsonian",
-  "lang": "en",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "d8f0923ff6bc3a4c",
-  "roots": [
-   "дино",
-   "кана",
-   "мелк",
-   "ново",
-   "опис"
-  ],
-  "queued_at": "2026-12-21T17:02:52+00:00"
- },
- {
   "id": "https://lenta.ru/news/2026/12/21/dagestanets-protaschil-zubami-suhogruz-vesom-bolee-1000-tonn-i-pobil-mirovoy-rekord/",
   "title": "Дагестанец протащил зубами сухогруз весом более 1000 тонн и побил мировой рекорд",
   "title_ru": "Дагестанец протянул зубами сухогруз-тысячник и установил рекорд",
@@ -1714,5 +1692,29 @@
    "свет"
   ],
   "queued_at": "2026-12-22T00:32:24+00:00"
+ },
+ {
+  "id": "https://tass.ru/nauka/28440685",
+  "title": "В Хабаровском крае нашли пещерного кузнечика и полевого сверчка из Китая",
+  "title_ru": "",
+  "post": "В Анюйском национальном парке и Большехехцирском заповеднике обнаружили пещерного кузнечика и полевого сверчка, ранее не встречавшихся в этих местах. Ученые отмечают, что находка расширяет знания о биоразнообразии региона.",
+  "summary": "Их обнаружили на территориях Анюйского национального парка и Большехехцирского заповедника",
+  "image": "",
+  "link": "https://tass.ru/nauka/28440685",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "животные",
+  "score": 7.0,
+  "fingerprint": "cddb54a103bd2840",
+  "roots": [
+   "кита",
+   "кузн",
+   "нашл",
+   "пеще",
+   "поле",
+   "свер",
+   "хаба"
+  ],
+  "queued_at": "2026-12-22T01:32:11+00:00"
  }
 ]
