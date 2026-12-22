@@ -23,6 +23,7 @@ import requests
 
 import config
 import dedup
+import images
 import llm
 import prefilter
 import queue_store
@@ -424,9 +425,13 @@ def format_post(item: dict) -> str:
     return "\n\n".join(parts)
 
 
-def _send(url: str, payload: dict) -> tuple:
+def _send(url: str, payload: dict, photo: tuple = None) -> tuple:
+    """photo — (имя файла, содержимое): картинку загружаем сами, а не ссылкой."""
     try:
-        resp = requests.post(url, json=payload, timeout=config.REQUEST_TIMEOUT)
+        if photo:
+            resp = requests.post(url, data=payload, files={"photo": photo}, timeout=60)
+        else:
+            resp = requests.post(url, json=payload, timeout=config.REQUEST_TIMEOUT)
         if resp.status_code != 200:
             return False, f"{resp.status_code}: {resp.text[:160]}"
         return True, ""
@@ -479,23 +484,6 @@ def looks_russian(text: str) -> bool:
     return cyrillic / len(letters) >= 0.6
 
 
-def fetch_og_image(url: str) -> str:
-    """Многие ленты картинку не отдают — берём её со страницы новости."""
-    try:
-        resp = requests.get(url, timeout=10, headers={"User-Agent": "good-news-bot/1.0"})
-        resp.raise_for_status()
-        head = resp.text[:60000]
-    except requests.RequestException:
-        return ""
-    for pattern in (r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)',
-                    r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image',
-                    r'<meta[^>]+name=["\']twitter:image["\'][^>]+content=["\']([^"\']+)'):
-        found = re.search(pattern, head, re.I)
-        if found and found.group(1).startswith("http"):
-            return found.group(1)
-    return ""
-
-
 def publish(item: dict, token: str, chat_id: str) -> str:
     """Отправляет пост. Возвращает "sent", "rejected" (новость негодная,
     выбросить) или "error" (связь подвела, попробуем позже)."""
@@ -520,18 +508,23 @@ def publish(item: dict, token: str, chat_id: str) -> str:
         return "rejected"
 
     text = format_post(item)
-    image = item.get("image", "") or fetch_og_image(item["link"])
+    if config.SEND_PHOTO and len(text) <= 1024:
+        photo, name, note = images.choose(item)
+        REPORT["image"] = note if photo else f"без картинки ({note})"
+        print(f"  Картинка: {REPORT['image']}")
+    else:
+        photo = None
 
-    if image and config.SEND_PHOTO and len(text) <= 1024:
+    if photo:
         ok, error = _send(TELEGRAM_PHOTO.format(token=token), {
             "chat_id": chat_id,
-            "photo": image,
             "caption": text,
             "parse_mode": "HTML",
-        })
+        }, photo=(name, photo))
         if ok:
             return "sent"
         print(f"  ! картинка не отправилась ({error}), шлю текстом")
+        REPORT["image"] = "без картинки (Telegram не принял)"
 
     ok, error = _send(TELEGRAM_MESSAGE.format(token=token), {
         "chat_id": chat_id,
@@ -626,6 +619,8 @@ def write_report(collected: int, to_publish: list, sent: int, queue: list,
         for item in to_publish:
             title = item.get("title_ru") or item["title"]
             lines.append(f"- **{title}** ({item['source']}, {item.get('category','')}) — {item.get('how','')}")
+        if REPORT.get("image"):
+            lines.append(f"- картинка: {REPORT['image']}")
 
     if queue:
         counts = queue_store.by_category(queue)
@@ -732,7 +727,11 @@ def main() -> int:
     print(f"\nК публикации {len(to_publish)}:\n")
     for item in to_publish:
         print(f"  [{item['score']:.0f}/10] {item.get('title_ru') or item['title']}")
-        print(f"        {item['how']} · {item['source']}\n")
+        print(f"        {item['how']} · {item['source']}")
+        if args.dry_run and config.SEND_PHOTO:
+            photo, _, note = images.choose(item)
+            print(f"        картинка: {note if photo else 'нет — ' + note}")
+        print()
 
     if args.dry_run:
         REPORT["queue_left"] = len(queue)
