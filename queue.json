@@ -1725,29 +1725,6 @@
   "queued_at": "2026-12-22T07:02:34+00:00"
  },
  {
-  "id": "news717128552",
-  "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
-  "title_ru": "Корабль Starship успешно выполнил испытательный полёт",
-  "post": "Огромный аппарат успешно ушел в полет, а инженерам удалось вернуть ускоритель на стартовую площадку.",
-  "summary": "SpaceX's enormous Starship blasted into orbit Monday with Elon Musk closer than ever to achieving a double catch back at the launch pad for the first time.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/spacex-starship-launch-19.jpg",
-  "link": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "4ecd83ddc3313988",
-  "roots": [
-   "star",
-   "выпо",
-   "испы",
-   "кора",
-   "поле",
-   "успе"
-  ],
-  "queued_at": "2026-12-22T07:32:27+00:00"
- },
- {
   "id": "news717128491",
   "title": "Mykonos celebrates the enduring legacy of Petros the Pelican, its most famous resident",
   "title_ru": "На греческом Миконосе отметили историю легендарного пеликана",
@@ -1863,5 +1840,120 @@
    "улиц"
   ],
   "queued_at": "2026-12-22T08:01:41+00:00"
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245009",
+  "title": "Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’",
+  "title_ru": "В Колумбии выпустили в реку 19 редких крокодилов",
+  "post": "В Колумбии в дикую природу выпустили 19 взрослых особей оринокского крокодила. Это событие, названное «чудом на Ориноко», стало важным шагом в восстановлении популяции одного из самых редких видов рептилий в мире.",
+  "summary": "One of the world’s most endangered reptiles has been given a massive chance to reestablish itself in the wild, as Colombian authorities have released 19 adult Orinoco crocodiles back into the mighty river. Calling it the “Miracle on the Orinoco,” it was the first-ever reintroduction of large, sexually mature animals weighing more than 550 pounds […] The post Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’ appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
+  "source": "Good News Network Животные",
+  "lang": "en",
+  "category": "животные",
+  "score": 10.0,
+  "fingerprint": "f61f3c3001178df9",
+  "roots": [
+   "выпу",
+   "колу",
+   "крок",
+   "редк"
+  ],
+  "queued_at": "2026-12-22T08:31:25+00:00"
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=244945",
+  "title": "Key ‘Missing Link’ Now Connects Belgium-Sized Area of Jaguar Habitat, Containing Over 1,000 Cats",
+  "title_ru": "В Бразилии создали коридор для свободного перемещения ягуаров",
+  "post": "Создание нового заповедника в Бразилии объединило огромную территорию в единый коридор для дикой природы. Теперь более тысячи ягуаров получили возможность свободно перемещаться по своей естественной среде обитания.",
+  "summary": "Though small by itself, the creation of an 110,000-acre wildlife reserve in Brazil has suddenly united an 8.6 million-acre wildlife corridor through the world’s largest wetland. 1,000 jaguars are estimated to live here, and they’ll now have the freedom to wander from the southwest border of Brazil where it touches Paraguay across an area the […] The post Key ‘Missing Link’ Now Connects Belgium-Sized Area of Jaguar Habitat, Containing Over 1,000 Cats appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/",
+  "source": "Good News Network Земля",
+  "lang": "en",
+  "category": "природа",
+  "score": 9.0,
+  "fingerprint": "04cb37cacb0995e0",
+  "roots": [
+   "браз",
+   "кори",
+   "пере",
+   "своб",
+   "созд",
+   "ягуа"
+  ],
+  "queued_at": "2026-12-22T08:31:25+00:00"
+ },
+ {
+  "id": "https://news.mongabay.com/?post_type=short-article&p=340174",
+  "title": "Combatting trafficking: Giant African rats demonstrate scent detection skills at California zoo",
+  "title_ru": "Африканские крысы помогают бороться с незаконной торговлей",
+  "post": "Гигантские африканские крысы демонстрируют уникальные способности к поиску опасных предметов и запрещенных веществ. Благодаря острому нюху эти животные помогают специалистам бороться с незаконной торговлей дикими животными.",
+  "summary": "Some rats are heroes. African giant pouched rats have an extraordinary sense of smell and can be trained to detect everything from landmines and tuberculosis to illegal wildlife products to help stop trafficking. APOPO, a nonprofit rat training organization based in the Sokoine University of Agriculture (SUA) in Tanzania is in the final stage of training giant […]",
+  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21191232/BobbyCharlton6900-1-768x512.jpg",
+  "link": "https://news.mongabay.com/short-article/2026/12/combatting-trafficking-giant-african-rats-demonstrate-scent-detection-skills-at-california-zoo/",
+  "source": "Mongabay",
+  "lang": "en",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "d6298bc460ee9618",
+  "roots": [
+   "афри",
+   "боро",
+   "крыс",
+   "неза",
+   "помо",
+   "торг"
+  ],
+  "queued_at": "2026-12-22T08:31:25+00:00"
+ },
+ {
+  "id": "https://nplus1.ru/news/2026/12/22/ring-with-clasped-hands",
+  "title": "В храме Геракла обнаружили драгоценное кольцо с символом рукопожатия",
+  "title_ru": "В древнем храме нашли кольцо с символом рукопожатия",
+  "post": "Археологи в Болгарии обнаружили редкое кольцо с символом рукопожатия при раскопках древнего города Гераклея Синтика. Артефакт был найден на территории храма, посвященного Гераклу.",
+  "summary": "Болгарские археологи во главе с Людмилом Вагалинским (Lyudmil Vagalinski) из Национального археологического института и музея Болгарской академии наук в 2026 году продолжили исследования остатков древнего греческого и римского города Гераклея Синтика, которые стартовали еще в середине XX века. Среди прочего, в уходящем году специалисты работали в храме Геракла, располагавшемся в этом городе, и раскопали там примечательное драгоценное кольцо, относящееся, вероятно, к III веку нашей эры. К ободку этого серебряного изделия прикреплен украшенный зернью золотой щиток, на котором изображено рукопожатие (dextrarum iunctio), часто выступавшее символом помолвки или брака. О находке, которая, по-видимому, представляет собой древнее вотивное подношение, сообщается на странице издания Archaeologia Bulgarica в фейсбуке*.",
+  "image": "https://minio.nplus1.ru/app-images/media-revisions/1167291/06db5fba-e490-4d90-8b2f-5cbc679a6c02/6b2a1ea76a7c1_cover-share.png",
+  "link": "https://nplus1.ru/news/2026/12/22/ring-with-clasped-hands",
+  "source": "N+1",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "e8eadb8019ed96af",
+  "roots": [
+   "древ",
+   "коль",
+   "нашл",
+   "руко",
+   "симв",
+   "храм"
+  ],
+  "queued_at": "2026-12-22T08:31:25+00:00"
+ },
+ {
+  "id": "https://tass.ru/nauka/28441511",
+  "title": "В Пензе нашли способ поддержать кровообращение у ждущих пересадки сердца",
+  "title_ru": "В Пензе разработали модель поддержки кровообращения для пациентов перед пересадкой сердца",
+  "post": "Ученые проанализировали показатели 50 человек с низкой фракцией выброса, чтобы создать математическую систему помощи при сердечной недостаточности.",
+  "summary": "Для математического моделирования использовали данные 50 пациентов с низкой фракцией выброса сердца",
+  "image": "",
+  "link": "https://tass.ru/nauka/28441511",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "75573d2121ed18e4",
+  "roots": [
+   "кров",
+   "моде",
+   "паци",
+   "пенз",
+   "пере",
+   "подд",
+   "разр",
+   "серд"
+  ],
+  "queued_at": "2026-12-22T08:31:25+00:00"
  }
 ]

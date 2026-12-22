@@ -1,31 +1,34 @@
-# Последний запуск — 22.12.2026 11:01 МСК
+# Последний запуск — 22.12.2026 11:31 МСК
 
-- собрано свежих новостей: 863
-- отсеяно: уже видели — 364, стоп-слово — 8, дубль — 18
-- дошло до оценки: 473
+- собрано свежих новостей: 861
+- отсеяно: уже видели — 341, стоп-слово — 5, дубль — 23
+- дошло до оценки: 492
 - модель: gemini-3.1-flash-lite, оценено 25
-- добавлено в очередь: 3
-- опубликовано: 1, осталось в запасе: 81
+- переписано неудачных текстов: 1 из 1
+- добавлено в очередь: 5
+- опубликовано: 1, осталось в запасе: 85
 
 ## Что опубликовано
 
-- **Гусев отдал 500-й голевой пас в КХЛ. Это делали только Шипачев, Радулов и Мозякин** (Спортс.ру, спорт) — категория «спорт» — в предыдущих новостей не было
+- **Корабль Starship успешно выполнил испытательный полёт** (Phys.org, космос) — категория «космос» по очереди
 
 ## Запас по категориям
 
-общество — 26, наука — 19, медицина — 11, технологии — 11, животные — 8, космос — 3, спорт — 2, дети — 1
+общество — 26, наука — 20, медицина — 12, технологии — 11, животные — 10, космос — 2, спорт — 2, дети — 1, природа — 1
 
 <details><summary>Что лежит в очереди</summary>
 
 | Оценка | Новость | Категория | Источник |
 |---:|---|---|---|
 | 10 | Подросток потратил свое желание от фонда на помощь бездомным | дети | Good News Network Дети |
+| 10 | В Колумбии выпустили в реку 19 редких крокодилов | животные | Good News Network Животные |
 | 9 | Благотворители открыли бесплатный магазин игрушек для нуждающихся семей | общество | ABC Australia |
 | 9 | Фламинго из Волгограда привыкает к впервые изготовленному в РФ протезу | животные | ТАСС |
 | 9 | Девятилетний мальчик отказался от подарков ради спасения собак | животные | Times of India |
 | 9 | В российском регионе спустя две недели домой вернулась собака из угнанной машины | животные | Лента.ру |
 | 9 | В порту Сиракуз нашли новый вид морского слизня и обнаружили моллюска, которого не ви | наука | Naked Science |
 | 9 | Поющий курьер получил поддержку от незнакомцев после вирусного видео | общество | Good News Network |
+| 9 | В Бразилии создали коридор для свободного перемещения ягуаров | природа | Good News Network Земля |
 | 8 | Овечкин вместе с фанатами «Вашингтона» собрал почти 700 игрушек меньше чем за час в р | общество | Спортс.ру |
 | 8 | Жильцы многоквартирного дома создали дружное сообщество, похожее на деревню | общество | ABC Australia |
 | 8 | На Камчатке в краевую детскую больницу поступило 118 единиц оборудования | медицина | ТАСС |
@@ -45,6 +48,7 @@
 | 8 | Внуки китайского солдата в Индии получили документы спустя десятилетия | общество | Times of India |
 | 8 | Удивительный микроб питается как животное и поглощает углекислоту как растение | наука | Hi-Tech Mail |
 | 8 | В Боготе сделали улицы безопаснее с помощью дизайна | общество | Reasons to be Cheerful |
+| 8 | Африканские крысы помогают бороться с незаконной торговлей | животные | Mongabay |
 | 7 | Паслер исполнит четыре желания школьников Свердловской области | общество | ТАСС |
 | 7 | ИИ научили точнее диагностировать редкие генетические болезни | медицина | Medical Xpress |
 | 7 | Александра Трусова рассказала о восстановлении после операции на колене | медицина | Спортс.ру |
@@ -56,9 +60,6 @@
 | 7 | Индийский пенсионер добился справедливости в споре о пенсии | общество | Times of India |
 | 7 | Венгрия стала самой оптимистичной страной Европы в 2026 году по опросу Ipsos | общество | ТАСС |
 | 7 | В Крыму запустят передвижные аптеки для жителей 357 сел | медицина | ТАСС |
-| 7 | Победивший рак комик раскрыл влияние болезни на него | медицина | Лента.ру |
-| 7 | Оплата проезда по биометрии заработала во всех электробусах Москвы | технологии | Hi-Tech Mail |
-| 7 | Звезда-долгожитель показала уникальный химический состав | космос | Hi-Tech Mail |
 
 </details>
 
@@ -66,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 10 | Teen Cancer Survivor Gives Away Make-A-Wish Wish to Help the Unhoused, Inspiring Othe | Good News Network Дети | Трогательная история о доброте и помощи другим. |
-| 10 | Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’ | Good News Network Животные | Успешное возвращение редкого вида в дикую природу. |
-| 9 | Key ‘Missing Link’ Now Connects Belgium-Sized Area of Jaguar Habitat, Containing Over | Good News Network Земля | Отличная новость об экологии и сохранении редкого вида животных. |
-| 9 | Singing Amazon Driver Receives More than $5,000 After Viral Video | Good News Network | Трогательная история о доброте и поддержке. |
-| 8 | How Bogotá Took Back Its Streets With Paint and Plants | Reasons to be Cheerful | Хорошая новость об улучшении городской среды и безопасности. |
-| 7 | В Пензе нашли способ поддержать кровообращение у ждущих пересадки сердца | ТАСС | Медицинское достижение, полезное для пациентов. |
-| 6 | This Fragile, 3,300-Year-Old Ostrich-Feather Fan Was Crafted for Tutankhamun Himself  | Smithsonian | Интересная историческая находка, но не является событием, которое изменило жизнь |
-| 5 | Vince Guaraldi’s A Charlie Brown Christmas Has Become the Best-Selling Jazz Album of  | Open Culture | Интересный факт из мира музыки, но не является событием. |
-| 5 | A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color | Colossal | Описание арт-объекта, нейтральная новость. |
-| 4 | Anselm Kiefer’s New Paintings Explore the Artist’s Studio as a Place of Renewal | My Modern Met | Нейтральная новость об искусстве, не несет радостного события. |
-| 3 | Елистратов и Крылова выиграли дистанцию 1500 метров на чемпионате России | Лента.ру | Рядовое спортивное событие, не является историей преодоления или рекордом. |
-| 3 | Как распознать «урезанную» технику при покупке: советы экспертов | Hi-Tech Mail | Советы и предупреждения, не является новостью. |
-| 3 | Nike не будет убирать из продажи уже имеющуюся продукцию линейки Кевина Дюрэнта и вып | Спортс.ру | Корпоративная новость, не является хорошим событием. |
-| 3 | Watch live: MetOp-SG-B1 launch on Ariane 6 | ESA | Перенос запуска, не является событием. |
-| 3 | 'Everyone is watching': Vaibhav Sooryavanshi ready for first T20I on home soil | Times of India | Обычная спортивная новость, анонс матча. |
-| 3 | Late-night snack or glass of water? What science says about eating before bed | Medical Xpress | Советы экспертов, не является новостью. |
-| 3 | Цена фейков: ложные новости влияют на стоимость акций даже при наличии достоверных да | Naked Science | Аналитика, не является событием. |
-| 3 | Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids | BBC Наука | Финансовая новость, не является научным открытием. |
-| 2 | New documentary gives inside view of Cuban artists’ fight for freedom of expression | The Art Newspaper | Политика и преследование художников. |
-| 2 | Cashew boom puts sacred forests under pressure | Mongabay | Экологическая проблема и конфликт интересов. |
-| 2 | 'Like a bad film': Latin Americans deported by Trump to the CAR rage at plight | France 24 | Политика, депортация, негатив. |
-| 2 | El Niño watch: The impacts around the world this week | Phys.org | Негатив, стихийные бедствия. |
-| 2 | 'They want to traumatise a generation': Iranians tell of escalating torture and execu | BBC | Политика, пытки, негатив. |
-| 2 | As the AfD enters power, some in eastern Germany organise to resist | Al Jazeera | Политика, конфликт. |
-| 2 | US Congress approves restrictions on AI chip exports | Deutsche Welle | Политика, торговые ограничения. |
+| 10 | Teen Cancer Survivor Gives Away Make-A-Wish Wish to Help the Unhoused, Inspiring Othe | Good News Network Дети | Трогательная история о доброте и самопожертвовании подростка. |
+| 10 | Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’ | Good News Network Животные | Спасение редкого вида животных, успех экологов. |
+| 9 | Key ‘Missing Link’ Now Connects Belgium-Sized Area of Jaguar Habitat, Containing Over | Good News Network Земля | Важное экологическое событие, создание коридора для диких животных. |
+| 8 | Combatting trafficking: Giant African rats demonstrate scent detection skills at Cali | Mongabay | Позитивная история о животных, помогающих людям в важных делах. |
+| 7 | В храме Геракла обнаружили драгоценное кольцо с символом рукопожатия | N+1 | Интересная археологическая находка. |
+| 7 | В Пензе нашли способ поддержать кровообращение у ждущих пересадки сердца | ТАСС | Медицинское достижение, помощь пациентам. |
+| 6 | James Webb’s mysterious Little Red Dots may not be what we thought | Science Daily | Научная гипотеза, любопытно. |
+| 6 | NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers | NASA | Интересная просветительская выставка. |
+| 5 | The UFC fighter who also works as a paramedic | BBC Sport | Интересный факт о человеке, но не является выдающейся новостью. |
+| 5 | From London to Venice, environmentally conscious art organisations are embracing the  | The Art Newspaper | Корпоративная инициатива, не является ярким событием. |
+| 5 | Mexican President Claudia Sheinbaum Flies Commercial While Other Leaders Use Private  | My Modern Met | Нейтральная новость о стиле жизни политика. |
+| 5 | The Traveling Museum of Palestinian Nature | Reasons to be Cheerful | Культурно-просветительский проект. |
+| 5 | New brain for Galileo | ESA | Технологическое обновление спутников. |
+| 4 | Kento IIDA Renders Chance Events and Uncanny Trips in Bold Illustrations | Colossal | Культурная заметка, не является новостью. |
+| 3 | Зак Браун поддержал показ биометрии гонщиков: «Ф-1» даст фанатам почувствовать пульс  | Спортс.ру | Спортивная новость, не несущая значимого события для широкой аудитории. |
+| 3 | German, Norwegian fans bring pride to World Juniors exhibition game in Blackfalds, Al | CBC | Рядовое спортивное событие. |
+| 2 | 'Almost All' the Works at a Picasso Show at This French Chateau Were Fakes, Authoriti | Smithsonian | Криминальная хроника, мошенничество. |
+| 2 | Three capital cities peak near 40C but rain could dampen Christmas in parts of Austra | ABC Australia | Погодная сводка, негатив (экстремальная жара). |
+| 2 | Palau leader praises Takaichi on Taiwan as Tokyo offers Pacific island nation militar | The Japan Times | Политика и военная помощь. |
+| 2 | Algeria says six Chinese nationals freed after Mali kidnapping | Africanews | Криминал, похищение людей. |
+| 2 | NASA working to fix faulty cooling unit on the International Space Station | Space.com | Техническая неисправность на МКС. |
+| 2 | Congress approves warrantless surveillance — but swears change is coming | The Verge | Политика, слежка. |
+| 2 | Большинство россиян отказались от крупных покупок или перенесли их на 2027 год | Hi-Tech Mail | Экономический негатив. |
+| 2 | CM Rekha defamation case: Delhi HC gives AAP 24 hrs to take down four more posts | Times of India | Судебный скандал. |
+| 0 | Сгоревшего студента нашли без признаков жизни в российском городе | Лента.ру | Трагедия, смерть. |
 
 </details>
 
@@ -98,42 +99,42 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Good News Network | 7 | 1 | 1 | 0 |
-| Reasons to be Cheerful | 4 | 1 | 1 | 0 |
-| Good News Network Дети | 3 | 1 | 1 | 0 |
-| N+1 | 10 | 0 | 0 | 0 |
-| Naked Science | 11 | 1 | 0 | 0 |
+| Good News Network Дети | 3 | 2 | 2 | 0 |
+| N+1 | 10 | 1 | 1 | 0 |
+| ТАСС | 100 | 2 | 1 | 0 |
+| Good News Network | 8 | 1 | 1 | 0 |
+| Reasons to be Cheerful | 4 | 2 | 1 | 0 |
+| Mongabay | 15 | 2 | 1 | 0 |
+| Good News Network Земля | 2 | 2 | 1 | 0 |
+| Good News Network Животные | 3 | 2 | 1 | 0 |
+| Naked Science | 12 | 1 | 0 | 0 |
 | Такие дела | 1 | 0 | 0 | 0 |
-| Hi-Tech Mail | 50 | 1 | 0 | 0 |
-| ТАСС | 100 | 1 | 0 | 0 |
-| Лента.ру | 200 | 1 | 0 | 0 |
+| Hi-Tech Mail | 50 | 2 | 0 | 0 |
+| Лента.ру | 200 | 2 | 0 | 0 |
 | BBC | 35 | 1 | 0 | 0 |
 | BBC Наука | 14 | 1 | 0 | 0 |
 | Al Jazeera | 25 | 1 | 0 | 0 |
 | Deutsche Welle | 20 | 1 | 0 | 0 |
-| CBC | 11 | 0 | 0 | 0 |
-| ABC Australia | 25 | 0 | 0 | 0 |
+| CBC | 11 | 1 | 0 | 0 |
+| ABC Australia | 25 | 1 | 0 | 0 |
 | France 24 | 24 | 1 | 0 | 0 |
-| The Japan Times | 30 | 0 | 0 | 0 |
-| Times of India | 44 | 1 | 0 | 0 |
-| Africanews | 21 | 0 | 0 | 0 |
-| Science Daily | 5 | 0 | 0 | 0 |
-| Phys.org | 30 | 1 | 0 | 0 |
+| The Japan Times | 30 | 1 | 0 | 0 |
+| Times of India | 44 | 2 | 0 | 0 |
+| Africanews | 21 | 1 | 0 | 0 |
+| Science Daily | 5 | 1 | 0 | 0 |
+| Phys.org | 30 | 1 | 0 | 1 |
 | Medical Xpress | 30 | 1 | 0 | 0 |
-| NASA | 10 | 0 | 0 | 0 |
+| NASA | 10 | 1 | 0 | 0 |
 | Science Daily Здоровье | 3 | 0 | 0 | 0 |
-| Space.com | 11 | 0 | 0 | 0 |
-| ESA | 7 | 1 | 0 | 0 |
-| Mongabay | 15 | 1 | 0 | 0 |
-| Good News Network Земля | 2 | 1 | 0 | 0 |
-| Good News Network Животные | 3 | 1 | 0 | 0 |
-| The Verge | 10 | 0 | 0 | 0 |
-| BBC Sport | 48 | 0 | 0 | 0 |
-| Спортс.ру | 20 | 1 | 0 | 1 |
-| Smithsonian | 9 | 1 | 0 | 0 |
+| Space.com | 11 | 1 | 0 | 0 |
+| ESA | 7 | 2 | 0 | 0 |
+| The Verge | 10 | 1 | 0 | 0 |
+| BBC Sport | 44 | 1 | 0 | 0 |
+| Спортс.ру | 20 | 2 | 0 | 1 |
+| Smithsonian | 9 | 2 | 0 | 0 |
 | Open Culture | 2 | 1 | 0 | 0 |
-| The Art Newspaper | 4 | 1 | 0 | 0 |
-| Colossal | 10 | 1 | 0 | 0 |
-| My Modern Met | 9 | 1 | 0 | 0 |
+| The Art Newspaper | 4 | 2 | 0 | 0 |
+| Colossal | 10 | 2 | 0 | 0 |
+| My Modern Met | 9 | 2 | 0 | 0 |
 
 </details>
