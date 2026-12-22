@@ -987,28 +987,6 @@
   "queued_at": "2026-12-21T16:18:20+00:00"
  },
  {
-  "id": "news717071701",
-  "title": "Insulin release hinges on direct contact between two cell structures",
-  "title_ru": "Ученые раскрыли механизм высвобождения инсулина в организме",
-  "post": "Ученые детально изучили контакт между клеточными структурами, благодаря которому организм вырабатывает сигнал после приема пищи.",
-  "summary": "After every meal, blood sugar rises, and the body responds with a finely tuned signal: insulin. If this response becomes disrupted, diabetes can develop, which is a disease that affects millions of people worldwide. But how does insulin actually find its way out of the cell? University of Potsdam scientists together with partners from Bonn, Würzburg, Düsseldorf and Tübingen have discovered a previously unknown mechanism in fruit fly and mammalian cells: Two components of cells—peroxisomes and the Golgi apparatus—must come into direct contact for insulin to be released. These findings are published in the journal Science Advances.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/no-insulin-without-con.jpg",
-  "link": "https://phys.org/news/2026-12-insulin-hinges-contact-cell.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "615495890696a39f",
-  "roots": [
-   "высв",
-   "инсу",
-   "меха",
-   "орга",
-   "раск"
-  ],
-  "queued_at": "2026-12-21T17:02:52+00:00"
- },
- {
   "id": "https://www.sports.ru/basketball/1117483263-derek-lajvli-vozobnovil-kontaktnye-trenirovki.html",
   "title": "Дерек Лайвли возобновил контактные тренировки",
   "title_ru": "Баскетболист «Далласа» Лайвли возобновил тренировки после травмы",
@@ -1723,5 +1701,28 @@
    "созд"
   ],
   "queued_at": "2026-12-22T03:32:17+00:00"
+ },
+ {
+  "id": "09212083e00854e5e24e044fe85aab76",
+  "title": "Во Флориде представили электромобиль INTI с солнечной панелью на крыше",
+  "title_ru": "",
+  "post": "Американские инженеры представили электромобиль, способный подзаряжаться от солнца. Встроенная в крышу панель позволяет за день накопить энергию для поездки на 56 километров, что делает машину удобным вариантом для солнечных регионов.",
+  "summary": "В идеальных для Флориды условиях панель мощностью 520 Вт за день может выработать достаточно энергии для поездки на 56 км. На полную зарядку разряженного аккумулятора от солнца уйдет три ясных дня. Американская компания Solar Transport Systems представила во Флориде готовый к серийному производству двухместный электромобиль INTI. В идеальных для Флориды условиях солнечная панель на крыше за день может выработать достаточно энергии для поездки на 56 км, сообщает New Atlas. Первый прототип будущего INTI бывший инженер нефтяной отрасли Джулиан Филд собрал 11 лет назад в Великобритании вместе с сыном Джеймсом. Это был школьный проект. Уже тогда на экспериментальной машине можно было ездить по повседневным делам. Позже Филд переехал во Флориду, где для поездок по жилым районам часто используют гольф-кары. Разработчики с самого начала отказались от идеи выезжать на скоростные трассы. Максимальную скорость INTI ограничили до 40 км/ч. По американским правилам для тихоходных автомобилей ездить на нем можно по дорогам общего пользования, где разрешенная скорость не превышает 56 км/ч. При длине 3,18 м, ширине 1,7 м и высоте 1,57 м электромобиль весит 567 кг — примерно втрое меньше компактного электрического кроссовера. Благодаря небольшой массе и низкой скорости для коротких ежедневных поездок может хватить энергии от одной солнечной панели мощностью 520 Вт. В пасмурную погоду или на парковке в тени за день машина накопит меньше энергии, чем нужно для заявленного пробега в 56 км. На полную зарядку разряженного аккумулятора от солнца уйдет три ясных дня.",
+  "image": "https://resizer.mail.ru/p/9e4f6566-9754-59ac-b00c-b3cd4ecddf64/AQAKCWCqVCx33qt0UCXp6AUsXvarIN27Gkg4jeEJG15wS9xBDZZKBSRwIG5Wqp6jZwZKIS03lkds6-jCXF0SnSog9Qg.png",
+  "link": "https://hi-tech.mail.ru/news/164141-vo-floride-predstavili-elektromobil-inti-s-solnechnoi-panelyu-na/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "9e5f6b7a5127682b",
+  "roots": [
+   "крыш",
+   "пане",
+   "пред",
+   "солн",
+   "флор",
+   "элек"
+  ],
+  "queued_at": "2026-12-22T04:02:26+00:00"
  }
 ]
