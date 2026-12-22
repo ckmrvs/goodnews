@@ -21,6 +21,27 @@
   "queued_at": "2026-12-22T08:31:25+00:00"
  },
  {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
+  "title": "Ancient forests swallowed by the ocean have become thriving underwater reefs",
+  "title_ru": "Затопленные древние леса стали процветающими рифами",
+  "post": "Древние леса, затопленные океаном тысячи лет назад, превратились в уникальные подводные экосистемы. Эти торфяные рифы стали домом для множества рыб и теперь играют важную роль в сохранении биоразнообразия и удержании углерода.",
+  "summary": "Ancient forests swallowed by rising seas thousands of years ago have become extraordinary underwater ecosystems that rival coral reefs in fish biodiversity. These hidden peat reefs may also harbor significant reserves of ancient carbon and provide critical refuges for marine life as coral reefs decline.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
+  "source": "Science Daily",
+  "lang": "en",
+  "category": "природа",
+  "score": 9.0,
+  "fingerprint": "6f6c2325fc098354",
+  "roots": [
+   "древ",
+   "зато",
+   "проц",
+   "рифа"
+  ],
+  "queued_at": "2026-12-22T17:47:34+00:00"
+ },
+ {
   "id": "https://www.goodnewsnetwork.org/?p=244967",
   "title": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
   "title_ru": "Школьники собрали деньги для учительницы, чей муж борется с раком",
@@ -273,6 +294,28 @@
   "queued_at": "2026-12-21T05:32:13+00:00"
  },
  {
+  "id": "https://www.goodnewsnetwork.org/?p=245208",
+  "title": "Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 in PA",
+  "title_ru": "Анонимы жертвуют золотые монеты на благотворительность",
+  "post": "Неизвестные благотворители продолжают традицию анонимных пожертвований в пользу Армии спасения. В этом году в рождественские корзины для сбора средств в США опустили золотые монеты стоимостью в тысячи долларов.",
+  "summary": "With the price of gold up 50% since 2024, this year’s tradition of anonymously dropping gold coins into Salvation Army kettles is particularly inspiring. Volunteers with the Army at a kettle outside a Hobby Lobby in Cranberry Township, Pennsylvania, noticed that someone dropped a gold Liberty coin inside. Worth $10 when it was minted, its […] The post Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 in PA appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "38dc7faa9bf0c295",
+  "roots": [
+   "анон",
+   "благ",
+   "жерт",
+   "золо",
+   "моне"
+  ],
+  "queued_at": "2026-12-22T17:47:34+00:00"
+ },
+ {
   "id": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm",
   "title": "Supermassive black holes may be hurtling through galaxies at millions of miles an hour",
   "title_ru": "Сверхмассивные черные дыры могут покидать свои галактики",
@@ -316,29 +359,6 @@
    "спос"
   ],
   "queued_at": "2026-12-22T16:01:48+00:00"
- },
- {
-  "id": "https://tass.ru/obschestvo/28443631",
-  "title": "В Истре открыли первый в регионе специализированный лыжно-биатлонный комплекс",
-  "title_ru": "В Истре открыли первый в регионе лыжно-биатлонный комплекс",
-  "post": "На объекте обустроили стрельбище на 30 мишеней, освещенные трассы до 15 км и гостиницу на 60 мест. Также предусмотрены трибуны для 1,5 тысячи зрителей и 15 вакс-кабин для подготовки инвентаря.",
-  "summary": "На территории комплекса оборудовали освещенные лыжные трассы протяженностью от 5 до 15 км, дорожки для лыжероллеров, биатлонное стрельбище на 30 мишеней, гостиницу на 60 человек, спортзал, 15 вакс-кабин и трибуны на 1,5 тыс. зрителей",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28443631",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 8.0,
-  "fingerprint": "7500a6a8966e0b84",
-  "roots": [
-   "биат",
-   "истр",
-   "комп",
-   "лыжн",
-   "откр",
-   "реги"
-  ],
-  "queued_at": "2026-12-22T15:31:48+00:00"
  },
  {
   "id": "news717151164",
@@ -1121,6 +1141,29 @@
    "vill"
   ],
   "queued_at": "2026-12-19T18:32:24+00:00"
+ },
+ {
+  "id": "news717158332",
+  "title": "Could a grocery prescription help lower blood pressure? A pilot program shows early promise",
+  "title_ru": "Врачи начали выписывать рецепты на здоровые продукты",
+  "post": "В США запустили пилотный проект, в рамках которого врачи выписывают пациентам рецепты на здоровые продукты. Исследование показало, что доступ к качественному питанию помогает людям эффективнее контролировать артериальное давление.",
+  "summary": "Food insecurity is a major issue across the globe, with 1 in 7 U.S. households (13.7%) experiencing food insecurity, or a lack of access to an affordable, nutritious diet, in 2024. A small-scale clinical trial called THRIVE investigated whether a \"food-is-medicine\" program with a culturally tailored intervention is feasible and can help Black and Hispanic adults with high blood pressure who live in neighborhoods with limited access to healthy foods.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/thrive-pilot-explores.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-grocery-prescription-blood-pressure-early.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "cd4da215b547c680",
+  "roots": [
+   "врач",
+   "выпи",
+   "здор",
+   "нача",
+   "прод",
+   "реце"
+  ],
+  "queued_at": "2026-12-22T17:47:34+00:00"
  },
  {
   "id": "https://www.nasa.gov/?post_type=image-article&p=1075445",
@@ -2655,29 +2698,6 @@
    "опла",
    "прое",
    "элек"
-  ],
-  "queued_at": "2026-12-21T07:02:42+00:00"
- },
- {
-  "id": "3fe52cc5fdb9ece49551e561b68d8632",
-  "title": "Звезда-долгожитель показала уникальный химический состав",
-  "title_ru": "",
-  "post": "Астрономы обнаружили древнюю звезду, возраст которой может превышать 13 миллиардов лет. Ее уникальный химический состав с избытком тяжелых элементов ставит перед учеными новые вопросы об эволюции Вселенной.",
-  "summary": "Почти ровесница Вселенной, минимум железа и избыток тяжелых элементов. Древняя звезда с необъяснимой химией лишила астрономов покоя и сна. Астрономы обнаружили звезду, которая может оказаться старше 13 млрд лет и при этом обладает совершенно необычным химическим составом. Объект под названием DESI 1917 содержит рекордно мало железа, зато в его атмосфере обнаружилось неожиданно много тяжелых элементов. Такая комбинация поставила ученых перед загадкой: существующие модели звездной эволюции пока не могут объяснить происхождение такого сочетания веществ. Результаты исследования опубликованы в научном журнале The Astrophysical Journal Letters. Работа основана на наблюдениях с использованием нескольких крупных телескопов, включая Очень Большой телескоп Европейской южной обсерватории (VLT ESO). DESI 1917 — настоящая космическая капсула времени, ее возраст ненамного меньше возраста Вселенной . Содержание железа в ней составляет менее одной миллионной от солнечного уровня. По этому показателю звезда входит в число объектов с самым низким содержанием железа из когда-либо обнаруженных. Но самое интересное скрывается в другом. Несмотря на дефицит железа, в звезде оказалось сравнительно много стронция и бария. Для астрономов это неожиданное сочетание: обычно химический состав древних звезд выглядит совершенно иначе. Космическая химия пошла не по учебнику Чтобы понять необычность находки, нужно вспомнить, как появились химические элементы. Сразу после Большого взрыва Вселенная состояла преимущественно из водорода и гелия. Более тяжелые элементы, включая углерод, кислород, а потом и железо, сформировались позднее внутри первых звезд.",
-  "image": "https://resizer.mail.ru/p/647b8f45-a5ca-5ae0-b66a-901b94f80b6c/AQAKTAZGTVjyXjRrb0OjijUKwm_PxZHjOKLOU1Wc8wCd3j7xDBfpWSWKI3zKJPT6ZD2J7SrvqjrWuM8d1GVa0NHEwcQ.jpg",
-  "link": "https://hi-tech.mail.ru/news/163973-zvezda-dolgozhitel-pokazala-unikalnyj-himicheskij-sostav/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "f64029150a42293e",
-  "roots": [
-   "долг",
-   "звез",
-   "пока",
-   "сост",
-   "уник",
-   "хими"
   ],
   "queued_at": "2026-12-21T07:02:42+00:00"
  }

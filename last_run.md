@@ -1,26 +1,28 @@
-# Последний запуск — 22.12.2026 20:02 МСК
+# Последний запуск — 22.12.2026 20:47 МСК
 
-- собрано свежих новостей: 894
-- отсеяно: уже видели — 454, стоп-слово — 4, дубль — 17
-- дошло до оценки: 419
-- модель: НЕ РАБОТАЕТ (gemini-3.1-flash-lite → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.5-flash-lite → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.8-flash → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-2.5-flash-lite → HTTP 404: This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the lates; gemini-2.5-flash → HTTP 404: This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fea. Доступны ключу: gemini-2.5-flash-preview-tts, gemini-flash-latest, gemini-flash-lite-latest, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-flash-lite-preview) — работал словарь
-- добавлено в очередь: 0
-- опубликовано: 1, осталось в запасе: 118
+- собрано свежих новостей: 895
+- отсеяно: уже видели — 419, стоп-слово — 8, дубль — 18
+- дошло до оценки: 450
+- модель: gemini-3.1-flash-lite, оценено 25
+- переписано неудачных текстов: 0 из 1
+- добавлено в очередь: 3
+- опубликовано: 1, осталось в запасе: 119
 
 ## Что опубликовано
 
-- **В Бразилии создали коридор для свободного перемещения ягуаров** (Good News Network Земля, природа) — категория «природа» по очереди
-- картинка: 1128×750
+- **В Истре открыли первый в регионе лыжно-биатлонный комплекс** (ТАСС, спорт) — категория «спорт» по очереди
+- картинка: без картинки (картинки нет)
 
 ## Запас по категориям
 
-общество — 30, наука — 28, животные — 14, технологии — 14, медицина — 13, космос — 9, спорт — 4, природа — 4, культура — 2
+общество — 31, наука — 28, животные — 14, медицина — 14, технологии — 14, космос — 8, природа — 5, спорт — 3, культура — 2
 
 <details><summary>Что лежит в очереди</summary>
 
 | Оценка | Новость | Категория | Источник |
 |---:|---|---|---|
 | 10 | В Колумбии выпустили в реку 19 редких крокодилов | животные | Good News Network Животные |
+| 9 | Затопленные древние леса стали процветающими рифами | природа | Science Daily |
 | 9 | Школьники собрали деньги для учительницы, чей муж борется с раком | общество | Good News Network |
 | 9 | Российские ученые создали VR-программу для реабилитации после инсульта | медицина | Naked Science |
 | 9 | Собраны средства на спасение исторического поместья в Уэльсе | общество | BBC Наука |
@@ -32,9 +34,9 @@
 | 9 | Девятилетний мальчик отказался от подарков ради спасения собак | животные | Times of India |
 | 9 | Фламинго из Волгограда привыкает к впервые изготовленному в РФ протезу | животные | ТАСС |
 | 9 | Благотворители открыли бесплатный магазин игрушек для нуждающихся семей | общество | ABC Australia |
+| 8 | Анонимы жертвуют золотые монеты на благотворительность | общество | Good News Network |
 | 8 | Сверхмассивные черные дыры могут покидать свои галактики | космос | Science Daily |
 | 8 | Найден способ борьбы с агрессивным видом рака груди | медицина | Science Daily Здоровье |
-| 8 | В Истре открыли первый в регионе лыжно-биатлонный комплекс | спорт | ТАСС |
 | 8 | Ученые обнаружили общие признаки радости у разных видов животных | животные | Phys.org |
 | 8 | На Титане нашли ледяные облака-лаборатории | наука | Hi-Tech Mail |
 | 8 | Собаки-ищейки помогают спасать музейные экспонаты от вредителей | животные | Smithsonian |
@@ -59,7 +61,6 @@
 | 8 | Городские обеды помогают жителям победить одиночество | общество | ABC Australia |
 | 8 | Фестиваль Дедов Морозов в Ярославской области собрал 20 тысяч человек | общество | ТАСС |
 | 8 | На Галапагосах спасли от вымирания редкую птицу-мухоловку | животные | Mongabay |
-| 8 | В данных МРТ нашли ранние сигналы развития аутизма | медицина | ТАСС |
 
 </details>
 
@@ -67,31 +68,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 3 | Минобороны Израиля заявило об открытии завода ракетных двигателей | ТАСС | плюсы: открыт |
-| 3 | Хинштейн поблагодарил Путина и Белоусова за поддержку Курской области | ТАСС | плюсы: поддерж |
-| 2 | One diagnosis, two developmental routes: Brain charts reveal hidden diversity in ADHD | Medical Xpress | плюсы: develop |
-| 2 | Имя важного для города в России героя из 1930-х попытаются восстановить | Лента.ру | плюсы: восстанов |
-| 1 | Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 i | Good News Network | нейтрально |
-| 1 | Защитник «Боруссии» Антон дисквалифицирован на 3 игры Бундеслиги после прямой красной | Спортс.ру | нейтрально |
-| 1 | Раскрыта многолетняя тайна сонной болезни | Hi-Tech Mail | нейтрально |
-| 1 | Единая лига ВТБ. ЦСКА играет против «Самары», «Зенит» встречается с «Динамо-Владивост | Спортс.ру | нейтрально |
-| 1 | India’s coal mine disaster: Families clash with government over delays | Al Jazeera | нейтрально |
-| 1 | This bacteria-powered computer gets more powerful as it grows | Science Daily | нейтрально |
-| 0 | «Теория офисного воздуха»: почему волосы и кожа меняются в течение рабочего дня | Hi-Tech Mail | нейтрально |
-| 0 | Homemade tank carried 8 across Iron Curtain in 1953; now returns to Czechia | Times of India | нейтрально |
-| 0 | Brook to come out of retirement to face Eubank in Manchester | BBC Sport | нейтрально |
-| 0 | Mystery drone attack kills one Iraqi and three Iranians: What do we know? | Al Jazeera | нейтрально |
-| 0 | Ancient forests swallowed by the ocean have become thriving underwater reefs | Science Daily | нейтрально |
-| 0 | Why parasitic space aliens could be the real Grinches | Phys.org | нейтрально |
-| 0 | 'They want to traumatise a generation': Iranians tell of escalating torture and execu | BBC | нейтрально |
-| 0 | Why Israel's new PM is heading to the White House | ABC Australia | нейтрально |
-| 0 | India finds trade allies in West to counter China’s dominance | The Japan Times | нейтрально |
-| 0 | Security Council picks top official Pollard as interim UN chief | Africanews | нейтрально |
-| 0 | CDC releases a measles-response plan, but it's short on specifics | Medical Xpress | нейтрально |
-| 0 | В Киеве раздались взрывы | Лента.ру | нейтрально |
-| 0 | DNA from 1931 spotted cat shows Africa's elusive marozi wasn't a new species | Times of India | нейтрально |
-| 0 | Kerr to rejoin Chelsea - just six months after leaving | BBC Sport | нейтрально |
-| -2 | Sudan and Ethiopia: Is a broader war looming at the Horn of Africa? | Deutsche Welle | минусы: threat |
+| 9 | Ancient forests swallowed by the ocean have become thriving underwater reefs | Science Daily | Важное экологическое открытие, показывающее способность природы к восстановлению |
+| 8 | Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 i | Good News Network | Трогательная история о доброй традиции и анонимной помощи. |
+| 8 | Scientists turn ordinary gut bacteria into longevity boosters for fruit flies | Phys.org | Медицинское открытие с потенциалом для продления жизни. |
+| 7 | Could a grocery prescription help lower blood pressure? A pilot program shows early p | Medical Xpress | Интересный социальный эксперимент в медицине. |
+| 5 | German Museum Brings Gym Equipment Into Its Galleries for a Creative Workout | My Modern Met | Любопытная инициатива, но не несет значимой пользы или радости. |
+| 5 | Meta* разрешила ИИ-агентам Muse общаться между собой и планировать общие дела | Hi-Tech Mail | Технологическая новость, но не несет выраженного позитивного эффекта для широкой |
+| 5 | Имя важного для города в России героя из 1930-х попытаются восстановить | Лента.ру | Нейтральная новость о восстановлении исторической справедливости. |
+| 4 | The Ten Most Significant Science Stories of 2026 | Smithsonian | Это обзорный материал, а не конкретная новость. |
+| 4 | Real Madrid's Bellingham given freedom of Dudley | BBC Sport | Церемониальное событие, не имеющее широкого значения. |
+| 3 | Five ways to make people living with dementia comfortable at Christmas | Medical Xpress | Советы и инструкции не являются новостями. |
+| 3 | Пэдди Пимблетт назвал свой актуальный вес в день боя: «Я набираю 16 кг за 36 часов по | Спортс.ру | Спортивная статистика и личные заявления бойца, не имеющие общественной значимос |
+| 3 | Indian-origin scientists warn UK immigration changes could hurt research ecosystem | Times of India | Корпоративно-политическая новость, жалоба на правила. |
+| 3 | India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine | Al Jazeera | Рядовой спортивный результат. |
+| 3 | India finds trade allies in West to counter China’s dominance | The Japan Times | Политика, экономические сводки. |
+| 3 | Senegal president welcomes $2 billion IMF bailout loan | Africanews | Экономические сводки, политика. |
+| 3 | «Зенит» и «Спартак» выступили против проекта расширения РПЛ до 20 команд. Часть клубо | Спортс.ру | Спортивные споры, административные вопросы. |
+| 3 | Врач раскрыл три неприятных факта о здоровье после 30 лет | Лента.ру | Предупреждения и советы о здоровье не являются новостями. |
+| 3 | Court upholds transfer of woman's share in 25-acre land, reverses mowing charge | Times of India | Судебная тяжба, узкоспециальная тема. |
+| 2 | В Киеве закрыли выставку о Киево-Печерской лавре из-за участия УПЦ в ее создании | ТАСС | Конфликтная тема, политика и религия. |
+| 2 | Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill | BBC | Конфликт, скандал, административные проблемы. |
+| 2 | Hezbollah's protests grow as Lebanon, Israel push disarmament | Deutsche Welle | Политика, конфликт. |
+| 2 | Man found guilty of threatening former prince Andrew Mountbatten-Windsor | ABC Australia | Криминальная хроника. |
+| 2 | Lebanon: French president has vowed to support government | France 24 | Политика, международные отношения. |
+| 2 | ГД с 2022 года приняла 185 законов по обеспечению СВО и поддержке участников | ТАСС | Политика, отчетность госорганов. |
+| -0 | SpaceX поймала Super Heavy в 16-м полете Starship и ждет возвращения корабля | Hi-Tech Mail | дубль другой новости |
 
 </details>
 
@@ -99,30 +100,30 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Hi-Tech Mail | 50 | 27 | 7 | 2 |
-| Good News Network | 11 | 9 | 6 | 2 |
-| ТАСС | 99 | 26 | 5 | 0 |
-| Phys.org | 30 | 15 | 5 | 1 |
+| Hi-Tech Mail | 50 | 29 | 7 | 2 |
+| Good News Network | 11 | 10 | 7 | 2 |
+| ТАСС | 99 | 28 | 5 | 1 |
+| Phys.org | 30 | 16 | 5 | 1 |
 | Mongabay | 19 | 13 | 5 | 1 |
-| Лента.ру | 200 | 23 | 3 | 0 |
-| BBC Наука | 18 | 9 | 3 | 0 |
-| France 24 | 24 | 19 | 3 | 1 |
-| Science Daily | 10 | 4 | 3 | 0 |
+| Science Daily | 10 | 5 | 4 | 0 |
+| Лента.ру | 200 | 25 | 3 | 0 |
+| BBC Наука | 20 | 9 | 3 | 0 |
+| France 24 | 24 | 20 | 3 | 1 |
+| Medical Xpress | 30 | 21 | 3 | 1 |
 | Good News Network Животные | 2 | 4 | 3 | 1 |
-| My Modern Met | 9 | 11 | 3 | 3 |
-| Naked Science | 14 | 6 | 2 | 1 |
+| My Modern Met | 10 | 12 | 3 | 3 |
+| Naked Science | 13 | 6 | 2 | 1 |
 | Reasons to be Cheerful | 4 | 4 | 2 | 0 |
-| ABC Australia | 25 | 16 | 2 | 0 |
-| Medical Xpress | 30 | 19 | 2 | 1 |
+| ABC Australia | 25 | 17 | 2 | 0 |
 | NASA | 10 | 7 | 2 | 0 |
 | ESA | 8 | 9 | 2 | 0 |
 | Good News Network Дети | 4 | 2 | 2 | 1 |
-| Smithsonian | 10 | 8 | 2 | 0 |
+| Smithsonian | 10 | 9 | 2 | 0 |
 | N+1 | 10 | 5 | 1 | 0 |
-| Al Jazeera | 25 | 16 | 1 | 0 |
+| Al Jazeera | 25 | 17 | 1 | 0 |
 | CBC | 16 | 8 | 1 | 0 |
-| Times of India | 44 | 24 | 1 | 0 |
-| Africanews | 30 | 16 | 1 | 0 |
+| Times of India | 43 | 26 | 1 | 0 |
+| Africanews | 31 | 17 | 1 | 0 |
 | Science Daily Здоровье | 5 | 1 | 1 | 0 |
 | Space.com | 16 | 14 | 1 | 1 |
 | Good News Network Земля | 2 | 2 | 1 | 1 |
@@ -130,11 +131,11 @@
 | The Art Newspaper | 8 | 7 | 1 | 1 |
 | Colossal | 10 | 11 | 1 | 0 |
 | Такие дела | 0 | 0 | 0 | 0 |
-| BBC | 25 | 18 | 0 | 0 |
-| Deutsche Welle | 24 | 16 | 0 | 0 |
-| The Japan Times | 30 | 17 | 0 | 0 |
-| BBC Sport | 39 | 21 | 0 | 0 |
-| Спортс.ру | 20 | 28 | 0 | 1 |
+| BBC | 25 | 19 | 0 | 0 |
+| Deutsche Welle | 24 | 17 | 0 | 0 |
+| The Japan Times | 30 | 18 | 0 | 0 |
+| BBC Sport | 38 | 22 | 0 | 0 |
+| Спортс.ру | 20 | 30 | 0 | 1 |
 | Open Culture | 3 | 2 | 0 | 0 |
 
 </details>
