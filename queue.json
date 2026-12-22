@@ -48,6 +48,28 @@
   "queued_at": "2026-12-22T19:01:42+00:00"
  },
  {
+  "id": "news717171302",
+  "title": "Blood markers point to a new way to assess pulmonary hypertension risk",
+  "title_ru": "Новый метод ранней диагностики легочной гипертензии",
+  "post": "Бразильские исследователи обнаружили десять белков в крови, которые могут указывать на риск развития легочной гипертензии еще до появления симптомов. Это открытие позволит создать более простой и доступный тест для раннего выявления болезни.",
+  "summary": "A set of 10 proteins present in the blood could help identify people at greater risk of developing pulmonary hypertension even before the disease manifests itself. The discovery, led by Brazilian researchers, paves the way for the development of a less invasive test focused on early detection, in addition to revealing biological mechanisms that could lead to new treatments.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/blood-markers-point-to.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-blood-markers-pulmonary-hypertension.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "2214f9b16c96793c",
+  "roots": [
+   "гипе",
+   "диаг",
+   "лего",
+   "мето",
+   "ранн"
+  ],
+  "queued_at": "2026-12-22T21:02:00+00:00"
+ },
+ {
   "id": "news717167461",
   "title": "Liquid biopsy predicts cancer progression months before imaging tests",
   "title_ru": "Анализ крови научились предсказывать развитие рака за месяцы до появления симптомов",
@@ -389,6 +411,116 @@
    "givi"
   ],
   "queued_at": "2026-12-21T05:32:13+00:00"
+ },
+ {
+  "id": "https://www.nasa.gov/?post_type=press-release&p=1075692",
+  "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+  "title_ru": "NASA подвело итоги исторического 2026 года в освоении космоса",
+  "post": "В рамках миссии Artemis II астронавты впервые за 50 лет облетели Луну и благополучно вернулись на Землю. Агентство также анонсировало строительство первой лунной базы и запустило телескоп Nancy Grace Roman.",
+  "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]",
+  "image": "https://www.youtube.com/embed/Yp4uTeQWb1Y",
+  "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+  "source": "NASA",
+  "lang": "en",
+  "category": "космос",
+  "score": 8.0,
+  "fingerprint": "8e3c86589ca4b0e9",
+  "roots": [
+   "исто",
+   "итог",
+   "косм",
+   "осво",
+   "подв"
+  ],
+  "queued_at": "2026-12-22T21:02:00+00:00"
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-23/grassroots-men-support-group-health-drug-alcohol-rehab-kakadu/107521274",
+  "title": "Remote NT support group helps locals 'learn to become better men'",
+  "title_ru": "Группа поддержки помогает мужчинам справляться с жизненными трудностями",
+  "post": "В национальном парке Какаду работает группа поддержки для мужчин, где они могут открыто обсуждать личные проблемы. Проект помогает бороться с домашним насилием и зависимостями, создавая безопасное пространство для общения.",
+  "summary": "A men's support group in Kakadu National Park is helping tackle issues like domestic violence and substance abuse by offering blokes a safe space to connect.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/883e7c43d3af2515fb53ff5f0caa7593?impolicy=wcms_crop_resize&cropH=2592&cropW=4608&xPos=0&yPos=477&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-23/grassroots-men-support-group-health-drug-alcohol-rehab-kakadu/107521274",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "28c09b69c2583498",
+  "roots": [
+   "груп",
+   "жизн",
+   "мужч",
+   "подд",
+   "помо",
+   "спра",
+   "труд"
+  ],
+  "queued_at": "2026-12-22T21:02:00+00:00"
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/22/mask-rasskazal-o-vozvraschayuschey-zrenie-tehnologii/",
+  "title": "Маск рассказал о возвращающей зрение технологии",
+  "title_ru": "Маск рассказал о технологии для восстановления зрения",
+  "post": "Илон Маск поделился подробностями разработки технологии, способной вернуть зрение людям. Проект направлен на создание нейроинтерфейсов, которые могут помочь пациентам с нарушениями зрения видеть окружающий мир.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/22/23/20261222234444922/pic_d6adf6b98708c9503e00820b98f194e5.jpg",
+  "link": "https://lenta.ru/news/2026/12/22/mask-rasskazal-o-vozvraschayuschey-zrenie-tehnologii/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "22a51f07a55470ce",
+  "roots": [
+   "восс",
+   "зрен",
+   "техн"
+  ],
+  "queued_at": "2026-12-22T21:02:00+00:00"
+ },
+ {
+  "id": "news717175741",
+  "title": "Student-led outreach helps food-insecure students use campus food aid",
+  "title_ru": "Студенты помогают сверстникам справляться с нехваткой еды",
+  "post": "В Калифорнийском университете в Сан-Диего студенты запустили программу помощи сверстникам, испытывающим нехватку средств на питание. Инициатива помогает нуждающимся учащимся получать доступ к продовольственной поддержке на кампусе.",
+  "summary": "For many University of California San Diego students, paying for college means making difficult choices about how to stretch limited dollars. Between tuition, rent, utilities and other living expenses, food is often one of the first necessities students cut when money runs short.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/student-led-outreach-h.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-student-outreach-food-insecure-students.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "дети",
+  "score": 8.0,
+  "fingerprint": "ba7707a2f6a779b2",
+  "roots": [
+   "нехв",
+   "помо",
+   "свер",
+   "спра",
+   "студ"
+  ],
+  "queued_at": "2026-12-22T21:02:00+00:00"
+ },
+ {
+  "id": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf",
+  "title": "Christmas comes early for Spain's El Gordo lottery winners",
+  "title_ru": "Испания отпраздновала итоги рождественской лотереи",
+  "post": "В Испании подвели итоги традиционной рождественской лотереи, распределив почти 2,9 миллиарда евро между победителями. Празднование стало одним из самых ярких событий года, объединившим тысячи людей по всей стране.",
+  "summary": "Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in prizes, with extravagant celebrations marking one of the country’s most cherished festive traditions.",
+  "image": "",
+  "link": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf",
+  "source": "Deutsche Welle",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "fbb2881e6d78c346",
+  "roots": [
+   "испа",
+   "итог",
+   "лоте",
+   "отпр",
+   "рожд"
+  ],
+  "queued_at": "2026-12-22T21:02:00+00:00"
  },
  {
   "id": "news717174541",
@@ -1291,6 +1423,28 @@
   "queued_at": "2026-12-21T04:02:31+00:00"
  },
  {
+  "id": "news717160081",
+  "title": "What makes a cat keep purring—math may have the answer",
+  "title_ru": "Ученые объяснили мурлыканье кошек с помощью математики",
+  "post": "Ученые из Университета Сассекса разработали математическую модель, объясняющую, почему кошки продолжают мурлыкать даже после того, как их перестали гладить. Исследование объединило нейронные и механические аспекты работы этого звукового сигнала.",
+  "summary": "Researchers at the University of Sussex have developed a mathematical model that offers an explanation for why cats purr after you stop stroking them, combining neural and mechanical aspects of how the sound is produced.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/cat-grooming.jpg",
+  "link": "https://phys.org/news/2026-12-cat-purring-math.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "a1d6414807c83708",
+  "roots": [
+   "коше",
+   "мате",
+   "мурл",
+   "объя",
+   "помо"
+  ],
+  "queued_at": "2026-12-22T21:02:00+00:00"
+ },
+ {
   "id": "news717174361",
   "title": "Researchers develop an H₂O₂- and light-triggered nanoswitch to target high-risk atherosclerotic plaques",
   "title_ru": "Создан нанопереключатель для лечения атеросклероза",
@@ -1334,30 +1488,6 @@
    "слож"
   ],
   "queued_at": "2026-12-22T20:31:27+00:00"
- },
- {
-  "id": "https://tass.ru/kultura/28444081",
-  "title": "\"Газпром\" подарил \"Петергофу\" изданную в 1705 году по указу Петра Первого книгу",
-  "title_ru": "Газпром подарил Петергофу редкую книгу петровских времен",
-  "post": "«Газпром» передал музею-заповеднику «Петергоф» редкое издание 1705 года. Книга, выпущенная по указу Петра I, содержит сотни уникальных эмблем с подписями на восьми языках того времени.",
-  "summary": "В ней есть 840 изображений-эмблем с подписями на восьми языках",
-  "image": "",
-  "link": "https://tass.ru/kultura/28444081",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "культура",
-  "score": 7.0,
-  "fingerprint": "cc10c7b83a37dd7a",
-  "roots": [
-   "врем",
-   "газп",
-   "книг",
-   "пете",
-   "петр",
-   "пода",
-   "редк"
-  ],
-  "queued_at": "2026-12-22T20:01:45+00:00"
  },
  {
   "id": "e09250afb593d523fc06e269c185a6c7",
@@ -2580,140 +2710,5 @@
    "стим"
   ],
   "queued_at": "2026-12-21T18:32:36+00:00"
- },
- {
-  "id": "https://lenta.ru/news/2026/12/21/dagestanets-protaschil-zubami-suhogruz-vesom-bolee-1000-tonn-i-pobil-mirovoy-rekord/",
-  "title": "Дагестанец протащил зубами сухогруз весом более 1000 тонн и побил мировой рекорд",
-  "title_ru": "Дагестанец протянул зубами сухогруз-тысячник и установил рекорд",
-  "post": "Атлет сдвинул с места судно весом более тысячи тонн, зафиксировав новое достижение.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/21/19/20261221192044899/pic_851936fb781ab28bb613fec7c549a64d.jpg",
-  "link": "https://lenta.ru/news/2026/12/21/dagestanets-protaschil-zubami-suhogruz-vesom-bolee-1000-tonn-i-pobil-mirovoy-rekord/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "95e178b95f81c12a",
-  "roots": [
-   "даге",
-   "зуба",
-   "прот",
-   "реко",
-   "сухо",
-   "тыся",
-   "уста"
-  ],
-  "queued_at": "2026-12-21T17:02:52+00:00"
- },
- {
-  "id": "https://www.sports.ru/tennis/1117483292-skupski-zhenilsya-spustya-11-let-posle-togo-kak-sdelal-predlozhenie.html",
-  "title": "Скупски женился спустя 11 лет, как сделал предложение",
-  "title_ru": "Теннисист Нил Скупски женился спустя 11 лет после предложения",
-  "post": "Британский спортсмен официально оформил отношения с избранницей спустя много лет после помолвки на Уимблдоне.",
-  "summary": "Нил Скупски 19 декабря женился на Камбри Прево. Британец сделал ей предложение еще на «Уимблдоне»-2015. Скупски 37 лет, он трехкратный чемпион «Больших шлемов» в паре и двукратный чемпион в миксте. Сейчас он третья ракетка мира в паре.",
-  "image": "",
-  "link": "https://www.sports.ru/tennis/1117483292-skupski-zhenilsya-spustya-11-let-posle-togo-kak-sdelal-predlozhenie.html",
-  "source": "Спортс.ру",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "9140b37c15f98d18",
-  "roots": [
-   "жени",
-   "посл",
-   "пред",
-   "скуп",
-   "спус",
-   "тенн"
-  ],
-  "queued_at": "2026-12-21T17:02:52+00:00"
- },
- {
-  "id": "https://tass.ru/nauka/28439647",
-  "title": "Найден способ ускорить рост осетров более чем на 20%",
-  "title_ru": "Ученые нашли способ ускорить рост осетров более чем на 20%",
-  "post": "Добавка на основе бактерий Enterococcus faecium помогла улучшить показатели выращивания рыбы в СПбГАУ.",
-  "summary": "Это возможно благодаря добавлению в корм пробиотика на основе бактерий Enterococcus faecium, выяснили ученые СПбГАУ",
-  "image": "",
-  "link": "https://tass.ru/nauka/28439647",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "a1243ceb4026fa10",
-  "roots": [
-   "боле",
-   "нашл",
-   "осет",
-   "спос",
-   "уско"
-  ],
-  "queued_at": "2026-12-21T14:47:08+00:00"
- },
- {
-  "id": "71b1ae62c8222eda150f7e2c690f0340",
-  "title": "Все параметры нейросети для синтеза английской речи уместили в QR-код",
-  "title_ru": "Параметры нейросети для синтеза речи уместили в один QR-код",
-  "post": "Создатели самой компактной модели sanoTTS уместили все 8979 параметров модели в один QR-код размером всего 2795 байт. Теперь браузер может восстанавливать их прямо в памяти смартфона без скачивания с сервера.",
-  "summary": "Самая компактная модель sanoTTS занимает 2795 байт. После сканирования QR-кода браузер восстановит в памяти смартфона все 8979 параметров нейросети, не скачивая их с сервера. Разработчики из Ampixa Labs уместили все параметры нейросети для синтеза английской речи в один QR-код. Самая компактная голосовая модель семейства sanoTTS занимает 2795 байт, сообщили авторы проекта на GitHub. QR-код можно распечатать на бумаге и отсканировать камерой смартфона. В браузере откроется страница, которая восстановит в памяти устройства все 8979 параметров нейросети и 80 значений, необходимых для настройки синтезатора звука. Скачивать параметры модели с сервера не придется. Сами программы для озвучивания текста в QR-код не входят. Сначала программа espeak-ng разбивает английский текст на фонемы — звуковые единицы речи. Затем нейросеть определяет длительность каждого звука и предсказывает высоту и тембр голоса. По этим данным синтезатор создает аудиозапись. Все вычисления проходят на устройстве, текст на сервер не отправляется. Чтобы выяснить, как сжатие повлияло на разборчивость речи, разработчики озвучили 200 английских предложений, которые не использовали при обучении. Затем записи расшифровали с помощью системы распознавания речи Qwen3-ASR и сравнили результат с исходным текстом. У версии с теми же 8979 параметрами, но с 16-битной точностью их хранения, доля ошибок при распознавании слов составила 6,09%. Эта модель занимала 18,3 КБ. После сжатия модели для записи в QR-код доля ошибок выросла до 11,04%, а автоматическая оценка естественности речи по метрике UTMOS снизилась с 2,92 до 2,46 балла.",
-  "image": "https://resizer.mail.ru/p/c8b78554-3c8c-54ca-bf03-9dec783a91be/AQA4DVxlmPhc3yXYQm4C2US1bwJCNN10EUcNlnvhh7M1QTxez56B9eOMnmEjGTCzLSANHqoHHjyqSCU1dpTui1YPgE4.jpg",
-  "link": "https://hi-tech.mail.ru/news/164120-vse-parametry-neiroseti-dlya-sinteza-angliiskoi-rechi-umestili-v/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "e3526a384cf0e1bf",
-  "roots": [
-   "нейр",
-   "пара",
-   "синт",
-   "умес"
-  ],
-  "queued_at": "2026-12-21T13:03:22+00:00"
- },
- {
-  "id": "https://tass.ru/nauka/28439249",
-  "title": "Путин принял участие в запуске комплекса исследовательских станций реактора ПИК",
-  "title_ru": "Запущен новый комплекс станций реактора ПИК",
-  "post": "Новый объект объединяет целый набор уникальных станций, которые полностью закрывают спектр прикладных задач для исследователей.",
-  "summary": "Комплекс станций закрывает полный спектр прикладных задач",
-  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250128/8033157.jpg",
-  "link": "https://tass.ru/nauka/28439249",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "c2a6a257ae040a74",
-  "roots": [
-   "запу",
-   "комп",
-   "реак",
-   "стан"
-  ],
-  "queued_at": "2026-12-21T13:03:22+00:00"
- },
- {
-  "id": "news716808172",
-  "title": "Astronomers discover pulsar system with unusually elongated orbit",
-  "title_ru": "Астрономы открыли систему пульсаров с необычно вытянутой орбитой",
-  "post": "Космический объект представляет собой плотный остаток массивной звезды с необычно вытянутой орбитой. Такие пульсары излучают четкие пучки радиации, которые фиксируются наземными приборами.",
-  "summary": "Neutron stars are very dense remnants left behind after the explosion and collapse of massive stars. Some of these stars, called pulsars, emit beams of radiation that produce detectable pulses as they rotate and as their beams sweep across the Earth.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/astronomers-discover-p.jpg",
-  "link": "https://phys.org/news/2026-12-astronomers-pulsar-unusually-elongated-orbit.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "6ce32e33dc2f5b65",
-  "roots": [
-   "астр",
-   "вытя",
-   "необ",
-   "орби",
-   "откр",
-   "пуль",
-   "сист"
-  ],
-  "queued_at": "2026-12-21T12:47:12+00:00"
  }
 ]

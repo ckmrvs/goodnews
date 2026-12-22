@@ -2729,7 +2729,39 @@
   "200b4572acc8c3ad90799cf6f994b4b7",
   "news717172081",
   "https://lenta.ru/news/2026/12/22/mirotvorets-obvinil-zhurnalistov-dvuh-stran-v-podderzhke-rossii/",
-  "https://www.dw.com/en/toxic-toys-why-christmas-gifts-can-seriously-harm-your-children/a-75098504?maca=en-rss-en-all-1573-rdf"
+  "https://www.dw.com/en/toxic-toys-why-christmas-gifts-can-seriously-harm-your-children/a-75098504?maca=en-rss-en-all-1573-rdf",
+  "https://takiedela.live/?p=354444",
+  "https://www.bbc.co.uk/news/articles/cm5yy961lk41o#1",
+  "https://timesofindia.indiatimes.com/india/20-years-on-supreme-court-relief-for-man-in-gutka-murder-case/articleshow/136962526.cms",
+  "news717151194",
+  "news717175322",
+  "news717167641",
+  "https://www.sports.ru/football/1117486330-match-intera-i-laczio-v-superkubke-italii-nachalsya-s-minuty-molchaniy.html",
+  "https://www.nasa.gov/?post_type=press-release&p=1075692",
+  "https://www.bbc.co.uk/news/articles/crn88j3z3w00o#0",
+  "https://www.sports.ru/hockey/1117486422-razin-o-ska-v-oborone-u-nas-poka-chernaya-dyra-chtoby-dejstvovat-kak-l.html",
+  "7232e33f3e309ea7bde59ab994e34f46",
+  "news717171302",
+  "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo#0",
+  "news717160081",
+  "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
+  "9.7472231",
+  "https://www.abc.net.au/news/2026-12-23/grassroots-men-support-group-health-drug-alcohol-rehab-kakadu/107521274",
+  "a7277fc6-fe44-11f1-a753-dd2ef445132d",
+  "https://timesofindia.indiatimes.com/india/nhrc-junks-parents-nod-for-xmas-order/articleshow/136962651.cms",
+  "https://www.bbc.co.uk/sport/cycling/articles/c60rr8pp7dj2o#3",
+  "https://tass.ru/obschestvo/28444285",
+  "https://www.aljazeera.com/?t=1797971137",
+  "https://lenta.ru/news/2026/12/22/mask-rasskazal-o-vozvraschayuschey-zrenie-tehnologii/",
+  "https://www.japantimes.co.jp/article/650619/",
+  "http://www.africanews.com/2026/12/21/kenyan-aviation-workers-suspend-strike-notice-until-january/",
+  "https://www.sports.ru/figure-skating/1117486407-chempionat-italii-memola-lidiruet-posle-korotkoj-programmy-grassl-2-j-.html",
+  "08374a24d2955caa2bca01c5d190f683",
+  "news717175741",
+  "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo#0",
+  "news717175622",
+  "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf",
+  "9.7470044"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -2995,7 +3027,8 @@
   "40006be10ea63bd9",
   "c70d926afbadcc50",
   "f61f3c3001178df9",
-  "e748e09b5d8ef6bb"
+  "e748e09b5d8ef6bb",
+  "cc10c7b83a37dd7a"
  ],
  "published": [
   {
@@ -4597,6 +4630,14 @@
    "score": 8.0,
    "category": "технологии",
    "at": "2026-12-22T20:31:29+00:00"
+  },
+  {
+   "title": "Газпром подарил Петергофу редкую книгу петровских времен",
+   "link": "https://tass.ru/kultura/28444081",
+   "source": "ТАСС",
+   "score": 7.0,
+   "category": "культура",
+   "at": "2026-12-22T21:02:03+00:00"
   }
  ],
  "published_roots": [
@@ -6839,9 +6880,18 @@
    "плас",
    "прев",
    "угле"
+  ],
+  [
+   "врем",
+   "газп",
+   "книг",
+   "пете",
+   "петр",
+   "пода",
+   "редк"
   ]
  ],
- "last_category": "технологии",
+ "last_category": "культура",
  "served": {
   "Smithsonian": "2026-12-22T20:31:27+00:00",
   "My Modern Met": "2026-12-22T20:31:27+00:00",
@@ -6851,31 +6901,31 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-22T10:31:32+00:00",
   "Colossal": "2026-12-22T19:31:39+00:00",
-  "ТАСС": "2026-12-22T20:31:27+00:00",
-  "Лента.ру": "2026-12-22T20:31:27+00:00",
-  "Hi-Tech Mail": "2026-12-22T20:31:27+00:00",
-  "Спортс.ру": "2026-12-22T20:31:27+00:00",
+  "ТАСС": "2026-12-22T21:02:00+00:00",
+  "Лента.ру": "2026-12-22T21:02:00+00:00",
+  "Hi-Tech Mail": "2026-12-22T21:02:00+00:00",
+  "Спортс.ру": "2026-12-22T21:02:00+00:00",
   "Reasons to be Cheerful": "2026-12-22T09:31:44+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
-  "France 24": "2026-12-22T20:31:27+00:00",
-  "Times of India": "2026-12-22T20:31:27+00:00",
-  "Phys.org": "2026-12-22T20:31:27+00:00",
-  "Medical Xpress": "2026-12-22T20:31:27+00:00",
+  "France 24": "2026-12-22T21:02:00+00:00",
+  "Times of India": "2026-12-22T21:02:00+00:00",
+  "Phys.org": "2026-12-22T21:02:00+00:00",
+  "Medical Xpress": "2026-12-22T21:02:00+00:00",
   "Naked Science": "2026-12-22T20:01:45+00:00",
   "Good News Network": "2026-12-22T20:01:45+00:00",
-  "BBC": "2026-12-22T20:31:27+00:00",
-  "BBC Наука": "2026-12-22T19:31:39+00:00",
-  "Al Jazeera": "2026-12-22T20:31:27+00:00",
-  "Deutsche Welle": "2026-12-22T20:31:27+00:00",
-  "BBC Sport": "2026-12-22T20:31:27+00:00",
+  "BBC": "2026-12-22T21:02:00+00:00",
+  "BBC Наука": "2026-12-22T21:02:00+00:00",
+  "Al Jazeera": "2026-12-22T21:02:00+00:00",
+  "Deutsche Welle": "2026-12-22T21:02:00+00:00",
+  "BBC Sport": "2026-12-22T21:02:00+00:00",
   "N+1": "2026-12-22T20:01:45+00:00",
-  "CBC": "2026-12-22T20:31:27+00:00",
-  "ABC Australia": "2026-12-22T20:31:27+00:00",
-  "The Japan Times": "2026-12-22T20:31:27+00:00",
-  "Africanews": "2026-12-22T20:31:27+00:00",
+  "CBC": "2026-12-22T21:02:00+00:00",
+  "ABC Australia": "2026-12-22T21:02:00+00:00",
+  "The Japan Times": "2026-12-22T21:02:00+00:00",
+  "Africanews": "2026-12-22T21:02:00+00:00",
   "Science Daily": "2026-12-22T19:01:42+00:00",
-  "NASA": "2026-12-22T16:31:40+00:00",
+  "NASA": "2026-12-22T21:02:00+00:00",
   "Space.com": "2026-12-22T19:31:39+00:00",
   "The Verge": "2026-12-22T20:01:45+00:00",
   "Science Daily Здоровье": "2026-12-22T16:01:48+00:00"
@@ -6920,21 +6970,21 @@
     "good": 1
    },
    "ТАСС": {
-    "seen": 37,
+    "seen": 38,
     "good": 7,
-    "posted": 1
+    "posted": 2
    },
    "Лента.ру": {
-    "seen": 32,
-    "good": 3
+    "seen": 33,
+    "good": 4
    },
    "Hi-Tech Mail": {
-    "seen": 38,
+    "seen": 40,
     "good": 9,
     "posted": 3
    },
    "Спортс.ру": {
-    "seen": 38,
+    "seen": 40,
     "posted": 1
    },
    "Reasons to be Cheerful": {
@@ -6951,22 +7001,22 @@
     "good": 2
    },
    "France 24": {
-    "seen": 25,
+    "seen": 26,
     "good": 3,
     "posted": 1
    },
    "Times of India": {
-    "seen": 34,
+    "seen": 35,
     "good": 2
    },
    "Phys.org": {
-    "seen": 25,
+    "seen": 27,
     "posted": 2,
-    "good": 8
+    "good": 9
    },
    "Medical Xpress": {
-    "seen": 31,
-    "good": 7,
+    "seen": 33,
+    "good": 9,
     "posted": 1
    },
    "Naked Science": {
@@ -6980,39 +7030,40 @@
     "posted": 2
    },
    "BBC": {
-    "seen": 24
+    "seen": 26
    },
    "BBC Наука": {
-    "seen": 10,
+    "seen": 11,
     "good": 3
    },
    "Al Jazeera": {
-    "seen": 22,
+    "seen": 23,
     "good": 1
    },
    "Deutsche Welle": {
-    "seen": 23
+    "seen": 25,
+    "good": 1
    },
    "BBC Sport": {
-    "seen": 28
+    "seen": 29
    },
    "N+1": {
     "seen": 6,
     "good": 1
    },
    "CBC": {
-    "seen": 11,
+    "seen": 13,
     "good": 1
    },
    "ABC Australia": {
-    "seen": 23,
-    "good": 2
+    "seen": 24,
+    "good": 3
    },
    "The Japan Times": {
-    "seen": 23
+    "seen": 24
    },
    "Africanews": {
-    "seen": 22,
+    "seen": 23,
     "good": 1
    },
    "Science Daily": {
@@ -7020,8 +7071,8 @@
     "good": 6
    },
    "NASA": {
-    "seen": 7,
-    "good": 2
+    "seen": 8,
+    "good": 3
    },
    "Space.com": {
     "seen": 16,
