@@ -56,6 +56,7 @@ def load_state() -> dict:
 def save_state(state: dict) -> None:
     state["seen_ids"] = state["seen_ids"][-config.STATE_KEEP:]
     state["fingerprints"] = state["fingerprints"][-config.STATE_KEEP:]
+    state["retries"] = dict(list(state.get("retries", {}).items())[-200:])
     state["published"] = state["published"][-500:]
     with open(config.STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(state, f, ensure_ascii=False, indent=1)
@@ -298,6 +299,8 @@ def select(items: list, state: dict, stock: dict = None) -> list:
 
     candidates = pick_candidates(unique, state, stock or {}, config.LLM_CANDIDATES)
     scored = llm.evaluate(candidates)
+    postponed = set()            # текст не вышел — новость вернётся в следующий запуск
+    state.setdefault("retries", {})
 
     REPORT["model"] = (f"НЕ РАБОТАЕТ ({llm.LAST_ERROR or 'причина неизвестна'}) — работал словарь"
                        if scored is None
@@ -317,7 +320,7 @@ def select(items: list, state: dict, stock: dict = None) -> list:
         dropped = {c_i for c_i, c in enumerate(scored) if c.get("duplicate_of") is not None}
         if dropped:
             print(f"  Модель отметила дублей: {len(dropped)}")
-        chosen = []
+        chosen, passed = [], []
         for i, c in enumerate(scored):
             if i in dropped:
                 continue
@@ -325,19 +328,27 @@ def select(items: list, state: dict, stock: dict = None) -> list:
             c["why"] = c["llm_why"]
             if c["llm_score"] < config.LLM_MIN_SCORE:
                 continue
-            if c.get("lang") == "en" and not c.get("title_ru"):
-                print(f"  — пропускаю без перевода: {c['title'][:50]}")
+            passed.append(c)
+
+        # хорошую новость с неудачным текстом не выбрасываем, а просим переписать
+        failed = [c for c in passed if text_problem(c)]
+        if failed:
+            llm.rewrite([(c, text_problem(c)) for c in failed])
+        fixed = 0
+        for c in passed:
+            problem = text_problem(c)
+            if problem:
+                tries = state["retries"].get(c["id"], 0) + 1
+                if tries < config.TEXT_TRIES:
+                    state["retries"][c["id"]] = tries
+                    postponed.add(c["id"])
+                    print(f"  — {problem}, попробую ещё раз: {c['title'][:50]}")
+                else:
+                    state["retries"].pop(c["id"], None)
+                    print(f"  — пропускаю, {problem}: {c['title'][:50]}")
                 continue
-            if not looks_russian(c.get("title_ru") or c["title"]) or \
-               not looks_russian(c.get("post", "")):
-                print(f"  — пропускаю, текст не на русском: {c['title'][:50]}")
-                continue
-            if not c.get("post", "").strip():
-                print(f"  — пропускаю, пустой текст: {c['title'][:50]}")
-                continue
-            if repeats_title(c["post"], c.get("title_ru") or c["title"]):
-                print(f"  — пропускаю, текст повторяет заголовок: {c['title'][:50]}")
-                continue
+            state["retries"].pop(c["id"], None)
+            fixed += c in failed
             # перевод мог вскрыть то, чего не было в оригинале:
             # "victim" по-английски словарь не знает, а "погибший" знает
             ru_check = prefilter.score(c.get("title_ru") or c["title"], c.get("post", ""))
@@ -346,11 +357,15 @@ def select(items: list, state: dict, stock: dict = None) -> list:
                       f"{(c.get('title_ru') or c['title'])[:50]}")
                 continue
             chosen.append(c)
+        if failed:
+            REPORT["rewritten"] = f"{fixed} из {len(failed)}"
+            print(f"  Переписано текстов: {REPORT['rewritten']}")
 
     # всё, что уже оценено, второй раз в модель не отправляем;
     # если модель не ответила, непрочитанное подождёт следующего запуска
     for c in (chosen if scored is None else candidates):
-        remember(c["id"])
+        if c["id"] not in postponed:
+            remember(c["id"])
     if scored is not None:
         moment = datetime.now(timezone.utc).isoformat(timespec="seconds")
         for c in candidates:
@@ -436,6 +451,23 @@ def repeats_title(post: str, title: str) -> bool:
     if len(words_title) >= 4 and len(words_title & words_first) / len(words_title) > 0.8:
         return True
     return False
+
+
+def text_problem(item: dict) -> str:
+    """Что не так с текстом поста. Пустая строка — всё в порядке."""
+    title = item.get("title_ru") or item["title"]
+    post = item.get("post", "").strip()
+    if item.get("lang") == "en" and not item.get("title_ru"):
+        return "нет перевода заголовка"
+    if not looks_russian(title) or not looks_russian(post):
+        return "текст не на русском"
+    if not post:
+        return "пустой текст"
+    if len(title) > 140:
+        return "заголовок длиннее 140 знаков"
+    if repeats_title(post, title):
+        return "текст повторяет заголовок"
+    return ""
 
 
 def looks_russian(text: str) -> bool:
@@ -583,6 +615,8 @@ def write_report(collected: int, to_publish: list, sent: int, queue: list,
         lines.append("- отсеяно: " + ", ".join(f"{k} — {v}" for k, v in skipped.items() if v))
     lines.append(f"- дошло до оценки: {REPORT.get('after_prefilter', 0)}")
     lines.append(f"- модель: {REPORT['model']}")
+    if REPORT.get("rewritten"):
+        lines.append(f"- переписано неудачных текстов: {REPORT['rewritten']}")
     lines.append(f"- добавлено в очередь: {REPORT.get('queue_added', 0)}"
                  + (f", протухло: {REPORT['queue_stale']}" if REPORT.get("queue_stale") else ""))
     lines.append(f"- опубликовано: {sent}, осталось в запасе: {REPORT.get('queue_left', len(queue))}")

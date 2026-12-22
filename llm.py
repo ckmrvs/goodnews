@@ -317,3 +317,80 @@ def evaluate(candidates: list) -> list:
     if broken:
         print(f"  ! повреждённых ответов отброшено: {broken}")
     return candidates
+
+
+REWRITE_PROMPT = """Ты редактор телеграм-канала с хорошими новостями. Тексты к новостям ниже
+не прошли проверку, причина указана у каждой. Напиши их заново, по-русски.
+
+- "title_ru": заголовок до 90 знаков, живой и понятный, сообщает, ЧТО произошло.
+- "post": одно-два законченных предложения, максимум 300 знаков. Не пересказывай
+  заголовок и не начинай с тех же слов. Добавь то, чего в заголовке нет: место, число,
+  имя, срок, кто это сделал, почему это важно. Если все подробности ушли в заголовок,
+  сделай заголовок короче, а подробность перенеси в текст.
+- Только факты из заголовка и описания, ничего не придумывай. Не пиши «никто
+  не пострадал», если этого прямо нет в описании.
+- Без канцелярита, рекламных восторгов и восклицательных знаков.
+- Если фактов не хватает даже на одно предложение, верни "post": "".
+
+Ответ строго в JSON: {"items":[{"i":0,"title_ru":"заголовок","post":"текст"}]}"""
+
+REWRITE_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "items": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "i": {"type": "integer"},
+                    "title_ru": {"type": "string"},
+                    "post": {"type": "string"},
+                },
+                "required": ["i", "title_ru", "post"],
+            },
+        }
+    },
+    "required": ["items"],
+}
+
+
+def rewrite(failed: list) -> None:
+    """Один запрос на все неудачные тексты. failed: [(новость, причина)].
+
+    Правит title_ru и post прямо в новостях. При ошибке оставляет всё как было.
+    """
+    api_key = (os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY") or "").strip()
+    if not failed or not api_key:
+        return
+    blocks = []
+    for i, (c, problem) in enumerate(failed):
+        blocks.append(f"[{i}] {c['title']}\nОписание: {(c.get('summary') or '')[:1000]}\n"
+                      f"Прежний заголовок: {c.get('title_ru') or '—'}\n"
+                      f"Прежний текст: {c.get('post') or '—'}\nПричина: {problem}")
+    payload = {
+        "systemInstruction": {"parts": [{"text": REWRITE_PROMPT}]},
+        "contents": [{"role": "user", "parts": [{"text": "\n\n".join(blocks)}]}],
+        "generationConfig": {
+            "temperature": 0.4,
+            "maxOutputTokens": config.LLM_MAX_TOKENS,
+            "responseMimeType": "application/json",
+            "responseSchema": REWRITE_SCHEMA,
+        },
+    }
+    try:
+        resp = _request(payload, api_key, (MODEL_USED or [config.LLM_MODEL])[-1])
+        parts = resp["candidates"][0]["content"]["parts"]
+        items = _extract_json("".join(p.get("text", "") for p in parts)).get("items", [])
+    except (OSError, ValueError, KeyError, IndexError, TypeError) as e:
+        print(f"  ! переписать тексты не вышло ({type(e).__name__})")
+        return
+    for item in items:
+        try:
+            index = int(item["i"])
+            title, post = str(item["title_ru"]).strip(), str(item["post"]).strip()
+        except (KeyError, TypeError, ValueError):
+            continue
+        # длинный текст не режем: обрыв на полуслове хуже, чем пропуск
+        if 0 <= index < len(failed) and title and len(title) <= 140 and 0 < len(post) <= 400:
+            failed[index][0]["title_ru"] = title
+            failed[index][0]["post"] = post
