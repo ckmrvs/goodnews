@@ -21,6 +21,28 @@
   "queued_at": "2026-12-22T08:31:25+00:00"
  },
  {
+  "id": "news717156901",
+  "title": "Experimental mRNA therapy for schizophrenia shows promise",
+  "title_ru": "Экспериментальная терапия шизофрении показала многообещающие результаты",
+  "post": "Ученые разработали экспериментальный препарат на основе мРНК для лечения редкого генетического заболевания, вызывающего тяжелые психические расстройства. В доклинических исследованиях лекарство показало высокую эффективность.",
+  "summary": "Investigators from the Icahn School of Medicine at Mount Sinai have identified a rare genetic variant causing severe mental illness in a family and used this discovery to develop an experimental messenger RNA (mRNA) lipid nanoparticle drug. In preclinical studies, the drug successfully passed the blood-brain barrier and reversed certain behavioral abnormalities in mice, providing proof of concept for a new genetically informed treatment strategy for schizophrenia. The findings from the study in Biological Psychiatry are an important step toward bridging the gene-to-drug gap.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/experimental-mrna-ther.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-experimental-mrna-therapy-schizophrenia.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "bedac281a0cd0be0",
+  "roots": [
+   "мног",
+   "пока",
+   "резу",
+   "тера",
+   "шизо"
+  ],
+  "queued_at": "2026-12-22T15:31:48+00:00"
+ },
+ {
   "id": "https://www.goodnewsnetwork.org/?p=244967",
   "title": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
   "title_ru": "Школьники собрали деньги для учительницы, чей муж борется с раком",
@@ -296,6 +318,53 @@
   "queued_at": "2026-12-21T05:32:13+00:00"
  },
  {
+  "id": "https://tass.ru/obschestvo/28443631",
+  "title": "В Истре открыли первый в регионе специализированный лыжно-биатлонный комплекс",
+  "title_ru": "В Истре открыли первый в регионе лыжно-биатлонный комплекс",
+  "post": "На объекте обустроили стрельбище на 30 мишеней, освещенные трассы до 15 км и гостиницу на 60 мест. Также предусмотрены трибуны для 1,5 тысячи зрителей и 15 вакс-кабин для подготовки инвентаря.",
+  "summary": "На территории комплекса оборудовали освещенные лыжные трассы протяженностью от 5 до 15 км, дорожки для лыжероллеров, биатлонное стрельбище на 30 мишеней, гостиницу на 60 человек, спортзал, 15 вакс-кабин и трибуны на 1,5 тыс. зрителей",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28443631",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "7500a6a8966e0b84",
+  "roots": [
+   "биат",
+   "истр",
+   "комп",
+   "лыжн",
+   "откр",
+   "реги"
+  ],
+  "queued_at": "2026-12-22T15:31:48+00:00"
+ },
+ {
+  "id": "news717151164",
+  "title": "Laughing mountain parrots find their place in the sun",
+  "title_ru": "Ученые обнаружили общие признаки радости у разных видов животных",
+  "post": "Международное исследование выявило схожие сигналы положительных эмоций у западных шимпанзе, афалин и редких новозеландских попугаев кеа.",
+  "summary": "The international research explores signals of positive emotion in three very different animals: western chimpanzees, bottlenose dolphins and New Zealand's endangered mountain kea.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/laughing-mountain-parr.jpg",
+  "link": "https://phys.org/news/2026-12-mountain-parrots-sun.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "511fe1be90f104f4",
+  "roots": [
+   "видо",
+   "живо",
+   "обна",
+   "общи",
+   "приз",
+   "радо",
+   "разн"
+  ],
+  "queued_at": "2026-12-22T15:31:48+00:00"
+ },
+ {
   "id": "e59c4156e90376b788f9e884db4ef3f9",
   "title": "На Титане обнаружили ледяные облака-лаборатории",
   "title_ru": "На Титане нашли ледяные облака-лаборатории",
@@ -516,27 +585,6 @@
    "мисс",
    "ново",
    "отпр"
-  ],
-  "queued_at": "2026-12-22T10:31:32+00:00"
- },
- {
-  "id": "719399b7bbcc449c2cec067fce464861",
-  "title": "Жидкие электроды в силиконовых трубках позволят создать умные мышцы для роботов",
-  "title_ru": "Искусственные мышцы для роботов из силикона",
-  "post": "Инженеры создали искусственные мышцы из силиконовых трубок с ионной жидкостью. Такая технология позволяет роботам двигаться более плавно и естественно, имитируя работу живых организмов.",
-  "summary": "Роботы смогут двигаться почти как живые существа. Ученые создали искусственные мышцы из силикона и ионной жидкости. Инженеры Северо-Западного университета США (Northwestern University) разработали необычные искусственные мышцы для роботов. В основе конструкции — тонкие силиконовые трубки, заполненные специальной токопроводящей жидкостью. Новая технология не только заставляет роботизированные конструкции двигаться, но и отслеживает их движения без дополнительных датчиков. Результаты исследования опубликованы в научном журнале Device под заголовком «Диэлектрические эластомерные приводы с жидкими электродами, получаемые методом коаксиальной волоконной экструзии». Внешне разработка напоминает прозрачные трубочки или стеклянную лапшу. Внутри силиконовой оболочки находится ионная жидкость, которая играет роль мягкого электрода. Когда к нескольким таким волокнам прикладывают напряжение, электрическое поле заставляет силикон деформироваться. В результате волокна могут растягиваться, сжиматься и менять форму — примерно так, как это происходит с настоящими мышцами. У технологии есть еще одна интересная особенность. Сопротивление жидкого электрода меняется при деформации трубки. Отслеживая эти изменения, система может самостоятельно определять, насколько сильно изменилась форма искусственной мышцы. Получается своеобразная встроенная система обратной связи, которой не нужны отдельные измерительные устройства.",
-  "image": "https://resizer.mail.ru/p/55811e68-f469-544c-a4a2-6c10165b877c/AQAK05aaHHuGy8O4Stflrf5wB7zMKb142-3ZWbO33eiaolyFZBdM39Zp3ChuA0JztSPDR1D6r1CP-O3RbO1CHA4zX3I.jpg",
-  "link": "https://hi-tech.mail.ru/news/164221-zhidkie-elektrody-v-silikonovyh-trubkah-pozvolyat-sozdat-umnye-myshcy-dlya-robotov/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 8.0,
-  "fingerprint": "7c5d68fdad83b4a3",
-  "roots": [
-   "иску",
-   "мышц",
-   "робо",
-   "сили"
   ],
   "queued_at": "2026-12-22T10:31:32+00:00"
  },
@@ -1073,6 +1121,29 @@
    "vill"
   ],
   "queued_at": "2026-12-19T18:32:24+00:00"
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-22/landslip-hit-land-in-new-lambton-to-be-bought-back-and-fixed/107524092",
+  "title": "Long wait for landslip relief pays off with $50m package announced",
+  "title_ru": "В Австралии выделили 50 млн долларов на помощь жителям зоны оползня",
+  "post": "Правительство Австралии выделило 50 миллионов долларов на стабилизацию оползневого участка в Ньюкасле. Программа также предусматривает выкуп домов у жителей, чье имущество оказалось в опасной зоне.",
+  "summary": "The NSW and federal governments will fund a program to stabilise a large landslip site in suburban Newcastle and buy back properties from affected residents.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/76939db9f910dacd74099376d401cd73?impolicy=wcms_crop_resize&cropH=2807&cropW=4991&xPos=0&yPos=305&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-22/landslip-hit-land-in-new-lambton-to-be-bought-back-and-fixed/107524092",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "b8ef0d9fab9ead38",
+  "roots": [
+   "авст",
+   "выде",
+   "долл",
+   "жите",
+   "опол",
+   "помо"
+  ],
+  "queued_at": "2026-12-22T15:31:48+00:00"
  },
  {
   "id": "https://timesofindia.indiatimes.com/city/kochi/punes-gym-sent-him-to-kochi-vyttilas-franchise-and-the-franchise-sent-him-back-to-pune-caught-between-two-gyms-one-member-never-trained-again-and-ernakulams-commission-has-now-told-both-to-repay-him/articleshow/136952411.cms",
@@ -2627,76 +2698,5 @@
    "хозя"
   ],
   "queued_at": "2026-12-20T16:01:36+00:00"
- },
- {
-  "id": "https://tass.ru/sport/28436823",
-  "title": "Дегтярев вручил подарки мальчику, который загадал желание посмотреть хоккей",
-  "title_ru": "Губернатор исполнил мечту ребенка, мечтавшего попасть на хоккей",
-  "post": "Мальчик мечтал увидеть хоккейный матч вживую, и его желание исполнилось. На игру ветеранов, приуроченную к 80-летию отечественного хоккея, его пригласил губернатор Хабаровского края Михаил Дегтярев.",
-  "summary": "Дегтярев пригласил Фомченко на матч ветеранов в честь 80-летия отечественного хоккея",
-  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250805/8381151.jpg",
-  "link": "https://tass.ru/sport/28436823",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "baaccb95d8290831",
-  "roots": [
-   "вруч",
-   "дегт",
-   "жела",
-   "зага",
-   "кото",
-   "маль",
-   "пода",
-   "посм",
-   "хокк"
-  ],
-  "queued_at": "2026-12-20T15:32:19+00:00"
- },
- {
-  "id": "https://tass.ru/obschestvo/28436575",
-  "title": "Путин подарил PlayStation мальчику - участнику \"Елки желаний\"",
-  "title_ru": "",
-  "post": "Президент исполнил желание мальчика, подарив ему игровую приставку. Подарок был вручен в рамках благотворительной акции Елка желаний.",
-  "summary": "Глава государства поговорил с мальчиком по телефону 16 декабря",
-  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261220/9661851.jpg",
-  "link": "https://tass.ru/obschestvo/28436575",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "de6bbaac03c31c55",
-  "roots": [
-   "play",
-   "жела",
-   "маль",
-   "пода",
-   "пути",
-   "учас"
-  ],
-  "queued_at": "2026-12-20T12:02:29+00:00"
- },
- {
-  "id": "https://www.aljazeera.com/?t=1797730703",
-  "title": "13 year old Iranian girl invades pitch to hug favourite player",
-  "title_ru": "Иранская девочка выбежала на поле, чтобы обнять кумира",
-  "post": "Тринадцатилетняя девочка выбежала на футбольное поле во время матча в Иране, чтобы обнять своего любимого игрока. Поступок юной болельщицы вызвал одобрение и поддержку у зрителей на трибунах.",
-  "summary": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
-  "image": "",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
-  "source": "Al Jazeera",
-  "lang": "en",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "0a31ad83a124eb81",
-  "roots": [
-   "favo",
-   "inva",
-   "iran",
-   "pitc",
-   "play"
-  ],
-  "queued_at": "2026-12-20T05:02:23+00:00"
  }
 ]

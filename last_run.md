@@ -1,26 +1,28 @@
-# Последний запуск — 22.12.2026 18:01 МСК
+# Последний запуск — 22.12.2026 18:31 МСК
 
-- собрано свежих новостей: 878
-- отсеяно: уже видели — 407, стоп-слово — 10, дубль — 23
-- дошло до оценки: 438
+- собрано свежих новостей: 881
+- отсеяно: уже видели — 425, стоп-слово — 8, дубль — 20
+- дошло до оценки: 428
 - модель: gemini-3.1-flash-lite, оценено 25
-- добавлено в очередь: 2
+- переписано неудачных текстов: 2 из 2
+- добавлено в очередь: 4
 - опубликовано: 1, осталось в запасе: 119
 
 ## Что опубликовано
 
-- **В Лос-Анджелесе построили крупнейший в мире экодук над десятиполосной трассой** (My Modern Met, животные) — категория «животные» по очереди
-- картинка: 1170×700
+- **Искусственные мышцы для роботов из силикона** (Hi-Tech Mail, технологии) — категория «технологии» по очереди
+- картинка: 1200×675
 
 ## Запас по категориям
 
-общество — 34, наука — 28, технологии — 15, животные — 13, медицина — 13, космос — 6, природа — 4, культура — 3, спорт — 3
+общество — 32, наука — 28, животные — 14, медицина — 14, технологии — 14, космос — 6, природа — 4, спорт — 4, культура — 3
 
 <details><summary>Что лежит в очереди</summary>
 
 | Оценка | Новость | Категория | Источник |
 |---:|---|---|---|
 | 10 | В Колумбии выпустили в реку 19 редких крокодилов | животные | Good News Network Животные |
+| 9 | Экспериментальная терапия шизофрении показала многообещающие результаты | медицина | Medical Xpress |
 | 9 | Школьники собрали деньги для учительницы, чей муж борется с раком | общество | Good News Network |
 | 9 | Российские ученые создали VR-программу для реабилитации после инсульта | медицина | Naked Science |
 | 9 | Собраны средства на спасение исторического поместья в Уэльсе | общество | BBC Наука |
@@ -33,6 +35,8 @@
 | 9 | Девятилетний мальчик отказался от подарков ради спасения собак | животные | Times of India |
 | 9 | Фламинго из Волгограда привыкает к впервые изготовленному в РФ протезу | животные | ТАСС |
 | 9 | Благотворители открыли бесплатный магазин игрушек для нуждающихся семей | общество | ABC Australia |
+| 8 | В Истре открыли первый в регионе лыжно-биатлонный комплекс | спорт | ТАСС |
+| 8 | Ученые обнаружили общие признаки радости у разных видов животных | животные | Phys.org |
 | 8 | На Титане нашли ледяные облака-лаборатории | наука | Hi-Tech Mail |
 | 8 | Собаки-ищейки помогают спасать музейные экспонаты от вредителей | животные | Smithsonian |
 | 8 | Инженеры предложили строить жилье на Луне из реголита | космос | Hi-Tech Mail |
@@ -43,7 +47,6 @@
 | 8 | Россиянка сняла фильм на вершине Эвереста и попала в Книгу рекордов | общество | Лента.ру |
 | 8 | Ученые воссоздали звуки лесов юрского периода | наука | Mongabay |
 | 8 | Миссия Hera отправится к новому астероиду | космос | ESA |
-| 8 | Искусственные мышцы для роботов из силикона | технологии | Hi-Tech Mail |
 | 8 | Астрономы объяснили природу самой яркой красной новой звезды | наука | Naked Science |
 | 8 | Женщины-масаи в Танзании начали восстанавливать пастбища | природа | Mongabay |
 | 8 | В городах Великобритании вдвое снизилось загрязнение воздуха | природа | Phys.org |
@@ -58,8 +61,6 @@
 | 8 | Фестиваль Дедов Морозов в Ярославской области собрал 20 тысяч человек | общество | ТАСС |
 | 8 | На Галапагосах спасли от вымирания редкую птицу-мухоловку | животные | Mongabay |
 | 8 | В данных МРТ нашли ранние сигналы развития аутизма | медицина | ТАСС |
-| 8 | Открытие на клеточном уровне помогло понять редкую форму эпилепсии у детей | медицина | Medical Xpress |
-| 8 | Психолог из Гарварда получила престижную премию за исследование скрытых предрассудков | наука | Times of India |
 
 </details>
 
@@ -67,31 +68,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | На Титане обнаружили ледяные облака-лаборатории | Hi-Tech Mail | Интересное научное открытие о процессах на других планетах. |
-| 7 | Pune gym sent him to Kochi, franchise sent him back: Panel orders both to repay membe | Times of India | Справедливость восторжествовала, потребителю помогли. |
-| 6 | Researchers develop new tool for menopause treatment recommendations | Medical Xpress | Полезный инструмент для медицины, облегчающий выбор лечения. |
-| 5 | NASA Odyssey’s Final Images of Mars Show Cratered Landscape | NASA | Завершение миссии космического аппарата, нейтральная новость. |
-| 5 | Christopher Dormoy’s ‘Round and Round’ Timelapse Embraces the Cyclical Seasons | Colossal | Творческий проект, нейтрально-познавательно. |
-| 5 | Bee invasion brings Benin football match to a dramatic halt | Africanews | Забавный курьез, не трагедия. |
-| 3 | Hong Kong’s urban sparrow population plunges to historic low, census finds | Mongabay | Негативная новость об экологии, сокращение популяции. |
-| 3 | Более 130 энергетиков в ЛНР отметили наградами в профессиональный праздник | ТАСС | Корпоративное награждение, узкоспециальная новость. |
-| 3 | Mandhana scripts history, joins Lanning at the top of all-time ODI hundreds list | Times of India | Спортивная статистика, рядовое достижение. |
-| 3 | Scotland forward Davidson to join Tottenham | BBC Sport | Трансфер игрока, рядовая спортивная новость. |
-| 3 | «Феррари» и «Кадиллак» – единственные команды, не приблизившиеся к «Мерседесу» по ско | Спортс.ру | Спортивная аналитика, узкоспециально. |
-| 3 | Christmas screen time: Counting the hours your children spend gaming may be the wrong | Phys.org | Советы родителям, не является новостью. |
-| 3 | В России оценили ситуацию с запасами золота | Лента.ру | Экономическая аналитика. |
-| 3 | More sellers walk away without a profit amid Australia's housing downturn | ABC Australia | Экономическая статистика. |
-| 3 | Cheap stuff that doesn’t suck, take 4 | The Verge | Потребительский обзор. |
-| 3 | Пентагон утаил сведения о двух громких случаях наблюдения НЛО | Hi-Tech Mail | Конспирология, отсутствие конкретики. |
-| 2 | UN Security Council appoints temporary caretaker after multiple failed votes for next | CBC | Политическое назначение, бюрократическая процедура. |
-| 2 | Nigeria's state police law brings hope of crackdown on widespread violence | Africanews | Политика, борьба с насилием, неоднозначный контекст. |
-| 2 | Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction | Al Jazeera | Судебное дело, скандал. |
-| 2 | India bans foreigners from joining anti-government protests | BBC | Политика, запреты. |
-| 2 | Can West fend off North Korea's cryptocurrency hackers? | Deutsche Welle | Криминал, кибербезопасность. |
-| 2 | Emmanuel Macron visits French troops in Lebanon | France 24 | Политика, международные отношения. |
-| 2 | Burnham is absolutely right about Russia’s ‘strategic defeat’ | The Japan Times | Политика, конфликт. |
-| 2 | Democrats outraged by Trump plan to buy Red Cross building in D.C. for presidential l | CBC | Политика, скандал. |
-| 2 | Путин: РФ готова помогать Киргизии во время ее председательства в ЕАЭС | ТАСС | Политика, дипломатия. |
+| 9 | Experimental mRNA therapy for schizophrenia shows promise | Medical Xpress | Прорыв в медицине, экспериментальное лечение психического заболевания. |
+| 8 | В Истре открыли первый в регионе специализированный лыжно-биатлонный комплекс | ТАСС | Открытие спортивного объекта — хорошая новость для жителей региона. |
+| 8 | Laughing mountain parrots find their place in the sun | Phys.org | Интересное исследование о проявлении эмоций у животных. |
+| 7 | Long wait for landslip relief pays off with $50m package announced | ABC Australia | Решение проблемы безопасности жителей и помощь пострадавшим от стихии. |
+| 5 | Rudolph the Red-Nosed Reindeer Isn't That Far-Fetched. White-Tailed Deer Seem to Glow | Smithsonian | Любопытный научный факт, но не является радостным событием. |
+| 5 | Первую партию из 10 000 устройств «Яндекс Маяк» раскупили за два дня | Hi-Tech Mail | Корпоративная новость о продажах товара, не несет выраженного позитива для широк |
+| 5 | For an Australian parrot facing extinction, new forestry rules may bring change — or  | Mongabay | Экологическая тема, но без конкретного позитивного результата. |
+| 4 | Goodbye, Terra! NASA satellite takes final look at Earth before powering off forever  | Space.com | Техническая новость, завершение работы спутника — нейтральное событие. |
+| 4 | Why do some people get sick as soon as they take time off? The science behind 'leisur | Medical Xpress | Научно-популярная заметка о явлении, не является хорошей новостью. |
+| 3 | Аллан Макниш: «Ауди» превзошла ожидания в квалификациях в 2026-м, но потери очков был | Спортс.ру | Спортивная аналитика и обсуждение результатов сезона не подходят под критерии хо |
+| 3 | Southampton fined £80K over 'inflammatory' behaviour in Boro match | BBC Sport | Штраф за поведение в спорте — негативная новость. |
+| 3 | Inside the fight to stop Ebola spreading in DR Congo | BBC | Борьба с эпидемией — важная, но тяжелая тема, не подходящая под формат хороших н |
+| 3 | Japan to launch first satellite to keep watchful eye on rivals in space | The Japan Times | Военные технологии и слежка за соперниками. |
+| 3 | Крупным дата-центрам в Воркуте может не хватить клиентов | Hi-Tech Mail | Бизнес-аналитика и риски для дата-центров. |
+| 3 | Рууд заменит Фрица на «Шлеме шести королей» | Спортс.ру | Замена игрока на турнире из-за травмы. |
+| 2 | Festive 1p supermarket veg sale causes farmer fury | BBC Наука | Конфликт интересов и экономические споры не подходят для канала с хорошими новос |
+| 2 | 'Will go to Asansol': Rahul reiterates visit plan after CM Adhikari bars entry to tra | Times of India | Политический конфликт, запрет на въезд. |
+| 2 | US approves $12bn ballistic warning system sale to Saudi Arabia | Al Jazeera | Военная сделка, продажа оружия. |
+| 2 | Allies of Guinea's Doumbouya win majority in first-ever senate vote | Africanews | Политические выборы и укрепление власти. |
+| 2 | Неизвестный хищник съел слона | Лента.ру | Негативная новость о гибели животного. |
+| 2 | Syrian mother, daughter stuck at Munich Airport amid asylum dispute | Deutsche Welle | Проблемы с миграцией и условия содержания беженцев. |
+| 2 | Nvidia scandal: US Congress passes bill tightening chip export controls | France 24 | Политический скандал и торговые ограничения. |
+| 2 | FTC sues Roblox for allegedly misleading parents about child safety | The Verge | Судебный иск и обвинения в обмане. |
+| 2 | Захарова: РФ считает помощь Украине от Японии недружественным шагом | ТАСС | Политическое заявление, конфликт. |
+| 2 | US House passes chip bill 331-0: What Trump's China crackdown means for India | Times of India | Политическое решение и торговая война. |
 
 </details>
 
@@ -99,42 +100,42 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Hi-Tech Mail | 50 | 21 | 7 | 1 |
+| Hi-Tech Mail | 50 | 23 | 7 | 2 |
 | Good News Network | 10 | 9 | 6 | 2 |
-| ТАСС | 99 | 21 | 4 | 0 |
-| Phys.org | 30 | 12 | 4 | 1 |
-| Mongabay | 16 | 10 | 4 | 1 |
-| Лента.ру | 200 | 19 | 3 | 0 |
-| BBC Наука | 17 | 8 | 3 | 0 |
-| France 24 | 24 | 16 | 3 | 1 |
+| ТАСС | 99 | 23 | 5 | 0 |
+| Phys.org | 30 | 13 | 5 | 1 |
+| Mongabay | 17 | 11 | 4 | 1 |
+| Лента.ру | 200 | 20 | 3 | 0 |
+| BBC Наука | 18 | 9 | 3 | 0 |
+| France 24 | 24 | 17 | 3 | 1 |
 | Good News Network Животные | 2 | 4 | 3 | 1 |
 | My Modern Met | 8 | 10 | 3 | 3 |
-| Naked Science | 16 | 6 | 2 | 1 |
+| Naked Science | 15 | 6 | 2 | 1 |
 | Reasons to be Cheerful | 4 | 4 | 2 | 0 |
+| ABC Australia | 25 | 14 | 2 | 0 |
+| Medical Xpress | 30 | 17 | 2 | 0 |
 | ESA | 9 | 9 | 2 | 0 |
 | Good News Network Дети | 4 | 2 | 2 | 1 |
-| Smithsonian | 10 | 6 | 2 | 0 |
+| Smithsonian | 10 | 7 | 2 | 0 |
 | N+1 | 10 | 5 | 1 | 0 |
-| Al Jazeera | 25 | 13 | 1 | 0 |
+| Al Jazeera | 25 | 14 | 1 | 0 |
 | CBC | 13 | 6 | 1 | 0 |
-| ABC Australia | 25 | 13 | 1 | 0 |
-| Times of India | 45 | 19 | 1 | 0 |
-| Medical Xpress | 30 | 15 | 1 | 0 |
+| Times of India | 45 | 21 | 1 | 0 |
 | NASA | 10 | 6 | 1 | 0 |
-| Space.com | 13 | 11 | 1 | 1 |
+| Space.com | 14 | 12 | 1 | 1 |
 | Good News Network Земля | 2 | 2 | 1 | 0 |
-| The Verge | 10 | 11 | 1 | 0 |
+| The Verge | 10 | 12 | 1 | 0 |
 | The Art Newspaper | 8 | 7 | 1 | 1 |
 | Colossal | 10 | 11 | 1 | 0 |
 | Такие дела | 0 | 0 | 0 | 0 |
-| BBC | 24 | 15 | 0 | 0 |
-| Deutsche Welle | 22 | 13 | 0 | 0 |
-| The Japan Times | 30 | 14 | 0 | 0 |
-| Africanews | 27 | 13 | 0 | 0 |
+| BBC | 24 | 16 | 0 | 0 |
+| Deutsche Welle | 22 | 14 | 0 | 0 |
+| The Japan Times | 30 | 15 | 0 | 0 |
+| Africanews | 28 | 14 | 0 | 0 |
 | Science Daily | 5 | 1 | 0 | 0 |
 | Science Daily Здоровье | 2 | 0 | 0 | 0 |
-| BBC Sport | 45 | 18 | 0 | 0 |
-| Спортс.ру | 20 | 23 | 0 | 1 |
+| BBC Sport | 45 | 19 | 0 | 0 |
+| Спортс.ру | 20 | 25 | 0 | 1 |
 | Open Culture | 3 | 2 | 0 | 0 |
 
 </details>
