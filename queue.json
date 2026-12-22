@@ -1700,29 +1700,6 @@
   "queued_at": "2026-12-22T05:02:34+00:00"
  },
  {
-  "id": "https://tass.ru/nauka/28441089",
-  "title": "Доказана эффективность телемедицины при кожной токсичности у онкопациентов",
-  "title_ru": "",
-  "post": "Телемедицина доказала свою эффективность в борьбе с кожными осложнениями у онкобольных. Использование дистанционных консультаций помогает снизить риск тяжелых реакций и значительно повышает приверженность пациентов к лечению.",
-  "summary": "Подход позволяет снизить риск развития тяжелых кожных осложнений и в 12 раз сократить частоту отказа пациентов от лечения",
-  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261222/9666705.jpg",
-  "link": "https://tass.ru/nauka/28441089",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 9.0,
-  "fingerprint": "1f38b7d31728e282",
-  "roots": [
-   "дока",
-   "кожн",
-   "онко",
-   "теле",
-   "токс",
-   "эффе"
-  ],
-  "queued_at": "2026-12-22T05:32:35+00:00"
- },
- {
   "id": "fa29f16f6a53d885310a1fe138044bd4",
   "title": "Удивительный микроб питается как животное и поглощает углекислоту как растение",
   "title_ru": "",
@@ -1771,5 +1748,74 @@
    "слиз"
   ],
   "queued_at": "2026-12-22T07:02:34+00:00"
+ },
+ {
+  "id": "news717128552",
+  "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
+  "title_ru": "Корабль Starship успешно выполнил испытательный полёт",
+  "post": "Огромный аппарат успешно ушел в полет, а инженерам удалось вернуть ускоритель на стартовую площадку.",
+  "summary": "SpaceX's enormous Starship blasted into orbit Monday with Elon Musk closer than ever to achieving a double catch back at the launch pad for the first time.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/spacex-starship-launch-19.jpg",
+  "link": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "космос",
+  "score": 7.0,
+  "fingerprint": "4ecd83ddc3313988",
+  "roots": [
+   "star",
+   "выпо",
+   "испы",
+   "кора",
+   "поле",
+   "успе"
+  ],
+  "queued_at": "2026-12-22T07:32:27+00:00"
+ },
+ {
+  "id": "news717128491",
+  "title": "Mykonos celebrates the enduring legacy of Petros the Pelican, its most famous resident",
+  "title_ru": "На греческом Миконосе отметили историю легендарного пеликана",
+  "post": "Птица много лет была неофициальным талисманом греческого острова, позировала с туристами и рыбаками. Традиция продолжается благодаря преемникам знаменитого пеликана.",
+  "summary": "He has posed with celebrities, humble vacationers and the fishermen who made him the enduring mascot of Mykonos. Petros the Pelican and a succession of heirs named in his honor have amused—and occasionally intimidated—visitors as the Greek island transformed from a modest fishing port into a summer playground for wealthy tourists.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/greece-mykonos-pelican.jpg",
+  "link": "https://phys.org/news/2026-12-mykonos-celebrates-legacy-petros-pelican.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "животные",
+  "score": 7.0,
+  "fingerprint": "2bddb722911762b0",
+  "roots": [
+   "греч",
+   "исто",
+   "леге",
+   "мико",
+   "отме",
+   "пели"
+  ],
+  "queued_at": "2026-12-22T07:32:27+00:00"
+ },
+ {
+  "id": "news717078032",
+  "title": "Snow crystals owe some of their intricate patterns to structures hidden beneath smooth surfaces",
+  "title_ru": "Ученые раскрыли секрет образования сложных узоров снежинок",
+  "post": "Ученые выяснили, что симметричные и сложные узоры формируются благодаря скрытым под гладкой поверхностью микроструктурам.",
+  "summary": "If you have ever looked closely at a snow crystal, you might have been struck by its intricate, well-defined patterns, hexagonal shape and delicate, symmetrical branches. In a new study published in Communications Engineering, researchers led by a team at Hokkaido University discovered that the patterns of a snow crystal arise from a combination of visible surface features and hidden structures inside the crystal and on its opposite surface. The discovery was made using a new kind of microscope that combines optical and electron microscopy.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-do-snow-crystals-g-1.jpg",
+  "link": "https://phys.org/news/2026-12-crystals-owe-intricate-patterns-hidden.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "f1e4ef7f41b15770",
+  "roots": [
+   "обра",
+   "раск",
+   "секр",
+   "слож",
+   "снеж",
+   "узор"
+  ],
+  "queued_at": "2026-12-22T07:32:27+00:00"
  }
 ]
