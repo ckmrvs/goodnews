@@ -2613,7 +2613,37 @@
   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/india-script-history-as-abhishek-sooryavanshi-firepower-seals-record-breaking-win-over-sri-lanka/articleshow/136958802.cms",
   "news717154201",
   "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno#0",
-  "https://www.sports.ru/basketball/1117486015-avtodor-obyavil-o-podpisanii-danilo-andzhushicha.html"
+  "https://www.sports.ru/basketball/1117486015-avtodor-obyavil-o-podpisanii-danilo-andzhushicha.html",
+  "https://tass.ru/obschestvo/28444115",
+  "https://tass.ru/kultura/28444107",
+  "https://www.dw.com/en/lebanon-ex-president-michel-aoun-slams-port-blast-indictment/a-80280152?maca=en-rss-en-all-1573-rdf",
+  "https://www.abc.net.au/news/2026-12-23/victoria-gunnamatta-beach-drowning/107530370",
+  "https://www.sports.ru/hockey/1117486131-roman-rotenberg-finskaya-liga-lishilas-doxodov-eto-czikl-zhizni-produk.html",
+  "https://www.theartnewspaper.com/2026/12/22/leader-national-coalition-against-censorship-ice-art",
+  "hxiX4EUfGT8s6MJSMRkvzY",
+  "https://lenta.ru/news/2026/12/22/dva-zhenskih-fonda-vernuli-artemiyu-lebedevu-ego-pozhertvovaniya-posle-skandalnogo-video/",
+  "2984a5f0889ec1eccb890c35492da97d",
+  "https://tass.ru/kosmos/28443889",
+  "news717140056",
+  "https://www.abc.net.au/news/2026-12-23/ndis-external-legal-fees-hit-record-high/107517808",
+  "https://timesofindia.indiatimes.com/tv/news/hindi/mc-stan-throws-bigg-boss-16s-winner-trophy-into-toilet-deletes-bb-memories-photos-with-host-salman-khan-from-instagram/articleshow/136961194.cms",
+  "news717148097",
+  "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno#12",
+  "https://www.aljazeera.com/?t=1797956705",
+  "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+  "https://www.sports.ru/figure-skating/1117486125-averbux-o-zagitovoj-v-roli-vedushhej-lednikovogo-perioda-alina-potryas.html",
+  "0c34e4bc-fe1d-11f1-be0d-a3aa896d1689",
+  "https://www.bbc.co.uk/news/articles/ck799nqplw8eo#0",
+  "https://www.dw.com/en/un-security-council-taps-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf",
+  "https://www.japantimes.co.jp/article/650625/",
+  "http://www.africanews.com/2026/12/22/tripoli-rejects-saddam-haftars-appointment-as-head-of-east-libya-army/",
+  "https://lenta.ru/news/2026/12/22/tramp-prichislil-k-svoim-dostizheniyam-peregovory-rossii-i-ukrainy/",
+  "c72c3b443c23d0406c92cf1479467071",
+  "https://tass.ru/obschestvo/28444095",
+  "news717166981",
+  "https://www.abc.net.au/news/2026-12-23/jillian-segal-defends-antisemitism-royal-commission-report/107529504",
+  "https://timesofindia.indiatimes.com/world/us/green-card-uscis-hb1/articleshow/136958614.cms",
+  "news717151401"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -2875,7 +2905,8 @@
   "bedac281a0cd0be0",
   "04cb37cacb0995e0",
   "7500a6a8966e0b84",
-  "80a3d1077a6e1c65"
+  "80a3d1077a6e1c65",
+  "40006be10ea63bd9"
  ],
  "published": [
   {
@@ -4445,6 +4476,14 @@
    "score": 8.0,
    "category": "космос",
    "at": "2026-12-22T18:18:27+00:00"
+  },
+  {
+   "title": "На Титане нашли ледяные облака-лаборатории",
+   "link": "https://hi-tech.mail.ru/news/164191-na-titane-obnaruzhili-ledyanye-oblaka-laboratorii/",
+   "source": "Hi-Tech Mail",
+   "score": 8.0,
+   "category": "наука",
+   "at": "2026-12-22T19:01:49+00:00"
   }
  ],
  "published_roots": [
@@ -6660,44 +6699,51 @@
    "нову",
    "сост",
    "тума"
+  ],
+  [
+   "лабо",
+   "ледя",
+   "нашл",
+   "обла",
+   "тита"
   ]
  ],
- "last_category": "космос",
+ "last_category": "наука",
  "served": {
   "Smithsonian": "2026-12-22T17:47:34+00:00",
   "My Modern Met": "2026-12-22T17:47:34+00:00",
-  "The Art Newspaper": "2026-12-22T12:01:41+00:00",
+  "The Art Newspaper": "2026-12-22T19:01:42+00:00",
   "Mongabay": "2026-12-22T16:31:40+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-22T10:31:32+00:00",
   "Colossal": "2026-12-22T18:18:26+00:00",
-  "ТАСС": "2026-12-22T18:18:26+00:00",
-  "Лента.ру": "2026-12-22T17:47:34+00:00",
-  "Hi-Tech Mail": "2026-12-22T18:18:26+00:00",
-  "Спортс.ру": "2026-12-22T18:18:26+00:00",
+  "ТАСС": "2026-12-22T19:01:42+00:00",
+  "Лента.ру": "2026-12-22T19:01:42+00:00",
+  "Hi-Tech Mail": "2026-12-22T19:01:42+00:00",
+  "Спортс.ру": "2026-12-22T19:01:42+00:00",
   "Reasons to be Cheerful": "2026-12-22T09:31:44+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
-  "France 24": "2026-12-22T18:18:26+00:00",
-  "Times of India": "2026-12-22T18:18:26+00:00",
-  "Phys.org": "2026-12-22T18:18:26+00:00",
-  "Medical Xpress": "2026-12-22T18:18:26+00:00",
+  "France 24": "2026-12-22T19:01:42+00:00",
+  "Times of India": "2026-12-22T19:01:42+00:00",
+  "Phys.org": "2026-12-22T19:01:42+00:00",
+  "Medical Xpress": "2026-12-22T19:01:42+00:00",
   "Naked Science": "2026-12-22T13:01:45+00:00",
   "Good News Network": "2026-12-22T17:47:34+00:00",
-  "BBC": "2026-12-22T18:18:26+00:00",
+  "BBC": "2026-12-22T19:01:42+00:00",
   "BBC Наука": "2026-12-22T15:31:48+00:00",
-  "Al Jazeera": "2026-12-22T18:18:26+00:00",
-  "Deutsche Welle": "2026-12-22T18:18:26+00:00",
-  "BBC Sport": "2026-12-22T18:18:26+00:00",
+  "Al Jazeera": "2026-12-22T19:01:42+00:00",
+  "Deutsche Welle": "2026-12-22T19:01:42+00:00",
+  "BBC Sport": "2026-12-22T19:01:42+00:00",
   "N+1": "2026-12-22T14:31:33+00:00",
   "CBC": "2026-12-22T18:18:26+00:00",
-  "ABC Australia": "2026-12-22T18:18:26+00:00",
-  "The Japan Times": "2026-12-22T18:18:26+00:00",
-  "Africanews": "2026-12-22T18:18:26+00:00",
-  "Science Daily": "2026-12-22T18:18:26+00:00",
+  "ABC Australia": "2026-12-22T19:01:42+00:00",
+  "The Japan Times": "2026-12-22T19:01:42+00:00",
+  "Africanews": "2026-12-22T19:01:42+00:00",
+  "Science Daily": "2026-12-22T19:01:42+00:00",
   "NASA": "2026-12-22T16:31:40+00:00",
-  "Space.com": "2026-12-22T16:31:40+00:00",
+  "Space.com": "2026-12-22T19:01:42+00:00",
   "The Verge": "2026-12-22T18:18:26+00:00",
   "Science Daily Здоровье": "2026-12-22T16:01:48+00:00"
  },
@@ -6713,7 +6759,7 @@
     "posted": 3
    },
    "The Art Newspaper": {
-    "seen": 7,
+    "seen": 8,
     "good": 1,
     "posted": 1
    },
@@ -6740,21 +6786,21 @@
     "good": 1
    },
    "ТАСС": {
-    "seen": 30,
-    "good": 5,
+    "seen": 32,
+    "good": 6,
     "posted": 1
    },
    "Лента.ру": {
-    "seen": 25,
+    "seen": 27,
     "good": 3
    },
    "Hi-Tech Mail": {
-    "seen": 31,
+    "seen": 33,
     "good": 8,
-    "posted": 2
+    "posted": 3
    },
    "Спортс.ру": {
-    "seen": 32,
+    "seen": 33,
     "posted": 1
    },
    "Reasons to be Cheerful": {
@@ -6771,21 +6817,21 @@
     "good": 2
    },
    "France 24": {
-    "seen": 21,
+    "seen": 22,
     "good": 3,
     "posted": 1
    },
    "Times of India": {
-    "seen": 28,
+    "seen": 30,
     "good": 1
    },
    "Phys.org": {
-    "seen": 18,
+    "seen": 20,
     "posted": 2,
     "good": 6
    },
    "Medical Xpress": {
-    "seen": 23,
+    "seen": 25,
     "good": 4,
     "posted": 1
    },
@@ -6800,21 +6846,21 @@
     "posted": 2
    },
    "BBC": {
-    "seen": 20
+    "seen": 21
    },
    "BBC Наука": {
     "seen": 9,
     "good": 3
    },
    "Al Jazeera": {
-    "seen": 18,
+    "seen": 19,
     "good": 1
    },
    "Deutsche Welle": {
-    "seen": 18
+    "seen": 19
    },
    "BBC Sport": {
-    "seen": 24
+    "seen": 25
    },
    "N+1": {
     "seen": 5,
@@ -6825,26 +6871,26 @@
     "good": 1
    },
    "ABC Australia": {
-    "seen": 18,
+    "seen": 20,
     "good": 2
    },
    "The Japan Times": {
-    "seen": 19
+    "seen": 20
    },
    "Africanews": {
-    "seen": 18,
+    "seen": 19,
     "good": 1
    },
    "Science Daily": {
-    "seen": 6,
-    "good": 5
+    "seen": 7,
+    "good": 6
    },
    "NASA": {
     "seen": 7,
     "good": 2
    },
    "Space.com": {
-    "seen": 14,
+    "seen": 15,
     "good": 1,
     "posted": 1
    },

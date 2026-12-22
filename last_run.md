@@ -1,27 +1,27 @@
-# Последний запуск — 22.12.2026 21:18 МСК
+# Последний запуск — 22.12.2026 22:01 МСК
 
-- собрано свежих новостей: 698
-- отсеяно: уже видели — 412, стоп-слово — 3, дубль — 13
-- дошло до оценки: 270
+- собрано свежих новостей: 897
+- отсеяно: уже видели — 444, стоп-слово — 5, дубль — 14
+- дошло до оценки: 434
 - модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 1 из 1
-- добавлено в очередь: 4
+- добавлено в очередь: 2, протухло: 1
 - опубликовано: 1, осталось в запасе: 119
 
 ## Что опубликовано
 
-- **Астрономы составили новую карту туманности Лагуна** (Phys.org, космос) — категория «космос» по очереди
-- картинка: 800×530
+- **На Титане нашли ледяные облака-лаборатории** (Hi-Tech Mail, наука) — категория «наука» — в предыдущих новостей не было
+- картинка: 1200×675
 
 ## Запас по категориям
 
-общество — 31, наука — 27, медицина — 16, животные — 14, технологии — 13, космос — 8, природа — 5, спорт — 3, культура — 2
+общество — 30, наука — 26, медицина — 17, животные — 14, технологии — 13, космос — 9, природа — 5, спорт — 3, культура — 2
 
 <details><summary>Что лежит в очереди</summary>
 
 | Оценка | Новость | Категория | Источник |
 |---:|---|---|---|
 | 10 | В Колумбии выпустили в реку 19 редких крокодилов | животные | Good News Network Животные |
+| 10 | Найден способ очистки мозга от бляшек при Альцгеймере | медицина | Science Daily |
 | 9 | Раскрыта тайна маскировки возбудителя сонной болезни | медицина | Hi-Tech Mail |
 | 9 | Затопленные древние леса стали процветающими рифами | природа | Science Daily |
 | 9 | Школьники собрали деньги для учительницы, чей муж борется с раком | общество | Good News Network |
@@ -40,7 +40,6 @@
 | 8 | Сверхмассивные черные дыры могут покидать свои галактики | космос | Science Daily |
 | 8 | Найден способ борьбы с агрессивным видом рака груди | медицина | Science Daily Здоровье |
 | 8 | Ученые обнаружили общие признаки радости у разных видов животных | животные | Phys.org |
-| 8 | На Титане нашли ледяные облака-лаборатории | наука | Hi-Tech Mail |
 | 8 | Собаки-ищейки помогают спасать музейные экспонаты от вредителей | животные | Smithsonian |
 | 8 | Инженеры предложили строить жилье на Луне из реголита | космос | Hi-Tech Mail |
 | 8 | Жительница Якутии спасла замерзшего блогера | общество | Лента.ру |
@@ -68,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 9 | Раскрыта многолетняя тайна сонной болезни | Hi-Tech Mail | Важное научное открытие, которое поможет в лечении опасной болезни. |
-| 8 | This bacteria-powered computer gets more powerful as it grows | Science Daily | Инновационное научное достижение в области биокомпьютинга. |
-| 8 | New map of Lagoon Nebula solves decades-old cosmic mystery | Phys.org | Важное научное открытие в астрофизике. |
-| 7 | Pomeranian gene variant could provide the first natural dog model for an inherited hu | Medical Xpress | Важное медицинское открытие, которое поможет в изучении наследственных заболеван |
-| 6 | Researchers develop DANCE, an AI tool for filtering out 'false signals' in the brain | Phys.org | Технологическое достижение в области нейробиологии. |
-| 5 | Carson Teal’s Stained-Glass Sculptures Illuminate Ties Between Nature and Technology | Colossal | Интересная заметка об искусстве, но не является выдающейся новостью. |
-| 5 | What doing the dishes can mean to someone with cancer-related fatigue | Medical Xpress | Трогательная история, но скорее эссе, чем новость. |
-| 4 | IN PHOTOS / Christmas season sights | CBC | Это просто описание праздничной атмосферы, не является новостью. |
-| 3 | Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026 | The Verge | Рекламная информация о распродаже, не является новостью. |
-| 3 | «Теория офисного воздуха»: почему волосы и кожа меняются в течение рабочего дня | Hi-Tech Mail | Это развлекательный контент, основанный на мнении блогера, а не новость. |
-| 3 | Hood sees off Noppert again to reach third round | BBC Sport | Рядовой спортивный результат. |
-| 3 | РПЛ предложила клубам оценить последствия и потенциал расширения с сезона-30/31. Част | Спортс.ру | Обсуждение планов на будущее, не является свершившимся событием. |
-| 3 | India script history as Abhishek, Sooryavanshi firepower seals record-breaking win | Times of India | Рядовой спортивный результат. |
-| 3 | Brook to come out of retirement to face Eubank in Manchester | BBC Sport | Рядовой спортивный анонс. |
-| 3 | «Автодор» объявил о подписании Данило Анджушича | Спортс.ру | Рядовой спортивный трансфер. |
-| 2 | Минобороны Израиля заявило об открытии завода ракетных двигателей | ТАСС | Военная тематика. |
-| 2 | Woman left home seven months pregnant; court keeps $40k out of divorce estate | Times of India | Судебные разбирательства, личные дела. |
-| 2 | ‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’ | Al Jazeera | Конфликт, скандал. |
-| 2 | NDIS provider slammed over failure to pay workers properly | ABC Australia | Негативная новость о нарушении трудовых прав. |
-| 2 | Macron pledges support for Lebanese reconstruction | France 24 | Политика. |
-| 2 | Houthis and Yemen government trade blame after strike kills 17 | BBC | Военный конфликт, жертвы. |
-| 2 | Sudan and Ethiopia: Is a broader war looming at the Horn of Africa? | Deutsche Welle | Политика, угроза конфликта. |
-| 2 | ‘Like a bad film’: Latin Americans deported by Trump to the Central African Republic  | The Japan Times | Политика, депортация. |
-| 2 | Security Council picks top official Pollard as interim UN chief | Africanews | Политика. |
-| 2 | Хинштейн поблагодарил Путина и Белоусова за поддержку Курской области | ТАСС | Политика. |
+| 10 | Boosting one protein helps the brain clear its own Alzheimer’s plaques | Science Daily | Прорыв в лечении болезни Альцгеймера |
+| 7 | Кавказская горная обсерватория помогла проследить за движением облаков на Венере | ТАСС | Интересное научное наблюдение |
+| 6 | The magnetic navigation of turtle hatchlings shifts over time, study finds | Phys.org | Интересное наблюдение о природе |
+| 5 | Disease risk in horses changes with the seasons, scientists discover | Phys.org | Научное исследование, но узкоспециальное |
+| 5 | UN Security Council taps first interim secretary-general in 65 years | Deutsche Welle | Административное назначение |
+| 5 | How immune cells turn the volume down on harmful bacteria | Medical Xpress | Научное исследование |
+| 4 | On this day in space! Dec. 22, 1966: The experimental HL-10 Lifting Body aircaft take | Space.com | Историческая справка, не является актуальной хорошей новостью |
+| 4 | Почему мы болезненно реагируем на свои ошибки? Ученые нашли ответ | Hi-Tech Mail | Научно-популярная заметка, не является новостью |
+| 3 | Brook to come out of retirement to face Eubank in Manchester | BBC Sport | Спортивный трансфер/анонс боя |
+| 3 | Авербух о Загитовой в роли ведущей «Ледникового периода»: «Алина потрясающе смотрится | Спортс.ру | Обсуждение персоналий в шоу |
+| 3 | Nadal to face Shelton as MGM Slam announces 2027 field | The Japan Times | Спортивный анонс |
+| 3 | Почему недосып так опасен для здоровья: открытие ученых пугает | Hi-Tech Mail | Предупреждение о вреде недосыпа |
+| 2 | Comment / Censorship of art criticising Ice reflected a troubling trend in the US in  | The Art Newspaper | Политика и цензура |
+| 2 | Два женских фонда вернули Артемию Лебедеву его пожертвования после скандального видео | Лента.ру | Скандал и конфликт |
+| 2 | Childhood abuse associated with arthritis in Canadian adults decades later | Medical Xpress | Негативная новость о последствиях насилия |
+| 2 | NDIS agency spends record $70m on external lawyers to fight participants | ABC Australia | Конфликт и судебные тяжбы |
+| 2 | MC Stan throws Bigg Boss 16's winner trophy into toilet; Deletes BB memories | Times of India | Скандал в шоу-бизнесе |
+| 2 | Sixth man jailed for sexual abuse of British woman in Pelicot-like case | Al Jazeera | Криминальная хроника |
+| 2 | French families brace for heated holiday debates as election looms | France 24 | Политическая напряженность |
+| 2 | Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss | BBC | Судебный приговор |
+| 2 | Tripoli rejects Saddam Haftar's appointment as head of east Libya army | Africanews | Политический конфликт |
+| 2 | Трамп причислил к своим достижениям переговоры России и Украины | Лента.ру | Политика |
+| 2 | ТАСС: силовики подтвердили объявление голодовки спасшей узников пыточной "Азова" | ТАСС | Трагическая ситуация, конфликт |
+| 2 | Antisemitism envoy defends report after 'whitewash', 'deficient' comments | ABC Australia | Политический скандал |
+| 2 | US tightens green card rules, could trigger 10-year ban for immigrants | Times of India | Миграционная политика |
 
 </details>
 
@@ -100,48 +99,42 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Hi-Tech Mail | 50 | 31 | 8 | 2 |
+| Hi-Tech Mail | 50 | 33 | 8 | 3 |
 | Good News Network | 11 | 10 | 7 | 2 |
-| Phys.org | 30 | 18 | 6 | 2 |
-| ТАСС | 100 | 30 | 5 | 1 |
-| Science Daily | 10 | 6 | 5 | 0 |
+| ТАСС | 100 | 32 | 6 | 1 |
+| Science Daily | 10 | 7 | 6 | 0 |
+| Phys.org | 30 | 20 | 6 | 2 |
 | Mongabay | 19 | 13 | 5 | 1 |
-| Medical Xpress | 30 | 23 | 4 | 1 |
-| Лента.ру | — | 25 | 3 | 0 |
+| Medical Xpress | 30 | 25 | 4 | 1 |
+| Лента.ру | 200 | 27 | 3 | 0 |
 | BBC Наука | 20 | 9 | 3 | 0 |
-| France 24 | 24 | 21 | 3 | 1 |
+| France 24 | 24 | 22 | 3 | 1 |
 | Good News Network Животные | 2 | 4 | 3 | 1 |
 | My Modern Met | 10 | 12 | 3 | 3 |
 | Naked Science | 13 | 6 | 2 | 1 |
 | Reasons to be Cheerful | 4 | 4 | 2 | 0 |
-| ABC Australia | 25 | 18 | 2 | 0 |
+| ABC Australia | 25 | 20 | 2 | 0 |
 | NASA | 10 | 7 | 2 | 0 |
 | ESA | 8 | 9 | 2 | 0 |
 | Good News Network Дети | 4 | 2 | 2 | 1 |
 | Smithsonian | 10 | 9 | 2 | 0 |
 | N+1 | 10 | 5 | 1 | 0 |
-| Al Jazeera | 25 | 18 | 1 | 0 |
+| Al Jazeera | 25 | 19 | 1 | 0 |
 | CBC | 17 | 9 | 1 | 0 |
-| Times of India | 45 | 28 | 1 | 0 |
-| Africanews | 30 | 18 | 1 | 0 |
+| Times of India | 42 | 30 | 1 | 0 |
+| Africanews | 31 | 19 | 1 | 0 |
 | Science Daily Здоровье | 5 | 1 | 1 | 0 |
-| Space.com | 16 | 14 | 1 | 1 |
+| Space.com | 17 | 15 | 1 | 1 |
 | Good News Network Земля | 2 | 2 | 1 | 1 |
 | The Verge | 10 | 14 | 1 | 1 |
-| The Art Newspaper | 8 | 7 | 1 | 1 |
+| The Art Newspaper | 9 | 8 | 1 | 1 |
 | Colossal | 10 | 12 | 1 | 0 |
 | Такие дела | 0 | 0 | 0 | 0 |
-| BBC | 25 | 20 | 0 | 0 |
-| Deutsche Welle | 24 | 18 | 0 | 0 |
-| The Japan Times | 30 | 19 | 0 | 0 |
-| BBC Sport | 38 | 24 | 0 | 0 |
-| Спортс.ру | 20 | 32 | 0 | 1 |
+| BBC | 24 | 21 | 0 | 0 |
+| Deutsche Welle | 24 | 19 | 0 | 0 |
+| The Japan Times | 30 | 20 | 0 | 0 |
+| BBC Sport | 38 | 25 | 0 | 0 |
+| Спортс.ру | 20 | 33 | 0 | 1 |
 | Open Culture | 3 | 2 | 0 | 0 |
 
 </details>
-
-## Ленты, которые не ответили
-
-Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.
-
-- Лента.ру (ConnectTimeout)
