@@ -2821,7 +2821,37 @@
   "https://www.abc.net.au/news/2026-12-23/luis-rubiales-conviction-upheld-world-cup-kiss-on-jenni-hermoso/107530660",
   "https://timesofindia.indiatimes.com/world/uk/a-london-couple-ignored-a-court-order-to-fix-a-500-gutter-that-sent-rainwater-into-their-neighbours-home-and-now-face-about-60000-in-fines-and-costs-with-the-neighbours-seeking-to-force-a-sale-of-their-1-3m-house/articleshow/136917990.cms",
   "https://lenta.ru/news/2026/12/23/stali-izvestny-podrobnosti-o-zabarrikadirovavshemsya-s-detmi-muzhchine-v-samarskoy-oblasti/",
-  "https://www.sports.ru/football/1117486528-kazhdyj-trener-v-spartake-nachinaet-yarko-a-potom-chto-to-idet-ne-tak-.html"
+  "https://www.sports.ru/football/1117486528-kazhdyj-trener-v-spartake-nachinaet-yarko-a-potom-chto-to-idet-ne-tak-.html",
+  "https://tass.ru/obschestvo/28444397",
+  "https://tass.ru/mezhdunarodnaya-panorama/28444379",
+  "https://tass.ru/armiya-i-opk/28444377",
+  "https://www.aljazeera.com/?t=1797977506",
+  "https://timesofindia.indiatimes.com/india/325-indians-joined-russian-army-140-released-63-killed-says-mea/articleshow/136964005.cms",
+  "https://www.sports.ru/football/1117486570-inter-vyigral-odin-iz-pyati-poslednix-matchej.html",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno#0",
+  "http://www.africanews.com/2026/12/22/egyptian-archaeologists-uncover-new-burial-site-linked-to-ramses-iis-family/",
+  "https://www.nasa.gov/?post_type=press-release&p=1075853",
+  "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
+  "https://tass.ru/obschestvo/28444391",
+  "fd3a233147e9efe94d86067395665236",
+  "https://lenta.ru/news/2026/12/23/eks-posol-britanii-nazval-usloviya-vosstanovleniya-otnosheniy-londona-i-moskvy/",
+  "https://www.abc.net.au/news/2026-12-23/kevin-durant-heartbroken-after-nike-split-lebron-james/107530716",
+  "https://timesofindia.indiatimes.com/india/nadda-demands-apology-from-sp-mp-for-anti-modi-slogans/articleshow/136962891.cms",
+  "news717174601",
+  "news717159777",
+  "https://www.aljazeera.com/?t=1797977695",
+  "https://www.sports.ru/hockey/1117485310-nxl-rejndzhers-primut-nyu-dzhersi-pittsburg-protiv-baffalo.html",
+  "https://www.bbc.co.uk/news/articles/ck799nqplw8eo#5",
+  "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
+  "https://tass.ru/ekonomika/28444409",
+  "b490f2f9c36dfb72d3a913f41786b037",
+  "https://lenta.ru/news/2026/12/23/v-germanii-vyrazili-gotovnost-k-peregovoram-s-rossiey/",
+  "https://www.abc.net.au/news/2026-12-23/trump-library-foundation-to-buy-red-cross-hq/107530636",
+  "https://timesofindia.indiatimes.com/world/uk/a-derbyshire-council-fenced-an-81-year-old-woman-off-from-a-path-she-had-used-to-reach-her-garden-gate-for-59-years-a-tribunal-backed-her-right-of-way-and-has-now-ordered-the-council-to-pay-her-32810/articleshow/136937732.cms",
+  "news717161462",
+  "news717177739",
+  "https://www.aljazeera.com/?t=1797969778",
+  "https://www.sports.ru/football/1117486562-laczio-ne-proigryvaet-17-matchej-podryad-vpervye-s-2002-go-u-komandy-g.html"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -3090,7 +3120,8 @@
   "e748e09b5d8ef6bb",
   "cc10c7b83a37dd7a",
   "e8067c912eb33d31",
-  "6f6c2325fc098354"
+  "6f6c2325fc098354",
+  "bb7ff9676ec831c3"
  ],
  "published": [
   {
@@ -4716,6 +4747,14 @@
    "score": 9.0,
    "category": "природа",
    "at": "2026-12-22T22:01:49+00:00"
+  },
+  {
+   "title": "Рекордный результат в крикете",
+   "link": "https://www.abc.net.au/news/2026-12-22/bbl-record-breaking-century-renegades-sixers-fraser-mcgurk/107530158",
+   "source": "ABC Australia",
+   "score": 7.0,
+   "category": "спорт",
+   "at": "2026-12-22T22:31:39+00:00"
   }
  ],
  "published_roots": [
@@ -6981,9 +7020,14 @@
    "зато",
    "проц",
    "рифа"
+  ],
+  [
+   "крик",
+   "резу",
+   "реко"
   ]
  ],
- "last_category": "природа",
+ "last_category": "спорт",
  "served": {
   "Smithsonian": "2026-12-22T21:31:52+00:00",
   "My Modern Met": "2026-12-22T20:31:27+00:00",
@@ -6993,31 +7037,31 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-22T10:31:32+00:00",
   "Colossal": "2026-12-22T19:31:39+00:00",
-  "ТАСС": "2026-12-22T22:01:46+00:00",
-  "Лента.ру": "2026-12-22T22:01:46+00:00",
-  "Hi-Tech Mail": "2026-12-22T22:01:46+00:00",
-  "Спортс.ру": "2026-12-22T22:01:46+00:00",
+  "ТАСС": "2026-12-22T22:31:36+00:00",
+  "Лента.ру": "2026-12-22T22:31:36+00:00",
+  "Hi-Tech Mail": "2026-12-22T22:31:36+00:00",
+  "Спортс.ру": "2026-12-22T22:31:36+00:00",
   "Reasons to be Cheerful": "2026-12-22T09:31:44+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
   "France 24": "2026-12-22T22:01:46+00:00",
-  "Times of India": "2026-12-22T22:01:46+00:00",
-  "Phys.org": "2026-12-22T22:01:46+00:00",
-  "Medical Xpress": "2026-12-22T22:01:46+00:00",
+  "Times of India": "2026-12-22T22:31:36+00:00",
+  "Phys.org": "2026-12-22T22:31:36+00:00",
+  "Medical Xpress": "2026-12-22T22:31:36+00:00",
   "Naked Science": "2026-12-22T20:01:45+00:00",
   "Good News Network": "2026-12-22T20:01:45+00:00",
   "BBC": "2026-12-22T22:01:46+00:00",
   "BBC Наука": "2026-12-22T22:01:46+00:00",
-  "Al Jazeera": "2026-12-22T22:01:46+00:00",
-  "Deutsche Welle": "2026-12-22T21:31:52+00:00",
-  "BBC Sport": "2026-12-22T22:01:46+00:00",
+  "Al Jazeera": "2026-12-22T22:31:36+00:00",
+  "Deutsche Welle": "2026-12-22T22:31:36+00:00",
+  "BBC Sport": "2026-12-22T22:31:36+00:00",
   "N+1": "2026-12-22T20:01:45+00:00",
   "CBC": "2026-12-22T21:31:52+00:00",
-  "ABC Australia": "2026-12-22T22:01:46+00:00",
+  "ABC Australia": "2026-12-22T22:31:36+00:00",
   "The Japan Times": "2026-12-22T22:01:46+00:00",
-  "Africanews": "2026-12-22T21:02:00+00:00",
+  "Africanews": "2026-12-22T22:31:36+00:00",
   "Science Daily": "2026-12-22T19:01:42+00:00",
-  "NASA": "2026-12-22T21:02:00+00:00",
+  "NASA": "2026-12-22T22:31:36+00:00",
   "Space.com": "2026-12-22T21:31:52+00:00",
   "The Verge": "2026-12-22T20:01:45+00:00",
   "Science Daily Здоровье": "2026-12-22T16:01:48+00:00"
@@ -7062,21 +7106,21 @@
     "good": 1
    },
    "ТАСС": {
-    "seen": 41,
+    "seen": 43,
     "good": 7,
     "posted": 2
    },
    "Лента.ру": {
-    "seen": 36,
+    "seen": 38,
     "good": 4
    },
    "Hi-Tech Mail": {
-    "seen": 44,
-    "good": 11,
+    "seen": 46,
+    "good": 12,
     "posted": 3
    },
    "Спортс.ру": {
-    "seen": 45,
+    "seen": 48,
     "posted": 1
    },
    "Reasons to be Cheerful": {
@@ -7098,17 +7142,17 @@
     "posted": 1
    },
    "Times of India": {
-    "seen": 38,
-    "good": 2
+    "seen": 40,
+    "good": 3
    },
    "Phys.org": {
-    "seen": 31,
+    "seen": 33,
     "posted": 2,
-    "good": 11
+    "good": 12
    },
    "Medical Xpress": {
-    "seen": 37,
-    "good": 10,
+    "seen": 39,
+    "good": 11,
     "posted": 1
    },
    "Naked Science": {
@@ -7129,15 +7173,15 @@
     "good": 3
    },
    "Al Jazeera": {
-    "seen": 26,
+    "seen": 28,
     "good": 1
    },
    "Deutsche Welle": {
-    "seen": 26,
+    "seen": 28,
     "good": 1
    },
    "BBC Sport": {
-    "seen": 33
+    "seen": 35
    },
    "N+1": {
     "seen": 6,
@@ -7148,14 +7192,15 @@
     "good": 1
    },
    "ABC Australia": {
-    "seen": 27,
-    "good": 4
+    "seen": 29,
+    "good": 4,
+    "posted": 1
    },
    "The Japan Times": {
     "seen": 26
    },
    "Africanews": {
-    "seen": 23,
+    "seen": 24,
     "good": 1
    },
    "Science Daily": {
@@ -7164,7 +7209,7 @@
     "posted": 2
    },
    "NASA": {
-    "seen": 8,
+    "seen": 9,
     "good": 3
    },
    "Space.com": {

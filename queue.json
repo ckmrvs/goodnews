@@ -25,6 +25,28 @@
   "queued_at": "2026-12-22T20:01:45+00:00"
  },
  {
+  "id": "news717177739",
+  "title": "Scientists find the molecular switch behind a natural defense against Alzheimer's disease",
+  "title_ru": "Ученые выяснили, как ген APOE2 защищает от болезни Альцгеймера",
+  "post": "Исследователи из Института Бака обнаружили, что этот вариант гена повышает уровень белка EIF4A1. Это помогает нейронам правильно синтезировать белки и ограничивать избыточные синапсы, препятствуя развитию патологии.",
+  "summary": "Scientists at the Buck Institute for Research on Aging have identified a molecular mechanism that may explain why people who carry two copies of the APOE2 gene variant are so strikingly resistant to Alzheimer's disease. Publishing in Nature Communications, the team reports that APOE2, which is associated with exceptional longevity, raises levels of a protein-building translation factor called EIF4A1, which rebalances the way neurons manufacture proteins, reining in excess synapses and dialing down pathways tied to Alzheimer's pathology.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-find-the-mo.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-scientists-molecular-natural-defense-alzheimer.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "390b864e54ec96ac",
+  "roots": [
+   "apoe",
+   "альц",
+   "боле",
+   "выяс",
+   "защи"
+  ],
+  "queued_at": "2026-12-22T22:31:36+00:00"
+ },
+ {
   "id": "news717171302",
   "title": "Blood markers point to a new way to assess pulmonary hypertension risk",
   "title_ru": "Новый метод ранней диагностики легочной гипертензии",
@@ -367,6 +389,53 @@
    "givi"
   ],
   "queued_at": "2026-12-21T05:32:13+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/uk/a-derbyshire-council-fenced-an-81-year-old-woman-off-from-a-path-she-had-used-to-reach-her-garden-gate-for-59-years-a-tribunal-backed-her-right-of-way-and-has-now-ordered-the-council-to-pay-her-32810/articleshow/136937732.cms",
+  "title": "Woman, 81, blocked from path used for 59 years; council ordered to pay £32,810",
+  "title_ru": "81-летняя женщина отсудила право пользоваться привычной дорогой",
+  "post": "81-летняя жительница Великобритании отстояла в суде право пользоваться тропинкой, по которой ходила почти 60 лет. Местные власти пытались перекрыть проход, но суд встал на сторону пенсионерки и обязал совет выплатить ей компенсацию.",
+  "summary": "After decades of using a passageway from her Matlock home, 81-year-old Helene Ball has been awarded £32,810 in her dispute with Derbyshire County Council. The council blocked the route in 2023, but a tribunal recognised her rights to pedestrian and specified vehicle access based on uninterrupted use since 1967. Payment is due by January 8, 2027; Ball and her son may pursue further costs.",
+  "image": "https://static.toiimg.com/photo/msid-136937753,imgsize-1388017.cms",
+  "link": "https://timesofindia.indiatimes.com/world/uk/a-derbyshire-council-fenced-an-81-year-old-woman-off-from-a-path-she-had-used-to-reach-her-garden-gate-for-59-years-a-tribunal-backed-her-right-of-way-and-has-now-ordered-the-council-to-pay-her-32810/articleshow/136937732.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "1a79c74f93bd9ca3",
+  "roots": [
+   "доро",
+   "женщ",
+   "летн",
+   "отсу",
+   "поль",
+   "прав",
+   "прив"
+  ],
+  "queued_at": "2026-12-22T22:31:36+00:00"
+ },
+ {
+  "id": "news717161462",
+  "title": "'Contrail predictor' could help reduce global warming from flights",
+  "title_ru": "Разработан способ снижения вреда от авиаперелетов для климата",
+  "post": "Новая система прогнозирования инверсионных следов самолетов поможет авиакомпаниям корректировать маршруты. Это позволит значительно снизить вклад авиации в глобальное потепление.",
+  "summary": "A new \"contrail predictor\" could help reduce the amount of global warming caused by air travel.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/contrail-predictor-cou.jpg",
+  "link": "https://phys.org/news/2026-12-contrail-predictor-global-flights.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "70f2900958a63f30",
+  "roots": [
+   "авиа",
+   "вред",
+   "клим",
+   "разр",
+   "сниж",
+   "спос"
+  ],
+  "queued_at": "2026-12-22T22:31:36+00:00"
  },
  {
   "id": "news717178141",
@@ -1447,6 +1516,28 @@
   "queued_at": "2026-12-21T04:02:31+00:00"
  },
  {
+  "id": "fd3a233147e9efe94d86067395665236",
+  "title": "В Китае роботы-гуманоиды помогают собирать других роботов",
+  "title_ru": "В Китае роботы начали собирать других роботов",
+  "post": "На китайском заводе X-Humanoid роботы Tianyi теперь собирают своих собратьев. Они самостоятельно устанавливают микросхемы, аккумуляторы и закручивают винты с помощью электрических отверток.",
+  "summary": "На экспериментальной линии завода X-Humanoid роботы Tianyi устанавливают микросхемы, ручки и небольшие аккумуляторы. Они также умеют пользоваться электрическими отвертками. Китайский консорциум X-Humanoid показал, как человекоподобные роботы Tianyi участвуют в сборке других гуманоидов, сообщает Business Insider. На экспериментальной линии завода X-Humanoid с их помощью собирают двуногих роботов Tiangong 3.0. Технический директор X-Humanoid Тан Цзянь рассказал на конференции в Пекине, что роботы Tianyi устанавливают микросхемы, ручки и небольшие аккумуляторы, а также умеют пользоваться электрическими отвертками. По его словам, роботы помогут ускорить производство и устранить задержки на отдельных этапах сборки. Полностью отказываться от участия людей в производстве консорциум не планирует. Во время работы на заводе роботы смогут учиться. Для этого система искусственного интеллекта будет собирать данные о том, как машины выполняют производственные операции. У Tiangong три версии. Базовая модель Tiangong 3.0 рассчитана на широкий круг задач. Уменьшенная Omni предназначена для работы в ограниченном пространстве и на сложной местности, а Ultra разработали для скоростного бега. Консорциум представил Tiangong в феврале 2026 года. С тех пор он поставил китайским университетам и учебным центрам чуть больше десяти роботов. В 2027 году X-Humanoid планирует передать около 1000 машин университетам, которые отберет по всему миру. Разработчика поддерживают несколько крупных государственных инвестиционных фондов Китая, а также компании Baidu и Xiaomi.",
+  "image": "https://resizer.mail.ru/p/e5e90456-aa7a-598a-82dc-d16d28590c66/AQAKCVNUvNaUQzP16rCvE2-FtRx2HkX12HOqf9C1Uzv851mDHQjICi8MF7pydEtXEktvhGm3v8-xvMhiQYtcYGo_amI.png",
+  "link": "https://hi-tech.mail.ru/news/164274-v-kitae-roboty-gumanoidy-pomogayut-sobirat-drugih-robotov/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "0823d88226c70437",
+  "roots": [
+   "друг",
+   "кита",
+   "нача",
+   "робо",
+   "соби"
+  ],
+  "queued_at": "2026-12-22T22:31:36+00:00"
+ },
+ {
   "id": "news717161221",
   "title": "A phase of matter discovered more than a century ago could help make computers more energy efficient",
   "title_ru": "Жидкие кристаллы помогут сделать компьютеры энергоэффективнее",
@@ -1966,26 +2057,6 @@
    "кост",
    "наде",
    "повы"
-  ],
-  "queued_at": "2026-12-22T13:01:45+00:00"
- },
- {
-  "id": "https://www.abc.net.au/news/2026-12-22/bbl-record-breaking-century-renegades-sixers-fraser-mcgurk/107530158",
-  "title": "Renegades's Fraser-McGurk hits 32-ball century to break BBL record",
-  "title_ru": "Рекордный результат в крикете",
-  "post": "Беттер Джейк Фрейзер-Макгерк установил исторический рекорд, набрав сотню очков всего за 32 мяча. Это самый быстрый результат за все время проведения турнира Big Bash League.",
-  "summary": "The opener blasted his way to the fastest century in the competition's history, scoring his ton off 32 balls against the Sydney Sixers.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/fa4657873e37394c6037f19888d4550e?impolicy=wcms_crop_resize&cropH=1956&cropW=3477&xPos=0&yPos=223&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2026-12-22/bbl-record-breaking-century-renegades-sixers-fraser-mcgurk/107530158",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "bb7ff9676ec831c3",
-  "roots": [
-   "крик",
-   "резу",
-   "реко"
   ],
   "queued_at": "2026-12-22T13:01:45+00:00"
  },
@@ -2640,70 +2711,5 @@
    "секр"
   ],
   "queued_at": "2026-12-21T20:32:19+00:00"
- },
- {
-  "id": "news717081901",
-  "title": "Scientists develop machine-learning technique to align the mirrors of future large telescopes",
-  "title_ru": "ИИ поможет быстрее настраивать зеркала гигантских телескопов",
-  "post": "Команда исследователей разработала алгоритм машинного обучения, который позволяет мгновенно определять перекосы в зеркалах телескопов. Это поможет быстрее настраивать сложные оптические системы для получения четких снимков далекого космоса.",
-  "summary": "A team from the Instituto de Astrofísica de Canarias (IAC) has developed a machine learning technique capable of rapidly estimating how the different mirrors of a distributed-aperture telescope are misaligned. The work, carried out at the Laboratorio para la Innovación en Optomecánica (LIOM) and applied to the SELF (Small ExoLife Finder) telescope, represents a further step toward systems capable of coordinating multiple mirrors so that they operate together as a single large aperture.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-iac-develops-a-mac.jpg",
-  "link": "https://phys.org/news/2026-12-scientists-machine-technique-align-mirrors.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "6b15d9035d4e28aa",
-  "roots": [
-   "быст",
-   "гига",
-   "зерк",
-   "помо",
-   "теле"
-  ],
-  "queued_at": "2026-12-21T20:02:34+00:00"
- },
- {
-  "id": "news717081661",
-  "title": "Tiny laser system on a chip delivers extreme precision with potential for broad tuning",
-  "title_ru": "Ученые создали высокоточный лазер на чипе",
-  "post": "Шведские инженеры уместили высокоточную лазерную систему на крошечный чип. Разработка сочетает в себе исключительную точность и гибкость настроек, что открывает новые возможности для компактных датчиков и измерительных приборов.",
-  "summary": "Ultrastable laser light is essential for applications ranging from high-precision measurements to advanced sensing. A research group led by Chalmers University of Technology in Sweden has now developed a laser system that combines exceptional precision and great flexibility, all on a small chip. This discovery could pave the way for moving advanced laser technology out of the laboratory and into applications such as future self-driving cars, space communication systems and portable measuring instruments.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-laser-system-on-a.jpg",
-  "link": "https://phys.org/news/2026-12-tiny-laser-chip-extreme-precision.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "756847722a45d23b",
-  "roots": [
-   "высо",
-   "лазе",
-   "созд"
-  ],
-  "queued_at": "2026-12-21T20:02:34+00:00"
- },
- {
-  "id": "news717075923",
-  "title": "Routine blood test could help predict risk of serious pregnancy complication",
-  "title_ru": "Анализ крови поможет предсказать осложнения при беременности",
-  "post": "Обычный анализ крови в первые месяцы беременности поможет врачам заранее выявить риск развития преэклампсии. Это опасное состояние сопровождается высоким давлением, и ранняя диагностика позволит вовремя принять меры для защиты здоровья матери и ребенка.",
-  "summary": "A routine blood test taken in the first months of pregnancy could help assess the risk of preeclampsia, a pregnancy-related condition characterized by high blood pressure that can cause serious complications, according to an analysis by researchers at Semmelweis University. The study, which examined data from more than 15,000 pregnant women, found that those who later developed the condition had significantly larger blood platelets than women whose blood pressure remained normal. Published in Acta Obstetricia et Gynecologica Scandinavica, the findings could eventually help identify women at risk more accurately and prevent unnecessary medication.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2025/blood-test-1.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-routine-blood-pregnancy-complication.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "caa0d5a2b837a48c",
-  "roots": [
-   "анал",
-   "бере",
-   "кров",
-   "осло",
-   "помо",
-   "пред"
-  ],
-  "queued_at": "2026-12-21T20:02:34+00:00"
  }
 ]
