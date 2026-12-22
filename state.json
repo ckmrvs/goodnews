@@ -2146,7 +2146,38 @@
   "https://www.goodnewsnetwork.org/?p=245129",
   "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o#1",
   "9.7471307",
-  "https://www.abc.net.au/news/2026-12-22/light-plane-missing-darling-downs/107529056"
+  "https://www.abc.net.au/news/2026-12-22/light-plane-missing-darling-downs/107529056",
+  "https://tass.ru/proisshestviya/28442255",
+  "https://tass.ru/proisshestviya/28442141",
+  "https://lenta.ru/news/2026/12/22/v-ssha-zapretyat-stavki-na-voyny-i-terakty/",
+  "https://lenta.ru/news/2026/12/22/pytavshiysya-iznasilovat-maloletnyuyu-devochku-rossiyanin-izbezhal-tyurmy/",
+  "https://lenta.ru/news/2026/12/22/v-rossii-sformirovalsya-katastroficheskiy-defitsit-odnogo-vida-mashin/",
+  "https://www.aljazeera.com/?t=1797849792",
+  "https://www.openculture.com/?p=1129234",
+  "https://www.sports.ru/football/1117485061-realu-pszh-i-myu-interesen-kobel-borussiya-xochet-prodlit-kontrakt-s-v.html",
+  "dataobject_161852",
+  "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o#0",
+  "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+  "https://www.thisiscolossal.com/?p=480345",
+  "https://mymodernmet.com/?p=864160",
+  "https://naked-science.ru/?p=1236227",
+  "http://www.africanews.com/2026/12/22/kinshasa-accuses-rwanda-of-using-mercenaries-as-rebels-approach-key-city/",
+  "https://news.mongabay.com/?post_type=short-article&p=340155",
+  "https://www.theverge.com/?p=1060317",
+  "719399b7bbcc449c2cec067fce464861",
+  "https://tass.ru/obschestvo/28442265",
+  "https://nplus1.ru/news/2026/12/22/psycho-tcm",
+  "https://lenta.ru/news/2026/12/22/biznes-v-rossii-stolknulsya-s-rekordno-nizkim-so-vremen-pandemii-sprosom/",
+  "d2969dcc-fdea-11f1-b378-c7a65a96fe64",
+  "https://www.japantimes.co.jp/article/650641/",
+  "https://timesofindia.indiatimes.com/business/india-business/low-water-reserves-slow-rabi-sowing-raise-concerns-over-food-inflation-in-coming-months/articleshow/136947699.cms",
+  "news717081557",
+  "https://www.goodnewsnetwork.org/?p=245121",
+  "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo#0",
+  "https://www.bbc.co.uk/news/articles/c6ly7yg24ddwo#1",
+  "https://www.aljazeera.com/?t=1797921629",
+  "https://www.dw.com/en/rare-massive-mosaic-unearthed-at-alexander-the-great-s-school/a-80273925?maca=en-rss-en-all-1573-rdf",
+  "9.7469869"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -2392,7 +2423,8 @@
   "4ecd83ddc3313988",
   "f35b07186c1e726a",
   "4d400c24506bda6a",
-  "e03d65b8436b8f78"
+  "e03d65b8436b8f78",
+  "cd9434b0a9297d14"
  ],
  "published": [
   {
@@ -3834,6 +3866,14 @@
    "score": 9.0,
    "category": "общество",
    "at": "2026-12-22T10:01:44+00:00"
+  },
+  {
+   "title": "Собака динго привела водителя к засыпанному щенку",
+   "link": "https://www.goodnewsnetwork.org/mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buried-alive/",
+   "source": "Good News Network Животные",
+   "score": 10.0,
+   "category": "животные",
+   "at": "2026-12-22T10:31:33+00:00"
   }
  ],
  "published_roots": [
@@ -5923,45 +5963,53 @@
    "пари",
    "паул",
    "прот"
+  ],
+  [
+   "води",
+   "динг",
+   "засы",
+   "прив",
+   "соба",
+   "щенк"
   ]
  ],
- "last_category": "общество",
+ "last_category": "животные",
  "served": {
   "Smithsonian": "2026-12-22T09:31:44+00:00",
-  "My Modern Met": "2026-12-22T10:01:42+00:00",
+  "My Modern Met": "2026-12-22T10:31:32+00:00",
   "The Art Newspaper": "2026-12-22T10:01:42+00:00",
-  "Mongabay": "2026-12-22T09:31:44+00:00",
+  "Mongabay": "2026-12-22T10:31:32+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
-  "Open Culture": "2026-12-22T08:01:41+00:00",
-  "Colossal": "2026-12-22T10:01:42+00:00",
-  "ТАСС": "2026-12-22T10:01:42+00:00",
-  "Лента.ру": "2026-12-22T10:01:42+00:00",
-  "Hi-Tech Mail": "2026-12-22T10:01:42+00:00",
-  "Спортс.ру": "2026-12-22T10:01:42+00:00",
+  "Open Culture": "2026-12-22T10:31:32+00:00",
+  "Colossal": "2026-12-22T10:31:32+00:00",
+  "ТАСС": "2026-12-22T10:31:32+00:00",
+  "Лента.ру": "2026-12-22T10:31:32+00:00",
+  "Hi-Tech Mail": "2026-12-22T10:31:32+00:00",
+  "Спортс.ру": "2026-12-22T10:31:32+00:00",
   "Reasons to be Cheerful": "2026-12-22T09:31:44+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
-  "ESA": "2026-12-22T10:01:42+00:00",
-  "France 24": "2026-12-22T10:01:42+00:00",
-  "Times of India": "2026-12-22T10:01:42+00:00",
+  "ESA": "2026-12-22T10:31:32+00:00",
+  "France 24": "2026-12-22T10:31:32+00:00",
+  "Times of India": "2026-12-22T10:31:32+00:00",
   "Phys.org": "2026-12-22T10:01:42+00:00",
-  "Medical Xpress": "2026-12-22T10:01:42+00:00",
-  "Naked Science": "2026-12-22T09:31:44+00:00",
-  "Good News Network": "2026-12-22T10:01:42+00:00",
-  "BBC": "2026-12-22T10:01:42+00:00",
-  "BBC Наука": "2026-12-22T10:01:42+00:00",
-  "Al Jazeera": "2026-12-22T10:01:42+00:00",
-  "Deutsche Welle": "2026-12-22T10:01:42+00:00",
-  "BBC Sport": "2026-12-22T10:01:42+00:00",
-  "N+1": "2026-12-22T10:01:42+00:00",
-  "CBC": "2026-12-22T10:01:42+00:00",
+  "Medical Xpress": "2026-12-22T10:31:32+00:00",
+  "Naked Science": "2026-12-22T10:31:32+00:00",
+  "Good News Network": "2026-12-22T10:31:32+00:00",
+  "BBC": "2026-12-22T10:31:32+00:00",
+  "BBC Наука": "2026-12-22T10:31:32+00:00",
+  "Al Jazeera": "2026-12-22T10:31:32+00:00",
+  "Deutsche Welle": "2026-12-22T10:31:32+00:00",
+  "BBC Sport": "2026-12-22T10:31:32+00:00",
+  "N+1": "2026-12-22T10:31:32+00:00",
+  "CBC": "2026-12-22T10:31:32+00:00",
   "ABC Australia": "2026-12-22T10:01:42+00:00",
-  "The Japan Times": "2026-12-22T10:01:42+00:00",
-  "Africanews": "2026-12-22T09:31:44+00:00",
+  "The Japan Times": "2026-12-22T10:31:32+00:00",
+  "Africanews": "2026-12-22T10:31:32+00:00",
   "Science Daily": "2026-12-22T08:31:25+00:00",
-  "NASA": "2026-12-22T10:01:42+00:00",
+  "NASA": "2026-12-22T10:31:32+00:00",
   "Space.com": "2026-12-22T10:01:42+00:00",
-  "The Verge": "2026-12-22T09:31:44+00:00"
+  "The Verge": "2026-12-22T10:31:32+00:00"
  },
  "stats": {
   "2026-12-22": {
@@ -5970,7 +6018,7 @@
     "good": 1
    },
    "My Modern Met": {
-    "seen": 5,
+    "seen": 6,
     "good": 1
    },
    "The Art Newspaper": {
@@ -5978,7 +6026,7 @@
     "good": 1
    },
    "Mongabay": {
-    "seen": 4,
+    "seen": 5,
     "good": 2
    },
    "Good News Network Земля": {
@@ -5991,24 +6039,25 @@
     "posted": 1
    },
    "Open Culture": {
-    "seen": 1
+    "seen": 2
    },
    "Colossal": {
-    "seen": 5
+    "seen": 6,
+    "good": 1
    },
    "ТАСС": {
-    "seen": 5,
+    "seen": 6,
     "good": 2
    },
    "Лента.ру": {
-    "seen": 5
+    "seen": 6
    },
    "Hi-Tech Mail": {
-    "seen": 5,
-    "good": 2
+    "seen": 6,
+    "good": 3
    },
    "Спортс.ру": {
-    "seen": 5,
+    "seen": 6,
     "posted": 1
    },
    "Reasons to be Cheerful": {
@@ -6017,17 +6066,19 @@
    },
    "Good News Network Животные": {
     "seen": 4,
-    "good": 3
+    "good": 3,
+    "posted": 1
    },
    "ESA": {
-    "seen": 5
+    "seen": 6,
+    "good": 1
    },
    "France 24": {
-    "seen": 3,
+    "seen": 4,
     "good": 1
    },
    "Times of India": {
-    "seen": 5
+    "seen": 6
    },
    "Phys.org": {
     "seen": 3,
@@ -6035,61 +6086,63 @@
     "good": 1
    },
    "Medical Xpress": {
-    "seen": 4
+    "seen": 5
    },
    "Naked Science": {
-    "seen": 3,
+    "seen": 4,
     "good": 1,
     "posted": 1
    },
    "Good News Network": {
-    "seen": 4,
-    "good": 3,
+    "seen": 5,
+    "good": 4,
     "posted": 1
    },
    "BBC": {
-    "seen": 4
+    "seen": 5
    },
    "BBC Наука": {
-    "seen": 3
+    "seen": 4,
+    "good": 1
    },
    "Al Jazeera": {
-    "seen": 3
-   },
-   "Deutsche Welle": {
-    "seen": 3
-   },
-   "BBC Sport": {
     "seen": 4
    },
+   "Deutsche Welle": {
+    "seen": 4
+   },
+   "BBC Sport": {
+    "seen": 5
+   },
    "N+1": {
-    "seen": 2,
+    "seen": 3,
     "good": 1
    },
    "CBC": {
-    "seen": 3,
+    "seen": 4,
     "good": 1
    },
    "ABC Australia": {
     "seen": 3
    },
    "The Japan Times": {
-    "seen": 4
+    "seen": 5
    },
    "Africanews": {
-    "seen": 2
+    "seen": 3
    },
    "Science Daily": {
     "seen": 1
    },
    "NASA": {
-    "seen": 4
+    "seen": 5,
+    "good": 1
    },
    "Space.com": {
     "seen": 4
    },
    "The Verge": {
-    "seen": 2
+    "seen": 3
    }
   }
  },

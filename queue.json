@@ -2111,29 +2111,6 @@
   "queued_at": "2026-12-22T09:31:44+00:00"
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=244825",
-  "title": "Mother Dingo Flags Down Motorist to Help Rescue Her Pup, Buried Alive",
-  "title_ru": "Собака динго привела водителя к засыпанному щенку",
-  "post": "В австралийской пустыне собака динго привлекла внимание водителя, чтобы спасти своего щенка. Животное вывело мужчину к месту, где малыш был засыпан землей, и благодаря этой помощи его удалось вызволить живым.",
-  "summary": "In order to save her pup from being buried alive, a mother dingo in an Australian desert had to play man’s best friend. Behind the wheel of his vehicle, Chris Wallace noticed the animal behaving strangely. What he didn’t know was that she was deliberately trying to flag him down. She led Wallace to […] The post Mother Dingo Flags Down Motorist to Help Rescue Her Pup, Buried Alive appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buried-alive/",
-  "source": "Good News Network Животные",
-  "lang": "en",
-  "category": "животные",
-  "score": 10.0,
-  "fingerprint": "cd9434b0a9297d14",
-  "roots": [
-   "води",
-   "динг",
-   "засы",
-   "прив",
-   "соба",
-   "щенк"
-  ],
-  "queued_at": "2026-12-22T10:01:42+00:00"
- },
- {
   "id": "https://mymodernmet.com/?p=864332",
   "title": "Innovative Tactile Maps Help Blind People Navigate Public Restrooms With Dignity",
   "title_ru": "Система GuideDot помогает незрячим людям находить общественные туалеты",
@@ -2224,5 +2201,135 @@
    "фара"
   ],
   "queued_at": "2026-12-22T10:01:42+00:00"
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245121",
+  "title": "Prague Reproduces Kindergarten Christmas Drawings as Festive Lights–12 in All",
+  "title_ru": "Рисунки детей превратили в праздничную иллюминацию",
+  "post": "В Праге украсили улицы праздничными огнями, созданными по рисункам детсадовцев. Проект позволяет детям стать соавторами городского оформления и дарит жителям района радостное настроение.",
+  "summary": "Christmas decorations that faithfully replicated the drawings of kindergarteners are lighting up the streets of Prague’s third district. Seven new designs joined five installations introduced last year, continuing a project that gives the district’s youngest residents a chance to help shape the appearance of their neighborhood for years to come. Each design was selected from […] The post Prague Reproduces Kindergarten Christmas Drawings as Festive Lights–12 in All appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "afc6240fc1fc89a8",
+  "roots": [
+   "дете",
+   "иллю",
+   "праз",
+   "прев",
+   "рису"
+  ],
+  "queued_at": "2026-12-22T10:31:32+00:00"
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/c6ly7yg24ddwo#1",
+  "title": "Beavers return to Castle Howard estate",
+  "title_ru": "Бобры вернулись в поместье Касл-Ховард",
+  "post": "Семья бобров — мама и трое детенышей — успешно переселена в поместье Касл-Ховард. Животных привезли из Шотландии, чтобы они помогли восстановить местную экосистему.",
+  "summary": "The mother and three kits have been transported from Scotland.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/ad8bdd60-fd33-11f1-bbf3-2f61110603a9.jpg",
+  "link": "https://www.bbc.co.uk/news/articles/c6ly7yg24ddwo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Наука",
+  "lang": "en",
+  "category": "животные",
+  "score": 9.0,
+  "fingerprint": "1f4a2f0ee9db9c5d",
+  "roots": [
+   "бобр",
+   "верн",
+   "поме",
+   "хова"
+  ],
+  "queued_at": "2026-12-22T10:31:32+00:00"
+ },
+ {
+  "id": "dataobject_161852",
+  "title": "Extended Hera mission will go to unknown asteroid",
+  "title_ru": "Миссия Hera отправится к новому астероиду",
+  "post": "Космический аппарат Hera после завершения основной миссии отправится к новому объекту. Зонд совершит пролет мимо 12-километрового астероида, чтобы собрать уникальные данные о его составе.",
+  "summary": "The European Space Agency’s Hera mission for planetary defence will go on to visit a third asteroid once its current exploration of the Didymos and Dimorphos binary system comes to an end next year. After an 11-month trip into the inner Asteroid Belt, the spacecraft will perform a flyby of the 12-km-diameter asteroid Benguella on 8 May 2028, about which almost nothing is known.",
+  "image": "https://media.esa.int/global/public/common/misc/2026/12/2-hera-360-v2-ezgif-com-optimize.gif",
+  "link": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid",
+  "source": "ESA",
+  "lang": "en",
+  "category": "космос",
+  "score": 8.0,
+  "fingerprint": "9c113569d3b462ab",
+  "roots": [
+   "асте",
+   "мисс",
+   "ново",
+   "отпр"
+  ],
+  "queued_at": "2026-12-22T10:31:32+00:00"
+ },
+ {
+  "id": "719399b7bbcc449c2cec067fce464861",
+  "title": "Жидкие электроды в силиконовых трубках позволят создать умные мышцы для роботов",
+  "title_ru": "Искусственные мышцы для роботов из силикона",
+  "post": "Инженеры создали искусственные мышцы из силиконовых трубок с ионной жидкостью. Такая технология позволяет роботам двигаться более плавно и естественно, имитируя работу живых организмов.",
+  "summary": "Роботы смогут двигаться почти как живые существа. Ученые создали искусственные мышцы из силикона и ионной жидкости. Инженеры Северо-Западного университета США (Northwestern University) разработали необычные искусственные мышцы для роботов. В основе конструкции — тонкие силиконовые трубки, заполненные специальной токопроводящей жидкостью. Новая технология не только заставляет роботизированные конструкции двигаться, но и отслеживает их движения без дополнительных датчиков. Результаты исследования опубликованы в научном журнале Device под заголовком «Диэлектрические эластомерные приводы с жидкими электродами, получаемые методом коаксиальной волоконной экструзии». Внешне разработка напоминает прозрачные трубочки или стеклянную лапшу. Внутри силиконовой оболочки находится ионная жидкость, которая играет роль мягкого электрода. Когда к нескольким таким волокнам прикладывают напряжение, электрическое поле заставляет силикон деформироваться. В результате волокна могут растягиваться, сжиматься и менять форму — примерно так, как это происходит с настоящими мышцами. У технологии есть еще одна интересная особенность. Сопротивление жидкого электрода меняется при деформации трубки. Отслеживая эти изменения, система может самостоятельно определять, насколько сильно изменилась форма искусственной мышцы. Получается своеобразная встроенная система обратной связи, которой не нужны отдельные измерительные устройства.",
+  "image": "https://resizer.mail.ru/p/55811e68-f469-544c-a4a2-6c10165b877c/AQAK05aaHHuGy8O4Stflrf5wB7zMKb142-3ZWbO33eiaolyFZBdM39Zp3ChuA0JztSPDR1D6r1CP-O3RbO1CHA4zX3I.jpg",
+  "link": "https://hi-tech.mail.ru/news/164221-zhidkie-elektrody-v-silikonovyh-trubkah-pozvolyat-sozdat-umnye-myshcy-dlya-robotov/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 8.0,
+  "fingerprint": "7c5d68fdad83b4a3",
+  "roots": [
+   "иску",
+   "мышц",
+   "робо",
+   "сили"
+  ],
+  "queued_at": "2026-12-22T10:31:32+00:00"
+ },
+ {
+  "id": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+  "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+  "title_ru": "Ученые раскрыли тайны недр планеты Хаумеа",
+  "post": "Данные телескопа Hubble помогли ученым заглянуть внутрь карликовой планеты Хаумеа. Исследование раскрыло особенности строения этого необычного небесного тела яйцевидной формы.",
+  "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
+  "image": "",
+  "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+  "source": "NASA",
+  "lang": "en",
+  "category": "космос",
+  "score": 7.0,
+  "fingerprint": "679221edc953a340",
+  "roots": [
+   "план",
+   "раск",
+   "тайн",
+   "хаум"
+  ],
+  "queued_at": "2026-12-22T10:31:32+00:00"
+ },
+ {
+  "id": "https://www.thisiscolossal.com/?p=480345",
+  "title": "Guadalupe Maravilla Transforms a New York Hall into a Glowing Sanctuary for Healing",
+  "title_ru": "Гваделупе Маравилла превратил собор в Нью-Йорке в пространство для исцеления",
+  "post": "Художник разместил масштабную световую инсталляцию в готическом зале собора Святого Иоанна Богослова. Проект призван стать местом для медитации и душевного покоя в крупнейшем храме Северной Америки.",
+  "summary": "In Synod Hall at the Cathedral of St. John the Divine, an illuminated installation sprawls across the Gothic church, the largest in North America. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article Guadalupe Maravilla Transforms a New York Hall into a Glowing Sanctuary for Healing appeared first on Colossal .",
+  "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/maravilla-2.jpg",
+  "link": "https://www.thisiscolossal.com/2026/12/guadalupe-maravilla-consejos-de-las-estrellas/",
+  "source": "Colossal",
+  "lang": "en",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "1218c1f1d69ece2e",
+  "roots": [
+   "гвад",
+   "исце",
+   "йорк",
+   "мара",
+   "прев",
+   "прос",
+   "собо"
+  ],
+  "queued_at": "2026-12-22T10:31:32+00:00"
  }
 ]

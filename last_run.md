@@ -1,27 +1,26 @@
-# Последний запуск — 22.12.2026 13:01 МСК
+# Последний запуск — 22.12.2026 13:31 МСК
 
-- собрано свежих новостей: 856
-- отсеяно: уже видели — 309, стоп-слово — 8, дубль — 21
-- дошло до оценки: 518
+- собрано свежих новостей: 848
+- отсеяно: уже видели — 316, стоп-слово — 6, дубль — 20
+- дошло до оценки: 506
 - модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 2 из 2
+- переписано неудачных текстов: 1 из 1
 - добавлено в очередь: 6
-- опубликовано: 1, осталось в запасе: 97
+- опубликовано: 1, осталось в запасе: 102
 
 ## Что опубликовано
 
-- **Парикмахер из Сан-Паулу изготовил протезы волос для 200 детей** (Good News Network, общество) — категория «общество» по очереди
+- **Собака динго привела водителя к засыпанному щенку** (Good News Network Животные, животные) — категория «животные» по очереди
 
 ## Запас по категориям
 
-общество — 28, наука — 22, медицина — 13, технологии — 13, животные — 12, природа — 3, космос — 2, спорт — 2, культура — 2
+общество — 29, наука — 22, технологии — 14, медицина — 13, животные — 12, космос — 4, природа — 3, культура — 3, спорт — 2
 
 <details><summary>Что лежит в очереди</summary>
 
 | Оценка | Новость | Категория | Источник |
 |---:|---|---|---|
 | 10 | В Колумбии выпустили в реку 19 редких крокодилов | животные | Good News Network Животные |
-| 10 | Собака динго привела водителя к засыпанному щенку | животные | Good News Network Животные |
 | 9 | Благотворители открыли бесплатный магазин игрушек для нуждающихся семей | общество | ABC Australia |
 | 9 | Фламинго из Волгограда привыкает к впервые изготовленному в РФ протезу | животные | ТАСС |
 | 9 | Девятилетний мальчик отказался от подарков ради спасения собак | животные | Times of India |
@@ -31,6 +30,8 @@
 | 9 | В США разрешили передавать приютам товары с истекающим сроком годности | общество | Good News Network Животные |
 | 9 | Система GuideDot помогает незрячим людям находить общественные туалеты | технологии | My Modern Met |
 | 9 | Найден антибиотик против устойчивого туберкулеза | медицина | Hi-Tech Mail |
+| 9 | Рисунки детей превратили в праздничную иллюминацию | общество | Good News Network |
+| 9 | Бобры вернулись в поместье Касл-Ховард | животные | BBC Наука |
 | 8 | Овечкин вместе с фанатами «Вашингтона» собрал почти 700 игрушек меньше чем за час в р | общество | Спортс.ру |
 | 8 | Жильцы многоквартирного дома создали дружное сообщество, похожее на деревню | общество | ABC Australia |
 | 8 | На Камчатке в краевую детскую больницу поступило 118 единиц оборудования | медицина | ТАСС |
@@ -56,10 +57,9 @@
 | 8 | В Екатеринбургском зоопарке пополнение: 60 новых обитателей | животные | ТАСС |
 | 8 | Астрономы объяснили природу самой яркой красной новой звезды | наука | Naked Science |
 | 8 | Франция возвращает культурные ценности африканским странам | культура | The Art Newspaper |
+| 8 | Миссия Hera отправится к новому астероиду | космос | ESA |
+| 8 | Искусственные мышцы для роботов из силикона | технологии | Hi-Tech Mail |
 | 7 | Паслер исполнит четыре желания школьников Свердловской области | общество | ТАСС |
-| 7 | ИИ научили точнее диагностировать редкие генетические болезни | медицина | Medical Xpress |
-| 7 | Александра Трусова рассказала о восстановлении после операции на колене | медицина | Спортс.ру |
-| 7 | В Пятигорске на главной елке города зажгли огни | общество | ТАСС |
 
 </details>
 
@@ -67,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 10 | Mother Dingo Flags Down Motorist to Help Rescue Her Pup, Buried Alive | Good News Network Животные | Трогательная история спасения животного, очень подходит каналу. |
-| 9 | Innovative Tactile Maps Help Blind People Navigate Public Restrooms With Dignity | My Modern Met | Полезное изобретение, помогающее людям с инвалидностью, очень добрая новость. |
-| 9 | Природный антибиотик борется с туберкулезом, атакуя новую мишень | Hi-Tech Mail | Важное медицинское открытие, борьба с опасной болезнью. |
-| 9 | Barber’s Custom Hairpieces Help Over 200 Kids Reclaim Confidence After Injuries | Good News Network | Добрая история о помощи детям, возвращение уверенности. |
-| 8 | The best new law of 2026? France’s long-awaited heritage restitution legislation bien | The Art Newspaper | Важное культурное событие, возвращение исторического наследия странам происхожде |
-| 7 | Archaeologists in Egypt unearth new burial shaft linked to King Ramses II’s son | France 24 | Интересная археологическая находка. |
-| 5 | SpaceX Super Heavy Booster Heads to Launch Pad | NASA | Техническая новость о подготовке к запуску, не является свершившимся событием. |
-| 5 | What's the real story behind the infamous 'Face on Mars'? | Space.com | Научно-популярная заметка, не является новостью о событии. |
-| 5 | ‘Art of the New York Subway’ Brims with Hundreds of Underground Installations | Colossal | Обзор книги, не является новостью о событии. |
-| 4 | Key outcomes of the 353rd ESA Council meeting | ESA | Корпоративная новость о бюджетах и встречах, нет конкретного события для широкой |
-| 4 | 'Dumping carcasses of raw meat onto our table': What happened to mathematics in 2026 | Phys.org | Аналитический обзор года, не является новостью о событии. |
-| 4 | Widespread misclassification of childhood obesity in Africa may mask millions in medi | Medical Xpress | Статистическое исследование, не является хорошей новостью. |
-| 3 | Lyon overlooked again as Australia call up Murphy | BBC Sport | Рядовая новость о составе команды, не является историей преодоления или рекордом |
-| 3 | How to spot the peak of the Ursid meteor shower this week | BBC Наука | Инструкция по наблюдению за метеорами, не является новостью. |
-| 3 | Magdeburg: Fan protests, AfD cuts and a Bundesliga dream | Deutsche Welle | Политические протесты и проблемы клуба, не является хорошей новостью. |
-| 3 | Health ministry to revoke approval of vasculitis drug Tavneos | The Japan Times | Отзыв лекарства из-за проблем с данными, негативная новость. |
-| 2 | Джош Харт о буксующих «Никс»: «Если команда не оправдывает ожиданий, обмены обязатель | Спортс.ру | Спортивная аналитика и слухи о трансферах не являются хорошими новостями. |
-| 2 | Каннабис повысил боль и потребность в опиоидах после травматологических операций | N+1 | Негативная медицинская новость, исследование о вреде. |
-| 2 | Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US | Al Jazeera | Негативная новость о стихийном бедствии и отмене рейсов. |
-| 2 | В Белорусской федерации футбола поддержали заявление Чеферина о российских детях | ТАСС | Политическое заявление, не является хорошей новостью. |
-| 2 | ВС России сорвали попытку ВСУ прорыва окружения в Запорожской области | Лента.ру | Военная сводка, не подходит по правилам. |
-| 2 | Zelenskyy shares video of '100% effective' FP-7 missile strike on Russian target | Times of India | Военная новость, не подходит по правилам. |
-| 2 | Nigeria shuts border crossings after influx of Arabs expelled from Niger | BBC | Миграционный кризис, негативная новость. |
-| 2 | China warns of countermeasures if U.S. proceeds with AI export controls passed by Con | CBC | Политическое противостояние и санкции. |
-| 2 | Search underway for missing light plane west of Brisbane | ABC Australia | Новость о пропаже людей, не является хорошей новостью. |
+| 9 | Prague Reproduces Kindergarten Christmas Drawings as Festive Lights–12 in All | Good News Network | Трогательная и добрая новость. |
+| 9 | Beavers return to Castle Howard estate | BBC Наука | Возвращение редких животных в природу. |
+| 8 | Extended Hera mission will go to unknown asteroid | ESA | Научная миссия по исследованию астероидов — интересная новость. |
+| 8 | Жидкие электроды в силиконовых трубках позволят создать умные мышцы для роботов | Hi-Tech Mail | Технологический прорыв в робототехнике. |
+| 7 | NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior | NASA | Интересное научное открытие о карликовой планете. |
+| 7 | Guadalupe Maravilla Transforms a New York Hall into a Glowing Sanctuary for Healing | Colossal | Красивая культурная инициатива, создающая пространство для исцеления. |
+| 6 | New Exhibition Brings Together More Than a Century of California Art, Connecting Work | My Modern Met | Культурное событие, объединяющее историю искусства. |
+| 5 | The Brooklyn Bridge Should Have Been Impossible in 1870: The Extraordinary Engineerin | Open Culture | Исторический очерк, не является новостью. |
+| 5 | Начальникам досталось меньше эмоциональной поддержки, чем подчиненным | Naked Science | Психологическое исследование, нейтральная информация. |
+| 5 | В РФ с 2019 года создали более 1 тыс. катков по программе благоустройства | ТАСС | Статистика по благоустройству, нейтрально. |
+| 5 | Традиционная китайская медицина немного помогла при бессоннице, депрессии и тревожнос | N+1 | Медицинское исследование с неоднозначными результатами. |
+| 5 | Achieving transcendence with VR | Medical Xpress | Психологический эффект, нейтрально. |
+| 3 | «Реалу», «ПСЖ» и «МЮ» интересен Кобель. «Боруссия» хочет продлить контракт с вратарем | Спортс.ру | Спортивный трансферный слух, не является свершившимся событием. |
+| 3 | Man Utd target Watkins has 'no interest' in Premier League return | BBC Sport | Спортивный слух, не является хорошей новостью. |
+| 3 | Anthropic debuts new models with controversial restrictions on AI research | The Verge | Корпоративные ограничения, не является хорошей новостью. |
+| 3 | Yamanashi to collect fees for off-season Mount Fuji helicopter rescues | The Japan Times | Введение платы за спасение, негатив. |
+| 2 | Kinshasa accuses Rwanda of using mercenaries as rebels approach key city | Africanews | Политический конфликт, военная тематика. |
+| 2 | A copper mine is still spilling contaminated water into a Chilean river, official say | Mongabay | Экологическая катастрофа, негатив. |
+| 2 | Бизнес в России столкнулся с рекордно низким со времен пандемии спросом | Лента.ру | Экономический негатив. |
+| 2 | China: 'Dune: Part Three' cancellations over Dalai Lama mention | France 24 | Скандал, отмена культурного события. |
+| 2 | Low water reserves, slow Rabi sowing raise concerns over food inflation in coming mon | Times of India | Экономические риски, негатив. |
+| 2 | Singapore jails man who punched passenger for reclining seat on flight | BBC | Криминал, насилие. |
+| 2 | Canadian firm declares force majeure at Pakistan mine after deadly attack | Al Jazeera | Нападение, остановка работы предприятия. |
+| 2 | Empty shelves in Australia after cyberattacks target retailers, banks | CBC | Кибератаки, пустые полки, негатив. |
+| 0 | Rare, massive mosaic unearthed at Alexander the Great's school | Deutsche Welle | дубль другой новости |
 
 </details>
 
@@ -99,42 +99,48 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Good News Network | 8 | 4 | 3 | 1 |
-| Good News Network Животные | 3 | 4 | 3 | 0 |
-| Hi-Tech Mail | 50 | 5 | 2 | 0 |
-| ТАСС | 100 | 5 | 2 | 0 |
+| Good News Network | 7 | 5 | 4 | 1 |
+| Hi-Tech Mail | 50 | 6 | 3 | 0 |
+| Good News Network Животные | 3 | 4 | 3 | 1 |
+| ТАСС | 100 | 6 | 2 | 0 |
 | Reasons to be Cheerful | 4 | 4 | 2 | 0 |
-| Mongabay | 15 | 4 | 2 | 0 |
+| Mongabay | 15 | 5 | 2 | 0 |
 | Good News Network Дети | 3 | 2 | 2 | 1 |
-| N+1 | 10 | 2 | 1 | 0 |
-| Naked Science | 13 | 3 | 1 | 1 |
-| CBC | 12 | 3 | 1 | 0 |
-| France 24 | 24 | 3 | 1 | 0 |
+| N+1 | 10 | 3 | 1 | 0 |
+| Naked Science | 14 | 4 | 1 | 1 |
+| BBC Наука | 15 | 4 | 1 | 0 |
+| CBC | 12 | 4 | 1 | 0 |
+| France 24 | 24 | 4 | 1 | 0 |
 | Phys.org | 30 | 3 | 1 | 1 |
+| NASA | 10 | 5 | 1 | 0 |
+| ESA | 9 | 6 | 1 | 0 |
 | Good News Network Земля | 2 | 2 | 1 | 0 |
 | Smithsonian | 9 | 4 | 1 | 0 |
 | The Art Newspaper | 6 | 5 | 1 | 0 |
-| My Modern Met | 9 | 5 | 1 | 0 |
+| Colossal | 10 | 6 | 1 | 0 |
+| My Modern Met | 9 | 6 | 1 | 0 |
 | Такие дела | 0 | 0 | 0 | 0 |
-| Лента.ру | 200 | 5 | 0 | 0 |
-| BBC | 25 | 4 | 0 | 0 |
-| BBC Наука | 15 | 3 | 0 | 0 |
-| Al Jazeera | 25 | 3 | 0 | 0 |
-| Deutsche Welle | 21 | 3 | 0 | 0 |
+| Лента.ру | 200 | 6 | 0 | 0 |
+| BBC | 25 | 5 | 0 | 0 |
+| Al Jazeera | 25 | 4 | 0 | 0 |
+| Deutsche Welle | 21 | 4 | 0 | 0 |
 | ABC Australia | 25 | 3 | 0 | 0 |
-| The Japan Times | 30 | 4 | 0 | 0 |
-| Times of India | 45 | 5 | 0 | 0 |
-| Africanews | 22 | 2 | 0 | 0 |
+| The Japan Times | 30 | 5 | 0 | 0 |
+| Times of India | 45 | 6 | 0 | 0 |
+| Africanews | 23 | 3 | 0 | 0 |
 | Science Daily | 5 | 1 | 0 | 0 |
-| Medical Xpress | 30 | 4 | 0 | 0 |
-| NASA | 10 | 4 | 0 | 0 |
+| Medical Xpress | 30 | 5 | 0 | 0 |
 | Science Daily Здоровье | 3 | 0 | 0 | 0 |
-| Space.com | 10 | 4 | 0 | 0 |
-| ESA | 7 | 5 | 0 | 0 |
-| The Verge | 10 | 2 | 0 | 0 |
-| BBC Sport | 43 | 4 | 0 | 0 |
-| Спортс.ру | 20 | 5 | 0 | 1 |
-| Open Culture | 2 | 1 | 0 | 0 |
-| Colossal | 10 | 5 | 0 | 0 |
+| Space.com | — | 4 | 0 | 0 |
+| The Verge | 10 | 3 | 0 | 0 |
+| BBC Sport | 41 | 5 | 0 | 0 |
+| Спортс.ру | 20 | 6 | 0 | 1 |
+| Open Culture | 3 | 2 | 0 | 0 |
 
 </details>
+
+## Ленты, которые не ответили
+
+Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.
+
+- Space.com (HTTP 403)
