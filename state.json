@@ -2851,7 +2851,33 @@
   "news717161462",
   "news717177739",
   "https://www.aljazeera.com/?t=1797969778",
-  "https://www.sports.ru/football/1117486562-laczio-ne-proigryvaet-17-matchej-podryad-vpervye-s-2002-go-u-komandy-g.html"
+  "https://www.sports.ru/football/1117486562-laczio-ne-proigryvaet-17-matchej-podryad-vpervye-s-2002-go-u-komandy-g.html",
+  "https://timesofindia.indiatimes.com/world/uk/a-british-man-questioned-his-brothers-rent-free-stay-at-their-late-mothers-farmhouse-and-a-1500-charge-for-her-coffin-while-challenging-an-856000-estate-the-high-court-has-now-rejected-his-appeal/articleshow/136939732.cms",
+  "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo#7",
+  "https://www.sports.ru/basketball/1117474795-vashington-toronto-smotret-onlajn-pryamuyu-translyacziyu-matcha-23-dek.html",
+  "https://www.theverge.com/?p=1061790",
+  "f62ac68a57114008dcfb71d4af13127e",
+  "https://tass.ru/mezhdunarodnaya-panorama/28444387",
+  "https://www.abc.net.au/news/2026-12-23/district-nurse-change-erica-rawson-victoria-community/107189992",
+  "https://timesofindia.indiatimes.com/india/congress-submits-list-of-90-100-seats-sp-to-assess-chance-of-winning/articleshow/136965367.cms",
+  "news717177422",
+  "news717176521",
+  "https://lenta.ru/news/2026/12/23/vms-irana-soobschili-o-podryve-tankera/",
+  "https://www.aljazeera.com/?t=1797955768",
+  "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo#0",
+  "https://www.sports.ru/football/1117486539-vinisius-zhunior-ya-ochen-konfliktnyj-xochu-chtoby-fanaty-sopernika-ra.html",
+  "ebe2a1c2f27c31d366a87730843cbe3e",
+  "https://tass.ru/obschestvo/28444345",
+  "https://www.abc.net.au/news/2026-12-23/earthquake-south-gippsland/107530626",
+  "https://timesofindia.indiatimes.com/india/as-airlines-keep-going-under-mps-take-ministry-to-task/articleshow/136965318.cms",
+  "news717146701",
+  "news717176161",
+  "https://lenta.ru/news/2026/12/23/tramp-nazval-novogo-premiera-izrailya-dovolno-zhestkim/",
+  "https://www.aljazeera.com/?t=1797966661",
+  "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo#7",
+  "https://www.sports.ru/hockey/1117486561-fazel-o-nedopuske-rossii-moe-serdcze-krovyu-oblivaetsya-kogda-ya-vizhu.html",
+  "8fc6f9f4c4b39243e59b6c81a9b4dbd0",
+  "https://tass.ru/ekonomika/28444339"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -3121,7 +3147,8 @@
   "cc10c7b83a37dd7a",
   "e8067c912eb33d31",
   "6f6c2325fc098354",
-  "bb7ff9676ec831c3"
+  "bb7ff9676ec831c3",
+  "ba7707a2f6a779b2"
  ],
  "published": [
   {
@@ -4755,6 +4782,14 @@
    "score": 7.0,
    "category": "спорт",
    "at": "2026-12-22T22:31:39+00:00"
+  },
+  {
+   "title": "Студенты помогают сверстникам справляться с нехваткой еды",
+   "link": "https://medicalxpress.com/news/2026-12-student-outreach-food-insecure-students.html",
+   "source": "Medical Xpress",
+   "score": 8.0,
+   "category": "дети",
+   "at": "2026-12-22T23:00:04+00:00"
   }
  ],
  "published_roots": [
@@ -7025,9 +7060,16 @@
    "крик",
    "резу",
    "реко"
+  ],
+  [
+   "нехв",
+   "помо",
+   "свер",
+   "спра",
+   "студ"
   ]
  ],
- "last_category": "спорт",
+ "last_category": "дети",
  "served": {
   "Smithsonian": "2026-12-22T21:31:52+00:00",
   "My Modern Met": "2026-12-22T20:31:27+00:00",
@@ -7037,33 +7079,33 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-22T10:31:32+00:00",
   "Colossal": "2026-12-22T19:31:39+00:00",
-  "ТАСС": "2026-12-22T22:31:36+00:00",
-  "Лента.ру": "2026-12-22T22:31:36+00:00",
-  "Hi-Tech Mail": "2026-12-22T22:31:36+00:00",
-  "Спортс.ру": "2026-12-22T22:31:36+00:00",
+  "ТАСС": "2026-12-22T23:00:03+00:00",
+  "Лента.ру": "2026-12-22T23:00:03+00:00",
+  "Hi-Tech Mail": "2026-12-22T23:00:03+00:00",
+  "Спортс.ру": "2026-12-22T23:00:03+00:00",
   "Reasons to be Cheerful": "2026-12-22T09:31:44+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
   "France 24": "2026-12-22T22:01:46+00:00",
-  "Times of India": "2026-12-22T22:31:36+00:00",
-  "Phys.org": "2026-12-22T22:31:36+00:00",
-  "Medical Xpress": "2026-12-22T22:31:36+00:00",
+  "Times of India": "2026-12-22T23:00:03+00:00",
+  "Phys.org": "2026-12-22T23:00:03+00:00",
+  "Medical Xpress": "2026-12-22T23:00:03+00:00",
   "Naked Science": "2026-12-22T20:01:45+00:00",
   "Good News Network": "2026-12-22T20:01:45+00:00",
   "BBC": "2026-12-22T22:01:46+00:00",
   "BBC Наука": "2026-12-22T22:01:46+00:00",
-  "Al Jazeera": "2026-12-22T22:31:36+00:00",
+  "Al Jazeera": "2026-12-22T23:00:03+00:00",
   "Deutsche Welle": "2026-12-22T22:31:36+00:00",
-  "BBC Sport": "2026-12-22T22:31:36+00:00",
+  "BBC Sport": "2026-12-22T23:00:03+00:00",
   "N+1": "2026-12-22T20:01:45+00:00",
   "CBC": "2026-12-22T21:31:52+00:00",
-  "ABC Australia": "2026-12-22T22:31:36+00:00",
+  "ABC Australia": "2026-12-22T23:00:03+00:00",
   "The Japan Times": "2026-12-22T22:01:46+00:00",
   "Africanews": "2026-12-22T22:31:36+00:00",
   "Science Daily": "2026-12-22T19:01:42+00:00",
   "NASA": "2026-12-22T22:31:36+00:00",
   "Space.com": "2026-12-22T21:31:52+00:00",
-  "The Verge": "2026-12-22T20:01:45+00:00",
+  "The Verge": "2026-12-22T23:00:03+00:00",
   "Science Daily Здоровье": "2026-12-22T16:01:48+00:00"
  },
  "stats": {
@@ -7106,21 +7148,21 @@
     "good": 1
    },
    "ТАСС": {
-    "seen": 43,
+    "seen": 46,
     "good": 7,
     "posted": 2
    },
    "Лента.ру": {
-    "seen": 38,
+    "seen": 40,
     "good": 4
    },
    "Hi-Tech Mail": {
-    "seen": 46,
+    "seen": 49,
     "good": 12,
     "posted": 3
    },
    "Спортс.ру": {
-    "seen": 48,
+    "seen": 51,
     "posted": 1
    },
    "Reasons to be Cheerful": {
@@ -7142,18 +7184,18 @@
     "posted": 1
    },
    "Times of India": {
-    "seen": 40,
+    "seen": 42,
     "good": 3
    },
    "Phys.org": {
-    "seen": 33,
+    "seen": 35,
     "posted": 2,
-    "good": 12
+    "good": 13
    },
    "Medical Xpress": {
-    "seen": 39,
+    "seen": 41,
     "good": 11,
-    "posted": 1
+    "posted": 2
    },
    "Naked Science": {
     "seen": 7,
@@ -7173,7 +7215,7 @@
     "good": 3
    },
    "Al Jazeera": {
-    "seen": 28,
+    "seen": 30,
     "good": 1
    },
    "Deutsche Welle": {
@@ -7181,7 +7223,7 @@
     "good": 1
    },
    "BBC Sport": {
-    "seen": 35
+    "seen": 38
    },
    "N+1": {
     "seen": 6,
@@ -7192,7 +7234,7 @@
     "good": 1
    },
    "ABC Australia": {
-    "seen": 29,
+    "seen": 31,
     "good": 4,
     "posted": 1
    },
@@ -7218,7 +7260,7 @@
     "posted": 1
    },
    "The Verge": {
-    "seen": 15,
+    "seen": 16,
     "good": 1,
     "posted": 1
    },

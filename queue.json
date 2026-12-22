@@ -1,30 +1,5 @@
 [
  {
-  "id": "https://naked-science.ru/?p=1236403",
-  "title": "Земляне впервые смогли вернуть все ступени космической ракеты на Землю: эпоха полной многоразовости началась",
-  "title_ru": "SpaceX впервые вернула обе ступени ракеты Starship на стартовую площадку",
-  "post": "Впервые в истории вторую ступень ракеты Starship удалось поймать манипуляторами прямо на стартовой площадке после полета. Это важный шаг к созданию полностью многоразовых космических систем, что значительно удешевит полеты в будущем.",
-  "summary": "Сегодня, 22 декабря 2026 года, в 22.46 по Москве вторую ступень Starship поймали манипуляторы Мехазиллы на космодроме Старбейз. Более чем двадцатичасовой полет второй ступени закончился безупречным маневром посадки. Начало эре полной многоразовости в космосе положено. А в перспективе SpaceX хочет, чтобы каждый Starship за карьеру делал не меньше 20 тысяч космических полетов. Целями для них послужат не только околоземные группировки дата-центров для нейросетей или Starlink, но и колонии на Луне и Марсе.",
-  "image": "https://naked-science.ru/wp-content/uploads/2026/12/photo_2026-12-22_22-55-04.jpg",
-  "link": "https://naked-science.ru/article/cosmonautics/zemlyane-vpervye-smogli-vernut-vse",
-  "source": "Naked Science",
-  "lang": "ru",
-  "category": "космос",
-  "score": 10.0,
-  "fingerprint": "a5c749a9b751e054",
-  "roots": [
-   "spac",
-   "star",
-   "верн",
-   "впер",
-   "площ",
-   "раке",
-   "стар",
-   "ступ"
-  ],
-  "queued_at": "2026-12-22T20:01:45+00:00"
- },
- {
   "id": "news717177739",
   "title": "Scientists find the molecular switch behind a natural defense against Alzheimer's disease",
   "title_ru": "Ученые выяснили, как ген APOE2 защищает от болезни Альцгеймера",
@@ -568,28 +543,6 @@
    "восс",
    "зрен",
    "техн"
-  ],
-  "queued_at": "2026-12-22T21:02:00+00:00"
- },
- {
-  "id": "news717175741",
-  "title": "Student-led outreach helps food-insecure students use campus food aid",
-  "title_ru": "Студенты помогают сверстникам справляться с нехваткой еды",
-  "post": "В Калифорнийском университете в Сан-Диего студенты запустили программу помощи сверстникам, испытывающим нехватку средств на питание. Инициатива помогает нуждающимся учащимся получать доступ к продовольственной поддержке на кампусе.",
-  "summary": "For many University of California San Diego students, paying for college means making difficult choices about how to stretch limited dollars. Between tuition, rent, utilities and other living expenses, food is often one of the first necessities students cut when money runs short.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/student-led-outreach-h.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-student-outreach-food-insecure-students.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "дети",
-  "score": 8.0,
-  "fingerprint": "ba7707a2f6a779b2",
-  "roots": [
-   "нехв",
-   "помо",
-   "свер",
-   "спра",
-   "студ"
   ],
   "queued_at": "2026-12-22T21:02:00+00:00"
  },
@@ -2711,5 +2664,27 @@
    "секр"
   ],
   "queued_at": "2026-12-21T20:32:19+00:00"
+ },
+ {
+  "id": "news717177422",
+  "title": "Language and toolmaking may share a common evolutionary origin in the brain",
+  "title_ru": "Язык и создание инструментов могли развиваться вместе",
+  "post": "Исследователи предположили, что навыки речи и создание сложных инструментов развивались в мозге параллельно. Это открытие помогает лучше понять этапы эволюции человеческого интеллекта.",
+  "summary": "For decades, scientists have debated whether two hallmarks of human cognitive evolution—language and complex toolmaking—evolved together or separately in the brain.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/language-and-toolmakin.jpg",
+  "link": "https://phys.org/news/2026-12-language-toolmaking-common-evolutionary-brain.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "70c0eb626bd3d721",
+  "roots": [
+   "вмес",
+   "инст",
+   "могл",
+   "разв",
+   "созд"
+  ],
+  "queued_at": "2026-12-22T23:00:03+00:00"
  }
 ]
