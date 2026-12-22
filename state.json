@@ -2265,7 +2265,38 @@
   "https://news.mongabay.com/?p=339917",
   "https://www.theverge.com/?p=1059427",
   "https://www.sports.ru/hockey/1117485191-rotenberg-i-kovalchuk-ukazom-putina-nagrazhdeny-ordenom.html",
-  "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo#0"
+  "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo#0",
+  "3213ddcc0356bfe54771c06dbcdfab9a",
+  "https://tass.ru/proisshestviya/28442789",
+  "https://tass.ru/obschestvo/28442781",
+  "https://tass.ru/obschestvo/28442583",
+  "https://lenta.ru/news/2026/12/22/rossiyskie-spasateli-potushili-pozhar-brosili-torchaschie-iz-zavalov-ostanki-rossiyan-i-uehali/",
+  "https://lenta.ru/news/2026/12/22/odin-iz-pohititeley-znakomogo-istyazal-ego-i-primenyal-nasilie-radi-50-tysyach-rubley/",
+  "https://www.thisiscolossal.com/?p=480294",
+  "https://mymodernmet.com/?p=864965",
+  "https://naked-science.ru/?p=1236326",
+  "https://www.goodnewsnetwork.org/?p=245198",
+  "7dc3cbb27a1ded9bb30274b75656b871",
+  "https://tass.ru/obschestvo/28442605",
+  "https://www.sports.ru/basketball/1117485312-lamelo-boll-o-tom-chto-nuzhno-sdelat-minnesote-chtoby-vyjti-iz-spada-v.html",
+  "https://lenta.ru/news/2026/12/22/na-ukraine-predrekli-sozdanie-tenevogo-pravitelstvo-vo-glave-s-zaluzhnym/",
+  "https://www.abc.net.au/news/2026-12-22/brk-greenwich-latham-ncat-appeal/107530000",
+  "b9c76a3e-fdf8-11f1-b96d-5ff727493749",
+  "https://www.japantimes.co.jp/article/650636/",
+  "https://timesofindia.indiatimes.com/world/middle-east/netanyahu-planned-iran-attack-on-last-day-in-office-failed-to-secure-us-israeli-military-backing-report/articleshow/136950349.cms",
+  "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo#0",
+  "news717146575",
+  "news717138140",
+  "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo#1",
+  "https://www.aljazeera.com/?t=1797931865",
+  "https://www.dw.com/en/football-in-magdeburg-fan-protests-afd-cuts-and-a-bundesliga-dream/a-80269994?maca=en-rss-en-all-1573-rdf",
+  "http://www.africanews.com/2026/12/21/libyas-haftar-steps-aside-for-son-who-chief-urges-ebola-ceasefire/",
+  "krtD6UJz9smvVpCjWrsU5k",
+  "https://news.mongabay.com/?post_type=short-article&p=340110",
+  "https://www.theverge.com/?p=1060194",
+  "921e9051a8957a6d8145155f7f01c0b7",
+  "https://tass.ru/ekonomika/28442887",
+  "https://www.sports.ru/football/1117485298-matchi-winline-zimnego-kubka-projdut-s-31-yanvarya-po-10-fevralya-sygr.html"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -2515,7 +2546,8 @@
   "cd9434b0a9297d14",
   "d3e921f1b8733453",
   "dc3bc24c344b6f34",
-  "56b51ac59ade7614"
+  "56b51ac59ade7614",
+  "7e623a64a99d55a0"
  ],
  "published": [
   {
@@ -3989,6 +4021,14 @@
    "score": 9.0,
    "category": "медицина",
    "at": "2026-12-22T12:01:44+00:00"
+  },
+  {
+   "title": "83-летняя жительница Тайваня баллотируется в местные органы власти",
+   "link": "https://news.mongabay.com/short-article/2026/12/taiwans-forest-grandma-83-runs-for-office-to-save-an-urban-woodland/",
+   "source": "Mongabay",
+   "score": 9.0,
+   "category": "природа",
+   "at": "2026-12-22T12:31:34+00:00"
   }
  ],
  "published_roots": [
@@ -6111,45 +6151,54 @@
    "прот",
    "тубе",
    "усто"
+  ],
+  [
+   "балл",
+   "влас",
+   "жите",
+   "летн",
+   "мест",
+   "орга",
+   "тайв"
   ]
  ],
- "last_category": "медицина",
+ "last_category": "природа",
  "served": {
   "Smithsonian": "2026-12-22T09:31:44+00:00",
-  "My Modern Met": "2026-12-22T12:01:41+00:00",
+  "My Modern Met": "2026-12-22T12:31:32+00:00",
   "The Art Newspaper": "2026-12-22T12:01:41+00:00",
-  "Mongabay": "2026-12-22T12:01:41+00:00",
+  "Mongabay": "2026-12-22T12:31:32+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-22T10:31:32+00:00",
-  "Colossal": "2026-12-22T12:01:41+00:00",
-  "ТАСС": "2026-12-22T12:01:41+00:00",
-  "Лента.ру": "2026-12-22T12:01:41+00:00",
-  "Hi-Tech Mail": "2026-12-22T12:01:41+00:00",
-  "Спортс.ру": "2026-12-22T12:01:41+00:00",
+  "Colossal": "2026-12-22T12:31:32+00:00",
+  "ТАСС": "2026-12-22T12:31:32+00:00",
+  "Лента.ру": "2026-12-22T12:31:32+00:00",
+  "Hi-Tech Mail": "2026-12-22T12:31:32+00:00",
+  "Спортс.ру": "2026-12-22T12:31:32+00:00",
   "Reasons to be Cheerful": "2026-12-22T09:31:44+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
-  "France 24": "2026-12-22T12:01:41+00:00",
-  "Times of India": "2026-12-22T12:01:41+00:00",
-  "Phys.org": "2026-12-22T12:01:41+00:00",
-  "Medical Xpress": "2026-12-22T12:01:41+00:00",
-  "Naked Science": "2026-12-22T10:31:32+00:00",
-  "Good News Network": "2026-12-22T11:01:44+00:00",
-  "BBC": "2026-12-22T12:01:41+00:00",
+  "France 24": "2026-12-22T12:31:32+00:00",
+  "Times of India": "2026-12-22T12:31:32+00:00",
+  "Phys.org": "2026-12-22T12:31:32+00:00",
+  "Medical Xpress": "2026-12-22T12:31:32+00:00",
+  "Naked Science": "2026-12-22T12:31:32+00:00",
+  "Good News Network": "2026-12-22T12:31:32+00:00",
+  "BBC": "2026-12-22T12:31:32+00:00",
   "BBC Наука": "2026-12-22T12:01:41+00:00",
-  "Al Jazeera": "2026-12-22T12:01:41+00:00",
-  "Deutsche Welle": "2026-12-22T12:01:41+00:00",
-  "BBC Sport": "2026-12-22T12:01:41+00:00",
+  "Al Jazeera": "2026-12-22T12:31:32+00:00",
+  "Deutsche Welle": "2026-12-22T12:31:32+00:00",
+  "BBC Sport": "2026-12-22T12:31:32+00:00",
   "N+1": "2026-12-22T10:31:32+00:00",
   "CBC": "2026-12-22T10:31:32+00:00",
-  "ABC Australia": "2026-12-22T12:01:41+00:00",
-  "The Japan Times": "2026-12-22T12:01:41+00:00",
-  "Africanews": "2026-12-22T12:01:41+00:00",
+  "ABC Australia": "2026-12-22T12:31:32+00:00",
+  "The Japan Times": "2026-12-22T12:31:32+00:00",
+  "Africanews": "2026-12-22T12:31:32+00:00",
   "Science Daily": "2026-12-22T08:31:25+00:00",
   "NASA": "2026-12-22T10:31:32+00:00",
-  "Space.com": "2026-12-22T12:01:41+00:00",
-  "The Verge": "2026-12-22T12:01:41+00:00"
+  "Space.com": "2026-12-22T12:31:32+00:00",
+  "The Verge": "2026-12-22T12:31:32+00:00"
  },
  "stats": {
   "2026-12-22": {
@@ -6158,7 +6207,7 @@
     "good": 1
    },
    "My Modern Met": {
-    "seen": 9,
+    "seen": 10,
     "good": 3,
     "posted": 1
    },
@@ -6168,8 +6217,9 @@
     "posted": 1
    },
    "Mongabay": {
-    "seen": 8,
-    "good": 3
+    "seen": 9,
+    "good": 4,
+    "posted": 1
    },
    "Good News Network Земля": {
     "seen": 2,
@@ -6184,24 +6234,24 @@
     "seen": 2
    },
    "Colossal": {
-    "seen": 9,
+    "seen": 10,
     "good": 1
    },
    "ТАСС": {
-    "seen": 9,
-    "good": 2
+    "seen": 11,
+    "good": 3
    },
    "Лента.ру": {
-    "seen": 9,
+    "seen": 10,
     "good": 2
    },
    "Hi-Tech Mail": {
-    "seen": 9,
+    "seen": 11,
     "good": 3,
     "posted": 1
    },
    "Спортс.ру": {
-    "seen": 12,
+    "seen": 14,
     "posted": 1
    },
    "Reasons to be Cheerful": {
@@ -6218,46 +6268,46 @@
     "good": 2
    },
    "France 24": {
-    "seen": 7,
+    "seen": 8,
     "good": 2
    },
    "Times of India": {
-    "seen": 9
+    "seen": 10
    },
    "Phys.org": {
-    "seen": 6,
+    "seen": 7,
     "posted": 1,
     "good": 4
    },
    "Medical Xpress": {
-    "seen": 8,
+    "seen": 9,
     "good": 1
    },
    "Naked Science": {
-    "seen": 4,
-    "good": 1,
+    "seen": 5,
+    "good": 2,
     "posted": 1
    },
    "Good News Network": {
-    "seen": 6,
+    "seen": 7,
     "good": 4,
     "posted": 1
    },
    "BBC": {
-    "seen": 8
+    "seen": 9
    },
    "BBC Наука": {
     "seen": 7,
     "good": 3
    },
    "Al Jazeera": {
-    "seen": 7
+    "seen": 8
    },
    "Deutsche Welle": {
-    "seen": 7
+    "seen": 8
    },
    "BBC Sport": {
-    "seen": 11
+    "seen": 12
    },
    "N+1": {
     "seen": 3,
@@ -6268,13 +6318,13 @@
     "good": 1
    },
    "ABC Australia": {
-    "seen": 6
+    "seen": 7
    },
    "The Japan Times": {
-    "seen": 8
+    "seen": 9
    },
    "Africanews": {
-    "seen": 6
+    "seen": 7
    },
    "Science Daily": {
     "seen": 1
@@ -6284,10 +6334,10 @@
     "good": 1
    },
    "Space.com": {
-    "seen": 7
+    "seen": 8
    },
    "The Verge": {
-    "seen": 6
+    "seen": 7
    }
   }
  },
