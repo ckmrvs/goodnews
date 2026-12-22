@@ -1771,29 +1771,6 @@
   "queued_at": "2026-12-22T07:32:27+00:00"
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=244845",
-  "title": "Teen Cancer Survivor Gives Away Make-A-Wish Wish to Help the Unhoused, Inspiring Others to Pay It Forward",
-  "title_ru": "Подросток потратил свое желание от фонда на помощь бездомным",
-  "post": "Четырнадцатилетний подросток, победивший рак, отказался от исполнения собственного желания в пользу помощи бездомным. Вместо подарка для себя он организовал питание и раздачу необходимых вещей для 300 нуждающихся людей.",
-  "summary": "After beating cancer, 14-year-old Jude Baker of Summerville, Georgia, could have wished for anything when Make-A-Wish came knocking. Instead, he chose to feed and supply more than 300 people experiencing homelessness with the essentials many take for granted. Baker was 12 when he was diagnosed with Ewing sarcoma, a rare and aggressive cancer, according to […] The post Teen Cancer Survivor Gives Away Make-A-Wish Wish to Help the Unhoused, Inspiring Others to Pay It Forward appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/teen-make-a-wish-feeds-homeless-gofundme/",
-  "source": "Good News Network Дети",
-  "lang": "en",
-  "category": "дети",
-  "score": 10.0,
-  "fingerprint": "f35b07186c1e726a",
-  "roots": [
-   "безд",
-   "жела",
-   "подр",
-   "помо",
-   "потр",
-   "фонд"
-  ],
-  "queued_at": "2026-12-22T08:01:41+00:00"
- },
- {
   "id": "https://www.goodnewsnetwork.org/?p=245145",
   "title": "Singing Amazon Driver Receives More than $5,000 After Viral Video",
   "title_ru": "Поющий курьер получил поддержку от незнакомцев после вирусного видео",
@@ -1955,5 +1932,93 @@
    "серд"
   ],
   "queued_at": "2026-12-22T08:31:25+00:00"
+ },
+ {
+  "id": "https://news.mongabay.com/?p=340053",
+  "title": "How a Maasai women’s finance group turned to grassland restoration to hedge against droughts",
+  "title_ru": "Женщины-масаи в Танзании начали восстанавливать пастбища",
+  "post": "Основательница финансовой группы Нормешуки Сенге инициировала проект после потери 50 голов скота во время засухи. Работа ведется вблизи экосистемы Серенгети-Мара, чтобы обеспечить животных кормом и водой.",
+  "summary": "SAKALA, Tanzania — In the past two years, Normeshuki Senge lost nearly 50 of her livestock. It was a moment that spurred her to focus a women’s finance support group she founded on grassland restoration near the famed Serengeti–Mara ecosystem. The loss happened mainly during prolonged dry seasons, when pasture and water became increasingly difficult […]",
+  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18184716/Restoration-involved-clearing-of-bushes-and-Invasive-plants-which-was-physical-done-by-women.-Image-by-Mathias-Tooko-768x512.jpg",
+  "link": "https://news.mongabay.com/2026/12/how-a-maasai-womens-finance-group-turned-to-grassland-restoration-to-hedge-against-droughts/",
+  "source": "Mongabay",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "21df2183923c88eb",
+  "roots": [
+   "восс",
+   "женщ",
+   "маса",
+   "нача",
+   "паст",
+   "танз"
+  ],
+  "queued_at": "2026-12-22T09:02:13+00:00"
+ },
+ {
+  "id": "news717050541",
+  "title": "Traffic NO<sub>2</sub> pollution has halved in UK cities in a decade",
+  "title_ru": "В городах Великобритании вдвое снизилось загрязнение воздуха",
+  "post": "За последнее десятилетие уровень диоксида азота в воздухе британских и европейских городов снизился вдвое. Исследователи связывают это с обновлением транспортных систем и переходом на более чистые технологии.",
+  "summary": "Traffic-related nitrogen dioxide (NO2) in U.K. and western continental European cities has declined by roughly 5% per year relative to 2015 levels, according to new research.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/traffic-pollution-1.jpg",
+  "link": "https://phys.org/news/2026-12-traffic-nosub2sub-pollution-halved-uk.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "43b28ec98f6f433f",
+  "roots": [
+   "вдво",
+   "вели",
+   "возд",
+   "горо",
+   "загр",
+   "сниз"
+  ],
+  "queued_at": "2026-12-22T09:02:13+00:00"
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28441733",
+  "title": "В Екатеринбургском зоопарке за год родились около 60 детенышей",
+  "title_ru": "В Екатеринбургском зоопарке пополнение: 60 новых обитателей",
+  "post": "За прошедший год потомство принесли белорукие гиббоны, двупалые ленивцы, восточные колобусы, зеленые мартышки, сурикаты и кинкажу.",
+  "summary": "Потомство появилось у белоруких гиббонов, двупалых ленивцев, восточных колобусов, зеленых мартышек, сурикатов, кинкажу и других животных",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28441733",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "af7000ac023b4e74",
+  "roots": [
+   "екат",
+   "зооп",
+   "обит",
+   "попо"
+  ],
+  "queued_at": "2026-12-22T09:02:13+00:00"
+ },
+ {
+  "id": "https://reasonstobecheerful.world/?p=29798",
+  "title": "Nature Has Been Talking All Along. We’re Finally Learning to Listen.",
+  "title_ru": "Грибы стали участниками музыкального арт-проекта",
+  "post": "Художники создали необычный музыкальный проект, где главными исполнителями стали грибы. Биоэлектрические сигналы, которые они генерируют, управляют движением бионических рук, создавая уникальное шоу.",
+  "summary": "At a Bionic and the Wires concert, the headliners aren’t human. Instead, mushrooms — lion’s mane, oyster and button — generate the signals that drive a band of bionic arms. Environmentalist Jon Ross and keyboardist Andy Kidd, the duo behind the artistic endeavor, translate subtle bioelectrical changes inside living fungi... The post Nature Has Been Talking All Along. We’re Finally Learning to Listen. appeared first on Reasons to be Cheerful .",
+  "image": "",
+  "link": "https://reasonstobecheerful.world/finally-learning-to-listen-to-nature-soundscapes/",
+  "source": "Reasons to be Cheerful",
+  "lang": "en",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "b454e9444d481de3",
+  "roots": [
+   "гриб",
+   "музы",
+   "прое",
+   "учас"
+  ],
+  "queued_at": "2026-12-22T09:02:13+00:00"
  }
 ]

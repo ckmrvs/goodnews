@@ -2057,7 +2057,34 @@
   "https://reasonstobecheerful.world/?p=29783",
   "https://www.goodnewsnetwork.org/?p=245009",
   "dataobject_160581",
-  "https://timesofindia.indiatimes.com/india/ai-generated-posts-row-delhi-hc-orders-aap-to-remove-four-more-posts-targeting-cm-rekha/articleshow/136944375.cms"
+  "https://timesofindia.indiatimes.com/india/ai-generated-posts-row-delhi-hc-orders-aap-to-remove-four-more-posts-targeting-cm-rekha/articleshow/136944375.cms",
+  "d97e55919af74d9dfb15d0768a5be3fa",
+  "https://tass.ru/proisshestviya/28441719",
+  "https://www.sports.ru/betting/1117484845-sergej-pobochij-s-2027-po-2029-gody-ot-sportivnogo-totalizatora-planir.html",
+  "https://www.smithsonianmag.com/smart-news/did-the-vikings-make-it-all-the-way-to-cuba-a-possible-shipwreck-could-reveal-a-lost-chapter-of-history-180990089/",
+  "dataobject_161848",
+  "https://www.bbc.co.uk/sport/american-football/articles/c5wyy7v14dyxo#4",
+  "https://www.nasa.gov/?post_type=image-article&p=1075467",
+  "R8NvaS6VAWDjnXNAYqY3SP",
+  "https://news.mongabay.com/?p=340053",
+  "https://www.theartnewspaper.com/2026/12/22/why-artists-can-help-us-to-navigate-ai-disruptions",
+  "https://www.thisiscolossal.com/?p=480389",
+  "https://mymodernmet.com/?p=840940",
+  "https://www.bbc.co.uk/news/videos/cq988y3x8d04o#2",
+  "news717078065",
+  "https://naked-science.ru/?p=1236242",
+  "https://www.goodnewsnetwork.org/events061222/",
+  "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo#0",
+  "https://www.aljazeera.com/?t=1797923959",
+  "https://www.dw.com/en/germany-news-merz-rejects-joint-working-group-on-afd-ban/live-80273512?maca=en-rss-en-all-1573-rdf",
+  "000000a2-fd8f-11f1-92a9-958f49ad1a7d",
+  "news717050541",
+  "https://tass.ru/obschestvo/28441733",
+  "3d2df4ffa5e855066a8510e9254436e1",
+  "https://lenta.ru/news/2026/12/22/rossiyskiy-avtoklaster-zapustil-ispytaniya-alyuminievyh-profiley/",
+  "https://reasonstobecheerful.world/?p=29798",
+  "https://www.japantimes.co.jp/article/650564/",
+  "https://timesofindia.indiatimes.com/world/us/meet-cash-lee-jones-the-california-teenager-who-earned-a-4-6-gpa-completed-an-associate-degree-while-in-high-school-and-entered-stanford-at-17-with-a-220000-scholarship/articleshow/136912534.cms"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -2300,7 +2327,8 @@
   "3cd887ea25ab67fb",
   "1f38b7d31728e282",
   "784b050c8f8932e9",
-  "4ecd83ddc3313988"
+  "4ecd83ddc3313988",
+  "f35b07186c1e726a"
  ],
  "published": [
   {
@@ -3718,6 +3746,14 @@
    "score": 7.0,
    "category": "космос",
    "at": "2026-12-22T08:31:26+00:00"
+  },
+  {
+   "title": "Подросток потратил свое желание от фонда на помощь бездомным",
+   "link": "https://www.goodnewsnetwork.org/teen-make-a-wish-feeds-homeless-gofundme/",
+   "source": "Good News Network Дети",
+   "score": 10.0,
+   "category": "дети",
+   "at": "2026-12-22T09:02:15+00:00"
   }
  ],
  "published_roots": [
@@ -5780,60 +5816,68 @@
    "кора",
    "поле",
    "успе"
+  ],
+  [
+   "безд",
+   "жела",
+   "подр",
+   "помо",
+   "потр",
+   "фонд"
   ]
  ],
- "last_category": "космос",
+ "last_category": "дети",
  "served": {
-  "Smithsonian": "2026-12-22T08:31:25+00:00",
-  "My Modern Met": "2026-12-22T08:31:25+00:00",
-  "The Art Newspaper": "2026-12-22T08:31:25+00:00",
-  "Mongabay": "2026-12-22T08:31:25+00:00",
+  "Smithsonian": "2026-12-22T09:02:13+00:00",
+  "My Modern Met": "2026-12-22T09:02:13+00:00",
+  "The Art Newspaper": "2026-12-22T09:02:13+00:00",
+  "Mongabay": "2026-12-22T09:02:13+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-22T08:01:41+00:00",
-  "Colossal": "2026-12-22T08:31:25+00:00",
-  "ТАСС": "2026-12-22T08:31:25+00:00",
-  "Лента.ру": "2026-12-22T08:31:25+00:00",
-  "Hi-Tech Mail": "2026-12-22T08:31:25+00:00",
-  "Спортс.ру": "2026-12-22T08:31:25+00:00",
-  "Reasons to be Cheerful": "2026-12-22T08:31:25+00:00",
+  "Colossal": "2026-12-22T09:02:13+00:00",
+  "ТАСС": "2026-12-22T09:02:13+00:00",
+  "Лента.ру": "2026-12-22T09:02:13+00:00",
+  "Hi-Tech Mail": "2026-12-22T09:02:13+00:00",
+  "Спортс.ру": "2026-12-22T09:02:13+00:00",
+  "Reasons to be Cheerful": "2026-12-22T09:02:13+00:00",
   "Good News Network Животные": "2026-12-22T08:31:25+00:00",
-  "ESA": "2026-12-22T08:31:25+00:00",
-  "France 24": "2026-12-22T08:01:41+00:00",
-  "Times of India": "2026-12-22T08:31:25+00:00",
-  "Phys.org": "2026-12-22T08:01:41+00:00",
-  "Medical Xpress": "2026-12-22T08:01:41+00:00",
-  "Naked Science": "2026-12-22T08:01:41+00:00",
-  "Good News Network": "2026-12-22T08:01:41+00:00",
-  "BBC": "2026-12-22T08:01:41+00:00",
-  "BBC Наука": "2026-12-22T08:01:41+00:00",
-  "Al Jazeera": "2026-12-22T08:01:41+00:00",
-  "Deutsche Welle": "2026-12-22T08:01:41+00:00",
-  "BBC Sport": "2026-12-22T08:31:25+00:00",
+  "ESA": "2026-12-22T09:02:13+00:00",
+  "France 24": "2026-12-22T09:02:13+00:00",
+  "Times of India": "2026-12-22T09:02:13+00:00",
+  "Phys.org": "2026-12-22T09:02:13+00:00",
+  "Medical Xpress": "2026-12-22T09:02:13+00:00",
+  "Naked Science": "2026-12-22T09:02:13+00:00",
+  "Good News Network": "2026-12-22T09:02:13+00:00",
+  "BBC": "2026-12-22T09:02:13+00:00",
+  "BBC Наука": "2026-12-22T09:02:13+00:00",
+  "Al Jazeera": "2026-12-22T09:02:13+00:00",
+  "Deutsche Welle": "2026-12-22T09:02:13+00:00",
+  "BBC Sport": "2026-12-22T09:02:13+00:00",
   "N+1": "2026-12-22T08:31:25+00:00",
   "CBC": "2026-12-22T08:31:25+00:00",
   "ABC Australia": "2026-12-22T08:31:25+00:00",
-  "The Japan Times": "2026-12-22T08:31:25+00:00",
+  "The Japan Times": "2026-12-22T09:02:13+00:00",
   "Africanews": "2026-12-22T08:31:25+00:00",
   "Science Daily": "2026-12-22T08:31:25+00:00",
-  "NASA": "2026-12-22T08:31:25+00:00",
-  "Space.com": "2026-12-22T08:31:25+00:00",
+  "NASA": "2026-12-22T09:02:13+00:00",
+  "Space.com": "2026-12-22T09:02:13+00:00",
   "The Verge": "2026-12-22T08:31:25+00:00"
  },
  "stats": {
   "2026-12-22": {
    "Smithsonian": {
-    "seen": 2
+    "seen": 3
    },
    "My Modern Met": {
-    "seen": 2
+    "seen": 3
    },
    "The Art Newspaper": {
-    "seen": 2
+    "seen": 3
    },
    "Mongabay": {
-    "seen": 2,
-    "good": 1
+    "seen": 3,
+    "good": 2
    },
    "Good News Network Земля": {
     "seen": 2,
@@ -5841,73 +5885,75 @@
    },
    "Good News Network Дети": {
     "seen": 2,
-    "good": 2
+    "good": 2,
+    "posted": 1
    },
    "Open Culture": {
     "seen": 1
    },
    "Colossal": {
-    "seen": 2
+    "seen": 3
    },
    "ТАСС": {
-    "seen": 2,
-    "good": 1
+    "seen": 3,
+    "good": 2
    },
    "Лента.ру": {
-    "seen": 2
+    "seen": 3
    },
    "Hi-Tech Mail": {
-    "seen": 2
+    "seen": 3
    },
    "Спортс.ру": {
-    "seen": 2,
+    "seen": 3,
     "posted": 1
    },
    "Reasons to be Cheerful": {
-    "seen": 2,
-    "good": 1
+    "seen": 3,
+    "good": 2
    },
    "Good News Network Животные": {
     "seen": 2,
     "good": 1
    },
    "ESA": {
-    "seen": 2
+    "seen": 3
    },
    "France 24": {
-    "seen": 1
-   },
-   "Times of India": {
     "seen": 2
    },
+   "Times of India": {
+    "seen": 3
+   },
    "Phys.org": {
-    "seen": 1,
-    "posted": 1
+    "seen": 2,
+    "posted": 1,
+    "good": 1
    },
    "Medical Xpress": {
-    "seen": 1
+    "seen": 2
    },
    "Naked Science": {
-    "seen": 1
+    "seen": 2
    },
    "Good News Network": {
-    "seen": 1,
+    "seen": 2,
     "good": 1
    },
    "BBC": {
-    "seen": 1
+    "seen": 2
    },
    "BBC Наука": {
-    "seen": 1
+    "seen": 2
    },
    "Al Jazeera": {
-    "seen": 1
+    "seen": 2
    },
    "Deutsche Welle": {
-    "seen": 1
+    "seen": 2
    },
    "BBC Sport": {
-    "seen": 1
+    "seen": 2
    },
    "N+1": {
     "seen": 1,
@@ -5920,7 +5966,7 @@
     "seen": 1
    },
    "The Japan Times": {
-    "seen": 1
+    "seen": 2
    },
    "Africanews": {
     "seen": 1
@@ -5929,10 +5975,10 @@
     "seen": 1
    },
    "NASA": {
-    "seen": 1
+    "seen": 2
    },
    "Space.com": {
-    "seen": 1
+    "seen": 2
    },
    "The Verge": {
     "seen": 1

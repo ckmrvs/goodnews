@@ -1,26 +1,25 @@
-# Последний запуск — 22.12.2026 11:31 МСК
+# Последний запуск — 22.12.2026 12:02 МСК
 
-- собрано свежих новостей: 861
-- отсеяно: уже видели — 341, стоп-слово — 5, дубль — 23
-- дошло до оценки: 492
+- собрано свежих новостей: 853
+- отсеяно: уже видели — 318, стоп-слово — 2, дубль — 22
+- дошло до оценки: 511
 - модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 1 из 1
-- добавлено в очередь: 5
-- опубликовано: 1, осталось в запасе: 85
+- переписано неудачных текстов: 2 из 2
+- добавлено в очередь: 4
+- опубликовано: 1, осталось в запасе: 88
 
 ## Что опубликовано
 
-- **Корабль Starship успешно выполнил испытательный полёт** (Phys.org, космос) — категория «космос» по очереди
+- **Подросток потратил свое желание от фонда на помощь бездомным** (Good News Network Дети, дети) — категория «дети» по очереди
 
 ## Запас по категориям
 
-общество — 26, наука — 20, медицина — 12, технологии — 11, животные — 10, космос — 2, спорт — 2, дети — 1, природа — 1
+общество — 26, наука — 20, медицина — 12, технологии — 11, животные — 11, природа — 3, космос — 2, спорт — 2, культура — 1
 
 <details><summary>Что лежит в очереди</summary>
 
 | Оценка | Новость | Категория | Источник |
 |---:|---|---|---|
-| 10 | Подросток потратил свое желание от фонда на помощь бездомным | дети | Good News Network Дети |
 | 10 | В Колумбии выпустили в реку 19 редких крокодилов | животные | Good News Network Животные |
 | 9 | Благотворители открыли бесплатный магазин игрушек для нуждающихся семей | общество | ABC Australia |
 | 9 | Фламинго из Волгограда привыкает к впервые изготовленному в РФ протезу | животные | ТАСС |
@@ -49,6 +48,9 @@
 | 8 | Удивительный микроб питается как животное и поглощает углекислоту как растение | наука | Hi-Tech Mail |
 | 8 | В Боготе сделали улицы безопаснее с помощью дизайна | общество | Reasons to be Cheerful |
 | 8 | Африканские крысы помогают бороться с незаконной торговлей | животные | Mongabay |
+| 8 | Женщины-масаи в Танзании начали восстанавливать пастбища | природа | Mongabay |
+| 8 | В городах Великобритании вдвое снизилось загрязнение воздуха | природа | Phys.org |
+| 8 | В Екатеринбургском зоопарке пополнение: 60 новых обитателей | животные | ТАСС |
 | 7 | Паслер исполнит четыре желания школьников Свердловской области | общество | ТАСС |
 | 7 | ИИ научили точнее диагностировать редкие генетические болезни | медицина | Medical Xpress |
 | 7 | Александра Трусова рассказала о восстановлении после операции на колене | медицина | Спортс.ру |
@@ -58,8 +60,6 @@
 | 7 | Губернатор исполнил мечту ребенка, мечтавшего попасть на хоккей | общество | ТАСС |
 | 7 | Собака помогла хозяину выиграть в лотерею 83 миллиона рублей | общество | Лента.ру |
 | 7 | Индийский пенсионер добился справедливости в споре о пенсии | общество | Times of India |
-| 7 | Венгрия стала самой оптимистичной страной Европы в 2026 году по опросу Ipsos | общество | ТАСС |
-| 7 | В Крыму запустят передвижные аптеки для жителей 357 сел | медицина | ТАСС |
 
 </details>
 
@@ -67,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 10 | Teen Cancer Survivor Gives Away Make-A-Wish Wish to Help the Unhoused, Inspiring Othe | Good News Network Дети | Трогательная история о доброте и самопожертвовании подростка. |
-| 10 | Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’ | Good News Network Животные | Спасение редкого вида животных, успех экологов. |
-| 9 | Key ‘Missing Link’ Now Connects Belgium-Sized Area of Jaguar Habitat, Containing Over | Good News Network Земля | Важное экологическое событие, создание коридора для диких животных. |
-| 8 | Combatting trafficking: Giant African rats demonstrate scent detection skills at Cali | Mongabay | Позитивная история о животных, помогающих людям в важных делах. |
-| 7 | В храме Геракла обнаружили драгоценное кольцо с символом рукопожатия | N+1 | Интересная археологическая находка. |
-| 7 | В Пензе нашли способ поддержать кровообращение у ждущих пересадки сердца | ТАСС | Медицинское достижение, помощь пациентам. |
-| 6 | James Webb’s mysterious Little Red Dots may not be what we thought | Science Daily | Научная гипотеза, любопытно. |
-| 6 | NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers | NASA | Интересная просветительская выставка. |
-| 5 | The UFC fighter who also works as a paramedic | BBC Sport | Интересный факт о человеке, но не является выдающейся новостью. |
-| 5 | From London to Venice, environmentally conscious art organisations are embracing the  | The Art Newspaper | Корпоративная инициатива, не является ярким событием. |
-| 5 | Mexican President Claudia Sheinbaum Flies Commercial While Other Leaders Use Private  | My Modern Met | Нейтральная новость о стиле жизни политика. |
-| 5 | The Traveling Museum of Palestinian Nature | Reasons to be Cheerful | Культурно-просветительский проект. |
-| 5 | New brain for Galileo | ESA | Технологическое обновление спутников. |
-| 4 | Kento IIDA Renders Chance Events and Uncanny Trips in Bold Illustrations | Colossal | Культурная заметка, не является новостью. |
-| 3 | Зак Браун поддержал показ биометрии гонщиков: «Ф-1» даст фанатам почувствовать пульс  | Спортс.ру | Спортивная новость, не несущая значимого события для широкой аудитории. |
-| 3 | German, Norwegian fans bring pride to World Juniors exhibition game in Blackfalds, Al | CBC | Рядовое спортивное событие. |
-| 2 | 'Almost All' the Works at a Picasso Show at This French Chateau Were Fakes, Authoriti | Smithsonian | Криминальная хроника, мошенничество. |
-| 2 | Three capital cities peak near 40C but rain could dampen Christmas in parts of Austra | ABC Australia | Погодная сводка, негатив (экстремальная жара). |
-| 2 | Palau leader praises Takaichi on Taiwan as Tokyo offers Pacific island nation militar | The Japan Times | Политика и военная помощь. |
-| 2 | Algeria says six Chinese nationals freed after Mali kidnapping | Africanews | Криминал, похищение людей. |
-| 2 | NASA working to fix faulty cooling unit on the International Space Station | Space.com | Техническая неисправность на МКС. |
-| 2 | Congress approves warrantless surveillance — but swears change is coming | The Verge | Политика, слежка. |
-| 2 | Большинство россиян отказались от крупных покупок или перенесли их на 2027 год | Hi-Tech Mail | Экономический негатив. |
-| 2 | CM Rekha defamation case: Delhi HC gives AAP 24 hrs to take down four more posts | Times of India | Судебный скандал. |
-| 0 | Сгоревшего студента нашли без признаков жизни в российском городе | Лента.ру | Трагедия, смерть. |
+| 8 | How a Maasai women’s finance group turned to grassland restoration to hedge against d | Mongabay | Вдохновляющая история о том, как сообщество женщин восстанавливает природу для з |
+| 8 | Traffic NO<sub>2</sub> pollution has halved in UK cities in a decade | Phys.org | Хорошая новость об улучшении экологической обстановки в городах. |
+| 8 | В Екатеринбургском зоопарке за год родились около 60 детенышей | ТАСС | Милая новость о пополнении в зоопарке. |
+| 7 | Nature Has Been Talking All Along. We’re Finally Learning to Listen. | Reasons to be Cheerful | Интересный арт-проект, использующий биологические сигналы грибов. |
+| 6 | Windows 11 запустили на PlayStation 5 | Hi-Tech Mail | Любопытный технический эксперимент. |
+| 5 | Hera asteroid mission versus boulders: what next? | ESA | Научное наблюдение, но без значимого прикладного результата. |
+| 5 | NASA Looks Ahead to Moon Base Mission Control | NASA | Корпоративные планы NASA, не является свершившимся событием. |
+| 5 | On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in | Space.com | Историческая справка, не является новостью. |
+| 5 | Why artists can help us to navigate AI disruptions | The Art Newspaper | Мнение эксперта, не является новостью. |
+| 5 | Systems Entwine in Raija Jokinen’s Poetic Flax Figures | Colossal | Обзор творчества художника, не является новостью. |
+| 5 | Eames Exhibition Looks at How the Couple’s Design Thinking Transformed Our Visual Cul | My Modern Met | Анонс выставки, не является новостью. |
+| 5 | Good News in History, December 22 | Good News Network | Историческая справка, не является новостью. |
+| 4 | Did the Vikings Make It All the Way to Cuba? A Possible Shipwreck Could Reveal a Lost | Smithsonian | Любопытная историческая гипотеза, но не подтвержденный факт. |
+| 4 | Российский автокластер запустил испытания алюминиевых профилей | Лента.ру | Производственная новость, малоинтересна широкой аудитории. |
+| 3 | Patriots fight back for late win at Chiefs - NFL week 15 | BBC Sport | Рядовой спортивный результат, не является историей преодоления. |
+| 3 | Neurodevelopmental outcomes worse with early-onset and preterm late-onset hypertensiv | Medical Xpress | Медицинское исследование о негативных последствиях, не является хорошей новостью |
+| 3 | Security Council picks top official Pollard as interim UN chief | France 24 | Кадровое назначение в ООН, не является хорошей новостью для широкой аудитории. |
+| 3 | Maharashtra woman began rescue work at 12; has joined over 950 missions by 23 | Times of India | Текст не соответствует заголовку, содержит биографию другого человека. |
+| 2 | Сергей Побочий: «С 2027 по 2029 годы от спортивного тотализатора планируется привлечь | Спортс.ру | Финансовая новость, не является хорошей новостью для широкой аудитории. |
+| 2 | SpaceX successfully catches booster after Starship rocket launch | BBC Наука | дубль другой новости |
+| 2 | India bans foreigners from joining anti-government protests | BBC | Политическое ограничение, негативная новость. |
+| 2 | The German government risks losing the public on foreign policy | Al Jazeera | Политическая аналитика, негативная новость. |
+| 2 | Germany news: Merz rejects joint working group on AfD ban | Deutsche Welle | Политический скандал, негативная новость. |
+| 2 | Germany’s GCAP ambitions test Japan’s fighter deadline | The Japan Times | Военно-политическая новость, негативный контекст. |
+| 0 | Шестнадцатый полет Starship: первое возвращение всех ступеней ракеты в истории пока и | Naked Science | дубль другой новости |
 
 </details>
 
@@ -99,42 +99,42 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Good News Network Дети | 3 | 2 | 2 | 0 |
+| ТАСС | 100 | 3 | 2 | 0 |
+| Reasons to be Cheerful | 4 | 3 | 2 | 0 |
+| Mongabay | 15 | 3 | 2 | 0 |
+| Good News Network Дети | 3 | 2 | 2 | 1 |
 | N+1 | 10 | 1 | 1 | 0 |
-| ТАСС | 100 | 2 | 1 | 0 |
-| Good News Network | 8 | 1 | 1 | 0 |
-| Reasons to be Cheerful | 4 | 2 | 1 | 0 |
-| Mongabay | 15 | 2 | 1 | 0 |
+| Good News Network | 8 | 2 | 1 | 0 |
+| Phys.org | 30 | 2 | 1 | 1 |
 | Good News Network Земля | 2 | 2 | 1 | 0 |
 | Good News Network Животные | 3 | 2 | 1 | 0 |
-| Naked Science | 12 | 1 | 0 | 0 |
-| Такие дела | 1 | 0 | 0 | 0 |
-| Hi-Tech Mail | 50 | 2 | 0 | 0 |
-| Лента.ру | 200 | 2 | 0 | 0 |
-| BBC | 35 | 1 | 0 | 0 |
-| BBC Наука | 14 | 1 | 0 | 0 |
-| Al Jazeera | 25 | 1 | 0 | 0 |
-| Deutsche Welle | 20 | 1 | 0 | 0 |
+| Naked Science | 12 | 2 | 0 | 0 |
+| Такие дела | 0 | 0 | 0 | 0 |
+| Hi-Tech Mail | 50 | 3 | 0 | 0 |
+| Лента.ру | 200 | 3 | 0 | 0 |
+| BBC | 25 | 2 | 0 | 0 |
+| BBC Наука | 15 | 2 | 0 | 0 |
+| Al Jazeera | 25 | 2 | 0 | 0 |
+| Deutsche Welle | 20 | 2 | 0 | 0 |
 | CBC | 11 | 1 | 0 | 0 |
 | ABC Australia | 25 | 1 | 0 | 0 |
-| France 24 | 24 | 1 | 0 | 0 |
-| The Japan Times | 30 | 1 | 0 | 0 |
-| Times of India | 44 | 2 | 0 | 0 |
-| Africanews | 21 | 1 | 0 | 0 |
+| France 24 | 24 | 2 | 0 | 0 |
+| The Japan Times | 30 | 2 | 0 | 0 |
+| Times of India | 44 | 3 | 0 | 0 |
+| Africanews | 22 | 1 | 0 | 0 |
 | Science Daily | 5 | 1 | 0 | 0 |
-| Phys.org | 30 | 1 | 0 | 1 |
-| Medical Xpress | 30 | 1 | 0 | 0 |
-| NASA | 10 | 1 | 0 | 0 |
+| Medical Xpress | 30 | 2 | 0 | 0 |
+| NASA | 10 | 2 | 0 | 0 |
 | Science Daily Здоровье | 3 | 0 | 0 | 0 |
-| Space.com | 11 | 1 | 0 | 0 |
-| ESA | 7 | 2 | 0 | 0 |
+| Space.com | 11 | 2 | 0 | 0 |
+| ESA | 7 | 3 | 0 | 0 |
 | The Verge | 10 | 1 | 0 | 0 |
-| BBC Sport | 44 | 1 | 0 | 0 |
-| Спортс.ру | 20 | 2 | 0 | 1 |
-| Smithsonian | 9 | 2 | 0 | 0 |
+| BBC Sport | 44 | 2 | 0 | 0 |
+| Спортс.ру | 20 | 3 | 0 | 1 |
+| Smithsonian | 9 | 3 | 0 | 0 |
 | Open Culture | 2 | 1 | 0 | 0 |
-| The Art Newspaper | 4 | 2 | 0 | 0 |
-| Colossal | 10 | 2 | 0 | 0 |
-| My Modern Met | 9 | 2 | 0 | 0 |
+| The Art Newspaper | 5 | 3 | 0 | 0 |
+| Colossal | 10 | 3 | 0 | 0 |
+| My Modern Met | 9 | 3 | 0 | 0 |
 
 </details>
