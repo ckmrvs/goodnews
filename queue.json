@@ -1076,6 +1076,51 @@
   "queued_at": "2026-12-19T18:32:24+00:00"
  },
  {
+  "id": "https://www.theverge.com/?p=1060930",
+  "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+  "title_ru": "Вышел первый трейлер экранизации The Legend of Zelda",
+  "post": "В ролике к 40-летию серии показали королевство Хайрул, Трифорс и горонцев. Nintendo готовит фильм в формате лайв-экшн.",
+  "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the […]",
+  "image": "",
+  "link": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+  "source": "The Verge",
+  "lang": "en",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "40464bf58f95734f",
+  "roots": [
+   "lege",
+   "zeld",
+   "выше",
+   "трей",
+   "экра"
+  ],
+  "queued_at": "2026-12-22T14:31:33+00:00"
+ },
+ {
+  "id": "https://www.aljazeera.com/?t=1797944702",
+  "title": "Israeli students shave heads in solidarity with detained Palestinian",
+  "title_ru": "Студенты Еврейского университета в Иерусалиме побрились налысо",
+  "post": "Так учащиеся выразили солидарность с задержанным палестинским студентом Махди.",
+  "summary": "Israeli students at the Hebrew University of Jerusalem shaved their heads in solidarity with Palestinian student Mahdi",
+  "image": "",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian?traffic_source=rss",
+  "source": "Al Jazeera",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "b886bf3dd27f29c7",
+  "roots": [
+   "евре",
+   "иеру",
+   "налы",
+   "побр",
+   "студ",
+   "унив"
+  ],
+  "queued_at": "2026-12-22T14:31:33+00:00"
+ },
+ {
   "id": "5a1379d4-fe02-11f1-bce9-93e99f8d0fd7",
   "title": "Egyptologists uncover site linked to Ramses II's son",
   "title_ru": "В египетской Саккаре нашли саркофаг сына фараона Рамсеса II",
@@ -2652,55 +2697,5 @@
    "пяти"
   ],
   "queued_at": "2026-12-19T20:02:27+00:00"
- },
- {
-  "id": "https://www.sports.ru/figure-skating/1117479818-aleksandra-trusova-koleno-xorosho-sejchas-uzhe-dazhe-ne-bolno-dazhe-v-.html",
-  "title": "Александра Трусова: «Колено хорошо. Сейчас уже даже не больно, даже в аксель заходила – ничего не беспокоило»",
-  "title_ru": "Александра Трусова рассказала о восстановлении после операции на колене",
-  "post": "Двукратная чемпионка России поделилась, что успешно восстанавливается после операции на колене и уже вернулась к тренировкам.",
-  "summary": "Двукратная чемпионка России Александра Трусова рассказала о самочувствии после операции на колене, которую она перенесла три недели назад. «Что буду делать до чемпионата Европы? Пока не знаю. Давайте я приеду все-таки домой, надеюсь. Скорее всего, будет огромное количество съемок, репетиций, шоу. Но, надеюсь, хоть один день – ну вот два, надеюсь, на Новый год у меня есть, 31-е и 1-е для того, чтобы отдохнуть. Колено хорошо, все хорошо. Я уже даже толкаюсь в акселе – самое больное было. Правда, сальхов я не пробовала еще – в принципе, наверное, вот попробую дня через три, может, завтра, не знаю. И скажу уже точно. А так вот в зубцы было очень еще какое-то время больно после операции. Сейчас уже даже не больно, даже в аксель заходила – ничего не беспокоило», – сказала Трусова .",
-  "image": "",
-  "link": "https://www.sports.ru/figure-skating/1117479818-aleksandra-trusova-koleno-xorosho-sejchas-uzhe-dazhe-ne-bolno-dazhe-v-.html",
-  "source": "Спортс.ру",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "0edc7238e11565e0",
-  "roots": [
-   "аксе",
-   "алек",
-   "бесп",
-   "боль",
-   "захо",
-   "коле",
-   "ниче",
-   "сейч",
-   "трус",
-   "хоро"
-  ],
-  "queued_at": "2026-12-19T19:32:28+00:00"
- },
- {
-  "id": "news716823096",
-  "title": "Global patient data helps AI spot rare genetic disorders more accurately",
-  "title_ru": "ИИ научили точнее диагностировать редкие генетические болезни",
-  "post": "Международная команда исследователей использует глобальные данные пациентов, чтобы сделать работу искусственного интеллекта в диагностике редких генетических заболеваний более точной и инклюзивной.",
-  "summary": "Artificial intelligence can assist doctors in diagnosing rare genetic diseases. However, many of the AI systems used for this purpose have so far been developed primarily using data from European or Western populations. An international research team including researchers from the University Hospital Bonn (UKB), the University of Bonn, and the University Hospital Cologne has now shown that this can compromise diagnostic accuracy for people of other ancestral backgrounds—and that more diverse patient data can significantly improve the systems' performance. The findings have been published in the journal Nature Genetics.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/global-patient-data-he.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-global-patient-ai-rare-genetic.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "2a086aa31838cc55",
-  "roots": [
-   "accu",
-   "diso",
-   "gene",
-   "glob",
-   "help",
-   "pati"
-  ],
-  "queued_at": "2026-12-19T19:02:28+00:00"
  }
 ]

@@ -2386,7 +2386,35 @@
   "53314764-fde8-11f1-9cd6-c195f7ca1ba0",
   "https://timesofindia.indiatimes.com/india/where-have-they-all-gone-rahul-gandhi-takes-swipe-at-stalin-pawar-mayawati/articleshow/136952827.cms",
   "https://www.bbc.co.uk/sport/rugby-union/articles/crkgg9ql9j8xo#12",
-  "news717145097"
+  "news717145097",
+  "https://tass.ru/kultura/28443317",
+  "https://tass.ru/obschestvo/28443227",
+  "https://www.aljazeera.com/?t=1797946275",
+  "Lu6MhpSidBhU62R8ZW67Nn",
+  "https://www.theverge.com/?p=1060930",
+  "659731b646ed1e6b8cde7621404d1483",
+  "https://www.sports.ru/biathlon/1117485552-smolskij-o-pobede-na-kubke-mlkb-ne-tolko-za-sebya-i-stranu-srazhaeshsy.html",
+  "https://tass.ru/obschestvo/28443107",
+  "https://lenta.ru/news/2026/12/22/stalo-izvestno-o-rasprave-nad-rukovoditelem-programmy-himicheskogo-okruzheniya-irana/",
+  "https://www.goodnewsnetwork.org/?p=245201",
+  "https://timesofindia.indiatimes.com/world/pakistan/we-were-once-ahead-of-india-shehbaz-sharifs-rare-admission-on-pakistans-economic-slide-then-a-no-ones-fault-defence/articleshow/136954189.cms",
+  "http://www.africanews.com/2026/12/22/nigeria-partially-shuts-border-with-niger-as-expelled-nomads-stream-in/",
+  "https://www.bbc.co.uk/sport/tennis/articles/c6lyy7zwykpvo#1",
+  "news717145155",
+  "https://www.aljazeera.com/?t=1797944702",
+  "266c0444-fde8-11f1-b185-8f2dd8eaecc3",
+  "news717140884",
+  "https://nplus1.ru/news/2026/12/22/openai-agents-poetry-wedding",
+  "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo#1",
+  "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-all-1573-rdf",
+  "https://www.abc.net.au/news/2026-12-23/sixth-man-jailed-in-joanne-young-rape-trial/106984402",
+  "https://www.japantimes.co.jp/article/650629/",
+  "https://www.theverge.com/?p=1060896",
+  "12462cf72bf5e46f8ded1b261c5835df",
+  "https://www.sports.ru/football/1117485536-orlov-o-kerzhakove-v-politike-sasha-iz-oblasti-narod-ego-znaet-lyubit-.html",
+  "https://tass.ru/mezhdunarodnaya-panorama/28443347",
+  "https://lenta.ru/news/2026/12/22/rossiyanam-raskryli-podrobnosti-podderzhki-bezrabotnyh-i-nahodyaschihsya-pod-ugrozoy-uvolneniya/",
+  "https://timesofindia.indiatimes.com/business/india-business/sebi-announces-key-reforms-for-smes-ipo-application-size-halved-to-rs-1-lakh-single-share-trading-allowed/articleshow/136953502.cms"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -2640,7 +2668,8 @@
   "7e623a64a99d55a0",
   "d495d7953de8c258",
   "7ba7eab16d72b9d6",
-  "846fdc2ef221563f"
+  "846fdc2ef221563f",
+  "1885916872e07f47"
  ],
  "published": [
   {
@@ -4146,6 +4175,14 @@
    "score": 9.0,
    "category": "наука",
    "at": "2026-12-22T14:02:38+00:00"
+  },
+  {
+   "title": "В горах Аризоны спасли шестилетнего мальчика",
+   "link": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
+   "source": "Good News Network",
+   "score": 10.0,
+   "category": "общество",
+   "at": "2026-12-22T14:31:35+00:00"
   }
  ],
  "published_roots": [
@@ -6302,9 +6339,16 @@
    "рамс",
    "сарк",
    "фара"
+  ],
+  [
+   "ариз",
+   "гора",
+   "маль",
+   "спас",
+   "шест"
   ]
  ],
- "last_category": "наука",
+ "last_category": "общество",
  "served": {
   "Smithsonian": "2026-12-22T13:31:22+00:00",
   "My Modern Met": "2026-12-22T12:31:32+00:00",
@@ -6314,33 +6358,33 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-22T10:31:32+00:00",
   "Colossal": "2026-12-22T12:31:32+00:00",
-  "ТАСС": "2026-12-22T14:02:34+00:00",
-  "Лента.ру": "2026-12-22T14:02:34+00:00",
-  "Hi-Tech Mail": "2026-12-22T14:02:34+00:00",
-  "Спортс.ру": "2026-12-22T14:02:34+00:00",
+  "ТАСС": "2026-12-22T14:31:33+00:00",
+  "Лента.ру": "2026-12-22T14:31:33+00:00",
+  "Hi-Tech Mail": "2026-12-22T14:31:33+00:00",
+  "Спортс.ру": "2026-12-22T14:31:33+00:00",
   "Reasons to be Cheerful": "2026-12-22T09:31:44+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
-  "France 24": "2026-12-22T14:02:34+00:00",
-  "Times of India": "2026-12-22T14:02:34+00:00",
-  "Phys.org": "2026-12-22T14:02:34+00:00",
-  "Medical Xpress": "2026-12-22T14:02:34+00:00",
+  "France 24": "2026-12-22T14:31:33+00:00",
+  "Times of India": "2026-12-22T14:31:33+00:00",
+  "Phys.org": "2026-12-22T14:31:33+00:00",
+  "Medical Xpress": "2026-12-22T14:31:33+00:00",
   "Naked Science": "2026-12-22T13:01:45+00:00",
-  "Good News Network": "2026-12-22T14:02:34+00:00",
-  "BBC": "2026-12-22T14:02:34+00:00",
+  "Good News Network": "2026-12-22T14:31:33+00:00",
+  "BBC": "2026-12-22T14:31:33+00:00",
   "BBC Наука": "2026-12-22T13:31:22+00:00",
-  "Al Jazeera": "2026-12-22T14:02:34+00:00",
-  "Deutsche Welle": "2026-12-22T14:02:34+00:00",
-  "BBC Sport": "2026-12-22T14:02:34+00:00",
-  "N+1": "2026-12-22T14:02:34+00:00",
+  "Al Jazeera": "2026-12-22T14:31:33+00:00",
+  "Deutsche Welle": "2026-12-22T14:31:33+00:00",
+  "BBC Sport": "2026-12-22T14:31:33+00:00",
+  "N+1": "2026-12-22T14:31:33+00:00",
   "CBC": "2026-12-22T10:31:32+00:00",
-  "ABC Australia": "2026-12-22T14:02:34+00:00",
-  "The Japan Times": "2026-12-22T14:02:34+00:00",
-  "Africanews": "2026-12-22T14:02:34+00:00",
+  "ABC Australia": "2026-12-22T14:31:33+00:00",
+  "The Japan Times": "2026-12-22T14:31:33+00:00",
+  "Africanews": "2026-12-22T14:31:33+00:00",
   "Science Daily": "2026-12-22T08:31:25+00:00",
   "NASA": "2026-12-22T10:31:32+00:00",
-  "Space.com": "2026-12-22T13:31:22+00:00",
-  "The Verge": "2026-12-22T13:31:22+00:00"
+  "Space.com": "2026-12-22T14:31:33+00:00",
+  "The Verge": "2026-12-22T14:31:33+00:00"
  },
  "stats": {
   "2026-12-22": {
@@ -6380,20 +6424,20 @@
     "good": 1
    },
    "ТАСС": {
-    "seen": 17,
+    "seen": 19,
     "good": 4
    },
    "Лента.ру": {
-    "seen": 16,
+    "seen": 18,
     "good": 3
    },
    "Hi-Tech Mail": {
-    "seen": 17,
+    "seen": 19,
     "good": 6,
     "posted": 1
    },
    "Спортс.ру": {
-    "seen": 20,
+    "seen": 22,
     "posted": 1
    },
    "Reasons to be Cheerful": {
@@ -6410,20 +6454,20 @@
     "good": 2
    },
    "France 24": {
-    "seen": 14,
+    "seen": 15,
     "good": 3,
     "posted": 1
    },
    "Times of India": {
-    "seen": 15
+    "seen": 17
    },
    "Phys.org": {
-    "seen": 10,
+    "seen": 11,
     "posted": 1,
     "good": 4
    },
    "Medical Xpress": {
-    "seen": 13,
+    "seen": 14,
     "good": 1
    },
    "Naked Science": {
@@ -6432,28 +6476,29 @@
     "posted": 1
    },
    "Good News Network": {
-    "seen": 8,
-    "good": 5,
-    "posted": 1
+    "seen": 9,
+    "good": 6,
+    "posted": 2
    },
    "BBC": {
-    "seen": 13
+    "seen": 14
    },
    "BBC Наука": {
     "seen": 8,
     "good": 3
    },
    "Al Jazeera": {
-    "seen": 11
+    "seen": 12,
+    "good": 1
    },
    "Deutsche Welle": {
-    "seen": 11
+    "seen": 12
    },
    "BBC Sport": {
-    "seen": 16
+    "seen": 17
    },
    "N+1": {
-    "seen": 4,
+    "seen": 5,
     "good": 1
    },
    "CBC": {
@@ -6461,14 +6506,14 @@
     "good": 1
    },
    "ABC Australia": {
-    "seen": 11,
+    "seen": 12,
     "good": 1
    },
    "The Japan Times": {
-    "seen": 12
+    "seen": 13
    },
    "Africanews": {
-    "seen": 10
+    "seen": 11
    },
    "Science Daily": {
     "seen": 1
@@ -6478,12 +6523,13 @@
     "good": 1
    },
    "Space.com": {
-    "seen": 10,
+    "seen": 11,
     "good": 1,
     "posted": 1
    },
    "The Verge": {
-    "seen": 8
+    "seen": 10,
+    "good": 1
    }
   }
  },

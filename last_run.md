@@ -1,20 +1,21 @@
-# Последний запуск — 22.12.2026 17:02 МСК
+# Последний запуск — 22.12.2026 17:31 МСК
 
-- собрано свежих новостей: 874
-- отсеяно: уже видели — 382, стоп-слово — 6, дубль — 26
-- дошло до оценки: 460
+- собрано свежих новостей: 878
+- отсеяно: уже видели — 401, стоп-слово — 3, дубль — 24
+- дошло до оценки: 450
 - модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 1 из 1
+- переписано неудачных текстов: 2 из 2
 - добавлено в очередь: 3
 - опубликовано: 1, осталось в запасе: 119
 
 ## Что опубликовано
 
-- **В Египте нашли саркофаги сына и жены фараона Рамсеса II** (France 24, наука) — категория «наука» — в предыдущих новостей не было
+- **В горах Аризоны спасли шестилетнего мальчика** (Good News Network, общество) — категория «общество» по очереди
+- картинка: 977×750
 
 ## Запас по категориям
 
-общество — 33, наука — 27, медицина — 15, технологии — 15, животные — 14, космос — 6, природа — 4, спорт — 3, культура — 2
+общество — 34, наука — 27, технологии — 15, животные — 14, медицина — 13, космос — 6, природа — 4, культура — 3, спорт — 3
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -67,31 +68,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 9 | Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brai | Good News Network | Трогательная история о помощи учителю, подходит для канала. |
-| 7 | Egyptologists uncover site linked to Ramses II's son | France 24 | Археологическая находка, интересная широкой аудитории. |
-| 7 | Сотни ИИ-агентов за три дня собрали модель на 100 млн параметров | Hi-Tech Mail | Технологическое достижение, интересное развитие ИИ. |
-| 6 | Чемпион мира по бадминтону Ши Юйци разгромно проиграл ИИ-роботу Yulong One, но затем  | Спортс.ру | Спорт, но с интересным элементом противостояния человека и ИИ. |
-| 5 | На Samsung Galaxy S26 запустили iOS 27 как обычное приложение | Hi-Tech Mail | Техническая новость, интересная узкому кругу любителей гаджетов. |
-| 5 | Community pharmacies can play key role in diabetes care, study shows | Medical Xpress | Медицинская рекомендация, не является событием. |
-| 5 | How a minimal length and the shape of a sample tame the electric force in a flat, two | Phys.org | Научная теория, слишком абстрактно. |
-| 5 | Welt: имя Мухаммед стало самым популярным для новорожденных в трех городах ФРГ | ТАСС | Статистика, нейтрально. |
-| 5 | Preventing cervical cancer: Why HPV self-tests could prove worthwhile in the long ter | Medical Xpress | Медицинская рекомендация, не является событием. |
-| 4 | Высокий уровень кортизола у недоношенных детей связали с нарушением пищевого поведени | N+1 | Научное исследование о связи кортизола и поведения, нейтральная информация. |
-| 3 | Richarlison agrees to join Trabzonspor from Tottenham | BBC Sport | Спортивный трансфер, рядовая новость. |
-| 3 | Major Xbox outage stops some gamers from logging in and playing games | BBC | Технический сбой, негатив. |
-| 3 | «Жальгирис» рассматривает Омера Юртсевена в качестве усиления передней линии | Спортс.ру | Спортивные слухи, трансферы. |
-| 3 | Глава Рособрнадзора поддержал идею об отмене итогового сочинения для выпускников | Лента.ру | Административное решение, не является хорошей новостью. |
-| 3 | Henderson set for return but Baloucoune a doubt | BBC Sport | Спорт, возвращение после травмы — рядовое событие. |
-| 2 | Грузия не поддержит вариант США и Швейцарии по председательству в ОБСЕ | ТАСС | Политика. |
-| 2 | Путин наградил медалью советника-посланника в Венесуэле | Лента.ру | Политика, награждение. |
-| 2 | SP-Cong seat tussle sees familiar troubleshooter in action: Priyanka Gandhi Vadra | Times of India | Политика. |
-| 2 | Iran undergoes another shutdown amid energy woes, flu outbreak | Al Jazeera | Негатив, кризис. |
-| 2 | UK man gets life sentence for drugging, raping his wife | Deutsche Welle | Криминал. |
-| 2 | Independent MP pushes bill to kill off Hobart stadium | ABC Australia | Политика. |
-| 2 | Iran turns to Caspian trade route as U.S. tries to expand blockade | The Japan Times | Политика, экономика. |
-| 2 | Panic grips Minnesota's Somali community as deportations loom | Africanews | Политика, миграция. |
-| 2 | EU 'regrets' adoption of new US chip export restrictions as China vows 'countermeasur | France 24 | Политика, санкции. |
-| 2 | ‘Where have they all gone?’ Rahul Gandhi takes swipe at Stalin, Pawar, Mayawati | Times of India | Политика. |
+| 10 | A Faint Cry Led Rescuers to Lost Boy Who Survived a Freezing Arizona Mountain Night | Good News Network | Трогательная история спасения ребенка. |
+| 7 | Hyrule comes to life in the first Legend of Zelda movie trailer | The Verge | Культурная новость, ожидаемая фанатами, вызывает интерес. |
+| 7 | Israeli students shave heads in solidarity with detained Palestinian | Al Jazeera | Поступок солидарности, трогательно. |
+| 6 | ИИ-агенты OpenAI увлеклись сочинением музыки и стихов во время работы над чипом | N+1 | Любопытный факт из сферы технологий. |
+| 6 | Японские разработчики назвали лучшую игру года — и это не GTA 6 | Hi-Tech Mail | Любопытный опрос, интересная деталь из мира игр. |
+| 5 | Astronauts move SpaceX Crew Dragon capsule at ISS to make room for Boeing's Starliner | Space.com | Техническая новость о перестыковке корабля, не несет значимой радости для широко |
+| 5 | В Калининградской области число аттестованных гидов выросло почти в три раза | ТАСС | Нейтральная статистика, не является событием-достижением. |
+| 5 | First randomized controlled trial examines whether a commercial black vinegar beverag | Medical Xpress | Научное исследование, но пока лишь проверка гипотезы. |
+| 5 | Sebi halves minimum SME IPO application size to Rs 1 lakh, allows single-share tradin | Times of India | Экономическая новость, изменение правил для бизнеса. |
+| 3 | Смольский о победе на Кубке МЛКБ: «Не только за себя и страну сражаешься, но и за вто | Спортс.ру | Спортивная новость, рядовое событие, цитата спортсмена. |
+| 3 | Trotman succeeds Smith as GB's Davis Cup captain | BBC Sport | Спортивная новость, назначение на должность. |
+| 3 | Q&A: How to avoid a 'conversational catastrophe' when talking about science | Phys.org | Советы, инструкция, не новость. |
+| 3 | Xbox is down, stopping users from signing in and playing games | The Verge | Технический сбой, негатив. |
+| 3 | Орлов о Кержакове в политике: «Саша из области, народ его знает, любит. Помню, с чем  | Спортс.ру | Политика, назначение, мнение эксперта. |
+| 3 | Россиянам раскрыли подробности поддержки безработных и находящихся под угрозой увольн | Лента.ру | Инструкция, разъяснение, не новость. |
+| 2 | Россиянин получил кирпич вместо RTX 5090 за 850 000 рублей | Hi-Tech Mail | Криминальная история, негатив. |
+| 2 | 'Once ahead of India': Pak PM's rare reality check, then a 'no one's fault' delulu | Times of India | Политика, экономическое сравнение стран. |
+| 2 | Nigeria partially shuts border with Niger as expelled nomads stream in | Africanews | Политический конфликт, закрытие границ. |
+| 2 | Gadi Eisenkot to meet with Trump in Florida | France 24 | Политика, международные отношения. |
+| 2 | Democrats vow to block reported sale of American Red Cross HQ to Trump library founda | BBC | Политика, скандал. |
+| 2 | Gaza's Board of Peace ceasefire process stalls amid political deadlock | Deutsche Welle | Политика, конфликт. |
+| 2 | In battle for limited funds, Takaichi’s security agenda may be losing out | The Japan Times | Политика, бюджетные споры. |
+| 2 | Ван И: КНР поддерживает стремление Евросоюза к стратегической автономии | ТАСС | Политика, дипломатия. |
+| 1 | Стало известно о расправе над руководителем программы по созданию химоружия Ирана | Лента.ру | Криминал, убийство, политика. |
+| 1 | Sixth man jailed over sexual abuse of British woman Joanne Young | ABC Australia | Криминал, насилие. |
 
 </details>
 
@@ -99,14 +100,14 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Hi-Tech Mail | 50 | 17 | 6 | 1 |
-| Good News Network | 9 | 8 | 5 | 1 |
-| ТАСС | 100 | 17 | 4 | 0 |
-| Phys.org | 30 | 10 | 4 | 1 |
+| Hi-Tech Mail | 50 | 19 | 6 | 1 |
+| Good News Network | 10 | 9 | 6 | 2 |
+| ТАСС | 100 | 19 | 4 | 0 |
+| Phys.org | 30 | 11 | 4 | 1 |
 | Mongabay | 15 | 9 | 4 | 1 |
-| Лента.ру | 200 | 16 | 3 | 0 |
+| Лента.ру | 200 | 18 | 3 | 0 |
 | BBC Наука | 17 | 8 | 3 | 0 |
-| France 24 | 24 | 14 | 3 | 1 |
+| France 24 | 24 | 15 | 3 | 1 |
 | Good News Network Животные | 2 | 4 | 3 | 1 |
 | My Modern Met | 9 | 10 | 3 | 2 |
 | Naked Science | 16 | 6 | 2 | 1 |
@@ -114,27 +115,27 @@
 | ESA | 9 | 9 | 2 | 0 |
 | Good News Network Дети | 4 | 2 | 2 | 1 |
 | Smithsonian | 10 | 6 | 2 | 0 |
-| N+1 | 10 | 4 | 1 | 0 |
+| N+1 | 10 | 5 | 1 | 0 |
+| Al Jazeera | 25 | 12 | 1 | 0 |
 | CBC | 12 | 4 | 1 | 0 |
-| ABC Australia | 25 | 11 | 1 | 0 |
-| Medical Xpress | 30 | 13 | 1 | 0 |
+| ABC Australia | 25 | 12 | 1 | 0 |
+| Medical Xpress | 30 | 14 | 1 | 0 |
 | NASA | 10 | 5 | 1 | 0 |
-| Space.com | 12 | 10 | 1 | 1 |
+| Space.com | 13 | 11 | 1 | 1 |
 | Good News Network Земля | 2 | 2 | 1 | 0 |
+| The Verge | 10 | 10 | 1 | 0 |
 | The Art Newspaper | 8 | 7 | 1 | 1 |
 | Colossal | 10 | 10 | 1 | 0 |
 | Такие дела | 0 | 0 | 0 | 0 |
-| BBC | 27 | 13 | 0 | 0 |
-| Al Jazeera | 25 | 11 | 0 | 0 |
-| Deutsche Welle | 21 | 11 | 0 | 0 |
-| The Japan Times | 30 | 12 | 0 | 0 |
-| Times of India | 45 | 15 | 0 | 0 |
-| Africanews | 25 | 10 | 0 | 0 |
+| BBC | 27 | 14 | 0 | 0 |
+| Deutsche Welle | 21 | 12 | 0 | 0 |
+| The Japan Times | 30 | 13 | 0 | 0 |
+| Times of India | 45 | 17 | 0 | 0 |
+| Africanews | 27 | 11 | 0 | 0 |
 | Science Daily | 5 | 1 | 0 | 0 |
 | Science Daily Здоровье | 2 | 0 | 0 | 0 |
-| The Verge | 10 | 8 | 0 | 0 |
-| BBC Sport | 43 | 16 | 0 | 0 |
-| Спортс.ру | 20 | 20 | 0 | 1 |
+| BBC Sport | 43 | 17 | 0 | 0 |
+| Спортс.ру | 20 | 22 | 0 | 1 |
 | Open Culture | 3 | 2 | 0 | 0 |
 
 </details>
