@@ -1,20 +1,20 @@
-# Последний запуск — 22.12.2026 23:01 МСК
+# Последний запуск — 22.12.2026 23:31 МСК
 
-- собрано свежих новостей: 903
-- отсеяно: уже видели — 463, стоп-слово — 5, дубль — 16
-- дошло до оценки: 419
+- собрано свежих новостей: 907
+- отсеяно: уже видели — 474, стоп-слово — 5, дубль — 23
+- дошло до оценки: 405
 - модель: gemini-3.1-flash-lite, оценено 25
-- добавлено в очередь: 5
+- добавлено в очередь: 4
 - опубликовано: 1, осталось в запасе: 119
 
 ## Что опубликовано
 
-- **В Колумбии выпустили в реку 19 редких крокодилов** (Good News Network Животные, животные) — категория «животные» по очереди
-- картинка: 1368×750
+- **Ученые научились превращать углекислый газ в пластик** (Smithsonian, технологии) — категория «технологии» по очереди
+- картинка: 1600×1056
 
 ## Запас по категориям
 
-общество — 28, наука — 26, медицина — 19, животные — 12, технологии — 11, космос — 10, природа — 7, культура — 3, спорт — 3
+общество — 27, наука — 27, медицина — 21, животные — 12, технологии — 10, космос — 9, природа — 7, культура — 3, спорт — 3
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -37,6 +37,7 @@
 | 9 | Девятилетний мальчик отказался от подарков ради спасения собак | животные | Times of India |
 | 9 | Фламинго из Волгограда привыкает к впервые изготовленному в РФ протезу | животные | ТАСС |
 | 9 | Благотворители открыли бесплатный магазин игрушек для нуждающихся семей | общество | ABC Australia |
+| 8 | Найден способ борьбы с токсичными белками при болезни Паркинсона | медицина | Phys.org |
 | 8 | У побережья Мозамбика нашли древние затопленные леса, ставшие домом для морских обита | природа | Good News Network |
 | 8 | Бывшую ферму в Техасе превратили в природный заповедник | природа | Times of India |
 | 8 | Создан живой компьютер на основе бактерий | технологии | Science Daily |
@@ -59,7 +60,6 @@
 | 8 | В Екатеринбургском зоопарке пополнение: 60 новых обитателей | животные | ТАСС |
 | 8 | Африканские крысы помогают бороться с незаконной торговлей | животные | Mongabay |
 | 8 | В Боготе сделали улицы безопаснее с помощью дизайна | общество | Reasons to be Cheerful |
-| 8 | Удивительный микроб питается как животное и поглощает углекислоту как растение | наука | Hi-Tech Mail |
 
 </details>
 
@@ -67,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 10 | Земляне впервые смогли вернуть все ступени космической ракеты на Землю: эпоха полной  | Naked Science | Историческое достижение в освоении космоса, полная многоразовость ракеты — это п |
-| 9 | Liquid biopsy predicts cancer progression months before imaging tests | Medical Xpress | Важный медицинский прорыв, позволяющий начать лечение раньше. |
-| 9 | Targeted treatment of 'unsuitable' donor livers: Active substance improves organ func | Medical Xpress | Медицинский прорыв, спасение жизней через улучшение донорских органов. |
-| 8 | Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine L | Good News Network | Удивительная находка, показывающая устойчивость экосистем и их способность к вос |
-| 7 | "Газпром" подарил "Петергофу" изданную в 1705 году по указу Петра Первого книгу | ТАСС | Культурное событие, передача исторического наследия. |
-| 6 | Weighted octahedron and icosahedron right themselves without changing shape | Phys.org | Интересное геометрическое открытие. |
-| 5 | Почему кошки любят сидеть на ноутбуке | Hi-Tech Mail | Любопытный факт, но не новость. |
-| 5 | AI can be persuasive—especially when people think it is a human expert | Phys.org | Исследование психологии, нейтральная новость. |
-| 4 | SpaceX впервые вернула обе ступени Starship на стартовую площадку | N+1 | дубль другой новости |
-| 3 | Mathematicians challenge OpenAI to show their receipts | The Verge | Критика корпораций, отсутствие позитивного события. |
-| 3 | Man Utd consider move for England striker Toney | BBC Sport | Спортивные трансферные слухи. |
-| 3 | Сергей Козин: «С первой минуты «Зенит» задал такую агрессию, с которой мы не справили | Спортс.ру | Рядовой спортивный матч, комментарий тренера. |
-| 3 | Sam Merrill leads team effort as Cavaliers top Knicks | The Japan Times | Спортивная статистика, трансферы. |
-| 2 | Britney Spears defends Justin Timberlake amid doc backlash: 'Leave Justin alone' | CBC | Светская хроника, скандалы. |
-| 2 | Раскрыты подробности восстановления Крымского моста | Лента.ру | Политика, инфраструктура в зоне конфликта. |
-| 2 | Threat downgraded for fires near Ballarat | ABC Australia | Пожары, угроза безопасности. |
-| 2 | Wyoming ranchers faced forced easements for dam; judge dismisses lawsuit | Times of India | Судебные тяжбы, конфликты. |
-| 2 | Record-breaking El Nino to peak in January and continue driving 'extreme weather' | France 24 | Предупреждение об экстремальной погоде. |
-| 2 | EU pushes back against new US export controls on AI chips | Deutsche Welle | Политика, торговые ограничения. |
-| 2 | Guinea plans museum for ancient manuscripts but families fear losing heritage | Africanews | Конфликт интересов, опасения за наследие. |
-| 2 | Хакеры заявили о краже данных Apple и пригрозили раскрыть их | Hi-Tech Mail | Криминал, киберугрозы. |
-| 2 | Оборонный бюджет Литвы на 2027 год увеличили на €34,8 млн | ТАСС | Политика, военный бюджет. |
-| 2 | Мужчина выиграл в лотерею 2,5 миллиона рублей и оказался в больнице | Лента.ру | Негативная новость, происшествие. |
-| 1 | Israeli student says he’d rather be a Nazi than an Arab in school debate | Al Jazeera | Скандал, ненависть, политика. |
-| 1 | 'They want to traumatise a generation': Iranians tell of escalating torture and execu | BBC | Трагедия, пытки, политика. |
+| 8 | Scientists Invent a Technique That Pulls Planet-Warming Carbon Dioxide Out of the Air | Smithsonian | Инновация в экологии, превращение углекислого газа в полезный материал. |
+| 8 | Enzyme that tags proteins may help clean up toxic clumps in Parkinson's disease | Phys.org | Медицинское исследование, направленное на борьбу с болезнью Паркинсона. |
+| 7 | Researchers develop an H₂O₂- and light-triggered nanoswitch to target high-risk ather | Medical Xpress | Медицинская разработка для борьбы с атеросклерозом. |
+| 7 | 'Brainless' sea anemone reveals unexpected neural complexity around its mouth | Phys.org | Научное открытие, меняющее представление о биологии. |
+| 6 | A single cytokine pulse can switch on genes in human regulatory T cells | Medical Xpress | Научное открытие в области иммунологии, потенциально полезное для медицины. |
+| 6 | Представлен робот Uuna Tek iAuto, копирующий почерк владельца | Hi-Tech Mail | Любопытная технологическая новинка. |
+| 5 | Surreal Paintings of People With Overlapping Faces Explore the Beautiful Complexity o | My Modern Met | Культурная заметка, не является новостью о событии. |
+| 5 | На территории кампуса "Сириус" смогут жить более 5,5 тыс. студентов | ТАСС | Корпоративный анонс, планы на будущее. |
+| 5 | Historic 112-room governors' residence set for royal refurbishment | ABC Australia | Реставрация исторического здания, нейтральная новость. |
+| 5 | Malawi's gold rush offers a glint of hope amid dollar drought | Africanews | Экономическая ситуация, нейтральная новость. |
+| 3 | Of 38 judges in Supreme Court now, 9 may go on to be CJIs | Times of India | Узкоспециальная новость, не является хорошей новостью. |
+| 3 | Ipswich close to appointing England assistant Barry | BBC Sport | Спортивные трансферы, не является хорошей новостью. |
+| 3 | Imperial Brands rejects latest bid by Altria Group and Japan Tobacco | The Japan Times | Бизнес-сделка, не является хорошей новостью. |
+| 3 | GitHub отключил семь нейросетей в помощнике Copilot за неделю | ТАСС | Техническая новость об отключении сервисов. |
+| 3 | СМИ: Apple прекратила выпуск обновлений безопасности для iOS 26 | Hi-Tech Mail | Техническая новость, не является хорошей новостью. |
+| 3 | Toxic toys: Why Christmas gifts can seriously harm your children | Deutsche Welle | Предупреждение об опасности, не является хорошей новостью. |
+| 2 | Брайан Уиндхорст: «Если бы продажи кроссовок Дюрэнта действительно шли хорошо, Nike н | Спортс.ру | Спортивный бизнес, конфликт, не является хорошей новостью. |
+| 2 | Популярные препараты для похудения связали с риском незапланированной беременности | Лента.ру | Предупреждение о рисках, негативная новость. |
+| 2 | Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM | Al Jazeera | Политика. |
+| 2 | Ukrainians in 'tormented city' see life upended by Russian strikes | BBC | Военная тематика, негатив. |
+| 2 | Мостовой о словах Каманцева про фиксацию офсайда: «Поставьте нужные камеры, какие про | Спортс.ру | Скандал, критика, конфликт. |
+| 2 | «Миротворец» обвинил журналистов двух стран в поддержке России | Лента.ру | Политика, скандал. |
+| 1 | Ukraine claims first successful use of its own ballistic missile | Deutsche Welle | Военная тематика. |
+| 0 | SpaceX completes historic Starship double-catch in major breakthrough | France 24 | Дубликат новости о полете Starship, которая уже была в канале. |
+| 0 | SpaceX achieves its first double catch of massive Starship | CBC | Дубликат новости о полете Starship. |
 
 </details>
 
@@ -99,30 +99,30 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Hi-Tech Mail | 50 | 36 | 9 | 3 |
+| Hi-Tech Mail | 50 | 38 | 9 | 3 |
 | Good News Network | 11 | 11 | 8 | 2 |
-| ТАСС | 100 | 35 | 7 | 1 |
+| Phys.org | 30 | 25 | 8 | 2 |
+| ТАСС | 100 | 37 | 7 | 1 |
+| Medical Xpress | 30 | 31 | 7 | 1 |
 | Science Daily | 10 | 7 | 6 | 0 |
-| Phys.org | 30 | 23 | 6 | 2 |
-| Medical Xpress | 30 | 29 | 6 | 1 |
 | Mongabay | 20 | 14 | 6 | 2 |
 | Naked Science | 13 | 7 | 3 | 1 |
-| Лента.ру | 200 | 30 | 3 | 0 |
-| BBC Наука | 21 | 10 | 3 | 0 |
-| France 24 | 24 | 24 | 3 | 1 |
+| Лента.ру | 200 | 32 | 3 | 0 |
+| BBC Наука | 22 | 10 | 3 | 0 |
+| France 24 | 24 | 25 | 3 | 1 |
 | Good News Network Животные | 2 | 4 | 3 | 2 |
-| My Modern Met | 10 | 13 | 3 | 3 |
+| Smithsonian | 10 | 11 | 3 | 1 |
+| My Modern Met | 10 | 14 | 3 | 3 |
 | Reasons to be Cheerful | 4 | 4 | 2 | 0 |
-| ABC Australia | 25 | 22 | 2 | 0 |
-| Times of India | 44 | 33 | 2 | 0 |
+| ABC Australia | 25 | 23 | 2 | 0 |
+| Times of India | 45 | 34 | 2 | 0 |
 | NASA | 10 | 7 | 2 | 0 |
 | ESA | 8 | 9 | 2 | 0 |
-| Good News Network Дети | 4 | 2 | 2 | 1 |
-| Smithsonian | 10 | 10 | 2 | 0 |
+| Good News Network Дети | 3 | 2 | 2 | 1 |
 | N+1 | 10 | 6 | 1 | 0 |
-| Al Jazeera | 25 | 21 | 1 | 0 |
-| CBC | 18 | 10 | 1 | 0 |
-| Africanews | 30 | 21 | 1 | 0 |
+| Al Jazeera | 25 | 22 | 1 | 0 |
+| CBC | 19 | 11 | 1 | 0 |
+| Africanews | 31 | 22 | 1 | 0 |
 | Science Daily Здоровье | 5 | 1 | 1 | 0 |
 | Space.com | 18 | 16 | 1 | 1 |
 | Good News Network Земля | 2 | 2 | 1 | 1 |
@@ -130,11 +130,11 @@
 | The Art Newspaper | 10 | 9 | 1 | 1 |
 | Colossal | 10 | 13 | 1 | 0 |
 | Такие дела | 0 | 0 | 0 | 0 |
-| BBC | 24 | 23 | 0 | 0 |
-| Deutsche Welle | 24 | 21 | 0 | 0 |
-| The Japan Times | 30 | 22 | 0 | 0 |
-| BBC Sport | 38 | 27 | 0 | 0 |
-| Спортс.ру | 20 | 36 | 0 | 1 |
+| BBC | 24 | 24 | 0 | 0 |
+| Deutsche Welle | 24 | 23 | 0 | 0 |
+| The Japan Times | 30 | 23 | 0 | 0 |
+| BBC Sport | 39 | 28 | 0 | 0 |
+| Спортс.ру | 20 | 38 | 0 | 1 |
 | Open Culture | 3 | 2 | 0 | 0 |
 
 </details>
