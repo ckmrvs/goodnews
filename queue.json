@@ -1,5 +1,28 @@
 [
  {
+  "id": "news717166381",
+  "title": "Blocking amino acid breakdown in pancreatic cancer cell nuclei could help slow tumor growth",
+  "title_ru": "Ученые нашли способ замедлить рост опухолей поджелудочной железы",
+  "post": "Ученые обнаружили, как клетки рака поджелудочной железы используют питательные вещества для выживания. Блокировка этого механизма может стать ключом к созданию новых эффективных лекарств.",
+  "summary": "New research from Temple University reveals how pancreatic cancer cells repurpose nutrients to fuel their growth, opening the door to treatments that could selectively disrupt this process. Like healthy cells, cancer cells rely on nutrients to survive. But pancreatic cancer cells use some of the same machinery that healthy cells use to produce energy for a different purpose: altering gene activity to fuel their own growth.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2014/pancreaticca.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-blocking-amino-acid-breakdown-pancreatic.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "916c71a1a8c9b724",
+  "roots": [
+   "желе",
+   "заме",
+   "нашл",
+   "опух",
+   "подж",
+   "спос"
+  ],
+  "queued_at": "2026-12-22T23:59:16+00:00"
+ },
+ {
   "id": "news717177739",
   "title": "Scientists find the molecular switch behind a natural defense against Alzheimer's disease",
   "title_ru": "Ученые выяснили, как ген APOE2 защищает от болезни Альцгеймера",
@@ -112,29 +135,6 @@
    "тайн"
   ],
   "queued_at": "2026-12-22T18:18:26+00:00"
- },
- {
-  "id": "https://www.goodnewsnetwork.org/?p=244967",
-  "title": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
-  "title_ru": "Школьники собрали деньги для учительницы, чей муж борется с раком",
-  "post": "Трое пятиклассников организовали продажу горячего шоколада, чтобы поддержать свою учительницу, чей муж борется с онкологическим заболеванием. Ребятам удалось собрать более 4500 долларов, которые пойдут на нужды семьи педагога.",
-  "summary": "Three fifth graders raised more than $4,500 for their teacher’s family with a hot chocolate stand. On the first day of school at Polk Elementary School in Ogden, Utah, teacher Melissa Port told her class that her husband, Jeremie, had been diagnosed with a grade 3 astrocytoma, a form of brain cancer, KSL reported. The […]",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "5ba2c8be1830a64b",
-  "roots": [
-   "боре",
-   "день",
-   "рако",
-   "собр",
-   "учит",
-   "школ"
-  ],
-  "queued_at": "2026-12-22T14:02:34+00:00"
  },
  {
   "id": "https://naked-science.ru/?p=1236326",
@@ -364,6 +364,95 @@
    "givi"
   ],
   "queued_at": "2026-12-21T05:32:13+00:00"
+ },
+ {
+  "id": "d479136e0009f3967e8e8859d521b96c",
+  "title": "Сиэтл доверил свои светофоры ИИ от Google",
+  "title_ru": "Сиэтл доверил управление светофорами искусственному интеллекту",
+  "post": "Нейросеть оптимизировала работу 44 светофоров, что позволило сократить пробки и сэкономить тысячи литров топлива. Теперь система сама выявляет сбои, не дожидаясь жалоб от водителей.",
+  "summary": "Нейросеть перенастроила 44 светофора в городе, сэкономив водителям 43 000 галлонов использованного топлива в год. Выявлять неккорректно работающие светофоры в Сиэтле теперь будет нейросеть. Раньше починка одного из них начиналась с чьей-то жалобы. Потом инженерам приходилось самим ехать на перекресток и изучать его. Теперь город использует ИИ Google, который прочесывает данные о поездках и находит светофоры, отнимающие время у участников движения. На данный момент, это привело к перенастройке 44 перекрестков, где водители, по сообщениям, стали делать на 10% меньше остановок. Инструмент под названием Green Light не требует новых камер или датчиков на улицах. Вместо этого он использует анонимизированные данные о движении из Google Maps, чтобы видеть, где машины постоянно останавливаются. Когда система находит сигнал, который можно улучшить, она предлагает решение инженерам города. Это может быть сокращение красной фазы в тихие часы или синхронизация нескольких светофоров, чтобы водители попадали с зеленого на зеленый. Решение, стоит ли предложение внимания, остается за специалистами. Если идея им нравится, Google говорит, что изменение можно внести всего за пять минут. По данным GeekWire, вся эта перенастройка экономит водителям Сиэтла около 86 000 часов в год. Цифра кажется огромной, пока не узнаешь, что эти перекрестки видят около 104 миллионов поездок в год. В пересчете на одну поездку выходит примерно три секунды. За рулем этого, скорее всего, не заметишь, но город и Google оценивают дополнительную экономию примерно в 43 000 галлонов топлива в год.",
+  "image": "https://resizer.mail.ru/p/ace73428-0187-50df-b4f1-58ff535a69b1/AQAKGTpt8hpBZoKxEFOh7zUGSeBnnCjQfMbplHxVPP1K8dRwy4kkKxptjGfCojmD6JWKbkH_Ss3QUX7MFyTMffaopOM.jpg",
+  "link": "https://hi-tech.mail.ru/news/164262-sietl-doveril-svoi-svetofory-ii-ot-google/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 8.0,
+  "fingerprint": "7451a0f296b0ca78",
+  "roots": [
+   "дове",
+   "инте",
+   "иску",
+   "свет",
+   "сиэт",
+   "упра"
+  ],
+  "queued_at": "2026-12-22T23:59:16+00:00"
+ },
+ {
+  "id": "https://tass.ru/kultura/28444433",
+  "title": "Эрмитаж в 3,5 раза расширил экспозицию искусства модерна",
+  "title_ru": "Эрмитаж расширил экспозицию искусства модерна",
+  "post": "В музее открылись три новых зала, где представлено искусство эпохи модерна. Экспозиция стала в 3,5 раза масштабнее, позволяя посетителям увидеть больше уникальных работ.",
+  "summary": "Для посетителей откроют три новых зала",
+  "image": "",
+  "link": "https://tass.ru/kultura/28444433",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "культура",
+  "score": 8.0,
+  "fingerprint": "c57e7da10ad38eee",
+  "roots": [
+   "иску",
+   "моде",
+   "расш",
+   "эрми"
+  ],
+  "queued_at": "2026-12-22T23:59:16+00:00"
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-23/alexander-the-great-aristotle-ancient-greek-mosaic-discovery/107530780",
+  "title": "Archaeologists uncover mosaic at site where Aristotle taught Alexander the Great",
+  "title_ru": "Археологи нашли мозаику в месте, где преподавал Аристотель",
+  "post": "Археологи обнаружили древнюю мозаику возрастом 2400 лет. Считается, что она была создана в том самом месте, где Аристотель обучал Александра Македонского.",
+  "summary": "Archaeologists uncover a 2,400-year-old mosaic described as the largest and one of the most beautiful artworks from the period.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/616dd4969ad694cca13b6dcb1f9c6ea8?impolicy=wcms_crop_resize&cropH=462&cropW=821&xPos=0&yPos=601&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-23/alexander-the-great-aristotle-ancient-greek-mosaic-discovery/107530780",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "887f750e41b21791",
+  "roots": [
+   "арис",
+   "архе",
+   "мест",
+   "моза",
+   "нашл",
+   "преп"
+  ],
+  "queued_at": "2026-12-22T23:59:16+00:00"
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-23/meet-the-givers-who-love-helping-others/107526816",
+  "title": "Meet the 'givers' who share how helping others helps them",
+  "title_ru": "Как помощь другим делает людей счастливее",
+  "post": "Исследование подтвердило, что помощь другим — от заготовки дров до ухода за животными — приносит огромную пользу и самим добровольцам, улучшая их эмоциональное состояние.",
+  "summary": "Whether it's helping to chop firewood, caring for wildlife, or volunteering with a food relief charity, the benefits of helping others are wide-reaching.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/9d1c9e9ce5969e1bbe01d57f03152c72?impolicy=wcms_crop_resize&cropH=2490&cropW=4427&xPos=1049&yPos=804&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-23/meet-the-givers-who-love-helping-others/107526816",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "0c8f62ed9ab79bce",
+  "roots": [
+   "дела",
+   "друг",
+   "люде",
+   "помо",
+   "счас"
+  ],
+  "queued_at": "2026-12-22T23:59:16+00:00"
  },
  {
   "id": "https://timesofindia.indiatimes.com/world/uk/a-derbyshire-council-fenced-an-81-year-old-woman-off-from-a-path-she-had-used-to-reach-her-garden-gate-for-59-years-a-tribunal-backed-her-right-of-way-and-has-now-ordered-the-council-to-pay-her-32810/articleshow/136937732.cms",
@@ -1445,6 +1534,96 @@
    "пост"
   ],
   "queued_at": "2026-12-21T04:02:31+00:00"
+ },
+ {
+  "id": "news717162122",
+  "title": "Giant galaxies may grow in popcorn-like bursts, radio images suggest",
+  "title_ru": "Астрономы сравнили рост гигантских галактик с попкорном",
+  "post": "Астрономы выяснили, что крупные галактики растут не равномерно, а резкими скачками. Этот процесс ученые сравнили с тем, как лопаются зерна попкорна в микроволновке.",
+  "summary": "An international team of astronomers, led by emeritus professor George Miley of Leiden Observatory, has discovered that large galaxies grow in bursts. In a paper published in Astronomy & Astrophysics, they compare these growth spurts to popcorn popping.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/leiden-astronomers-we.jpg",
+  "link": "https://phys.org/news/2026-12-giant-galaxies-popcorn-radio-images.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "5ebf7dbefda37e02",
+  "roots": [
+   "астр",
+   "гала",
+   "гига",
+   "попк",
+   "срав"
+  ],
+  "queued_at": "2026-12-22T23:59:16+00:00"
+ },
+ {
+  "id": "news717161641",
+  "title": "Three time crystals on a chip lock into a shared rhythm",
+  "title_ru": "Три временных кристалла на чипе начали работать в едином ритме",
+  "post": "Исследователи из PDI и CAB-IB выяснили, что кристаллы способны чувствовать друг друга. Направление их вращения теперь можно настраивать с помощью мощности лазера.",
+  "summary": "A time crystal is matter that never comes to rest: It keeps oscillating in a steady rhythm, even though nothing drives it in that rhythm. In 2024, researchers at the Paul-Drude-Institut für Festkörperelektronik (PDI) and the Centro Atómico Bariloche and Instituto Balseiro (CAB-IB) created such a time crystal on a semiconductor chip. Now the same team has placed multiple time crystals close to one another and watched what happens when they meet. The time crystals sense each other and pull each other into a shared rhythm, and the laser power decides how their rotations align.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/abstract-painting-of-a.jpg",
+  "link": "https://phys.org/news/2026-12-crystals-chip-rhythm.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "abd83af599a7e5e9",
+  "roots": [
+   "врем",
+   "един",
+   "крис",
+   "нача",
+   "рабо",
+   "ритм"
+  ],
+  "queued_at": "2026-12-22T23:31:29+00:00"
+ },
+ {
+  "id": "news717162721",
+  "title": "Noninvasive liver assessment at time of screening colonoscopy is feasible, effective",
+  "title_ru": "Состояние печени можно проверять во время колоноскопии",
+  "post": "Согласно исследованию в American Journal of Gastroenterology, такой метод позволяет находить скрытые патологии без лишних визитов к врачу. Пациенты положительно оценили возможность пройти комплексное обследование за один раз.",
+  "summary": "Opportunistic liver assessment at the time of screening colonoscopy is feasible and well accepted, and it identifies previously undetected liver disease, according to a study published in the December issue of the American Journal of Gastroenterology.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/noninvasive-liver-asse.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-noninvasive-liver-screening-colonoscopy-feasible.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "ae50194148281ca8",
+  "roots": [
+   "врем",
+   "коло",
+   "можн",
+   "пече",
+   "пров",
+   "сост"
+  ],
+  "queued_at": "2026-12-22T23:31:29+00:00"
+ },
+ {
+  "id": "news717177422",
+  "title": "Language and toolmaking may share a common evolutionary origin in the brain",
+  "title_ru": "Язык и создание инструментов могли развиваться вместе",
+  "post": "Исследователи предположили, что навыки речи и создание сложных инструментов развивались в мозге параллельно. Это открытие помогает лучше понять этапы эволюции человеческого интеллекта.",
+  "summary": "For decades, scientists have debated whether two hallmarks of human cognitive evolution—language and complex toolmaking—evolved together or separately in the brain.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/language-and-toolmakin.jpg",
+  "link": "https://phys.org/news/2026-12-language-toolmaking-common-evolutionary-brain.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "70c0eb626bd3d721",
+  "roots": [
+   "вмес",
+   "инст",
+   "могл",
+   "разв",
+   "созд"
+  ],
+  "queued_at": "2026-12-22T23:00:03+00:00"
  },
  {
   "id": "fd3a233147e9efe94d86067395665236",
@@ -2530,185 +2709,5 @@
    "черв"
   ],
   "queued_at": "2026-12-21T22:32:15+00:00"
- },
- {
-  "id": "https://timesofindia.indiatimes.com/city/gurgaon/a-gurgaon-woman-buys-rs-85-91-lakh-commercial-property-in-m3m-broadway-waits-nearly-22-months-for-refund-after-allotment-cancellation-consumer-panel-orders-developers-to-pay-9-interest-rs-6-40-lakh-refund-and-rs-1-55-lakh-compensation/articleshow/136923809.cms",
-  "title": "Gurgaon woman wins Rs 7.95 lakh relief after 22-month wait for cancelled property refund",
-  "title_ru": "Женщина добилась возврата денег за недвижимость через суд",
-  "post": "Жительница индийского города Гургаон добилась справедливости после почти двух лет споров с застройщиком. Комиссия обязала компанию вернуть деньги за отмененную сделку с недвижимостью и выплатить проценты за задержку.",
-  "summary": "A Gurgaon commission ordered developers to pay interest after they delayed refunding a buyer whose commercial-unit allotment they had cancelled. Anita paid Rs 40.89 lakh but missed instalments when she could not secure the proposed bank loan. The developers cancelled her allotment in October 2023 and returned Rs 31.86 lakh in August 2025 after deductions. The commission also awarded Rs 1 lakh compensation and Rs 55,000 in litigation costs.",
-  "image": "https://static.toiimg.com/photo/msid-136925193,imgsize-1212222.cms",
-  "link": "https://timesofindia.indiatimes.com/city/gurgaon/a-gurgaon-woman-buys-rs-85-91-lakh-commercial-property-in-m3m-broadway-waits-nearly-22-months-for-refund-after-allotment-cancellation-consumer-panel-orders-developers-to-pay-9-interest-rs-6-40-lakh-refund-and-rs-1-55-lakh-compensation/articleshow/136923809.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "0fcd206caf3dd9fc",
-  "roots": [
-   "возв",
-   "дене",
-   "доби",
-   "женщ",
-   "недв"
-  ],
-  "queued_at": "2026-12-21T21:32:25+00:00"
- },
- {
-  "id": "https://tass.ru/obschestvo/28440433",
-  "title": "В Нижнем Новгороде запустили проект \"Семейный аэропорт\"",
-  "title_ru": "",
-  "post": "В нижегородском аэропорту открыли пространство для комфортного ожидания рейсов. Теперь пассажиры с детьми могут воспользоваться приоритетной регистрацией, бесплатными колясками и круглосуточной комнатой матери и ребенка.",
-  "summary": "Он включает приоритетную регистрацию на рейс, помощь с багажом, бесплатный прокат детских колясок, круглосуточную комнату матери и ребенка и другое",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28440433",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "81fc72a7bf023c84",
-  "roots": [
-   "аэро",
-   "запу",
-   "нижн",
-   "новг",
-   "прое",
-   "семе"
-  ],
-  "queued_at": "2026-12-21T21:02:31+00:00"
- },
- {
-  "id": "3f1715035f7dd8814038a064760a02d6",
-  "title": "Крошечный оболочник помог по-новому взглянуть на размножение и старение",
-  "title_ru": "Морское существо помогло ученым в изучении старения",
-  "post": "Ученые обнаружили морское существо, способное еженедельно обновлять репродуктивную систему. Изучение этого процесса может помочь в поиске способов борьбы с возрастным бесплодием у людей.",
-  "summary": "Это пятисантиметровое морское существо каждую неделю отращивает новые половые органы. И может подсказать, почему стареет репродуктивная система человека. Один из возможных ключей к пониманию возрастного бесплодия человека ученые обнаружили на морском дне. В центре внимания исследователей оказался крошечный (не более 5 см) беспозвоночный организм ботриллус Шлосера (Botryllus schlosseri) из класса асцидий (Ascidiacea) семейства оболочников (Tunicata). Он способен каждую неделю заново формировать половые органы, а его стволовые клетки могут помочь разобраться, почему с возрастом ухудшается репродуктивная функция. Результаты исследования опубликованы в журнале Nature Communications. Оболочники — группа морских животных, которая считается ближайшей к позвоночным среди ныне живущих беспозвоночных. По оценке исследователей, человек разделяет с этими существами около 75% генов. Они живут колониями на морском дне, размножаются как половым, так и бесполым путем и отличаются необычайно быстрым обновлением поколений. Но главное их достоинство для науки — необычная репродуктивная система. Каждую неделю — новые половые органы В отличие от млекопитающих, у которых половые железы формируются еще на эмбриональной стадии, ботриллусы постоянно обновляют их в течение жизни. Каждую неделю колония проходит очередной цикл бесполого размножения и выращивает новые поколения организмов. В одной колонии одновременно существуют три поколения: взрослые особи, первичные почки и более молодые вторичные почки. Стволовые клетки зародышевой линии мигрируют между ними и становятся источником новых половых органов.",
-  "image": "https://resizer.mail.ru/p/90552870-d835-5295-a5f4-1395f19b7210/AQAKiFv_mxSPdRCMncf302IZtqvDTG4N-S2HpPYSQ1SZFITCnGOpnGGdtkSEP8_Pwh1YA_H2-rLIIbbho_3PmVpgv3U.jpg",
-  "link": "https://hi-tech.mail.ru/news/164144-kroshechnyj-obolochnik-pomog-po-novomu-vzglyanut-na-razmnozhenie-i-starenie/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "ce3541244b4bdf05",
-  "roots": [
-   "изуч",
-   "морс",
-   "помо",
-   "стар",
-   "суще"
-  ],
-  "queued_at": "2026-12-21T21:02:31+00:00"
- },
- {
-  "id": "news717078102",
-  "title": "Lifestyle guidance before treatment helps atrial fibrillation patients recover faster",
-  "title_ru": "Lifestyle-сопровождение помогает пациентам быстрее восстанавливаться",
-  "post": "Исследование показало, что персональное сопровождение и рекомендации по образу жизни помогают людям с мерцательной аритмией быстрее возвращаться к привычной активности после терапии.",
-  "summary": "Climbing the stairs again without worries. Shopping without immediately running out of breath. Or regaining confidence in your own body. For people with atrial fibrillation, this can take time after treatment. Research at Catharina Hospital shows that patients who received personal lifestyle guidance began to feel noticeably better within just a few months.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/lifestyle-guidance-bef.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-lifestyle-guidance-treatment-atrial-fibrillation.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "7377f486342123e8",
-  "roots": [
-   "life",
-   "быст",
-   "восс",
-   "паци",
-   "помо",
-   "сопр"
-  ],
-  "queued_at": "2026-12-21T21:02:31+00:00"
- },
- {
-  "id": "news717058253",
-  "title": "Extinct human relative Homo naledi offers a new clue to the evolution of upright walking",
-  "title_ru": "Ученые раскрыли секрет прямохождения древних людей",
-  "post": "Исследование останков Homo naledi помогло ученым лучше понять, как древние люди учились ходить на двух ногах. Это открытие раскрывает важные детали эволюции нашего вида.",
-  "summary": "Standing upright and walking on two legs is an evolutionary marvel that requires tightly coordinated collaboration between muscles and bones. Billions of people today share this ability, and so did one of our extinct human relatives, Homo naledi. Discovered in 2013 in South Africa's Rising Star Cave system, in Gauteng province's Cradle of Humankind, this archaic human species lived between 335,000 and 236,000 years ago, during the Middle Pleistocene.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/extinct-human-relative.jpg",
-  "link": "https://phys.org/news/2026-12-extinct-human-homo-naledi-clue.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "22d9e5ef159342d6",
-  "roots": [
-   "древ",
-   "люде",
-   "прям",
-   "раск",
-   "секр"
-  ],
-  "queued_at": "2026-12-21T20:32:19+00:00"
- },
- {
-  "id": "news717177422",
-  "title": "Language and toolmaking may share a common evolutionary origin in the brain",
-  "title_ru": "Язык и создание инструментов могли развиваться вместе",
-  "post": "Исследователи предположили, что навыки речи и создание сложных инструментов развивались в мозге параллельно. Это открытие помогает лучше понять этапы эволюции человеческого интеллекта.",
-  "summary": "For decades, scientists have debated whether two hallmarks of human cognitive evolution—language and complex toolmaking—evolved together or separately in the brain.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/language-and-toolmakin.jpg",
-  "link": "https://phys.org/news/2026-12-language-toolmaking-common-evolutionary-brain.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "70c0eb626bd3d721",
-  "roots": [
-   "вмес",
-   "инст",
-   "могл",
-   "разв",
-   "созд"
-  ],
-  "queued_at": "2026-12-22T23:00:03+00:00"
- },
- {
-  "id": "news717161641",
-  "title": "Three time crystals on a chip lock into a shared rhythm",
-  "title_ru": "Три временных кристалла на чипе начали работать в едином ритме",
-  "post": "Исследователи из PDI и CAB-IB выяснили, что кристаллы способны чувствовать друг друга. Направление их вращения теперь можно настраивать с помощью мощности лазера.",
-  "summary": "A time crystal is matter that never comes to rest: It keeps oscillating in a steady rhythm, even though nothing drives it in that rhythm. In 2024, researchers at the Paul-Drude-Institut für Festkörperelektronik (PDI) and the Centro Atómico Bariloche and Instituto Balseiro (CAB-IB) created such a time crystal on a semiconductor chip. Now the same team has placed multiple time crystals close to one another and watched what happens when they meet. The time crystals sense each other and pull each other into a shared rhythm, and the laser power decides how their rotations align.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/abstract-painting-of-a.jpg",
-  "link": "https://phys.org/news/2026-12-crystals-chip-rhythm.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "abd83af599a7e5e9",
-  "roots": [
-   "врем",
-   "един",
-   "крис",
-   "нача",
-   "рабо",
-   "ритм"
-  ],
-  "queued_at": "2026-12-22T23:31:29+00:00"
- },
- {
-  "id": "news717162721",
-  "title": "Noninvasive liver assessment at time of screening colonoscopy is feasible, effective",
-  "title_ru": "Состояние печени можно проверять во время колоноскопии",
-  "post": "Согласно исследованию в American Journal of Gastroenterology, такой метод позволяет находить скрытые патологии без лишних визитов к врачу. Пациенты положительно оценили возможность пройти комплексное обследование за один раз.",
-  "summary": "Opportunistic liver assessment at the time of screening colonoscopy is feasible and well accepted, and it identifies previously undetected liver disease, according to a study published in the December issue of the American Journal of Gastroenterology.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/noninvasive-liver-asse.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-noninvasive-liver-screening-colonoscopy-feasible.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "ae50194148281ca8",
-  "roots": [
-   "врем",
-   "коло",
-   "можн",
-   "пече",
-   "пров",
-   "сост"
-  ],
-  "queued_at": "2026-12-22T23:31:29+00:00"
  }
 ]
