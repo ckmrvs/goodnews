@@ -1,5 +1,30 @@
 [
  {
+  "id": "https://naked-science.ru/?p=1236403",
+  "title": "Земляне впервые смогли вернуть все ступени космической ракеты на Землю: эпоха полной многоразовости началась",
+  "title_ru": "SpaceX впервые вернула обе ступени ракеты Starship на стартовую площадку",
+  "post": "Впервые в истории вторую ступень ракеты Starship удалось поймать манипуляторами прямо на стартовой площадке после полета. Это важный шаг к созданию полностью многоразовых космических систем, что значительно удешевит полеты в будущем.",
+  "summary": "Сегодня, 22 декабря 2026 года, в 22.46 по Москве вторую ступень Starship поймали манипуляторы Мехазиллы на космодроме Старбейз. Более чем двадцатичасовой полет второй ступени закончился безупречным маневром посадки. Начало эре полной многоразовости в космосе положено. А в перспективе SpaceX хочет, чтобы каждый Starship за карьеру делал не меньше 20 тысяч космических полетов. Целями для них послужат не только околоземные группировки дата-центров для нейросетей или Starlink, но и колонии на Луне и Марсе.",
+  "image": "https://naked-science.ru/wp-content/uploads/2026/12/photo_2026-12-22_22-55-04.jpg",
+  "link": "https://naked-science.ru/article/cosmonautics/zemlyane-vpervye-smogli-vernut-vse",
+  "source": "Naked Science",
+  "lang": "ru",
+  "category": "космос",
+  "score": 10.0,
+  "fingerprint": "a5c749a9b751e054",
+  "roots": [
+   "spac",
+   "star",
+   "верн",
+   "впер",
+   "площ",
+   "раке",
+   "стар",
+   "ступ"
+  ],
+  "queued_at": "2026-12-22T20:01:45+00:00"
+ },
+ {
   "id": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
   "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
   "title_ru": "Найден способ очистки мозга от бляшек при Альцгеймере",
@@ -23,25 +48,51 @@
   "queued_at": "2026-12-22T19:01:42+00:00"
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=245009",
-  "title": "Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’",
-  "title_ru": "В Колумбии выпустили в реку 19 редких крокодилов",
-  "post": "В Колумбии в дикую природу выпустили 19 взрослых особей оринокского крокодила. Это событие, названное «чудом на Ориноко», стало важным шагом в восстановлении популяции одного из самых редких видов рептилий в мире.",
-  "summary": "One of the world’s most endangered reptiles has been given a massive chance to reestablish itself in the wild, as Colombian authorities have released 19 adult Orinoco crocodiles back into the mighty river. Calling it the “Miracle on the Orinoco,” it was the first-ever reintroduction of large, sexually mature animals weighing more than 550 pounds […] The post Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’ appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
-  "source": "Good News Network Животные",
+  "id": "news717167461",
+  "title": "Liquid biopsy predicts cancer progression months before imaging tests",
+  "title_ru": "Анализ крови научились предсказывать развитие рака за месяцы до появления симптомов",
+  "post": "Новый метод анализа крови позволяет выявить признаки прогрессирования рака легких и груди за несколько месяцев до того, как изменения станут видны на снимках. Это дает врачам ценное время для корректировки терапии.",
+  "summary": "A blood test known as a liquid biopsy can identify signs of resistance to treatment for metastatic lung and breast cancer months before disease progression appears on imaging tests. In patients with lung cancer, this early warning came about five months in advance. In breast cancer cases, detection occurred up to nine months in advance. The results come from a study conducted at Hospital Sírio-Libanês in São Paulo, Brazil, and published in Cancer Medicine.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/liquid-biopsy-predicts.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-liquid-biopsy-cancer-months-imaging.html",
+  "source": "Medical Xpress",
   "lang": "en",
-  "category": "животные",
-  "score": 10.0,
-  "fingerprint": "f61f3c3001178df9",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "f43612a2ba7817c3",
   "roots": [
-   "выпу",
-   "колу",
-   "крок",
-   "редк"
+   "анал",
+   "кров",
+   "меся",
+   "науч",
+   "появ",
+   "пред",
+   "разв",
+   "симп"
   ],
-  "queued_at": "2026-12-22T08:31:25+00:00"
+  "queued_at": "2026-12-22T20:01:45+00:00"
+ },
+ {
+  "id": "news717167281",
+  "title": "Targeted treatment of 'unsuitable' donor livers: Active substance improves organ function prior to transplantation",
+  "title_ru": "Ученые научились восстанавливать донорские органы перед пересадкой",
+  "post": "Ученые из Вены разработали метод восстановления донорских печени, которые ранее считались непригодными для пересадки. Специальная терапия улучшает функции органа, что дает шанс пациентам, ожидающим трансплантацию.",
+  "summary": "The demand for donor organs is high; around 1 in 5 patients dies while waiting for a liver transplant. The results of a study by a research team at MedUni Vienna now open up new prospects: Donor livers that are initially classified as unsuitable for transplantation following an examination outside the body could have their function improved through targeted treatment with the active substance norucholic acid. The research is published in the journal eBioMedicine.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/targeted-treatment-of-1.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-treatment-unsuitable-donor-livers-substance.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "55d85119995144b8",
+  "roots": [
+   "восс",
+   "доно",
+   "науч",
+   "орга",
+   "пере"
+  ],
+  "queued_at": "2026-12-22T20:01:45+00:00"
  },
  {
   "id": "fd8b2225a2338dc5e73be7789caa3bbe",
@@ -338,6 +389,32 @@
    "givi"
   ],
   "queued_at": "2026-12-21T05:32:13+00:00"
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245220",
+  "title": "Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life",
+  "title_ru": "У побережья Мозамбика нашли древние затопленные леса, ставшие домом для морских обитателей",
+  "post": "У побережья Мозамбика обнаружили древние леса, которые тысячи лет назад ушли под воду. Сейчас эти затопленные участки стали «торфяными рифами», где кипит жизнь, а уровень биоразнообразия сопоставим с коралловыми рифами.",
+  "summary": "Ancient forests that grew on the coast of Mozambique thousands of years ago have been found again beneath the sea, where they now teem with marine life at similar levels of biodiversity to coral reefs. The discovery raises the question of how many more of these hidden “peat reefs” exist around the world’s coastlines, how […] The post Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "f1cbbc0fa0aa21af",
+  "roots": [
+   "домо",
+   "древ",
+   "зато",
+   "моза",
+   "морс",
+   "нашл",
+   "обит",
+   "побе",
+   "став"
+  ],
+  "queued_at": "2026-12-22T20:01:45+00:00"
  },
  {
   "id": "https://timesofindia.indiatimes.com/world/us/a-texas-county-opened-a-poor-farm-on-this-land-in-1893-and-auctioned-it-in-1937-to-a-family-who-moved-in-a-mothers-dying-wish-has-now-turned-its-25-acres-into-a-public-nature-preserve/articleshow/136924269.cms",
@@ -1188,6 +1265,30 @@
    "пост"
   ],
   "queued_at": "2026-12-21T04:02:31+00:00"
+ },
+ {
+  "id": "https://tass.ru/kultura/28444081",
+  "title": "\"Газпром\" подарил \"Петергофу\" изданную в 1705 году по указу Петра Первого книгу",
+  "title_ru": "Газпром подарил Петергофу редкую книгу петровских времен",
+  "post": "«Газпром» передал музею-заповеднику «Петергоф» редкое издание 1705 года. Книга, выпущенная по указу Петра I, содержит сотни уникальных эмблем с подписями на восьми языках того времени.",
+  "summary": "В ней есть 840 изображений-эмблем с подписями на восьми языках",
+  "image": "",
+  "link": "https://tass.ru/kultura/28444081",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "cc10c7b83a37dd7a",
+  "roots": [
+   "врем",
+   "газп",
+   "книг",
+   "пете",
+   "петр",
+   "пода",
+   "редк"
+  ],
+  "queued_at": "2026-12-22T20:01:45+00:00"
  },
  {
   "id": "e09250afb593d523fc06e269c185a6c7",
@@ -2613,92 +2714,5 @@
    "поже"
   ],
   "queued_at": "2026-12-21T12:17:05+00:00"
- },
- {
-  "id": "10051f040301c87af30fa41712d6a827",
-  "title": "Стул, две корзины и подставные покупатели: как в супермаркете появилась тележка",
-  "title_ru": "История появления тележки в супермаркете",
-  "post": "Первые тележки в супермаркетах появились в 1937 году, но покупатели не сразу оценили новинку. Чтобы приучить людей к удобству, владельцу магазина пришлось нанимать актеров, которые демонстративно использовали их в торговом зале.",
-  "summary": "В 1937 году в супермаркете Оклахома-Сити появилась тележка, собранная из складного стула и двух проволочных корзин. Но клиенты были от нее не в восторге. Тогда владелец магазина нанял подставных покупателей, которые демонстративно катали тележки по залу. И это сработало: тележка не просто прижилась, но и изменила сам способ покупок и заметно увеличила средний чек. Сегодня тележка стоит у входа любого супермаркета, и никто не спрашивает, зачем она нужна. Но так было не всегда. В супермаркетах США тридцатых годов были только плетеные корзины, и они задавали покупателю жесткое правило: сколько можешь унести в руках, столько и купишь. Первым на это обратил внимание предприниматель Силван Голдман. Он понял, что если убрать этот предел, покупать будут намного больше. Тяжелая ноша До появления самообслуживания покупки за покупателя собирал специальный человек по списку. В 1916 году Кларенс Сондерс открыл в Мемфисе Piggly Wiggly : покупатель входил через турникет, сам обходил четыре ряда с 605 товарами и возвращался на кассу. Формат прижился: к 1932 году сеть выросла до 2660 магазинов. Но вся система держалась на корзине, которую покупатель нес в руках. Нельзя было унести из магазина больше товаров, чем она вмещала. Стул с корзиной Силван Голдман владел в Оклахоме сетью Humpty Dumpty первым обратил внимание на этот предел: «Когда у домохозяйки наполнялась корзина, ей становилось тяжело ее нести, и она переставала покупать», - объяснял он. - «Я подумал: если бы мы давали покупателю две корзины и оставляли одну руку свободной, мы бы продавали значительно больше». Однажды вечером в 1936 году он посмотрел на складной стул и прикинул: корзину можно положить на сиденье, а к ножкам приделать колеса. Механик магазина Фред Янг помог собрать первый образец. Деревянные ножки сломались под грузом, и второй образец собрали на металлическом стуле: рама, две проволочные корзины, одна над другой. 4 июня 1937 года тележки появились в магазинах, а в газетах вышла реклама : «Ново! Сенсационно! Больше не нужно носить корзины».",
-  "image": "https://resizer.mail.ru/p/5959db39-b27a-50f5-9c57-2aa7d58b8c8b/AQAKMvLKnM4Tk1Ro6IXl2WvUzwRkFF8YwrkbuN4ULxhvzf02DnDNKimKWh6gsKC8ARSs7wv_VgY4Aj4RXLbS07Oe9m0.png",
-  "link": "https://hi-tech.mail.ru/articles/163891-istoriya-supermarketnoj-telezhki/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "cbe5f41963c414ae",
-  "roots": [
-   "исто",
-   "появ",
-   "супе",
-   "теле"
-  ],
-  "queued_at": "2026-12-21T12:13:07+00:00"
- },
- {
-  "id": "578ea1c7b74c7e1142022be1d91b7dae",
-  "title": "Жители Урала увидели яркий болид: вспышка была сравнима со светом Луны",
-  "title_ru": "Жители Урала увидели яркий болид",
-  "post": "Жители Урала стали свидетелями полета яркого болида, вспышка от которого была видна даже при свете дня. Астрономы подтвердили, что объект пролетел над регионом, вызвав большой интерес у очевидцев.",
-  "summary": "Астроном учебной обсерватории УрФУ Владилен Санакоев рассказал, что очевидцы наблюдали редкое явление: болид летел на север и, вероятно, оказался почти над городом Серовом. Яркий болид пролетел в небе над Уралом утром в понедельник, 21 декабря: его заметили жители Челябинска и Екатеринбурга, пишет 74.RU. Камеры и очевидцы зафиксировали объект около 06:58 по местному времени. «Сегодня в 06:58, похоже, метеорит упал, в конце вспыхнул зеленым», — рассказал Дмитрий из Челябинска. «Утром к нам прилетел гость из космоса, в 6:58», — поделился пользователь под псевдонимом Джонни. В Екатеринбурге вспышку заметили тоже, причем она была ярче, чем в Челябинске. «Я отчетливо своими глазами видел, скорее всего, метеорит. Он упал в северном направлении. Очень интересно, что это», — поделился читатель с коллегами из E1.RU. Зеленый оттенок, который заметили на записях, астроном связал со свечением кислорода: оно возникает при высоком нагреве из-за сжатия воздуха перед летящим телом. Скорость такого тела составляет несколько десятков километров в секунду. В октябре в небе над Челябинском уже видели светящийся шар: тогда ученые предположили, что это была третья ступень китайской ракеты.",
-  "image": "https://resizer.mail.ru/p/8a13f76b-e507-560a-bf58-6ff776e16c67/AQAKkIBJ4GdJuiNUfPJI_3Rd8yLH2qUE1m4efwRGLWl8KT1SnthRHaFtAAR0PcVxOmga337ekwMHczlKt-mxb0sZ63I.jpg",
-  "link": "https://hi-tech.mail.ru/news/164048-zhiteli-urala-uvideli-yarkij-bolid-vspyshka-byla-sravnima-so-svetom-luny/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "8cd7bfb8681a28fb",
-  "roots": [
-   "боли",
-   "жите",
-   "увид",
-   "урал",
-   "ярки"
-  ],
-  "queued_at": "2026-12-21T12:13:07+00:00"
- },
- {
-  "id": "news716721650",
-  "title": "Turning physical activity into power for wearable health monitoring",
-  "title_ru": "Носимые гаджеты смогут заряжаться от движений человека",
-  "post": "Ученые разработали систему, которая преобразует энергию движения человека в электричество для работы носимых датчиков здоровья. Это позволит устройствам работать без подзарядки от сети.",
-  "summary": "What if exercising could not only improve your health but also generate the electricity needed to monitor it? Researchers led by Distinguished Professor Zong-Hong Lin at National Taiwan University's Department of Biomedical Engineering have developed a wearable sensing system that brings this idea a step closer to reality. The findings are published in Advanced Science.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/turning-physical-activ.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-physical-power-wearable-health.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "3aa6ca398b476c8d",
-  "roots": [
-   "гадж",
-   "движ",
-   "заря",
-   "носи",
-   "смог",
-   "чело"
-  ],
-  "queued_at": "2026-12-21T11:46:53+00:00"
- },
- {
-  "id": "https://timesofindia.indiatimes.com/legal/news/insurer-rejected-widows-rs-37-5-lakh-claim-after-her-husband-died-of-tongue-cancer-citing-non-disclosure-of-pre-existing-disease-andhra-pradesh-consumer-commission-finds-no-proof-of-suppression-orders-full-refund-with-rs-60000-compensation/articleshow/136919905.cms",
-  "title": "Widow wins Rs 37.5 lakh claim after insurer fails to prove husband hid tongue cancer",
-  "title_ru": "Вдова добилась выплаты страховки через суд",
-  "post": "Комиссия по защите прав потребителей обязала страховую компанию выплатить компенсацию вдове. Страховщик пытался отказать в выплате, утверждая, что супруг скрыл диагноз, но доказательств этому не нашлось.",
-  "summary": "An Andhra Pradesh consumer commission ordered Niva Bupa to pay a widow her Rs 37.50 lakh insurance claim. The insurer had rejected it, alleging her husband concealed tongue cancer before coverage began. But the commission found no sufficient proof of deliberate nondisclosure. It awarded six percent interest, Rs 50,000 compensation and Rs 10,000 legal costs, payable within 45 days. Related bank and individual claims were dismissed.",
-  "image": "https://static.toiimg.com/photo/msid-136920248,imgsize-1279466.cms",
-  "link": "https://timesofindia.indiatimes.com/legal/news/insurer-rejected-widows-rs-37-5-lakh-claim-after-her-husband-died-of-tongue-cancer-citing-non-disclosure-of-pre-existing-disease-andhra-pradesh-consumer-commission-finds-no-proof-of-suppression-orders-full-refund-with-rs-60000-compensation/articleshow/136919905.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "e465fb532248ab0a",
-  "roots": [
-   "вдов",
-   "выпл",
-   "доби",
-   "стра"
-  ],
-  "queued_at": "2026-12-21T11:46:53+00:00"
  }
 ]
