@@ -140,7 +140,8 @@ RESPONSE_SCHEMA = {
                     "category": {"type": "string"},
                     "duplicate_of": {"type": "integer", "nullable": True},
                 },
-                "required": ["i", "score", "why"],
+                # title_ru и post обязательны: иначе модель молча пропускает перевод
+                "required": ["i", "score", "why", "category", "post", "title_ru"],
             },
         }
     },
@@ -377,12 +378,24 @@ def rewrite(failed: list) -> None:
             "responseSchema": REWRITE_SCHEMA,
         },
     }
-    try:
-        resp = _request(payload, api_key, (MODEL_USED or [config.LLM_MODEL])[-1])
-        parts = resp["candidates"][0]["content"]["parts"]
-        items = _extract_json("".join(p.get("text", "") for p in parts)).get("items", [])
-    except (OSError, ValueError, KeyError, IndexError, TypeError) as e:
-        print(f"  ! переписать тексты не вышло ({type(e).__name__})")
+    items = None
+    first = (MODEL_USED or [config.LLM_MODEL])[-1]
+    models = [first] + [m for m in config.LLM_FALLBACK_MODELS if m != first]
+    for model in models:
+        try:
+            resp = _request(payload, api_key, model)
+            parts = resp["candidates"][0]["content"]["parts"]
+            items = _extract_json("".join(p.get("text", "") for p in parts)).get("items", [])
+            break
+        except urllib.error.HTTPError as e:
+            text = e.read().decode("utf-8", "replace") if e.fp else ""
+            print(f"  ! переписать тексты не вышло ({model}, HTTP {e.code}): "
+                  f"{' '.join(text.split())[:200]}")
+            if e.code in (401, 403, 429):
+                return       # ключ или квота — другие модели не помогут
+        except (OSError, ValueError, KeyError, IndexError, TypeError) as e:
+            print(f"  ! переписать тексты не вышло ({model}, {type(e).__name__})")
+    if items is None:
         return
     for item in items:
         try:
