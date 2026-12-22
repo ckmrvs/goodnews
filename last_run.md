@@ -1,26 +1,27 @@
-# Последний запуск — 22.12.2026 14:01 МСК
+# Последний запуск — 22.12.2026 14:31 МСК
 
-- собрано свежих новостей: 861
-- отсеяно: уже видели — 334, стоп-слово — 2, дубль — 22
-- дошло до оценки: 503
+- собрано свежих новостей: 862
+- отсеяно: уже видели — 334, стоп-слово — 6, дубль — 20
+- дошло до оценки: 502
 - модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 1 из 1
-- добавлено в очередь: 3
-- опубликовано: 1, осталось в запасе: 104
+- переписано неудачных текстов: 2 из 2
+- добавлено в очередь: 5
+- опубликовано: 1, осталось в запасе: 108
 
 ## Что опубликовано
 
-- **Система GuideDot помогает незрячим людям находить общественные туалеты** (My Modern Met, технологии) — категория «технологии» по очереди
+- **Франция возвращает культурные ценности африканским странам** (The Art Newspaper, культура) — категория «культура» по очереди
 
 ## Запас по категориям
 
-общество — 30, наука — 24, медицина — 13, технологии — 13, животные — 12, космос — 4, природа — 3, культура — 3, спорт — 2
+общество — 31, наука — 26, медицина — 13, технологии — 13, животные — 13, космос — 5, природа — 3, спорт — 2, культура — 2
 
 <details><summary>Что лежит в очереди</summary>
 
 | Оценка | Новость | Категория | Источник |
 |---:|---|---|---|
 | 10 | В Колумбии выпустили в реку 19 редких крокодилов | животные | Good News Network Животные |
+| 10 | В Лос-Анджелесе построили крупнейший в мире экодук над десятиполосной трассой | животные | My Modern Met |
 | 9 | Благотворители открыли бесплатный магазин игрушек для нуждающихся семей | общество | ABC Australia |
 | 9 | Фламинго из Волгограда привыкает к впервые изготовленному в РФ протезу | животные | ТАСС |
 | 9 | Девятилетний мальчик отказался от подарков ради спасения собак | животные | Times of India |
@@ -31,6 +32,7 @@
 | 9 | Найден антибиотик против устойчивого туберкулеза | медицина | Hi-Tech Mail |
 | 9 | Рисунки детей превратили в праздничную иллюминацию | общество | Good News Network |
 | 9 | Бобры вернулись в поместье Касл-Ховард | животные | BBC Наука |
+| 9 | В Египте нашли саркофаги сына и жены фараона Рамсеса II | наука | France 24 |
 | 8 | Овечкин вместе с фанатами «Вашингтона» собрал почти 700 игрушек меньше чем за час в р | общество | Спортс.ру |
 | 8 | Жильцы многоквартирного дома создали дружное сообщество, похожее на деревню | общество | ABC Australia |
 | 8 | На Камчатке в краевую детскую больницу поступило 118 единиц оборудования | медицина | ТАСС |
@@ -55,11 +57,9 @@
 | 8 | В городах Великобритании вдвое снизилось загрязнение воздуха | природа | Phys.org |
 | 8 | В Екатеринбургском зоопарке пополнение: 60 новых обитателей | животные | ТАСС |
 | 8 | Астрономы объяснили природу самой яркой красной новой звезды | наука | Naked Science |
-| 8 | Франция возвращает культурные ценности африканским странам | культура | The Art Newspaper |
 | 8 | Миссия Hera отправится к новому астероиду | космос | ESA |
 | 8 | Искусственные мышцы для роботов из силикона | технологии | Hi-Tech Mail |
 | 8 | Россиянка сняла фильм на вершине Эвереста и попала в Книгу рекордов | общество | Лента.ру |
-| 8 | Ученые воссоздали звуки лесов юрского периода | наука | Mongabay |
 
 </details>
 
@@ -67,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | Россиянка в одиночку сняла фильм на вершине Эвереста и попала в Книгу рекордов | Лента.ру | Вдохновляющая история личного достижения и рекорда. |
-| 8 | We now know what the Jurassic era sounded like | Mongabay | Увлекательное научное открытие, позволяющее услышать звуки прошлого. |
-| 7 | New tissue culture method sheds light on how trees make wood | Phys.org | Интересное научное открытие о механизмах жизни древних растений. |
-| 6 | Meta Muses can now talk to each other | The Verge | Технологическая новость о развитии ИИ-агентов. |
-| 5 | Weight-loss drugs trim costs and racial gaps, while surgery lasts longer | Medical Xpress | Сравнение методов лечения, носит информационный характер, не является радостной  |
-| 5 | Artemis solar wing controller tested in Europe | ESA | Техническое испытание оборудования, нейтральная новость. |
-| 5 | Good News in History, December 21 | Good News Network | Астрономическое явление, но подано как историческая справка. |
-| 5 | Sunlit Reads and Relaxing Beverages Glow in Leah Gardner’s Luminous Paintings | Colossal | Обзор творчества художника, нейтральная новость. |
-| 4 | WWE выпустила официальную игру в Roblox с известными рестлерами | Hi-Tech Mail | Корпоративный анонс игры, не является значимым событием. |
-| 3 | The Arsenal youngster stepping out of his comfort zone to make a name for himself | BBC Sport | Обычная спортивная заметка о карьере игрока, не является выдающимся событием. |
-| 3 | Learn To Draw a Winter Wonderland by Hand When You Sketch Snowy Architecture | My Modern Met | Инструкция по рисованию, не является новостью. |
-| 3 | Why Canada is asking citizens to keep cash on hand | BBC | Предупреждение о киберугрозах, не является хорошей новостью. |
-| 3 | How to watch the Ursid meteor shower | BBC Наука | Инструкция по наблюдению за метеорами, не является новостью. |
-| 3 | Червоткин о победе в «разделке»: «Доволен состоянием и лыжами. На последнем круге пос | Спортс.ру | Рядовая спортивная победа, не является выдающимся событием для широкой аудитории |
-| 3 | Lyon overlooked again as Australia call up Murphy | BBC Sport | Спортивная новость о составе команды, не является хорошей новостью. |
-| 2 | Депутат Милонов о переходе в Азию: «Пусть лучше наши там играют, чем вообще не играют | Спортс.ру | Политическая дискуссия о спорте, не является хорошей новостью. |
-| 2 | SpaceX will try to recover Starship upper stage today, wrapping up epic double-catch  | Space.com | дубль другой новости |
-| 2 | Adelaide United sacks men's head coach | ABC Australia | Увольнение тренера — рядовое событие в спорте, не является хорошей новостью. |
-| 2 | Путин наградил президента Туркмении орденом Почета | ТАСС | Политическое событие, не подходит для канала с хорошими новостями. |
-| 2 | The EU or Moscow? How Armenia's proposed referendums could reshape its geopolitical t | France 24 | Политическая новость о референдумах и геополитике. |
-| 2 | Bill to reduce Lower House seats nears passage after Senate debate | The Japan Times | Политическая новость о законодательных изменениях. |
-| 2 | 'They were making reels to mock me': PM Modi hits out at Congress, SP over Trump carp | Times of India | Политический скандал и обмен колкостями между политиками. |
-| 2 | Is Japan’s $410bn defence overhaul aimed at countering China? | Al Jazeera | Военная новость о наращивании оборонного бюджета. |
-| 2 | Germany: Two arrested over plot to attack weapons factory | Deutsche Welle | Криминальная новость о предотвращении теракта. |
-| 2 | Somalia accuses foreign powers of trying to undermine national security | Africanews | Политическое обвинение, конфликтная тема. |
+| 10 | World’s Largest Wildlife Crossing Opens in Los Angeles Over a 10-Lane Freeway | My Modern Met | Отличная новость: экология, спасение животных, инфраструктура. |
+| 9 | New archeological discovery in Egypt | France 24 | Важное археологическое открытие. |
+| 8 | 'Extraordinary response' as charity raises £13m to save historic estate | BBC Наука | Благотворительность, спасение исторического наследия. |
+| 7 | Hera closes in on worldlet in motion | ESA | Космическая миссия, детальные снимки. |
+| 7 | Mixing two elements activates the idle surface of an atomically thin catalyst | Phys.org | Научное открытие в области химии и энергетики. |
+| 5 | OpenAI shuts down AI model after it created virtual world for 'wedding' | BBC | Любопытный случай с ИИ, но не прорыв. |
+| 5 | Many times, many ways: How Berlin says 'Merry Christmas' | Deutsche Welle | Культурная заметка, не новость. |
+| 5 | Hubble watches a star explode / Space photo of the day for Dec. 21, 2026 | Space.com | Красивое фото, но рядовое событие для астрономии. |
+| 5 | In Nine U.K. Cities, Nan Goldin’s Intimate Photos Loom Over the Streets | Colossal | Культурная акция, не новость. |
+| 4 | Ten of the best exhibitions of 2026 and one of the worst (spoiler, it was at Tate) | The Art Newspaper | Обзор выставок, не является новостью о событии. |
+| 4 | В России подешевел популярный деликатес | Лента.ру | Нет конкретики, кликбейт-заголовок. |
+| 3 | Карлос Алькарас: «Больше всего хочу выиграть Кубок Дэвиса и Олимпиаду» | Спортс.ру | Рядовые спортивные амбиции и цитаты игрока. |
+| 3 | Injured Lawlor can be 'better than before' | BBC Sport | Рядовая новость о восстановлении спортсмена после травмы. |
+| 3 | 'Which direction they want to go': Selectors' 'thinking' questioned after Samson omis | Times of India | Спортивная аналитика, состав команды. |
+| 3 | The limitations of using large, publicly available databases for studying delirium | Medical Xpress | Узкоспециальное научное исследование. |
+| 3 | Court slaps vegetable supplier with $12m fine after 'egregious' cartel conduct | ABC Australia | Новость о штрафе за картельный сговор. |
+| 3 | The Philippines is planning more than 80 offshore wind farms. Fishers are alarmed | Mongabay | Экологический конфликт, протест. |
+| 3 | The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas | The Verge | Рекламная акция, скидки. |
+| 3 | Лука Дончич верит, что выдержит свой энергозатратный стиль игры благодаря новой диете | Спортс.ру | Спортивная диета и тренировки. |
+| 3 | Patriots beat Chiefs after dramatic late touchdown | BBC Sport | Рядовой спортивный результат. |
+| 2 | Блогеры спрятали AirTag на британском авианосце и пытались продать координаты Китаю | Hi-Tech Mail | Криминал, скандал, угроза безопасности. |
+| 2 | Путин наградил Фетисова орденом "За заслуги перед Отечеством" I степени | ТАСС | Политика и награждения. |
+| 2 | Japan says U.S. chip curbs could hurt other nations’ sovereignty | The Japan Times | Политика, торговые ограничения. |
+| 2 | Iran to refer UAE to UN Security Council over official’s claim on strikes | Al Jazeera | Политика, международный конфликт. |
+| 2 | Burundi opposition leader Agathon Rwasa files final appeal over election ban | Africanews | Политика, выборы. |
 
 </details>
 
@@ -100,41 +100,41 @@
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
 | Good News Network | 7 | 6 | 4 | 1 |
-| Hi-Tech Mail | 50 | 7 | 3 | 0 |
-| Mongabay | 15 | 6 | 3 | 0 |
+| Hi-Tech Mail | 50 | 8 | 3 | 0 |
+| Phys.org | 30 | 5 | 3 | 1 |
+| Mongabay | 15 | 7 | 3 | 0 |
 | Good News Network Животные | 3 | 4 | 3 | 1 |
-| ТАСС | 100 | 7 | 2 | 0 |
+| ТАСС | 99 | 8 | 2 | 0 |
 | Reasons to be Cheerful | 4 | 4 | 2 | 0 |
-| Phys.org | 30 | 4 | 2 | 1 |
+| BBC Наука | 17 | 6 | 2 | 0 |
+| France 24 | 24 | 6 | 2 | 0 |
+| ESA | 9 | 8 | 2 | 0 |
 | Good News Network Дети | 3 | 2 | 2 | 1 |
+| My Modern Met | 10 | 8 | 2 | 1 |
 | N+1 | 10 | 3 | 1 | 0 |
 | Naked Science | 14 | 4 | 1 | 1 |
-| Лента.ру | 200 | 7 | 1 | 0 |
-| BBC Наука | 16 | 5 | 1 | 0 |
+| Лента.ру | 200 | 8 | 1 | 0 |
 | CBC | 12 | 4 | 1 | 0 |
-| France 24 | 24 | 5 | 1 | 0 |
 | NASA | 10 | 5 | 1 | 0 |
-| ESA | 9 | 7 | 1 | 0 |
 | Good News Network Земля | 2 | 2 | 1 | 0 |
 | Smithsonian | 9 | 4 | 1 | 0 |
-| The Art Newspaper | 6 | 5 | 1 | 0 |
-| Colossal | 10 | 7 | 1 | 0 |
-| My Modern Met | 10 | 7 | 1 | 1 |
+| The Art Newspaper | 7 | 6 | 1 | 1 |
+| Colossal | 10 | 8 | 1 | 0 |
 | Такие дела | 0 | 0 | 0 | 0 |
-| BBC | 25 | 6 | 0 | 0 |
-| Al Jazeera | 25 | 5 | 0 | 0 |
-| Deutsche Welle | 21 | 5 | 0 | 0 |
-| ABC Australia | 25 | 4 | 0 | 0 |
-| The Japan Times | 30 | 6 | 0 | 0 |
-| Times of India | 45 | 7 | 0 | 0 |
-| Africanews | 23 | 4 | 0 | 0 |
+| BBC | 25 | 7 | 0 | 0 |
+| Al Jazeera | 25 | 6 | 0 | 0 |
+| Deutsche Welle | 21 | 6 | 0 | 0 |
+| ABC Australia | 25 | 5 | 0 | 0 |
+| The Japan Times | 30 | 7 | 0 | 0 |
+| Times of India | 45 | 8 | 0 | 0 |
+| Africanews | 23 | 5 | 0 | 0 |
 | Science Daily | 5 | 1 | 0 | 0 |
-| Medical Xpress | 30 | 6 | 0 | 0 |
+| Medical Xpress | 30 | 7 | 0 | 0 |
 | Science Daily Здоровье | 3 | 0 | 0 | 0 |
-| Space.com | 11 | 5 | 0 | 0 |
-| The Verge | 10 | 4 | 0 | 0 |
-| BBC Sport | 41 | 7 | 0 | 0 |
-| Спортс.ру | 20 | 8 | 0 | 1 |
+| Space.com | 11 | 6 | 0 | 0 |
+| The Verge | 10 | 5 | 0 | 0 |
+| BBC Sport | 41 | 9 | 0 | 0 |
+| Спортс.ру | 20 | 10 | 0 | 1 |
 | Open Culture | 3 | 2 | 0 | 0 |
 
 </details>

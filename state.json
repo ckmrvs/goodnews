@@ -2204,7 +2204,38 @@
   "https://www.theverge.com/?p=1060822",
   "https://www.thisiscolossal.com/?p=480330",
   "https://www.sports.ru/skiing/1117485153-chervotkin-o-pobede-v-razdelke-dovolen-sostoyaniem-i-lyzhami-na-posled.html",
-  "https://www.bbc.co.uk/sport/cricket/articles/c6lyylrkzxmgo#1"
+  "https://www.bbc.co.uk/sport/cricket/articles/c6lyylrkzxmgo#1",
+  "https://nplus1.ru/news/2026/12/22/medical-radiation-parkinson",
+  "https://tass.ru/proisshestviya/28442505",
+  "https://tass.ru/proisshestviya/28442487",
+  "https://tass.ru/proisshestviya/28442449",
+  "https://www.aljazeera.com/?t=1797929362",
+  "https://www.sports.ru/football/1117485156-evra-o-brunu-on-slishkom-xorosh-dlya-etogo-myu-no-mne-ne-nravitsya-ego.html",
+  "https://www.sports.ru/tennis/1117485124-karlos-alkaras-bolshe-vsego-xochu-vyigrat-kubok-devisa-i-olimpiadu.html",
+  "https://www.bbc.co.uk/sport/football/articles/cm6225xwgew3o#12",
+  "https://www.theartnewspaper.com/2026/12/22/best-exhibitions-of-2026-and-one-of-the-worst",
+  "b6a03b95b740490153038a1d6ac68e25",
+  "https://tass.ru/sport/28442531",
+  "https://lenta.ru/news/2026/12/22/v-rossii-podeshevel-populyarnyy-delikates/",
+  "https://www.bbc.co.uk/news/articles/c85yy395w999o#0",
+  "b99e87c2-fde9-11f1-b382-21b24abb2c6a",
+  "https://www.japantimes.co.jp/article/650634/",
+  "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/which-direction-they-want-to-go-in-ex-india-cricketer-questions-selectors-thinking-as-samson-left-out-of-t20i-squad/articleshow/136948647.cms",
+  "news717079681",
+  "dataobject_161825",
+  "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o#1",
+  "https://www.aljazeera.com/?t=1797930586",
+  "https://www.dw.com/en/many-times-many-ways-how-berlin-says-merry-christmas/a-80271164?maca=en-rss-en-all-1573-rdf",
+  "https://www.abc.net.au/news/rural/2026-12-22/perfection-fresh-to-pay12-million-for-vegetable-cartel/107528654",
+  "http://www.africanews.com/2026/12/21/burundi-opposition-leader-agathon-rwasa-files-final-appeal-over-election-ban/",
+  "news717080941",
+  "5Bn9B72eGUx2aZ3a8kyqh4",
+  "https://news.mongabay.com/?p=339711",
+  "https://www.theverge.com/?p=1060237",
+  "https://www.thisiscolossal.com/?p=480296",
+  "https://mymodernmet.com/?p=863243",
+  "https://www.sports.ru/basketball/1117485181-luka-donchich-uveren-chto-vyderzhit-svoj-energozatratnyj-stil-igry-bla.html",
+  "https://www.bbc.co.uk/sport/american-football/videos/cwp995ymzlv9o#3"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -2452,7 +2483,8 @@
   "4d400c24506bda6a",
   "e03d65b8436b8f78",
   "cd9434b0a9297d14",
-  "d3e921f1b8733453"
+  "d3e921f1b8733453",
+  "dc3bc24c344b6f34"
  ],
  "published": [
   {
@@ -3910,6 +3942,14 @@
    "score": 9.0,
    "category": "технологии",
    "at": "2026-12-22T11:01:46+00:00"
+  },
+  {
+   "title": "Франция возвращает культурные ценности африканским странам",
+   "link": "https://www.theartnewspaper.com/2026/12/21/the-best-new-law-of-2026-frances-long-awaited-heritage-restitution-legislation",
+   "source": "The Art Newspaper",
+   "score": 8.0,
+   "category": "культура",
+   "at": "2026-12-22T11:31:33+00:00"
   }
  ],
  "published_roots": [
@@ -6017,45 +6057,53 @@
    "помо",
    "сист",
    "туал"
+  ],
+  [
+   "афри",
+   "возв",
+   "куль",
+   "стра",
+   "фран",
+   "ценн"
   ]
  ],
- "last_category": "технологии",
+ "last_category": "культура",
  "served": {
   "Smithsonian": "2026-12-22T09:31:44+00:00",
-  "My Modern Met": "2026-12-22T11:01:44+00:00",
-  "The Art Newspaper": "2026-12-22T10:01:42+00:00",
-  "Mongabay": "2026-12-22T11:01:44+00:00",
+  "My Modern Met": "2026-12-22T11:31:30+00:00",
+  "The Art Newspaper": "2026-12-22T11:31:30+00:00",
+  "Mongabay": "2026-12-22T11:31:30+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-22T10:31:32+00:00",
-  "Colossal": "2026-12-22T11:01:44+00:00",
-  "ТАСС": "2026-12-22T11:01:44+00:00",
-  "Лента.ру": "2026-12-22T11:01:44+00:00",
-  "Hi-Tech Mail": "2026-12-22T11:01:44+00:00",
-  "Спортс.ру": "2026-12-22T11:01:44+00:00",
+  "Colossal": "2026-12-22T11:31:30+00:00",
+  "ТАСС": "2026-12-22T11:31:30+00:00",
+  "Лента.ру": "2026-12-22T11:31:30+00:00",
+  "Hi-Tech Mail": "2026-12-22T11:31:30+00:00",
+  "Спортс.ру": "2026-12-22T11:31:30+00:00",
   "Reasons to be Cheerful": "2026-12-22T09:31:44+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
-  "ESA": "2026-12-22T11:01:44+00:00",
-  "France 24": "2026-12-22T11:01:44+00:00",
-  "Times of India": "2026-12-22T11:01:44+00:00",
-  "Phys.org": "2026-12-22T11:01:44+00:00",
-  "Medical Xpress": "2026-12-22T11:01:44+00:00",
+  "ESA": "2026-12-22T11:31:30+00:00",
+  "France 24": "2026-12-22T11:31:30+00:00",
+  "Times of India": "2026-12-22T11:31:30+00:00",
+  "Phys.org": "2026-12-22T11:31:30+00:00",
+  "Medical Xpress": "2026-12-22T11:31:30+00:00",
   "Naked Science": "2026-12-22T10:31:32+00:00",
   "Good News Network": "2026-12-22T11:01:44+00:00",
-  "BBC": "2026-12-22T11:01:44+00:00",
-  "BBC Наука": "2026-12-22T11:01:44+00:00",
-  "Al Jazeera": "2026-12-22T11:01:44+00:00",
-  "Deutsche Welle": "2026-12-22T11:01:44+00:00",
-  "BBC Sport": "2026-12-22T11:01:44+00:00",
+  "BBC": "2026-12-22T11:31:30+00:00",
+  "BBC Наука": "2026-12-22T11:31:30+00:00",
+  "Al Jazeera": "2026-12-22T11:31:30+00:00",
+  "Deutsche Welle": "2026-12-22T11:31:30+00:00",
+  "BBC Sport": "2026-12-22T11:31:30+00:00",
   "N+1": "2026-12-22T10:31:32+00:00",
   "CBC": "2026-12-22T10:31:32+00:00",
-  "ABC Australia": "2026-12-22T11:01:44+00:00",
-  "The Japan Times": "2026-12-22T11:01:44+00:00",
-  "Africanews": "2026-12-22T11:01:44+00:00",
+  "ABC Australia": "2026-12-22T11:31:30+00:00",
+  "The Japan Times": "2026-12-22T11:31:30+00:00",
+  "Africanews": "2026-12-22T11:31:30+00:00",
   "Science Daily": "2026-12-22T08:31:25+00:00",
   "NASA": "2026-12-22T10:31:32+00:00",
-  "Space.com": "2026-12-22T11:01:44+00:00",
-  "The Verge": "2026-12-22T11:01:44+00:00"
+  "Space.com": "2026-12-22T11:31:30+00:00",
+  "The Verge": "2026-12-22T11:31:30+00:00"
  },
  "stats": {
   "2026-12-22": {
@@ -6064,16 +6112,17 @@
     "good": 1
    },
    "My Modern Met": {
-    "seen": 7,
-    "good": 1,
+    "seen": 8,
+    "good": 2,
     "posted": 1
    },
    "The Art Newspaper": {
-    "seen": 5,
-    "good": 1
+    "seen": 6,
+    "good": 1,
+    "posted": 1
    },
    "Mongabay": {
-    "seen": 6,
+    "seen": 7,
     "good": 3
    },
    "Good News Network Земля": {
@@ -6089,23 +6138,23 @@
     "seen": 2
    },
    "Colossal": {
-    "seen": 7,
+    "seen": 8,
     "good": 1
    },
    "ТАСС": {
-    "seen": 7,
+    "seen": 8,
     "good": 2
    },
    "Лента.ру": {
-    "seen": 7,
+    "seen": 8,
     "good": 1
    },
    "Hi-Tech Mail": {
-    "seen": 7,
+    "seen": 8,
     "good": 3
    },
    "Спортс.ру": {
-    "seen": 8,
+    "seen": 10,
     "posted": 1
    },
    "Reasons to be Cheerful": {
@@ -6118,23 +6167,23 @@
     "posted": 1
    },
    "ESA": {
-    "seen": 7,
-    "good": 1
-   },
-   "France 24": {
-    "seen": 5,
-    "good": 1
-   },
-   "Times of India": {
-    "seen": 7
-   },
-   "Phys.org": {
-    "seen": 4,
-    "posted": 1,
+    "seen": 8,
     "good": 2
    },
+   "France 24": {
+    "seen": 6,
+    "good": 2
+   },
+   "Times of India": {
+    "seen": 8
+   },
+   "Phys.org": {
+    "seen": 5,
+    "posted": 1,
+    "good": 3
+   },
    "Medical Xpress": {
-    "seen": 6
+    "seen": 7
    },
    "Naked Science": {
     "seen": 4,
@@ -6147,20 +6196,20 @@
     "posted": 1
    },
    "BBC": {
-    "seen": 6
+    "seen": 7
    },
    "BBC Наука": {
-    "seen": 5,
-    "good": 1
+    "seen": 6,
+    "good": 2
    },
    "Al Jazeera": {
-    "seen": 5
+    "seen": 6
    },
    "Deutsche Welle": {
-    "seen": 5
+    "seen": 6
    },
    "BBC Sport": {
-    "seen": 7
+    "seen": 9
    },
    "N+1": {
     "seen": 3,
@@ -6171,13 +6220,13 @@
     "good": 1
    },
    "ABC Australia": {
-    "seen": 4
+    "seen": 5
    },
    "The Japan Times": {
-    "seen": 6
+    "seen": 7
    },
    "Africanews": {
-    "seen": 4
+    "seen": 5
    },
    "Science Daily": {
     "seen": 1
@@ -6187,10 +6236,10 @@
     "good": 1
    },
    "Space.com": {
-    "seen": 5
+    "seen": 6
    },
    "The Verge": {
-    "seen": 4
+    "seen": 5
    }
   }
  },

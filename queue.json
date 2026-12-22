@@ -2133,29 +2133,6 @@
   "queued_at": "2026-12-22T10:01:42+00:00"
  },
  {
-  "id": "https://www.theartnewspaper.com/2026/12/21/the-best-new-law-of-2026-frances-long-awaited-heritage-restitution-legislation",
-  "title": "The best new law of 2026? France’s long-awaited heritage restitution legislation bien sûr",
-  "title_ru": "Франция возвращает культурные ценности африканским странам",
-  "post": "Франция начала процесс возвращения африканских культурных ценностей, которые десятилетиями хранились в музеях страны. Это решение стало итогом многолетних переговоров и обещаний президента Макрона.",
-  "summary": "Nine years after a groundbreaking speech, President Macron has made good on his promise to ensure African heritage is returned from French institutions",
-  "image": "https://cdn.sanity.io/images/cxgd3urn/production/b8b8a0bfacb2cce0fd0d72ce6ecf8986a985e54a-840x560.jpg?w=140",
-  "link": "https://www.theartnewspaper.com/2026/12/21/the-best-new-law-of-2026-frances-long-awaited-heritage-restitution-legislation",
-  "source": "The Art Newspaper",
-  "lang": "en",
-  "category": "культура",
-  "score": 8.0,
-  "fingerprint": "dc3bc24c344b6f34",
-  "roots": [
-   "афри",
-   "возв",
-   "куль",
-   "стра",
-   "фран",
-   "ценн"
-  ],
-  "queued_at": "2026-12-22T10:01:42+00:00"
- },
- {
   "id": "87e70b4a-fdea-11f1-8fca-d7472c890b4e",
   "title": "Archaeologists in Egypt unearth new burial shaft linked to King Ramses II’s son",
   "title_ru": "В Египте нашли гробницу сына фараона Рамсеса II",
@@ -2375,5 +2352,119 @@
    "стро"
   ],
   "queued_at": "2026-12-22T11:01:44+00:00"
+ },
+ {
+  "id": "https://mymodernmet.com/?p=863243",
+  "title": "World’s Largest Wildlife Crossing Opens in Los Angeles Over a 10-Lane Freeway",
+  "title_ru": "В Лос-Анджелесе построили крупнейший в мире экодук над десятиполосной трассой",
+  "post": "Сооружение возвели в рамках инфраструктурной программы губернатора Гэвина Ньюсома. Мост позволит животным безопасно перемещаться между частями заповедника, разделенными оживленной магистралью.",
+  "summary": "World’s Largest Wildlife Crossing Opens in Los Angeles Over a 10-Lane Freeway With urban expansion comes a reduction in wildlife’s ability to get where they need to go. As freeways and roads expand, many animals in urban areas find themselves stranded. That is why part of California Governor Gavin Newsom’s infrastructure agenda is to increase the number of wildlife crossings across the state. Among these efforts is […]",
+  "image": "",
+  "link": "https://mymodernmet.com/wallis-annenberg-wildlife-crossing/",
+  "source": "My Modern Met",
+  "lang": "en",
+  "category": "животные",
+  "score": 10.0,
+  "fingerprint": "4e217e87db72aeda",
+  "roots": [
+   "андж",
+   "деся",
+   "круп",
+   "пост",
+   "трас",
+   "экод"
+  ],
+  "queued_at": "2026-12-22T11:31:30+00:00"
+ },
+ {
+  "id": "b99e87c2-fde9-11f1-b382-21b24abb2c6a",
+  "title": "New archeological discovery in Egypt",
+  "title_ru": "В Египте нашли саркофаги сына и жены фараона Рамсеса II",
+  "post": "Археологи обнаружили место захоронения членов семьи правителя. Находка поможет ученым в изучении истории Древнего Египта.",
+  "summary": "It's a discovery that will thrill anyone fascinated by ancient Egypt. Authorities say they have uncovered a burial site belonging to the family of one of history's most famous pharaohs, Ramses II. Inside are the sarcophagi of one of his sons and one of his queens. Our colleagues at France Télévisions and Charlotte Lam report.",
+  "image": "https://s.france24.com/media/display/b47d3c3e-fde9-11f1-8237-b345180e84f4/w:1024/p:16x9/EN-20261222-101025-101155-CS.jpg",
+  "link": "https://www.france24.com/en/new-archeological-discovery-in-egypt",
+  "source": "France 24",
+  "lang": "en",
+  "category": "наука",
+  "score": 9.0,
+  "fingerprint": "846fdc2ef221563f",
+  "roots": [
+   "егип",
+   "нашл",
+   "рамс",
+   "сарк",
+   "фара"
+  ],
+  "queued_at": "2026-12-22T11:31:30+00:00"
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/c85yy395w999o#0",
+  "title": "'Extraordinary response' as charity raises £13m to save historic estate",
+  "title_ru": "В Уэльсе собрали 13 миллионов фунтов на спасение исторического поместья",
+  "post": "Благотворительная организация Woodland Trust собрала 13 миллионов фунтов стерлингов для выкупа и восстановления поместья Наннау в Уэльсе. Эти средства помогут сохранить историческое здание и окружающую его природу для будущих поколений.",
+  "summary": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5eaa/live/58fc99a0-fc62-11f1-b07f-e7a1b46efe40.jpg",
+  "link": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Наука",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "d4574cba4dd51be0",
+  "roots": [
+   "исто",
+   "милл",
+   "поме",
+   "собр",
+   "спас",
+   "уэль",
+   "фунт"
+  ],
+  "queued_at": "2026-12-22T11:31:30+00:00"
+ },
+ {
+  "id": "dataobject_161825",
+  "title": "Hera closes in on worldlet in motion",
+  "title_ru": "Миссия Hera сделала детальные снимки астероидов",
+  "post": "Европейский аппарат Hera приблизился к астероидам Дидим и Диморф. Это позволило получить самые четкие на сегодняшний день изображения небесных тел, что поможет в изучении методов защиты Земли от астероидной опасности.",
+  "summary": "The European Space Agency’s Hera mission for planetary defence has moved closer to its target asteroids, providing the most detailed view yet of Didymos and Dimorphos.",
+  "image": "https://media.esa.int/global/public/common/misc/2026/12/403187/image-thumb__403187__fit_large/ds9-dec17.eeb1abdb.webp",
+  "link": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion",
+  "source": "ESA",
+  "lang": "en",
+  "category": "космос",
+  "score": 7.0,
+  "fingerprint": "86af116f414f5e02",
+  "roots": [
+   "асте",
+   "дета",
+   "мисс",
+   "сдел",
+   "сним"
+  ],
+  "queued_at": "2026-12-22T11:31:30+00:00"
+ },
+ {
+  "id": "news717080941",
+  "title": "Mixing two elements activates the idle surface of an atomically thin catalyst",
+  "title_ru": "Ученые нашли способ удешевить производство водородного топлива",
+  "post": "Исследователи нашли способ активировать дешевые катализаторы для производства водорода. Новая технология позволяет заменить дорогостоящую платину, что делает получение экологически чистого топлива более доступным.",
+  "summary": "Hydrogen is often described as a clean fuel of the future, but making it efficiently depends on catalysts that speed up the step where hydrogen ions combine into hydrogen gas. The best catalyst, platinum, is rare and expensive. A cheaper family of materials, transition metal dichalcogenides, can be grown into sheets only a few atoms thick, but almost all of their activity happens at their edges. The broad, flat surface in between, called the basal plane, sits largely idle.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/mixing-two-elements-ac.jpg",
+  "link": "https://phys.org/news/2026-12-elements-idle-surface-atomically-thin.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "2bd163fdcc03913b",
+  "roots": [
+   "водо",
+   "нашл",
+   "прои",
+   "спос",
+   "топл",
+   "удеш"
+  ],
+  "queued_at": "2026-12-22T11:31:30+00:00"
  }
 ]
