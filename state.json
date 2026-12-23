@@ -3684,7 +3684,40 @@
   "3fad81487afccb51206b5b6eafc6087c",
   "https://www.sports.ru/tennis/1117486479-esli-uzh-zavodit-etot-razgovor-to-ne-sejchas-li-samoe-vremya-roddik-o-.html",
   "https://tass.ru/mezhdunarodnaya-panorama/28447203",
-  "https://lenta.ru/news/2026/12/23/rossiya-vystupila-s-predosterezheniem-ssha/"
+  "https://lenta.ru/news/2026/12/23/rossiya-vystupila-s-predosterezheniem-ssha/",
+  "https://tass.ru/proisshestviya/28447323",
+  "https://tass.ru/mezhdunarodnaya-panorama/28447237",
+  "https://tass.ru/proisshestviya/28447245",
+  "https://tass.ru/proisshestviya/28447235",
+  "https://timesofindia.indiatimes.com/health/mers-without-a-camel-trail-urumqis-three-cases-pose-a-puzzle/articleshow/136984492.cms",
+  "https://timesofindia.indiatimes.com/world/us/a-washington-man-agreed-to-keep-a-home-in-arlington-while-his-wife-took-properties-in-maine-and-ohio-then-died-without-a-will-before-their-divorce-was-finalised-she-claimed-a-widows-share-and-his-children-won-in-court/articleshow/136983394.cms",
+  "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o#5",
+  "https://www.sports.ru/football/1117488037-sluczkij-o-sheveleve-iz-11-inostranczev-kotorye-prishli-v-czska-pri-ne.html",
+  "https://www.smithsonianmag.com/history/what-happened-after-george-washington-led-his-men-across-the-delaware-river-on-christmas-night-in-1776-180989974/",
+  "https://www.goodnewsnetwork.org/?p=245263",
+  "ZeP7aPYTzCPukKfp34VZaD",
+  "https://www.theverge.com/?p=1061155",
+  "2584426d1efbffc0074ed4788581dd0f",
+  "https://tass.ru/ekonomika/28447279",
+  "https://naked-science.ru/?p=1236688",
+  "https://lenta.ru/news/2026/12/23/polkovnik-vyskazalsya-o-popytke-proryva-vsu-v-zone-svo/",
+  "https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o#3",
+  "https://www.sports.ru/football/1117488057-krasnodaru-i-lokomotivu-interesen-ugo-benites-olimpiya-asunson-xochet-.html",
+  "https://nplus1.ru/news/2026/12/23/parental-heart-disease",
+  "https://timesofindia.indiatimes.com/world/us/an-ohio-man-sank-into-fine-material-inside-an-industrial-silo-until-only-his-head-and-a-hand-were-visible-rescuers-worked-for-nine-hours-to-free-him-while-he-remained-conscious-throughout-the-operation/articleshow/136962242.cms",
+  "https://www.dw.com/en/can-the-us-and-china-maintain-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf",
+  "news717225086",
+  "news717161006",
+  "https://www.aljazeera.com/?t=1798022534",
+  "ef4e5a5919da8c4799cf0952a66ca932",
+  "https://tass.ru/ekonomika/28447301",
+  "https://lenta.ru/news/2026/12/23/v-moskve-muzhchina-so-skladnym-nozhom-napal-na-rossiyanku/",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/c65yy50vz3gyo#3",
+  "https://www.sports.ru/figure-skating/1117488075-alina-zagitova-poka-ne-bylo-predlozhenij-snyatsya-v-kino-kotorye-otkli.html",
+  "https://nplus1.ru/news/2026/12/23/late-mesolithic-throwing-sticks",
+  "https://timesofindia.indiatimes.com/world/us/a-christmas-eve-fire-destroyed-over-3000-books-from-thomas-jeffersons-library-in-1851-as-its-175th-anniversary-approaches-experts-have-rebuilt-almost-the-entire-collection-with-help-from-a-1-million-gift/articleshow/136944379.cms",
+  "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-all-1573-rdf",
+  "news716721481"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -3982,7 +4015,8 @@
   "3d1cb6d6aeedd1d6",
   "53fbaa0ef9dba347",
   "4fa38b9cf008dc1e",
-  "f4fab6be4f1edbe7"
+  "f4fab6be4f1edbe7",
+  "edecb19bc1e5b8d9"
  ],
  "published": [
   {
@@ -6076,6 +6110,15 @@
    "score": 9.0,
    "category": "космос",
    "at": "2026-12-23T12:31:42+00:00"
+  },
+  {
+   "title": "У омелы нашли самый большой геном в мире",
+   "post": "Ученые полностью расшифровали геном омелы белой — он оказался самым большим среди всех изученных организмов. Это открытие поможет лучше понять эволюцию растений и их уникальные свойства.",
+   "link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Наука",
+   "score": 8.0,
+   "category": "наука",
+   "at": "2026-12-23T13:01:43+00:00"
   }
  ],
  "published_roots": [
@@ -8564,11 +8607,18 @@
    "кило",
    "марс",
    "нашл"
+  ],
+  [
+   "боль",
+   "гено",
+   "нашл",
+   "омел",
+   "самы"
   ]
  ],
- "last_category": "космос",
+ "last_category": "наука",
  "served": {
-  "Smithsonian": "2026-12-22T21:31:52+00:00",
+  "Smithsonian": "2026-12-23T13:01:40+00:00",
   "My Modern Met": "2026-12-22T20:31:27+00:00",
   "The Art Newspaper": "2026-12-23T10:31:31+00:00",
   "Mongabay": "2026-12-23T11:01:46+00:00",
@@ -8576,33 +8626,33 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-23T09:32:44+00:00",
   "Colossal": "2026-12-22T19:31:39+00:00",
-  "ТАСС": "2026-12-23T12:31:36+00:00",
-  "Лента.ру": "2026-12-23T12:31:36+00:00",
-  "Hi-Tech Mail": "2026-12-23T12:31:36+00:00",
-  "Спортс.ру": "2026-12-23T12:31:36+00:00",
+  "ТАСС": "2026-12-23T13:01:40+00:00",
+  "Лента.ру": "2026-12-23T13:01:40+00:00",
+  "Hi-Tech Mail": "2026-12-23T13:01:40+00:00",
+  "Спортс.ру": "2026-12-23T13:01:40+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
   "France 24": "2026-12-23T12:31:36+00:00",
-  "Times of India": "2026-12-23T12:31:36+00:00",
-  "Phys.org": "2026-12-23T12:31:36+00:00",
-  "Medical Xpress": "2026-12-23T12:31:36+00:00",
-  "Naked Science": "2026-12-23T12:31:36+00:00",
-  "Good News Network": "2026-12-23T08:31:53+00:00",
+  "Times of India": "2026-12-23T13:01:40+00:00",
+  "Phys.org": "2026-12-23T13:01:40+00:00",
+  "Medical Xpress": "2026-12-23T13:01:40+00:00",
+  "Naked Science": "2026-12-23T13:01:40+00:00",
+  "Good News Network": "2026-12-23T13:01:40+00:00",
   "BBC": "2026-12-23T11:31:37+00:00",
   "BBC Наука": "2026-12-23T06:33:00+00:00",
-  "Al Jazeera": "2026-12-23T12:31:36+00:00",
-  "Deutsche Welle": "2026-12-23T12:31:36+00:00",
-  "BBC Sport": "2026-12-23T12:31:36+00:00",
-  "N+1": "2026-12-23T12:31:36+00:00",
+  "Al Jazeera": "2026-12-23T13:01:40+00:00",
+  "Deutsche Welle": "2026-12-23T13:01:40+00:00",
+  "BBC Sport": "2026-12-23T13:01:40+00:00",
+  "N+1": "2026-12-23T13:01:40+00:00",
   "CBC": "2026-12-23T10:31:31+00:00",
   "ABC Australia": "2026-12-23T08:01:36+00:00",
   "The Japan Times": "2026-12-23T12:01:45+00:00",
   "Africanews": "2026-12-23T12:31:36+00:00",
   "Science Daily": "2026-12-22T19:01:42+00:00",
   "NASA": "2026-12-23T06:33:00+00:00",
-  "Space.com": "2026-12-23T11:31:37+00:00",
-  "The Verge": "2026-12-23T12:01:45+00:00",
+  "Space.com": "2026-12-23T13:01:40+00:00",
+  "The Verge": "2026-12-23T13:01:40+00:00",
   "Science Daily Здоровье": "2026-12-22T16:01:48+00:00"
  },
  "stats": {
@@ -8768,45 +8818,45 @@
   },
   "2026-12-23": {
    "BBC Sport": {
-    "seen": 40,
+    "seen": 42,
     "good": 3
    },
    "Спортс.ру": {
-    "seen": 78,
+    "seen": 80,
     "good": 3,
     "posted": 2
    },
    "BBC Наука": {
     "seen": 6,
     "good": 6,
-    "posted": 2
+    "posted": 3
    },
    "ТАСС": {
-    "seen": 81,
+    "seen": 83,
     "good": 17,
     "posted": 4
    },
    "Лента.ру": {
-    "seen": 74,
+    "seen": 76,
     "good": 3,
     "posted": 2
    },
    "Times of India": {
-    "seen": 77,
+    "seen": 79,
     "good": 17,
     "posted": 3
    },
    "Phys.org": {
-    "seen": 29,
+    "seen": 31,
     "good": 13,
     "posted": 2
    },
    "Medical Xpress": {
-    "seen": 10,
+    "seen": 11,
     "good": 2
    },
    "Hi-Tech Mail": {
-    "seen": 44,
+    "seen": 46,
     "good": 13,
     "posted": 4
    },
@@ -8816,7 +8866,7 @@
     "posted": 2
    },
    "Al Jazeera": {
-    "seen": 30
+    "seen": 31
    },
    "France 24": {
     "seen": 13,
@@ -8827,7 +8877,7 @@
     "good": 1
    },
    "Deutsche Welle": {
-    "seen": 9,
+    "seen": 11,
     "good": 1
    },
    "CBC": {
@@ -8840,11 +8890,11 @@
     "posted": 1
    },
    "Naked Science": {
-    "seen": 11,
+    "seen": 12,
     "good": 4
    },
    "N+1": {
-    "seen": 4,
+    "seen": 6,
     "good": 2
    },
    "BBC": {
@@ -8857,7 +8907,8 @@
    },
    "Good News Network": {
     "posted": 1,
-    "seen": 1
+    "seen": 2,
+    "good": 1
    },
    "Africanews": {
     "seen": 6
@@ -8875,11 +8926,14 @@
     "seen": 1
    },
    "The Verge": {
-    "seen": 2
+    "seen": 3
    },
    "Space.com": {
-    "seen": 2,
+    "seen": 3,
     "good": 1
+   },
+   "Smithsonian": {
+    "seen": 1
    }
   }
  },

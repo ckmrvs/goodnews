@@ -452,29 +452,6 @@
   "checked": true
  },
  {
-  "id": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo#4",
-  "title": "Mistletoe claims world record for its super-sized genome",
-  "title_ru": "У омелы нашли самый большой геном в мире",
-  "post": "Ученые полностью расшифровали геном омелы белой — он оказался самым большим среди всех изученных организмов. Это открытие поможет лучше понять эволюцию растений и их уникальные свойства.",
-  "summary": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7131/live/021d8bf0-f940-11f1-8195-9b194497d3ab.jpg",
-  "link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Наука",
-  "lang": "en",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "edecb19bc1e5b8d9",
-  "roots": [
-   "боль",
-   "гено",
-   "нашл",
-   "омел",
-   "самы"
-  ],
-  "queued_at": "2026-12-23T06:33:00+00:00",
-  "checked": true
- },
- {
   "id": "https://tass.ru/obschestvo/28445101",
   "title": "В Улан-Удэ наградили четырех помогавших спасать пациентов из горящей больницы",
   "title_ru": "В Улан-Удэ наградили героев, спасавших пациентов из горящей больницы",
@@ -2829,6 +2806,30 @@
    "связ"
   ],
   "queued_at": "2026-12-23T12:31:36+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245263",
+  "title": "Largest Wind Farm in the World Starts Powering 1 Million UK Homes",
+  "title_ru": "Крупнейшая в мире ветряная электростанция начала работу в Великобритании",
+  "post": "В Великобритании запустили крупнейшую в мире ветряную электростанцию. Когда все 95 турбин выйдут на полную мощность, они смогут обеспечивать электричеством около миллиона домов.",
+  "summary": "The East Anglia Three wind project off the coast of the UK is beginning to power on its 85 wind turbines totaling 1.2 gigawatts of energy generation. Costing a consortium of energy companies a handsome $5 billion, when all 95 of the planned offshore turbines are assembled and operational, it will pass Hornsea One to […] The post Largest Wind Farm in the World Starts Powering 1 Million UK Homes appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "природа",
+  "score": 7.0,
+  "fingerprint": "0a4ca4cb6be3bbf6",
+  "roots": [
+   "вели",
+   "ветр",
+   "круп",
+   "нача",
+   "рабо",
+   "элек"
+  ],
+  "queued_at": "2026-12-23T13:01:40+00:00",
   "checked": true
  }
 ]
