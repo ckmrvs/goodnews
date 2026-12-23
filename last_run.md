@@ -1,26 +1,27 @@
-# Последний запуск — 23.12.2026 21:02 МСК
+# Последний запуск — 23.12.2026 21:31 МСК
 
 - собрано свежих новостей: 921
-- отсеяно: уже видели — 500, стоп-слово — 1, дубль — 25
-- дошло до оценки: 395
+- отсеяно: уже видели — 512, стоп-слово — 3, дубль — 15
+- дошло до оценки: 391
 - модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 1 из 2
-- добавлено в очередь: 5
+- переписано неудачных текстов: 2 из 2
+- добавлено в очередь: 7
 - опубликовано: 1, осталось в запасе: 119
 
 ## Что опубликовано
 
-- **Школьница нашла зуб древнего мамонта на пляже** (Phys.org, наука) — категория «наука» — в предыдущих новостей не было
-- картинка: 800×388
+- **Рисунки детей превратили в праздничную иллюминацию** (Good News Network, общество) — категория «общество» по очереди
+- картинка: 1124×640
 
 ## Запас по категориям
 
-общество — 34, медицина — 31, космос — 13, наука — 12, животные — 10, природа — 7, технологии — 6, спорт — 4, культура — 2
+медицина — 33, общество — 33, космос — 13, животные — 11, наука — 11, природа — 8, технологии — 7, спорт — 2, культура — 1
 
 <details><summary>Что лежит в очереди</summary>
 
 | Оценка | Новость | Категория | Источник |
 |---:|---|---|---|
+| 9 | Ученые воссоединили осиротевшего слоненка с его стадом | животные | Science Daily |
 | 9 | Первые успехи в лечении болезни Гентингтона | медицина | Medical Xpress |
 | 9 | Одобрена новая CAR-T-терапия для лечения множественной миеломы | медицина | N+1 |
 | 9 | Разработан новый метод диагностики редкой болезни | медицина | ТАСС |
@@ -31,10 +32,10 @@
 | 9 | Ученые научились восстанавливать донорские органы перед пересадкой | медицина | Medical Xpress |
 | 9 | Раскрыта тайна маскировки возбудителя сонной болезни | медицина | Hi-Tech Mail |
 | 9 | Российские ученые создали VR-программу для реабилитации после инсульта | медицина | Naked Science |
-| 9 | Рисунки детей превратили в праздничную иллюминацию | общество | Good News Network |
 | 9 | В США разрешили передавать приютам товары с истекающим сроком годности | общество | Good News Network Животные |
 | 9 | Поющий курьер получил поддержку от незнакомцев после вирусного видео | общество | Good News Network |
 | 9 | Благотворители открыли бесплатный магазин игрушек для нуждающихся семей | общество | ABC Australia |
+| 8 | Студентку наградили за помощь пострадавшим | общество | ТАСС |
 | 8 | Древесину превратили в прочный прозрачный материал | технологии | Science Daily |
 | 8 | Средиземноморская диета снижает риск диабета на 31% | медицина | Science Daily Здоровье |
 | 8 | Джеймс Уэбб нашел объект, проливающий свет на тайну черных дыр | космос | Science Daily |
@@ -60,7 +61,6 @@
 | 8 | Бывшие охотники на акул в Индонезии стали их защитниками | животные | Mongabay |
 | 8 | В Македонии нашли древнюю золотую маску воина | наука | Times of India |
 | 8 | Астон Вилла обыграла Челси на Стэмфорд Бридж | спорт | BBC Sport |
-| 8 | В поселке Юрга-2 восстановили теплоснабжение для 3 тысяч жителей | общество | ТАСС |
 
 </details>
 
@@ -68,31 +68,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | Ordinary wood transformed into a transparent, flexible supermaterial that rivals alum | Science Daily | Прорыв в создании экологичных материалов. |
-| 8 | This simple upgrade to the Mediterranean diet cuts diabetes risk by 31% | Science Daily Здоровье | Важное исследование о здоровье и питании. |
-| 8 | James Webb spots a tiny red dot that could solve a giant black hole mystery | Science Daily | Важное астрономическое открытие. |
-| 7 | Are we starting statins too late? A study of nearly 20,000 young adults offers clues | Science Daily Здоровье | Важное медицинское исследование о профилактике сердечно-сосудистых заболеваний. |
-| 7 | LG вывела миниатюрную камеру за пределы Земли | Hi-Tech Mail | Успешный запуск космической техники. |
-| 7 | Northern Lights Photographer of the Year Winners Reveal Stunning Auroras in Unexpecte | My Modern Met | Красивая подборка фотографий природы. |
-| 6 | Fluorescent marker reveals an early step in inflammation inside living cells | Medical Xpress | Научное достижение в медицине, помогающее лучше понять воспалительные процессы. |
-| 6 | Как восстановить воспоминания из раннего детства: ответ ученых | Hi-Tech Mail | Любопытное научное исследование психологии. |
-| 6 | 66-million-year-old bird bone at Yale linked to mysterious bird from Mongolia | Times of India | Интересная палеонтологическая находка. |
-| 5 | Pinaffo & Pluvinage Transform a Chapel into a Transmission Hub of Air and Color | Colossal | Интересная арт-инсталляция, но не несет значимой общественной пользы. |
-| 5 | 'Supermoon' set to decorate Christmas Eve sky | ABC Australia | Астрономическое явление, но не несет практической пользы. |
-| 5 | Trawling has complex consequences for the carbon cycle | Phys.org | Экологическая проблема, но без решения. |
-| 4 | My Modern Met’s Art + Culture Guide to Bangkok | My Modern Met | Туристический гид, не является новостью. |
-| 4 | Uncovering how routine sonication preferentially fragments disordered proteins in pro | Phys.org | Узкоспециальное научное исследование. |
-| 4 | Глава "Автодора" ожидает прорыва в цифровизации российских трасс в 2027 году | ТАСС | Корпоративный анонс. |
-| 3 | Гол Роналду помог "Аль-Насру" выиграть Суперкубок Саудовской Аравии | ТАСС | Рядовая спортивная новость. |
-| 3 | 'Customers pay more': Raghav Chadha flags hidden charges by Zomato, Swiggy | Times of India | Жалоба на бизнес, не является хорошей новостью. |
-| 3 | Попырин получил wild card на турнир в Брисбене | Спортс.ру | Рядовая спортивная новость. |
-| 3 | Argentina approves tax breaks to attract AI data centre investment | Al Jazeera | Экономическая новость с рисками. |
-| 3 | 48-летняя актриса Ирина Пегова прогулялась в купальнике по Дубаю | Лента.ру | Светская хроника. |
-| 2 | Spain to boycott Eurovision for second year in a row | Deutsche Welle | Политический бойкот. |
-| 2 | ‘He drew a machete’: Rising tensions in Bangladesh more than 2 years after revolution | France 24 | Политический конфликт и беспорядки. |
-| 2 | Doumbe charges Paul at chaotic weigh-in | BBC Sport | Конфликт перед боем. |
-| 2 | Ugandan ruling party leadership endorses Museveni's son for 2031 election | Africanews | Политическая новость. |
-| 2 | A leaked G20 note shows China's true position on Taiwan | ABC Australia | Политика и международные отношения. |
+| 9 | Scientists returned an orphaned baby elephant to her family. What happened next was e | Science Daily | Трогательная история спасения животного, успех ученых. |
+| 8 | Студентку из Таганрога наградили медалью омбудсмена за помощь после атаки ВСУ | ТАСС | Трогательная история о помощи, поступок человека заслуживает внимания. |
+| 8 | NASA's Curiosity Mars rover sets record for longest-operating surface mission | Phys.org | Важное достижение в освоении космоса, рекорд долголетия марсохода. |
+| 7 | Northern Lights Photographer of the Year Winners Reveal Stunning Auroras in Unexpecte | My Modern Met | Красивые фотографии северного сияния — позитивный и визуально приятный контент д |
+| 7 | Eating less sugar early in life may protect your mental health for decades | Science Daily Здоровье | Важное исследование о здоровье, понятная польза для образа жизни. |
+| 7 | Tough, self-healing hydrogels that mimic hagfish slime could help limit flood damage | Phys.org | Технологическое изобретение, вдохновленное природой, полезно для экологии. |
+| 7 | A single-gene knockout makes lab-grown heart cells less vulnerable to T cell attack | Medical Xpress | Медицинское достижение, шаг к лечению сердечных заболеваний. |
+| 7 | A star hurtling around a black hole could reveal where Einstein’s theory breaks down | Science Daily | Научное открытие, изучение черных дыр, фундаментальная физика. |
+| 6 | How the skin's immune system finds its balance after stem cell transplantation | Medical Xpress | Медицинское открытие, понимание процессов восстановления организма. |
+| 6 | Firefighter & guide-dog raiser Soutar battles through | BBC Sport | История преодоления в спорте, победа после тяжелого матча. |
+| 5 | GPT-6.3 Astra рассчитала идеальный подъем с кровати | Hi-Tech Mail | Любопытная, но скорее развлекательная новость про ИИ, не несет глубокой пользы. |
+| 5 | Секрет мегалофобии раскрыт: ученые объяснили, почему нас пугают крупные предметы | Hi-Tech Mail | Научно-популярная заметка, любопытно, но не радостно. |
+| 4 | Which films to watch, and which to avoid, in December | ABC Australia | Нейтральная подборка фильмов, не является новостью. |
+| 4 | Ковальчук назвал неустанным внимание Путина к созданию в РФ мегаустановок | ТАСС | Корпоративная/государственная новость, канцелярит. |
+| 4 | Researcher says Anthropic runs a 'shadow company' of AI agents 10x larger than staff | Times of India | Технологическая новость, корпоративные процессы, не является событием. |
+| 3 | Texas woman says she agreed to buy $90k home in 2011; court revives her claim | Times of India | Судебная тяжба, бытовой спор, не является хорошей новостью. |
+| 3 | Who is in Ballon d'Or contention at halfway point? | BBC Sport | Спортивная аналитика, прогнозы, не является событием. |
+| 2 | Reality TV star Bam Margera arrested for suspected DUI at Florida gas station | CBC | Криминальная хроника, арест знаменитости. |
+| 2 | Васильев о том, что CAS отклонил иск СБР: «Такие понятия, как порядочность и совестли | Спортс.ру | Политика, спортивные конфликты, негатив. |
+| 2 | Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’ | Al Jazeera | Политика, конфликт, негатив. |
+| 2 | Стубб прокомментировал атаку беспилотника на Финляндию | Лента.ру | Политика, конфликт. |
+| 2 | Egypt's poverty rate rises to 36.6%, driven by high inflation: survey | Africanews | Экономический негатив, рост бедности. |
+| 2 | Бек о гендиректоре «Сибири»: «Сказал, что не будет платить мне, если снова будут проб | Спортс.ру | Скандал, конфликт в спортивном клубе. |
+| 2 | Chelsea’s Cole Palmer has home burgled during Premier League game | Al Jazeera | Криминал, ограбление. |
+| 2 | В Италии назвали важное отличие Путина от Зеленского | Лента.ру | Политика, сравнение лидеров. |
 
 </details>
 
@@ -100,37 +100,37 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Hi-Tech Mail | 50 | 119 | 34 | 8 |
-| Phys.org | 30 | 88 | 34 | 5 |
-| ТАСС | 99 | 152 | 29 | 7 |
-| Times of India | 45 | 143 | 21 | 7 |
-| Medical Xpress | 30 | 70 | 21 | 2 |
+| Phys.org | 30 | 90 | 36 | 5 |
+| Hi-Tech Mail | 50 | 121 | 34 | 8 |
+| ТАСС | 99 | 154 | 30 | 7 |
+| Medical Xpress | 30 | 72 | 22 | 2 |
+| Times of India | 45 | 145 | 21 | 7 |
 | Mongabay | 32 | 27 | 12 | 3 |
-| Good News Network | 11 | 15 | 10 | 4 |
-| BBC Наука | 20 | 19 | 9 | 3 |
-| ABC Australia | 25 | 73 | 9 | 4 |
-| Лента.ру | 200 | 137 | 8 | 2 |
-| Science Daily | 9 | 9 | 8 | 3 |
+| Good News Network | 11 | 15 | 10 | 5 |
+| Science Daily | 9 | 11 | 10 | 3 |
+| BBC Наука | 19 | 19 | 9 | 3 |
+| ABC Australia | 25 | 74 | 9 | 4 |
+| Лента.ру | 200 | 139 | 8 | 2 |
 | Naked Science | 20 | 20 | 7 | 1 |
 | NASA | 8 | 14 | 6 | 2 |
 | France 24 | 24 | 50 | 5 | 1 |
+| Science Daily Здоровье | 5 | 4 | 4 | 0 |
 | Smithsonian | 10 | 19 | 4 | 2 |
+| My Modern Met | 10 | 18 | 4 | 3 |
 | N+1 | 10 | 16 | 3 | 0 |
-| Al Jazeera | 25 | 81 | 3 | 0 |
-| Science Daily Здоровье | 5 | 3 | 3 | 0 |
+| Al Jazeera | 25 | 83 | 3 | 0 |
 | Space.com | 16 | 24 | 3 | 1 |
 | Good News Network Животные | 2 | 4 | 3 | 2 |
-| BBC Sport | 39 | 101 | 3 | 0 |
-| Спортс.ру | 20 | 154 | 3 | 3 |
-| My Modern Met | 10 | 17 | 3 | 3 |
+| BBC Sport | 39 | 103 | 3 | 0 |
+| Спортс.ру | 20 | 156 | 3 | 3 |
 | Reasons to be Cheerful | 4 | 5 | 2 | 0 |
 | Deutsche Welle | 26 | 46 | 2 | 0 |
-| CBC | 19 | 19 | 2 | 0 |
+| CBC | 20 | 20 | 2 | 0 |
 | ESA | 9 | 10 | 2 | 0 |
 | Good News Network Дети | 3 | 2 | 2 | 1 |
 | BBC | 25 | 49 | 1 | 0 |
 | The Japan Times | 30 | 72 | 1 | 0 |
-| Africanews | 28 | 35 | 1 | 0 |
+| Africanews | 28 | 36 | 1 | 0 |
 | Good News Network Земля | 1 | 2 | 1 | 1 |
 | The Verge | 10 | 27 | 1 | 1 |
 | The Art Newspaper | 11 | 10 | 1 | 1 |
