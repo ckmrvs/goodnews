@@ -570,30 +570,6 @@
   "checked": true
  },
  {
-  "id": "https://tass.ru/kultura/28444863",
-  "title": "Кирилловские реставраторы восстановят свитки XVII века к архиепископу Никите",
-  "title_ru": "В Кириллове отреставрируют найденные под полом храма свитки XVII века",
-  "post": "Свитки были обнаружены случайно во время ремонта пола в древнем храме. Сейчас специалисты приступают к реставрации уникальных документов XVII века.",
-  "summary": "В музее-заповеднике сообщили, что их случайно нашли при разборе пола древнего храма",
-  "image": "",
-  "link": "https://tass.ru/kultura/28444863",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "культура",
-  "score": 8.0,
-  "fingerprint": "b7db66bca1361501",
-  "roots": [
-   "кири",
-   "найд",
-   "отре",
-   "поло",
-   "свит",
-   "храм"
-  ],
-  "queued_at": "2026-12-23T04:01:50+00:00",
-  "checked": true
- },
- {
   "id": "https://www.sports.ru/hockey/1117486904-vasilevskij-otrazil-31-iz-32-broskov-sent-luisa-v-1-m-matche-posle-tra.html",
   "title": "Василевский отразил 31 из 32 бросков «Сент-Луиса» в 1-м матче после травмы. Вратарь «Тампы» стал 1-й звездой, несмотря на поражение по буллитам",
   "title_ru": "Андрей Василевский признан первой звездой матча НХЛ после возвращения на лед",
@@ -2564,6 +2540,30 @@
    "пото"
   ],
   "queued_at": "2026-12-23T10:01:47+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/sports/cricket/news/first-since-1959-england-script-history-as-joe-root-ollie-robinson-claim-no-1-spots-in-test-rankings/articleshow/136978444.cms",
+  "title": "First since 1959! England script history as Root, Robinson claim No.1 spots in Tests",
+  "title_ru": "Исторический успех английских крикетистов в мировом рейтинге",
+  "post": "Джо Рут и Олли Робинсон впервые с 1959 года одновременно возглавили мировые рейтинги ICC в своих дисциплинах. Это редкое достижение для английской сборной стало возможным благодаря успешным выступлениям игроков в последних матчах.",
+  "summary": "Joe Root and Ollie Robinson simultaneously led the ICC Test batting and bowling rankings, a rare achievement for England. Root reclaimed the No. 1 batting spot after scoring an unbeaten 148 and earning Player of the Match honours. Robinson's five wickets in Johannesburg propelled him past Mitchell Starc and Jasprit Bumrah to the bowling summit. Peter May and Tony Lock were the last English pair to do so, in 1959.",
+  "image": "https://static.toiimg.com/photo/msid-136978765,imgsize-588621.cms",
+  "link": "https://timesofindia.indiatimes.com/sports/cricket/news/first-since-1959-england-script-history-as-joe-root-ollie-robinson-claim-no-1-spots-in-test-rankings/articleshow/136978444.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "спорт",
+  "score": 7.0,
+  "fingerprint": "83afcd818c7aa105",
+  "roots": [
+   "англ",
+   "исто",
+   "крик",
+   "миро",
+   "рейт",
+   "успе"
+  ],
+  "queued_at": "2026-12-23T10:31:31+00:00",
   "checked": true
  }
 ]

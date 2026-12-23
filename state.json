@@ -3532,7 +3532,40 @@
   "https://timesofindia.indiatimes.com/life-style/people/he-broke-his-leg-while-rescuing-a-sloth-bear-rajasthan-wildlife-rescuer-jaskaran-meena-has-helped-save-around-50-tigers-and-nearly-100-leopards-and-bears/articleshow/136951786.cms",
   "973c562f8a7328a7791a6eb8e14240a2",
   "https://tass.ru/sport/28446257",
-  "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo#3"
+  "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo#3",
+  "54f51afe91a8784e8a4eba5ab6c5fa01",
+  "https://tass.ru/obschestvo/28446447",
+  "https://tass.ru/mezhdunarodnaya-panorama/28446319",
+  "https://www.bbc.co.uk/news/articles/cqm22902kn23o#0",
+  "https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740?maca=en-rss-en-all-1573-rdf",
+  "710dc808-fe96-11f1-ba3a-152087df46f7",
+  "https://timesofindia.indiatimes.com/city/lucknow/a-month-after-ex-fiance-marries-another-man-software-engineer-kills-her-during-talks-over-broken-relationship-then-dies-by-suicide-in-lucknow/articleshow/136977298.cms",
+  "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o#7",
+  "https://www.theartnewspaper.com/2026/12/23/london-mayor-sadiq-khana-new-british-museum-trusteecalls-for-parthenon-marbles-sharing-deal",
+  "7b9440e0-feb4-11f1-a8a6-d57bd94ab106",
+  "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo#1",
+  "https://www.sports.ru/automoto/1117487722-4-eksperta-sajta-f-1-priznali-antonelli-luchshim-pilotom-goda-odin-fer.html",
+  "194a30fcc4e3baf155b87a655a824039",
+  "https://tass.ru/obschestvo/28446445",
+  "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo#0",
+  "https://timesofindia.indiatimes.com/sports/cricket/news/first-since-1959-england-script-history-as-joe-root-ollie-robinson-claim-no-1-spots-in-test-rankings/articleshow/136978444.cms",
+  "https://www.japantimes.co.jp/article/650682/",
+  "https://lenta.ru/news/2026/12/23/novak-otsenil-shansy-rossii-snova-nachat-eksport-benzina/",
+  "https://www.aljazeera.com/?t=1798013226",
+  "9.7472792",
+  "http://www.africanews.com/2026/12/23/senegal-ousmane-sonko-condemns-2-billion-imf-bailout-loan/",
+  "d1d0fba4-feb1-11f1-b7d5-158ed390072a",
+  "https://www.sports.ru/basketball/1117487699-tomash-satoranski-ne-xochet-pereezzhat-v-izrail-ozhidaetsya-chto-igrok.html",
+  "6ed63ebf19bfa18c49eec5bc77bc4582",
+  "https://tass.ru/ekonomika/28446405",
+  "https://www.bbc.co.uk/sport/cycling/articles/c60rr8pp7dj2o#5",
+  "https://timesofindia.indiatimes.com/india/watch-pm-modi-hugs-shami-at-up-rally-amid-buzz-over-political-debut/articleshow/136978221.cms",
+  "https://www.japantimes.co.jp/article/650687/",
+  "https://lenta.ru/news/2026/12/23/v-finlyandii-vystupili-s-prizyvami-ob-otnosheniyah-s-rossiey/",
+  "https://www.aljazeera.com/?t=1798009786",
+  "43fbfeaa-feb1-11f1-be76-156d14d67dae",
+  "https://www.sports.ru/football/1117487687-cherdanczev-schitaet-sebya-futbolnym-chelovekom-so-mnoj-obshhayutsya-v.html",
+  "077cffb3f8105e56f353226ab78eccf8"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -3825,7 +3858,8 @@
   "0c3cbeebd54b005d",
   "979d545f7eb04839",
   "f71ba3f663269f2b",
-  "d4f48008377f7385"
+  "d4f48008377f7385",
+  "b7db66bca1361501"
  ],
  "published": [
   {
@@ -5874,6 +5908,15 @@
    "score": 8.0,
    "category": "технологии",
    "at": "2026-12-23T10:01:53+00:00"
+  },
+  {
+   "title": "В Кириллове отреставрируют найденные под полом храма свитки XVII века",
+   "post": "Свитки были обнаружены случайно во время ремонта пола в древнем храме. Сейчас специалисты приступают к реставрации уникальных документов XVII века.",
+   "link": "https://tass.ru/kultura/28444863",
+   "source": "ТАСС",
+   "score": 8.0,
+   "category": "культура",
+   "at": "2026-12-23T10:31:46+00:00"
   }
  ],
  "published_roots": [
@@ -8322,41 +8365,49 @@
    "комп",
    "осно",
    "созд"
+  ],
+  [
+   "кири",
+   "найд",
+   "отре",
+   "поло",
+   "свит",
+   "храм"
   ]
  ],
- "last_category": "технологии",
+ "last_category": "культура",
  "served": {
   "Smithsonian": "2026-12-22T21:31:52+00:00",
   "My Modern Met": "2026-12-22T20:31:27+00:00",
-  "The Art Newspaper": "2026-12-22T19:31:39+00:00",
+  "The Art Newspaper": "2026-12-23T10:31:31+00:00",
   "Mongabay": "2026-12-23T09:32:44+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-23T09:32:44+00:00",
   "Colossal": "2026-12-22T19:31:39+00:00",
-  "ТАСС": "2026-12-23T10:01:47+00:00",
-  "Лента.ру": "2026-12-23T10:01:47+00:00",
-  "Hi-Tech Mail": "2026-12-23T10:01:47+00:00",
-  "Спортс.ру": "2026-12-23T10:01:47+00:00",
+  "ТАСС": "2026-12-23T10:31:31+00:00",
+  "Лента.ру": "2026-12-23T10:31:31+00:00",
+  "Hi-Tech Mail": "2026-12-23T10:31:31+00:00",
+  "Спортс.ру": "2026-12-23T10:31:31+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
-  "France 24": "2026-12-23T09:32:44+00:00",
-  "Times of India": "2026-12-23T10:01:47+00:00",
+  "France 24": "2026-12-23T10:31:31+00:00",
+  "Times of India": "2026-12-23T10:31:31+00:00",
   "Phys.org": "2026-12-23T10:01:47+00:00",
   "Medical Xpress": "2026-12-23T10:01:47+00:00",
   "Naked Science": "2026-12-23T09:02:28+00:00",
   "Good News Network": "2026-12-23T08:31:53+00:00",
-  "BBC": "2026-12-23T09:32:44+00:00",
+  "BBC": "2026-12-23T10:31:31+00:00",
   "BBC Наука": "2026-12-23T06:33:00+00:00",
-  "Al Jazeera": "2026-12-23T10:01:47+00:00",
+  "Al Jazeera": "2026-12-23T10:31:31+00:00",
   "Deutsche Welle": "2026-12-23T09:02:28+00:00",
-  "BBC Sport": "2026-12-23T10:01:47+00:00",
+  "BBC Sport": "2026-12-23T10:31:31+00:00",
   "N+1": "2026-12-23T08:31:53+00:00",
-  "CBC": "2026-12-23T10:01:47+00:00",
+  "CBC": "2026-12-23T10:31:31+00:00",
   "ABC Australia": "2026-12-23T08:01:36+00:00",
-  "The Japan Times": "2026-12-23T10:01:47+00:00",
-  "Africanews": "2026-12-23T10:01:47+00:00",
+  "The Japan Times": "2026-12-23T10:31:31+00:00",
+  "Africanews": "2026-12-23T10:31:31+00:00",
   "Science Daily": "2026-12-22T19:01:42+00:00",
   "NASA": "2026-12-23T06:33:00+00:00",
   "Space.com": "2026-12-22T21:31:52+00:00",
@@ -8526,11 +8577,11 @@
   },
   "2026-12-23": {
    "BBC Sport": {
-    "seen": 27,
+    "seen": 29,
     "good": 3
    },
    "Спортс.ру": {
-    "seen": 61,
+    "seen": 64,
     "good": 3,
     "posted": 1
    },
@@ -8540,18 +8591,18 @@
     "posted": 2
    },
    "ТАСС": {
-    "seen": 66,
+    "seen": 68,
     "good": 12,
-    "posted": 2
+    "posted": 3
    },
    "Лента.ру": {
-    "seen": 60,
+    "seen": 62,
     "good": 2,
     "posted": 2
    },
    "Times of India": {
-    "seen": 64,
-    "good": 14,
+    "seen": 66,
+    "good": 15,
     "posted": 3
    },
    "Phys.org": {
@@ -8564,7 +8615,7 @@
     "good": 1
    },
    "Hi-Tech Mail": {
-    "seen": 35,
+    "seen": 38,
     "good": 10,
     "posted": 3
    },
@@ -8574,13 +8625,14 @@
     "posted": 2
    },
    "Al Jazeera": {
-    "seen": 25
+    "seen": 27
    },
    "France 24": {
-    "seen": 8
+    "seen": 11,
+    "good": 1
    },
    "The Japan Times": {
-    "seen": 38,
+    "seen": 40,
     "good": 1
    },
    "Deutsche Welle": {
@@ -8588,7 +8640,7 @@
     "good": 1
    },
    "CBC": {
-    "seen": 2,
+    "seen": 3,
     "good": 1
    },
    "Mongabay": {
@@ -8604,7 +8656,7 @@
     "good": 2
    },
    "BBC": {
-    "seen": 14,
+    "seen": 15,
     "good": 1
    },
    "NASA": {
@@ -8616,7 +8668,7 @@
     "seen": 1
    },
    "Africanews": {
-    "seen": 3
+    "seen": 4
    },
    "Reasons to be Cheerful": {
     "seen": 1
@@ -8626,6 +8678,9 @@
    },
    "Science Daily": {
     "posted": 1
+   },
+   "The Art Newspaper": {
+    "seen": 1
    }
   }
  },
