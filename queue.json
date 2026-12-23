@@ -1,26 +1,47 @@
 [
  {
-  "id": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
-  "title": "Man flown to Australia as baby for transplant reconnects with lifesaving surgeon",
-  "title_ru": "Мужчина встретился с хирургом, спасшим его жизнь 36 лет назад",
-  "post": "Яника Симон прилетел в Австралию младенцем для сложной операции по пересадке печени. Спустя 36 лет он нашел хирурга, который спас его, чтобы лично поблагодарить за подаренную жизнь.",
-  "summary": "Janika Simon was flown to Australia from Hungary for a fundraised liver transplant as a baby 36 years ago. He has reconnected with the surgeon who saved his life.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/81a86367edfc29a6da31769ca063543e?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
+  "id": "https://nplus1.ru/news/2026/12/23/anito-cel-go",
+  "title": "FDA одобрило CAR-T-терапию нового поколения при множественной миеломе",
+  "title_ru": "Одобрена новая CAR-T-терапия для лечения множественной миеломы",
+  "post": "Новый метод CAR-T-терапии прошел одобрение регулятора для борьбы с множественной миеломой. Это достижение открывает дополнительные возможности для лечения пациентов с этим сложным онкологическим диагнозом.",
+  "summary": "FDA одобрило CAR-T-терапию нового поколения при множественной миеломе",
+  "image": "https://minio.nplus1.ru/app-images/media-revisions/1167624/8a1b4313-8c03-4140-abc8-58d200d8f1cf/6b2ad005c4921_cover-share.png",
+  "link": "https://nplus1.ru/news/2026/12/23/anito-cel-go",
+  "source": "N+1",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "97cbc0c85c58fd80",
+  "roots": [
+   "лече",
+   "миел",
+   "множ",
+   "нова",
+   "одоб",
+   "тера"
+  ],
+  "queued_at": "2026-12-23T06:01:42+00:00"
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-23/teenage-lawn-bowler-finds-community-at-regional-club/107432290",
+  "title": "Almost 80 years separate Dom and Ruth but both find acceptance on the green",
+  "title_ru": "Дружба 13-летнего подростка и 93-летней спортсменки",
+  "post": "Тринадцатилетний подросток с инвалидностью и 93-летняя спортсменка стали неразлучными друзьями на площадке для игры в боулз. Их история доказывает, что спорт и взаимная поддержка стирают любые возрастные и физические границы.",
+  "summary": "Thirteen-year-old Dominic Conti-Harding lives with multiple disabilities and has found his place in the world alongside 93-year-old lawn bowls competitor Ruth Christie.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/b11ffa61e9f0eb96e972747701dcb453?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=371&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-23/teenage-lawn-bowler-finds-community-at-regional-club/107432290",
   "source": "ABC Australia",
   "lang": "en",
-  "category": "медицина",
-  "score": 10.0,
-  "fingerprint": "25bd16683785c950",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "ed87562c1147f9a8",
   "roots": [
-   "встр",
-   "жизн",
-   "мужч",
-   "наза",
-   "спас",
-   "хиру"
+   "друж",
+   "летн",
+   "подр",
+   "спор"
   ],
-  "queued_at": "2026-12-23T04:31:39+00:00"
+  "queued_at": "2026-12-23T06:01:42+00:00"
  },
  {
   "id": "https://tass.ru/nauka/28445053",
@@ -1835,6 +1856,50 @@
   "queued_at": "2026-12-21T04:02:31+00:00"
  },
  {
+  "id": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo#0",
+  "title": "Mistletoe claims world record for its super-sized genome",
+  "title_ru": "Омела установила мировой рекорд по размеру генома",
+  "post": "Европейская омела официально признана обладателем самого большого генома среди всех организмов, для которых была проведена полная расшифровка ДНК. Это открытие помогает ученым лучше понять эволюцию и сложность растительного мира.",
+  "summary": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7131/live/021d8bf0-f940-11f1-8195-9b194497d3ab.jpg",
+  "link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Наука",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "edecb19bc1e5b8d9",
+  "roots": [
+   "гено",
+   "миро",
+   "омел",
+   "разм",
+   "реко",
+   "уста"
+  ],
+  "queued_at": "2026-12-23T06:01:42+00:00"
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28445079",
+  "title": "Куренков: альпинисты МЧС впервые поднялись на семитысячник",
+  "title_ru": "Альпинисты МЧС впервые покорили семитысячник",
+  "post": "Группа альпинистов из МЧС впервые совершила восхождение на вершину высотой более семи тысяч метров. В ведомстве отметили, что планируют развивать это направление и продолжать подобные экспедиции в будущем.",
+  "summary": "Глава министерства по чрезвычайным ситуациям отметил, что они продолжат подобные восхождения",
+  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20251227/8712003.jpg",
+  "link": "https://tass.ru/obschestvo/28445079",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "db81ed7bec7260b8",
+  "roots": [
+   "альп",
+   "впер",
+   "поко",
+   "семи"
+  ],
+  "queued_at": "2026-12-23T06:01:42+00:00"
+ },
+ {
   "id": "https://timesofindia.indiatimes.com/city/thiruvananthapuram/an-82-year-old-keralam-man-is-promised-rs-38-5-lakh-returns-on-rs-10-lakh-insurance-policy-branch-managers-incentive-cheque-bounces-consumer-commission-orders-insurer-to-refund-rs-10-lakh-with-6-interest-and-pay-rs-50000-compensation/articleshow/136967724.cms",
   "title": "Keralam man gets Rs 10 lakh refund, Rs 50,000 compensation over mis-sold policy",
   "title_ru": "Житель Кералы отсудил у страховой компании 10 лакхов и компенсацию",
@@ -2637,79 +2702,5 @@
    "обла"
   ],
   "queued_at": "2026-12-22T19:01:42+00:00"
- },
- {
-  "id": "news717161302",
-  "title": "Pomeranian gene variant could provide the first natural dog model for an inherited human eye disease",
-  "title_ru": "Генетическое открытие у собак поможет в лечении болезней глаз у людей",
-  "post": "Ученые обнаружили генетический вариант у померанских шпицев, связанный с наследственными болезнями глаз. Это открытие может стать ключом к пониманию аналогичных патологий у людей и разработке новых методов лечения.",
-  "summary": "A study of almost 200 dogs with inherited eye diseases published in G3: Genes, Genomes, Genetics found disease-associated genetic variants in many more breeds than previously known. A new variant discovered in a Pomeranian may also help researchers understand X-linked retinoschisis, a vision-impairing disease in humans.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/pomeranian.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-pomeranian-gene-variant-natural-dog.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "5d4d742c095ebd27",
-  "roots": [
-   "боле",
-   "гене",
-   "лече",
-   "люде",
-   "откр",
-   "помо",
-   "соба"
-  ],
-  "queued_at": "2026-12-22T18:18:26+00:00"
- },
- {
-  "id": "news717158332",
-  "title": "Could a grocery prescription help lower blood pressure? A pilot program shows early promise",
-  "title_ru": "Врачи начали выписывать рецепты на здоровые продукты",
-  "post": "В США запустили пилотный проект, в рамках которого врачи выписывают пациентам рецепты на здоровые продукты. Исследование показало, что доступ к качественному питанию помогает людям эффективнее контролировать артериальное давление.",
-  "summary": "Food insecurity is a major issue across the globe, with 1 in 7 U.S. households (13.7%) experiencing food insecurity, or a lack of access to an affordable, nutritious diet, in 2024. A small-scale clinical trial called THRIVE investigated whether a \"food-is-medicine\" program with a culturally tailored intervention is feasible and can help Black and Hispanic adults with high blood pressure who live in neighborhoods with limited access to healthy foods.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/thrive-pilot-explores.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-grocery-prescription-blood-pressure-early.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "cd4da215b547c680",
-  "roots": [
-   "врач",
-   "выпи",
-   "здор",
-   "нача",
-   "прод",
-   "реце"
-  ],
-  "queued_at": "2026-12-22T17:47:34+00:00"
- },
- {
-  "id": "https://www.nasa.gov/?post_type=image-article&p=1075445",
-  "title": "Space Out in the Large Magellanic Cloud",
-  "title_ru": "Телескоп «Нэнси Грейс Роман» сделал детальный снимок Большого Магелланова облака",
-  "post": "Эта соседняя галактика находится так близко к Млечному Пути, что на небе занимает площадь в 20 раз больше полной Луны. Изображение было опубликовано специалистами NASA в декабре 2026 года.",
-  "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]",
-  "image": "",
-  "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-  "source": "NASA",
-  "lang": "en",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "e58f7f79f8a0e27e",
-  "roots": [
-   "боль",
-   "грей",
-   "дета",
-   "маге",
-   "нэнс",
-   "обла",
-   "рома",
-   "сдел",
-   "сним",
-   "теле"
-  ],
-  "queued_at": "2026-12-22T16:31:40+00:00"
  }
 ]

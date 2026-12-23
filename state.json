@@ -3246,7 +3246,38 @@
   "https://tass.ru/nauka/28445071",
   "https://timesofindia.indiatimes.com/india/remarks-about-india-role-in-71-war-personal-opinion-bangladesh-speaker/articleshow/136967114.cms",
   "https://www.sports.ru/football/1117486292-kubok-turczii-5-j-raund-fenerbaxche-razgromil-erzindzhanspor-galatasar.html",
-  "https://lenta.ru/news/2026/12/23/glava-mchs-nazval-pravila-povedeniya-pri-atake-bpla/"
+  "https://lenta.ru/news/2026/12/23/glava-mchs-nazval-pravila-povedeniya-pri-atake-bpla/",
+  "https://tass.ru/proisshestviya/28445193",
+  "https://tass.ru/proisshestviya/28445183",
+  "https://www.aljazeera.com/?t=1797996814",
+  "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
+  "https://www.abc.net.au/news/2026-12-23/john-peros-appeal-dismissed-queensland/107532208",
+  "https://www.sports.ru/basketball/1117487090-byvshij-igrok-lejkers-shennon-braun-propal-posle-serii-trevozhnyx-publ.html",
+  "https://nplus1.ru/news/2026/12/23/anito-cel-go",
+  "https://www.bbc.co.uk/news/articles/cqgkk722013zo#0",
+  "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo#0",
+  "https://www.japantimes.co.jp/article/650672/",
+  "https://tass.ru/nauka/28445181",
+  "https://lenta.ru/news/2026/12/23/pokupatel-rossiyskogo-gaza-sobralsya-prinyat-rekordnyy-byudzhet/",
+  "https://timesofindia.indiatimes.com/india/very-special-day-amit-shah-heads-to-ayodhya-for-ram-lalla-darshan-hutatma-smarak-inauguration/articleshow/136970335.cms",
+  "https://www.sports.ru/hockey/1117487134-kaprizov-protiv-los-andzhelesa-assist-6-broskov-v-storonu-vorot-1-v-st.html",
+  "https://www.abc.net.au/news/2026-12-23/teenage-lawn-bowler-finds-community-at-regional-club/107432290",
+  "https://www.bbc.co.uk/news/articles/cxj004drvqj2o#1",
+  "https://www.japantimes.co.jp/article/650670/",
+  "https://tass.ru/obschestvo/28445079",
+  "https://lenta.ru/news/2026/12/23/minoborony-ob-yavilo-o-nalete-vsu-na-krym/",
+  "https://timesofindia.indiatimes.com/technology/tech-news/as-starting-january-19-us-immigration-authority-changes-citizenship-form-for-green-card-holders-it-makes-a-no-rejection-promise-to-applicants-and-that-only-officers-who-have-completed-the-required-/articleshow/136969673.cms",
+  "https://www.sports.ru/football/1117487129-adiev-ob-igdisamove-i-czska-vspylil-esli-by-ne-zayavlenie-posle-rodiny.html",
+  "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o#0",
+  "https://tass.ru/sport/28445077",
+  "https://lenta.ru/news/2026/12/23/bwf-uprazdnila-proverki-rossiyskih-badmintonistov/",
+  "https://timesofindia.indiatimes.com/city/kolkata/singur-comes-full-circle-jsw-to-set-up-rs25000cr-ev-hub-township-at-nano-site/articleshow/136962110.cms",
+  "https://www.sports.ru/basketball/1117487113-dzhejlen-braun-o-nike-kogda-vy-uzhe-poshlete-ix-na-xren.html",
+  "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo#0",
+  "https://tass.ru/obschestvo/28445187",
+  "https://lenta.ru/news/2026/12/23/pogonya/",
+  "https://timesofindia.indiatimes.com/entertainment/english/hollywood/box-office/avengers-doomsday-crosses-usd-1-billion-mark-at-worldwide-box-office-ties-with-spider-man-brand-new-day-as-second-fastest-film-to-hit-milestone/articleshow/136963220.cms",
+  "https://www.sports.ru/basketball/1117487109-immanuel-kuikli-nabral-40-ochkov-v-pobednoj-igre-s-vashingtonom.html"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -3530,7 +3561,8 @@
   "d4574cba4dd51be0",
   "5a4991f1d11103d8",
   "7451a0f296b0ca78",
-  "64d6b8b4b69afb12"
+  "64d6b8b4b69afb12",
+  "25bd16683785c950"
  ],
  "published": [
   {
@@ -5276,6 +5308,14 @@
    "score": 8.0,
    "category": "культура",
    "at": "2026-12-23T05:31:42+00:00"
+  },
+  {
+   "title": "Мужчина встретился с хирургом, спасшим его жизнь 36 лет назад",
+   "link": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
+   "source": "ABC Australia",
+   "score": 10.0,
+   "category": "медицина",
+   "at": "2026-12-23T06:01:44+00:00"
   }
  ],
  "published_roots": [
@@ -7650,9 +7690,17 @@
    "кири",
    "редк",
    "стар"
+  ],
+  [
+   "встр",
+   "жизн",
+   "мужч",
+   "наза",
+   "спас",
+   "хиру"
   ]
  ],
- "last_category": "культура",
+ "last_category": "медицина",
  "served": {
   "Smithsonian": "2026-12-22T21:31:52+00:00",
   "My Modern Met": "2026-12-22T20:31:27+00:00",
@@ -7662,28 +7710,28 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-22T10:31:32+00:00",
   "Colossal": "2026-12-22T19:31:39+00:00",
-  "ТАСС": "2026-12-23T05:31:39+00:00",
-  "Лента.ру": "2026-12-23T05:31:39+00:00",
+  "ТАСС": "2026-12-23T06:01:42+00:00",
+  "Лента.ру": "2026-12-23T06:01:42+00:00",
   "Hi-Tech Mail": "2026-12-23T05:31:39+00:00",
-  "Спортс.ру": "2026-12-23T05:31:39+00:00",
+  "Спортс.ру": "2026-12-23T06:01:42+00:00",
   "Reasons to be Cheerful": "2026-12-22T09:31:44+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
   "France 24": "2026-12-23T03:32:23+00:00",
-  "Times of India": "2026-12-23T05:31:39+00:00",
+  "Times of India": "2026-12-23T06:01:42+00:00",
   "Phys.org": "2026-12-23T05:01:44+00:00",
   "Medical Xpress": "2026-12-23T01:01:57+00:00",
   "Naked Science": "2026-12-23T04:31:39+00:00",
   "Good News Network": "2026-12-22T20:01:45+00:00",
-  "BBC": "2026-12-22T22:01:46+00:00",
-  "BBC Наука": "2026-12-23T02:01:54+00:00",
+  "BBC": "2026-12-23T06:01:42+00:00",
+  "BBC Наука": "2026-12-23T06:01:42+00:00",
   "Al Jazeera": "2026-12-23T05:31:39+00:00",
   "Deutsche Welle": "2026-12-23T04:31:39+00:00",
   "BBC Sport": "2026-12-23T02:01:54+00:00",
-  "N+1": "2026-12-22T20:01:45+00:00",
+  "N+1": "2026-12-23T06:01:42+00:00",
   "CBC": "2026-12-23T02:01:54+00:00",
-  "ABC Australia": "2026-12-23T05:31:39+00:00",
-  "The Japan Times": "2026-12-23T05:01:44+00:00",
+  "ABC Australia": "2026-12-23T06:01:42+00:00",
+  "The Japan Times": "2026-12-23T06:01:42+00:00",
   "Africanews": "2026-12-22T22:31:36+00:00",
   "Science Daily": "2026-12-22T19:01:42+00:00",
   "NASA": "2026-12-22T23:31:29+00:00",
@@ -7858,26 +7906,26 @@
     "good": 2
    },
    "Спортс.ру": {
-    "seen": 37,
+    "seen": 41,
     "good": 3
    },
    "BBC Наука": {
-    "seen": 3,
-    "good": 3,
+    "seen": 4,
+    "good": 4,
     "posted": 2
    },
    "ТАСС": {
-    "seen": 41,
-    "good": 9,
+    "seen": 45,
+    "good": 10,
     "posted": 2
    },
    "Лента.ру": {
-    "seen": 36,
+    "seen": 40,
     "good": 2,
     "posted": 1
    },
    "Times of India": {
-    "seen": 40,
+    "seen": 44,
     "good": 9,
     "posted": 1
    },
@@ -7896,9 +7944,9 @@
     "posted": 2
    },
    "ABC Australia": {
-    "seen": 25,
-    "good": 2,
-    "posted": 1
+    "seen": 26,
+    "good": 3,
+    "posted": 2
    },
    "Al Jazeera": {
     "seen": 13
@@ -7907,7 +7955,7 @@
     "seen": 4
    },
    "The Japan Times": {
-    "seen": 20
+    "seen": 22
    },
    "Deutsche Welle": {
     "seen": 2
@@ -7922,6 +7970,13 @@
    "Naked Science": {
     "seen": 3,
     "good": 1
+   },
+   "N+1": {
+    "seen": 1,
+    "good": 1
+   },
+   "BBC": {
+    "seen": 4
    }
   }
  },
