@@ -1,29 +1,5 @@
 [
  {
-  "id": "https://www.abc.net.au/news/2026-12-23/qld-logan-family-earn-karate-black-belts-together/107505100",
-  "title": "Twin sisters and children earn karate black belt on same day",
-  "title_ru": "Семья из Логана одновременно получила черные пояса по карате",
-  "post": "Сестры-близнецы Кайли Шэнахан и Рене Херли, а также дети Рене сдали экзамен на мастерскую степень в один день.",
-  "summary": "There were tears of joy and relief when Logan twin sisters Kylie Shanahan and Renee Hurley and Renee's children were presented with their belts.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/cea66a148bf95f88b0e0eb10a9d1d91f?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2026-12-23/qld-logan-family-earn-karate-black-belts-together/107505100",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "спорт",
-  "score": 9.0,
-  "fingerprint": "5b1f013e1b5583a5",
-  "roots": [
-   "кара",
-   "лога",
-   "одно",
-   "полу",
-   "пояс",
-   "семь",
-   "черн"
-  ],
-  "queued_at": "2026-12-23T02:31:35+00:00"
- },
- {
   "id": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo#0",
   "title": "SpaceX completes first full recovery of Starship rocket",
   "title_ru": "SpaceX впервые успешно вернула обе ступени ракеты Starship",
@@ -412,6 +388,29 @@
    "givi"
   ],
   "queued_at": "2026-12-21T05:32:13+00:00"
+ },
+ {
+  "id": "news717172801",
+  "title": "Beyond the metal: Molecularly programmed catalyst turns nitrate into ammonia",
+  "title_ru": "Ученые научились превращать нитраты из сточных вод в полезные удобрения",
+  "post": "Ученые разработали катализатор, который превращает вредные нитраты из сточных вод в аммиак. Это позволяет очищать водоемы от загрязнений и одновременно получать ценное сырье для производства удобрений.",
+  "summary": "Nitrate pollution from intensive fertilizer use and industrial activities poses a growing threat to water quality. Yet nitrate also represents a valuable source of nitrogen: if converted into ammonia, a key ingredient in fertilizers and chemical manufacturing, it could turn an environmental liability into a useful resource. Achieving this transformation efficiently with electricity remains a major challenge.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/beyond-the-metal-a-mol.jpg",
+  "link": "https://phys.org/news/2026-12-metal-molecularly-catalyst-nitrate-ammonia.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "5dcc26a419865b34",
+  "roots": [
+   "науч",
+   "нитр",
+   "поле",
+   "прев",
+   "сточ",
+   "удоб"
+  ],
+  "queued_at": "2026-12-23T03:02:00+00:00"
  },
  {
   "id": "https://timesofindia.indiatimes.com/science/archaeology/a-2600-year-old-gold-funerary-mask-found-in-a-warriors-grave-near-lake-ohrid-in-north-macedonia-is-unlike-any-found-before-decorated-with-patterns-instead-of-a-human-face-and-buried-with-a-helmet-shield-and-sword/articleshow/136929535.cms",
@@ -1721,6 +1720,76 @@
   "queued_at": "2026-12-21T04:02:31+00:00"
  },
  {
+  "id": "https://news.mongabay.com/?p=340329",
+  "title": "Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue",
+  "title_ru": "В Бангладеш восстанавливается популяция горлиц после запрета на охоту",
+  "post": "В Бангладеш запрет на использование пневматического оружия привел к росту численности горлиц. Эти птицы традиционно считались вредителями посевов риса, однако новые меры защиты помогают сохранить их популяцию в регионе.",
+  "summary": "Doves are portrayed as very clever birds in Bangladesh, the South Asian deltaic country with strong cultural bonds to paddy cultivation. The Bangla adageBaar baar Ghughu tumi kheye jao dhan, eibar Ghughu tomar bodhibo poran or “You, dove, eat my paddy again and again, now I will kill you, dove,” testifies to the abundance of […]",
+  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22185203/3-768x512.jpeg",
+  "link": "https://news.mongabay.com/2026/12/dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-and-conflict-continue/",
+  "source": "Mongabay",
+  "lang": "en",
+  "category": "животные",
+  "score": 7.0,
+  "fingerprint": "bb7dd0f9c246ae1d",
+  "roots": [
+   "банг",
+   "восс",
+   "горл",
+   "запр",
+   "охот",
+   "попу",
+   "посл"
+  ],
+  "queued_at": "2026-12-23T03:02:00+00:00"
+ },
+ {
+  "id": "news717171543",
+  "title": "Asgard archaea move lipids between membranes, hinting that this ability predates complex cells",
+  "title_ru": "Открытие у древних архей объясняет эволюцию сложных клеток",
+  "post": "Исследователи обнаружили, что древние археи способны перемещать липиды между мембранами. Это открытие помогает понять, как именно усложнялись клетки живых организмов в процессе эволюции.",
+  "summary": "The cells of complex organisms like animals, plants and fungi are eukaryotic—they contain a membrane-bound nucleus and organelles. The building blocks of these membranes are fatty molecules called lipids, which are insoluble and thus rely on dozens of lipid transfer proteins (LTPs) to shuttle them around the cell.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/enlarged-image-of-asga.jpg",
+  "link": "https://phys.org/news/2026-12-asgard-archaea-lipids-membranes-hinting.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "c056b16426c4d889",
+  "roots": [
+   "архе",
+   "древ",
+   "клет",
+   "объя",
+   "откр",
+   "слож",
+   "эвол"
+  ],
+  "queued_at": "2026-12-23T03:02:00+00:00"
+ },
+ {
+  "id": "news717154276",
+  "title": "Using sensor technology and AI to protect human, animal and environmental health",
+  "title_ru": "ИИ и датчики помогут предотвращать распространение инфекций",
+  "post": "Новый подход с использованием датчиков и искусственного интеллекта поможет быстрее выявлять инфекции, передающиеся через насекомых. Система позволит точнее прогнозировать вспышки заболеваний и принимать меры заранее.",
+  "summary": "A Perspective article published in Nature Medicine explores a new approach to detecting and preventing infectious diseases transmitted by insects or other animals. The article was written under the leadership of Professor Dr. Joacim Rocklöv and Dr. Marina Treskova, who conduct research at Heidelberg University's Heidelberg Institute of Global Health and Interdisciplinary Center for Scientific Computing.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/using-sensor-technolog.jpg",
+  "link": "https://phys.org/news/2026-12-sensor-technology-ai-human-animal.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "385cb59558c552f1",
+  "roots": [
+   "датч",
+   "инфе",
+   "помо",
+   "пред",
+   "расп"
+  ],
+  "queued_at": "2026-12-23T03:02:00+00:00"
+ },
+ {
   "id": "news717171482",
   "title": "Cosmic dust's journey from near the sun to interstellar space",
   "title_ru": "Японский спутник ASTERISC обнаружил частицы космической пыли на орбите Земли",
@@ -2640,72 +2709,5 @@
    "сним"
   ],
   "queued_at": "2026-12-22T11:31:30+00:00"
- },
- {
-  "id": "news717080941",
-  "title": "Mixing two elements activates the idle surface of an atomically thin catalyst",
-  "title_ru": "Ученые нашли способ удешевить производство водородного топлива",
-  "post": "Исследователи нашли способ активировать дешевые катализаторы для производства водорода. Новая технология позволяет заменить дорогостоящую платину, что делает получение экологически чистого топлива более доступным.",
-  "summary": "Hydrogen is often described as a clean fuel of the future, but making it efficiently depends on catalysts that speed up the step where hydrogen ions combine into hydrogen gas. The best catalyst, platinum, is rare and expensive. A cheaper family of materials, transition metal dichalcogenides, can be grown into sheets only a few atoms thick, but almost all of their activity happens at their edges. The broad, flat surface in between, called the basal plane, sits largely idle.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/mixing-two-elements-ac.jpg",
-  "link": "https://phys.org/news/2026-12-elements-idle-surface-atomically-thin.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "2bd163fdcc03913b",
-  "roots": [
-   "водо",
-   "нашл",
-   "прои",
-   "спос",
-   "топл",
-   "удеш"
-  ],
-  "queued_at": "2026-12-22T11:31:30+00:00"
- },
- {
-  "id": "news717081062",
-  "title": "New tissue culture method sheds light on how trees make wood",
-  "title_ru": "Ученые раскрыли секрет того, как древние деревья гинкго строят свою древесину",
-  "post": "Японские исследователи выяснили, что гинкго — живые ископаемые — используют для построения системы транспортировки воды генетические программы, схожие с современными цветковыми растениями. Это открытие помогает лучше понять эволюцию деревьев.",
-  "summary": "Ginkgo trees have long been considered unique for being the last surviving members of a lineage older than flowering plants. But now, researchers from Japan have shown that these living fossils build their water-transporting system using genetic programming similar to that of flowering plants.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-tissue-culture-met-1.jpg",
-  "link": "https://phys.org/news/2026-12-tissue-culture-method-trees-wood.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "9c478a1b5c8d199f",
-  "roots": [
-   "гинк",
-   "дере",
-   "древ",
-   "раск",
-   "секр",
-   "стро"
-  ],
-  "queued_at": "2026-12-22T11:01:44+00:00"
- },
- {
-  "id": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
-  "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-  "title_ru": "Ученые раскрыли тайны недр планеты Хаумеа",
-  "post": "Данные телескопа Hubble помогли ученым заглянуть внутрь карликовой планеты Хаумеа. Исследование раскрыло особенности строения этого необычного небесного тела яйцевидной формы.",
-  "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
-  "image": "",
-  "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
-  "source": "NASA",
-  "lang": "en",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "679221edc953a340",
-  "roots": [
-   "план",
-   "раск",
-   "тайн",
-   "хаум"
-  ],
-  "queued_at": "2026-12-22T10:31:32+00:00"
  }
 ]
