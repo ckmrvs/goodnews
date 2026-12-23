@@ -434,6 +434,43 @@ REPEATS_PROMPT = """Ты выпускающий редактор новостн�
 
 Ответ строго в JSON: {"items":[{"i":120,"event":"подводные леса Мозамбика","same_as":45}]}"""
 
+CONFIRM_PROMPT = """Ниже пары новостей. Для каждой пары реши, об одном ли событии они.
+
+Сначала запиши отдельно суть каждой: "a" и "b" — кто или что, где, что произошло
+(5-12 слов). Потом сравни и заполни "same".
+
+same = true, только если совпадает сам предмет новости: тот же запуск, тот же человек
+или зверь, та же находка, то же исследование, то же явление. Другая подробность,
+анонс и итог, разные издания, разные слова — это всё равно одно событие.
+
+same = false, если совпадает лишь тема: собаки ищут вредителей в музее и собаки ищут
+вредителей в лесу; два метода против рака; два заповедника в одном штате; два разных
+микроба; матчи мужской и женской команды; два проекта жилья на Луне.
+Если деталей мало и уверенности нет — false.
+
+Ответ строго в JSON: {"items":[{"i":0,"a":"суть первой","b":"суть второй","same":false}]}"""
+
+CONFIRM_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "items": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "i": {"type": "integer"},
+                    "a": {"type": "string"},
+                    "b": {"type": "string"},
+                    "same": {"type": "boolean"},
+                },
+                "required": ["i", "a", "b", "same"],
+                "propertyOrdering": ["i", "a", "b", "same"],
+            },
+        }
+    },
+    "required": ["items"],
+}
+
 REPEATS_SCHEMA = {
     "type": "object",
     "properties": {
@@ -486,7 +523,7 @@ def find_repeats(new: list, known: list):
     }, api_key, "проверить повторы")
     if items is None:
         return None
-    found = {}
+    pairs = []
     for item in items:
         try:
             i, same = int(item["i"]), item.get("same_as")
@@ -496,6 +533,42 @@ def find_repeats(new: list, known: list):
         except (KeyError, TypeError, ValueError):
             continue
         if len(known) <= i < len(everything) and 0 <= same < i:
-            other = everything[same]
-            found[i - len(known)] = other.get("title_ru") or other.get("title", "")
+            pairs.append((i, same))
+    if not pairs:
+        return {}
+
+    # первый проход видит сотни заголовков и путает тему с событием,
+    # поэтому каждую подозрительную пару сравниваем отдельно
+    def full(n: int) -> str:
+        item = everything[n]
+        return f"{item.get('title_ru') or item.get('title', '')}. {item.get('post') or ''}".strip()
+
+    verdicts = _ask({
+        "systemInstruction": {"parts": [{"text": CONFIRM_PROMPT}]},
+        "contents": [{"role": "user", "parts": [{"text": "\n\n".join(
+            f"[{k}]\nПервая: {full(a)}\nВторая: {full(b)}" for k, (a, b) in enumerate(pairs))}]}],
+        "generationConfig": {
+            "temperature": 0,
+            "maxOutputTokens": config.LLM_MAX_TOKENS,
+            "responseMimeType": "application/json",
+            "responseSchema": CONFIRM_SCHEMA,
+        },
+    }, api_key, "сверить пары")
+    if verdicts is None:
+        return None
+    found = {}
+    for item in verdicts:
+        try:
+            k = int(item["i"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if not 0 <= k < len(pairs):
+            continue
+        a, b = pairs[k]
+        other = everything[b].get("title_ru") or everything[b].get("title", "")
+        if item.get("same") is True:
+            found[a - len(known)] = other
+        else:
+            mine = everything[a].get("title_ru") or everything[a].get("title", "")
+            print(f"  · похоже, но не повтор: {mine[:60]} / {other[:60]}")
     return found
