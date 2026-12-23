@@ -412,6 +412,28 @@
   "queued_at": "2026-12-21T05:32:13+00:00"
  },
  {
+  "id": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo#4",
+  "title": "Mistletoe claims world record for its super-sized genome",
+  "title_ru": "У омелы нашли самый большой геном в мире",
+  "post": "Ученые полностью расшифровали геном омелы белой — он оказался самым большим среди всех изученных организмов. Это открытие поможет лучше понять эволюцию растений и их уникальные свойства.",
+  "summary": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7131/live/021d8bf0-f940-11f1-8195-9b194497d3ab.jpg",
+  "link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Наука",
+  "lang": "en",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "edecb19bc1e5b8d9",
+  "roots": [
+   "боль",
+   "гено",
+   "нашл",
+   "омел",
+   "самы"
+  ],
+  "queued_at": "2026-12-23T06:33:00+00:00"
+ },
+ {
   "id": "https://tass.ru/obschestvo/28445101",
   "title": "В Улан-Удэ наградили четырех помогавших спасать пациентов из горящей больницы",
   "title_ru": "В Улан-Удэ наградили героев, спасавших пациентов из горящей больницы",
@@ -978,32 +1000,6 @@
    "токс"
   ],
   "queued_at": "2026-12-22T20:31:27+00:00"
- },
- {
-  "id": "https://www.goodnewsnetwork.org/?p=245220",
-  "title": "Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life",
-  "title_ru": "У побережья Мозамбика нашли древние затопленные леса, ставшие домом для морских обитателей",
-  "post": "У побережья Мозамбика обнаружили древние леса, которые тысячи лет назад ушли под воду. Сейчас эти затопленные участки стали «торфяными рифами», где кипит жизнь, а уровень биоразнообразия сопоставим с коралловыми рифами.",
-  "summary": "Ancient forests that grew on the coast of Mozambique thousands of years ago have been found again beneath the sea, where they now teem with marine life at similar levels of biodiversity to coral reefs. The discovery raises the question of how many more of these hidden “peat reefs” exist around the world’s coastlines, how […] The post Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "f1cbbc0fa0aa21af",
-  "roots": [
-   "домо",
-   "древ",
-   "зато",
-   "моза",
-   "морс",
-   "нашл",
-   "обит",
-   "побе",
-   "став"
-  ],
-  "queued_at": "2026-12-22T20:01:45+00:00"
  },
  {
   "id": "https://timesofindia.indiatimes.com/world/us/a-texas-county-opened-a-poor-farm-on-this-land-in-1893-and-auctioned-it-in-1937-to-a-family-who-moved-in-a-mothers-dying-wish-has-now-turned-its-25-acres-into-a-public-nature-preserve/articleshow/136924269.cms",
@@ -1856,6 +1852,27 @@
   "queued_at": "2026-12-21T04:02:31+00:00"
  },
  {
+  "id": "https://www.bbc.co.uk/news/videos/cw62pm50vpl6o#2",
+  "title": "Christmas Eve supermoon set to light up sky",
+  "title_ru": "В канун Рождества небо осветит «Холодная луна»",
+  "post": "Пик полнолуния придется на 01:28 по британскому времени 24 декабря.",
+  "summary": "December’s full Moon, known as the Cold Moon, will reach peak fullness at 01:28 in the morning in the UK on Christmas Eve.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/081c/live/78e2b490-f7c4-11f1-a11e-7d1d67700488.jpg",
+  "link": "https://www.bbc.co.uk/news/videos/cw62pm50vpl6o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Наука",
+  "lang": "en",
+  "category": "космос",
+  "score": 7.0,
+  "fingerprint": "8a47df1348827a61",
+  "roots": [
+   "кану",
+   "осве",
+   "рожд",
+   "холо"
+  ],
+  "queued_at": "2026-12-23T06:33:00+00:00"
+ },
+ {
   "id": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo#0",
   "title": "Mistletoe claims world record for its super-sized genome",
   "title_ru": "Омела установила мировой рекорд по размеру генома",
@@ -2682,25 +2699,5 @@
    "удар"
   ],
   "queued_at": "2026-12-22T19:31:39+00:00"
- },
- {
-  "id": "https://tass.ru/kosmos/28443889",
-  "title": "Кавказская горная обсерватория помогла проследить за движением облаков на Венере",
-  "title_ru": "Российские ученые изучили облака на Венере",
-  "post": "Российские специалисты использовали инфракрасную камеру на телескопе SAI25, чтобы изучить структуру облаков на Венере. Это помогло лучше понять динамику атмосферных процессов на соседней планете.",
-  "summary": "Российские ученые изучили неоднородность структуры ее облачного покрова при помощи инфракрасной камеры, установленной на телескоп SAI25",
-  "image": "",
-  "link": "https://tass.ru/kosmos/28443889",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "3b3064f3b22b1d4c",
-  "roots": [
-   "вене",
-   "изуч",
-   "обла"
-  ],
-  "queued_at": "2026-12-22T19:01:42+00:00"
  }
 ]
