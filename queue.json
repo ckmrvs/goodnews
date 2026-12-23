@@ -525,28 +525,6 @@
   "checked": true
  },
  {
-  "id": "https://timesofindia.indiatimes.com/science/discovery/for-more-than-30-years-a-woman-slipped-into-a-hibernation-like-state-every-winter-with-her-body-temperature-falling-as-low-as-31c-and-dutch-scientists-are-now-reading-her-genome-to-find-out-why/articleshow/136942998.cms",
-  "title": "Woman slipped into a hibernation-like state each winter; DNA may reveal why",
-  "title_ru": "Ученые исследуют женщину, впадающую в зимнюю спячку",
-  "post": "Ученые изучают случай женщины, которая каждую зиму впадает в состояние, похожее на спячку. Генетический анализ может помочь понять механизмы этого редкого явления.",
-  "summary": "",
-  "image": "https://static.toiimg.com/photo/msid-136943216,imgsize-1027670.cms",
-  "link": "https://timesofindia.indiatimes.com/science/discovery/for-more-than-30-years-a-woman-slipped-into-a-hibernation-like-state-every-winter-with-her-body-temperature-falling-as-low-as-31c-and-dutch-scientists-are-now-reading-her-genome-to-find-out-why/articleshow/136942998.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "0c3cbeebd54b005d",
-  "roots": [
-   "впад",
-   "женщ",
-   "зимн",
-   "спяч"
-  ],
-  "queued_at": "2026-12-23T07:01:51+00:00",
-  "checked": true
- },
- {
   "id": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo#4",
   "title": "Mistletoe claims world record for its super-sized genome",
   "title_ru": "У омелы нашли самый большой геном в мире",
@@ -2564,6 +2542,54 @@
    "успе"
   ],
   "queued_at": "2026-12-23T08:01:36+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://nplus1.ru/news/2026/12/23/lac-dye-in-icelandic-manuscript",
+  "title": "В исландском манускрипте XIV века выявили краску из Индии",
+  "title_ru": "В исландском манускрипте XIV века нашли краску из Индии",
+  "post": "Исследователи изучили средневековый исландский манускрипт XIV века и обнаружили в красках необычный компонент. Оказалось, что пигмент был изготовлен из шеллака, который производят насекомые, обитающие в Южной и Юго-Восточной Азии.",
+  "summary": "Исландские и итальянские ученые исследовали краски, которые мастера использовали для росписи средневекового скандинавского манускрипта. В рукописи XIV века, созданной, вероятно, на северо-западе Исландии, они выявили очень неожиданный краситель, изготовленный из шеллака обитающих в Южной и Юго-Восточной Азии лаковых червецов. Об этом сообщается в статье, которую опубликовали в журнале npj Heritage Science.",
+  "image": "https://minio.nplus1.ru/app-images/media-revisions/1167740/0cebc7fc-b26c-42f4-b88f-e0cf82319580/6b2b42b5b1653_cover-share.png",
+  "link": "https://nplus1.ru/news/2026/12/23/lac-dye-in-icelandic-manuscript",
+  "source": "N+1",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "60e44f4189d9467e",
+  "roots": [
+   "инди",
+   "исла",
+   "крас",
+   "ману",
+   "нашл"
+  ],
+  "queued_at": "2026-12-23T08:31:53+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.bbc.co.uk/sport/motorsport/articles/cmq5vnwz4xq6o#12",
+  "title": "'My story won't end against a tree in the Czech Republic'",
+  "title_ru": "Лиам Риган восстановился после тяжелой аварии на ралли в Чехии",
+  "post": "Спортсмен поделился с BBC Sport NI подробностями своего выздоровления. Ранее гонщик получил серьезные травмы во время этапа чемпионата Европы, но смог вернуться к привычной жизни.",
+  "summary": "Liam Regan tells BBC Sport NI about his recovery from a crash in the European Rally Championship, which left him with extensive injuries.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f30a/live/908554d0-fcc5-11f1-b462-6bbda1ac84cb.jpg",
+  "link": "https://www.bbc.co.uk/sport/motorsport/articles/cmq5vnwz4xq6o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "lang": "en",
+  "category": "спорт",
+  "score": 7.0,
+  "fingerprint": "7689d5632fd99112",
+  "roots": [
+   "авар",
+   "восс",
+   "посл",
+   "ралл",
+   "рига",
+   "тяже",
+   "чехи"
+  ],
+  "queued_at": "2026-12-23T08:31:53+00:00",
   "checked": true
  }
 ]
