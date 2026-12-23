@@ -3437,7 +3437,34 @@
   "https://timesofindia.indiatimes.com/world/south-asia/nepal-receives-bodies-of-peacekeepers-killed-in-syria-strikes-says-israel-vows-to-revise-rules-of-engagement/articleshow/136974824.cms",
   "https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo#0",
   "https://www.sports.ru/football/1117487392-dom-palmera-ograbili-vo-vremya-matcha-s-aston-villoj-devushka-poluzash.html",
-  "https://lenta.ru/news/2026/12/23/dva-aeroporta-moskvy-vernulis-k-rabote-posle-ogranicheniy/"
+  "https://lenta.ru/news/2026/12/23/dva-aeroporta-moskvy-vernulis-k-rabote-posle-ogranicheniy/",
+  "https://tass.ru/proisshestviya/28445919",
+  "https://www.sports.ru/football/1117487415-zenit-i-spartak-budut-ubivat-golovina-dengami-no-ya-zhelayu-emu-vyzhit.html",
+  "https://naked-science.ru/?p=1236634",
+  "5d28c5c32e55e05b2b10854072ddd225",
+  "https://tass.ru/mezhdunarodnaya-panorama/28445895",
+  "https://www.sports.ru/basketball/1117487482-serdzho-skariolo-nachal-rabotu-s-xapoelem-s-pobedy-v-evrolige-prervav-.html",
+  "https://lenta.ru/news/2026/12/23/v-lenoblasti-vpervye-ob-yavili-raketnuyu-opasnost/",
+  "https://www.japantimes.co.jp/article/650693/",
+  "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o#0",
+  "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o#3",
+  "https://timesofindia.indiatimes.com/india/lok-sabha-panel-gets-more-time-to-examine-bill-on-removing-pm-cms-jailed-for-30-days/articleshow/136976123.cms",
+  "https://www.aljazeera.com/?t=1798011733",
+  "https://www.dw.com/en/germany-afd-hires-ex-criminal-in-state-justice-ministry-reports/live-80283642?maca=en-rss-en-all-1573-rdf",
+  "news717080918",
+  "https://naked-science.ru/?p=1236614",
+  "95aafcd82905dd57c2f23deba6a6e21d",
+  "https://tass.ru/ekonomika/28445829",
+  "https://www.sports.ru/hockey/1117487486-gote-dostig-otmetki-v-30-golov-za-38-igr-v-sostave-anaxajma-selyanne-s.html",
+  "https://lenta.ru/news/2026/12/23/vzyavshiy-detey-v-zalozhniki-rossiyanin-ob-yasnilsya/",
+  "https://www.japantimes.co.jp/article/650688/",
+  "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o#7",
+  "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo#2",
+  "https://timesofindia.indiatimes.com/world/south-asia/immediate-arrest-bangladesh-warns-convicted-awami-league-leaders-against-attempting-return/articleshow/136975891.cms",
+  "https://www.dw.com/en/spending-christmas-alone-how-loneliness-affects-us/a-80280976?maca=en-rss-en-all-1573-rdf",
+  "news717078241",
+  "https://naked-science.ru/?p=1236612",
+  "1f35cbb09fdcd42d9c43c7bfd2ca108d"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -3727,7 +3754,8 @@
   "84d14598e3acd43e",
   "8e3c86589ca4b0e9",
   "2364211e8a336661",
-  "0c3cbeebd54b005d"
+  "0c3cbeebd54b005d",
+  "979d545f7eb04839"
  ],
  "published": [
   {
@@ -5749,6 +5777,15 @@
    "score": 8.0,
    "category": "наука",
    "at": "2026-12-23T08:31:57+00:00"
+  },
+  {
+   "title": "Маск и SpaceX подарили акции на 2,8 млрд долларов 9 млн детей в США",
+   "post": "На каждый активированный инвестиционный счет Trump Accounts зачислили по две бумаги компании. Согласно правилам Минфина, активы необходимо удерживать минимум пять лет или до достижения ребенком 17-летнего возраста.",
+   "link": "https://hi-tech.mail.ru/news/164300-spacex-i-mask-podarili-akcii-detyam-v-ssha/",
+   "source": "Hi-Tech Mail",
+   "score": 9.0,
+   "category": "общество",
+   "at": "2026-12-23T09:02:43+00:00"
   }
  ],
  "published_roots": [
@@ -8173,9 +8210,16 @@
    "женщ",
    "зимн",
    "спяч"
+  ],
+  [
+   "spac",
+   "акци",
+   "дете",
+   "долл",
+   "пода"
   ]
  ],
- "last_category": "наука",
+ "last_category": "общество",
  "served": {
   "Smithsonian": "2026-12-22T21:31:52+00:00",
   "My Modern Met": "2026-12-22T20:31:27+00:00",
@@ -8185,28 +8229,28 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-22T10:31:32+00:00",
   "Colossal": "2026-12-22T19:31:39+00:00",
-  "ТАСС": "2026-12-23T08:31:53+00:00",
-  "Лента.ру": "2026-12-23T08:31:53+00:00",
-  "Hi-Tech Mail": "2026-12-23T08:31:53+00:00",
-  "Спортс.ру": "2026-12-23T08:31:53+00:00",
+  "ТАСС": "2026-12-23T09:02:28+00:00",
+  "Лента.ру": "2026-12-23T09:02:28+00:00",
+  "Hi-Tech Mail": "2026-12-23T09:02:28+00:00",
+  "Спортс.ру": "2026-12-23T09:02:28+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
   "France 24": "2026-12-23T08:31:53+00:00",
-  "Times of India": "2026-12-23T08:31:53+00:00",
+  "Times of India": "2026-12-23T09:02:28+00:00",
   "Phys.org": "2026-12-23T08:31:53+00:00",
-  "Medical Xpress": "2026-12-23T08:31:53+00:00",
-  "Naked Science": "2026-12-23T04:31:39+00:00",
+  "Medical Xpress": "2026-12-23T09:02:28+00:00",
+  "Naked Science": "2026-12-23T09:02:28+00:00",
   "Good News Network": "2026-12-23T08:31:53+00:00",
-  "BBC": "2026-12-23T08:31:53+00:00",
+  "BBC": "2026-12-23T09:02:28+00:00",
   "BBC Наука": "2026-12-23T06:33:00+00:00",
-  "Al Jazeera": "2026-12-23T08:31:53+00:00",
-  "Deutsche Welle": "2026-12-23T08:31:53+00:00",
-  "BBC Sport": "2026-12-23T08:31:53+00:00",
+  "Al Jazeera": "2026-12-23T09:02:28+00:00",
+  "Deutsche Welle": "2026-12-23T09:02:28+00:00",
+  "BBC Sport": "2026-12-23T09:02:28+00:00",
   "N+1": "2026-12-23T08:31:53+00:00",
   "CBC": "2026-12-23T02:01:54+00:00",
   "ABC Australia": "2026-12-23T08:01:36+00:00",
-  "The Japan Times": "2026-12-23T08:31:53+00:00",
+  "The Japan Times": "2026-12-23T09:02:28+00:00",
   "Africanews": "2026-12-23T08:01:36+00:00",
   "Science Daily": "2026-12-22T19:01:42+00:00",
   "NASA": "2026-12-23T06:33:00+00:00",
@@ -8377,11 +8421,11 @@
   },
   "2026-12-23": {
    "BBC Sport": {
-    "seen": 20,
+    "seen": 22,
     "good": 3
    },
    "Спортс.ру": {
-    "seen": 53,
+    "seen": 55,
     "good": 3,
     "posted": 1
    },
@@ -8391,17 +8435,17 @@
     "posted": 2
    },
    "ТАСС": {
-    "seen": 58,
+    "seen": 60,
     "good": 12,
     "posted": 2
    },
    "Лента.ру": {
-    "seen": 53,
+    "seen": 55,
     "good": 2,
     "posted": 1
    },
    "Times of India": {
-    "seen": 57,
+    "seen": 59,
     "good": 13,
     "posted": 3
    },
@@ -8411,13 +8455,13 @@
     "posted": 2
    },
    "Medical Xpress": {
-    "seen": 5,
+    "seen": 7,
     "good": 1
    },
    "Hi-Tech Mail": {
-    "seen": 26,
-    "good": 7,
-    "posted": 2
+    "seen": 29,
+    "good": 9,
+    "posted": 3
    },
    "ABC Australia": {
     "seen": 33,
@@ -8425,17 +8469,17 @@
     "posted": 2
    },
    "Al Jazeera": {
-    "seen": 20
+    "seen": 21
    },
    "France 24": {
     "seen": 6
    },
    "The Japan Times": {
-    "seen": 32,
+    "seen": 34,
     "good": 1
    },
    "Deutsche Welle": {
-    "seen": 5,
+    "seen": 7,
     "good": 1
    },
    "CBC": {
@@ -8446,7 +8490,7 @@
     "good": 2
    },
    "Naked Science": {
-    "seen": 3,
+    "seen": 6,
     "good": 1
    },
    "N+1": {
@@ -8454,7 +8498,7 @@
     "good": 2
    },
    "BBC": {
-    "seen": 11
+    "seen": 13
    },
    "NASA": {
     "seen": 1,
