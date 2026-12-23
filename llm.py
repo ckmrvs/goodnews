@@ -59,13 +59,15 @@ SYSTEM_PROMPT = """Ты редактор телеграм-канала с хор
 
 - медицина — лечение, лекарства, диагностика, здоровье, выздоровления, врачи.
   Если новость про болезнь и её лечение, это медицина, а не наука;
-- космос — телескопы, планеты, звёзды, полёты, спутники. Не наука;
+- космос — ВСЁ, что связано с космосом: ракеты и запуски, SpaceX и Starship, спутники,
+  космонавты и МКС, телескопы, планеты, Луна, звёзды, астероиды, метеоры, техника
+  и жильё для космоса. У космоса приоритет: это не технологии, не наука и не общество;
 - животные — конкретные звери и птицы: спасения, редкие виды, истории с питомцами;
 - природа — экология, климат, леса, океаны, заповедники, растения. Без животных
   в главной роли;
 - наука — всё остальное исследовательское: физика, химия, археология, история,
   палеонтология, психология;
-- технологии — техника, изобретения, ИИ, транспорт, гаджеты, инженерия;
+- технологии — земная техника, изобретения, ИИ, транспорт, гаджеты, инженерия;
 - дети — школьники, студенты, учителя, образование, детские проекты и олимпиады;
 - общество — люди и города: помощь, благотворительность, поступки, быт.
   Сюда же всё, что не подошло другим;
@@ -355,6 +357,24 @@ REWRITE_SCHEMA = {
 }
 
 
+def _ask(payload: dict, api_key: str, what: str):
+    """Короткий запрос с запасными моделями. None — ответа нет."""
+    first = (MODEL_USED or [config.LLM_MODEL])[-1]
+    for model in [first] + [m for m in config.LLM_FALLBACK_MODELS if m != first]:
+        try:
+            resp = _request(payload, api_key, model)
+            parts = resp["candidates"][0]["content"]["parts"]
+            return _extract_json("".join(p.get("text", "") for p in parts)).get("items", [])
+        except urllib.error.HTTPError as e:
+            text = e.read().decode("utf-8", "replace") if e.fp else ""
+            print(f"  ! {what} не вышло ({model}, HTTP {e.code}): {' '.join(text.split())[:200]}")
+            if e.code in (401, 403, 429):
+                return None      # ключ или квота — другие модели не помогут
+        except (OSError, ValueError, KeyError, IndexError, TypeError) as e:
+            print(f"  ! {what} не вышло ({model}, {type(e).__name__})")
+    return None
+
+
 def rewrite(failed: list) -> None:
     """Один запрос на все неудачные тексты. failed: [(новость, причина)].
 
@@ -378,23 +398,7 @@ def rewrite(failed: list) -> None:
             "responseSchema": REWRITE_SCHEMA,
         },
     }
-    items = None
-    first = (MODEL_USED or [config.LLM_MODEL])[-1]
-    models = [first] + [m for m in config.LLM_FALLBACK_MODELS if m != first]
-    for model in models:
-        try:
-            resp = _request(payload, api_key, model)
-            parts = resp["candidates"][0]["content"]["parts"]
-            items = _extract_json("".join(p.get("text", "") for p in parts)).get("items", [])
-            break
-        except urllib.error.HTTPError as e:
-            text = e.read().decode("utf-8", "replace") if e.fp else ""
-            print(f"  ! переписать тексты не вышло ({model}, HTTP {e.code}): "
-                  f"{' '.join(text.split())[:200]}")
-            if e.code in (401, 403, 429):
-                return       # ключ или квота — другие модели не помогут
-        except (OSError, ValueError, KeyError, IndexError, TypeError) as e:
-            print(f"  ! переписать тексты не вышло ({model}, {type(e).__name__})")
+    items = _ask(payload, api_key, "переписать тексты")
     if items is None:
         return
     for item in items:
@@ -407,3 +411,91 @@ def rewrite(failed: list) -> None:
         if 0 <= index < len(failed) and title and len(title) <= 140 and 0 < len(post) <= 400:
             failed[index][0]["title_ru"] = title
             failed[index][0]["post"] = post
+
+
+REPEATS_PROMPT = """Ты выпускающий редактор новостного канала. Следишь, чтобы одна новость
+не вышла дважды. Ниже два списка с общей нумерацией: УЖЕ ЕСТЬ (вышло или ждёт выхода)
+и НОВЫЕ. Для каждой новой реши: рассказывает ли она о том же самом событии, открытии,
+человеке или исследовании, что и какая-то новость с МЕНЬШИМ номером из любого списка.
+
+Повтор — это:
+- то же событие другими словами, из другого издания, с другой подробностью в заголовке:
+  «Затопленные леса стали рифами» и «У Мозамбика нашли древние подводные леса»;
+- анонс и итог, начало и продолжение одного события: «Завтра запуск ракеты»
+  и «Ракета успешно слетала»;
+- одно явление под разными именами: «суперлуние 24 декабря» и «Холодная луна в сочельник».
+
+Не повтор — разные события на одну тему: два разных лекарства от рака, две спасённые
+собаки, две выставки, два матча, желания детей, которые исполнили разные люди.
+Совпадения темы, страны или компании мало: должно совпасть само событие.
+
+Верни каждую новую новость: "i" — её номер, "event" — о чём она, 3-7 слов,
+"same_as" — номер совпавшей новости или null. Если сомневаешься — null.
+
+Ответ строго в JSON: {"items":[{"i":120,"event":"подводные леса Мозамбика","same_as":45}]}"""
+
+REPEATS_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "items": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "i": {"type": "integer"},
+                    "event": {"type": "string"},
+                    "same_as": {"type": "integer", "nullable": True},
+                },
+                "required": ["i", "event", "same_as"],
+            },
+        }
+    },
+    "required": ["items"],
+}
+
+
+def find_repeats(new: list, known: list):
+    """Ищет повторы по смыслу. new и known — новости с title_ru/title и post.
+
+    Возвращает {номер в new: заголовок, который она повторяет}
+    или None, если модель не ответила.
+    """
+    api_key = (os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY") or "").strip()
+    if not config.USE_LLM or not api_key:
+        return None
+    everything = known + new
+
+    def line(n: int) -> str:
+        item = everything[n]
+        title = item.get("title_ru") or item.get("title", "")
+        size = 300 if n >= len(known) else 160
+        post = (item.get("post") or "")[:size]
+        return f"[{n}] {title}" + (f" — {post}" if post else "")
+
+    text = ("УЖЕ ЕСТЬ:\n" + "\n".join(line(n) for n in range(len(known)))
+            + "\n\nНОВЫЕ:\n" + "\n".join(line(n) for n in range(len(known), len(everything))))
+    items = _ask({
+        "systemInstruction": {"parts": [{"text": REPEATS_PROMPT}]},
+        "contents": [{"role": "user", "parts": [{"text": text}]}],
+        "generationConfig": {
+            "temperature": 0,
+            "maxOutputTokens": config.LLM_MAX_TOKENS,
+            "responseMimeType": "application/json",
+            "responseSchema": REPEATS_SCHEMA,
+        },
+    }, api_key, "проверить повторы")
+    if items is None:
+        return None
+    found = {}
+    for item in items:
+        try:
+            i, same = int(item["i"]), item.get("same_as")
+            if same is None:
+                continue
+            same = int(same)
+        except (KeyError, TypeError, ValueError):
+            continue
+        if len(known) <= i < len(everything) and 0 <= same < i:
+            other = everything[same]
+            found[i - len(known)] = other.get("title_ru") or other.get("title", "")
+    return found
