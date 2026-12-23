@@ -430,9 +430,10 @@ REPEATS_PROMPT = """Ты выпускающий редактор новостн�
 Совпадения темы, страны или компании мало: должно совпасть само событие.
 
 Верни каждую новую новость: "i" — её номер, "event" — о чём она, 3-7 слов,
-"same_as" — номер совпавшей новости или null. Если сомневаешься — null.
+"same_as" — номера до трёх самых похожих новостей, начиная с самой похожей,
+или пустой список. Их потом сверят отдельно, поэтому при сомнении лучше указать.
 
-Ответ строго в JSON: {"items":[{"i":120,"event":"подводные леса Мозамбика","same_as":45}]}"""
+Ответ строго в JSON: {"items":[{"i":120,"event":"подводные леса Мозамбика","same_as":[45,101]}]}"""
 
 CONFIRM_PROMPT = """Ниже пары новостей. Для каждой пары реши, об одном ли событии они.
 
@@ -481,7 +482,7 @@ REPEATS_SCHEMA = {
                 "properties": {
                     "i": {"type": "integer"},
                     "event": {"type": "string"},
-                    "same_as": {"type": "integer", "nullable": True},
+                    "same_as": {"type": "array", "items": {"type": "integer"}},
                 },
                 "required": ["i", "event", "same_as"],
             },
@@ -526,14 +527,12 @@ def find_repeats(new: list, known: list):
     pairs = []
     for item in items:
         try:
-            i, same = int(item["i"]), item.get("same_as")
-            if same is None:
-                continue
-            same = int(same)
+            i = int(item["i"])
+            matches = [int(n) for n in (item.get("same_as") or [])][:3]
         except (KeyError, TypeError, ValueError):
             continue
-        if len(known) <= i < len(everything) and 0 <= same < i:
-            pairs.append((i, same))
+        if len(known) <= i < len(everything):
+            pairs += [(i, n) for n in dict.fromkeys(matches) if 0 <= n < i]
     if not pairs:
         return {}
 
