@@ -1,23 +1,23 @@
-# Последний запуск — 24.12.2026 00:31 МСК
+# Последний запуск — 24.12.2026 01:01 МСК
 
-- собрано свежих новостей: 911
-- отсеяно: уже видели — 570, стоп-слово — 4, дубль — 16
-- дошло до оценки: 321
+- собрано свежих новостей: 909
+- отсеяно: уже видели — 577, стоп-слово — 2, дубль — 17
+- дошло до оценки: 313
 - модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 1 из 1
+- переписано неудачных текстов: 3 из 3
 - убрано повторов: 1
-  - Наступило самое большое суперлуние 2026 года = Луна будет на 16% ярче во время суперлуния в ночь на 24 декабря
+  - Физики из MIT научились обнаруживать объекты без прямого освещения = Создано квантовое устройство для визуализации невидимого
 - добавлено в очередь: 3
 - опубликовано: 1, осталось в запасе: 118
 
 ## Что опубликовано
 
-- **Джеймс Уэбб нашел объект, проливающий свет на тайну черных дыр** (Science Daily, космос) — категория «космос» по очереди
-- картинка: 1920×1080
+- **В Македонии нашли древнюю золотую маску воина** (Times of India, наука) — категория «наука» — в предыдущих новостей не было
+- картинка: 1280×720
 
 ## Запас по категориям
 
-медицина — 39, общество — 31, космос — 11, животные — 10, технологии — 9, наука — 8, природа — 7, спорт — 2, культура — 1
+медицина — 39, общество — 32, космос — 11, животные — 10, технологии — 9, природа — 7, наука — 7, спорт — 2, культура — 1
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -36,6 +36,7 @@
 | 9 | В США разрешили передавать приютам товары с истекающим сроком годности | общество | Good News Network Животные |
 | 9 | Поющий курьер получил поддержку от незнакомцев после вирусного видео | общество | Good News Network |
 | 9 | Благотворители открыли бесплатный магазин игрушек для нуждающихся семей | общество | ABC Australia |
+| 8 | Ученые создали первые снимки рецептора мозга для борьбы с зависимостями | медицина | Medical Xpress |
 | 8 | Приложение SurgeryPal помогло подросткам восстановиться после операции на позвоночник | медицина | Medical Xpress |
 | 8 | Сеть ресторанов Haidilao подарила сотрудникам золото на 15 миллионов долларов | общество | ТАСС |
 | 8 | Ученые установили, что голубые чукучаны живут до 131 года | животные | Times of India |
@@ -62,7 +63,6 @@
 | 8 | В Кении официально завершилась вспышка лихорадки Эбола | медицина | Deutsche Welle |
 | 8 | Как филиппинцы в Японии сохраняют свои традиции на Рождество | общество | The Japan Times |
 | 8 | В Улан-Удэ наградили героев, спасавших пациентов из горящей больницы | общество | ТАСС |
-| 8 | Индийский инженер стал успешным тренером по шахматам | общество | Times of India |
 
 </details>
 
@@ -70,31 +70,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | National trial finds free mobile app improves teen recovery after spine surgery | Medical Xpress | Хорошая новость о реальной помощи детям в восстановлении после операций. |
-| 7 | IN PHOTOS / Biggest Supermoon of 2026 | CBC | Красивое природное явление, которое интересно широкой аудитории. |
-| 7 | Astrocytes—rising stars in the fight against brain metastases | Medical Xpress | Медицинское исследование, направленное на борьбу с метастазами рака. |
-| 6 | Zebra finches use the same brain clock to remember songs and sing them | Phys.org | Интересное научное наблюдение о поведении птиц. |
-| 6 | Remote NT town rallies to secure food supply as supermarket prepares to exit | ABC Australia | История о том, как люди объединяются для решения проблемы продовольственной безо |
-| 6 | Robinson ranked world's best bowler - two years after nearly retiring | BBC Sport | История преодоления в спорте, возвращение к успеху после кризиса. |
-| 5 | 'It could have been Wales' - Ireland's Beirne on unlikely rise | BBC Sport | История преодоления в спорте, но не является выдающимся достижением или уникальн |
-| 5 | Tesla delivers first steering-wheel-less Cybercab to private buyer | The Verge | Технологическая новость, но это коммерческая поставка товара, а не прорыв для об |
-| 5 | UN gives final approval to Catherine Pollard as caretaker secretary-general | France 24 | Важное кадровое назначение, но носит административный характер. |
-| 5 | How ancient Mesopotamians built the world's first trade networks | Phys.org | Научно-популярная историческая справка. |
-| 4 | Big-name art projects land at New York’s new $4.2bn airport terminal | The Art Newspaper | Это корпоративная новость об открытии терминала, не несет выраженного позитивног |
-| 2 | НБА. «Филадельфия» примет «Хьюстон», «Лейкерс» сыграют против «Денвера» и другие матч | Спортс.ру | Рядовые спортивные матчи, не подходят под критерии хороших новостей. |
-| 2 | Генассамблея ООН впервые в истории назначила врио генсека женщину | Лента.ру | дубль другой новости |
-| 2 | CBI brings back fugitive from Philippines in Rs 239cr NAFED scam | Times of India | Криминальная хроника, не является хорошей новостью. |
-| 2 | ТАСС: американский самолет радиационного контроля вернулся из Европы в США | ТАСС | Военно-политическая тематика, не подходит для канала. |
-| 2 | Thousands injured in NSW road crashes each year face years of pain | ABC Australia | Негативная новость о последствиях аварий. |
-| 2 | Russia refuses to compromise ahead of Ukraine Christmas ceasefire | Al Jazeera | Военный конфликт, не подходит для канала. |
-| 2 | Чемпионат Франции. «Лимож» обыграл «Гравлин-Дюнкерк», «Дижон» разгромил «Роанн» | Спортс.ру | Рядовые спортивные результаты. |
-| 2 | McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks | BBC Sport | Спортивные трансферные слухи. |
-| 2 | Жителям Запорожья пригрозили адом и посоветовали покинуть город | Лента.ру | Негативная информация, запугивание. |
-| 2 | Parl to adjourn early today to let MPs be part of Xmas festivities | Times of India | Административная рутина парламента. |
-| 2 | Боец Аникин уничтожил пулеметный расчет ВСУ с помощью БПЛА | ТАСС | Военная тематика. |
-| 2 | World’s richest man Elon Musk increases his wealth by $203bn in 2026 | Al Jazeera | Новость о богатстве, не несет позитива для широкой аудитории. |
-| 2 | «В Боливии каждому дают виагру, потому что она якобы улучшает кровообращение и насыще | Спортс.ру | Спортивный анекдот, не является хорошей новостью. |
-| 2 | 24 декабря: какой праздник отмечают в России и мире | Лента.ру | Календарная справка, не является новостью. |
+| 8 | Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymp | Smithsonian | Археологическая находка, связанная с исторической личностью, интересна широкой а |
+| 8 | Atomic-scale images map a brain receptor that could guide the search for addiction tr | Medical Xpress | Важное открытие в медицине, потенциал для лечения болезней. |
+| 8 | Physicists use light to 'see' an atom, without actually illuminating it | Phys.org | Выдающееся научное достижение, наглядная демонстрация квантовых эффектов. |
+| 7 | Ice Age remains reveal life at La Garma, from butchering animals to keeping house | Phys.org | Интересное археологическое открытие о быте древних людей. |
+| 7 | Гутерриш: с назначением Поллард разбит стеклянный потолок мировой дипломатии | ТАСС | Важное событие для мировой дипломатии, преодоление барьеров. |
+| 4 | Vietnamese airline to launch Australian domestic carrier in 2027 | ABC Australia | Бизнес-новость, нейтрально. |
+| 4 | Will Tour's super grand depart spark new golden era in UK? | BBC Sport | Спортивное событие, нейтрально. |
+| 3 | Woods to use career money exemption to play on 2027 Tour | BBC Sport | Рядовая новость о карьере спортсмена, не является выдающимся событием. |
+| 3 | В Соцфонде сообщили, на сколько выросла средняя пенсия в РФ за год | ТАСС | Статистика, не является радостным событием. |
+| 3 | В УЕФА опровергли информацию о создании четвертого еврокубка | ТАСС | Опровержение слухов, не является событием. |
+| 3 | Childhood appendectomy linked to higher risk for subsequent inflammatory bowel diseas | Medical Xpress | Предупреждение о рисках, не является хорошей новостью. |
+| 3 | Артета о возвращении Сака: «Не будем торопиться – хотим минимизировать любые риски. Б | Спортс.ру | Спортивные новости о травмах. |
+| 2 | Лунев предпочел Дзюбу Тюкавину: «Артем – представитель вымирающего поколения, которое | Спортс.ру | Спортивное мнение, не является значимым событием. |
+| 2 | Musk's SpaceX says it restricted Starlink in Ukraine over drone use | BBC Наука | Политический конфликт, корпоративные ограничения. |
+| 2 | Ukraine: Christmas holiday ceasefire goes into effect | Deutsche Welle | Политический конфликт, военная тематика. |
+| 2 | Court declares ED’s arrest of Reliance Telecom ex-director illegal | Times of India | Судебные разбирательства, политика. |
+| 2 | Borrowing to eat: How Yemeni families are surviving on credit | Al Jazeera | Социальная трагедия, бедность. |
+| 2 | В Финляндии высказались о принадлежности сбитого дрона | Лента.ру | Политика, конфликт. |
+| 2 | Селюк о ЦСКА: «Игдисамова зря уволили, виноваты больше помощники, чем он. Недавно он  | Спортс.ру | Спортивные сплетни, увольнения. |
+| 2 | It's been agreed about half the penalties were possibly incorrect - Baxter | BBC Sport | Спортивный спор, не является событием. |
+| 2 | Indiana man's shed exceeded height limit; court orders it lowered or removed | Times of India | Бытовой конфликт, штрафы. |
+| 2 | Beirut port blast: Are victims’ families closer to justice? | Al Jazeera | Трагедия, судебные разбирательства. |
+| 2 | Man jailed for running over elderly woman twice while drunk | ABC Australia | Криминал, трагедия. |
+| 2 | СБУ испугалась вербовки украинской делегации на переговорах | Лента.ру | Политика, конфликт. |
+| 2 | ED searches homes of Punjab CM Bhagwant Mann's relatives | Times of India | Политика, обыски. |
 
 </details>
 
@@ -102,32 +102,32 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
+| Phys.org | 30 | 106 | 39 | 5 |
 | Hi-Tech Mail | 50 | 132 | 38 | 8 |
-| Phys.org | 30 | 104 | 38 | 5 |
-| ТАСС | 99 | 167 | 32 | 7 |
-| Medical Xpress | 30 | 85 | 31 | 3 |
-| Times of India | 45 | 160 | 23 | 8 |
+| ТАСС | 99 | 170 | 33 | 7 |
+| Medical Xpress | 30 | 87 | 32 | 3 |
+| Times of India | 45 | 163 | 23 | 9 |
 | Mongabay | 32 | 27 | 12 | 3 |
 | Good News Network | 11 | 16 | 11 | 6 |
 | Science Daily | 9 | 12 | 10 | 5 |
-| BBC Наука | 19 | 19 | 9 | 3 |
-| ABC Australia | 25 | 87 | 9 | 4 |
-| Лента.ру | 200 | 150 | 8 | 2 |
+| BBC Наука | 19 | 20 | 9 | 3 |
+| ABC Australia | 25 | 89 | 9 | 4 |
+| Лента.ру | 200 | 152 | 8 | 2 |
 | Naked Science | 17 | 20 | 7 | 1 |
 | NASA | 8 | 14 | 6 | 2 |
 | France 24 | 24 | 54 | 5 | 1 |
+| Smithsonian | 10 | 22 | 5 | 2 |
 | My Modern Met | 10 | 19 | 5 | 3 |
-| Al Jazeera | 25 | 95 | 4 | 0 |
+| Al Jazeera | 25 | 97 | 4 | 0 |
 | Science Daily Здоровье | 5 | 4 | 4 | 0 |
-| Smithsonian | 10 | 21 | 4 | 2 |
 | N+1 | 10 | 16 | 3 | 0 |
 | CBC | 18 | 22 | 3 | 0 |
 | Space.com | 17 | 25 | 3 | 1 |
 | Good News Network Животные | 2 | 4 | 3 | 2 |
-| BBC Sport | 38 | 118 | 3 | 1 |
-| Спортс.ру | 20 | 171 | 3 | 3 |
+| BBC Sport | 37 | 121 | 3 | 1 |
+| Спортс.ру | 20 | 174 | 3 | 3 |
 | Reasons to be Cheerful | 4 | 5 | 2 | 0 |
-| Deutsche Welle | 22 | 47 | 2 | 0 |
+| Deutsche Welle | 21 | 48 | 2 | 0 |
 | Africanews | 28 | 38 | 2 | 0 |
 | ESA | 9 | 10 | 2 | 0 |
 | Good News Network Дети | 3 | 2 | 2 | 1 |

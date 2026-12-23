@@ -4194,7 +4194,34 @@
   "https://www.aljazeera.com/?t=1798039540",
   "https://www.sports.ru/football/1117490229-v-bolivii-tebe-dayut-viagru-potomu-chto-ona-yakoby-uluchshaet-krovoobr.html",
   "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o#3",
-  "https://lenta.ru/news/2026/12/24/24-dekabrya-kakoy-prazdnik-otmechayut-v-rossii-i-mire/"
+  "https://lenta.ru/news/2026/12/24/24-dekabrya-kakoy-prazdnik-otmechayut-v-rossii-i-mire/",
+  "https://tass.ru/proisshestviya/28448579",
+  "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o#0",
+  "https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/",
+  "https://www.sports.ru/football/1117490318-lunev-predpochel-dzyubu-tyukavinu-artem-predstavitel-vymirayushhego-po.html",
+  "https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo#0",
+  "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo#2",
+  "https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926?maca=en-rss-en-all-1573-rdf",
+  "https://timesofindia.indiatimes.com/india/court-declares-eds-arrest-of-reliance-telecom-ex-director-illegal/articleshow/136996216.cms",
+  "https://tass.ru/obschestvo/28448569",
+  "https://www.aljazeera.com/?t=1798052334",
+  "https://www.abc.net.au/news/2026-12-24/vietjet-plans-to-launch-australian-airline/107532178",
+  "news717241517",
+  "news717262501",
+  "https://lenta.ru/news/2026/12/24/v-finlyandii-vyskazalis-o-prinadlezhnosti-sbitogo-drona/",
+  "https://www.sports.ru/football/1117490279-selyuk-o-czska-igdisamova-zrya-uvolili-vinovaty-bolshe-pomoshhniki-che.html",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/c6233kdymg9eo#8",
+  "https://timesofindia.indiatimes.com/world/us/an-indiana-man-got-approval-for-a-shed-at-yogi-bears-jellystone-park-in-just-one-day-but-it-stood-about-14-feet-tall-against-a-10-foot-3-inch-limit-judges-have-ordered-him-to-lower-or-remove-it-and-pay-2614/articleshow/136955921.cms",
+  "https://tass.ru/sport/28448577",
+  "https://www.aljazeera.com/?t=1798040698",
+  "https://www.abc.net.au/news/2026-12-24/riverland-man-jailed-for-drunk-run-over-woman-twice/107526730",
+  "news717253442",
+  "news717223933",
+  "https://lenta.ru/news/2026/12/23/sbu-ispugalas-verbovki-ukrainskoy-delegatsii-na-peregovorah/",
+  "https://www.sports.ru/football/1117490266-arteta-o-vozvrashhenii-saka-ne-budem-toropitsya-xotim-minimizirovat-ly.html",
+  "https://www.bbc.co.uk/sport/cycling/articles/cwj335jrg6zko#3",
+  "https://timesofindia.indiatimes.com/india/ed-searches-homes-of-punjab-cm-bhagwant-manns-relatives/articleshow/136996183.cms",
+  "https://tass.ru/mezhdunarodnaya-panorama/28448511"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -4509,7 +4536,8 @@
   "93f3147e9c2a1da9",
   "b50b1bfa012415d8",
   "dacacf3ec90875e2",
-  "4a5db13bb291da2f"
+  "4a5db13bb291da2f",
+  "416c7aeeae2bc433"
  ],
  "published": [
   {
@@ -6756,6 +6784,15 @@
    "score": 8.0,
    "category": "космос",
    "at": "2026-12-23T21:31:31+00:00"
+  },
+  {
+   "title": "В Македонии нашли древнюю золотую маску воина",
+   "post": "В Македонии археологи обнаружили уникальную золотую маску, датируемую VI веком до нашей эры. Находка была сделана в захоронении воина вместе с бронзовым шлемом и другим снаряжением, что делает её древнейшей среди подобных артефактов в регионе.",
+   "link": "https://timesofindia.indiatimes.com/science/archaeology/a-2600-year-old-gold-funerary-mask-found-in-a-warriors-grave-near-lake-ohrid-in-north-macedonia-is-unlike-any-found-before-decorated-with-patterns-instead-of-a-human-face-and-buried-with-a-helmet-shield-and-sword/articleshow/136929535.cms",
+   "source": "Times of India",
+   "score": 8.0,
+   "category": "наука",
+   "at": "2026-12-23T22:01:43+00:00"
   }
  ],
  "published_roots": [
@@ -9367,11 +9404,19 @@
    "прол",
    "тайн",
    "черн"
+  ],
+  [
+   "воин",
+   "древ",
+   "золо",
+   "маке",
+   "маск",
+   "нашл"
   ]
  ],
- "last_category": "космос",
+ "last_category": "наука",
  "served": {
-  "Smithsonian": "2026-12-23T20:01:49+00:00",
+  "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-23T20:31:45+00:00",
   "The Art Newspaper": "2026-12-23T21:31:27+00:00",
   "Mongabay": "2026-12-23T16:16:11+00:00",
@@ -9379,27 +9424,27 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-23T09:32:44+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-23T21:31:27+00:00",
-  "Лента.ру": "2026-12-23T21:31:27+00:00",
+  "ТАСС": "2026-12-23T22:01:40+00:00",
+  "Лента.ру": "2026-12-23T22:01:40+00:00",
   "Hi-Tech Mail": "2026-12-23T21:02:27+00:00",
-  "Спортс.ру": "2026-12-23T21:31:27+00:00",
+  "Спортс.ру": "2026-12-23T22:01:40+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-23T21:31:27+00:00",
-  "Times of India": "2026-12-23T21:31:27+00:00",
-  "Phys.org": "2026-12-23T21:31:27+00:00",
-  "Medical Xpress": "2026-12-23T21:31:27+00:00",
+  "Times of India": "2026-12-23T22:01:40+00:00",
+  "Phys.org": "2026-12-23T22:01:40+00:00",
+  "Medical Xpress": "2026-12-23T22:01:40+00:00",
   "Naked Science": "2026-12-23T15:02:02+00:00",
   "Good News Network": "2026-12-23T20:01:49+00:00",
   "BBC": "2026-12-23T17:16:46+00:00",
-  "BBC Наука": "2026-12-23T06:33:00+00:00",
-  "Al Jazeera": "2026-12-23T21:31:27+00:00",
-  "Deutsche Welle": "2026-12-23T19:31:29+00:00",
-  "BBC Sport": "2026-12-23T21:31:27+00:00",
+  "BBC Наука": "2026-12-23T22:01:40+00:00",
+  "Al Jazeera": "2026-12-23T22:01:40+00:00",
+  "Deutsche Welle": "2026-12-23T22:01:40+00:00",
+  "BBC Sport": "2026-12-23T22:01:40+00:00",
   "N+1": "2026-12-23T16:46:16+00:00",
   "CBC": "2026-12-23T21:31:27+00:00",
-  "ABC Australia": "2026-12-23T21:31:27+00:00",
+  "ABC Australia": "2026-12-23T22:01:40+00:00",
   "The Japan Times": "2026-12-23T12:01:45+00:00",
   "Africanews": "2026-12-23T20:31:45+00:00",
   "Science Daily": "2026-12-23T19:01:48+00:00",
@@ -9571,43 +9616,43 @@
   },
   "2026-12-23": {
    "BBC Sport": {
-    "seen": 74,
+    "seen": 77,
     "good": 3,
     "posted": 1
    },
    "Спортс.ру": {
-    "seen": 115,
+    "seen": 118,
     "good": 3,
     "posted": 2
    },
    "BBC Наука": {
-    "seen": 6,
+    "seen": 7,
     "good": 6,
     "posted": 3
    },
    "ТАСС": {
-    "seen": 116,
-    "good": 24,
+    "seen": 119,
+    "good": 25,
     "posted": 5
    },
    "Лента.ру": {
-    "seen": 105,
+    "seen": 107,
     "good": 4,
     "posted": 2
    },
    "Times of India": {
-    "seen": 114,
+    "seen": 117,
     "good": 20,
-    "posted": 8
+    "posted": 9
    },
    "Phys.org": {
-    "seen": 65,
-    "good": 23,
+    "seen": 67,
+    "good": 24,
     "posted": 3
    },
    "Medical Xpress": {
-    "seen": 40,
-    "good": 18,
+    "seen": 42,
+    "good": 19,
     "posted": 1
    },
    "Hi-Tech Mail": {
@@ -9616,12 +9661,12 @@
     "posted": 4
    },
    "ABC Australia": {
-    "seen": 51,
+    "seen": 53,
     "good": 3,
     "posted": 3
    },
    "Al Jazeera": {
-    "seen": 61,
+    "seen": 63,
     "good": 3
    },
    "France 24": {
@@ -9633,7 +9678,7 @@
     "good": 1
    },
    "Deutsche Welle": {
-    "seen": 19,
+    "seen": 20,
     "good": 1
    },
    "CBC": {
@@ -9693,8 +9738,8 @@
     "good": 2
    },
    "Smithsonian": {
-    "seen": 9,
-    "good": 1,
+    "seen": 10,
+    "good": 2,
     "posted": 1
    },
    "ESA": {

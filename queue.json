@@ -308,6 +308,30 @@
   "checked": true
  },
  {
+  "id": "news717262501",
+  "title": "Atomic-scale images map a brain receptor that could guide the search for addiction treatments",
+  "title_ru": "Ученые создали первые снимки рецептора мозга для борьбы с зависимостями",
+  "post": "Исследователи из Университета Монтаны визуализировали структуру рецептора, который ранее был малоизучен. Полученные данные помогут в разработке препаратов от тревожных расстройств и зависимостей.",
+  "summary": "A team of University of Montana researchers in the College of Science recently provided the first atomic-scale images of a poorly understood brain receptor, which has been proposed as a promising target for medicines to treat disorders related to anxiety, fear and addiction.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/university-of-montana-1.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-atomic-scale-images-brain-receptor.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "d924e568dad58696",
+  "roots": [
+   "борь",
+   "зави",
+   "мозг",
+   "реце",
+   "сним",
+   "созд"
+  ],
+  "queued_at": "2026-12-23T22:01:40+00:00",
+  "checked": true
+ },
+ {
   "id": "news717259441",
   "title": "National trial finds free mobile app improves teen recovery after spine surgery",
   "title_ru": "Приложение SurgeryPal помогло подросткам восстановиться после операции на позвоночнике",
@@ -992,30 +1016,6 @@
    "охот"
   ],
   "queued_at": "2026-12-23T03:32:23+00:00",
-  "checked": true
- },
- {
-  "id": "https://timesofindia.indiatimes.com/science/archaeology/a-2600-year-old-gold-funerary-mask-found-in-a-warriors-grave-near-lake-ohrid-in-north-macedonia-is-unlike-any-found-before-decorated-with-patterns-instead-of-a-human-face-and-buried-with-a-helmet-shield-and-sword/articleshow/136929535.cms",
-  "title": "2,600-year-old gold funerary mask with unusual patterns found in Macedonia",
-  "title_ru": "В Македонии нашли древнюю золотую маску воина",
-  "post": "В Македонии археологи обнаружили уникальную золотую маску, датируемую VI веком до нашей эры. Находка была сделана в захоронении воина вместе с бронзовым шлемом и другим снаряжением, что делает её древнейшей среди подобных артефактов в регионе.",
-  "summary": "A faceless funerary mask was uncovered in a warrior’s sixth-century BCE grave near Lake Ohrid. The burial also held a bronze helmet, shield, sword, spears, gold ring and other military gear. Researchers date it to about 2,600 years ago, predating other known Ohrid masks. The person’s age and sex are unknown; anthropological and DNA studies are planned. The rich offerings suggest high status, but the mask’s purpose remains unclear.",
-  "image": "https://static.toiimg.com/photo/msid-136929624,imgsize-39728.cms",
-  "link": "https://timesofindia.indiatimes.com/science/archaeology/a-2600-year-old-gold-funerary-mask-found-in-a-warriors-grave-near-lake-ohrid-in-north-macedonia-is-unlike-any-found-before-decorated-with-patterns-instead-of-a-human-face-and-buried-with-a-helmet-shield-and-sword/articleshow/136929535.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "416c7aeeae2bc433",
-  "roots": [
-   "воин",
-   "древ",
-   "золо",
-   "маке",
-   "маск",
-   "нашл"
-  ],
-  "queued_at": "2026-12-23T02:31:35+00:00",
   "checked": true
  },
  {
@@ -2051,6 +2051,30 @@
   "checked": true
  },
  {
+  "id": "https://tass.ru/mezhdunarodnaya-panorama/28448511",
+  "title": "Гутерриш: с назначением Поллард разбит стеклянный потолок мировой дипломатии",
+  "title_ru": "В ООН впервые назначили женщину на пост заместителя генерального секретаря",
+  "post": "С 1 января Амина Поллард приступила к своим обязанностям. Антониу Гутерриш назвал это событие историческим прорывом для мировой дипломатии.",
+  "summary": "С 1 января впервые в истории мир сможет произнести слова \"госпожа генеральный секретарь\", отметил генсек ООН",
+  "image": "",
+  "link": "https://tass.ru/mezhdunarodnaya-panorama/28448511",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "b793b9294e764fe9",
+  "roots": [
+   "впер",
+   "гене",
+   "женщ",
+   "заме",
+   "назн",
+   "секр"
+  ],
+  "queued_at": "2026-12-23T22:01:40+00:00",
+  "checked": true
+ },
+ {
   "id": "news717261358",
   "title": "Astrocytes—rising stars in the fight against brain metastases",
   "title_ru": "Ученые нашли способ борьбы с метастазами рака в мозге",
@@ -2773,29 +2797,6 @@
    "созд",
    "уско",
    "хира"
-  ],
-  "queued_at": "2026-12-23T15:46:14+00:00",
-  "checked": true
- },
- {
-  "id": "news717240498",
-  "title": "Beyond diet and exercise: Why social connections matter for heart health",
-  "title_ru": "Почему общение важно для здоровья сердца",
-  "post": "Кардиологи подчеркивают, что социальные связи так же важны для здоровья сердца, как правильное питание и физическая активность. Поддержание общения помогает снизить риски сердечно-сосудистых заболеваний и улучшить общее состояние организма.",
-  "summary": "Eating a nutritious diet, being physically active, and having controlled blood pressure and healthy cholesterol levels are associated with heart health. Social connections deserve attention alongside those familiar measures of cardiovascular health, says Francisco Lopez-Jimenez, M.D., a cardiologist and the founder and immediate past chair of the Division of Preventive Cardiology at Mayo Clinic in Rochester, Minnesota.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/beyond-diet-and-exerci.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-diet-social-heart-health.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "e27c82a016b52dfe",
-  "roots": [
-   "важн",
-   "здор",
-   "обще",
-   "поче",
-   "серд"
   ],
   "queued_at": "2026-12-23T15:46:14+00:00",
   "checked": true
