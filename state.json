@@ -3464,7 +3464,40 @@
   "https://www.dw.com/en/spending-christmas-alone-how-loneliness-affects-us/a-80280976?maca=en-rss-en-all-1573-rdf",
   "news717078241",
   "https://naked-science.ru/?p=1236612",
-  "1f35cbb09fdcd42d9c43c7bfd2ca108d"
+  "1f35cbb09fdcd42d9c43c7bfd2ca108d",
+  "446681ccb2c1d712e1d69abcc4500c11",
+  "https://tass.ru/proisshestviya/28446111",
+  "https://tass.ru/proisshestviya/28445983",
+  "https://lenta.ru/news/2026/12/23/vrach-raskryla-podrobnosti-o-zamechennom-v-kitae-smertelno-opasnom-koronaviruse-mers/",
+  "https://www.abc.net.au/news/2026-12-23/beached-whale-in-port-augusta-dies-prompting-shark-warning/107533346",
+  "https://timesofindia.indiatimes.com/india/akin-to-murder-rahul-gandhi-after-meeting-families-of-asansol-mine-blast-victims-amid-police-restrictions/articleshow/136976374.cms",
+  "https://timesofindia.indiatimes.com/city/rajkot/field-of-tears-jilted-lover-stabs-20-year-old-to-death/articleshow/136960818.cms",
+  "https://www.sports.ru/hockey/1117487527-kuzneczov-pozdravil-otcza-s-dnem-rozhdeniya-ty-byl-i-budesh-luchshim-e.html",
+  "https://www.openculture.com/?p=1129266",
+  "https://news.mongabay.com/?post_type=short-article&p=340321",
+  "7f05eca4-feb1-11f1-9387-d90d3ce0c4a5",
+  "d1eb3cdd28d45117d8841c58286493e5",
+  "https://www.sports.ru/betting/1117487417-wow-cup-pri-podderzhke-winline-sobral-57-2-mln-prosmotrov-na-czifrovyx.html",
+  "https://tass.ru/ekonomika/28446083",
+  "https://lenta.ru/news/2026/12/23/rossiyanka-pochti-god-perevodila-sredstva-v-pomosch-inostrannomu-gosudarstvu/",
+  "https://timesofindia.indiatimes.com/india/get-power-by-any-means-op-rajbhar-accuses-akhilesh-yadav-of-compromising-his-ideology-over-seat-sharing-deal/articleshow/136976674.cms",
+  "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o#12",
+  "https://www.bbc.co.uk/news/videos/cq988yn96773o#1",
+  "https://www.japantimes.co.jp/article/650694/",
+  "https://www.aljazeera.com/?t=1798004867",
+  "d29edb56-feb0-11f1-8cfb-3907b4989b02",
+  "bc265b65b6c5165db84b8aa1970accdb",
+  "https://www.sports.ru/skiing/1117487544-lyzhi-kubok-vostochnoj-evropy-bulycheva-pobedila-v-klassicheskom-mass-.html",
+  "https://tass.ru/ekonomika/28446173",
+  "https://lenta.ru/news/2026/12/23/stalo-izvestno-o-popytke-proryva-vsu-v-zone-svo/",
+  "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/axar-patel-creates-unwanted-t20i-record-becomes-first-bowler-to-register-this-feat/articleshow/136976072.cms",
+  "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo#12",
+  "https://www.japantimes.co.jp/article/650686/",
+  "https://www.aljazeera.com/?t=1797944024",
+  "35d83bbc55737623ed8882c5c753d11c",
+  "https://www.sports.ru/basketball/1117487539-gubernator-kentukki-krupnejshij-medijnyj-rynok-v-strane-bez-komandy-iz.html",
+  "https://tass.ru/politika/28446087",
+  "https://lenta.ru/news/2026/12/23/stalo-izvestno-o-raketnoy-atake-na-kievskuyu-ges/"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -3755,7 +3788,8 @@
   "8e3c86589ca4b0e9",
   "2364211e8a336661",
   "0c3cbeebd54b005d",
-  "979d545f7eb04839"
+  "979d545f7eb04839",
+  "f71ba3f663269f2b"
  ],
  "published": [
   {
@@ -5786,6 +5820,15 @@
    "score": 9.0,
    "category": "общество",
    "at": "2026-12-23T09:02:43+00:00"
+  },
+  {
+   "title": "В российском регионе спустя две недели домой вернулась собака из угнанной машины",
+   "post": "Собака, которая пропала вместе с угнанным автомобилем, спустя две недели смогла вернуться к хозяевам. Животное самостоятельно нашло дорогу домой, преодолев немалое расстояние.",
+   "link": "https://lenta.ru/news/2026/12/22/v-rossiyskom-regione-spustya-dve-nedeli-domoy-vernulas-sobaka-iz-ugnannoy-mashiny/",
+   "source": "Лента.ру",
+   "score": 9.0,
+   "category": "животные",
+   "at": "2026-12-23T09:32:49+00:00"
   }
  ],
  "published_roots": [
@@ -8217,40 +8260,50 @@
    "дете",
    "долл",
    "пода"
+  ],
+  [
+   "верн",
+   "домо",
+   "маши",
+   "неде",
+   "реги",
+   "соба",
+   "спус",
+   "угна"
   ]
  ],
- "last_category": "общество",
+ "last_category": "животные",
  "served": {
   "Smithsonian": "2026-12-22T21:31:52+00:00",
   "My Modern Met": "2026-12-22T20:31:27+00:00",
   "The Art Newspaper": "2026-12-22T19:31:39+00:00",
-  "Mongabay": "2026-12-23T03:32:23+00:00",
+  "Mongabay": "2026-12-23T09:32:44+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
-  "Open Culture": "2026-12-22T10:31:32+00:00",
+  "Open Culture": "2026-12-23T09:32:44+00:00",
   "Colossal": "2026-12-22T19:31:39+00:00",
-  "ТАСС": "2026-12-23T09:02:28+00:00",
-  "Лента.ру": "2026-12-23T09:02:28+00:00",
-  "Hi-Tech Mail": "2026-12-23T09:02:28+00:00",
-  "Спортс.ру": "2026-12-23T09:02:28+00:00",
+  "ТАСС": "2026-12-23T09:32:44+00:00",
+  "Лента.ру": "2026-12-23T09:32:44+00:00",
+  "Hi-Tech Mail": "2026-12-23T09:32:44+00:00",
+  "Спортс.ру": "2026-12-23T09:32:44+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
-  "France 24": "2026-12-23T08:31:53+00:00",
-  "Times of India": "2026-12-23T09:02:28+00:00",
+  "France 24": "2026-12-23T09:32:44+00:00",
+  "Times of India": "2026-12-23T09:32:44+00:00",
   "Phys.org": "2026-12-23T08:31:53+00:00",
   "Medical Xpress": "2026-12-23T09:02:28+00:00",
   "Naked Science": "2026-12-23T09:02:28+00:00",
   "Good News Network": "2026-12-23T08:31:53+00:00",
-  "BBC": "2026-12-23T09:02:28+00:00",
+  "BBC": "2026-12-23T09:32:44+00:00",
   "BBC Наука": "2026-12-23T06:33:00+00:00",
-  "Al Jazeera": "2026-12-23T09:02:28+00:00",
+  "Al Jazeera": "2026-12-23T09:32:44+00:00",
   "Deutsche Welle": "2026-12-23T09:02:28+00:00",
-  "BBC Sport": "2026-12-23T09:02:28+00:00",
+  "BBC Sport": "2026-12-23T09:32:44+00:00",
   "N+1": "2026-12-23T08:31:53+00:00",
   "CBC": "2026-12-23T02:01:54+00:00",
   "ABC Australia": "2026-12-23T08:01:36+00:00",
-  "The Japan Times": "2026-12-23T09:02:28+00:00",
+  "The Japan Times": "2026-12-23T09:32:44+00:00",
   "Africanews": "2026-12-23T08:01:36+00:00",
   "Science Daily": "2026-12-22T19:01:42+00:00",
   "NASA": "2026-12-23T06:33:00+00:00",
@@ -8421,11 +8474,11 @@
   },
   "2026-12-23": {
    "BBC Sport": {
-    "seen": 22,
+    "seen": 24,
     "good": 3
    },
    "Спортс.ру": {
-    "seen": 55,
+    "seen": 58,
     "good": 3,
     "posted": 1
    },
@@ -8435,17 +8488,17 @@
     "posted": 2
    },
    "ТАСС": {
-    "seen": 60,
+    "seen": 63,
     "good": 12,
     "posted": 2
    },
    "Лента.ру": {
-    "seen": 55,
+    "seen": 58,
     "good": 2,
-    "posted": 1
+    "posted": 2
    },
    "Times of India": {
-    "seen": 59,
+    "seen": 61,
     "good": 13,
     "posted": 3
    },
@@ -8459,7 +8512,7 @@
     "good": 1
    },
    "Hi-Tech Mail": {
-    "seen": 29,
+    "seen": 32,
     "good": 9,
     "posted": 3
    },
@@ -8469,13 +8522,13 @@
     "posted": 2
    },
    "Al Jazeera": {
-    "seen": 21
+    "seen": 23
    },
    "France 24": {
-    "seen": 6
+    "seen": 8
    },
    "The Japan Times": {
-    "seen": 34,
+    "seen": 36,
     "good": 1
    },
    "Deutsche Welle": {
@@ -8486,7 +8539,7 @@
     "seen": 1
    },
    "Mongabay": {
-    "seen": 4,
+    "seen": 5,
     "good": 2
    },
    "Naked Science": {
@@ -8498,7 +8551,8 @@
     "good": 2
    },
    "BBC": {
-    "seen": 13
+    "seen": 14,
+    "good": 1
    },
    "NASA": {
     "seen": 1,
@@ -8512,6 +8566,9 @@
     "seen": 2
    },
    "Reasons to be Cheerful": {
+    "seen": 1
+   },
+   "Open Culture": {
     "seen": 1
    }
   }
