@@ -3940,7 +3940,37 @@
   "news717246558",
   "https://lenta.ru/news/2026/12/23/beshenaya-volchitsa-pokusala-suprugov-i-ih-soseda/",
   "ZE7Bp3tcqfXgSg5k84Yc9J",
-  "4a06b5e9053fe3063bd10d04eb589e3c"
+  "4a06b5e9053fe3063bd10d04eb589e3c",
+  "https://tass.ru/mezhdunarodnaya-panorama/28448235",
+  "https://tass.ru/obschestvo/28448189",
+  "news717239103",
+  "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o#8",
+  "https://www.sports.ru/football/1117488871-olga-smorodskaya-promes-ne-legenda-rpl-i-spartaka-a-prestupnik-i-torgo.html",
+  "http://www.africanews.com/2026/12/23/el-nino-linked-drought-is-robbing-mozambican-farmers-of-their-livelihoods/",
+  "https://www.bbc.co.uk/news/articles/cw200m0pekdro#0",
+  "https://www.nasa.gov/?p=1074293",
+  "218143a35aab07408ef351de8ce16864",
+  "https://www.sports.ru/tennis/1117488831-god-nazad-o-nem-tak-ne-govorili-roddik-o-progresse-sheltona.html",
+  "https://timesofindia.indiatimes.com/world/south-asia/hasina-to-return-to-bangladesh-by-land-on-saturday-after-over-two-years-in-exile-report/articleshow/136991091.cms",
+  "news717246914",
+  "https://tass.ru/ekonomika/28448219",
+  "https://lenta.ru/news/2026/12/23/smolskie-vyigrali-singl-mikst-na-kubke-podmoskovya/",
+  "https://www.aljazeera.com/?t=1798040069",
+  "https://www.bbc.co.uk/sport/football/articles/cqd00z9jk720o#13",
+  "news717246723",
+  "https://www.theverge.com/?p=1062091",
+  "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o#1",
+  "00dd355327029d93c4e59a724933989c",
+  "https://www.sports.ru/hockey/1117489002-nikolishin-o-gonchare-ego-davno-zovut-v-rossiyu-i-dengi-predlagayut-be.html",
+  "https://timesofindia.indiatimes.com/sports/more-sports/others/no-criminal-action-against-athletes-anti-doping-bill-passed-as-sports-minister-mansukh-mandaviya-targets-doping-suppliers/articleshow/136990981.cms",
+  "news717169039",
+  "https://tass.ru/sport/28448223",
+  "https://lenta.ru/news/2026/12/23/mishin-otsenil-vklyuchenie-semenenko-v-sostav-na-chempionat-evropy/",
+  "https://www.aljazeera.com/?t=1798043743",
+  "https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo#3",
+  "news717246121",
+  "9d6a68856f2e529cf6013c6d31859812",
+  "https://www.sports.ru/football/1117488963-yuventus-xochet-rasstatsya-s-rugani-chtoby-sekonomit-na-zarplate-zashh.html"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -4246,7 +4276,8 @@
   "79f3653e4864a482",
   "2561e3644c72ce31",
   "41ac9269a8eb7205",
-  "1c8caf3fc61b4efd"
+  "1c8caf3fc61b4efd",
+  "7a823a30f36b8cad"
  ],
  "published": [
   {
@@ -6412,6 +6443,15 @@
    "score": 8.0,
    "category": "спорт",
    "at": "2026-12-23T16:46:21+00:00"
+  },
+  {
+   "title": "NASA разрабатывает лунные дроны для исследования Южного полюса",
+   "post": "Миссия MoonFall предполагает отправку группы летающих дронов для изучения Южного полюса Луны. Проект вдохновлен успехами марсианского вертолета Ingenuity и сейчас активно разрабатывается в Лаборатории реактивного движения NASA.",
+   "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+   "source": "NASA",
+   "score": 8.0,
+   "category": "космос",
+   "at": "2026-12-23T17:17:03+00:00"
   }
  ],
  "published_roots": [
@@ -8956,9 +8996,16 @@
    "крик",
    "разг",
    "сбор"
+  ],
+  [
+   "дрон",
+   "лунн",
+   "полю",
+   "разр",
+   "южно"
   ]
  ],
- "last_category": "спорт",
+ "last_category": "космос",
  "served": {
   "Smithsonian": "2026-12-23T16:46:16+00:00",
   "My Modern Met": "2026-12-23T15:02:02+00:00",
@@ -8968,33 +9015,33 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-23T09:32:44+00:00",
   "Colossal": "2026-12-23T15:46:14+00:00",
-  "ТАСС": "2026-12-23T16:46:16+00:00",
-  "Лента.ру": "2026-12-23T16:46:16+00:00",
-  "Hi-Tech Mail": "2026-12-23T16:46:16+00:00",
-  "Спортс.ру": "2026-12-23T16:46:16+00:00",
+  "ТАСС": "2026-12-23T17:16:46+00:00",
+  "Лента.ру": "2026-12-23T17:16:46+00:00",
+  "Hi-Tech Mail": "2026-12-23T17:16:46+00:00",
+  "Спортс.ру": "2026-12-23T17:16:46+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-23T16:46:16+00:00",
-  "Times of India": "2026-12-23T16:46:16+00:00",
-  "Phys.org": "2026-12-23T16:46:16+00:00",
-  "Medical Xpress": "2026-12-23T16:46:16+00:00",
+  "Times of India": "2026-12-23T17:16:46+00:00",
+  "Phys.org": "2026-12-23T17:16:46+00:00",
+  "Medical Xpress": "2026-12-23T17:16:46+00:00",
   "Naked Science": "2026-12-23T15:02:02+00:00",
   "Good News Network": "2026-12-23T16:16:11+00:00",
-  "BBC": "2026-12-23T16:16:11+00:00",
+  "BBC": "2026-12-23T17:16:46+00:00",
   "BBC Наука": "2026-12-23T06:33:00+00:00",
-  "Al Jazeera": "2026-12-23T16:46:16+00:00",
+  "Al Jazeera": "2026-12-23T17:16:46+00:00",
   "Deutsche Welle": "2026-12-23T16:16:11+00:00",
-  "BBC Sport": "2026-12-23T16:46:16+00:00",
+  "BBC Sport": "2026-12-23T17:16:46+00:00",
   "N+1": "2026-12-23T16:46:16+00:00",
   "CBC": "2026-12-23T10:31:31+00:00",
   "ABC Australia": "2026-12-23T14:31:34+00:00",
   "The Japan Times": "2026-12-23T12:01:45+00:00",
-  "Africanews": "2026-12-23T15:46:14+00:00",
+  "Africanews": "2026-12-23T17:16:46+00:00",
   "Science Daily": "2026-12-22T19:01:42+00:00",
-  "NASA": "2026-12-23T16:16:11+00:00",
+  "NASA": "2026-12-23T17:16:46+00:00",
   "Space.com": "2026-12-23T16:46:16+00:00",
-  "The Verge": "2026-12-23T16:46:16+00:00",
+  "The Verge": "2026-12-23T17:16:46+00:00",
   "Science Daily Здоровье": "2026-12-22T16:01:48+00:00"
  },
  "stats": {
@@ -9160,11 +9207,11 @@
   },
   "2026-12-23": {
    "BBC Sport": {
-    "seen": 54,
+    "seen": 56,
     "good": 3
    },
    "Спортс.ру": {
-    "seen": 94,
+    "seen": 97,
     "good": 3,
     "posted": 2
    },
@@ -9174,32 +9221,32 @@
     "posted": 3
    },
    "ТАСС": {
-    "seen": 97,
+    "seen": 99,
     "good": 21,
     "posted": 5
    },
    "Лента.ру": {
-    "seen": 89,
+    "seen": 91,
     "good": 4,
     "posted": 2
    },
    "Times of India": {
-    "seen": 93,
+    "seen": 95,
     "good": 18,
     "posted": 7
    },
    "Phys.org": {
-    "seen": 45,
-    "good": 17,
+    "seen": 47,
+    "good": 19,
     "posted": 2
    },
    "Medical Xpress": {
-    "seen": 22,
-    "good": 6
+    "seen": 24,
+    "good": 8
    },
    "Hi-Tech Mail": {
-    "seen": 61,
-    "good": 19,
+    "seen": 64,
+    "good": 20,
     "posted": 4
    },
    "ABC Australia": {
@@ -9208,7 +9255,7 @@
     "posted": 3
    },
    "Al Jazeera": {
-    "seen": 44,
+    "seen": 46,
     "good": 2
    },
    "France 24": {
@@ -9241,13 +9288,13 @@
     "good": 2
    },
    "BBC": {
-    "seen": 19,
+    "seen": 21,
     "good": 1
    },
    "NASA": {
-    "seen": 3,
-    "posted": 1,
-    "good": 2
+    "seen": 4,
+    "posted": 2,
+    "good": 3
    },
    "Good News Network": {
     "posted": 1,
@@ -9255,7 +9302,7 @@
     "good": 2
    },
    "Africanews": {
-    "seen": 9
+    "seen": 10
    },
    "Reasons to be Cheerful": {
     "seen": 1
@@ -9270,7 +9317,7 @@
     "seen": 1
    },
    "The Verge": {
-    "seen": 10
+    "seen": 11
    },
    "Space.com": {
     "seen": 7,
