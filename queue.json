@@ -1,24 +1,50 @@
 [
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/an-idaho-firefighter-zipped-a-tortoise-named-yoda-into-his-coat-pocket-as-its-enclosure-burned-in-a-school-fire-in-2016-10-years-later-the-two-have-reunited-in-the-very-same-classroom/articleshow/136940733.cms",
-  "title": "Firefighter rescued tortoise from school fire; reunites with it 10 years later",
-  "title_ru": "Пожарный встретился с черепахой, которую спас из огня 10 лет назад",
-  "post": "Пожарный спас черепаху по имени Йода во время пожара в школе десять лет назад. Спустя годы они встретились вновь: сейчас черепаха живет в школьной библиотеке и чувствует себя отлично.",
-  "summary": "An Idaho firefighter who rescued a tortoise named Yoda from a school fire in 2016 reunited with him on December 16, 2026, at Fairview Elementary School. Yoda was six when Battalion Chief Chet Pugmire saved him by placing him inside his coat pocket. Now 16, the tortoise lives in the school's library and met his rescuers in the same classroom where the fire broke out.",
-  "image": "https://static.toiimg.com/photo/msid-136941787,imgsize-101007.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/an-idaho-firefighter-zipped-a-tortoise-named-yoda-into-his-coat-pocket-as-its-enclosure-burned-in-a-school-fire-in-2016-10-years-later-the-two-have-reunited-in-the-very-same-classroom/articleshow/136940733.cms",
-  "source": "Times of India",
+  "id": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
+  "title": "Man flown to Australia as baby for transplant reconnects with lifesaving surgeon",
+  "title_ru": "Мужчина встретился с хирургом, спасшим его жизнь 36 лет назад",
+  "post": "Яника Симон прилетел в Австралию младенцем для сложной операции по пересадке печени. Спустя 36 лет он нашел хирурга, который спас его, чтобы лично поблагодарить за подаренную жизнь.",
+  "summary": "Janika Simon was flown to Australia from Hungary for a fundraised liver transplant as a baby 36 years ago. He has reconnected with the surgeon who saved his life.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/81a86367edfc29a6da31769ca063543e?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
+  "source": "ABC Australia",
   "lang": "en",
-  "category": "животные",
-  "score": 9.0,
-  "fingerprint": "5a4991f1d11103d8",
+  "category": "медицина",
+  "score": 10.0,
+  "fingerprint": "25bd16683785c950",
   "roots": [
    "встр",
-   "кото",
+   "жизн",
+   "мужч",
    "наза",
-   "пожа"
+   "спас",
+   "хиру"
   ],
-  "queued_at": "2026-12-23T01:01:57+00:00"
+  "queued_at": "2026-12-23T04:31:39+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/meet-kyla-guru-the-24-year-old-indian-origin-tech-leader-in-san-francisco-who-started-a-cybersecurity-nonprofit-at-14-it-has-taught-30000-students-and-she-has-earned-a-place-on-the-forbes-30-under-30-list/articleshow/136944487.cms",
+  "title": "Indian-origin tech leader, 24, makes Forbes 30 Under 30 after training",
+  "title_ru": "24-летняя основательница образовательного проекта вошла в список Forbes",
+  "post": "Кайла Гуру начала заниматься цифровой грамотностью еще в 14 лет. Сегодня ее организация помогает тысячам людей защищать свои данные, а сама девушка вошла в престижный список Forbes за вклад в обучение безопасности в сети.",
+  "summary": "At 14, Kyla Guru founded Bits N' Bytes after learning that human error causes cyberattacks. The organization teaches students and seniors about password protection, phishing, privacy, scams, and account security, reaching 30,000 learners in 70 workshops. She co-founded Chicago's annual GirlCon. At Anthropic, Guru evaluates model safety, develops safeguards, investigates Claude-related cyberattacks, and has joined 16 launches. Forbes included her on its 2027 AI list.",
+  "image": "https://static.toiimg.com/photo/msid-136944612,imgsize-72998.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/meet-kyla-guru-the-24-year-old-indian-origin-tech-leader-in-san-francisco-who-started-a-cybersecurity-nonprofit-at-14-it-has-taught-30000-students-and-she-has-earned-a-place-on-the-forbes-30-under-30-list/articleshow/136944487.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "дети",
+  "score": 9.0,
+  "fingerprint": "2364211e8a336661",
+  "roots": [
+   "forb",
+   "вошл",
+   "летн",
+   "обра",
+   "осно",
+   "прое",
+   "спис"
+  ],
+  "queued_at": "2026-12-23T04:31:39+00:00"
  },
  {
   "id": "news717166381",
@@ -341,6 +367,28 @@
    "givi"
   ],
   "queued_at": "2026-12-21T05:32:13+00:00"
+ },
+ {
+  "id": "https://tass.ru/kultura/28444949",
+  "title": "В Кириллове восстановили за 17 лет рассыпающуюся старопечатную Библию",
+  "title_ru": "В Кириллове восстановили редкую старопечатную Библию",
+  "post": "На восстановление уникального издания ушло 17 лет. Специалисты бережно укрепили страницы и восстановили переплет, чтобы сохранить памятник книжного искусства для будущих поколений.",
+  "summary": "",
+  "image": "",
+  "link": "https://tass.ru/kultura/28444949",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "культура",
+  "score": 8.0,
+  "fingerprint": "64d6b8b4b69afb12",
+  "roots": [
+   "библ",
+   "восс",
+   "кири",
+   "редк",
+   "стар"
+  ],
+  "queued_at": "2026-12-23T04:31:39+00:00"
  },
  {
   "id": "https://tass.ru/kultura/28444863",
@@ -1718,6 +1766,30 @@
   "queued_at": "2026-12-21T04:02:31+00:00"
  },
  {
+  "id": "https://naked-science.ru/?p=1236577",
+  "title": "В Англии нашли обугленные остатки неизвестных науке организмов",
+  "title_ru": "В Англии нашли остатки неизвестных науке древних организмов",
+  "post": "Окаменелости возрастом 450 миллионов лет обнаружили в вулканических отложениях. Ученые пока не могут отнести эти организмы ни к одной из известных групп, что делает находку уникальной загадкой для палеонтологов.",
+  "summary": "Авторы нового исследования описали окаменевшие остатки существ, обуглившихся под воздействием вулканического пепла примерно 450 миллионов лет назад. Их ткани не похожи на ткани известных растений, животных или грибов, а родственные связи пока остаются неясными. Ученые допустили, что они принадлежали к неустановленной вымершей эволюционной линии.",
+  "image": "https://naked-science.ru/wp-content/uploads/2026/12/SEI_324588323.jpg",
+  "link": "https://naked-science.ru/article/paleontology/v-anglii-obuglennye-ostatki",
+  "source": "Naked Science",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "260d34eb73351731",
+  "roots": [
+   "англ",
+   "древ",
+   "наук",
+   "нашл",
+   "неиз",
+   "орга",
+   "оста"
+  ],
+  "queued_at": "2026-12-23T04:31:39+00:00"
+ },
+ {
   "id": "https://tass.ru/obschestvo/28444861",
   "title": "Эксперт Цыганкова заявила о росте микропожертвований на благотворительность",
   "title_ru": "В России выросло число микропожертвований на благотворительность",
@@ -2642,73 +2714,5 @@
    "унив"
   ],
   "queued_at": "2026-12-22T14:31:33+00:00"
- },
- {
-  "id": "5a1379d4-fe02-11f1-bce9-93e99f8d0fd7",
-  "title": "Egyptologists uncover site linked to Ramses II's son",
-  "title_ru": "В египетской Саккаре нашли саркофаг сына фараона Рамсеса II",
-  "post": "Археологи обнаружили захоронение Хаэмуасета, который был четвертым сыном правителя. Ученые называют его первым египтологом в истории.",
-  "summary": "Egyptian authorities announced the discovery of an archaeological site linked to a son of Ramses II in Saqqara, south of Cairo. Secretary-General of the Egyptian Supreme Council of Antiquities, Hisham El-Leithy, says the uncovering includes the coffin of Khaemwaset, the fourth son of Pharaoh Ramses II and \"the first archaeologist in human history\".",
-  "image": "https://s.france24.com/media/display/4d8327b4-fe02-11f1-8ed5-c96e65c7c051/w:1024/p:16x9/vignette-11.png",
-  "link": "https://www.france24.com/en/egyptologists-uncover-site-linked-to-ramses-ii-s-son",
-  "source": "France 24",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "3d8c1b9f9938ef36",
-  "roots": [
-   "егип",
-   "нашл",
-   "рамс",
-   "сакк",
-   "сарк",
-   "фара"
-  ],
-  "queued_at": "2026-12-22T14:02:34+00:00"
- },
- {
-  "id": "1a9810fa21ee8ba12b5a15573445f060",
-  "title": "Сотни ИИ-агентов за три дня собрали модель на 100 млн параметров",
-  "title_ru": "ИИ-агенты за три дня создали собственную языковую модель",
-  "post": "Группа из 200 ИИ-агентов за трое суток самостоятельно создала языковую модель Loch Ericht. Программа показала высокую эффективность при сжатии данных, обойдя по этому показателю классический архиватор 7-Zip.",
-  "summary": "Веса задали напрямую, а на сжатии Wikipedia модель обошла 7-Zip. Исследователь Vals AI Геби Джафф за 73 часа построил с помощью 200 агентов Codex на модели OpenAI GPT-Ada языковую модель Loch Ericht. Агенты общались через общую доску сообщений и не имели доступа в интернет. Об этом сообщает Vals AI. Целью было проверить, что останется от языковой модели, если полностью убрать оптимизатор и обучение. Агенты не использовали градиентный спуск, статистику корпусов и даже PyTorch: каждый вес они выводили и объясняли вручную. В итоге получилась 1024-слойная байтовая модель-трансформер с бюджетом 100 млн параметров. 96,4% этих параметров — нули, а ненулевых весов всего около 3,57 млн. На последних 5 МБ набора enwik8 модель показала 1,54 бита на байт. Это лучше, чем у 7-Zip PPMd (1,85) и gzip (2,82), но хуже, чем у обученной GPT-2 со 117 млн параметров (1,16). Зато Loch Ericht без ошибок решила 400 задач на точную арифметику, включая сложение чисел до 120 цифр, набрала около 94% на BIG-Bench Hard и решила 32 из 40 новых текстовых задач. На GSM8K результат скромнее — 28,4%. Внутри модель работает как небольшая вычислительная машина: в веса встроена программа из 429 шагов, а для промежуточных рассуждений используются 464 служебных токена, которые не появляются в обычном тексте. Автор подчеркивает, что это не замена обучению и не конкурент чат-ботам: модель полезна прежде всего как доказательство того, насколько сложные системы могут совместно строить ИИ-агенты.",
-  "image": "https://resizer.mail.ru/p/b29102bc-e6bc-55bd-aced-8633a4cc24b7/AQAKcPLPs6WY4ISbc4lX7N68YwyPQ5vXUYQTBDyXSqzhQo1IpFwr1KQbKos12zeIW7uIdYHnyI1xuq83KEVsfHmTXFg.jpg",
-  "link": "https://hi-tech.mail.ru/news/164270-sotni-ii-agentov-za-tri-dnya-sobrali-model-na-100-mln-parametrov/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "aab692be112b1aff",
-  "roots": [
-   "аген",
-   "моде",
-   "собс",
-   "созд",
-   "язык"
-  ],
-  "queued_at": "2026-12-22T14:02:34+00:00"
- },
- {
-  "id": "8778fb9775532b8944d26a0189d0d331",
-  "title": "Эксперты придумали, как приглушить дорожный шум с помощью датчиков подвески",
-  "title_ru": "Новая технология поможет сделать поездки в машине тише",
-  "post": "Инженеры разработали систему, которая улавливает вибрации от дороги и подавляет шум в салоне с помощью аудиосистемы. Технология позволяет сделать поездки в автомобиле значительно тише.",
-  "summary": "Датчики в шаровых опорах улавливают вибрации от дороги, а штатная аудиосистема воспроизводит звук в противофазе с гулом. По данным ZF, так можно снизить уровень шума более чем на 5 дБ. Производитель автокомпонентов ZF представил функцию Road Noise Control, которая помогает приглушить дорожный шум в салоне автомобиля. Для этого она использует датчики в шаровых опорах подвески и штатную аудиосистему, сообщает The Drive . По данным ZF, технология позволяет снизить уровень шума более чем на 5 дБ. Шаровая опора — это подвижный шарнир, который соединяет поворотный кулак колеса с рычагом подвески. В шаровой палец инженеры ZF встроили магнит, а измерительную электронику герметично закрыли в корпусе опоры. В датчики Smart Chassis Sensor нового поколения инженеры добавили трехосевой акселерометр. Акселерометр улавливает вибрации от дороги в диапазоне от 20 до 500 Гц. По этим данным бортовой компьютер определяет частоту и громкость гула в салоне. Затем через динамики аудиосистемы он воспроизводит звук в противофазе с гулом. Звуковые волны частично гасят друг друга. Как отмечает The Drive, такая функция может быть особенно полезна в электромобилях. В отсутствие звука двигателя внутреннего сгорания в салоне отчетливее слышен шум шин и дороги. Первым серийным автомобилем с датчиками Smart Chassis Sensor стал электромобиль Cadillac Celestiq 2025 модельного года. Датчики установлены на всех четырех колесах и отслеживают их вертикальные перемещения и дорожный просвет. Эти данные используют активные амортизаторы, система контроля кренов и автоматический корректор фар.",
-  "image": "https://resizer.mail.ru/p/c80664cb-58bf-5a44-9cdf-40e38db4e67d/AQAK7Ji6swECcWZXNncLTrWFqEMUcZ1RtdjX1d1G_PCTtK11CqcWG3lZcgDCv8oGZUFOjzM1kyL0KdsTDFMMxRaBgfc.jpg",
-  "link": "https://hi-tech.mail.ru/news/164257-zf-pridumala-kak-priglushit-dorozhnyi-shum-s-pomoschyu-datchikov/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "336bc6f2c58e90c6",
-  "roots": [
-   "маши",
-   "нова",
-   "поез",
-   "помо",
-   "сдел",
-   "техн"
-  ],
-  "queued_at": "2026-12-22T13:31:22+00:00"
  }
 ]
