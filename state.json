@@ -4248,7 +4248,34 @@
   "news717261380",
   "https://lenta.ru/news/2026/12/24/prezident-polshi-potreboval-vernut-pugovitsu/",
   "https://www.sports.ru/football/1117490321-andrej-santos-xudshij-transfer-v-apl-po-versii-daily-mail-barkolya-2-j.html",
-  "https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o#5"
+  "https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o#5",
+  "https://lenta.ru/news/2026/12/24/nazvan-katastroficheskiy-dlya-evropy-ishod-svo/",
+  "https://timesofindia.indiatimes.com/world/australia/a-sydney-woman-widowed-at-26-transferred-more-than-507000-from-her-late-partners-superannuation-to-his-brother-to-help-buy-a-home-11-years-later-a-judge-has-ruled-the-loan-deed-and-mortgages-unjust/articleshow/136956046.cms",
+  "https://timesofindia.indiatimes.com/science/discovery/tamiflu-is-one-of-the-worlds-most-used-flu-drugs-but-in-a-trial-of-flu-patients-sick-enough-for-intensive-care-it-did-not-improve-survival-and-20-of-those-who-got-it-died-within-90-days-against-14-who-did-not/articleshow/136949843.cms",
+  "https://www.sports.ru/basketball/1117475973-orlando-sharlott-smotret-onlajn-pryamuyu-translyacziyu-matcha-24-dekab.html",
+  "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo#8",
+  "9.7470529",
+  "81a653962c9f13c42c4c8ada0e1d9925",
+  "https://timesofindia.indiatimes.com/life-style/people/sreeleela-wanted-to-become-a-doctor-like-her-mother-but-also-pursued-films-studied-for-exams-between-movie-shoots-how-the-actor-managed-both-ambitions-and-completed-mbbs/articleshow/136950858.cms",
+  "https://www.abc.net.au/news/2026-12-24/clint-eastwood-top-films/107533210",
+  "https://lenta.ru/news/2026/12/24/putin-poblagodaril-krupnyy-biznes-za-neformalnuyu-podderzhku-finsistemy/",
+  "https://www.aljazeera.com/?t=1798056174",
+  "news717263161",
+  "news717223941",
+  "https://www.sports.ru/hockey/1117490291-shafranov-o-46-s-traktorom-eto-ne-kurort-tut-nado-rabotat-a-ne-prosto-.html",
+  "https://www.bbc.co.uk/sport/tennis/articles/c3j44dgpv5p2o#5",
+  "b19be6cf52a281cd484910cec1ee088b",
+  "https://timesofindia.indiatimes.com/world/us/us-shoppers-were-told-that-buying-through-klarna-came-with-buyer-protection-but-regulators-say-thousands-could-not-get-refunds-the-company-has-agreed-to-a-16-million-settlement-over-the-claims/articleshow/136988629.cms",
+  "https://www.abc.net.au/news/2026-12-24/mount-isa-pickleball-growth/107524384",
+  "https://tass.ru/obschestvo/28448343",
+  "https://lenta.ru/news/2026/12/24/klinton-sprognozirovala-operatsiyu-ssha-protiv-kuby/",
+  "https://www.aljazeera.com/?t=1798055156",
+  "news717261962",
+  "news717261601",
+  "https://www.sports.ru/football/1117490219-v-torino-oprovergli-interes-zenita-k-vlashichu-nepravda-nichego-takogo.html",
+  "https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo#5",
+  "84df46405e7351d8b94a3db6689f3a47",
+  "https://timesofindia.indiatimes.com/sports/more-sports/wrestling/match-fixing-allegation-rocks-national-wrestling-championships-up-wrestler-alleges-railways-coaches-asked-him-to-concede-final-he-instead-pins-rival-in-45-seconds/articleshow/136989874.cms"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -4565,7 +4592,8 @@
   "dacacf3ec90875e2",
   "4a5db13bb291da2f",
   "416c7aeeae2bc433",
-  "ef74463162b48df5"
+  "ef74463162b48df5",
+  "1d4705c2250a65f8"
  ],
  "published": [
   {
@@ -6830,6 +6858,15 @@
    "score": 9.0,
    "category": "общество",
    "at": "2026-12-23T22:31:42+00:00"
+  },
+  {
+   "title": "Ученые установили, что голубые чукучаны живут до 131 года",
+   "post": "Исследователи из Монтаны изучили рыбу из реки Миссури с помощью радиоуглеродного анализа. Прежде считалось, что этот вид живет не более 40 лет.",
+   "link": "https://timesofindia.indiatimes.com/science/wildlife/scientists-once-estimated-that-blue-suckers-could-live-for-about-40-years-but-a-study-of-fish-from-montanas-missouri-river-found-some-had-hatched-in-the-1890s-and-lived-for-up-to-130-years/articleshow/136944970.cms",
+   "source": "Times of India",
+   "score": 8.0,
+   "category": "животные",
+   "at": "2026-12-23T23:01:48+00:00"
   }
  ],
  "published_roots": [
@@ -9458,9 +9495,15 @@
    "разр",
    "срок",
    "това"
+  ],
+  [
+   "голу",
+   "живу",
+   "уста",
+   "чуку"
   ]
  ],
- "last_category": "общество",
+ "last_category": "животные",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-23T20:31:45+00:00",
@@ -9470,27 +9513,27 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-23T09:32:44+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-23T22:31:38+00:00",
-  "Лента.ру": "2026-12-23T22:31:38+00:00",
-  "Hi-Tech Mail": "2026-12-23T22:31:38+00:00",
-  "Спортс.ру": "2026-12-23T22:31:38+00:00",
+  "ТАСС": "2026-12-23T23:01:44+00:00",
+  "Лента.ру": "2026-12-23T23:01:44+00:00",
+  "Hi-Tech Mail": "2026-12-23T23:01:44+00:00",
+  "Спортс.ру": "2026-12-23T23:01:44+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-23T21:31:27+00:00",
-  "Times of India": "2026-12-23T22:31:38+00:00",
-  "Phys.org": "2026-12-23T22:31:38+00:00",
-  "Medical Xpress": "2026-12-23T22:31:38+00:00",
+  "Times of India": "2026-12-23T23:01:44+00:00",
+  "Phys.org": "2026-12-23T23:01:44+00:00",
+  "Medical Xpress": "2026-12-23T23:01:44+00:00",
   "Naked Science": "2026-12-23T15:02:02+00:00",
   "Good News Network": "2026-12-23T20:01:49+00:00",
   "BBC": "2026-12-23T22:31:38+00:00",
   "BBC Наука": "2026-12-23T22:01:40+00:00",
-  "Al Jazeera": "2026-12-23T22:31:38+00:00",
+  "Al Jazeera": "2026-12-23T23:01:44+00:00",
   "Deutsche Welle": "2026-12-23T22:01:40+00:00",
-  "BBC Sport": "2026-12-23T22:31:38+00:00",
+  "BBC Sport": "2026-12-23T23:01:44+00:00",
   "N+1": "2026-12-23T16:46:16+00:00",
-  "CBC": "2026-12-23T21:31:27+00:00",
-  "ABC Australia": "2026-12-23T22:31:38+00:00",
+  "CBC": "2026-12-23T23:01:44+00:00",
+  "ABC Australia": "2026-12-23T23:01:44+00:00",
   "The Japan Times": "2026-12-23T12:01:45+00:00",
   "Africanews": "2026-12-23T22:31:38+00:00",
   "Science Daily": "2026-12-23T19:01:48+00:00",
@@ -9662,12 +9705,12 @@
   },
   "2026-12-23": {
    "BBC Sport": {
-    "seen": 80,
+    "seen": 83,
     "good": 3,
     "posted": 1
    },
    "Спортс.ру": {
-    "seen": 121,
+    "seen": 124,
     "good": 3,
     "posted": 2
    },
@@ -9677,42 +9720,42 @@
     "posted": 3
    },
    "ТАСС": {
-    "seen": 121,
+    "seen": 123,
     "good": 25,
     "posted": 5
    },
    "Лента.ру": {
-    "seen": 109,
+    "seen": 111,
     "good": 4,
     "posted": 2
    },
    "Times of India": {
-    "seen": 119,
-    "good": 20,
-    "posted": 9
+    "seen": 122,
+    "good": 21,
+    "posted": 10
    },
    "Phys.org": {
-    "seen": 69,
-    "good": 24,
+    "seen": 71,
+    "good": 25,
     "posted": 3
    },
    "Medical Xpress": {
-    "seen": 44,
+    "seen": 46,
     "good": 20,
     "posted": 1
    },
    "Hi-Tech Mail": {
-    "seen": 81,
-    "good": 25,
+    "seen": 84,
+    "good": 27,
     "posted": 4
    },
    "ABC Australia": {
-    "seen": 55,
-    "good": 4,
+    "seen": 57,
+    "good": 5,
     "posted": 3
    },
    "Al Jazeera": {
-    "seen": 65,
+    "seen": 67,
     "good": 3
    },
    "France 24": {
@@ -9728,8 +9771,8 @@
     "good": 1
    },
    "CBC": {
-    "seen": 6,
-    "good": 2
+    "seen": 7,
+    "good": 3
    },
    "Mongabay": {
     "seen": 10,
@@ -9808,6 +9851,7 @@
   }
  },
  "retries": {
-  "news717151098": 1
+  "news717151098": 1,
+  "https://tass.ru/obschestvo/28448615": 1
  }
 }
