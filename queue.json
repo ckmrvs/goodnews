@@ -305,6 +305,53 @@
   "checked": true
  },
  {
+  "id": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo#3",
+  "title": "The doctor taking on India's healthcare giants to save children",
+  "title_ru": "Индийский врач борется с фармгигантами ради спасения детей",
+  "post": "Индийский педиатр стал известным общественным деятелем, вступив в противостояние с крупными фармацевтическими компаниями. Врач добивается снижения цен на жизненно важные препараты, чтобы сделать лечение доступным для детей из малообеспеченных семей.",
+  "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7432/live/350b4a70-fd41-11f1-ad09-436e17b59a2d.jpg",
+  "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "e0f05246515af48a",
+  "roots": [
+   "боре",
+   "дете",
+   "инди",
+   "спас",
+   "фарм"
+  ],
+  "queued_at": "2026-12-23T23:31:34+00:00",
+  "checked": true
+ },
+ {
+  "id": "news717246661",
+  "title": "Enabling heart repair with self-amplifying RNA",
+  "title_ru": "Ученые нашли способ восстанавливать сердце после инфаркта",
+  "post": "Новый метод с использованием самоамплифицирующейся РНК помогает восстанавливать поврежденные ткани сердца после инфаркта. Технология направлена на предотвращение сердечной недостаточности, позволяя сердцу регенерировать вместо образования рубцов.",
+  "summary": "Heart attacks remain a leading cause of heart failure worldwide. Although treatments can restore blood flow during the acute phase of a myocardial infarction, many patients experience progressive loss of heart function as damaged tissue is replaced by scar tissue. New regenerative approaches are therefore needed to preserve heart muscle and support recovery.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/enabling-heart-repair.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-enabling-heart-amplifying-rna.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "0e451f0b8ca27e3e",
+  "roots": [
+   "восс",
+   "инфа",
+   "нашл",
+   "посл",
+   "серд",
+   "спос"
+  ],
+  "queued_at": "2026-12-23T23:31:34+00:00",
+  "checked": true
+ },
+ {
   "id": "https://timesofindia.indiatimes.com/life-style/people/sreeleela-wanted-to-become-a-doctor-like-her-mother-but-also-pursued-films-studied-for-exams-between-movie-shoots-how-the-actor-managed-both-ambitions-and-completed-mbbs/articleshow/136950858.cms",
   "title": "Sreeleela studied for exams between film shoots; completes her MBBS",
   "title_ru": "Актриса Шрилела получила диплом врача после шести лет обучения",
@@ -524,29 +571,6 @@
    "студ"
   ],
   "queued_at": "2026-12-23T18:31:34+00:00",
-  "checked": true
- },
- {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
-  "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
-  "title_ru": "Древесину превратили в прочный прозрачный материал",
-  "post": "Шведские ученые создали прозрачный и гибкий материал из древесины, который по прочности не уступает алюминию. Эта разработка может стать экологичной альтернативой пластику в производстве различных изделий.",
-  "summary": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventional plastics.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "технологии",
-  "score": 8.0,
-  "fingerprint": "36e3c88235575e74",
-  "roots": [
-   "древ",
-   "мате",
-   "прев",
-   "проз",
-   "проч"
-  ],
-  "queued_at": "2026-12-23T18:01:51+00:00",
   "checked": true
  },
  {
@@ -2076,6 +2100,79 @@
   "checked": true
  },
  {
+  "id": "https://tass.ru/obschestvo/28448641",
+  "title": "В Забайкалье более 23 тыс. работников школ и детсадов получат премии до Нового года",
+  "title_ru": "Более 23 тысяч педагогов Забайкалья получат премии к Новому году",
+  "post": "Выплаты сотрудникам школ и детских садов поступят на счета до конца декабря. Средства выделены из регионального бюджета в качестве поощрения перед праздниками.",
+  "summary": "",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28448641",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "1f1650ba70eb1cdf",
+  "roots": [
+   "боле",
+   "заба",
+   "ново",
+   "педа",
+   "полу",
+   "прем",
+   "тыся"
+  ],
+  "queued_at": "2026-12-23T23:31:34+00:00",
+  "checked": true
+ },
+ {
+  "id": "news717263701",
+  "title": "Rock added to farm fields can remove CO₂ from atmosphere without becoming a source",
+  "title_ru": "Фермеры начали использовать горные породы для очистки атмосферы от CO2",
+  "post": "Фермеры начали использовать метод усиленного выветривания горных пород, чтобы очищать воздух от углекислого газа. Рассыпая каменную крошку по полям, аграрии не только снижают уровень CO2 в атмосфере, но и восстанавливают питательные вещества в почве.",
+  "summary": "One way to remove carbon dioxide (CO2), the primary greenhouse gas emitted from human activities, from the atmosphere comes from an unusual source: farmers growing crops. Using a practice called enhanced rock weathering, farmers can balance soil acidity and replenish soil nutrients by spreading crushed limestone or silicate rocks like basalt on fields. The rocks consume atmospheric CO2 as they break down.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/adding-rock-to-farm-fi.jpg",
+  "link": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "природа",
+  "score": 7.0,
+  "fingerprint": "4da689825e736a47",
+  "roots": [
+   "атмо",
+   "горн",
+   "испо",
+   "нача",
+   "очис",
+   "поро",
+   "ферм"
+  ],
+  "queued_at": "2026-12-23T23:31:34+00:00",
+  "checked": true
+ },
+ {
+  "id": "news717248221",
+  "title": "A dual-atom electrode enables stable hydrogen production at high current densities",
+  "title_ru": "Разработан эффективный способ производства водорода",
+  "post": "Ученые разработали новый электрод, который позволяет эффективно и стабильно производить водород. Использование платино-кобальтового сплава значительно снижает затраты редких металлов, делая процесс получения экологически чистого топлива более доступным.",
+  "summary": "A newly developed platinum-cobalt dual-atom electrode enables efficient and stable hydrogen production at high current densities with ultralow platinum loading.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/schematic-diagram-for.jpg",
+  "link": "https://phys.org/news/2026-12-dual-atom-electrode-enables-stable.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "18430f3bd7668527",
+  "roots": [
+   "водо",
+   "прои",
+   "разр",
+   "спос",
+   "эффе"
+  ],
+  "queued_at": "2026-12-23T23:31:34+00:00",
+  "checked": true
+ },
+ {
   "id": "https://www.abc.net.au/news/2026-12-24/mount-isa-pickleball-growth/107524384",
   "title": "Pickleball offers hope for struggling outback tennis club",
   "title_ru": "Пиклбол спас от закрытия теннисный клуб в глубинке",
@@ -2729,76 +2826,6 @@
    "узна"
   ],
   "queued_at": "2026-12-23T17:16:46+00:00",
-  "checked": true
- },
- {
-  "id": "news717246121",
-  "title": "Chip models reveal how two rare cancers differ in growing blood vessels",
-  "title_ru": "Ученые создали модели для изучения роста сосудов в опухолях",
-  "post": "Ученые создали модели «чипов с опухолями», чтобы понять, как разные виды рака формируют кровеносные сосуды для своего питания. Это поможет в разработке более точных методов терапии.",
-  "summary": "As a malignant tumor grows, it requires a constant supply of oxygen and nutrients through blood vessels; angiogenesis—new blood vessels forming out of existing ones—can exacerbate this growth. While the extent of angiogenesis varies among cancer types, it plays a key role in cancers characterized by vast vascular networks.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/observing-cancers-in-c.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-chip-reveal-rare-cancers-differ.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "e342863a39d647c3",
-  "roots": [
-   "изуч",
-   "моде",
-   "опух",
-   "рост",
-   "созд",
-   "сосу"
-  ],
-  "queued_at": "2026-12-23T17:16:46+00:00",
-  "checked": true
- },
- {
-  "id": "news717245361",
-  "title": "Drought-tolerant variants discovered in Amazonian cacao trees",
-  "title_ru": "В Амазонии нашли устойчивые к засухе сорта какао",
-  "post": "Эти деревья помогут защитить урожай от изменения климата и болезней. Открытие позволит фермерам сохранить производство сырья для шоколада в условиях глобального дефицита.",
-  "summary": "Cacao trees on farms have a limited ability to adapt to our changing climate and, at the same time, are being attacked by persistent diseases. These two factors have caused a global shortage of cacao seeds—the unique and valuable ingredient needed to make chocolate. As weather conditions become more challenging, cacao trees that cannot adapt due to their genetic makeup will be vulnerable, risking farmers' livelihoods and the supply of cacao for chocolate.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/chocolate-threatened-b.jpg",
-  "link": "https://phys.org/news/2026-12-drought-tolerant-variants-amazonian-cacao.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "природа",
-  "score": 7.0,
-  "fingerprint": "ba3d742eda4040a6",
-  "roots": [
-   "амаз",
-   "засу",
-   "кака",
-   "нашл",
-   "сорт",
-   "усто"
-  ],
-  "queued_at": "2026-12-23T16:46:16+00:00",
-  "checked": true
- },
- {
-  "id": "4a06b5e9053fe3063bd10d04eb589e3c",
-  "title": "В России вывели новогодние яблоки со вкусом корицы",
-  "title_ru": "В России вывели яблоки со вкусом корицы",
-  "post": "Российские разработчики представили технологию, позволяющую придавать яблокам вкус корицы, не меняя их структуру и внешний вид. Инновация была создана командой ученых и студентов.",
-  "summary": "Новая технология позволяет менять вкусовые свойства целых фруктов, сохраняя их естественный внешний вид, структуру и хрусткость. Команда российских разработчиков, в которую вошли ученые и студенты РТУ МИРЭА, представила инновационный способ изменения вкуса спелых яблок без нарушения их целостности. Благодаря новой технологии удалось создать фрукты с ароматами и вкусами, которые обычно ассоциируются с десертами и экзотическими лакомствами. Об этом сообщает пресс-служба университета. Разработчики рассматривают свою продукцию как потенциальную альтернативу привычным сладостям и калорийным перекусам. В первую коллекцию вошли яблоки со вкусом японского белого персика, холодного личи, рождественской корицы, меда с перцем чили и соленой карамели. Необычные вкусовые характеристики достигаются за счет технологии вакуумной пропитки. На первом этапе фрукты очищают и помещают в специальный раствор с выбранным вкусом. Затем яблоки обрабатывают в вакуумной установке, выдерживают при низкой температуре и высушивают. Благодаря разнице давлений ароматизированный состав проникает через естественные поры непосредственно в мякоть. В результате вкусовые добавки распределяются внутри плода, а не просто покрывают его поверхность. По словам авторов проекта, одной из главных задач было добиться изменения вкуса без потери привычных свойств яблока. Разработка уже получила финансовую поддержку Фонда содействия инновациям. Кроме того, участники команды стали выпускниками программы «Акселератор РТУ МИРЭА», направленной на развитие и продвижение перспективных технологических проектов.",
-  "image": "https://resizer.mail.ru/p/8ca0da19-0826-5d59-9bea-3b9a9349a61f/AQAKpd1QbEkYjgoK_NizYwpGFHoXEEg8FLBxn0rkJ-LuUZLvdlOF9ekO4Ngj-ZiHqmFj6nKVgJziBzlhbS-a4rqZoqI.jpg",
-  "link": "https://hi-tech.mail.ru/news/164342-v-rossii-vyveli-novogodnie-yabloki-so-vkusom-koricy/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "a8b098371902c7eb",
-  "roots": [
-   "вкус",
-   "выве",
-   "кори",
-   "ябло"
-  ],
-  "queued_at": "2026-12-23T16:46:16+00:00",
   "checked": true
  }
 ]
