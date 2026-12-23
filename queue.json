@@ -116,31 +116,6 @@
   "checked": true
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/meet-kyla-guru-the-24-year-old-indian-origin-tech-leader-in-san-francisco-who-started-a-cybersecurity-nonprofit-at-14-it-has-taught-30000-students-and-she-has-earned-a-place-on-the-forbes-30-under-30-list/articleshow/136944487.cms",
-  "title": "Indian-origin tech leader, 24, makes Forbes 30 Under 30 after training",
-  "title_ru": "24-летняя основательница образовательного проекта вошла в список Forbes",
-  "post": "Кайла Гуру начала заниматься цифровой грамотностью еще в 14 лет. Сегодня ее организация помогает тысячам людей защищать свои данные, а сама девушка вошла в престижный список Forbes за вклад в обучение безопасности в сети.",
-  "summary": "At 14, Kyla Guru founded Bits N' Bytes after learning that human error causes cyberattacks. The organization teaches students and seniors about password protection, phishing, privacy, scams, and account security, reaching 30,000 learners in 70 workshops. She co-founded Chicago's annual GirlCon. At Anthropic, Guru evaluates model safety, develops safeguards, investigates Claude-related cyberattacks, and has joined 16 launches. Forbes included her on its 2027 AI list.",
-  "image": "https://static.toiimg.com/photo/msid-136944612,imgsize-72998.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/meet-kyla-guru-the-24-year-old-indian-origin-tech-leader-in-san-francisco-who-started-a-cybersecurity-nonprofit-at-14-it-has-taught-30000-students-and-she-has-earned-a-place-on-the-forbes-30-under-30-list/articleshow/136944487.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "дети",
-  "score": 9.0,
-  "fingerprint": "2364211e8a336661",
-  "roots": [
-   "forb",
-   "вошл",
-   "летн",
-   "обра",
-   "осно",
-   "прое",
-   "спис"
-  ],
-  "queued_at": "2026-12-23T04:31:39+00:00",
-  "checked": true
- },
- {
   "id": "news717166381",
   "title": "Blocking amino acid breakdown in pancreatic cancer cell nuclei could help slow tumor growth",
   "title_ru": "Ученые нашли способ замедлить рост опухолей поджелудочной железы",
@@ -2563,6 +2538,32 @@
    "созд"
   ],
   "queued_at": "2026-12-22T23:00:03+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/life-style/people/a-varanasi-woman-noticed-foreign-visitors-carrying-fruit-and-vegetable-powders-at-a-meditation-camp-in-2021-supriya-rai-now-turns-fresh-produce-into-28-products-and-reports-annual-turnover-of-over-rs-45-lakh/articleshow/136948612.cms",
+  "title": "Woman saw visitors carry fruit powders; now reports over Rs 45 lakh turnover",
+  "title_ru": "Женщина превратила пищевые отходы в успешный бизнес по производству порошков",
+  "post": "Предпринимательница начала бизнес по производству порошков из овощей и фруктов, заметив проблему пищевых отходов. Сейчас ее компания выпускает 28 видов продукции для фармацевтики и индустрии гостеприимства.",
+  "summary": "Rai transformed observations of produce powders at a camp and wasted bananas in business into Aayukriti Organic. Trained by ICAR-IIVR, she invested Rs 40 lakh and started production in 2025. Its unit makes 28 fruit, vegetable and herb powders for food, hospitality, pharmaceutical and Ayurvedic clients. Reporting turnover above Rs 45 lakh, the venture serves businesses and consumers, sources from thousands of farmers across three districts, and employs women.",
+  "image": "https://static.toiimg.com/photo/msid-136948663,imgsize-173220.cms",
+  "link": "https://timesofindia.indiatimes.com/life-style/people/a-varanasi-woman-noticed-foreign-visitors-carrying-fruit-and-vegetable-powders-at-a-meditation-camp-in-2021-supriya-rai-now-turns-fresh-produce-into-28-products-and-reports-annual-turnover-of-over-rs-45-lakh/articleshow/136948612.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "0be5bb1fdb774501",
+  "roots": [
+   "бизн",
+   "женщ",
+   "отхо",
+   "пище",
+   "поро",
+   "прев",
+   "прои",
+   "успе"
+  ],
+  "queued_at": "2026-12-23T08:01:36+00:00",
   "checked": true
  }
 ]
