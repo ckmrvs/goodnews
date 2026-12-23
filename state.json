@@ -3347,7 +3347,37 @@
   "https://tass.ru/nedvizhimost/28445377",
   "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo#1",
   "https://lenta.ru/news/2026/12/23/rabotavshiy-v-rossii-korrespondent-okazalsya-agentom-inostrannoy-razvedki/",
-  "https://timesofindia.indiatimes.com/science/discovery/for-more-than-30-years-a-woman-slipped-into-a-hibernation-like-state-every-winter-with-her-body-temperature-falling-as-low-as-31c-and-dutch-scientists-are-now-reading-her-genome-to-find-out-why/articleshow/136942998.cms"
+  "https://timesofindia.indiatimes.com/science/discovery/for-more-than-30-years-a-woman-slipped-into-a-hibernation-like-state-every-winter-with-her-body-temperature-falling-as-low-as-31c-and-dutch-scientists-are-now-reading-her-genome-to-find-out-why/articleshow/136942998.cms",
+  "https://tass.ru/proisshestviya/28445565",
+  "https://tass.ru/proisshestviya/28445497",
+  "https://tass.ru/proisshestviya/28445433",
+  "https://www.aljazeera.com/?t=1798003967",
+  "https://www.sports.ru/hockey/1117487280-niderrajter-zabil-1-j-gol-v-sezone-v-vorota-vinnipega-ranee-obmenyavsh.html",
+  "http://www.africanews.com/2026/12/23/funding-our-childrens-future-senegals-finance-minister-defends-imf-bailout/",
+  "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo#1",
+  "21d7350437c5e4b1582472a9bc1f05d5",
+  "https://www.sports.ru/betting/1117485870-v-rossii-vozrodili-lotereyu-dosaaf-yubilejnyj-rozygrysh-sostoitsya-24-.html",
+  "https://tass.ru/sport/28445525",
+  "https://www.japantimes.co.jp/article/650680/",
+  "https://timesofindia.indiatimes.com/business/india-business/former-nokia-india-head-tarun-chhabra-appointed-bsnl-chairman-and-managing-director/articleshow/136973355.cms",
+  "https://lenta.ru/news/2026/12/23/leopard-zabralsya-na-zdanie-shkoly-i-napal-na-dvuh-chelovek/",
+  "news717210734",
+  "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o#0",
+  "32a720a3583fb4b3901de634f8e13b2a",
+  "https://www.sports.ru/basketball/1117487268-perkins-o-konflikte-dyurenta-s-nike-eto-pokazyvaet-kakie-ogromnye-deng.html",
+  "https://tass.ru/obschestvo/28445313",
+  "https://www.japantimes.co.jp/article/650679/",
+  "https://timesofindia.indiatimes.com/world/us/a-nine-year-old-cleveland-boy-found-a-signed-michael-jordan-card-in-a-pack-in-1998-and-later-sold-it-back-to-the-same-card-shop-28-years-later-the-card-has-fetched-5-551-million-at-auction/articleshow/136971809.cms",
+  "https://lenta.ru/news/2026/12/23/rossiyanam-posovetovali-dva-ostrova-dlya-poezdki-za-kartinkoy-na-million/",
+  "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o#5",
+  "a18c45783f2106efba2f5a3facaf3447",
+  "https://www.sports.ru/football/1117487263-buffon-ob-igre-s-messi-v-proshhalnom-matche-tevesa-zhizn-podarila-mne-.html",
+  "https://tass.ru/sport/28445359",
+  "https://www.japantimes.co.jp/article/650678/",
+  "https://timesofindia.indiatimes.com/city/mumbai/at-22-iit-bombay-engineer-swayamj-joshi-who-graduated-with-9-12-cgpa-and-received-pre-placement-offer-turned-down-corporate-job-to-pursue-his-childhood-dream-of-entrepreneurship-and-build-runit-a-social-running-platform/articleshow/136970199.cms",
+  "https://lenta.ru/news/2026/12/23/vs-rossii-udarili-po-mostu-cherez-dnepr-v-kieve/",
+  "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o#3",
+  "35e67a5cd36cc7a331d5979e00e6cddf"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -3634,7 +3664,8 @@
   "64d6b8b4b69afb12",
   "25bd16683785c950",
   "f1cbbc0fa0aa21af",
-  "84d14598e3acd43e"
+  "84d14598e3acd43e",
+  "8e3c86589ca4b0e9"
  ],
  "published": [
   {
@@ -5629,6 +5660,15 @@
    "category": "спорт",
    "at": "2026-12-23T07:01:57+00:00",
    "post": "Российский форвард Павел Дорофеев ярко вернулся на лед после трехнедельного перерыва из-за травмы. В матче против Нью-Джерси он набрал два очка и был признан первой звездой встречи."
+  },
+  {
+   "title": "NASA подвело итоги исторического 2026 года в освоении космоса",
+   "post": "В рамках миссии Artemis II астронавты впервые за 50 лет облетели Луну и благополучно вернулись на Землю. Агентство также анонсировало строительство первой лунной базы и запустило телескоп Nancy Grace Roman.",
+   "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+   "source": "NASA",
+   "score": 8.0,
+   "category": "космос",
+   "at": "2026-12-23T07:32:15+00:00"
   }
  ],
  "published_roots": [
@@ -8031,9 +8071,16 @@
    "паве",
    "посл",
    "стро"
+  ],
+  [
+   "исто",
+   "итог",
+   "косм",
+   "осво",
+   "подв"
   ]
  ],
- "last_category": "спорт",
+ "last_category": "космос",
  "served": {
   "Smithsonian": "2026-12-22T21:31:52+00:00",
   "My Modern Met": "2026-12-22T20:31:27+00:00",
@@ -8043,16 +8090,16 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-22T10:31:32+00:00",
   "Colossal": "2026-12-22T19:31:39+00:00",
-  "ТАСС": "2026-12-23T07:01:51+00:00",
-  "Лента.ру": "2026-12-23T07:01:51+00:00",
-  "Hi-Tech Mail": "2026-12-23T07:01:51+00:00",
-  "Спортс.ру": "2026-12-23T07:01:51+00:00",
+  "ТАСС": "2026-12-23T07:31:52+00:00",
+  "Лента.ру": "2026-12-23T07:31:52+00:00",
+  "Hi-Tech Mail": "2026-12-23T07:31:52+00:00",
+  "Спортс.ру": "2026-12-23T07:31:52+00:00",
   "Reasons to be Cheerful": "2026-12-22T09:31:44+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
   "France 24": "2026-12-23T06:33:00+00:00",
-  "Times of India": "2026-12-23T07:01:51+00:00",
-  "Phys.org": "2026-12-23T07:01:51+00:00",
+  "Times of India": "2026-12-23T07:31:52+00:00",
+  "Phys.org": "2026-12-23T07:31:52+00:00",
   "Medical Xpress": "2026-12-23T01:01:57+00:00",
   "Naked Science": "2026-12-23T04:31:39+00:00",
   "Good News Network": "2026-12-22T20:01:45+00:00",
@@ -8060,12 +8107,12 @@
   "BBC Наука": "2026-12-23T06:33:00+00:00",
   "Al Jazeera": "2026-12-23T07:01:51+00:00",
   "Deutsche Welle": "2026-12-23T07:01:51+00:00",
-  "BBC Sport": "2026-12-23T06:33:00+00:00",
+  "BBC Sport": "2026-12-23T07:31:52+00:00",
   "N+1": "2026-12-23T06:01:42+00:00",
   "CBC": "2026-12-23T02:01:54+00:00",
   "ABC Australia": "2026-12-23T07:01:51+00:00",
-  "The Japan Times": "2026-12-23T07:01:51+00:00",
-  "Africanews": "2026-12-22T22:31:36+00:00",
+  "The Japan Times": "2026-12-23T07:31:52+00:00",
+  "Africanews": "2026-12-23T07:31:52+00:00",
   "Science Daily": "2026-12-22T19:01:42+00:00",
   "NASA": "2026-12-23T06:33:00+00:00",
   "Space.com": "2026-12-22T21:31:52+00:00",
@@ -8235,11 +8282,11 @@
   },
   "2026-12-23": {
    "BBC Sport": {
-    "seen": 11,
+    "seen": 15,
     "good": 2
    },
    "Спортс.ру": {
-    "seen": 45,
+    "seen": 48,
     "good": 3,
     "posted": 1
    },
@@ -8249,22 +8296,22 @@
     "posted": 2
    },
    "ТАСС": {
-    "seen": 50,
-    "good": 11,
+    "seen": 53,
+    "good": 12,
     "posted": 2
    },
    "Лента.ру": {
-    "seen": 45,
+    "seen": 48,
     "good": 2,
     "posted": 1
    },
    "Times of India": {
-    "seen": 49,
-    "good": 11,
+    "seen": 52,
+    "good": 12,
     "posted": 1
    },
    "Phys.org": {
-    "seen": 23,
+    "seen": 24,
     "good": 12,
     "posted": 2
    },
@@ -8273,8 +8320,8 @@
     "good": 1
    },
    "Hi-Tech Mail": {
-    "seen": 17,
-    "good": 5,
+    "seen": 21,
+    "good": 6,
     "posted": 2
    },
    "ABC Australia": {
@@ -8289,7 +8336,7 @@
     "seen": 5
    },
    "The Japan Times": {
-    "seen": 26,
+    "seen": 29,
     "good": 1
    },
    "Deutsche Welle": {
@@ -8315,10 +8362,14 @@
     "seen": 9
    },
    "NASA": {
-    "seen": 1
+    "seen": 1,
+    "posted": 1
    },
    "Good News Network": {
     "posted": 1
+   },
+   "Africanews": {
+    "seen": 1
    }
   }
  },

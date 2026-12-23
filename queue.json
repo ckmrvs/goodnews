@@ -20,31 +20,8 @@
    "спас",
    "тера"
   ],
-  "queued_at": "2026-12-23T07:01:51+00:00"
- },
- {
-  "id": "news717210405",
-  "title": "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability",
-  "title_ru": "SpaceX впервые успешно поймала обе ступени ракеты Starship",
-  "post": "Возвращение системы на стартовую площадку произошло во вторник. Манипуляторы башни обслуживания захватили аппарат прямо из орбитального полета, что стало новым этапом в развитии многоразовых технологий.",
-  "summary": "SpaceX's Starship returned from orbit into the embrace of its immense launch pad arms Tuesday, adding another first for Elon Musk's rocket repertoire: full reusability.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/spacex-starship-launch-23.jpg",
-  "link": "https://phys.org/news/2026-12-spacex-scores-starship-elon-musk.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "космос",
-  "score": 9.0,
-  "fingerprint": "9e21c486cc16db09",
-  "roots": [
-   "spac",
-   "star",
-   "впер",
-   "пойм",
-   "раке",
-   "ступ",
-   "успе"
-  ],
-  "queued_at": "2026-12-23T07:01:51+00:00"
+  "queued_at": "2026-12-23T07:01:51+00:00",
+  "checked": true
  },
  {
   "id": "92fd4760aa5a5e3b79c4e8987718f487",
@@ -66,7 +43,8 @@
    "долл",
    "пода"
   ],
-  "queued_at": "2026-12-23T07:01:51+00:00"
+  "queued_at": "2026-12-23T07:01:51+00:00",
+  "checked": true
  },
  {
   "id": "https://nplus1.ru/news/2026/12/23/anito-cel-go",
@@ -89,7 +67,8 @@
    "одоб",
    "тера"
   ],
-  "queued_at": "2026-12-23T06:01:42+00:00"
+  "queued_at": "2026-12-23T06:01:42+00:00",
+  "checked": true
  },
  {
   "id": "https://www.abc.net.au/news/2026-12-23/teenage-lawn-bowler-finds-community-at-regional-club/107432290",
@@ -110,7 +89,8 @@
    "подр",
    "спор"
   ],
-  "queued_at": "2026-12-23T06:01:42+00:00"
+  "queued_at": "2026-12-23T06:01:42+00:00",
+  "checked": true
  },
  {
   "id": "https://tass.ru/nauka/28445053",
@@ -132,7 +112,8 @@
    "разр",
    "редк"
   ],
-  "queued_at": "2026-12-23T05:31:39+00:00"
+  "queued_at": "2026-12-23T05:31:39+00:00",
+  "checked": true
  },
  {
   "id": "https://timesofindia.indiatimes.com/world/us/meet-kyla-guru-the-24-year-old-indian-origin-tech-leader-in-san-francisco-who-started-a-cybersecurity-nonprofit-at-14-it-has-taught-30000-students-and-she-has-earned-a-place-on-the-forbes-30-under-30-list/articleshow/136944487.cms",
@@ -156,7 +137,8 @@
    "прое",
    "спис"
   ],
-  "queued_at": "2026-12-23T04:31:39+00:00"
+  "queued_at": "2026-12-23T04:31:39+00:00",
+  "checked": true
  },
  {
   "id": "news717166381",
@@ -179,7 +161,8 @@
    "подж",
    "спос"
   ],
-  "queued_at": "2026-12-22T23:59:16+00:00"
+  "queued_at": "2026-12-22T23:59:16+00:00",
+  "checked": true
  },
  {
   "id": "news717177739",
@@ -201,7 +184,8 @@
    "выяс",
    "защи"
   ],
-  "queued_at": "2026-12-22T22:31:36+00:00"
+  "queued_at": "2026-12-22T22:31:36+00:00",
+  "checked": true
  },
  {
   "id": "news717171302",
@@ -223,7 +207,8 @@
    "мето",
    "ранн"
   ],
-  "queued_at": "2026-12-22T21:02:00+00:00"
+  "queued_at": "2026-12-22T21:02:00+00:00",
+  "checked": true
  },
  {
   "id": "news717167461",
@@ -248,7 +233,8 @@
    "разв",
    "симп"
   ],
-  "queued_at": "2026-12-22T20:01:45+00:00"
+  "queued_at": "2026-12-22T20:01:45+00:00",
+  "checked": true
  },
  {
   "id": "news717167281",
@@ -270,7 +256,8 @@
    "орга",
    "пере"
   ],
-  "queued_at": "2026-12-22T20:01:45+00:00"
+  "queued_at": "2026-12-22T20:01:45+00:00",
+  "checked": true
  },
  {
   "id": "fd8b2225a2338dc5e73be7789caa3bbe",
@@ -293,7 +280,8 @@
    "сонн",
    "тайн"
   ],
-  "queued_at": "2026-12-22T18:18:26+00:00"
+  "queued_at": "2026-12-22T18:18:26+00:00",
+  "checked": true
  },
  {
   "id": "https://naked-science.ru/?p=1236326",
@@ -315,7 +303,8 @@
    "реаб",
    "созд"
   ],
-  "queued_at": "2026-12-22T12:31:32+00:00"
+  "queued_at": "2026-12-22T12:31:32+00:00",
+  "checked": true
  },
  {
   "id": "https://www.goodnewsnetwork.org/?p=245121",
@@ -337,7 +326,8 @@
    "прев",
    "рису"
   ],
-  "queued_at": "2026-12-22T10:31:32+00:00"
+  "queued_at": "2026-12-22T10:31:32+00:00",
+  "checked": true
  },
  {
   "id": "https://www.goodnewsnetwork.org/?p=244952",
@@ -361,7 +351,8 @@
    "срок",
    "това"
   ],
-  "queued_at": "2026-12-22T09:31:44+00:00"
+  "queued_at": "2026-12-22T09:31:44+00:00",
+  "checked": true
  },
  {
   "id": "https://www.goodnewsnetwork.org/?p=245145",
@@ -386,7 +377,8 @@
    "посл",
    "поющ"
   ],
-  "queued_at": "2026-12-22T08:01:41+00:00"
+  "queued_at": "2026-12-22T08:01:41+00:00",
+  "checked": true
  },
  {
   "id": "https://lenta.ru/news/2026/12/22/v-rossiyskom-regione-spustya-dve-nedeli-domoy-vernulas-sobaka-iz-ugnannoy-mashiny/",
@@ -411,7 +403,8 @@
    "спус",
    "угна"
   ],
-  "queued_at": "2026-12-22T05:02:34+00:00"
+  "queued_at": "2026-12-22T05:02:34+00:00",
+  "checked": true
  },
  {
   "id": "https://timesofindia.indiatimes.com/world/us/a-west-virginia-boy-asked-for-animal-shelter-donations-instead-of-presents-on-his-ninth-birthday-the-rescue-his-mother-founded-has-now-saved-four-dogs-facing-euthanasia-including-one-it-had-rehomed-before/articleshow/136914643.cms",
@@ -434,30 +427,8 @@
    "соба",
    "спас"
   ],
-  "queued_at": "2026-12-22T03:02:47+00:00"
- },
- {
-  "id": "https://tass.ru/obschestvo/28438885",
-  "title": "Фламинго из Волгограда привыкает к впервые изготовленному в РФ протезу",
-  "title_ru": "",
-  "post": "Птица, лишившаяся конечности, успешно адаптируется к жизни с искусственным протезом. Специалисты отмечают, что фламинго уже научился опираться на него и осваивает правильную походку.",
-  "summary": "Птица начала стоять и понимать принцип работы искусственной конечности",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28438885",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "животные",
-  "score": 9.0,
-  "fingerprint": "162f6d4a170c78b4",
-  "roots": [
-   "волг",
-   "впер",
-   "изго",
-   "прив",
-   "прот",
-   "флам"
-  ],
-  "queued_at": "2026-12-21T11:32:15+00:00"
+  "queued_at": "2026-12-22T03:02:47+00:00",
+  "checked": true
  },
  {
   "id": "https://www.abc.net.au/news/2026-12-21/bomaderry-christmas-toy-drive/107518104",
@@ -478,7 +449,58 @@
    "fami",
    "givi"
   ],
-  "queued_at": "2026-12-21T05:32:13+00:00"
+  "queued_at": "2026-12-21T05:32:13+00:00",
+  "checked": true
+ },
+ {
+  "id": "21d7350437c5e4b1582472a9bc1f05d5",
+  "title": "Neuralink готова впервые вживить человеку имплант Blindsight, возвращающий зрение",
+  "title_ru": "Neuralink готовит к испытаниям на людях имплант для возвращения зрения",
+  "post": "Система Blindsight от компании Neuralink призвана вернуть зрение людям, которые его полностью утратили. Сейчас проект находится на финальной стадии перед началом клинических испытаний на людях — компания ожидает одобрения от американского регулятора FDA.",
+  "summary": "Имплант Blindsight компании Neuralink, который должен вернуть зрение слепым людям, готов к первому вживлению человеку. Об этом заявил Илон Маск — по его словам, осталось получить одобрение FDA. «Система Neuralink Blindsight готова к первому вживлению человеку, осталось лишь получить одобрение FDA», — написал предприниматель. FDA — Управление по санитарному надзору за качеством пищевых продуктов и медикаментов США, именно оно выдает разрешение на применение медицинских устройств на людях. По словам Маска, технология проходила длительную проверку: специалисты Neuralink успешно тестируют разработку на обезьянах на протяжении последних пяти лет. Теперь, как утверждает бизнесмен, устройство готово к переходу на следующий этап — испытаниям с участием людей. Blindsight — это визуальный интерфейс «мозг — компьютер». Имплант вживляется непосредственно в зрительную кору головного мозга и получает сигнал с внешней камеры. Благодаря такому подходу устройство может дать форму зрительного восприятия даже полностью слепым людям — в том числе тем, кто потерял оба глаза или у кого поврежден зрительный нерв. Впервые Neuralink представила Blindsight в 2024 году. Тогда же разработка получила от FDA статус Breakthrough Device («прорывное устройство»). Этот статус присваивают перспективным медицинским технологиям, чтобы ускорить их разработку, проверку и вывод на рынок.",
+  "image": "https://resizer.mail.ru/p/71ed9ed8-5bec-5d49-a663-619a9ff74181/AQAKd50O1oSmyyr18QdCTMGQQcMW0ZkoiRIRHSe0cYBGOUjodpcQdsyd0NcufzJUntvmI_PBnwEQzVjrJWtTPvHXQ8E.jpg",
+  "link": "https://hi-tech.mail.ru/news/164305-neuralink-gotova-vpervye-vzhivit-cheloveku-implant-blindsight/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "0f027e4bb3ef08be",
+  "roots": [
+   "neur",
+   "возв",
+   "гото",
+   "зрен",
+   "импл",
+   "испы",
+   "людя"
+  ],
+  "queued_at": "2026-12-23T07:31:52+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/a-nine-year-old-cleveland-boy-found-a-signed-michael-jordan-card-in-a-pack-in-1998-and-later-sold-it-back-to-the-same-card-shop-28-years-later-the-card-has-fetched-5-551-million-at-auction/articleshow/136971809.cms",
+  "title": "Boy found signed Michael Jordan card at 9; it fetches $5.551m 28 years later",
+  "title_ru": "Найденная ребенком карточка Майкла Джордана продана за 5,5 млн долларов",
+  "post": "Дэнни Новак нашел редкую карточку с автографом Майкла Джордана в обычном наборе еще ребенком в 1998 году. Спустя 28 лет коллекционный предмет был продан на аукционе за 5,5 миллионов долларов.",
+  "summary": "A Michael Jordan signed jersey card fetched $5.551 million at auction in late December 2026. Nine-year-old Danny Nowak found it in a pack in 1998. Numbered 14/23, it combines Jordan’s autograph with jersey material from the 1992 NBA All-Star Game. The 1997 Upper Deck series helped define sports-card collecting by pairing signatures with game-worn apparel. It ranks second among Jordan cards, behind a dual-autograph card featuring Kobe Bryant.",
+  "image": "https://static.toiimg.com/photo/msid-136972024,imgsize-175510.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/a-nine-year-old-cleveland-boy-found-a-signed-michael-jordan-card-in-a-pack-in-1998-and-later-sold-it-back-to-the-same-card-shop-28-years-later-the-card-has-fetched-5-551-million-at-auction/articleshow/136971809.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "d9fe23ff3f697a8e",
+  "roots": [
+   "джор",
+   "долл",
+   "карт",
+   "майк",
+   "найд",
+   "прод",
+   "ребе"
+  ],
+  "queued_at": "2026-12-23T07:31:52+00:00",
+  "checked": true
  },
  {
   "id": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
@@ -501,7 +523,8 @@
    "офиц",
    "эбол"
   ],
-  "queued_at": "2026-12-23T07:01:51+00:00"
+  "queued_at": "2026-12-23T07:01:51+00:00",
+  "checked": true
  },
  {
   "id": "https://www.japantimes.co.jp/article/650660/",
@@ -523,7 +546,8 @@
    "фили",
    "япон"
   ],
-  "queued_at": "2026-12-23T07:01:51+00:00"
+  "queued_at": "2026-12-23T07:01:51+00:00",
+  "checked": true
  },
  {
   "id": "https://timesofindia.indiatimes.com/science/discovery/for-more-than-30-years-a-woman-slipped-into-a-hibernation-like-state-every-winter-with-her-body-temperature-falling-as-low-as-31c-and-dutch-scientists-are-now-reading-her-genome-to-find-out-why/articleshow/136942998.cms",
@@ -544,7 +568,8 @@
    "зимн",
    "спяч"
   ],
-  "queued_at": "2026-12-23T07:01:51+00:00"
+  "queued_at": "2026-12-23T07:01:51+00:00",
+  "checked": true
  },
  {
   "id": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo#4",
@@ -566,7 +591,8 @@
    "омел",
    "самы"
   ],
-  "queued_at": "2026-12-23T06:33:00+00:00"
+  "queued_at": "2026-12-23T06:33:00+00:00",
+  "checked": true
  },
  {
   "id": "https://tass.ru/obschestvo/28445101",
@@ -589,7 +615,8 @@
    "паци",
    "спас"
   ],
-  "queued_at": "2026-12-23T05:31:39+00:00"
+  "queued_at": "2026-12-23T05:31:39+00:00",
+  "checked": true
  },
  {
   "id": "https://timesofindia.indiatimes.com/sports/chess/no-godfather-no-grandmaster-title-how-an-andhra-father-went-from-chess-novice-to-coaching-some-of-indias-sharpest-minds/articleshow/136967827.cms",
@@ -611,7 +638,8 @@
    "успе",
    "шахм"
   ],
-  "queued_at": "2026-12-23T05:01:44+00:00"
+  "queued_at": "2026-12-23T05:01:44+00:00",
+  "checked": true
  },
  {
   "id": "https://timesofindia.indiatimes.com/life-style/people/no-luxury-car-just-a-jcb-meghalaya-bride-and-groom-choose-a-flower-decked-construction-machine-for-their-first-ride-together-leaving-the-internet-curious/articleshow/136968425.cms",
@@ -634,7 +662,8 @@
    "устр",
    "экск"
   ],
-  "queued_at": "2026-12-23T05:01:44+00:00"
+  "queued_at": "2026-12-23T05:01:44+00:00",
+  "checked": true
  },
  {
   "id": "https://tass.ru/kultura/28444863",
@@ -657,7 +686,8 @@
    "свит",
    "храм"
   ],
-  "queued_at": "2026-12-23T04:01:50+00:00"
+  "queued_at": "2026-12-23T04:01:50+00:00",
+  "checked": true
  },
  {
   "id": "https://www.sports.ru/hockey/1117486904-vasilevskij-otrazil-31-iz-32-broskov-sent-luisa-v-1-m-matche-posle-tra.html",
@@ -681,7 +711,8 @@
    "посл",
    "приз"
   ],
-  "queued_at": "2026-12-23T04:01:50+00:00"
+  "queued_at": "2026-12-23T04:01:50+00:00",
+  "checked": true
  },
  {
   "id": "https://news.mongabay.com/?p=340218",
@@ -702,7 +733,8 @@
    "индо",
    "охот"
   ],
-  "queued_at": "2026-12-23T03:32:23+00:00"
+  "queued_at": "2026-12-23T03:32:23+00:00",
+  "checked": true
  },
  {
   "id": "https://timesofindia.indiatimes.com/science/archaeology/a-2600-year-old-gold-funerary-mask-found-in-a-warriors-grave-near-lake-ohrid-in-north-macedonia-is-unlike-any-found-before-decorated-with-patterns-instead-of-a-human-face-and-buried-with-a-helmet-shield-and-sword/articleshow/136929535.cms",
@@ -725,31 +757,8 @@
    "маск",
    "нашл"
   ],
-  "queued_at": "2026-12-23T02:31:35+00:00"
- },
- {
-  "id": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo#2",
-  "title": "SpaceX completes first full recovery of Starship rocket",
-  "title_ru": "SpaceX впервые успешно вернула обе ступени ракеты Starship",
-  "post": "Во время 16-го испытательного полета компании удалось поймать верхнюю ступень системы на стартовой площадке. Это достижение приближает создание полностью многоразовых космических аппаратов.",
-  "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8246/live/1e373bf0-fe6e-11f1-b462-6bbda1ac84cb.jpg",
-  "link": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Наука",
-  "lang": "en",
-  "category": "космос",
-  "score": 8.0,
-  "fingerprint": "d28a7754a657b49c",
-  "roots": [
-   "spac",
-   "star",
-   "верн",
-   "впер",
-   "раке",
-   "ступ",
-   "успе"
-  ],
-  "queued_at": "2026-12-23T02:01:54+00:00"
+  "queued_at": "2026-12-23T02:31:35+00:00",
+  "checked": true
  },
  {
   "id": "https://timesofindia.indiatimes.com/sports/cricket/news/smriti-mandhana-shafali-verma-shine-with-centuries-as-india-sweep-south-africa-3-0/articleshow/136966253.cms",
@@ -770,7 +779,8 @@
    "разг",
    "сбор"
   ],
-  "queued_at": "2026-12-23T02:01:54+00:00"
+  "queued_at": "2026-12-23T02:01:54+00:00",
+  "checked": true
  },
  {
   "id": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o#4",
@@ -793,7 +803,8 @@
    "стэм",
    "челс"
   ],
-  "queued_at": "2026-12-23T01:31:37+00:00"
+  "queued_at": "2026-12-23T01:31:37+00:00",
+  "checked": true
  },
  {
   "id": "https://tass.ru/obschestvo/28444531",
@@ -815,7 +826,8 @@
    "тепл",
    "тыся"
   ],
-  "queued_at": "2026-12-23T01:31:37+00:00"
+  "queued_at": "2026-12-23T01:31:37+00:00",
+  "checked": true
  },
  {
   "id": "https://lenta.ru/news/2026/12/23/trizhdy-spasennogo-ot-kazni-muzhchinu-vypustili-na-volyu-posle-29-let-v-tyurme/",
@@ -839,7 +851,8 @@
    "триж",
    "тюрь"
   ],
-  "queued_at": "2026-12-23T01:01:57+00:00"
+  "queued_at": "2026-12-23T01:01:57+00:00",
+  "checked": true
  },
  {
   "id": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6zxv1z9zekno#5",
@@ -860,7 +873,8 @@
    "рабо",
    "своб"
   ],
-  "queued_at": "2026-12-23T01:01:57+00:00"
+  "queued_at": "2026-12-23T01:01:57+00:00",
+  "checked": true
  },
  {
   "id": "news717162841",
@@ -883,30 +897,8 @@
    "опух",
    "рако"
   ],
-  "queued_at": "2026-12-23T01:01:57+00:00"
- },
- {
-  "id": "https://www.abc.net.au/news/2026-12-23/alexander-the-great-aristotle-ancient-greek-mosaic-discovery/107530780",
-  "title": "Archaeologists uncover mosaic at site where Aristotle taught Alexander the Great",
-  "title_ru": "Археологи нашли мозаику в месте, где преподавал Аристотель",
-  "post": "Археологи обнаружили древнюю мозаику возрастом 2400 лет. Считается, что она была создана в том самом месте, где Аристотель обучал Александра Македонского.",
-  "summary": "Archaeologists uncover a 2,400-year-old mosaic described as the largest and one of the most beautiful artworks from the period.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/616dd4969ad694cca13b6dcb1f9c6ea8?impolicy=wcms_crop_resize&cropH=462&cropW=821&xPos=0&yPos=601&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2026-12-23/alexander-the-great-aristotle-ancient-greek-mosaic-discovery/107530780",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "887f750e41b21791",
-  "roots": [
-   "арис",
-   "архе",
-   "мест",
-   "моза",
-   "нашл",
-   "преп"
-  ],
-  "queued_at": "2026-12-22T23:59:16+00:00"
+  "queued_at": "2026-12-23T01:01:57+00:00",
+  "checked": true
  },
  {
   "id": "https://www.abc.net.au/news/2026-12-23/meet-the-givers-who-love-helping-others/107526816",
@@ -928,7 +920,8 @@
    "помо",
    "счас"
   ],
-  "queued_at": "2026-12-22T23:59:16+00:00"
+  "queued_at": "2026-12-22T23:59:16+00:00",
+  "checked": true
  },
  {
   "id": "https://timesofindia.indiatimes.com/world/uk/a-derbyshire-council-fenced-an-81-year-old-woman-off-from-a-path-she-had-used-to-reach-her-garden-gate-for-59-years-a-tribunal-backed-her-right-of-way-and-has-now-ordered-the-council-to-pay-her-32810/articleshow/136937732.cms",
@@ -952,7 +945,8 @@
    "прав",
    "прив"
   ],
-  "queued_at": "2026-12-22T22:31:36+00:00"
+  "queued_at": "2026-12-22T22:31:36+00:00",
+  "checked": true
  },
  {
   "id": "news717178141",
@@ -976,7 +970,8 @@
    "серд",
    "сосу"
   ],
-  "queued_at": "2026-12-22T22:01:46+00:00"
+  "queued_at": "2026-12-22T22:01:46+00:00",
+  "checked": true
  },
  {
   "id": "https://www.abc.net.au/news/2026-12-23/detection-dogs-to-help-slow-spread-of-shot-hole-borer/107497610",
@@ -998,29 +993,8 @@
    "соба",
    "спас"
   ],
-  "queued_at": "2026-12-22T21:31:52+00:00"
- },
- {
-  "id": "https://www.nasa.gov/?post_type=press-release&p=1075692",
-  "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-  "title_ru": "NASA подвело итоги исторического 2026 года в освоении космоса",
-  "post": "В рамках миссии Artemis II астронавты впервые за 50 лет облетели Луну и благополучно вернулись на Землю. Агентство также анонсировало строительство первой лунной базы и запустило телескоп Nancy Grace Roman.",
-  "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]",
-  "image": "https://www.youtube.com/embed/Yp4uTeQWb1Y",
-  "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-  "source": "NASA",
-  "lang": "en",
-  "category": "космос",
-  "score": 8.0,
-  "fingerprint": "8e3c86589ca4b0e9",
-  "roots": [
-   "исто",
-   "итог",
-   "косм",
-   "осво",
-   "подв"
-  ],
-  "queued_at": "2026-12-22T21:02:00+00:00"
+  "queued_at": "2026-12-22T21:31:52+00:00",
+  "checked": true
  },
  {
   "id": "https://www.abc.net.au/news/2026-12-23/grassroots-men-support-group-health-drug-alcohol-rehab-kakadu/107521274",
@@ -1044,27 +1018,8 @@
    "спра",
    "труд"
   ],
-  "queued_at": "2026-12-22T21:02:00+00:00"
- },
- {
-  "id": "https://lenta.ru/news/2026/12/22/mask-rasskazal-o-vozvraschayuschey-zrenie-tehnologii/",
-  "title": "Маск рассказал о возвращающей зрение технологии",
-  "title_ru": "Маск рассказал о технологии для восстановления зрения",
-  "post": "Илон Маск поделился подробностями разработки технологии, способной вернуть зрение людям. Проект направлен на создание нейроинтерфейсов, которые могут помочь пациентам с нарушениями зрения видеть окружающий мир.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/22/23/20261222234444922/pic_d6adf6b98708c9503e00820b98f194e5.jpg",
-  "link": "https://lenta.ru/news/2026/12/22/mask-rasskazal-o-vozvraschayuschey-zrenie-tehnologii/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "22a51f07a55470ce",
-  "roots": [
-   "восс",
-   "зрен",
-   "техн"
-  ],
-  "queued_at": "2026-12-22T21:02:00+00:00"
+  "queued_at": "2026-12-22T21:02:00+00:00",
+  "checked": true
  },
  {
   "id": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf",
@@ -1086,7 +1041,8 @@
    "отпр",
    "рожд"
   ],
-  "queued_at": "2026-12-22T21:02:00+00:00"
+  "queued_at": "2026-12-22T21:02:00+00:00",
+  "checked": true
  },
  {
   "id": "news717174541",
@@ -1110,7 +1066,8 @@
    "спос",
    "токс"
   ],
-  "queued_at": "2026-12-22T20:31:27+00:00"
+  "queued_at": "2026-12-22T20:31:27+00:00",
+  "checked": true
  },
  {
   "id": "https://timesofindia.indiatimes.com/world/us/a-texas-county-opened-a-poor-farm-on-this-land-in-1893-and-auctioned-it-in-1937-to-a-family-who-moved-in-a-mothers-dying-wish-has-now-turned-its-25-acres-into-a-public-nature-preserve/articleshow/136924269.cms",
@@ -1133,7 +1090,8 @@
    "теха",
    "ферм"
   ],
-  "queued_at": "2026-12-22T19:31:39+00:00"
+  "queued_at": "2026-12-22T19:31:39+00:00",
+  "checked": true
  },
  {
   "id": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
@@ -1155,7 +1113,8 @@
    "осно",
    "созд"
   ],
-  "queued_at": "2026-12-22T18:18:26+00:00"
+  "queued_at": "2026-12-22T18:18:26+00:00",
+  "checked": true
  },
  {
   "id": "https://www.goodnewsnetwork.org/?p=245208",
@@ -1177,7 +1136,8 @@
    "золо",
    "моне"
   ],
-  "queued_at": "2026-12-22T17:47:34+00:00"
+  "queued_at": "2026-12-22T17:47:34+00:00",
+  "checked": true
  },
  {
   "id": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm",
@@ -1199,7 +1159,8 @@
    "свер",
    "черн"
   ],
-  "queued_at": "2026-12-22T16:31:40+00:00"
+  "queued_at": "2026-12-22T16:31:40+00:00",
+  "checked": true
  },
  {
   "id": "https://www.sciencedaily.com/releases/2026/12/261212075355.htm",
@@ -1222,7 +1183,8 @@
    "найд",
    "спос"
   ],
-  "queued_at": "2026-12-22T16:01:48+00:00"
+  "queued_at": "2026-12-22T16:01:48+00:00",
+  "checked": true
  },
  {
   "id": "news717151164",
@@ -1246,7 +1208,8 @@
    "радо",
    "разн"
   ],
-  "queued_at": "2026-12-22T15:31:48+00:00"
+  "queued_at": "2026-12-22T15:31:48+00:00",
+  "checked": true
  },
  {
   "id": "https://www.smithsonianmag.com/smart-news/these-two-very-good-dogs-are-sniffing-out-pests-in-museum-collections-they-screened-more-than-25000-items-so-far-180990096/",
@@ -1269,7 +1232,8 @@
    "соба",
    "спас"
   ],
-  "queued_at": "2026-12-22T13:31:22+00:00"
+  "queued_at": "2026-12-22T13:31:22+00:00",
+  "checked": true
  },
  {
   "id": "993f4f7c4ee79799433b5bc5c14bfa59",
@@ -1291,7 +1255,8 @@
    "рего",
    "стро"
   ],
-  "queued_at": "2026-12-22T13:01:45+00:00"
+  "queued_at": "2026-12-22T13:01:45+00:00",
+  "checked": true
  },
  {
   "id": "https://lenta.ru/news/2026/12/22/zhitelnitsa-yakutii-pomogla-zamerzshemu-koreyskomu-blogeru-i-proslavilas/",
@@ -1313,7 +1278,8 @@
    "спас",
    "якут"
   ],
-  "queued_at": "2026-12-22T13:01:45+00:00"
+  "queued_at": "2026-12-22T13:01:45+00:00",
+  "checked": true
  },
  {
   "id": "https://tass.ru/obschestvo/28442605",
@@ -1336,7 +1302,8 @@
    "прип",
    "суда"
   ],
-  "queued_at": "2026-12-22T12:31:32+00:00"
+  "queued_at": "2026-12-22T12:31:32+00:00",
+  "checked": true
  },
  {
   "id": "https://lenta.ru/news/2026/12/22/rossiyskie-shkolniki-nashli-v-detskom-lagere-redkoe-rastenie-i-spasli-ego/",
@@ -1357,31 +1324,8 @@
    "спас",
    "школ"
   ],
-  "queued_at": "2026-12-22T12:01:41+00:00"
- },
- {
-  "id": "https://www.bbc.co.uk/news/articles/c85yy395w999o#0",
-  "title": "'Extraordinary response' as charity raises £13m to save historic estate",
-  "title_ru": "В Уэльсе собрали 13 миллионов фунтов на спасение исторического поместья",
-  "post": "Благотворительная организация Woodland Trust собрала 13 миллионов фунтов стерлингов для выкупа и восстановления поместья Наннау в Уэльсе. Эти средства помогут сохранить историческое здание и окружающую его природу для будущих поколений.",
-  "summary": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5eaa/live/58fc99a0-fc62-11f1-b07f-e7a1b46efe40.jpg",
-  "link": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Наука",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "d4574cba4dd51be0",
-  "roots": [
-   "исто",
-   "милл",
-   "поме",
-   "собр",
-   "спас",
-   "уэль",
-   "фунт"
-  ],
-  "queued_at": "2026-12-22T11:31:30+00:00"
+  "queued_at": "2026-12-22T12:01:41+00:00",
+  "checked": true
  },
  {
   "id": "https://lenta.ru/news/2026/12/22/rossiyanka-v-odinochku-snyala-film-na-vershine-everesta-i-popala-v-knigu-rekordov/",
@@ -1405,7 +1349,8 @@
    "филь",
    "эвер"
   ],
-  "queued_at": "2026-12-22T11:01:44+00:00"
+  "queued_at": "2026-12-22T11:01:44+00:00",
+  "checked": true
  },
  {
   "id": "https://news.mongabay.com/?post_type=short-article&p=340152",
@@ -1427,7 +1372,8 @@
    "пери",
    "юрск"
   ],
-  "queued_at": "2026-12-22T11:01:44+00:00"
+  "queued_at": "2026-12-22T11:01:44+00:00",
+  "checked": true
  },
  {
   "id": "dataobject_161852",
@@ -1448,7 +1394,8 @@
    "ново",
    "отпр"
   ],
-  "queued_at": "2026-12-22T10:31:32+00:00"
+  "queued_at": "2026-12-22T10:31:32+00:00",
+  "checked": true
  },
  {
   "id": "https://naked-science.ru/?p=1236140",
@@ -1460,7 +1407,7 @@
   "link": "https://naked-science.ru/article/astronomy/vyyasnili-proishozhdenie-sa",
   "source": "Naked Science",
   "lang": "ru",
-  "category": "наука",
+  "category": "космос",
   "score": 8.0,
   "fingerprint": "8319e8ba2df05f65",
   "roots": [
@@ -1473,7 +1420,8 @@
    "само",
    "ярко"
   ],
-  "queued_at": "2026-12-22T09:31:44+00:00"
+  "queued_at": "2026-12-22T09:31:44+00:00",
+  "checked": true
  },
  {
   "id": "https://news.mongabay.com/?p=340053",
@@ -1496,7 +1444,8 @@
    "паст",
    "танз"
   ],
-  "queued_at": "2026-12-22T09:02:13+00:00"
+  "queued_at": "2026-12-22T09:02:13+00:00",
+  "checked": true
  },
  {
   "id": "news717050541",
@@ -1519,7 +1468,8 @@
    "загр",
    "сниз"
   ],
-  "queued_at": "2026-12-22T09:02:13+00:00"
+  "queued_at": "2026-12-22T09:02:13+00:00",
+  "checked": true
  },
  {
   "id": "https://tass.ru/obschestvo/28441733",
@@ -1540,7 +1490,8 @@
    "обит",
    "попо"
   ],
-  "queued_at": "2026-12-22T09:02:13+00:00"
+  "queued_at": "2026-12-22T09:02:13+00:00",
+  "checked": true
  },
  {
   "id": "https://news.mongabay.com/?post_type=short-article&p=340174",
@@ -1563,7 +1514,8 @@
    "помо",
    "торг"
   ],
-  "queued_at": "2026-12-22T08:31:25+00:00"
+  "queued_at": "2026-12-22T08:31:25+00:00",
+  "checked": true
  },
  {
   "id": "https://reasonstobecheerful.world/?p=29751",
@@ -1586,31 +1538,8 @@
    "сдел",
    "улиц"
   ],
-  "queued_at": "2026-12-22T08:01:41+00:00"
- },
- {
-  "id": "fa29f16f6a53d885310a1fe138044bd4",
-  "title": "Удивительный микроб питается как животное и поглощает углекислоту как растение",
-  "title_ru": "",
-  "post": "Ученые обнаружили в водах Арктики уникальный микроб, который сочетает в себе черты животных и растений. Этот организм способен питаться как хищник и одновременно поглощать углекислый газ, используя ацетон для выживания в экстремальных условиях с дефицитом питательных веществ.",
-  "summary": "В холодных водах Северного Ледовитого океана ученые обнаружили бактерию, которая, судя по ее генам, нашла необычный способ выживать там, где мало питательных веществ. Она использует ацетон, чтобы встраивать углекислый газ в нужные для роста соединения. Специалисты Университета Конкордия изучали обмен веществ бактерии Porticoccus arcticus из моря Бофорта, расположенного к северу от канадской территории Юкон. Они нашли генетические признаки процесса, который называется карбоксилированием ацетона. В этой реакции ацетон соединяется с углекислым газом, и получаются вещества, пригодные для важных клеточных процессов. Там, где мало питательных веществ и легко усваиваемой органики, такая способность может стать преимуществом. Ацетон известен как промышленный растворитель, но он образуется и в живой природе — в океане. Его производят микроскопические водоросли и другие морские организмы, а еще он возникает под действием солнечного света при реакциях с растворенным органическим веществом. Способы, которыми морские бактерии расщепляют ацетон, ученым известны, но у P. arcticus, судя по всему, работает другой путь. «Это исследование дало нам два открытия, — говорит профессор Дэвид Уолш, автор-корреспондент статьи. — Первое — группа организмов P. arcticus с уникальным обменом веществ: она использует органический углерод, но при этом способна применять свет как источник энергии. Мы называем это фотогетеротрофией. Второе — то, как организм, потребляя ацетон, одновременно поглощает углекислый газ. Это сочетает то, что делают животные, то есть питаются, и то, что делают растения, то есть фиксируют CO₂».",
-  "image": "https://resizer.mail.ru/p/a4a44667-7370-5de1-908f-00635914a1e1/AQAKi71pZgPeYnEQfgD7izi-BXQKsFljGdBQVOdtSSxuHS36SRHI-J4a5FkGTx7tDKqm4foSTf3i5WbmWYHAjwW2a1s.png",
-  "link": "https://hi-tech.mail.ru/news/164150-udivitelnyij-mikrob-pitaetsya-kak-zhivotnoe-i-pogloschaet-uglekislotu-kak-rastenie/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "6d2d8e9c3ed20a9a",
-  "roots": [
-   "живо",
-   "микр",
-   "пита",
-   "погл",
-   "раст",
-   "угле",
-   "удив"
-  ],
-  "queued_at": "2026-12-22T06:33:09+00:00"
+  "queued_at": "2026-12-22T08:01:41+00:00",
+  "checked": true
  },
  {
   "id": "https://timesofindia.indiatimes.com/city/bhopal/grandkids-of-pla-soldier-jailed-for-spying-in-1963-win-obc-battle-after-years-of-struggle-in-mp/articleshow/136932449.cms",
@@ -1635,27 +1564,8 @@
    "солд",
    "спус"
   ],
-  "queued_at": "2026-12-22T03:32:17+00:00"
- },
- {
-  "id": "https://lenta.ru/news/2026/12/21/ogromnuyu-otkrytku-na-ldu-narisuyut-v-rossii/",
-  "title": "Огромную открытку на льду нарисуют в России",
-  "title_ru": "",
-  "post": "Жители страны смогут принять участие в создании масштабного рисунка на льду. Организаторы приглашают всех желающих предложить свои идеи для главного зимнего изображения, которое украсит один из водоемов.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/21/19/20261221192421101/pic_26b0b3a204337075cf7836286fb683f1.jpg",
-  "link": "https://lenta.ru/news/2026/12/21/ogromnuyu-otkrytku-na-ldu-narisuyut-v-rossii/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "e9238a9e19d37ded",
-  "roots": [
-   "нари",
-   "огро",
-   "откр"
-  ],
-  "queued_at": "2026-12-21T23:32:21+00:00"
+  "queued_at": "2026-12-22T03:32:17+00:00",
+  "checked": true
  },
  {
   "id": "https://lenta.ru/news/2026/12/22/104-letnyaya-zhenschina-ispolnila-mechtu-vsey-zhizni-i-vyzvala-striptizera/",
@@ -1679,7 +1589,8 @@
    "мечт",
    "стри"
   ],
-  "queued_at": "2026-12-21T23:32:21+00:00"
+  "queued_at": "2026-12-21T23:32:21+00:00",
+  "checked": true
  },
  {
   "id": "https://www.abc.net.au/news/2026-12-22/hay-community-dinners-combat-isolation-loneliness/107500716",
@@ -1702,7 +1613,8 @@
    "побе",
    "помо"
   ],
-  "queued_at": "2026-12-21T20:32:19+00:00"
+  "queued_at": "2026-12-21T20:32:19+00:00",
+  "checked": true
  },
  {
   "id": "https://tass.ru/obschestvo/28440333",
@@ -1727,7 +1639,8 @@
    "чело",
    "ярос"
   ],
-  "queued_at": "2026-12-21T20:02:34+00:00"
+  "queued_at": "2026-12-21T20:02:34+00:00",
+  "checked": true
  },
  {
   "id": "https://news.mongabay.com/?p=340168",
@@ -1750,7 +1663,8 @@
    "редк",
    "спас"
   ],
-  "queued_at": "2026-12-21T19:21:55+00:00"
+  "queued_at": "2026-12-21T19:21:55+00:00",
+  "checked": true
  },
  {
   "id": "https://tass.ru/nauka/28439917",
@@ -1773,7 +1687,8 @@
    "ранн",
    "сигн"
   ],
-  "queued_at": "2026-12-21T16:18:20+00:00"
+  "queued_at": "2026-12-21T16:18:20+00:00",
+  "checked": true
  },
  {
   "id": "news717064801",
@@ -1799,7 +1714,8 @@
    "форм",
    "эпил"
   ],
-  "queued_at": "2026-12-21T14:47:08+00:00"
+  "queued_at": "2026-12-21T14:47:08+00:00",
+  "checked": true
  },
  {
   "id": "https://timesofindia.indiatimes.com/world/us/an-indian-origin-woman-arrived-in-the-us-at-24-with-just-80-harvard-psychologist-mahzarin-banaji-helped-create-a-test-taken-by-over-40-million-people-and-has-now-been-named-winner-of-a-100000-award/articleshow/136921923.cms",
@@ -1823,7 +1739,8 @@
    "псих",
    "скры"
   ],
-  "queued_at": "2026-12-21T12:47:12+00:00"
+  "queued_at": "2026-12-21T12:47:12+00:00",
+  "checked": true
  },
  {
   "id": "https://tass.ru/nauka/28439143",
@@ -1845,7 +1762,8 @@
    "сырь",
    "удеш"
   ],
-  "queued_at": "2026-12-21T12:47:12+00:00"
+  "queued_at": "2026-12-21T12:47:12+00:00",
+  "checked": true
  },
  {
   "id": "https://nplus1.ru/news/2026/12/21/first-ever-leadless-pacemaker-in-a-great-ape",
@@ -1866,7 +1784,8 @@
    "уста",
    "шимп"
   ],
-  "queued_at": "2026-12-21T12:13:07+00:00"
+  "queued_at": "2026-12-21T12:13:07+00:00",
+  "checked": true
  },
  {
   "id": "https://tass.ru/obschestvo/28438461",
@@ -1891,7 +1810,8 @@
    "физи",
    "циви"
   ],
-  "queued_at": "2026-12-21T10:47:04+00:00"
+  "queued_at": "2026-12-21T10:47:04+00:00",
+  "checked": true
  },
  {
   "id": "https://tass.ru/obschestvo/28438517",
@@ -1914,7 +1834,8 @@
    "ново",
    "окла"
   ],
-  "queued_at": "2026-12-21T10:16:55+00:00"
+  "queued_at": "2026-12-21T10:16:55+00:00",
+  "checked": true
  },
  {
   "id": "cdfd9a2d2588016716e08ea3fab35ca9",
@@ -1936,7 +1857,8 @@
    "нашл",
    "приз"
   ],
-  "queued_at": "2026-12-21T08:32:16+00:00"
+  "queued_at": "2026-12-21T08:32:16+00:00",
+  "checked": true
  },
  {
   "id": "https://tass.ru/nacionalnye-proekty/28437337",
@@ -1960,7 +1882,33 @@
    "обор",
    "пост"
   ],
-  "queued_at": "2026-12-21T04:02:31+00:00"
+  "queued_at": "2026-12-21T04:02:31+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28445313",
+  "title": "На Ямале впервые в РФ начали тестировать автономную доставку товаров в тундру",
+  "title_ru": "На Ямале начали тестировать автономную доставку товаров в тундру",
+  "post": "До конца декабря беспилотные системы перевезут около 600 килограммов грузов. Это решение поможет упростить снабжение отдаленных поселений в суровых климатических условиях.",
+  "summary": "До конца декабря планируется доставить около 600 кг грузов",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28445313",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "a7417df265dea3ef",
+  "roots": [
+   "авто",
+   "дост",
+   "нача",
+   "тест",
+   "това",
+   "тунд",
+   "ямал"
+  ],
+  "queued_at": "2026-12-23T07:31:52+00:00",
+  "checked": true
  },
  {
   "id": "https://timesofindia.indiatimes.com/world/us/an-indian-origin-man-began-his-career-answering-calls-anant-singh-helped-build-a-voice-ai-business-to-100-million-in-annual-recurring-revenue-and-has-now-joined-a-san-francisco-ai-firm-as-co-founder/articleshow/136942754.cms",
@@ -1983,7 +1931,8 @@
    "успе",
    "цент"
   ],
-  "queued_at": "2026-12-23T07:01:51+00:00"
+  "queued_at": "2026-12-23T07:01:51+00:00",
+  "checked": true
  },
  {
   "id": "b6d5579c47729b4f27bca57c9a8e76c1",
@@ -2005,51 +1954,8 @@
    "нейр",
    "пред"
   ],
-  "queued_at": "2026-12-23T07:01:51+00:00"
- },
- {
-  "id": "https://www.bbc.co.uk/news/videos/cw62pm50vpl6o#2",
-  "title": "Christmas Eve supermoon set to light up sky",
-  "title_ru": "В канун Рождества небо осветит «Холодная луна»",
-  "post": "Пик полнолуния придется на 01:28 по британскому времени 24 декабря.",
-  "summary": "December’s full Moon, known as the Cold Moon, will reach peak fullness at 01:28 in the morning in the UK on Christmas Eve.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/081c/live/78e2b490-f7c4-11f1-a11e-7d1d67700488.jpg",
-  "link": "https://www.bbc.co.uk/news/videos/cw62pm50vpl6o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Наука",
-  "lang": "en",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "8a47df1348827a61",
-  "roots": [
-   "кану",
-   "осве",
-   "рожд",
-   "холо"
-  ],
-  "queued_at": "2026-12-23T06:33:00+00:00"
- },
- {
-  "id": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo#0",
-  "title": "Mistletoe claims world record for its super-sized genome",
-  "title_ru": "Омела установила мировой рекорд по размеру генома",
-  "post": "Европейская омела официально признана обладателем самого большого генома среди всех организмов, для которых была проведена полная расшифровка ДНК. Это открытие помогает ученым лучше понять эволюцию и сложность растительного мира.",
-  "summary": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7131/live/021d8bf0-f940-11f1-8195-9b194497d3ab.jpg",
-  "link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Наука",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "edecb19bc1e5b8d9",
-  "roots": [
-   "гено",
-   "миро",
-   "омел",
-   "разм",
-   "реко",
-   "уста"
-  ],
-  "queued_at": "2026-12-23T06:01:42+00:00"
+  "queued_at": "2026-12-23T07:01:51+00:00",
+  "checked": true
  },
  {
   "id": "https://tass.ru/obschestvo/28445079",
@@ -2070,7 +1976,8 @@
    "поко",
    "семи"
   ],
-  "queued_at": "2026-12-23T06:01:42+00:00"
+  "queued_at": "2026-12-23T06:01:42+00:00",
+  "checked": true
  },
  {
   "id": "https://timesofindia.indiatimes.com/city/thiruvananthapuram/an-82-year-old-keralam-man-is-promised-rs-38-5-lakh-returns-on-rs-10-lakh-insurance-policy-branch-managers-incentive-cheque-bounces-consumer-commission-orders-insurer-to-refund-rs-10-lakh-with-6-interest-and-pay-rs-50000-compensation/articleshow/136967724.cms",
@@ -2093,7 +2000,8 @@
    "отсу",
    "стра"
   ],
-  "queued_at": "2026-12-23T05:31:39+00:00"
+  "queued_at": "2026-12-23T05:31:39+00:00",
+  "checked": true
  },
  {
   "id": "https://tass.ru/nauka/28445071",
@@ -2117,7 +2025,8 @@
    "спос",
    "улуч"
   ],
-  "queued_at": "2026-12-23T05:31:39+00:00"
+  "queued_at": "2026-12-23T05:31:39+00:00",
+  "checked": true
  },
  {
   "id": "news717065581",
@@ -2139,7 +2048,8 @@
    "спос",
    "экол"
   ],
-  "queued_at": "2026-12-23T05:01:44+00:00"
+  "queued_at": "2026-12-23T05:01:44+00:00",
+  "checked": true
  },
  {
   "id": "https://timesofindia.indiatimes.com/world/us/an-indian-origin-scientist-from-a-tamil-nadu-village-became-marylands-deputy-secretary-of-state-rajan-natarajan-later-founded-a-firm-that-added-60-staff-in-under-four-years-and-has-now-won-a-lifetime-award/articleshow/136942317.cms",
@@ -2160,7 +2070,8 @@
    "нагр",
    "полу"
   ],
-  "queued_at": "2026-12-23T05:01:44+00:00"
+  "queued_at": "2026-12-23T05:01:44+00:00",
+  "checked": true
  },
  {
   "id": "https://naked-science.ru/?p=1236577",
@@ -2184,7 +2095,8 @@
    "орга",
    "оста"
   ],
-  "queued_at": "2026-12-23T04:31:39+00:00"
+  "queued_at": "2026-12-23T04:31:39+00:00",
+  "checked": true
  },
  {
   "id": "https://tass.ru/obschestvo/28444861",
@@ -2205,7 +2117,8 @@
    "микр",
    "числ"
   ],
-  "queued_at": "2026-12-23T04:01:50+00:00"
+  "queued_at": "2026-12-23T04:01:50+00:00",
+  "checked": true
  },
  {
   "id": "https://www.sports.ru/football/1117486895-nojer-vpervye-trenirovalsya-na-pole-posle-travmy-vratar-bavarii-ne-igr.html",
@@ -2227,7 +2140,8 @@
    "нойе",
    "трен"
   ],
-  "queued_at": "2026-12-23T04:01:50+00:00"
+  "queued_at": "2026-12-23T04:01:50+00:00",
+  "checked": true
  },
  {
   "id": "news717173042",
@@ -2252,7 +2166,8 @@
    "спос",
    "улуч"
   ],
-  "queued_at": "2026-12-23T03:32:23+00:00"
+  "queued_at": "2026-12-23T03:32:23+00:00",
+  "checked": true
  },
  {
   "id": "news717173761",
@@ -2274,7 +2189,8 @@
    "прес",
    "сост"
   ],
-  "queued_at": "2026-12-23T03:32:23+00:00"
+  "queued_at": "2026-12-23T03:32:23+00:00",
+  "checked": true
  },
  {
   "id": "https://news.mongabay.com/?p=340329",
@@ -2298,7 +2214,8 @@
    "попу",
    "посл"
   ],
-  "queued_at": "2026-12-23T03:02:00+00:00"
+  "queued_at": "2026-12-23T03:02:00+00:00",
+  "checked": true
  },
  {
   "id": "news717171543",
@@ -2322,7 +2239,8 @@
    "слож",
    "эвол"
   ],
-  "queued_at": "2026-12-23T03:02:00+00:00"
+  "queued_at": "2026-12-23T03:02:00+00:00",
+  "checked": true
  },
  {
   "id": "news717154276",
@@ -2344,7 +2262,8 @@
    "пред",
    "расп"
   ],
-  "queued_at": "2026-12-23T03:02:00+00:00"
+  "queued_at": "2026-12-23T03:02:00+00:00",
+  "checked": true
  },
  {
   "id": "news717171482",
@@ -2369,7 +2288,8 @@
    "част",
    "япон"
   ],
-  "queued_at": "2026-12-23T02:31:35+00:00"
+  "queued_at": "2026-12-23T02:31:35+00:00",
+  "checked": true
  },
  {
   "id": "news717161521",
@@ -2391,7 +2311,8 @@
    "объя",
    "разм"
   ],
-  "queued_at": "2026-12-23T02:31:35+00:00"
+  "queued_at": "2026-12-23T02:31:35+00:00",
+  "checked": true
  },
  {
   "id": "https://tass.ru/ekonomika/28444641",
@@ -2413,7 +2334,8 @@
    "мест",
    "откр"
   ],
-  "queued_at": "2026-12-23T02:01:54+00:00"
+  "queued_at": "2026-12-23T02:01:54+00:00",
+  "checked": true
  },
  {
   "id": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/always-a-pleasure-to-watch-vaibhav-abhishek-sharma-opens-up-on-explosive-partnership-with-sooryavanshi/articleshow/136959757.cms",
@@ -2435,7 +2357,8 @@
    "побе",
    "ярку"
   ],
-  "queued_at": "2026-12-23T02:01:54+00:00"
+  "queued_at": "2026-12-23T02:01:54+00:00",
+  "checked": true
  },
  {
   "id": "news717167177",
@@ -2456,30 +2379,8 @@
    "разр",
    "сбор"
   ],
-  "queued_at": "2026-12-23T01:31:37+00:00"
- },
- {
-  "id": "9b754cef8081f478d9743299dfbc04a3",
-  "title": "Полная Луна 24 декабря станет самой яркой за девять лет",
-  "title_ru": "Предстоящее полнолуние станет самым ярким за девять лет",
-  "post": "В канун Рождества полнолуние будет выглядеть на 15% ярче обычного. Это самое заметное сближение Луны с Землей за последние девять лет.",
-  "summary": "Полнолуние 24 декабря будет примерно на 15% ярче средней Луны и станет самым ярким за девять лет. Астроном Сергей Язев рассказал, когда спутник подойдет к Земле на минимальное расстояние. Полная Луна 24 декабря станет самой яркой за последние девять лет: в этот день спутник Земли подойдет к планете на минимальное за этот период расстояние. Об этом сообщает ТАСС со ссылкой на ведущего научного сотрудника Института солнечно-земной физики СО РАН, профессора Иркутского государственного университета Сергея Язева. «Суперлуние 24 декабря будет самым близким, а значит, самым ярким за последние девять лет. Наш спутник будет в этот день примерно на 15% ярче, чем в среднем», — сказал ТАСС Язев. По словам астронома, заметить усиление яркости невооруженным глазом позволит только безоблачная погода без дымки и смога над местом наблюдения. «Оттенок Луны тоже зависит от этих факторов. Чем чище атмосфера, тем ярче объект и светлее оттенки», — объяснил он. Суперлунием неофициально называют совпадение перигея, то есть наиболее близкой к Земле точки лунной орбиты, и полнолуния с минимальной разницей по времени. 24 декабря этот промежуток составит 7 часов 1 минуту — меньше, чем в любой другой день года. Полнолуние наступит в 04:28 мск, когда Землю и Луну будут разделять около 356 730 км. К 11:31 мск спутник подойдет на минимальную дистанцию — 356 640 км. Ранее мы рассказывали , насколько близко Луна подойдет к Земле во время суперлуния 24 декабря.",
-  "image": "https://resizer.mail.ru/p/ffbaebd6-5633-55e1-93ed-7b8eb5c97665/AQAKCSfpqsQNzm7AefXpCc7f22VtQijpFxQdj7hLA6NjGZ35h08WTarQyr43EqZSVVibZHnFrfhTdRtBdBz5USFo5PA.jpg",
-  "link": "https://hi-tech.mail.ru/news/164249-polnaya-luna-stanet-samoj-yarkoj-za-devyat-let/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "34eef6bb4c0932b7",
-  "roots": [
-   "девя",
-   "полн",
-   "пред",
-   "самы",
-   "стан",
-   "ярки"
-  ],
-  "queued_at": "2026-12-23T01:31:37+00:00"
+  "queued_at": "2026-12-23T01:31:37+00:00",
+  "checked": true
  },
  {
   "id": "news717162181",
@@ -2501,7 +2402,8 @@
    "сжим",
    "узна"
   ],
-  "queued_at": "2026-12-23T01:31:37+00:00"
+  "queued_at": "2026-12-23T01:31:37+00:00",
+  "checked": true
  },
  {
   "id": "news717146586",
@@ -2522,7 +2424,8 @@
    "прод",
    "сред"
   ],
-  "queued_at": "2026-12-23T01:01:57+00:00"
+  "queued_at": "2026-12-23T01:01:57+00:00",
+  "checked": true
  },
  {
   "id": "https://tass.ru/nauka/28444579",
@@ -2545,7 +2448,8 @@
    "энци",
    "якут"
   ],
-  "queued_at": "2026-12-23T01:01:57+00:00"
+  "queued_at": "2026-12-23T01:01:57+00:00",
+  "checked": true
  },
  {
   "id": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo#0",
@@ -2564,7 +2468,8 @@
    "лучш",
    "пого"
   ],
-  "queued_at": "2026-12-23T00:31:32+00:00"
+  "queued_at": "2026-12-23T00:31:32+00:00",
+  "checked": true
  },
  {
   "id": "news717162122",
@@ -2576,7 +2481,7 @@
   "link": "https://phys.org/news/2026-12-giant-galaxies-popcorn-radio-images.html",
   "source": "Phys.org",
   "lang": "en",
-  "category": "наука",
+  "category": "космос",
   "score": 7.0,
   "fingerprint": "5ebf7dbefda37e02",
   "roots": [
@@ -2586,7 +2491,8 @@
    "попк",
    "срав"
   ],
-  "queued_at": "2026-12-22T23:59:16+00:00"
+  "queued_at": "2026-12-22T23:59:16+00:00",
+  "checked": true
  },
  {
   "id": "news717161641",
@@ -2609,7 +2515,8 @@
    "рабо",
    "ритм"
   ],
-  "queued_at": "2026-12-22T23:31:29+00:00"
+  "queued_at": "2026-12-22T23:31:29+00:00",
+  "checked": true
  },
  {
   "id": "news717162721",
@@ -2632,7 +2539,8 @@
    "пров",
    "сост"
   ],
-  "queued_at": "2026-12-22T23:31:29+00:00"
+  "queued_at": "2026-12-22T23:31:29+00:00",
+  "checked": true
  },
  {
   "id": "news717177422",
@@ -2654,51 +2562,7 @@
    "разв",
    "созд"
   ],
-  "queued_at": "2026-12-22T23:00:03+00:00"
- },
- {
-  "id": "fd3a233147e9efe94d86067395665236",
-  "title": "В Китае роботы-гуманоиды помогают собирать других роботов",
-  "title_ru": "В Китае роботы начали собирать других роботов",
-  "post": "На китайском заводе X-Humanoid роботы Tianyi теперь собирают своих собратьев. Они самостоятельно устанавливают микросхемы, аккумуляторы и закручивают винты с помощью электрических отверток.",
-  "summary": "На экспериментальной линии завода X-Humanoid роботы Tianyi устанавливают микросхемы, ручки и небольшие аккумуляторы. Они также умеют пользоваться электрическими отвертками. Китайский консорциум X-Humanoid показал, как человекоподобные роботы Tianyi участвуют в сборке других гуманоидов, сообщает Business Insider. На экспериментальной линии завода X-Humanoid с их помощью собирают двуногих роботов Tiangong 3.0. Технический директор X-Humanoid Тан Цзянь рассказал на конференции в Пекине, что роботы Tianyi устанавливают микросхемы, ручки и небольшие аккумуляторы, а также умеют пользоваться электрическими отвертками. По его словам, роботы помогут ускорить производство и устранить задержки на отдельных этапах сборки. Полностью отказываться от участия людей в производстве консорциум не планирует. Во время работы на заводе роботы смогут учиться. Для этого система искусственного интеллекта будет собирать данные о том, как машины выполняют производственные операции. У Tiangong три версии. Базовая модель Tiangong 3.0 рассчитана на широкий круг задач. Уменьшенная Omni предназначена для работы в ограниченном пространстве и на сложной местности, а Ultra разработали для скоростного бега. Консорциум представил Tiangong в феврале 2026 года. С тех пор он поставил китайским университетам и учебным центрам чуть больше десяти роботов. В 2027 году X-Humanoid планирует передать около 1000 машин университетам, которые отберет по всему миру. Разработчика поддерживают несколько крупных государственных инвестиционных фондов Китая, а также компании Baidu и Xiaomi.",
-  "image": "https://resizer.mail.ru/p/e5e90456-aa7a-598a-82dc-d16d28590c66/AQAKCVNUvNaUQzP16rCvE2-FtRx2HkX12HOqf9C1Uzv851mDHQjICi8MF7pydEtXEktvhGm3v8-xvMhiQYtcYGo_amI.png",
-  "link": "https://hi-tech.mail.ru/news/164274-v-kitae-roboty-gumanoidy-pomogayut-sobirat-drugih-robotov/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "0823d88226c70437",
-  "roots": [
-   "друг",
-   "кита",
-   "нача",
-   "робо",
-   "соби"
-  ],
-  "queued_at": "2026-12-22T22:31:36+00:00"
- },
- {
-  "id": "news717161221",
-  "title": "A phase of matter discovered more than a century ago could help make computers more energy efficient",
-  "title_ru": "Жидкие кристаллы помогут сделать компьютеры энергоэффективнее",
-  "post": "Физики нашли способ использовать жидкие кристаллы, привычные нам по экранам смартфонов, для создания более энергоэффективных компьютеров. Это открытие может существенно снизить потребление энергии цифровыми устройствами в будущем.",
-  "summary": "The liquid crystals that beam us the images on our smartphone and television screens may someday be used in an entirely new way to make computers more energy efficient. A team of physicists led by CU Boulder physics professor Ivan Smalyukh has discovered that the crystals, a microscopic state of matter between a solid and a liquid discovered in the late 1800s, can be manipulated with lasers to potentially store massive amounts of information.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-phase-of-matter-disc.jpg",
-  "link": "https://phys.org/news/2026-12-phase-century-energy-efficient.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "1cc7642ad56c1287",
-  "roots": [
-   "жидк",
-   "комп",
-   "крис",
-   "помо",
-   "сдел",
-   "энер"
-  ],
-  "queued_at": "2026-12-22T22:01:46+00:00"
+  "queued_at": "2026-12-22T23:00:03+00:00",
+  "checked": true
  }
 ]
