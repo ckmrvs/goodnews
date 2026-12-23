@@ -1,5 +1,26 @@
 [
  {
+  "id": "https://timesofindia.indiatimes.com/world/us/an-idaho-firefighter-zipped-a-tortoise-named-yoda-into-his-coat-pocket-as-its-enclosure-burned-in-a-school-fire-in-2016-10-years-later-the-two-have-reunited-in-the-very-same-classroom/articleshow/136940733.cms",
+  "title": "Firefighter rescued tortoise from school fire; reunites with it 10 years later",
+  "title_ru": "Пожарный встретился с черепахой, которую спас из огня 10 лет назад",
+  "post": "Пожарный спас черепаху по имени Йода во время пожара в школе десять лет назад. Спустя годы они встретились вновь: сейчас черепаха живет в школьной библиотеке и чувствует себя отлично.",
+  "summary": "An Idaho firefighter who rescued a tortoise named Yoda from a school fire in 2016 reunited with him on December 16, 2026, at Fairview Elementary School. Yoda was six when Battalion Chief Chet Pugmire saved him by placing him inside his coat pocket. Now 16, the tortoise lives in the school's library and met his rescuers in the same classroom where the fire broke out.",
+  "image": "https://static.toiimg.com/photo/msid-136941787,imgsize-101007.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/an-idaho-firefighter-zipped-a-tortoise-named-yoda-into-his-coat-pocket-as-its-enclosure-burned-in-a-school-fire-in-2016-10-years-later-the-two-have-reunited-in-the-very-same-classroom/articleshow/136940733.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "животные",
+  "score": 9.0,
+  "fingerprint": "5a4991f1d11103d8",
+  "roots": [
+   "встр",
+   "кото",
+   "наза",
+   "пожа"
+  ],
+  "queued_at": "2026-12-23T01:01:57+00:00"
+ },
+ {
   "id": "news717166381",
   "title": "Blocking amino acid breakdown in pancreatic cancer cell nuclei could help slow tumor growth",
   "title_ru": "Ученые нашли способ замедлить рост опухолей поджелудочной железы",
@@ -343,6 +364,74 @@
    "givi"
   ],
   "queued_at": "2026-12-21T05:32:13+00:00"
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/23/trizhdy-spasennogo-ot-kazni-muzhchinu-vypustili-na-volyu-posle-29-let-v-tyurme/",
+  "title": "Трижды спасенного от казни мужчину выпустили на волю после 29 лет в тюрьме",
+  "title_ru": "Трижды приговоренного к казни мужчину освободили после 29 лет в тюрьме",
+  "post": "Мужчина провел в заключении почти три десятилетия, прежде чем его вина была окончательно опровергнута. Его трижды приговаривали к высшей мере наказания, но каждый раз приговоры отменялись из-за новых обстоятельств дела.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/18/16/20261218161136702/pic_30e68872690b90554a09c4ff3fa8038f.jpg",
+  "link": "https://lenta.ru/news/2026/12/23/trizhdy-spasennogo-ot-kazni-muzhchinu-vypustili-na-volyu-posle-29-let-v-tyurme/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "d5583cb6b7208fc1",
+  "roots": [
+   "казн",
+   "мужч",
+   "осво",
+   "посл",
+   "приг",
+   "триж",
+   "тюрь"
+  ],
+  "queued_at": "2026-12-23T01:01:57+00:00"
+ },
+ {
+  "id": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6zxv1z9zekno#5",
+  "title": "The UFC fighter who also works as a paramedic",
+  "title_ru": "Боец UFC работает парамедиком в свободное от боев время",
+  "post": "Боец UFC Мелисса Кроден успешно совмещает выступления в октагоне с работой парамедика. Она признается, что спасение людей в экстренных ситуациях помогает ей сохранять баланс и дисциплину в спортивной карьере.",
+  "summary": "UFC fighter Melissa Croden balances life in the Octagon with saving lives as a paramedic.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/380f/live/c9125640-fd4c-11f1-846a-eb263a05727a.jpg",
+  "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6zxv1z9zekno?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "lang": "en",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "9033166c911df7ea",
+  "roots": [
+   "врем",
+   "пара",
+   "рабо",
+   "своб"
+  ],
+  "queued_at": "2026-12-23T01:01:57+00:00"
+ },
+ {
+  "id": "news717162841",
+  "title": "Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach",
+  "title_ru": "Новый метод борьбы с раком через наночастицы внутри опухоли",
+  "post": "Ученые разработали метод, позволяющий создавать наночастицы прямо внутри опухолевых клеток. Это запускает процесс их самоуничтожения и активирует иммунную систему для борьбы с болезнью.",
+  "summary": "Scientists have recently developed a strategy to build functional nanoparticles directly inside tumor cell mitochondria, triggering pyroptosis and activating long-lasting antitumor immunity. The research, carried out by Professor Han Wei's team from the Hefei Institutes of Physical Science of the Chinese Academy of Sciences, in collaboration with Professor Yuan Yue from the University of Science and Technology of China, was published in Nature Nanotechnology on Dec. 2.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nanoparticles-trigger.jpg",
+  "link": "https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "db85b93166bcd33b",
+  "roots": [
+   "борь",
+   "внут",
+   "мето",
+   "нано",
+   "опух",
+   "рако"
+  ],
+  "queued_at": "2026-12-23T01:01:57+00:00"
  },
  {
   "id": "d479136e0009f3967e8e8859d521b96c",
@@ -1515,6 +1604,69 @@
   "queued_at": "2026-12-21T04:02:31+00:00"
  },
  {
+  "id": "news717146586",
+  "title": "Life expectancy in 2025 hit 79.3 years for U.S. population",
+  "title_ru": "Средняя продолжительность жизни в США достигла 79,3 лет",
+  "post": "По данным Национального центра статистики здравоохранения, показатель вырос на 0,3 года по сравнению с 2024-м.",
+  "summary": "In 2025, life expectancy for the U.S. population was 79.3 years, marking a 0.3-year increase from 2024, according to a December data brief published by the National Center for Health Statistics.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2024/older-couple.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-life-years-population.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "21122a41a481c57e",
+  "roots": [
+   "дост",
+   "жизн",
+   "прод",
+   "сред"
+  ],
+  "queued_at": "2026-12-23T01:01:57+00:00"
+ },
+ {
+  "id": "https://tass.ru/nauka/28444579",
+  "title": "В Якутии создали цифровую энциклопедию варганов народов мира",
+  "title_ru": "В Якутии запустили цифровую энциклопедию варганов народов мира",
+  "post": "На новом электронном ресурсе собраны подробные описания инструментов и их детальные трехмерные модели.",
+  "summary": "Электронный ресурс содержит описание музыкальных инструментов и их трехмерные модели",
+  "image": "",
+  "link": "https://tass.ru/nauka/28444579",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "137e7cac3d687d4a",
+  "roots": [
+   "варг",
+   "запу",
+   "наро",
+   "цифр",
+   "энци",
+   "якут"
+  ],
+  "queued_at": "2026-12-23T01:01:57+00:00"
+ },
+ {
+  "id": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo#0",
+  "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
+  "title_ru": "Лучшие погодные фото 2026 года",
+  "post": "BBC Weather Watchers поделились впечатляющими снимками, сделанными в уходящем году. В подборку попали редкие атмосферные явления, включая двойные радуги и яркие метеорные потоки.",
+  "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c4a/live/db051d00-f87a-11f1-8602-43a0ec90194e.jpg",
+  "link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Наука",
+  "lang": "en",
+  "category": "природа",
+  "score": 7.0,
+  "fingerprint": "aea89c8aeede8e51",
+  "roots": [
+   "лучш",
+   "пого"
+  ],
+  "queued_at": "2026-12-23T00:31:32+00:00"
+ },
+ {
   "id": "news717162122",
   "title": "Giant galaxies may grow in popcorn-like bursts, radio images suggest",
   "title_ru": "Астрономы сравнили рост гигантских галактик с попкорном",
@@ -2549,163 +2701,5 @@
    "прос"
   ],
   "queued_at": "2026-12-22T04:32:12+00:00"
- },
- {
-  "id": "09212083e00854e5e24e044fe85aab76",
-  "title": "Во Флориде представили электромобиль INTI с солнечной панелью на крыше",
-  "title_ru": "",
-  "post": "Американские инженеры представили электромобиль, способный подзаряжаться от солнца. Встроенная в крышу панель позволяет за день накопить энергию для поездки на 56 километров, что делает машину удобным вариантом для солнечных регионов.",
-  "summary": "В идеальных для Флориды условиях панель мощностью 520 Вт за день может выработать достаточно энергии для поездки на 56 км. На полную зарядку разряженного аккумулятора от солнца уйдет три ясных дня. Американская компания Solar Transport Systems представила во Флориде готовый к серийному производству двухместный электромобиль INTI. В идеальных для Флориды условиях солнечная панель на крыше за день может выработать достаточно энергии для поездки на 56 км, сообщает New Atlas. Первый прототип будущего INTI бывший инженер нефтяной отрасли Джулиан Филд собрал 11 лет назад в Великобритании вместе с сыном Джеймсом. Это был школьный проект. Уже тогда на экспериментальной машине можно было ездить по повседневным делам. Позже Филд переехал во Флориду, где для поездок по жилым районам часто используют гольф-кары. Разработчики с самого начала отказались от идеи выезжать на скоростные трассы. Максимальную скорость INTI ограничили до 40 км/ч. По американским правилам для тихоходных автомобилей ездить на нем можно по дорогам общего пользования, где разрешенная скорость не превышает 56 км/ч. При длине 3,18 м, ширине 1,7 м и высоте 1,57 м электромобиль весит 567 кг — примерно втрое меньше компактного электрического кроссовера. Благодаря небольшой массе и низкой скорости для коротких ежедневных поездок может хватить энергии от одной солнечной панели мощностью 520 Вт. В пасмурную погоду или на парковке в тени за день машина накопит меньше энергии, чем нужно для заявленного пробега в 56 км. На полную зарядку разряженного аккумулятора от солнца уйдет три ясных дня.",
-  "image": "https://resizer.mail.ru/p/9e4f6566-9754-59ac-b00c-b3cd4ecddf64/AQAKCWCqVCx33qt0UCXp6AUsXvarIN27Gkg4jeEJG15wS9xBDZZKBSRwIG5Wqp6jZwZKIS03lkds6-jCXF0SnSog9Qg.png",
-  "link": "https://hi-tech.mail.ru/news/164141-vo-floride-predstavili-elektromobil-inti-s-solnechnoi-panelyu-na/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "9e5f6b7a5127682b",
-  "roots": [
-   "крыш",
-   "пане",
-   "пред",
-   "солн",
-   "флор",
-   "элек"
-  ],
-  "queued_at": "2026-12-22T04:02:26+00:00"
- },
- {
-  "id": "https://tass.ru/nauka/28440805",
-  "title": "Создан компактный датчик пота для контроля функций печени",
-  "title_ru": "Создан компактный датчик для контроля работы печени через пот",
-  "post": "Устройство крепится на кожу и позволяет постоянно следить за состоянием печени без необходимости сдавать анализы крови. Это упростит жизнь пациентам с хроническими недугами, которым требуется регулярный мониторинг показателей.",
-  "summary": "Он может стать базовым устройством для неинвазивного непрерывного наблюдения за хроническими заболеваниями органа",
-  "image": "",
-  "link": "https://tass.ru/nauka/28440805",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "6a282cd304a9b7d2",
-  "roots": [
-   "датч",
-   "комп",
-   "конт",
-   "пече",
-   "рабо",
-   "созд"
-  ],
-  "queued_at": "2026-12-22T03:32:17+00:00"
- },
- {
-  "id": "https://tass.ru/nauka/28440685",
-  "title": "В Хабаровском крае нашли пещерного кузнечика и полевого сверчка из Китая",
-  "title_ru": "",
-  "post": "В Анюйском национальном парке и Большехехцирском заповеднике обнаружили пещерного кузнечика и полевого сверчка, ранее не встречавшихся в этих местах. Ученые отмечают, что находка расширяет знания о биоразнообразии региона.",
-  "summary": "Их обнаружили на территориях Анюйского национального парка и Большехехцирского заповедника",
-  "image": "",
-  "link": "https://tass.ru/nauka/28440685",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "животные",
-  "score": 7.0,
-  "fingerprint": "cddb54a103bd2840",
-  "roots": [
-   "кита",
-   "кузн",
-   "нашл",
-   "пеще",
-   "поле",
-   "свер",
-   "хаба"
-  ],
-  "queued_at": "2026-12-22T01:32:11+00:00"
- },
- {
-  "id": "fa6460441aa68eca026ec19d8c99b07f",
-  "title": "Ученые раскрыли секрет крошечных искр, положивших начало жизни на Земле",
-  "title_ru": "",
-  "post": "Исследователи предположили, что искры от вулканических молний могли стать источником энергии для появления первых аминокислот. Электрические разряды возникают при столкновении частиц вулканической пыли, что могло запустить химические реакции на ранней Земле.",
-  "summary": "Когда сталкиваются две крошечные частицы, между ними может проскочить искра. Возможно, именно такие искры помогли запустить жизнь на Земле: с 1950-х годов ученые предполагают, что так называемые вулканические молнии давали энергию для превращения простых молекул в аминокислоты. Электризуются и пылевые бури Марса и Сахары, и облака вулканического пепла, и диски вещества вокруг молодых звезд. Но почему при контакте двух частиц из одного материала заряд упорно движется в определенную сторону, физики не могли объяснить. Специалисты Института науки и технологий Австрии (ISTA) нашли неожиданного виновника: углеродсодержащие молекулы из окружающей среды, оседающие на поверхности. Команда Скотта Вайтукайтиса изучала кварцевое стекло. Любое касание, даже пинцетом, меняет заряд образца, поэтому Гальен Гросжан нашел необычный способ удерживать крупинку звуковыми волнами. Так он многократно ударял зернышко о пластинку из того же материала и измерял заряд с точностью до 500 электронов. Одни образцы стабильно заряжались положительно, другие — отрицательно. Популярная теория считала поверхность мозаикой случайных участков с разными свойствами. «Мы ожидали, что случайные колебания усреднятся до нуля», — рассказывает Вайтукайтис. Этого не произошло. Гипотезы о влаге тоже не сработали: «Мы слишком сильно зациклились на воде, и это повело нас по неверному пути». Открытие проихошло, когда образцы нагрели. После этого при контакте с необработанным образцом они всегда заряжались отрицательно. Кварцевое стекло к нагреву устойчиво, значит, менялся не сам материал, а налет на нем. Тот же эффект дала обработка плазмой. Специалисты по поверхностям подтвердили, что обе процедуры удаляют природный слой углеродных соединений. Решающим оказалось наблюдение: эффект исчезал примерно за сутки, и за это же время углерод возвращался на поверхность. Вода возвращалась гораздо быстрее, поэтому ее роль удалось отделить.",
-  "image": "https://resizer.mail.ru/p/13df5a66-cc4e-5d9d-b60f-a30ab48122f5/AQA6_sRH9TDpfN0Gf8m-YE48g6gqsTttnx09TXUzUH-N43MBD__jN_N7-GZ3sX10CCshUcB1H5-Rt5eI4zr5B6txxLY.jpg",
-  "link": "https://hi-tech.mail.ru/news/164142-uchenye-raskryli-sekret-kroshechnyh-iskr-polozhivshih-nachalo-zhizni-na-zemle/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "4d11d70f82f9472b",
-  "roots": [
-   "жизн",
-   "земл",
-   "крош",
-   "нача",
-   "поло",
-   "раск",
-   "секр"
-  ],
-  "queued_at": "2026-12-22T00:32:24+00:00"
- },
- {
-  "id": "https://tass.ru/nauka/28440589",
-  "title": "На Алтае в пещере обнаружили находки возрастом не менее 100 тыс. лет",
-  "title_ru": "",
-  "post": "В пещерах Алтая исследователи обнаружили каменные отщепы, возраст которых составляет не менее 100 тысяч лет. Эти находки являются заготовками для древних орудий труда.",
-  "summary": "Ученые нашли каменные отщепы - заготовки для орудий",
-  "image": "",
-  "link": "https://tass.ru/nauka/28440589",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "937d4872386562ce",
-  "roots": [
-   "алта",
-   "возр",
-   "мене",
-   "нахо",
-   "обна",
-   "пеще"
-  ],
-  "queued_at": "2026-12-21T23:32:21+00:00"
- },
- {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
-  "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
-  "title_ru": "Ученые нашли червя, который удаляет 61% собственного ДНК",
-  "post": "Ученые обнаружили червя, который в процессе развития удаляет более половины своего генетического кода. Изучение этого необычного механизма может помочь в создании новых методов редактирования генома.",
-  "summary": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the way for powerful new genome-editing technologies.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "a58cf66324b36e5e",
-  "roots": [
-   "кото",
-   "нашл",
-   "собс",
-   "удал",
-   "черв"
-  ],
-  "queued_at": "2026-12-21T22:32:15+00:00"
- },
- {
-  "id": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo#0",
-  "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
-  "title_ru": "Лучшие погодные фото 2026 года",
-  "post": "BBC Weather Watchers поделились впечатляющими снимками, сделанными в уходящем году. В подборку попали редкие атмосферные явления, включая двойные радуги и яркие метеорные потоки.",
-  "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c4a/live/db051d00-f87a-11f1-8602-43a0ec90194e.jpg",
-  "link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Наука",
-  "lang": "en",
-  "category": "природа",
-  "score": 7.0,
-  "fingerprint": "aea89c8aeede8e51",
-  "roots": [
-   "лучш",
-   "пого"
-  ],
-  "queued_at": "2026-12-23T00:31:32+00:00"
  }
 ]
