@@ -3717,7 +3717,39 @@
   "https://nplus1.ru/news/2026/12/23/late-mesolithic-throwing-sticks",
   "https://timesofindia.indiatimes.com/world/us/a-christmas-eve-fire-destroyed-over-3000-books-from-thomas-jeffersons-library-in-1851-as-its-175th-anniversary-approaches-experts-have-rebuilt-almost-the-entire-collection-with-help-from-a-1-million-gift/articleshow/136944379.cms",
   "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-all-1573-rdf",
-  "news716721481"
+  "news716721481",
+  "https://tass.ru/proisshestviya/28447381",
+  "https://tass.ru/proisshestviya/28447351",
+  "https://tass.ru/proisshestviya/28447349",
+  "https://tass.ru/proisshestviya/28447335",
+  "https://lenta.ru/news/2026/12/23/komandir-gur-organizoval-ubiystvo-pochti-100-zhiteley-buchi-i-irpenya/",
+  "https://www.aljazeera.com/?t=1798025618",
+  "https://www.sports.ru/football/1117488115-cherdanczev-o-kritike-za-rabotu-na-igre-franczii-i-norvegii-na-chm-del.html",
+  "https://www.abc.net.au/news/2026-12-24/auckland-mayor-refuses-to-quit-after-threat/107533638",
+  "147dd440-fe67-11f1-8c3a-89d3ce818754",
+  "http://www.africanews.com/2026/12/23/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dies-at-96/",
+  "https://www.sports.ru/automoto/1117488168-xorner-soglasen-zarabatyvat-v-ferrari-menshe-chem-v-red-bull-no-trebue.html",
+  "https://tass.ru/ekonomika/28447395",
+  "https://lenta.ru/news/2026/12/23/poyavilis-podrobnosti-o-vpervye-atakovavshey-lenoblast-rakete-vsu/",
+  "https://timesofindia.indiatimes.com/india/rare-success-for-opposition-mp-shashi-tharoor-gets-centres-nod-to-use-mplads-funds-to-buy-state-transport-buses/articleshow/136985088.cms",
+  "news717227239",
+  "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo#3",
+  "https://www.smithsonianmag.com/smart-news/a-tour-guide-spotted-patches-of-white-grime-spreading-on-the-frescoes-of-the-sistine-chapel-months-after-michelangleo-last-judgment-was-cleansed-180990108/",
+  "ff4ccdffa8232bbd4676d4541cfd3bf1",
+  "https://www.aljazeera.com/?t=1798021571",
+  "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf",
+  "news717225982",
+  "https://www.theverge.com/?p=1061321",
+  "d211da58-fec9-11f1-933b-2b9bd8eba46c",
+  "https://www.sports.ru/figure-skating/1117488133-irina-rodnina-neuzheli-vsex-porazilo-chto-zagitova-cherez-stolko-vreme.html",
+  "https://tass.ru/ekonomika/28447337",
+  "https://lenta.ru/news/2026/12/23/izrezavshiy-rossiyanku-astrologa-v-novoy-moskve-yunosha-popal-na-video/",
+  "https://timesofindia.indiatimes.com/india/gaganyaan-test-flight-early-2027-indians-in-space-by-2028/articleshow/136984975.cms",
+  "news717226892",
+  "https://www.bbc.co.uk/news/articles/cmn88je29wv5o#3",
+  "https://www.smithsonianmag.com/arts-culture/we-asked-some-big-fans-its-wonderful-lie-what-it-would-be-like-if-movie-never-existed-180990098/",
+  "news717223695",
+  "https://www.theverge.com/?p=1060464"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -4016,7 +4048,8 @@
   "53fbaa0ef9dba347",
   "4fa38b9cf008dc1e",
   "f4fab6be4f1edbe7",
-  "edecb19bc1e5b8d9"
+  "edecb19bc1e5b8d9",
+  "ed87562c1147f9a8"
  ],
  "published": [
   {
@@ -6119,6 +6152,15 @@
    "score": 8.0,
    "category": "наука",
    "at": "2026-12-23T13:01:43+00:00"
+  },
+  {
+   "title": "Дружба 13-летнего подростка и 93-летней спортсменки",
+   "post": "Тринадцатилетний подросток с инвалидностью и 93-летняя спортсменка стали неразлучными друзьями на площадке для игры в боулз. Их история доказывает, что спорт и взаимная поддержка стирают любые возрастные и физические границы.",
+   "link": "https://www.abc.net.au/news/2026-12-23/teenage-lawn-bowler-finds-community-at-regional-club/107432290",
+   "source": "ABC Australia",
+   "score": 9.0,
+   "category": "общество",
+   "at": "2026-12-23T13:31:21+00:00"
   }
  ],
  "published_roots": [
@@ -8614,11 +8656,17 @@
    "нашл",
    "омел",
    "самы"
+  ],
+  [
+   "друж",
+   "летн",
+   "подр",
+   "спор"
   ]
  ],
- "last_category": "наука",
+ "last_category": "общество",
  "served": {
-  "Smithsonian": "2026-12-23T13:01:40+00:00",
+  "Smithsonian": "2026-12-23T13:31:16+00:00",
   "My Modern Met": "2026-12-22T20:31:27+00:00",
   "The Art Newspaper": "2026-12-23T10:31:31+00:00",
   "Mongabay": "2026-12-23T11:01:46+00:00",
@@ -8626,33 +8674,33 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-23T09:32:44+00:00",
   "Colossal": "2026-12-22T19:31:39+00:00",
-  "ТАСС": "2026-12-23T13:01:40+00:00",
-  "Лента.ру": "2026-12-23T13:01:40+00:00",
-  "Hi-Tech Mail": "2026-12-23T13:01:40+00:00",
-  "Спортс.ру": "2026-12-23T13:01:40+00:00",
+  "ТАСС": "2026-12-23T13:31:16+00:00",
+  "Лента.ру": "2026-12-23T13:31:16+00:00",
+  "Hi-Tech Mail": "2026-12-23T13:31:16+00:00",
+  "Спортс.ру": "2026-12-23T13:31:16+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
-  "France 24": "2026-12-23T12:31:36+00:00",
-  "Times of India": "2026-12-23T13:01:40+00:00",
-  "Phys.org": "2026-12-23T13:01:40+00:00",
-  "Medical Xpress": "2026-12-23T13:01:40+00:00",
+  "France 24": "2026-12-23T13:31:16+00:00",
+  "Times of India": "2026-12-23T13:31:16+00:00",
+  "Phys.org": "2026-12-23T13:31:16+00:00",
+  "Medical Xpress": "2026-12-23T13:31:16+00:00",
   "Naked Science": "2026-12-23T13:01:40+00:00",
   "Good News Network": "2026-12-23T13:01:40+00:00",
   "BBC": "2026-12-23T11:31:37+00:00",
   "BBC Наука": "2026-12-23T06:33:00+00:00",
-  "Al Jazeera": "2026-12-23T13:01:40+00:00",
-  "Deutsche Welle": "2026-12-23T13:01:40+00:00",
-  "BBC Sport": "2026-12-23T13:01:40+00:00",
+  "Al Jazeera": "2026-12-23T13:31:16+00:00",
+  "Deutsche Welle": "2026-12-23T13:31:16+00:00",
+  "BBC Sport": "2026-12-23T13:31:16+00:00",
   "N+1": "2026-12-23T13:01:40+00:00",
   "CBC": "2026-12-23T10:31:31+00:00",
-  "ABC Australia": "2026-12-23T08:01:36+00:00",
+  "ABC Australia": "2026-12-23T13:31:16+00:00",
   "The Japan Times": "2026-12-23T12:01:45+00:00",
-  "Africanews": "2026-12-23T12:31:36+00:00",
+  "Africanews": "2026-12-23T13:31:16+00:00",
   "Science Daily": "2026-12-22T19:01:42+00:00",
   "NASA": "2026-12-23T06:33:00+00:00",
   "Space.com": "2026-12-23T13:01:40+00:00",
-  "The Verge": "2026-12-23T13:01:40+00:00",
+  "The Verge": "2026-12-23T13:31:16+00:00",
   "Science Daily Здоровье": "2026-12-22T16:01:48+00:00"
  },
  "stats": {
@@ -8818,11 +8866,11 @@
   },
   "2026-12-23": {
    "BBC Sport": {
-    "seen": 42,
+    "seen": 44,
     "good": 3
    },
    "Спортс.ру": {
-    "seen": 80,
+    "seen": 82,
     "good": 3,
     "posted": 2
    },
@@ -8832,44 +8880,44 @@
     "posted": 3
    },
    "ТАСС": {
-    "seen": 83,
-    "good": 17,
+    "seen": 85,
+    "good": 18,
     "posted": 4
    },
    "Лента.ру": {
-    "seen": 76,
+    "seen": 78,
     "good": 3,
     "posted": 2
    },
    "Times of India": {
-    "seen": 79,
-    "good": 17,
+    "seen": 81,
+    "good": 18,
     "posted": 3
    },
    "Phys.org": {
-    "seen": 31,
+    "seen": 33,
     "good": 13,
     "posted": 2
    },
    "Medical Xpress": {
-    "seen": 11,
+    "seen": 13,
     "good": 2
    },
    "Hi-Tech Mail": {
-    "seen": 46,
-    "good": 13,
+    "seen": 47,
+    "good": 14,
     "posted": 4
    },
    "ABC Australia": {
-    "seen": 33,
+    "seen": 34,
     "good": 3,
-    "posted": 2
+    "posted": 3
    },
    "Al Jazeera": {
-    "seen": 31
+    "seen": 32
    },
    "France 24": {
-    "seen": 13,
+    "seen": 15,
     "good": 1
    },
    "The Japan Times": {
@@ -8877,7 +8925,7 @@
     "good": 1
    },
    "Deutsche Welle": {
-    "seen": 11,
+    "seen": 12,
     "good": 1
    },
    "CBC": {
@@ -8911,7 +8959,7 @@
     "good": 1
    },
    "Africanews": {
-    "seen": 6
+    "seen": 7
    },
    "Reasons to be Cheerful": {
     "seen": 1
@@ -8926,14 +8974,14 @@
     "seen": 1
    },
    "The Verge": {
-    "seen": 3
+    "seen": 5
    },
    "Space.com": {
     "seen": 3,
     "good": 1
    },
    "Smithsonian": {
-    "seen": 1
+    "seen": 3
    }
   }
  },
