@@ -546,31 +546,6 @@
   "checked": true
  },
  {
-  "id": "https://www.sports.ru/hockey/1117486904-vasilevskij-otrazil-31-iz-32-broskov-sent-luisa-v-1-m-matche-posle-tra.html",
-  "title": "Василевский отразил 31 из 32 бросков «Сент-Луиса» в 1-м матче после травмы. Вратарь «Тампы» стал 1-й звездой, несмотря на поражение по буллитам",
-  "title_ru": "Андрей Василевский признан первой звездой матча НХЛ после возвращения на лед",
-  "post": "Российский вратарь «Тампы» отразил 31 из 32 бросков в игре против «Сент-Луиса». Это был первый выход спортсмена на площадку после недельного отсутствия из-за травмы.",
-  "summary": "Вратарь « Тампы » Андрей Василевский вышел в старте на матч регулярного чемпионата НХЛ с « Сент-Луисом » (1:2 Б). 32-летний россиянин вернулся в состав команды после травмы, из-за которой пропустил неделю. Сегодня Василевский отразил 31 из 32 бросков (96,9%), в том числе 5 из 5 – в овертайме. Серию буллитов из трех раундов «блюзмены» выиграли со счетом 1:0 (единственный точный бросок на счету Коннора Макмайкла ). Тем не менее, Андрей был признан первой звездой встречи. В 26 играх в текущем сезоне у него 13 побед, 12 поражений (8 – в основное время) и 1 неполный матч при 90,0% сэйвов и коэффициенте надежности 2,39.",
-  "image": "",
-  "link": "https://www.sports.ru/hockey/1117486904-vasilevskij-otrazil-31-iz-32-broskov-sent-luisa-v-1-m-matche-posle-tra.html",
-  "source": "Спортс.ру",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 8.0,
-  "fingerprint": "4fa38b9cf008dc1e",
-  "roots": [
-   "андр",
-   "васи",
-   "возв",
-   "звез",
-   "матч",
-   "посл",
-   "приз"
-  ],
-  "queued_at": "2026-12-23T04:01:50+00:00",
-  "checked": true
- },
- {
   "id": "https://news.mongabay.com/?p=340218",
   "title": "Former shark hunters turn frontline guardians in eastern Indonesia: Interview with Rafid Shidqi",
   "title_ru": "Бывшие охотники на акул в Индонезии стали их защитниками",
@@ -2587,7 +2562,8 @@
    "марс",
    "нашл"
   ],
-  "queued_at": "2026-12-23T11:31:37+00:00"
+  "queued_at": "2026-12-23T11:31:37+00:00",
+  "checked": true
  },
  {
   "id": "https://tass.ru/obschestvo/28446671",
@@ -2614,7 +2590,8 @@
    "спас",
    "яков"
   ],
-  "queued_at": "2026-12-23T11:31:37+00:00"
+  "queued_at": "2026-12-23T11:31:37+00:00",
+  "checked": true
  },
  {
   "id": "https://tass.ru/obschestvo/28446499",
@@ -2635,27 +2612,8 @@
    "пасс",
    "спас"
   ],
-  "queued_at": "2026-12-23T11:31:37+00:00"
- },
- {
-  "id": "BM6CpS92ouzwT85t9sVDNL",
-  "title": "Christmas Eve supermoon: The closest full moon since 2018 rises tonight! Here's what to expect",
-  "title_ru": "На Рождество в небе взойдет суперлуние",
-  "post": "В ночь на Рождество жители Земли смогут увидеть суперлуние — самое яркое и крупное в этом году. Луна окажется на минимальном расстоянии от нашей планеты, из-за чего будет выглядеть заметно больше и эффектнее обычного.",
-  "summary": "The December full moon rises tonight as a spectacular supermoon — aka the ultimate Christmas bauble.",
-  "image": "https://cdn.mos.cms.futurecdn.net/JDy8p2TZz37VN6RAUKtib5-1920-80.jpg",
-  "link": "https://www.space.com/stargazing/christmas-eve-supermoon-the-closest-full-moon-since-2018-rises-tonight-heres-what-to-expect",
-  "source": "Space.com",
-  "lang": "en",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "df07e89a6209f20c",
-  "roots": [
-   "взой",
-   "рожд",
-   "супе"
-  ],
-  "queued_at": "2026-12-23T11:31:37+00:00"
+  "queued_at": "2026-12-23T11:31:37+00:00",
+  "checked": true
  },
  {
   "id": "40c6574dc6d2399d4238e4b288d5577a",
@@ -2677,7 +2635,8 @@
    "помо",
    "ретр"
   ],
-  "queued_at": "2026-12-23T11:31:37+00:00"
+  "queued_at": "2026-12-23T11:31:37+00:00",
+  "checked": true
  },
  {
   "id": "https://lenta.ru/news/2026/12/23/arnold-shvartsenegger-posvyatil-trogatelnyy-post-svoemu-kumiru-klintu-istvudu/",
@@ -2699,6 +2658,104 @@
    "трог",
    "швар"
   ],
-  "queued_at": "2026-12-23T11:31:37+00:00"
+  "queued_at": "2026-12-23T11:31:37+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/a-7-year-old-indiana-boy-waited-1044-days-for-a-heart-transplant-and-spent-510-of-them-in-a-hospital-he-got-his-new-heart-on-november-1-and-is-heading-home-for-christmas-with-a-taco-stop-as-his-first-request/articleshow/136946690.cms",
+  "title": "Boy, 7, waited 1,044 days for heart transplant; now heads home for Christmas",
+  "title_ru": "Мальчик дождался пересадки сердца после трех лет ожидания",
+  "post": "Семилетний Генри Джонс провел в ожидании донорского сердца почти три года. После успешной пересадки мальчик, родившийся с редким пороком сердца, наконец готовится вернуться домой к праздникам.",
+  "summary": "After 1,044 days awaiting a donor, Henry Jones received a heart transplant and is preparing to return home for Christmas. Born with hypoplastic left heart syndrome, he endured multiple surgeries, which made matching a donor heart especially challenging. His family kept a Christmas tree in his hospital room throughout the wait. Before heading home, Henry hopes to visit Taco Bell, Salem, and a playground.",
+  "image": "https://static.toiimg.com/photo/msid-136947598,imgsize-493862.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/a-7-year-old-indiana-boy-waited-1044-days-for-a-heart-transplant-and-spent-510-of-them-in-a-hospital-he-got-his-new-heart-on-november-1-and-is-heading-home-for-christmas-with-a-taco-stop-as-his-first-request/articleshow/136946690.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "медицина",
+  "score": 10.0,
+  "fingerprint": "2561e3644c72ce31",
+  "roots": [
+   "дожд",
+   "маль",
+   "ожид",
+   "пере",
+   "посл",
+   "серд"
+  ],
+  "queued_at": "2026-12-23T12:01:45+00:00",
+  "checked": true
+ },
+ {
+  "id": "news717210771",
+  "title": "Fish responders: How biologists saved a tiny endangered species after the Palisades Fire",
+  "title_ru": "Биологи спасли редкий вид рыб после лесных пожаров",
+  "post": "Биологи провели операцию по спасению крошечных бычков, обитающих в лагуне, которая пострадала от лесных пожаров. Специалисты переселили рыбок в безопасное место, чтобы защитить их от последствий стихии и зимних штормов.",
+  "summary": "Renters and homeowners weren't the only residents seeking resettlement after the 2025 wildfires. The endangered northern tidewater goby's modest Topanga home was also badly damaged during the Palisades Fire, and forthcoming winter storms further threatened to clog their lagoon with mud and debris from the newly barren hills.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/fish-responders-how-bi.jpg",
+  "link": "https://phys.org/news/2026-12-fish-biologists-tiny-endangered-species.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "068f58cdc829a6ae",
+  "roots": [
+   "биол",
+   "лесн",
+   "пожа",
+   "посл",
+   "редк",
+   "спас"
+  ],
+  "queued_at": "2026-12-23T12:01:45+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://naked-science.ru/?p=1236672",
+  "title": "Анализ ДНК доказал способность головоногих моллюсков создавать жемчуг",
+  "title_ru": "Ученые доказали, что моллюски наутилусы могут создавать жемчуг",
+  "post": "Ученые впервые подтвердили, что наутилусы способны создавать жемчуг естественным путем. Анализ ДНК моллюска Nautilus pompilius поставил точку в многолетних спорах исследователей о происхождении таких находок.",
+  "summary": "Ученые представили первое научное подтверждение существования жемчужины, сформировавшейся естественным путем в организме головоногого моллюска Nautilus pompilius. Тем самым поставили точку в многовековых спорах о способности наутилусов производить жемчуг.",
+  "image": "https://naked-science.ru/wp-content/uploads/2026/12/Nautilus_pompilius_-detail-5-.jpg",
+  "link": "https://naked-science.ru/article/biology/golovonogie-nautilus-zhemchug",
+  "source": "Naked Science",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "0d3dd12a86765352",
+  "roots": [
+   "дока",
+   "жемч",
+   "могу",
+   "молл",
+   "наут",
+   "созд"
+  ],
+  "queued_at": "2026-12-23T12:01:45+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/uk/a-500-year-old-gold-pomander-that-could-be-worth-more-than-50000-was-found-in-hampshire-field-once-used-by-henry-viii-for-hunting-by-3-metal-detectorists-in-3-pieces-lying-20-yards-apart/articleshow/136980022.cms",
+  "title": "500-year-old gold pomander found in Henry VIII's hunting grounds may top £50k",
+  "title_ru": "В Англии нашли золотой флакон для духов эпохи Тюдоров",
+  "post": "Металлоискатели обнаружили в Англии золотой флакон для духов XVI века. Уникальный предмет, принадлежавший эпохе Тюдоров, был найден по частям и восстановлен экспертами, оценившими его историческую ценность.",
+  "summary": "Three metal detectorists in Hampshire uncovered a Tudor-era gold pomander while searching a field with permission. They found it in separate pieces and assembled them after noticing its unusual weight and ornate design. Experts say it was a rare perfume holder used by wealthy people to release fragrance. Possibly solid gold, it may be worth over $50,000. Reported to authorities, it was sent to the British Museum for examination.",
+  "image": "https://static.toiimg.com/photo/msid-136980092,imgsize-1091509.cms",
+  "link": "https://timesofindia.indiatimes.com/world/uk/a-500-year-old-gold-pomander-that-could-be-worth-more-than-50000-was-found-in-hampshire-field-once-used-by-henry-viii-for-hunting-by-3-metal-detectorists-in-3-pieces-lying-20-yards-apart/articleshow/136980022.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "1bb83a0902ec32e9",
+  "roots": [
+   "англ",
+   "духо",
+   "золо",
+   "нашл",
+   "тюдо",
+   "флак",
+   "эпох"
+  ],
+  "queued_at": "2026-12-23T12:01:45+00:00",
+  "checked": true
  }
 ]
