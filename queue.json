@@ -1,27 +1,5 @@
 [
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm",
-  "title": "Scientists returned an orphaned baby elephant to her family. What happened next was extraordinary",
-  "title_ru": "Ученые воссоединили осиротевшего слоненка с его стадом",
-  "post": "Специалисты провели операцию по возвращению детеныша африканского слона в семью. Этот случай позволил исследователям лучше изучить социальные связи и коммуникативные навыки животных для их дальнейшей защиты.",
-  "summary": "The dramatic rescue and reunion of an orphaned elephant calf reveals the remarkable intelligence, communication skills, and lifelong family bonds of African elephants. Scientists are uncovering the secrets of these complex societies to help protect elephants in a rapidly changing world.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "животные",
-  "score": 9.0,
-  "fingerprint": "dfda717e1ebc9a1e",
-  "roots": [
-   "восс",
-   "осир",
-   "слон",
-   "стад"
-  ],
-  "queued_at": "2026-12-23T18:31:34+00:00",
-  "checked": true
- },
- {
   "id": "news717246302",
   "title": "IV Huntington's therapy shows early signs of benefit in first human trial",
   "title_ru": "Первые успехи в лечении болезни Гентингтона",
@@ -327,6 +305,31 @@
    "givi"
   ],
   "queued_at": "2026-12-21T05:32:13+00:00",
+  "checked": true
+ },
+ {
+  "id": "news717172741",
+  "title": "Molecular switch helps explain how lung arteries narrow in a form of pulmonary hypertension",
+  "title_ru": "Найден способ лечения легочной гипертензии существующим лекарством",
+  "post": "Исследователи из Лондона нашли механизм, из-за которого сужаются артерии при легочной гипертензии. Открытие позволяет использовать уже существующий препарат для лечения этого опасного состояния.",
+  "summary": "A team of researchers led by Queen Mary University of London has published its findings on a new disease mechanism behind pulmonary hypertension in Science Translational Medicine and opened up the prospect of a treatment with an existing drug.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-discovered.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-molecular-lung-arteries-narrow-pulmonary.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "a65a7c2219c19916",
+  "roots": [
+   "гипе",
+   "лего",
+   "лека",
+   "лече",
+   "найд",
+   "спос",
+   "суще"
+  ],
+  "queued_at": "2026-12-23T19:01:48+00:00",
   "checked": true
  },
  {
@@ -1973,6 +1976,52 @@
   "checked": true
  },
  {
+  "id": "news717247923",
+  "title": "Quantum interface links more than 100 atoms to one optical fiber while keeping each accessible",
+  "title_ru": "Создан квантовый интерфейс для связи 100 атомов с оптоволокном",
+  "post": "Японским исследователям удалось связать более 100 атомов цезия с оптическим волокном. Это важный шаг для создания масштабных квантовых сетей, где каждый атом остается доступным для управления.",
+  "summary": "Connecting quantum devices into larger networks requires interfaces linking individually controllable atoms with photons in optical fibers. In a recent study, researchers from Japan developed a quantum interface coupling more than 100 individually addressable cesium atoms to an optical nanofiber. Their approach allows selected atoms to be excited with a focused laser and their emitted photons to couple into and travel along the nanofiber, providing a foundation for scalable quantum networks and distributed quantum computing.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/over-100-individually.jpg",
+  "link": "https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "01cade1f0cd85c0a",
+  "roots": [
+   "атом",
+   "инте",
+   "кван",
+   "опто",
+   "связ",
+   "созд"
+  ],
+  "queued_at": "2026-12-23T19:01:48+00:00",
+  "checked": true
+ },
+ {
+  "id": "news717251483",
+  "title": "Exercise does not cause atrial fibrillation in men, study shows",
+  "title_ru": "Ученые доказали безопасность спорта для сердца",
+  "post": "Новое исследование университета Лидса показало, что интенсивные физические нагрузки не провоцируют мерцательную аритмию у мужчин. Это опровергает распространенное мнение о вреде спорта для сердца.",
+  "summary": "Doing more exercise does not cause the irregular heartbeat condition atrial fibrillation (AF), new University of Leeds research suggests.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/exercise-does-not-caus-1.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-atrial-fibrillation-men.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "15d4fa77e4094095",
+  "roots": [
+   "безо",
+   "дока",
+   "серд",
+   "спор"
+  ],
+  "queued_at": "2026-12-23T19:01:48+00:00",
+  "checked": true
+ },
+ {
   "id": "https://mymodernmet.com/?p=865297",
   "title": "Northern Lights Photographer of the Year Winners Reveal Stunning Auroras in Unexpected Places",
   "title_ru": "Лучшие фотографии северного сияния года",
@@ -2766,53 +2815,6 @@
    "ретр"
   ],
   "queued_at": "2026-12-23T11:31:37+00:00",
-  "checked": true
- },
- {
-  "id": "https://lenta.ru/news/2026/12/23/arnold-shvartsenegger-posvyatil-trogatelnyy-post-svoemu-kumiru-klintu-istvudu/",
-  "title": "Арнольд Шварценеггер посвятил трогательный пост своему кумиру Клинту Иствуду",
-  "title_ru": "Шварценеггер посвятил трогательный пост Клинту Иствуду",
-  "post": "Арнольд Шварценеггер опубликовал теплое послание Клинту Иствуду, назвав его своим героем. Актер поблагодарил коллегу за вдохновение и многолетнюю дружбу, которая связывает их на протяжении десятилетий.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/23/12/20261223122817385/pic_c8b3821fda39bf0e4a391849b783d2bb.jpg",
-  "link": "https://lenta.ru/news/2026/12/23/arnold-shvartsenegger-posvyatil-trogatelnyy-post-svoemu-kumiru-klintu-istvudu/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "культура",
-  "score": 7.0,
-  "fingerprint": "a5bac17b792c95e8",
-  "roots": [
-   "иств",
-   "клин",
-   "посв",
-   "трог",
-   "швар"
-  ],
-  "queued_at": "2026-12-23T11:31:37+00:00",
-  "checked": true
- },
- {
-  "id": "https://tass.ru/obschestvo/28446561",
-  "title": "Губернатор Тверской области вручил подарки детям-участникам \"Елка желаний\"",
-  "title_ru": "Губернатор Тверской области исполнил желания детей",
-  "post": "Губернатор Тверской области принял участие в акции «Елка желаний», исполнив мечты детей из одной семьи. Ребята получили в подарок коньки, гравер и беговел.",
-  "summary": "В частности, Виталий Королев подарил детям из одной семьи коньки, гравер, беговел",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28446561",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "d5456becf14a03d1",
-  "roots": [
-   "губе",
-   "дете",
-   "жела",
-   "испо",
-   "обла",
-   "твер"
-  ],
-  "queued_at": "2026-12-23T11:01:46+00:00",
   "checked": true
  }
 ]

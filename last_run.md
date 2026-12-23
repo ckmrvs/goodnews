@@ -1,27 +1,26 @@
-# Последний запуск — 23.12.2026 21:31 МСК
+# Последний запуск — 23.12.2026 22:01 МСК
 
-- собрано свежих новостей: 921
-- отсеяно: уже видели — 512, стоп-слово — 3, дубль — 15
-- дошло до оценки: 391
+- собрано свежих новостей: 919
+- отсеяно: уже видели — 517, стоп-слово — 3, дубль — 12
+- дошло до оценки: 387
 - модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 2 из 2
-- добавлено в очередь: 7
+- переписано неудачных текстов: 1 из 1
+- добавлено в очередь: 3
 - опубликовано: 1, осталось в запасе: 119
 
 ## Что опубликовано
 
-- **Рисунки детей превратили в праздничную иллюминацию** (Good News Network, общество) — категория «общество» по очереди
-- картинка: 1124×640
+- **Ученые воссоединили осиротевшего слоненка с его стадом** (Science Daily, животные) — категория «животные» по очереди
+- картинка: 1920×1080
 
 ## Запас по категориям
 
-медицина — 33, общество — 33, космос — 13, животные — 11, наука — 11, природа — 8, технологии — 7, спорт — 2, культура — 1
+медицина — 35, общество — 32, космос — 13, наука — 11, животные — 10, технологии — 8, природа — 8, спорт — 2
 
 <details><summary>Что лежит в очереди</summary>
 
 | Оценка | Новость | Категория | Источник |
 |---:|---|---|---|
-| 9 | Ученые воссоединили осиротевшего слоненка с его стадом | животные | Science Daily |
 | 9 | Первые успехи в лечении болезни Гентингтона | медицина | Medical Xpress |
 | 9 | Одобрена новая CAR-T-терапия для лечения множественной миеломы | медицина | N+1 |
 | 9 | Разработан новый метод диагностики редкой болезни | медицина | ТАСС |
@@ -35,6 +34,7 @@
 | 9 | В США разрешили передавать приютам товары с истекающим сроком годности | общество | Good News Network Животные |
 | 9 | Поющий курьер получил поддержку от незнакомцев после вирусного видео | общество | Good News Network |
 | 9 | Благотворители открыли бесплатный магазин игрушек для нуждающихся семей | общество | ABC Australia |
+| 8 | Найден способ лечения легочной гипертензии существующим лекарством | медицина | Medical Xpress |
 | 8 | Студентку наградили за помощь пострадавшим | общество | ТАСС |
 | 8 | Древесину превратили в прочный прозрачный материал | технологии | Science Daily |
 | 8 | Средиземноморская диета снижает риск диабета на 31% | медицина | Science Daily Здоровье |
@@ -68,31 +68,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 9 | Scientists returned an orphaned baby elephant to her family. What happened next was e | Science Daily | Трогательная история спасения животного, успех ученых. |
-| 8 | Студентку из Таганрога наградили медалью омбудсмена за помощь после атаки ВСУ | ТАСС | Трогательная история о помощи, поступок человека заслуживает внимания. |
-| 8 | NASA's Curiosity Mars rover sets record for longest-operating surface mission | Phys.org | Важное достижение в освоении космоса, рекорд долголетия марсохода. |
-| 7 | Northern Lights Photographer of the Year Winners Reveal Stunning Auroras in Unexpecte | My Modern Met | Красивые фотографии северного сияния — позитивный и визуально приятный контент д |
-| 7 | Eating less sugar early in life may protect your mental health for decades | Science Daily Здоровье | Важное исследование о здоровье, понятная польза для образа жизни. |
-| 7 | Tough, self-healing hydrogels that mimic hagfish slime could help limit flood damage | Phys.org | Технологическое изобретение, вдохновленное природой, полезно для экологии. |
-| 7 | A single-gene knockout makes lab-grown heart cells less vulnerable to T cell attack | Medical Xpress | Медицинское достижение, шаг к лечению сердечных заболеваний. |
-| 7 | A star hurtling around a black hole could reveal where Einstein’s theory breaks down | Science Daily | Научное открытие, изучение черных дыр, фундаментальная физика. |
-| 6 | How the skin's immune system finds its balance after stem cell transplantation | Medical Xpress | Медицинское открытие, понимание процессов восстановления организма. |
-| 6 | Firefighter & guide-dog raiser Soutar battles through | BBC Sport | История преодоления в спорте, победа после тяжелого матча. |
-| 5 | GPT-6.3 Astra рассчитала идеальный подъем с кровати | Hi-Tech Mail | Любопытная, но скорее развлекательная новость про ИИ, не несет глубокой пользы. |
-| 5 | Секрет мегалофобии раскрыт: ученые объяснили, почему нас пугают крупные предметы | Hi-Tech Mail | Научно-популярная заметка, любопытно, но не радостно. |
-| 4 | Which films to watch, and which to avoid, in December | ABC Australia | Нейтральная подборка фильмов, не является новостью. |
-| 4 | Ковальчук назвал неустанным внимание Путина к созданию в РФ мегаустановок | ТАСС | Корпоративная/государственная новость, канцелярит. |
-| 4 | Researcher says Anthropic runs a 'shadow company' of AI agents 10x larger than staff | Times of India | Технологическая новость, корпоративные процессы, не является событием. |
-| 3 | Texas woman says she agreed to buy $90k home in 2011; court revives her claim | Times of India | Судебная тяжба, бытовой спор, не является хорошей новостью. |
-| 3 | Who is in Ballon d'Or contention at halfway point? | BBC Sport | Спортивная аналитика, прогнозы, не является событием. |
-| 2 | Reality TV star Bam Margera arrested for suspected DUI at Florida gas station | CBC | Криминальная хроника, арест знаменитости. |
-| 2 | Васильев о том, что CAS отклонил иск СБР: «Такие понятия, как порядочность и совестли | Спортс.ру | Политика, спортивные конфликты, негатив. |
-| 2 | Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’ | Al Jazeera | Политика, конфликт, негатив. |
-| 2 | Стубб прокомментировал атаку беспилотника на Финляндию | Лента.ру | Политика, конфликт. |
-| 2 | Egypt's poverty rate rises to 36.6%, driven by high inflation: survey | Africanews | Экономический негатив, рост бедности. |
-| 2 | Бек о гендиректоре «Сибири»: «Сказал, что не будет платить мне, если снова будут проб | Спортс.ру | Скандал, конфликт в спортивном клубе. |
-| 2 | Chelsea’s Cole Palmer has home burgled during Premier League game | Al Jazeera | Криминал, ограбление. |
-| 2 | В Италии назвали важное отличие Путина от Зеленского | Лента.ру | Политика, сравнение лидеров. |
+| 10 | Kenya declared Ebola-free after 42 days with no new infections | Africanews | Отличная новость о победе над опасной болезнью. |
+| 8 | Molecular switch helps explain how lung arteries narrow in a form of pulmonary hypert | Medical Xpress | Медицинское открытие, дающее надежду на лечение болезни. |
+| 7 | Quantum interface links more than 100 atoms to one optical fiber while keeping each a | Phys.org | Важное технологическое достижение в области квантовых сетей. |
+| 7 | Exercise does not cause atrial fibrillation in men, study shows | Medical Xpress | Хорошая новость для здоровья, опровергающая миф. |
+| 6 | A simpler route to polymers that change color under mechanical force | Phys.org | Интересное технологическое изобретение. |
+| 5 | Firefighter & guide-dog raiser Soutar battles through | BBC Sport | Рядовая спортивная новость, не является выдающимся событием. |
+| 4 | You have heard of Paris, but what about France's new third most populous city Toulous | France 24 | Нейтральная статистическая новость о демографии города. |
+| 4 | A bizarre contagious cancer is spreading from fish to fish | Science Daily | Научное наблюдение за болезнью, не является радостной новостью. |
+| 3 | 'Avengers: Doomsday' mid-credits and post-credits scenes explained | Space.com | Кликбейт и обсуждение киноконтента, не является хорошей новостью. |
+| 3 | The Kobo Libra Colour is a great Kindle alternative that’s $30 off today | The Verge | Рекламная новость о скидках на гаджеты. |
+| 3 | В интернете ежедневно голосуют, какую страну стереть с карты мира. Кто выбыл 23 декаб | Hi-Tech Mail | Развлекательная вирусная игра, не является хорошей новостью. |
+| 3 | Illicit tobacco shutdown powers used for first time in Tasmania | ABC Australia | Административная мера, не является хорошей новостью. |
+| 3 | Ученые обнаружили скрытую опасность некоторых подарков | Hi-Tech Mail | Предупреждение, не является хорошей новостью. |
+| 3 | Solar at Rs 5, grid at Rs 9: The hidden catch Maharashtra's industries cannot ignore  | Times of India | Экономическая аналитика, не является хорошей новостью. |
+| 2 | Фетисов о переносе ЧМ из Германии: «А куда в Азию переносить? ИИХФ должна просчитыват | Спортс.ру | Политика и спорт в контексте конфликта, не является хорошей новостью. |
+| 2 | BJP eyes coalition in 3 Ladakh councils, claims independents’ support | Times of India | Политическая новость, не является хорошей новостью. |
+| 2 | Путин поблагодарил крупный бизнес за неформальную поддержку финансовой системы | ТАСС | Политика и бизнес-отношения, не является хорошей новостью. |
+| 2 | Президент Путин вручил Баскову орден | Лента.ру | Светская хроника, не является хорошей новостью. |
+| 2 | IBU ban on Russian athletes remains in place after CAS ruling | Al Jazeera | Спорт в контексте политического конфликта. |
+| 2 | Порье объяснил обвинения Конора в том, что жена Дастина писала ему: «Она связывалась  | Спортс.ру | Скандал, личные разборки, не является хорошей новостью. |
+| 2 | Palmer's mansion burgled during Chelsea match | BBC Sport | Криминальная хроника, не является хорошей новостью. |
+| 2 | Басков заявил, что горд получить государственную награду от президента | ТАСС | Светская хроника, не является хорошей новостью. |
+| 2 | Раскрыты планы ВСУ на праздничное перемирие | Лента.ру | Военная тема, не является хорошей новостью. |
+| 2 | Did Anglo American bosses hide the cause of Chile’s toxic river spill? | Al Jazeera | Экологическая катастрофа и уголовное дело. |
+| 2 | These maps show Putin may be wrong about Russia winning Ukraine war | ABC Australia | Военная тема, не является хорошей новостью. |
 
 </details>
 
@@ -100,39 +100,39 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Phys.org | 30 | 90 | 36 | 5 |
-| Hi-Tech Mail | 50 | 121 | 34 | 8 |
-| ТАСС | 99 | 154 | 30 | 7 |
-| Medical Xpress | 30 | 72 | 22 | 2 |
-| Times of India | 45 | 145 | 21 | 7 |
+| Phys.org | 30 | 92 | 37 | 5 |
+| Hi-Tech Mail | 50 | 123 | 34 | 8 |
+| ТАСС | 100 | 156 | 30 | 7 |
+| Medical Xpress | 30 | 74 | 24 | 2 |
+| Times of India | 42 | 147 | 21 | 7 |
 | Mongabay | 32 | 27 | 12 | 3 |
 | Good News Network | 11 | 15 | 10 | 5 |
-| Science Daily | 9 | 11 | 10 | 3 |
+| Science Daily | 9 | 12 | 10 | 4 |
 | BBC Наука | 19 | 19 | 9 | 3 |
-| ABC Australia | 25 | 74 | 9 | 4 |
-| Лента.ру | 200 | 139 | 8 | 2 |
+| ABC Australia | 25 | 76 | 9 | 4 |
+| Лента.ру | 200 | 141 | 8 | 2 |
 | Naked Science | 20 | 20 | 7 | 1 |
 | NASA | 8 | 14 | 6 | 2 |
-| France 24 | 24 | 50 | 5 | 1 |
+| France 24 | 24 | 51 | 5 | 1 |
 | Science Daily Здоровье | 5 | 4 | 4 | 0 |
 | Smithsonian | 10 | 19 | 4 | 2 |
 | My Modern Met | 10 | 18 | 4 | 3 |
 | N+1 | 10 | 16 | 3 | 0 |
-| Al Jazeera | 25 | 83 | 3 | 0 |
-| Space.com | 16 | 24 | 3 | 1 |
+| Al Jazeera | 25 | 85 | 3 | 0 |
+| Space.com | 17 | 25 | 3 | 1 |
 | Good News Network Животные | 2 | 4 | 3 | 2 |
-| BBC Sport | 39 | 103 | 3 | 0 |
-| Спортс.ру | 20 | 156 | 3 | 3 |
+| BBC Sport | 38 | 105 | 3 | 0 |
+| Спортс.ру | 20 | 158 | 3 | 3 |
 | Reasons to be Cheerful | 4 | 5 | 2 | 0 |
 | Deutsche Welle | 26 | 46 | 2 | 0 |
 | CBC | 20 | 20 | 2 | 0 |
+| Africanews | 28 | 37 | 2 | 0 |
 | ESA | 9 | 10 | 2 | 0 |
 | Good News Network Дети | 3 | 2 | 2 | 1 |
 | BBC | 25 | 49 | 1 | 0 |
 | The Japan Times | 30 | 72 | 1 | 0 |
-| Africanews | 28 | 36 | 1 | 0 |
 | Good News Network Земля | 1 | 2 | 1 | 1 |
-| The Verge | 10 | 27 | 1 | 1 |
+| The Verge | 10 | 28 | 1 | 1 |
 | The Art Newspaper | 11 | 10 | 1 | 1 |
 | Colossal | 10 | 15 | 1 | 0 |
 | Такие дела | 1 | 0 | 0 | 0 |
