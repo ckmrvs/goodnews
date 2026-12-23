@@ -1,5 +1,29 @@
 [
  {
+  "id": "https://www.abc.net.au/news/2026-12-23/qld-logan-family-earn-karate-black-belts-together/107505100",
+  "title": "Twin sisters and children earn karate black belt on same day",
+  "title_ru": "Семья из Логана одновременно получила черные пояса по карате",
+  "post": "Сестры-близнецы Кайли Шэнахан и Рене Херли, а также дети Рене сдали экзамен на мастерскую степень в один день.",
+  "summary": "There were tears of joy and relief when Logan twin sisters Kylie Shanahan and Renee Hurley and Renee's children were presented with their belts.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/cea66a148bf95f88b0e0eb10a9d1d91f?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-23/qld-logan-family-earn-karate-black-belts-together/107505100",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "спорт",
+  "score": 9.0,
+  "fingerprint": "5b1f013e1b5583a5",
+  "roots": [
+   "кара",
+   "лога",
+   "одно",
+   "полу",
+   "пояс",
+   "семь",
+   "черн"
+  ],
+  "queued_at": "2026-12-23T02:31:35+00:00"
+ },
+ {
   "id": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo#0",
   "title": "SpaceX completes first full recovery of Starship rocket",
   "title_ru": "SpaceX впервые успешно вернула обе ступени ракеты Starship",
@@ -390,6 +414,29 @@
   "queued_at": "2026-12-21T05:32:13+00:00"
  },
  {
+  "id": "https://timesofindia.indiatimes.com/science/archaeology/a-2600-year-old-gold-funerary-mask-found-in-a-warriors-grave-near-lake-ohrid-in-north-macedonia-is-unlike-any-found-before-decorated-with-patterns-instead-of-a-human-face-and-buried-with-a-helmet-shield-and-sword/articleshow/136929535.cms",
+  "title": "2,600-year-old gold funerary mask with unusual patterns found in Macedonia",
+  "title_ru": "В Македонии нашли древнюю золотую маску воина",
+  "post": "В Македонии археологи обнаружили уникальную золотую маску, датируемую VI веком до нашей эры. Находка была сделана в захоронении воина вместе с бронзовым шлемом и другим снаряжением, что делает её древнейшей среди подобных артефактов в регионе.",
+  "summary": "A faceless funerary mask was uncovered in a warrior’s sixth-century BCE grave near Lake Ohrid. The burial also held a bronze helmet, shield, sword, spears, gold ring and other military gear. Researchers date it to about 2,600 years ago, predating other known Ohrid masks. The person’s age and sex are unknown; anthropological and DNA studies are planned. The rich offerings suggest high status, but the mask’s purpose remains unclear.",
+  "image": "https://static.toiimg.com/photo/msid-136929624,imgsize-39728.cms",
+  "link": "https://timesofindia.indiatimes.com/science/archaeology/a-2600-year-old-gold-funerary-mask-found-in-a-warriors-grave-near-lake-ohrid-in-north-macedonia-is-unlike-any-found-before-decorated-with-patterns-instead-of-a-human-face-and-buried-with-a-helmet-shield-and-sword/articleshow/136929535.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "416c7aeeae2bc433",
+  "roots": [
+   "воин",
+   "древ",
+   "золо",
+   "маке",
+   "маск",
+   "нашл"
+  ],
+  "queued_at": "2026-12-23T02:31:35+00:00"
+ },
+ {
   "id": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo#2",
   "title": "SpaceX completes first full recovery of Starship rocket",
   "title_ru": "SpaceX впервые успешно вернула обе ступени ракеты Starship",
@@ -636,29 +683,6 @@
    "поль",
    "прав",
    "прив"
-  ],
-  "queued_at": "2026-12-22T22:31:36+00:00"
- },
- {
-  "id": "news717161462",
-  "title": "'Contrail predictor' could help reduce global warming from flights",
-  "title_ru": "Разработан способ снижения вреда от авиаперелетов для климата",
-  "post": "Новая система прогнозирования инверсионных следов самолетов поможет авиакомпаниям корректировать маршруты. Это позволит значительно снизить вклад авиации в глобальное потепление.",
-  "summary": "A new \"contrail predictor\" could help reduce the amount of global warming caused by air travel.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/contrail-predictor-cou.jpg",
-  "link": "https://phys.org/news/2026-12-contrail-predictor-global-flights.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "70f2900958a63f30",
-  "roots": [
-   "авиа",
-   "вред",
-   "клим",
-   "разр",
-   "сниж",
-   "спос"
   ],
   "queued_at": "2026-12-22T22:31:36+00:00"
  },
@@ -1697,6 +1721,53 @@
   "queued_at": "2026-12-21T04:02:31+00:00"
  },
  {
+  "id": "news717171482",
+  "title": "Cosmic dust's journey from near the sun to interstellar space",
+  "title_ru": "Японский спутник ASTERISC обнаружил частицы космической пыли на орбите Земли",
+  "post": "Прибор на борту аппарата зафиксировал бета-метеороиды, которые выталкиваются солнечным излучением за пределы Солнечной системы. Результаты исследования центра PERC опубликованы в журнале Advances in Space Research.",
+  "summary": "ASTERISC, the second 3U CubeSat mission of the Planetary Exploration Research Center (PERC) at Chiba Institute of Technology, successfully detected dust particles in Earth orbit using a film-type dust detector we developed. The detected particles are consistent with β-meteoroids—dust particles driven outward by solar radiation pressure and eventually ejected from the solar system. These findings have been published in Advances in Space Research.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/cosmic-dusts-journey-f.jpg",
+  "link": "https://phys.org/news/2026-12-cosmic-journey-sun-interstellar-space.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "космос",
+  "score": 7.0,
+  "fingerprint": "ac78135b811ea0b8",
+  "roots": [
+   "aste",
+   "земл",
+   "косм",
+   "обна",
+   "орби",
+   "спут",
+   "част",
+   "япон"
+  ],
+  "queued_at": "2026-12-23T02:31:35+00:00"
+ },
+ {
+  "id": "news717161521",
+  "title": "Giant Carboniferous arthropods may have arisen from a lack of predators, not an excess of oxygen",
+  "title_ru": "Ученые объяснили гигантские размеры древних насекомых",
+  "post": "Исследователи выяснили, что гигантские насекомые и членистоногие в каменноугольном периоде достигали огромных размеров не из-за высокого уровня кислорода, а из-за отсутствия крупных хищников. Это открытие меняет взгляд на эволюцию древних видов.",
+  "summary": "Millipedes larger than crocodiles (Arthropleura) and dragonflies with wingspans like those of seagulls (Meganeura) inhabited Earth between 360 million and 300 million years ago. These and other giant arthropods—ancestors of today's insects, spiders and crustaceans—did not arise because of an oxygen-rich atmosphere, as previously thought, but probably because of the absence of predators capable of hunting them. That is the conclusion of a study published in the journal Earth-Science Reviews.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/giant-carboniferous-ar.jpg",
+  "link": "https://phys.org/news/2026-12-giant-carboniferous-arthropods-arisen-lack.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "ffef3db8ea5d6743",
+  "roots": [
+   "гига",
+   "древ",
+   "насе",
+   "объя",
+   "разм"
+  ],
+  "queued_at": "2026-12-23T02:31:35+00:00"
+ },
+ {
   "id": "https://tass.ru/ekonomika/28444641",
   "title": "В Забайкалье в 2026 году открыли месторождение с запасами 37 тонн золота",
   "title_ru": "В Забайкалье открыли месторождение с запасами 37 тонн золота",
@@ -2636,71 +2707,5 @@
    "хаум"
   ],
   "queued_at": "2026-12-22T10:31:32+00:00"
- },
- {
-  "id": "https://www.thisiscolossal.com/?p=480345",
-  "title": "Guadalupe Maravilla Transforms a New York Hall into a Glowing Sanctuary for Healing",
-  "title_ru": "Гваделупе Маравилла превратил собор в Нью-Йорке в пространство для исцеления",
-  "post": "Художник разместил масштабную световую инсталляцию в готическом зале собора Святого Иоанна Богослова. Проект призван стать местом для медитации и душевного покоя в крупнейшем храме Северной Америки.",
-  "summary": "In Synod Hall at the Cathedral of St. John the Divine, an illuminated installation sprawls across the Gothic church, the largest in North America. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article Guadalupe Maravilla Transforms a New York Hall into a Glowing Sanctuary for Healing appeared first on Colossal .",
-  "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/maravilla-2.jpg",
-  "link": "https://www.thisiscolossal.com/2026/12/guadalupe-maravilla-consejos-de-las-estrellas/",
-  "source": "Colossal",
-  "lang": "en",
-  "category": "культура",
-  "score": 7.0,
-  "fingerprint": "1218c1f1d69ece2e",
-  "roots": [
-   "гвад",
-   "исце",
-   "йорк",
-   "мара",
-   "прев",
-   "прос",
-   "собо"
-  ],
-  "queued_at": "2026-12-22T10:31:32+00:00"
- },
- {
-  "id": "87e70b4a-fdea-11f1-8fca-d7472c890b4e",
-  "title": "Archaeologists in Egypt unearth new burial shaft linked to King Ramses II’s son",
-  "title_ru": "В Египте нашли гробницу сына фараона Рамсеса II",
-  "post": "В некрополе Саккара археологи обнаружили захоронение принца Хаэмуасета, сына фараона Рамсеса II. Внутри найдены древние артефакты, которые помогут лучше изучить историю семьи правителя.",
-  "summary": "Archaeologists in Egypt on Monday unveiled a new burial shaft that that belonged to Prince Khaemwaset, a son of King Ramses II at the ancient necropolis of Saqqara, south of Cairo. The shaft was found in the burial grounds of Khaemwaset’s family and includes a collection of artifacts and funerary furnishings.",
-  "image": "https://s.france24.com/media/display/d5cefe32-fde8-11f1-a14e-b345180e84f4/w:1024/p:16x9/2026-12-21T095157Z-1870977227-RC28CPA6HKHP-RTRMADP-3-EGYPT-ARCHAEOLOGY-SAQQARA.jpg",
-  "link": "https://www.france24.com/en/archaeologists-in-egypt-unearth-new-burial-shaft-linked-to-king-ramses-ii-s-son",
-  "source": "France 24",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "8e9bdf3298bc0a42",
-  "roots": [
-   "гроб",
-   "егип",
-   "нашл",
-   "рамс",
-   "фара"
-  ],
-  "queued_at": "2026-12-22T10:01:42+00:00"
- },
- {
-  "id": "https://www.smithsonianmag.com/smart-news/see-the-worlds-smallest-christmas-tree-a-single-molecule-made-of-56-atoms-that-twinkles-thanks-to-quantum-physics-180990086/",
-  "title": "See the World's Smallest Christmas Tree, a Single Molecule Made of 56 Atoms That Twinkles Thanks to Quantum Physics",
-  "title_ru": "Ученые собрали новогоднюю елку из 56 атомов",
-  "post": "Разглядеть конструкцию можно только под микроскопом. При смене напряжения в приборе молекула меняет квантовые состояния, имитируя мерцание праздничных огней.",
-  "summary": "The Christmascene molecule can only be seen with specialized tools. Changing the voltage between a microscope's tip and the structure can reveal different quantum states, which, when each is represented by a distinct color, make the tiny tree \"light up\"",
-  "image": "https://th-thumbnailer.cdn-si-edu.com/x5Omnbs-2EDacKQUukp6_62Zqe0=/420x240/filters:focal(1113x562:1114x563)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/99/94/99942fdc-ccb7-4aa3-9b47-7312a8589df1/screenshot_2026-12-18_at_14258pm.png",
-  "link": "https://www.smithsonianmag.com/smart-news/see-the-worlds-smallest-christmas-tree-a-single-molecule-made-of-56-atoms-that-twinkles-thanks-to-quantum-physics-180990086/",
-  "source": "Smithsonian",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "4d802b4ceb8802a2",
-  "roots": [
-   "атом",
-   "ново",
-   "собр"
-  ],
-  "queued_at": "2026-12-22T09:31:44+00:00"
  }
 ]
