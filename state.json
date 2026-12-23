@@ -3216,7 +3216,37 @@
   "https://tass.ru/kosmos/28439803",
   "https://lenta.ru/news/2026/12/23/rossiyane-stali-zhdat-uhudsheniya-situatsii-s-dengami/",
   "https://www.sports.ru/football/1117484773-na-sportse-vybory-luchshego-sportsmena-mira-2026-andreeva-trusova-safo.html",
-  "https://timesofindia.indiatimes.com/india/your-votes-our-rule-wont-work-bihar-rjd-chief-slams-congress-over-up-alliance-talks-with-sp/articleshow/136968055.cms"
+  "https://timesofindia.indiatimes.com/india/your-votes-our-rule-wont-work-bihar-rjd-chief-slams-congress-over-up-alliance-talks-with-sp/articleshow/136968055.cms",
+  "https://tass.ru/proisshestviya/28445113",
+  "https://tass.ru/obschestvo/28445011",
+  "https://lenta.ru/news/2026/12/23/nbc-nazvana-prichina-smerti-klinta-istvuda/",
+  "https://lenta.ru/news/2026/12/23/moskvichka-spasla-vnuchku-ot-iznasilovaniya-i-poluchila-nozhevoe-ranenie/",
+  "https://timesofindia.indiatimes.com/city/hyderabad/73-stabs-a-wifes-murder-plot-and-rs-8-lakh-deal-inside-killing-of-ex-telangana-ministers-brother/articleshow/136969612.cms",
+  "57ea329a3f1f3b13499f865de577da0c",
+  "https://tass.ru/obschestvo/28445101",
+  "https://timesofindia.indiatimes.com/india/after-16-yrs-cbi-brings-back-fugitive-from-philippines-in-rs-239-crore-nafed-scam/articleshow/136969529.cms",
+  "https://www.sports.ru/basketball/1117487075-insajder-majkl-skotto-variant-s-obmenom-rendla-na-sabonisa-v-sakrament.html",
+  "https://lenta.ru/news/2026/12/23/demokraty-vyzvali-hegseta-v-kongress-iz-za-voyny-s-iranom/",
+  "https://www.abc.net.au/news/2026-12-23/wa-government-to-buy-back-regional-freight-rail-network/107531954",
+  "https://www.aljazeera.com/?t=1797992734",
+  "https://tass.ru/nauka/28445067",
+  "https://timesofindia.indiatimes.com/technology/tech-news/how-google-is-emerging-as-nvidias-closest-challenger-in-2027-ai-chip-memory-and-why-worlds-biggest-gpu-maker-may-not-be-worried/articleshow/136968279.cms",
+  "https://www.sports.ru/football/1117487085-superkubok-saudovskoj-aravii-al-nasr-ronaldu-protiv-al-axli-sperczyana.html",
+  "https://lenta.ru/news/2026/12/23/nazvan-vozrast-obyazatelnogo-otkaza-ot-alkogolya/",
+  "https://www.abc.net.au/news/2026-12-23/queensland-police-shoot-man-allegedly-armed-with-machete/107531330",
+  "https://www.aljazeera.com/?t=1797985143",
+  "https://tass.ru/mezhdunarodnaya-panorama/28445109",
+  "https://timesofindia.indiatimes.com/technology/tech-news/silicon-valley-based-chip-companys-ceo-pleads-guilty-in-5-2-million-h-1b-visa-scam-admits-doing-fraud-with-the-companys-hr-head/articleshow/136968166.cms",
+  "https://www.sports.ru/basketball/1117487074-stiv-kerr-dzhimmi-batler-i-mozes-mudi-eshhe-daleki-ot-vozvrashheniya.html",
+  "https://lenta.ru/news/2026/12/23/stalo-izvestno-o-hitrosti-rossiyskih-voennyh-pri-shturme-pozitsiy-vsu/",
+  "https://tass.ru/nauka/28445053",
+  "https://timesofindia.indiatimes.com/city/thiruvananthapuram/an-82-year-old-keralam-man-is-promised-rs-38-5-lakh-returns-on-rs-10-lakh-insurance-policy-branch-managers-incentive-cheque-bounces-consumer-commission-orders-insurer-to-refund-rs-10-lakh-with-6-interest-and-pay-rs-50000-compensation/articleshow/136967724.cms",
+  "https://www.sports.ru/hockey/1117487068-minnesota-propustila-9-golov-v-matche-s-los-andzhelesom-povtoriv-antir.html",
+  "https://lenta.ru/news/2026/12/23/ob-yavleno-o-massirovannom-nochnom-udare-po-ob-ektam-vpk-ukrainy/",
+  "https://tass.ru/nauka/28445071",
+  "https://timesofindia.indiatimes.com/india/remarks-about-india-role-in-71-war-personal-opinion-bangladesh-speaker/articleshow/136967114.cms",
+  "https://www.sports.ru/football/1117486292-kubok-turczii-5-j-raund-fenerbaxche-razgromil-erzindzhanspor-galatasar.html",
+  "https://lenta.ru/news/2026/12/23/glava-mchs-nazval-pravila-povedeniya-pri-atake-bpla/"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -3499,7 +3529,8 @@
   "5dcc26a419865b34",
   "d4574cba4dd51be0",
   "5a4991f1d11103d8",
-  "7451a0f296b0ca78"
+  "7451a0f296b0ca78",
+  "64d6b8b4b69afb12"
  ],
  "published": [
   {
@@ -5237,6 +5268,14 @@
    "score": 8.0,
    "category": "технологии",
    "at": "2026-12-23T05:01:49+00:00"
+  },
+  {
+   "title": "В Кириллове восстановили редкую старопечатную Библию",
+   "link": "https://tass.ru/kultura/28444949",
+   "source": "ТАСС",
+   "score": 8.0,
+   "category": "культура",
+   "at": "2026-12-23T05:31:42+00:00"
   }
  ],
  "published_roots": [
@@ -7604,9 +7643,16 @@
    "свет",
    "сиэт",
    "упра"
+  ],
+  [
+   "библ",
+   "восс",
+   "кири",
+   "редк",
+   "стар"
   ]
  ],
- "last_category": "технологии",
+ "last_category": "культура",
  "served": {
   "Smithsonian": "2026-12-22T21:31:52+00:00",
   "My Modern Met": "2026-12-22T20:31:27+00:00",
@@ -7616,27 +7662,27 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-22T10:31:32+00:00",
   "Colossal": "2026-12-22T19:31:39+00:00",
-  "ТАСС": "2026-12-23T05:01:44+00:00",
-  "Лента.ру": "2026-12-23T05:01:44+00:00",
-  "Hi-Tech Mail": "2026-12-23T03:32:23+00:00",
-  "Спортс.ру": "2026-12-23T05:01:44+00:00",
+  "ТАСС": "2026-12-23T05:31:39+00:00",
+  "Лента.ру": "2026-12-23T05:31:39+00:00",
+  "Hi-Tech Mail": "2026-12-23T05:31:39+00:00",
+  "Спортс.ру": "2026-12-23T05:31:39+00:00",
   "Reasons to be Cheerful": "2026-12-22T09:31:44+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
   "France 24": "2026-12-23T03:32:23+00:00",
-  "Times of India": "2026-12-23T05:01:44+00:00",
+  "Times of India": "2026-12-23T05:31:39+00:00",
   "Phys.org": "2026-12-23T05:01:44+00:00",
   "Medical Xpress": "2026-12-23T01:01:57+00:00",
   "Naked Science": "2026-12-23T04:31:39+00:00",
   "Good News Network": "2026-12-22T20:01:45+00:00",
   "BBC": "2026-12-22T22:01:46+00:00",
   "BBC Наука": "2026-12-23T02:01:54+00:00",
-  "Al Jazeera": "2026-12-23T05:01:44+00:00",
+  "Al Jazeera": "2026-12-23T05:31:39+00:00",
   "Deutsche Welle": "2026-12-23T04:31:39+00:00",
   "BBC Sport": "2026-12-23T02:01:54+00:00",
   "N+1": "2026-12-22T20:01:45+00:00",
   "CBC": "2026-12-23T02:01:54+00:00",
-  "ABC Australia": "2026-12-23T05:01:44+00:00",
+  "ABC Australia": "2026-12-23T05:31:39+00:00",
   "The Japan Times": "2026-12-23T05:01:44+00:00",
   "Africanews": "2026-12-22T22:31:36+00:00",
   "Science Daily": "2026-12-22T19:01:42+00:00",
@@ -7812,7 +7858,7 @@
     "good": 2
    },
    "Спортс.ру": {
-    "seen": 32,
+    "seen": 37,
     "good": 3
    },
    "BBC Наука": {
@@ -7821,18 +7867,18 @@
     "posted": 2
    },
    "ТАСС": {
-    "seen": 36,
-    "good": 6,
-    "posted": 1
+    "seen": 41,
+    "good": 9,
+    "posted": 2
    },
    "Лента.ру": {
-    "seen": 31,
+    "seen": 36,
     "good": 2,
     "posted": 1
    },
    "Times of India": {
-    "seen": 35,
-    "good": 8,
+    "seen": 40,
+    "good": 9,
     "posted": 1
    },
    "Phys.org": {
@@ -7845,17 +7891,17 @@
     "good": 1
    },
    "Hi-Tech Mail": {
-    "seen": 10,
+    "seen": 11,
     "good": 2,
     "posted": 2
    },
    "ABC Australia": {
-    "seen": 23,
+    "seen": 25,
     "good": 2,
     "posted": 1
    },
    "Al Jazeera": {
-    "seen": 11
+    "seen": 13
    },
    "France 24": {
     "seen": 4

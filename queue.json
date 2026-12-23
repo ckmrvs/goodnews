@@ -23,6 +23,28 @@
   "queued_at": "2026-12-23T04:31:39+00:00"
  },
  {
+  "id": "https://tass.ru/nauka/28445053",
+  "title": "Разработан новый метод диагностики редкой болезни, грозящей бесплодием",
+  "title_ru": "Разработан новый метод диагностики редкой болезни",
+  "post": "Российские специалисты разработали высокоточный метод диагностики редкого генетического заболевания, которое может привести к бесплодию. Новый подход показал лучшие результаты, чем существующие мировые аналоги.",
+  "summary": "Подход Медико-генетического научного центра превзошел мировые аналоги, сообщили в Минобрнауки",
+  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261223/9669975.jpg",
+  "link": "https://tass.ru/nauka/28445053",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "846280acb72e4af4",
+  "roots": [
+   "боле",
+   "диаг",
+   "мето",
+   "разр",
+   "редк"
+  ],
+  "queued_at": "2026-12-23T05:31:39+00:00"
+ },
+ {
   "id": "https://timesofindia.indiatimes.com/world/us/meet-kyla-guru-the-24-year-old-indian-origin-tech-leader-in-san-francisco-who-started-a-cybersecurity-nonprofit-at-14-it-has-taught-30000-students-and-she-has-earned-a-place-on-the-forbes-30-under-30-list/articleshow/136944487.cms",
   "title": "Indian-origin tech leader, 24, makes Forbes 30 Under 30 after training",
   "title_ru": "24-летняя основательница образовательного проекта вошла в список Forbes",
@@ -369,6 +391,29 @@
   "queued_at": "2026-12-21T05:32:13+00:00"
  },
  {
+  "id": "https://tass.ru/obschestvo/28445101",
+  "title": "В Улан-Удэ наградили четырех помогавших спасать пациентов из горящей больницы",
+  "title_ru": "В Улан-Удэ наградили героев, спасавших пациентов из горящей больницы",
+  "post": "Четверо неравнодушных жителей Улан-Удэ помогали эвакуировать пациентов из горящего здания больницы. Они выносили людей на руках и помогали размещать их в транспорте до прибытия экстренных служб.",
+  "summary": "Они выносили больных, вытаскивали вещи, сажали людей в автобусы, рассказал мэр Игорь Шутенков",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28445101",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "ff2e2fda170a7601",
+  "roots": [
+   "боль",
+   "геро",
+   "горя",
+   "нагр",
+   "паци",
+   "спас"
+  ],
+  "queued_at": "2026-12-23T05:31:39+00:00"
+ },
+ {
   "id": "https://timesofindia.indiatimes.com/sports/chess/no-godfather-no-grandmaster-title-how-an-andhra-father-went-from-chess-novice-to-coaching-some-of-indias-sharpest-minds/articleshow/136967827.cms",
   "title": "No godfather, no GM tag: How Andhra father became coach of India's sharpest minds",
   "title_ru": "Индийский инженер стал успешным тренером по шахматам",
@@ -436,28 +481,6 @@
    "экск"
   ],
   "queued_at": "2026-12-23T05:01:44+00:00"
- },
- {
-  "id": "https://tass.ru/kultura/28444949",
-  "title": "В Кириллове восстановили за 17 лет рассыпающуюся старопечатную Библию",
-  "title_ru": "В Кириллове восстановили редкую старопечатную Библию",
-  "post": "На восстановление уникального издания ушло 17 лет. Специалисты бережно укрепили страницы и восстановили переплет, чтобы сохранить памятник книжного искусства для будущих поколений.",
-  "summary": "",
-  "image": "",
-  "link": "https://tass.ru/kultura/28444949",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "культура",
-  "score": 8.0,
-  "fingerprint": "64d6b8b4b69afb12",
-  "roots": [
-   "библ",
-   "восс",
-   "кири",
-   "редк",
-   "стар"
-  ],
-  "queued_at": "2026-12-23T04:31:39+00:00"
  },
  {
   "id": "https://tass.ru/kultura/28444863",
@@ -1812,6 +1835,53 @@
   "queued_at": "2026-12-21T04:02:31+00:00"
  },
  {
+  "id": "https://timesofindia.indiatimes.com/city/thiruvananthapuram/an-82-year-old-keralam-man-is-promised-rs-38-5-lakh-returns-on-rs-10-lakh-insurance-policy-branch-managers-incentive-cheque-bounces-consumer-commission-orders-insurer-to-refund-rs-10-lakh-with-6-interest-and-pay-rs-50000-compensation/articleshow/136967724.cms",
+  "title": "Keralam man gets Rs 10 lakh refund, Rs 50,000 compensation over mis-sold policy",
+  "title_ru": "Житель Кералы отсудил у страховой компании 10 лакхов и компенсацию",
+  "post": "82-летний мужчина доказал, что менеджер ввел его в заблуждение при продаже полиса для внука. Комиссия по защите прав потребителей обязала страховщика вернуть всю сумму взноса и выплатить 50 тысяч рупий за нарушение правил торговли.",
+  "summary": "An 82-year-old man received relief after investing ₹10 lakh in a policy for his grandson. He alleged the manager promised two premiums and ₹38.5 lakh in returns after five years. The insurer denied allegations, saying the policy required ten years’ premiums and lapsed after non-payment. The commission cited the cheque and held the insurer liable for mis-selling, violating consumer protections.",
+  "image": "https://static.toiimg.com/photo/msid-136967831,imgsize-167634.cms",
+  "link": "https://timesofindia.indiatimes.com/city/thiruvananthapuram/an-82-year-old-keralam-man-is-promised-rs-38-5-lakh-returns-on-rs-10-lakh-insurance-policy-branch-managers-incentive-cheque-bounces-consumer-commission-orders-insurer-to-refund-rs-10-lakh-with-6-interest-and-pay-rs-50000-compensation/articleshow/136967724.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "716304d0f02a8f39",
+  "roots": [
+   "жите",
+   "кера",
+   "комп",
+   "лакх",
+   "отсу",
+   "стра"
+  ],
+  "queued_at": "2026-12-23T05:31:39+00:00"
+ },
+ {
+  "id": "https://tass.ru/nauka/28445071",
+  "title": "Найден способ улучшить горение угля с помощью отходов металлургии",
+  "title_ru": "Найден способ улучшить горение угля с помощью отходов металлургии",
+  "post": "Российские исследователи нашли способ сделать сжигание угля более эффективным с помощью металлургических отходов. Добавка ускоряет процесс воспламенения и снижает количество вредных несгоревших остатков.",
+  "summary": "Добавка ускоряет воспламенение топлива и снижает содержание несгоревших веществ, сообщили в Минобрнауки",
+  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261223/9669967.jpg",
+  "link": "https://tass.ru/nauka/28445071",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "8dcf476d30574c50",
+  "roots": [
+   "горе",
+   "мета",
+   "найд",
+   "отхо",
+   "помо",
+   "спос",
+   "улуч"
+  ],
+  "queued_at": "2026-12-23T05:31:39+00:00"
+ },
+ {
   "id": "news717065581",
   "title": "Room-temperature process converts surplus sulfur into polymers without a catalyst",
   "title_ru": "Найден экологичный способ переработки серы в полимеры",
@@ -2641,75 +2711,5 @@
    "теле"
   ],
   "queued_at": "2026-12-22T16:31:40+00:00"
- },
- {
-  "id": "http://www.africanews.com/2026/12/22/in-nigeria-lagos-residents-embrace-christmas-spirit-despite-economic-struggles/",
-  "title": "In Nigeria, Lagos residents embrace Christmas spirit despite economic struggles",
-  "title_ru": "Жители Лагоса создали праздничную атмосферу вопреки экономическим трудностям",
-  "post": "Жители Лагоса украсили город к Рождеству, несмотря на экономические сложности. Праздничная атмосфера помогает горожанам отвлечься от повседневных проблем и поддержать друг друга.",
-  "summary": "Lagos has fully entered the holiday season, with Christmas decorations transforming the city and offering some respite to residents grappling with economic difficulties.",
-  "image": "http://images.euronews.com/articles/stories/10/04/51/12/640x360_cmsv2_95a33ce4-06c7-51d1-8404-d5725056e3b2-10045112.jpg?1797938794",
-  "link": "http://www.africanews.com/2026/12/22/in-nigeria-lagos-residents-embrace-christmas-spirit-despite-economic-struggles/",
-  "source": "Africanews",
-  "lang": "en",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "36092779c0387bb4",
-  "roots": [
-   "атмо",
-   "вопр",
-   "жите",
-   "лаго",
-   "праз",
-   "созд",
-   "труд",
-   "экон"
-  ],
-  "queued_at": "2026-12-22T16:31:40+00:00"
- },
- {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
-  "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-  "title_ru": "Морские организмы могут помочь в борьбе со старением мозга",
-  "post": "Ученые обнаружили, что вещества из морских асцидий помогают улучшить память и стимулируют рост волос у подопытных мышей. Это открытие может стать основой для новых методов борьбы с возрастными изменениями мозга.",
-  "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "3027a0f1f3036f07",
-  "roots": [
-   "борь",
-   "могу",
-   "мозг",
-   "морс",
-   "орга",
-   "помо",
-   "стар"
-  ],
-  "queued_at": "2026-12-22T16:01:48+00:00"
- },
- {
-  "id": "https://news.mongabay.com/?p=340210",
-  "title": "From fishing to cleaning rivers: How pollution changed lives of Pune fisherfolk",
-  "title_ru": "Индийские рыбаки спасли загрязненную реку",
-  "post": "Рыбаки из индийского города Пуна сменили привычный промысел на очистку местной реки от мусора. Их инициатива помогла восстановить экосистему водоема, который раньше страдал от сильного загрязнения.",
-  "summary": "One afternoon in Pune, a city in India’s Maharashtra state, a group of fishers along the Pawna riverside worked together beside the water, though this time they were not fishing. The Pawna River is an upstream tributary of the Mula River, which then joins the Mutha River to form the Mula-Mutha River. As the city’s […]",
-  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18130052/Rajesh_going_to_middle_river_for_cleaning-768x512.jpg",
-  "link": "https://news.mongabay.com/2026/12/from-fishing-to-cleaning-rivers-how-pollution-changed-lives-of-pune-fisherfolk/",
-  "source": "Mongabay",
-  "lang": "en",
-  "category": "природа",
-  "score": 7.0,
-  "fingerprint": "72eb1f385bcd3afb",
-  "roots": [
-   "загр",
-   "инди",
-   "рыба",
-   "спас"
-  ],
-  "queued_at": "2026-12-22T16:01:48+00:00"
  }
 ]
