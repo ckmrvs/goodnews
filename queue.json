@@ -204,27 +204,6 @@
   "queued_at": "2026-12-22T10:31:32+00:00"
  },
  {
-  "id": "https://www.bbc.co.uk/news/articles/c6ly7yg24ddwo#1",
-  "title": "Beavers return to Castle Howard estate",
-  "title_ru": "Бобры вернулись в поместье Касл-Ховард",
-  "post": "Семья бобров — мама и трое детенышей — успешно переселена в поместье Касл-Ховард. Животных привезли из Шотландии, чтобы они помогли восстановить местную экосистему.",
-  "summary": "The mother and three kits have been transported from Scotland.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/ad8bdd60-fd33-11f1-bbf3-2f61110603a9.jpg",
-  "link": "https://www.bbc.co.uk/news/articles/c6ly7yg24ddwo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Наука",
-  "lang": "en",
-  "category": "животные",
-  "score": 9.0,
-  "fingerprint": "1f4a2f0ee9db9c5d",
-  "roots": [
-   "бобр",
-   "верн",
-   "поме",
-   "хова"
-  ],
-  "queued_at": "2026-12-22T10:31:32+00:00"
- },
- {
   "id": "https://www.goodnewsnetwork.org/?p=244952",
   "title": "Congress Clears Way for Pet Shelters to Receive Donations That Would Otherwise Be Thrown Out",
   "title_ru": "В США разрешили передавать приютам товары с истекающим сроком годности",
@@ -2709,5 +2688,24 @@
    "черв"
   ],
   "queued_at": "2026-12-21T22:32:15+00:00"
+ },
+ {
+  "id": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo#0",
+  "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
+  "title_ru": "Лучшие погодные фото 2026 года",
+  "post": "BBC Weather Watchers поделились впечатляющими снимками, сделанными в уходящем году. В подборку попали редкие атмосферные явления, включая двойные радуги и яркие метеорные потоки.",
+  "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c4a/live/db051d00-f87a-11f1-8602-43a0ec90194e.jpg",
+  "link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Наука",
+  "lang": "en",
+  "category": "природа",
+  "score": 7.0,
+  "fingerprint": "aea89c8aeede8e51",
+  "roots": [
+   "лучш",
+   "пого"
+  ],
+  "queued_at": "2026-12-23T00:31:32+00:00"
  }
 ]

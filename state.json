@@ -2928,7 +2928,34 @@
   "https://www.sports.ru/football/1117486544-laczio-v-6-j-raz-vyigral-superkubok-italii-bolshe-pobed-tolko-u-yuvent.html",
   "https://tass.ru/mezhdunarodnaya-panorama/28444489",
   "https://lenta.ru/news/2026/12/23/turnoff/",
-  "https://www.abc.net.au/news/2026-12-23/meet-the-givers-who-love-helping-others/107526816"
+  "https://www.abc.net.au/news/2026-12-23/meet-the-givers-who-love-helping-others/107526816",
+  "https://tass.ru/proisshestviya/28444535",
+  "https://www.aljazeera.com/?t=1797975763",
+  "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo#3",
+  "https://www.sports.ru/basketball/1117475828-orlando-sharlott-vo-skolko-i-gde-smotret-translyacziyu-matcha-nba-2026.html",
+  "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo#0",
+  "https://tass.ru/mezhdunarodnaya-panorama/28444549",
+  "https://lenta.ru/news/2026/12/23/long-rossiya-otkryta-v-kremle-ozvuchili-ozhidaniya-ot-peregovorov-po-ukraine/",
+  "https://timesofindia.indiatimes.com/technology/tech-news/cheating-hiding-evidence-and-more-how-anthropics-ai-agents-misled-their-creators-more-than-the-company-realised/articleshow/136965756.cms",
+  "news717162421",
+  "news717155596",
+  "b7f839a5070f09b4153a10050527e745",
+  "https://www.abc.net.au/news/2026-12-23/qld-ipswich-drug-bust-operation/107531102",
+  "https://www.aljazeera.com/?t=1797957732",
+  "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo#7",
+  "https://www.sports.ru/hockey/1117486115-dallas-kalgari-smotret-onlajn-pryamuyu-translyacziyu-matcha-23-dekabry.html",
+  "https://tass.ru/obschestvo/28444547",
+  "https://lenta.ru/news/2026/12/23/gubernator-rossiyskogo-regiona-soobschil-o-popadanii-pod-ataki-vsu/",
+  "https://timesofindia.indiatimes.com/world/middle-east/best-friend-of-israel-eisenkot-praises-trump-after-first-meeting-at-mar-a-lago/articleshow/136965752.cms",
+  "news717162961",
+  "news717163131",
+  "5e38d76c8a320a269566073cc6caf7f4",
+  "https://www.abc.net.au/news/2026-12-23/woodside-ships-first-gas-from-scarborough-project/107356588",
+  "https://www.aljazeera.com/?t=1797946747",
+  "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo#7",
+  "https://tass.ru/proisshestviya/28444543",
+  "https://lenta.ru/news/2026/12/23/muzhchin-predosteregli-ot-rasprostranennoy-oshibki-vo-vremya-intimnoy-gigieny/",
+  "https://timesofindia.indiatimes.com/world/us/philip-glass-who-composed-music-for-the-truman-show-stopped-paying-his-longtime-producer-and-a-colleague-under-a-2002-consulting-deal-new-york-appeal-judges-have-now-upheld-a-1-08-million-judgment-against-his-side/articleshow/136925541.cms"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -3201,7 +3228,8 @@
   "bb7ff9676ec831c3",
   "ba7707a2f6a779b2",
   "6b198bd9847ba7d8",
-  "5ba2c8be1830a64b"
+  "5ba2c8be1830a64b",
+  "1f4a2f0ee9db9c5d"
  ],
  "published": [
   {
@@ -4859,6 +4887,14 @@
    "score": 9.0,
    "category": "общество",
    "at": "2026-12-22T23:59:18+00:00"
+  },
+  {
+   "title": "Бобры вернулись в поместье Касл-Ховард",
+   "link": "https://www.bbc.co.uk/news/articles/c6ly7yg24ddwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Наука",
+   "score": 9.0,
+   "category": "животные",
+   "at": "2026-12-23T00:31:35+00:00"
   }
  ],
  "published_roots": [
@@ -7151,9 +7187,15 @@
    "собр",
    "учит",
    "школ"
+  ],
+  [
+   "бобр",
+   "верн",
+   "поме",
+   "хова"
   ]
  ],
- "last_category": "общество",
+ "last_category": "животные",
  "served": {
   "Smithsonian": "2026-12-22T21:31:52+00:00",
   "My Modern Met": "2026-12-22T20:31:27+00:00",
@@ -7163,27 +7205,27 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-22T10:31:32+00:00",
   "Colossal": "2026-12-22T19:31:39+00:00",
-  "ТАСС": "2026-12-22T23:59:16+00:00",
-  "Лента.ру": "2026-12-22T23:59:16+00:00",
-  "Hi-Tech Mail": "2026-12-22T23:59:16+00:00",
-  "Спортс.ру": "2026-12-22T23:59:16+00:00",
+  "ТАСС": "2026-12-23T00:31:32+00:00",
+  "Лента.ру": "2026-12-23T00:31:32+00:00",
+  "Hi-Tech Mail": "2026-12-23T00:31:32+00:00",
+  "Спортс.ру": "2026-12-23T00:31:32+00:00",
   "Reasons to be Cheerful": "2026-12-22T09:31:44+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
   "France 24": "2026-12-22T22:01:46+00:00",
-  "Times of India": "2026-12-22T23:59:16+00:00",
-  "Phys.org": "2026-12-22T23:59:16+00:00",
-  "Medical Xpress": "2026-12-22T23:59:16+00:00",
+  "Times of India": "2026-12-23T00:31:32+00:00",
+  "Phys.org": "2026-12-23T00:31:32+00:00",
+  "Medical Xpress": "2026-12-23T00:31:32+00:00",
   "Naked Science": "2026-12-22T20:01:45+00:00",
   "Good News Network": "2026-12-22T20:01:45+00:00",
   "BBC": "2026-12-22T22:01:46+00:00",
-  "BBC Наука": "2026-12-22T22:01:46+00:00",
-  "Al Jazeera": "2026-12-22T23:59:16+00:00",
+  "BBC Наука": "2026-12-23T00:31:32+00:00",
+  "Al Jazeera": "2026-12-23T00:31:32+00:00",
   "Deutsche Welle": "2026-12-22T22:31:36+00:00",
-  "BBC Sport": "2026-12-22T23:59:16+00:00",
+  "BBC Sport": "2026-12-23T00:31:32+00:00",
   "N+1": "2026-12-22T20:01:45+00:00",
   "CBC": "2026-12-22T23:31:29+00:00",
-  "ABC Australia": "2026-12-22T23:59:16+00:00",
+  "ABC Australia": "2026-12-23T00:31:32+00:00",
   "The Japan Times": "2026-12-22T22:01:46+00:00",
   "Africanews": "2026-12-22T22:31:36+00:00",
   "Science Daily": "2026-12-22T19:01:42+00:00",
@@ -7351,6 +7393,43 @@
    "Science Daily Здоровье": {
     "seen": 1,
     "good": 1
+   }
+  },
+  "2026-12-23": {
+   "BBC Sport": {
+    "seen": 3
+   },
+   "Спортс.ру": {
+    "seen": 2
+   },
+   "BBC Наука": {
+    "seen": 1,
+    "good": 1,
+    "posted": 1
+   },
+   "ТАСС": {
+    "seen": 3
+   },
+   "Лента.ру": {
+    "seen": 3
+   },
+   "Times of India": {
+    "seen": 3
+   },
+   "Phys.org": {
+    "seen": 2
+   },
+   "Medical Xpress": {
+    "seen": 2
+   },
+   "Hi-Tech Mail": {
+    "seen": 2
+   },
+   "ABC Australia": {
+    "seen": 2
+   },
+   "Al Jazeera": {
+    "seen": 2
    }
   }
  },
