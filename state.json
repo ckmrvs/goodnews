@@ -3749,7 +3749,37 @@
   "https://www.bbc.co.uk/news/articles/cmn88je29wv5o#3",
   "https://www.smithsonianmag.com/arts-culture/we-asked-some-big-fans-its-wonderful-lie-what-it-would-be-like-if-movie-never-existed-180990098/",
   "news717223695",
-  "https://www.theverge.com/?p=1060464"
+  "https://www.theverge.com/?p=1060464",
+  "https://tass.ru/proisshestviya/28447499",
+  "https://tass.ru/proisshestviya/28447439",
+  "https://lenta.ru/news/2026/12/23/rossiyskiy-pensioner-dva-goda-nasiloval-maloletnyuyu-padcheritsu/",
+  "https://lenta.ru/news/2026/12/23/semero-turistov-iz-indii-na-rossiyskom-kurorte-rasprostranyali-narkotiki/",
+  "news717227416",
+  "dataobject_161856",
+  "7241c859daea745be31a898fcd4a6106",
+  "https://www.sports.ru/figure-skating/1117488230-ilya-averbux-nadeyus-uchastie-v-ledovom-spektakle-pomozhet-petrosyan-v.html",
+  "https://tass.ru/obschestvo/28447447",
+  "https://www.aljazeera.com/?t=1798027507",
+  "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo#3",
+  "https://www.smithsonianmag.com/history/robert-eggers-werwulf-is-the-filmmakers-darkest-horror-movie-yet-before-you-see-it-catch-up-on-the-cultural-history-of-werewolves-180990077/",
+  "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/fined-handed-a-demerit-point-why-naman-dhir-was-penalised-after-indias-1st-t20i-win-vs-sri-lanka/articleshow/136984757.cms",
+  "news717228017",
+  "https://lenta.ru/news/2026/12/23/hanretti-otsenil-proizvolnuyu-programmu-trusovoy/",
+  "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-all-1573-rdf",
+  "news717227294",
+  "7c45d0fa-fed5-11f1-8ab7-25cf1fc35430",
+  "27bca317d34598183736a4bad01da5b9",
+  "https://www.sports.ru/football/1117488212-enrike-o-zayavleniyax-reala-pro-barsu-i-sudej-esli-oni-ploxo-o-nas-gov.html",
+  "https://tass.ru/mezhdunarodnaya-panorama/28447483",
+  "https://www.aljazeera.com/?t=1798030308",
+  "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo#5",
+  "https://www.smithsonianmag.com/travel/these-15-joyful-photos-winter-wonderlands-family-traditions-will-put-you-in-holiday-spirit-180987891/",
+  "https://timesofindia.indiatimes.com/city/mumbai/bring-in-tukaram-mundhe-and-everything-will-be-sorted-bombay-high-court-tells-bmc-chief-to-get-tough-on-citys-garbage-crisis/articleshow/136984678.cms",
+  "news717166337",
+  "https://lenta.ru/news/2026/12/23/rossiyanam-dali-neuteshitelnyy-prognoz-po-tsenam-na-shaurmu/",
+  "https://www.dw.com/en/german-cities-turn-to-controversial-tax-to-bolster-budgets/a-80247514?maca=en-rss-en-all-1573-rdf",
+  "news717226517",
+  "a166c6f2-fec9-11f1-bae6-ed5a7c10e3aa"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -4049,7 +4079,8 @@
   "4fa38b9cf008dc1e",
   "f4fab6be4f1edbe7",
   "edecb19bc1e5b8d9",
-  "ed87562c1147f9a8"
+  "ed87562c1147f9a8",
+  "2a649f1f0fbc1981"
  ],
  "published": [
   {
@@ -6161,6 +6192,15 @@
    "score": 9.0,
    "category": "общество",
    "at": "2026-12-23T13:31:21+00:00"
+  },
+  {
+   "title": "Девятилетний мальчик отказался от подарков ради спасения собак",
+   "post": "Девятилетний мальчик попросил подарить ему на день рождения не игрушки, а деньги для приюта. На эти средства была создана организация, которая помогает собакам найти новый дом, а сам ребенок теперь помогает ухаживать за питомцами.",
+   "link": "https://timesofindia.indiatimes.com/world/us/a-west-virginia-boy-asked-for-animal-shelter-donations-instead-of-presents-on-his-ninth-birthday-the-rescue-his-mother-founded-has-now-saved-four-dogs-facing-euthanasia-including-one-it-had-rehomed-before/articleshow/136914643.cms",
+   "source": "Times of India",
+   "score": 9.0,
+   "category": "животные",
+   "at": "2026-12-23T14:01:56+00:00"
   }
  ],
  "published_roots": [
@@ -8662,11 +8702,19 @@
    "летн",
    "подр",
    "спор"
+  ],
+  [
+   "девя",
+   "маль",
+   "отка",
+   "пода",
+   "соба",
+   "спас"
   ]
  ],
- "last_category": "общество",
+ "last_category": "животные",
  "served": {
-  "Smithsonian": "2026-12-23T13:31:16+00:00",
+  "Smithsonian": "2026-12-23T14:01:53+00:00",
   "My Modern Met": "2026-12-22T20:31:27+00:00",
   "The Art Newspaper": "2026-12-23T10:31:31+00:00",
   "Mongabay": "2026-12-23T11:01:46+00:00",
@@ -8674,24 +8722,24 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-23T09:32:44+00:00",
   "Colossal": "2026-12-22T19:31:39+00:00",
-  "ТАСС": "2026-12-23T13:31:16+00:00",
-  "Лента.ру": "2026-12-23T13:31:16+00:00",
-  "Hi-Tech Mail": "2026-12-23T13:31:16+00:00",
-  "Спортс.ру": "2026-12-23T13:31:16+00:00",
+  "ТАСС": "2026-12-23T14:01:53+00:00",
+  "Лента.ру": "2026-12-23T14:01:53+00:00",
+  "Hi-Tech Mail": "2026-12-23T14:01:53+00:00",
+  "Спортс.ру": "2026-12-23T14:01:53+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
-  "ESA": "2026-12-22T12:01:41+00:00",
-  "France 24": "2026-12-23T13:31:16+00:00",
-  "Times of India": "2026-12-23T13:31:16+00:00",
-  "Phys.org": "2026-12-23T13:31:16+00:00",
-  "Medical Xpress": "2026-12-23T13:31:16+00:00",
+  "ESA": "2026-12-23T14:01:53+00:00",
+  "France 24": "2026-12-23T14:01:53+00:00",
+  "Times of India": "2026-12-23T14:01:53+00:00",
+  "Phys.org": "2026-12-23T14:01:53+00:00",
+  "Medical Xpress": "2026-12-23T14:01:53+00:00",
   "Naked Science": "2026-12-23T13:01:40+00:00",
   "Good News Network": "2026-12-23T13:01:40+00:00",
   "BBC": "2026-12-23T11:31:37+00:00",
   "BBC Наука": "2026-12-23T06:33:00+00:00",
-  "Al Jazeera": "2026-12-23T13:31:16+00:00",
-  "Deutsche Welle": "2026-12-23T13:31:16+00:00",
-  "BBC Sport": "2026-12-23T13:31:16+00:00",
+  "Al Jazeera": "2026-12-23T14:01:53+00:00",
+  "Deutsche Welle": "2026-12-23T14:01:53+00:00",
+  "BBC Sport": "2026-12-23T14:01:53+00:00",
   "N+1": "2026-12-23T13:01:40+00:00",
   "CBC": "2026-12-23T10:31:31+00:00",
   "ABC Australia": "2026-12-23T13:31:16+00:00",
@@ -8866,11 +8914,11 @@
   },
   "2026-12-23": {
    "BBC Sport": {
-    "seen": 44,
+    "seen": 46,
     "good": 3
    },
    "Спортс.ру": {
-    "seen": 82,
+    "seen": 84,
     "good": 3,
     "posted": 2
    },
@@ -8880,31 +8928,31 @@
     "posted": 3
    },
    "ТАСС": {
-    "seen": 85,
+    "seen": 87,
     "good": 18,
     "posted": 4
    },
    "Лента.ру": {
-    "seen": 78,
+    "seen": 80,
     "good": 3,
     "posted": 2
    },
    "Times of India": {
-    "seen": 81,
+    "seen": 83,
     "good": 18,
-    "posted": 3
+    "posted": 4
    },
    "Phys.org": {
-    "seen": 33,
+    "seen": 35,
     "good": 13,
     "posted": 2
    },
    "Medical Xpress": {
-    "seen": 13,
+    "seen": 15,
     "good": 2
    },
    "Hi-Tech Mail": {
-    "seen": 47,
+    "seen": 49,
     "good": 14,
     "posted": 4
    },
@@ -8914,18 +8962,19 @@
     "posted": 3
    },
    "Al Jazeera": {
-    "seen": 32
+    "seen": 34,
+    "good": 1
    },
    "France 24": {
-    "seen": 15,
-    "good": 1
+    "seen": 17,
+    "good": 2
    },
    "The Japan Times": {
     "seen": 46,
     "good": 1
    },
    "Deutsche Welle": {
-    "seen": 12,
+    "seen": 14,
     "good": 1
    },
    "CBC": {
@@ -8981,7 +9030,11 @@
     "good": 1
    },
    "Smithsonian": {
-    "seen": 3
+    "seen": 5,
+    "good": 1
+   },
+   "ESA": {
+    "seen": 1
    }
   }
  },

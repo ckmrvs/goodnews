@@ -311,30 +311,6 @@
   "checked": true
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/a-west-virginia-boy-asked-for-animal-shelter-donations-instead-of-presents-on-his-ninth-birthday-the-rescue-his-mother-founded-has-now-saved-four-dogs-facing-euthanasia-including-one-it-had-rehomed-before/articleshow/136914643.cms",
-  "title": "West Virginia boy, 9, skips birthday gifts to help shelter save four dogs",
-  "title_ru": "Девятилетний мальчик отказался от подарков ради спасения собак",
-  "post": "Девятилетний мальчик попросил подарить ему на день рождения не игрушки, а деньги для приюта. На эти средства была создана организация, которая помогает собакам найти новый дом, а сам ребенок теперь помогает ухаживать за питомцами.",
-  "summary": "Reston asked his mother to direct his ninth-birthday money to animal shelters instead of receiving presents. His request encouraged Sydney Cavender to establish Two Hearts Four Paws Rescue on January 1, 2026. The organisation uses foster homes to care for dogs, while Reston helps walk, train and comfort them. The rescue recently helped four dogs facing euthanasia at a Wyoming County shelter, and all found foster homes.",
-  "image": "https://static.toiimg.com/photo/msid-136916021,imgsize-116920.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/a-west-virginia-boy-asked-for-animal-shelter-donations-instead-of-presents-on-his-ninth-birthday-the-rescue-his-mother-founded-has-now-saved-four-dogs-facing-euthanasia-including-one-it-had-rehomed-before/articleshow/136914643.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "животные",
-  "score": 9.0,
-  "fingerprint": "2a649f1f0fbc1981",
-  "roots": [
-   "девя",
-   "маль",
-   "отка",
-   "пода",
-   "соба",
-   "спас"
-  ],
-  "queued_at": "2026-12-22T03:02:47+00:00",
-  "checked": true
- },
- {
   "id": "https://www.abc.net.au/news/2026-12-21/bomaderry-christmas-toy-drive/107518104",
   "title": "Giving the gift of 'dignity' to families in need over Christmas",
   "title_ru": "Благотворители открыли бесплатный магазин игрушек для нуждающихся семей",
@@ -1793,6 +1769,50 @@
   "checked": true
  },
  {
+  "id": "https://www.aljazeera.com/?t=1798030308",
+  "title": "Kenya’s all-female biker group raise road safety awareness",
+  "title_ru": "Женская мотогруппа в Кении учит безопасности на дорогах",
+  "post": "Женская мотогруппа в Кении популяризирует правила дорожного движения и доказывает, что мотоциклы подходят всем. Участницы сообщества проводят просветительские акции, чтобы сделать дороги безопаснее для всех жителей.",
+  "summary": "An all-female biker group in Kenya is challenging stereotypes that only men enjoy motorcycles.",
+  "image": "",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/kenyas-all-female-biker-group-raise-road-safety-awareness?traffic_source=rss",
+  "source": "Al Jazeera",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "95268b6f5401090f",
+  "roots": [
+   "безо",
+   "доро",
+   "женс",
+   "кени",
+   "мото"
+  ],
+  "queued_at": "2026-12-23T14:01:53+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.smithsonianmag.com/travel/these-15-joyful-photos-winter-wonderlands-family-traditions-will-put-you-in-holiday-spirit-180987891/",
+  "title": "These 15 Joyful Photos of Winter Wonderlands and Family Traditions Will Put You in the Holiday Spirit",
+  "title_ru": "Фотографии зимних праздников",
+  "post": "Фотоконкурс Smithsonian Magazine представил серию снимков, посвященных зимним праздникам и семейным традициям. Эти кадры передают атмосферу уюта и радости, напоминая о важности теплых моментов в кругу близких.",
+  "summary": "Tis the season for these festive images sampled from the Smithsonian Magazine Photo Contest",
+  "image": "https://th-thumbnailer.cdn-si-edu.com/rUFbEFvFXXvNCtXCFWk3O016tPA=/420x240/filters:focal(1141x771:1142x772)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/f2/68/f268ac8e-5159-4c18-adb7-ae40e37ed23a/5fc48121-2a9b-4f84-ac99-f6fe7dfef584.jpg",
+  "link": "https://www.smithsonianmag.com/travel/these-15-joyful-photos-winter-wonderlands-family-traditions-will-put-you-in-holiday-spirit-180987891/",
+  "source": "Smithsonian",
+  "lang": "en",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "79f3653e4864a482",
+  "roots": [
+   "зимн",
+   "праз",
+   "фото"
+  ],
+  "queued_at": "2026-12-23T14:01:53+00:00",
+  "checked": true
+ },
+ {
   "id": "ff4ccdffa8232bbd4676d4541cfd3bf1",
   "title": "Мужчины стали чаще покупать цветы после выхода GTA VI",
   "title_ru": "Мужчины стали чаще покупать цветы после выхода GTA VI",
@@ -2807,30 +2827,6 @@
    "срав"
   ],
   "queued_at": "2026-12-22T23:59:16+00:00",
-  "checked": true
- },
- {
-  "id": "news717161641",
-  "title": "Three time crystals on a chip lock into a shared rhythm",
-  "title_ru": "Три временных кристалла на чипе начали работать в едином ритме",
-  "post": "Исследователи из PDI и CAB-IB выяснили, что кристаллы способны чувствовать друг друга. Направление их вращения теперь можно настраивать с помощью мощности лазера.",
-  "summary": "A time crystal is matter that never comes to rest: It keeps oscillating in a steady rhythm, even though nothing drives it in that rhythm. In 2024, researchers at the Paul-Drude-Institut für Festkörperelektronik (PDI) and the Centro Atómico Bariloche and Instituto Balseiro (CAB-IB) created such a time crystal on a semiconductor chip. Now the same team has placed multiple time crystals close to one another and watched what happens when they meet. The time crystals sense each other and pull each other into a shared rhythm, and the laser power decides how their rotations align.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/abstract-painting-of-a.jpg",
-  "link": "https://phys.org/news/2026-12-crystals-chip-rhythm.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "abd83af599a7e5e9",
-  "roots": [
-   "врем",
-   "един",
-   "крис",
-   "нача",
-   "рабо",
-   "ритм"
-  ],
-  "queued_at": "2026-12-22T23:31:29+00:00",
   "checked": true
  }
 ]
