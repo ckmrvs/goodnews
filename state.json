@@ -3655,7 +3655,36 @@
   "https://lenta.ru/news/2026/12/23/ukraina-vydelit-na-voennye-rashody-rekordnuyu-summu/",
   "https://www.bbc.co.uk/sport/cricket/scorecard/e-243257#3",
   "https://timesofindia.indiatimes.com/world/uk/a-500-year-old-gold-pomander-that-could-be-worth-more-than-50000-was-found-in-hampshire-field-once-used-by-henry-viii-for-hunting-by-3-metal-detectorists-in-3-pieces-lying-20-yards-apart/articleshow/136980022.cms",
-  "https://www.sports.ru/basketball/1117487898-amedeo-della-valle-o-psixiatricheskom-zabolevanii-spal-16-chasov-ne-ko.html"
+  "https://www.sports.ru/basketball/1117487898-amedeo-della-valle-o-psixiatricheskom-zabolevanii-spal-16-chasov-ne-ko.html",
+  "https://tass.ru/proisshestviya/28447197",
+  "https://tass.ru/proisshestviya/28447153",
+  "https://tass.ru/obschestvo/28447069",
+  "acfb8c6c-fec6-11f1-b709-832dafa0ac58",
+  "efde3b50-fd64-11f1-8bba-c71c44c2968a",
+  "https://www.aljazeera.com/?t=1798014646",
+  "72964d3fadf70f7e8163ec498a56b6a4",
+  "http://www.africanews.com/2026/12/23/africas-first-world-boxing-champion-honoured-by-senegalese-hometown/",
+  "https://www.sports.ru/football/1117487972-vitinya-11-j-v-rejtinge-luchshix-igrokov-goda-ot-the-guardian-rafinya-.html",
+  "https://tass.ru/sport/28447213",
+  "https://lenta.ru/news/2026/12/23/v-kremle-predrekli-uspeh-rozhdestvenskomu-peremiriyu-mezhdu-rossiey-i-ukrainoy/",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/cm0qjqd24qzeo#1",
+  "https://timesofindia.indiatimes.com/sports/nfl/news/travis-kelce-and-patrick-mahomes-1587-prime-steakhouse-gets-brutally-compared-to-801-chophouse-after-refusing-entry-to-former-nfl-player/articleshow/136981601.cms",
+  "news717223277",
+  "news717223159",
+  "https://nplus1.ru/blog/2026/12/23/communication-in-web",
+  "https://naked-science.ru/?p=1236469",
+  "https://www.dw.com/en/can-us-and-china-maintain-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf",
+  "ade4bd262369d54389849f32fa4d768a",
+  "https://www.sports.ru/football/1117487999-inkapie-prodlil-kontrakt-s-arsenalom.html",
+  "https://tass.ru/obschestvo/28447173",
+  "https://lenta.ru/news/2026/12/23/suhoy-kashel-okazalsya-neochevidnym-simptomom-neskolkih-bolezney/",
+  "https://www.bbc.co.uk/sport/cycling/articles/cwj335jrg6zko#0",
+  "https://timesofindia.indiatimes.com/india/modi-govt-absorbed-west-asia-war-impact-shielded-farmers-sitharaman-on-fertiliser-subsidy/articleshow/136982159.cms",
+  "https://naked-science.ru/?p=1236468",
+  "3fad81487afccb51206b5b6eafc6087c",
+  "https://www.sports.ru/tennis/1117486479-esli-uzh-zavodit-etot-razgovor-to-ne-sejchas-li-samoe-vremya-roddik-o-.html",
+  "https://tass.ru/mezhdunarodnaya-panorama/28447203",
+  "https://lenta.ru/news/2026/12/23/rossiya-vystupila-s-predosterezheniem-ssha/"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -3952,7 +3981,8 @@
   "b7db66bca1361501",
   "3d1cb6d6aeedd1d6",
   "53fbaa0ef9dba347",
-  "4fa38b9cf008dc1e"
+  "4fa38b9cf008dc1e",
+  "f4fab6be4f1edbe7"
  ],
  "published": [
   {
@@ -6037,6 +6067,15 @@
    "score": 8.0,
    "category": "спорт",
    "at": "2026-12-23T12:01:56+00:00"
+  },
+  {
+   "title": "На Марсе нашли гигантский вулкан высотой 9 километров",
+   "post": "Астрономы обнаружили на Марсе колоссальный вулкан высотой около 9 километров, который десятилетиями оставался незамеченным. Его скрывали эрозия и ледники, но современные методы анализа позволили ученым разглядеть структуру шириной 450 километров.",
+   "link": "https://hi-tech.mail.ru/news/164369-astronomy-razglyadeli-na-marse-gigantskij-vulkan-shirinoj-450-km/",
+   "source": "Hi-Tech Mail",
+   "score": 9.0,
+   "category": "космос",
+   "at": "2026-12-23T12:31:42+00:00"
   }
  ],
  "published_roots": [
@@ -8517,9 +8556,17 @@
    "матч",
    "посл",
    "приз"
+  ],
+  [
+   "вулк",
+   "высо",
+   "гига",
+   "кило",
+   "марс",
+   "нашл"
   ]
  ],
- "last_category": "спорт",
+ "last_category": "космос",
  "served": {
   "Smithsonian": "2026-12-22T21:31:52+00:00",
   "My Modern Met": "2026-12-22T20:31:27+00:00",
@@ -8529,29 +8576,29 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-23T09:32:44+00:00",
   "Colossal": "2026-12-22T19:31:39+00:00",
-  "ТАСС": "2026-12-23T12:01:45+00:00",
-  "Лента.ру": "2026-12-23T12:01:45+00:00",
-  "Hi-Tech Mail": "2026-12-23T11:31:37+00:00",
-  "Спортс.ру": "2026-12-23T12:01:45+00:00",
+  "ТАСС": "2026-12-23T12:31:36+00:00",
+  "Лента.ру": "2026-12-23T12:31:36+00:00",
+  "Hi-Tech Mail": "2026-12-23T12:31:36+00:00",
+  "Спортс.ру": "2026-12-23T12:31:36+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
-  "France 24": "2026-12-23T11:01:46+00:00",
-  "Times of India": "2026-12-23T12:01:45+00:00",
-  "Phys.org": "2026-12-23T12:01:45+00:00",
-  "Medical Xpress": "2026-12-23T12:01:45+00:00",
-  "Naked Science": "2026-12-23T12:01:45+00:00",
+  "France 24": "2026-12-23T12:31:36+00:00",
+  "Times of India": "2026-12-23T12:31:36+00:00",
+  "Phys.org": "2026-12-23T12:31:36+00:00",
+  "Medical Xpress": "2026-12-23T12:31:36+00:00",
+  "Naked Science": "2026-12-23T12:31:36+00:00",
   "Good News Network": "2026-12-23T08:31:53+00:00",
   "BBC": "2026-12-23T11:31:37+00:00",
   "BBC Наука": "2026-12-23T06:33:00+00:00",
-  "Al Jazeera": "2026-12-23T11:01:46+00:00",
-  "Deutsche Welle": "2026-12-23T12:01:45+00:00",
-  "BBC Sport": "2026-12-23T12:01:45+00:00",
-  "N+1": "2026-12-23T12:01:45+00:00",
+  "Al Jazeera": "2026-12-23T12:31:36+00:00",
+  "Deutsche Welle": "2026-12-23T12:31:36+00:00",
+  "BBC Sport": "2026-12-23T12:31:36+00:00",
+  "N+1": "2026-12-23T12:31:36+00:00",
   "CBC": "2026-12-23T10:31:31+00:00",
   "ABC Australia": "2026-12-23T08:01:36+00:00",
   "The Japan Times": "2026-12-23T12:01:45+00:00",
-  "Africanews": "2026-12-23T11:31:37+00:00",
+  "Africanews": "2026-12-23T12:31:36+00:00",
   "Science Daily": "2026-12-22T19:01:42+00:00",
   "NASA": "2026-12-23T06:33:00+00:00",
   "Space.com": "2026-12-23T11:31:37+00:00",
@@ -8721,11 +8768,11 @@
   },
   "2026-12-23": {
    "BBC Sport": {
-    "seen": 38,
+    "seen": 40,
     "good": 3
    },
    "Спортс.ру": {
-    "seen": 75,
+    "seen": 78,
     "good": 3,
     "posted": 2
    },
@@ -8735,33 +8782,33 @@
     "posted": 2
    },
    "ТАСС": {
-    "seen": 78,
-    "good": 16,
+    "seen": 81,
+    "good": 17,
     "posted": 4
    },
    "Лента.ру": {
-    "seen": 71,
+    "seen": 74,
     "good": 3,
     "posted": 2
    },
    "Times of India": {
-    "seen": 75,
+    "seen": 77,
     "good": 17,
     "posted": 3
    },
    "Phys.org": {
-    "seen": 28,
+    "seen": 29,
     "good": 13,
     "posted": 2
    },
    "Medical Xpress": {
-    "seen": 9,
+    "seen": 10,
     "good": 2
    },
    "Hi-Tech Mail": {
-    "seen": 41,
-    "good": 12,
-    "posted": 3
+    "seen": 44,
+    "good": 13,
+    "posted": 4
    },
    "ABC Australia": {
     "seen": 33,
@@ -8769,10 +8816,10 @@
     "posted": 2
    },
    "Al Jazeera": {
-    "seen": 29
+    "seen": 30
    },
    "France 24": {
-    "seen": 12,
+    "seen": 13,
     "good": 1
    },
    "The Japan Times": {
@@ -8780,7 +8827,7 @@
     "good": 1
    },
    "Deutsche Welle": {
-    "seen": 8,
+    "seen": 9,
     "good": 1
    },
    "CBC": {
@@ -8793,11 +8840,11 @@
     "posted": 1
    },
    "Naked Science": {
-    "seen": 9,
-    "good": 2
+    "seen": 11,
+    "good": 4
    },
    "N+1": {
-    "seen": 3,
+    "seen": 4,
     "good": 2
    },
    "BBC": {
@@ -8813,7 +8860,7 @@
     "seen": 1
    },
    "Africanews": {
-    "seen": 5
+    "seen": 6
    },
    "Reasons to be Cheerful": {
     "seen": 1
