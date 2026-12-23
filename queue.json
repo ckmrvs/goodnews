@@ -309,6 +309,51 @@
   "checked": true
  },
  {
+  "id": "https://tass.ru/obschestvo/28447961",
+  "title": "В РФ меры поддержки помогли сохранить 88 тыс. беременностей за два года",
+  "title_ru": "Меры поддержки помогли сохранить 88 тысяч беременностей в России",
+  "post": "Благодаря программам поддержки и современным репродуктивным технологиям за два года в России удалось сохранить 88 тысяч беременностей. В результате на свет появились более 63 тысяч детей.",
+  "summary": "С помощью вспомогательных репродуктивных технологий родились еще более 63 тыс. детей, сообщил аппарат вице-премьера РФ Татьяны Голиковой",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28447961",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "96c1f9da05c85c0f",
+  "roots": [
+   "бере",
+   "подд",
+   "помо",
+   "сохр",
+   "тыся"
+  ],
+  "queued_at": "2026-12-23T16:16:11+00:00",
+  "checked": true
+ },
+ {
+  "id": "mKnMY8Q3zcA6EPdXFNnLP6",
+  "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
+  "title_ru": "Астрономы услышали 100 новых сигналов гравитационных волн",
+  "post": "Колебания пространства-времени, пришедшие из глубин космоса с расстояния миллионов световых лет, помогут исследователям лучше понять природу черных дыр.",
+  "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
+  "image": "https://cdn.mos.cms.futurecdn.net/xuUxmfYCVq5KCaksUHAdVZ-1920-80.png",
+  "link": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
+  "source": "Space.com",
+  "lang": "en",
+  "category": "космос",
+  "score": 8.0,
+  "fingerprint": "628a61abc4f18a4e",
+  "roots": [
+   "астр",
+   "грав",
+   "сигн",
+   "услы"
+  ],
+  "queued_at": "2026-12-23T16:16:11+00:00",
+  "checked": true
+ },
+ {
   "id": "news717243184",
   "title": "Schoolgirl's fossil tooth likely came from a steppe mammoth, scientists say",
   "title_ru": "Школьница нашла зуб древнего мамонта на пляже",
@@ -1018,30 +1063,6 @@
    "токс"
   ],
   "queued_at": "2026-12-22T20:31:27+00:00",
-  "checked": true
- },
- {
-  "id": "https://timesofindia.indiatimes.com/world/us/a-texas-county-opened-a-poor-farm-on-this-land-in-1893-and-auctioned-it-in-1937-to-a-family-who-moved-in-a-mothers-dying-wish-has-now-turned-its-25-acres-into-a-public-nature-preserve/articleshow/136924269.cms",
-  "title": "Texas poor farm dating to 1893 becomes nature preserve after mum's dying wish",
-  "title_ru": "Бывшую ферму в Техасе превратили в природный заповедник",
-  "post": "Землю, на которой раньше располагалась ферма, передали под охрану государства. Это решение помогло защитить 25 акров территории от застройки, исполнив давнее желание матери нынешнего владельца.",
-  "summary": "Phillips donated 25 acres to Seguin to fulfill his mother Harriet’s wish to preserve the land. A county poor farm once operated there, before the Schmidt family bought the property in 1937. Harriet grew up on it. Phillips acquired the acreage in 2017 to prevent residential development. Seguin plans trails, picnic areas, and signs, with construction expected within five years.",
-  "image": "https://static.toiimg.com/photo/msid-136924516,imgsize-161473.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/a-texas-county-opened-a-poor-farm-on-this-land-in-1893-and-auctioned-it-in-1937-to-a-family-who-moved-in-a-mothers-dying-wish-has-now-turned-its-25-acres-into-a-public-nature-preserve/articleshow/136924269.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "41ac9269a8eb7205",
-  "roots": [
-   "бывш",
-   "запо",
-   "прев",
-   "прир",
-   "теха",
-   "ферм"
-  ],
-  "queued_at": "2026-12-22T19:31:39+00:00",
   "checked": true
  },
  {
@@ -1811,6 +1832,99 @@
    "пост"
   ],
   "queued_at": "2026-12-21T04:02:31+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.nasa.gov/?p=1075877",
+  "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+  "title_ru": "Марсоход Curiosity побил рекорд по длительности работы на Марсе",
+  "post": "Аппарат трудится в кратере Гейл с 2012 года. Он преодолел отметку в 5112 марсианских суток и в честь этого события сделал селфи.",
+  "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]",
+  "image": "",
+  "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+  "source": "NASA",
+  "lang": "en",
+  "category": "космос",
+  "score": 7.0,
+  "fingerprint": "12f51fab8876f694",
+  "roots": [
+   "curi",
+   "длит",
+   "марс",
+   "поби",
+   "рабо",
+   "реко"
+  ],
+  "queued_at": "2026-12-23T16:16:11+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://news.mongabay.com/?post_type=short-article&p=340442",
+  "title": "Young people take on the challenges of protecting the natural world in 2026",
+  "title_ru": "Проект Wild Guardians поможет детям изучать природу",
+  "post": "Инициатива от Mongabay Kids предлагает бесплатный мультимедийный курс для младших школьников. Это часть глобальной тенденции участия молодежи в экологических проектах 2026 года.",
+  "summary": "Mongabay explored several youth conservation initiatives in 2026, highlighting the inspiring ways young people globally are helping conserve nature. Mongabay Kids launches Wild Guardians: A free education initiative to engage children with nature Mongabay Kids has launched Wild Guardians, a free multimedia educational series that connects upper elementary students with nature and to help inspire them to […]",
+  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/09/03041259/EBCI_NAIWADaughtersinLongperson-768x512.jpg",
+  "link": "https://news.mongabay.com/short-article/2026/12/young-people-take-on-the-challenges-of-protecting-the-natural-world-in-2026/",
+  "source": "Mongabay",
+  "lang": "en",
+  "category": "природа",
+  "score": 7.0,
+  "fingerprint": "f873142b7fa6c747",
+  "roots": [
+   "guar",
+   "детя",
+   "изуч",
+   "помо",
+   "прир",
+   "прое"
+  ],
+  "queued_at": "2026-12-23T16:16:11+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.nasa.gov/?post_type=image-article&p=1075738",
+  "title": "Christmas in Low Earth Orbit",
+  "title_ru": "Как космонавты отмечают праздники на МКС",
+  "post": "Экипаж Международной космической станции отметил праздники, находясь на орбите. Астронавты поделились фотографиями, показывающими, как выглядит праздничная атмосфера в невесомости.",
+  "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up […]",
+  "image": "",
+  "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+  "source": "NASA",
+  "lang": "en",
+  "category": "космос",
+  "score": 7.0,
+  "fingerprint": "292aa87fdf3329bd",
+  "roots": [
+   "косм",
+   "отме",
+   "праз"
+  ],
+  "queued_at": "2026-12-23T16:16:11+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://tass.ru/ekonomika/28447901",
+  "title": "Лесная техника с разработанными в Поморье агрегатами успешно прошла испытания",
+  "title_ru": "В Архангельской области успешно протестировали лесную технику",
+  "post": "Группа компаний «Трактородеталь» разработала и изготовила для машин собственные модули и электронные системы управления.",
+  "summary": "Модули и электронная система управления разработаны и изготавливаются в Архангельской области группой компаний \"Трактородеталь\"",
+  "image": "",
+  "link": "https://tass.ru/ekonomika/28447901",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "eeac7ac5f5ec8299",
+  "roots": [
+   "арха",
+   "лесн",
+   "обла",
+   "прот",
+   "техн",
+   "успе"
+  ],
+  "queued_at": "2026-12-23T16:16:11+00:00",
   "checked": true
  },
  {
@@ -2684,151 +2798,6 @@
    "улуч"
   ],
   "queued_at": "2026-12-23T03:32:23+00:00",
-  "checked": true
- },
- {
-  "id": "news717173761",
-  "title": "Catching viruses in the act: New method maps who infects whom in freshwater microbial communities",
-  "title_ru": "Ученые составили карту вирусных атак в пресных водоемах",
-  "post": "Исследователи из Испании и Швеции определили более 100 пар вирусов и их бактериальных хозяев. Результаты работы, опубликованные в журнале Nature Communications, помогают лучше понять устройство микромира озер.",
-  "summary": "In our lakes lies a microscopic and largely unknown battlefield, with myriads of viruses attacking and shaping the bacterial community. A Spanish-Swedish team of researchers has now provided a snapshot of who is attacking whom in a lake, linking more than 100 viruses to their bacterial hosts. The findings are published in Nature Communications.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/catching-viruses-in-th.jpg",
-  "link": "https://phys.org/news/2026-12-viruses-method-infects-freshwater-microbial.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "62f6da22d06f01b3",
-  "roots": [
-   "виру",
-   "водо",
-   "карт",
-   "прес",
-   "сост"
-  ],
-  "queued_at": "2026-12-23T03:32:23+00:00",
-  "checked": true
- },
- {
-  "id": "https://news.mongabay.com/?p=340329",
-  "title": "Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue",
-  "title_ru": "В Бангладеш восстанавливается популяция горлиц после запрета на охоту",
-  "post": "В Бангладеш запрет на использование пневматического оружия привел к росту численности горлиц. Эти птицы традиционно считались вредителями посевов риса, однако новые меры защиты помогают сохранить их популяцию в регионе.",
-  "summary": "Doves are portrayed as very clever birds in Bangladesh, the South Asian deltaic country with strong cultural bonds to paddy cultivation. The Bangla adageBaar baar Ghughu tumi kheye jao dhan, eibar Ghughu tomar bodhibo poran or “You, dove, eat my paddy again and again, now I will kill you, dove,” testifies to the abundance of […]",
-  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22185203/3-768x512.jpeg",
-  "link": "https://news.mongabay.com/2026/12/dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-and-conflict-continue/",
-  "source": "Mongabay",
-  "lang": "en",
-  "category": "животные",
-  "score": 7.0,
-  "fingerprint": "bb7dd0f9c246ae1d",
-  "roots": [
-   "банг",
-   "восс",
-   "горл",
-   "запр",
-   "охот",
-   "попу",
-   "посл"
-  ],
-  "queued_at": "2026-12-23T03:02:00+00:00",
-  "checked": true
- },
- {
-  "id": "news717171543",
-  "title": "Asgard archaea move lipids between membranes, hinting that this ability predates complex cells",
-  "title_ru": "Открытие у древних архей объясняет эволюцию сложных клеток",
-  "post": "Исследователи обнаружили, что древние археи способны перемещать липиды между мембранами. Это открытие помогает понять, как именно усложнялись клетки живых организмов в процессе эволюции.",
-  "summary": "The cells of complex organisms like animals, plants and fungi are eukaryotic—they contain a membrane-bound nucleus and organelles. The building blocks of these membranes are fatty molecules called lipids, which are insoluble and thus rely on dozens of lipid transfer proteins (LTPs) to shuttle them around the cell.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/enlarged-image-of-asga.jpg",
-  "link": "https://phys.org/news/2026-12-asgard-archaea-lipids-membranes-hinting.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "c056b16426c4d889",
-  "roots": [
-   "архе",
-   "древ",
-   "клет",
-   "объя",
-   "откр",
-   "слож",
-   "эвол"
-  ],
-  "queued_at": "2026-12-23T03:02:00+00:00",
-  "checked": true
- },
- {
-  "id": "news717154276",
-  "title": "Using sensor technology and AI to protect human, animal and environmental health",
-  "title_ru": "ИИ и датчики помогут предотвращать распространение инфекций",
-  "post": "Новый подход с использованием датчиков и искусственного интеллекта поможет быстрее выявлять инфекции, передающиеся через насекомых. Система позволит точнее прогнозировать вспышки заболеваний и принимать меры заранее.",
-  "summary": "A Perspective article published in Nature Medicine explores a new approach to detecting and preventing infectious diseases transmitted by insects or other animals. The article was written under the leadership of Professor Dr. Joacim Rocklöv and Dr. Marina Treskova, who conduct research at Heidelberg University's Heidelberg Institute of Global Health and Interdisciplinary Center for Scientific Computing.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/using-sensor-technolog.jpg",
-  "link": "https://phys.org/news/2026-12-sensor-technology-ai-human-animal.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "385cb59558c552f1",
-  "roots": [
-   "датч",
-   "инфе",
-   "помо",
-   "пред",
-   "расп"
-  ],
-  "queued_at": "2026-12-23T03:02:00+00:00",
-  "checked": true
- },
- {
-  "id": "news717171482",
-  "title": "Cosmic dust's journey from near the sun to interstellar space",
-  "title_ru": "Японский спутник ASTERISC обнаружил частицы космической пыли на орбите Земли",
-  "post": "Прибор на борту аппарата зафиксировал бета-метеороиды, которые выталкиваются солнечным излучением за пределы Солнечной системы. Результаты исследования центра PERC опубликованы в журнале Advances in Space Research.",
-  "summary": "ASTERISC, the second 3U CubeSat mission of the Planetary Exploration Research Center (PERC) at Chiba Institute of Technology, successfully detected dust particles in Earth orbit using a film-type dust detector we developed. The detected particles are consistent with β-meteoroids—dust particles driven outward by solar radiation pressure and eventually ejected from the solar system. These findings have been published in Advances in Space Research.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/cosmic-dusts-journey-f.jpg",
-  "link": "https://phys.org/news/2026-12-cosmic-journey-sun-interstellar-space.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "ac78135b811ea0b8",
-  "roots": [
-   "aste",
-   "земл",
-   "косм",
-   "обна",
-   "орби",
-   "спут",
-   "част",
-   "япон"
-  ],
-  "queued_at": "2026-12-23T02:31:35+00:00",
-  "checked": true
- },
- {
-  "id": "news717161521",
-  "title": "Giant Carboniferous arthropods may have arisen from a lack of predators, not an excess of oxygen",
-  "title_ru": "Ученые объяснили гигантские размеры древних насекомых",
-  "post": "Исследователи выяснили, что гигантские насекомые и членистоногие в каменноугольном периоде достигали огромных размеров не из-за высокого уровня кислорода, а из-за отсутствия крупных хищников. Это открытие меняет взгляд на эволюцию древних видов.",
-  "summary": "Millipedes larger than crocodiles (Arthropleura) and dragonflies with wingspans like those of seagulls (Meganeura) inhabited Earth between 360 million and 300 million years ago. These and other giant arthropods—ancestors of today's insects, spiders and crustaceans—did not arise because of an oxygen-rich atmosphere, as previously thought, but probably because of the absence of predators capable of hunting them. That is the conclusion of a study published in the journal Earth-Science Reviews.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/giant-carboniferous-ar.jpg",
-  "link": "https://phys.org/news/2026-12-giant-carboniferous-arthropods-arisen-lack.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "ffef3db8ea5d6743",
-  "roots": [
-   "гига",
-   "древ",
-   "насе",
-   "объя",
-   "разм"
-  ],
-  "queued_at": "2026-12-23T02:31:35+00:00",
   "checked": true
  }
 ]

@@ -3883,7 +3883,34 @@
   "https://www.sports.ru/hockey/1117488511-kovalchuk-o-rezultatax-shanxaya-otvetstvennost-lezhit-na-mne-ya-reshal.html",
   "https://tass.ru/obschestvo/28447767",
   "https://lenta.ru/news/2026/12/23/loshadi-przhevalskogo-v-rossiyskom-zapovednike-poluchat-na-novyy-god-prazdnichnyy-oves/",
-  "https://www.aljazeera.com/?t=1798038065"
+  "https://www.aljazeera.com/?t=1798038065",
+  "news717064981",
+  "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o#7",
+  "https://www.nasa.gov/?p=1075877",
+  "https://www.goodnewsnetwork.org/?p=244975",
+  "https://nplus1.ru/news/2026/12/23/no-religious-exemptions",
+  "https://www.bbc.co.uk/news/articles/cme33zrnk2ero#0",
+  "https://tass.ru/obschestvo/28447961",
+  "9a15b864f87aa9ce0680ddad8bd94a4a",
+  "https://timesofindia.indiatimes.com/world/us/red-white-and-blue-no-room-for-saffron-maga-meltdown-over-indian-american-heritage-month-in-july/articleshow/136989481.cms",
+  "news717242897",
+  "https://www.sports.ru/hockey/1117488655-u-ak-barsa-tri-pobedy-podryad-vpervye-s-nachala-sentyabrya-kazanczy-ob.html",
+  "https://lenta.ru/news/2026/12/23/v-rossii-vpervye-nachali-odnovremenno-shiroko-rasprostranyatsya-dva-virusa/",
+  "https://www.aljazeera.com/?t=1798031630",
+  "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o#0",
+  "news717243723",
+  "https://news.mongabay.com/?post_type=short-article&p=340442",
+  "https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-rdf",
+  "mKnMY8Q3zcA6EPdXFNnLP6",
+  "https://www.theverge.com/?p=1062107",
+  "e0663f94-fee3-11f1-a64b-470167b35837",
+  "https://www.nasa.gov/?post_type=image-article&p=1075738",
+  "https://nplus1.ru/news/2026/12/23/covid-hearing-loss",
+  "https://tass.ru/ekonomika/28447901",
+  "2d6139e929f5b0b99f5c0bb2ecdb6dac",
+  "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/everybodys-talking-about-it-taylor-swifts-pregnancy-rumours-get-a-reaction-from-eras-tour-choreographer-mandy-moore-as-travis-kelce-opens-up-about-fatherhood-good-for-her-if-it-is-true/articleshow/136988954.cms",
+  "news717080461",
+  "https://www.sports.ru/football/1117488634-ronaldu-provodit-38-j-final-v-karere-za-klub-i-sbornuyu.html"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -4187,7 +4214,8 @@
   "2a649f1f0fbc1981",
   "4941050898504d6c",
   "79f3653e4864a482",
-  "2561e3644c72ce31"
+  "2561e3644c72ce31",
+  "41ac9269a8eb7205"
  ],
  "published": [
   {
@@ -6335,6 +6363,15 @@
    "score": 10.0,
    "category": "медицина",
    "at": "2026-12-23T15:46:17+00:00"
+  },
+  {
+   "title": "Бывшую ферму в Техасе превратили в природный заповедник",
+   "post": "Землю, на которой раньше располагалась ферма, передали под охрану государства. Это решение помогло защитить 25 акров территории от застройки, исполнив давнее желание матери нынешнего владельца.",
+   "link": "https://timesofindia.indiatimes.com/world/us/a-texas-county-opened-a-poor-farm-on-this-land-in-1893-and-auctioned-it-in-1937-to-a-family-who-moved-in-a-mothers-dying-wish-has-now-turned-its-25-acres-into-a-public-nature-preserve/articleshow/136924269.cms",
+   "source": "Times of India",
+   "score": 8.0,
+   "category": "природа",
+   "at": "2026-12-23T16:16:15+00:00"
   }
  ],
  "published_roots": [
@@ -8865,45 +8902,53 @@
    "пере",
    "посл",
    "серд"
+  ],
+  [
+   "бывш",
+   "запо",
+   "прев",
+   "прир",
+   "теха",
+   "ферм"
   ]
  ],
- "last_category": "медицина",
+ "last_category": "природа",
  "served": {
   "Smithsonian": "2026-12-23T15:46:14+00:00",
   "My Modern Met": "2026-12-23T15:02:02+00:00",
   "The Art Newspaper": "2026-12-23T10:31:31+00:00",
-  "Mongabay": "2026-12-23T15:46:14+00:00",
+  "Mongabay": "2026-12-23T16:16:11+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-23T09:32:44+00:00",
   "Colossal": "2026-12-23T15:46:14+00:00",
-  "ТАСС": "2026-12-23T15:46:14+00:00",
-  "Лента.ру": "2026-12-23T15:46:14+00:00",
-  "Hi-Tech Mail": "2026-12-23T15:46:14+00:00",
-  "Спортс.ру": "2026-12-23T15:46:14+00:00",
+  "ТАСС": "2026-12-23T16:16:11+00:00",
+  "Лента.ру": "2026-12-23T16:16:11+00:00",
+  "Hi-Tech Mail": "2026-12-23T16:16:11+00:00",
+  "Спортс.ру": "2026-12-23T16:16:11+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
-  "France 24": "2026-12-23T15:46:14+00:00",
-  "Times of India": "2026-12-23T15:46:14+00:00",
-  "Phys.org": "2026-12-23T15:46:14+00:00",
-  "Medical Xpress": "2026-12-23T15:46:14+00:00",
+  "France 24": "2026-12-23T16:16:11+00:00",
+  "Times of India": "2026-12-23T16:16:11+00:00",
+  "Phys.org": "2026-12-23T16:16:11+00:00",
+  "Medical Xpress": "2026-12-23T16:16:11+00:00",
   "Naked Science": "2026-12-23T15:02:02+00:00",
-  "Good News Network": "2026-12-23T14:31:34+00:00",
-  "BBC": "2026-12-23T15:02:02+00:00",
+  "Good News Network": "2026-12-23T16:16:11+00:00",
+  "BBC": "2026-12-23T16:16:11+00:00",
   "BBC Наука": "2026-12-23T06:33:00+00:00",
-  "Al Jazeera": "2026-12-23T15:46:14+00:00",
-  "Deutsche Welle": "2026-12-23T15:46:14+00:00",
-  "BBC Sport": "2026-12-23T15:46:14+00:00",
-  "N+1": "2026-12-23T15:02:02+00:00",
+  "Al Jazeera": "2026-12-23T16:16:11+00:00",
+  "Deutsche Welle": "2026-12-23T16:16:11+00:00",
+  "BBC Sport": "2026-12-23T16:16:11+00:00",
+  "N+1": "2026-12-23T16:16:11+00:00",
   "CBC": "2026-12-23T10:31:31+00:00",
   "ABC Australia": "2026-12-23T14:31:34+00:00",
   "The Japan Times": "2026-12-23T12:01:45+00:00",
   "Africanews": "2026-12-23T15:46:14+00:00",
   "Science Daily": "2026-12-22T19:01:42+00:00",
-  "NASA": "2026-12-23T06:33:00+00:00",
-  "Space.com": "2026-12-23T15:46:14+00:00",
-  "The Verge": "2026-12-23T15:46:14+00:00",
+  "NASA": "2026-12-23T16:16:11+00:00",
+  "Space.com": "2026-12-23T16:16:11+00:00",
+  "The Verge": "2026-12-23T16:16:11+00:00",
   "Science Daily Здоровье": "2026-12-22T16:01:48+00:00"
  },
  "stats": {
@@ -9069,11 +9114,11 @@
   },
   "2026-12-23": {
    "BBC Sport": {
-    "seen": 51,
+    "seen": 52,
     "good": 3
    },
    "Спортс.ру": {
-    "seen": 90,
+    "seen": 92,
     "good": 3,
     "posted": 2
    },
@@ -9083,32 +9128,32 @@
     "posted": 3
    },
    "ТАСС": {
-    "seen": 93,
-    "good": 19,
+    "seen": 95,
+    "good": 21,
     "posted": 5
    },
    "Лента.ру": {
-    "seen": 86,
+    "seen": 87,
     "good": 4,
     "posted": 2
    },
    "Times of India": {
-    "seen": 89,
+    "seen": 91,
     "good": 18,
-    "posted": 5
+    "posted": 6
    },
    "Phys.org": {
-    "seen": 41,
+    "seen": 43,
     "good": 15,
     "posted": 2
    },
    "Medical Xpress": {
-    "seen": 19,
+    "seen": 20,
     "good": 5
    },
    "Hi-Tech Mail": {
-    "seen": 56,
-    "good": 16,
+    "seen": 58,
+    "good": 17,
     "posted": 4
    },
    "ABC Australia": {
@@ -9117,11 +9162,11 @@
     "posted": 3
    },
    "Al Jazeera": {
-    "seen": 41,
-    "good": 1
+    "seen": 42,
+    "good": 2
    },
    "France 24": {
-    "seen": 19,
+    "seen": 20,
     "good": 2
    },
    "The Japan Times": {
@@ -9129,7 +9174,7 @@
     "good": 1
    },
    "Deutsche Welle": {
-    "seen": 16,
+    "seen": 17,
     "good": 1
    },
    "CBC": {
@@ -9137,8 +9182,8 @@
     "good": 1
    },
    "Mongabay": {
-    "seen": 9,
-    "good": 4,
+    "seen": 10,
+    "good": 5,
     "posted": 1
    },
    "Naked Science": {
@@ -9146,20 +9191,21 @@
     "good": 4
    },
    "N+1": {
-    "seen": 7,
+    "seen": 9,
     "good": 2
    },
    "BBC": {
-    "seen": 18,
+    "seen": 19,
     "good": 1
    },
    "NASA": {
-    "seen": 1,
-    "posted": 1
+    "seen": 3,
+    "posted": 1,
+    "good": 2
    },
    "Good News Network": {
     "posted": 1,
-    "seen": 3,
+    "seen": 4,
     "good": 2
    },
    "Africanews": {
@@ -9178,11 +9224,11 @@
     "seen": 1
    },
    "The Verge": {
-    "seen": 8
+    "seen": 9
    },
    "Space.com": {
-    "seen": 4,
-    "good": 1
+    "seen": 5,
+    "good": 2
    },
    "Smithsonian": {
     "seen": 6,

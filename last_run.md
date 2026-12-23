@@ -1,21 +1,23 @@
-# Последний запуск — 23.12.2026 18:46 МСК
+# Последний запуск — 23.12.2026 19:16 МСК
 
-- собрано свежих новостей: 904
-- отсеяно: уже видели — 501, стоп-слово — 14, дубль — 20
-- дошло до оценки: 369
+- собрано свежих новостей: 907
+- отсеяно: уже видели — 499, стоп-слово — 2, дубль — 23
+- дошло до оценки: 383
 - модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 1 из 1
-- добавлено в очередь: 4
-- опубликовано: 1, осталось в запасе: 119
+- переписано неудачных текстов: 6 из 6
+- убрано повторов: 1
+  - Японские физики раскрыли секрет строения снежинок = Японские физики обнаружили скрытые узоры внутри снежинок
+- добавлено в очередь: 7
+- опубликовано: 1, осталось в запасе: 118
 
 ## Что опубликовано
 
-- **Мальчик дождался пересадки сердца после трех лет ожидания** (Times of India, медицина) — категория «медицина» по очереди
+- **Бывшую ферму в Техасе превратили в природный заповедник** (Times of India, природа) — категория «природа» по очереди
 - картинка: 1280×720
 
 ## Запас по категориям
 
-общество — 39, медицина — 24, наука — 18, животные — 11, космос — 8, спорт — 6, природа — 6, технологии — 5, культура — 2
+общество — 39, медицина — 25, наука — 15, космос — 10, животные — 10, спорт — 6, природа — 6, технологии — 5, культура — 2
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -34,6 +36,8 @@
 | 9 | В США разрешили передавать приютам товары с истекающим сроком годности | общество | Good News Network Животные |
 | 9 | Поющий курьер получил поддержку от незнакомцев после вирусного видео | общество | Good News Network |
 | 9 | Благотворители открыли бесплатный магазин игрушек для нуждающихся семей | общество | ABC Australia |
+| 8 | Меры поддержки помогли сохранить 88 тысяч беременностей в России | медицина | ТАСС |
+| 8 | Астрономы услышали 100 новых сигналов гравитационных волн | космос | Space.com |
 | 8 | Школьница нашла зуб древнего мамонта на пляже | наука | Phys.org |
 | 8 | Врачи вылечили пациента, страдавшего от зрительных галлюцинаций | медицина | Hi-Tech Mail |
 | 8 | 102-летняя прабабушка шьет игрушки для правнуков | общество | Good News Network |
@@ -59,8 +63,6 @@
 | 8 | Новый метод борьбы с раком через наночастицы внутри опухоли | медицина | Phys.org |
 | 8 | Как помощь другим делает людей счастливее | общество | ABC Australia |
 | 8 | 81-летняя женщина отсудила право пользоваться привычной дорогой | общество | Times of India |
-| 8 | Разработан ИИ для подбора индивидуального лечения сердечно-сосудистых заболеваний | медицина | Medical Xpress |
-| 8 | Собаки помогут спасать деревья от вредителей | животные | ABC Australia |
 
 </details>
 
@@ -68,31 +70,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | Schoolgirl's fossil tooth likely came from a steppe mammoth, scientists say | Phys.org | Интересная находка, история успеха ребенка. |
-| 7 | A crystal with handedness could enable low-power brain-inspired computing | Phys.org | Научное открытие с потенциальной пользой для технологий. |
-| 7 | Beyond diet and exercise: Why social connections matter for heart health | Medical Xpress | Полезная информация для здоровья, не является предупреждением об угрозе. |
-| 7 | Лошади Пржевальского в российском заповеднике получат на Новый год праздничный овес | Лента.ру | Милая новость про животных. |
-| 6 | В Твери 150 школьников посетили крупные предприятия в рамках акции "Ночь на заводе" | ТАСС | Познавательная активность для детей. |
-| 5 | Our Favorite Stories of 2026 | Colossal | Это подборка, а не новость о конкретном событии. |
-| 5 | On this day in space! Dec. 23, 1672: The 2nd largest moon of Saturn, Rhea, is discove | Space.com | Исторический факт, не является новостью. |
-| 4 | Party Hard, Get Bitten: Mosquitoes Seem to Favor Festivalgoers Who Let Loose by Drink | Smithsonian | Любопытное исследование, но не несет радостной вести. |
-| 4 | Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today | The Verge | Рекламная акция, скидка на игру. |
-| 4 | Топ-10 лучших телевизоров в 2026 году: 65-дюймовые модели с качественным изображением | Hi-Tech Mail | Рейтинг товаров, не является новостью. |
-| 3 | Exceptional El Niño expected to peak in January 2027, UN agency says | Africanews | Предупреждение о климатическом явлении, не является хорошей новостью. |
-| 3 | Как автономные ИИ-агенты вышли в реальные кибератаки и что изменится в 2027 году | Hi-Tech Mail | Предупреждение об угрозах безопасности, не является хорошей новостью. |
-| 3 | Луис Энрике: «Возвращение в «Барселону» маловероятно, как и для Пепа. Флик работает н | Спортс.ру | Спортивные цитаты, не является новостью. |
-| 3 | Путин вручает государственные награды выдающимся россиянам. Видеотрансляция | ТАСС | Официальное мероприятие, не является новостью. |
-| 3 | Автопроизводители возобновили создание складов запчастей в России | Лента.ру | Корпоративная новость, не является хорошей новостью. |
-| 3 | Swansea face midfield crisis as Stamenic ruled out | BBC Sport | Спортивная статистика, травмы. |
-| 3 | Claude is refusing to do a ton of math now | The Verge | Техническое ограничение ИИ. |
-| 3 | Ковальчук о результатах «Шанхая»: «Ответственность лежит на мне. Я решал, кто будет г | Спортс.ру | Спортивный менеджмент, неудачи команды. |
-| 2 | Pakistan's mineral ambitions hampered by division, violence | Deutsche Welle | Негатив, насилие, политика. |
-| 2 | 🔴 France's 2027 presidential election brought forward to April 11-25, avoiding post-M | France 24 | Политика. |
-| 2 | ‘Threats up there’: Why Nasa wants military guards for astronauts in space | Times of India | Военная тематика, конфликт. |
-| 2 | England cricketer Carse reprimanded over nightclub incident but escapes ban | Al Jazeera | Скандал, происшествие. |
-| 2 | First ‘state of the Arctic’ report published without NOAA support paints grim picture | Mongabay | Негатив, экологические проблемы. |
-| 2 | Dense fog alert in Delhi: Several flights canceled; visibility expected to drop furth | Times of India | Негатив, погодные условия, отмена рейсов. |
-| 2 | Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire | Al Jazeera | Негатив, военная ситуация. |
+| 8 | В РФ меры поддержки помогли сохранить 88 тыс. беременностей за два года | ТАСС | Хорошая новость о поддержке материнства и рождении детей. |
+| 8 | Kenya officially Ebola-free after 42 days with no new case: Health Ministry | Al Jazeera | Победа над опасной болезнью, отличная новость. |
+| 8 | 100 new gravitational wave signals rang across the universe whispering the secrets of | Space.com | Важное научное открытие, расширяющее понимание Вселенной. |
+| 7 | NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission | NASA | Достижение в освоении космоса, рекорд длительности работы марсохода. |
+| 7 | Young people take on the challenges of protecting the natural world in 2026 | Mongabay | Хорошая новость об участии молодежи в защите природы. |
+| 7 | Christmas in Low Earth Orbit | NASA | Красивая и вдохновляющая история о жизни на орбите. |
+| 7 | Лесная техника с разработанными в Поморье агрегатами успешно прошла испытания | ТАСС | Успешные испытания отечественной техники. |
+| 7 | Физики выяснили, что часть узора снежинок скрыта внутри льда | Hi-Tech Mail | Интересное научное открытие о структуре снежинок. |
+| 6 | Plasma biomarkers and MRI could help predict cognitive decline in Parkinson's disease | Medical Xpress | Научный прогресс в диагностике болезни Паркинсона. |
+| 5 | Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Hum | Good News Network | Милая история, но носит скорее рекламный или философский характер. |
+| 4 | Россиянин готов обменять коллекцию книг по Warhammer на квартиру в Москве | Hi-Tech Mail | Любопытный факт, но не является хорошей новостью. |
+| 4 | Ковид не повлиял на риск развития нейросенсорной тугоухости | N+1 | Нейтральная медицинская информация. |
+| 3 | Запрет отвода по религиозным причинам сменил снижение охвата вакцинацией на рост | N+1 | Медицинская статистика, не является хорошей новостью. |
+| 3 | Predictable schedules and trust shape middle school teacher burnout | Phys.org | Исследование о выгорании, не является хорошей новостью. |
+| 3 | У «Ак Барса» три победы подряд впервые с начала сентября. Казанцы обыграли «Барыс» (2 | Спортс.ру | Рядовая спортивная новость, не является выдающимся событием. |
+| 3 | Arsenal must 'minimise risk' to Saka - Arteta | BBC Sport | Рядовая спортивная новость о состоянии игрока. |
+| 3 | Anthropic’s AI models could get better at evading oversight, AI safety researchers wa | The Verge | Предупреждение об опасности ИИ. |
+| 3 | AI sometimes gives credit where it's not due in research citations | Phys.org | Проблема в научной среде, не является хорошей новостью. |
+| 3 | Роналду проводит 38-й финал в карьере за клуб и сборную | Спортс.ру | Рядовая спортивная статистика. |
+| 2 | Hezbollah supporters disrupt Beirut airport access as protests intensify | BBC | Политические протесты, негатив. |
+| 2 | No room for Saffron? Indian-American Heritage Month sparks MAGA meltdown | Times of India | Политический скандал. |
+| 2 | В России впервые начали одновременно широко распространяться два вируса | Лента.ру | Негативная новость о вирусах. |
+| 2 | Myanmar military announces Christmas ceasefire | Deutsche Welle | Политический конфликт. |
+| 2 | France's 2027 presidential election brought forward to avoid post-May Day vote | France 24 | Политическое событие. |
+| 2 | Taylor Swift pregnancy rumours: Eras Tour choreographer Mandy Moore reacts | Times of India | Светская хроника, слухи. |
 
 </details>
 
@@ -100,39 +102,39 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Phys.org | 30 | 80 | 30 | 4 |
-| Hi-Tech Mail | 50 | 109 | 29 | 8 |
-| ТАСС | 100 | 144 | 27 | 7 |
-| Times of India | 45 | 135 | 21 | 5 |
-| Medical Xpress | 30 | 64 | 18 | 2 |
-| Mongabay | 32 | 26 | 11 | 3 |
-| Good News Network | 9 | 14 | 10 | 4 |
+| Hi-Tech Mail | 50 | 111 | 30 | 8 |
+| Phys.org | 30 | 82 | 30 | 4 |
+| ТАСС | 100 | 146 | 29 | 7 |
+| Times of India | 43 | 137 | 21 | 6 |
+| Medical Xpress | 30 | 65 | 18 | 2 |
+| Mongabay | 32 | 27 | 12 | 3 |
+| Good News Network | 10 | 15 | 10 | 4 |
 | BBC Наука | 20 | 19 | 9 | 3 |
 | ABC Australia | 25 | 71 | 9 | 4 |
-| Лента.ру | 200 | 131 | 8 | 2 |
+| Лента.ру | 200 | 132 | 8 | 2 |
 | Naked Science | 20 | 20 | 7 | 1 |
-| Science Daily | 5 | 7 | 6 | 3 |
-| France 24 | 24 | 47 | 5 | 1 |
+| Science Daily | 4 | 7 | 6 | 3 |
+| France 24 | 24 | 48 | 5 | 1 |
+| NASA | 8 | 13 | 5 | 1 |
 | Smithsonian | 10 | 18 | 4 | 2 |
-| N+1 | 10 | 13 | 3 | 0 |
-| NASA | 6 | 11 | 3 | 1 |
+| N+1 | 10 | 15 | 3 | 0 |
+| Al Jazeera | 25 | 76 | 3 | 0 |
+| Space.com | 15 | 22 | 3 | 1 |
 | Good News Network Животные | 2 | 4 | 3 | 2 |
-| BBC Sport | 37 | 95 | 3 | 0 |
-| Спортс.ру | 20 | 146 | 3 | 3 |
+| BBC Sport | 37 | 96 | 3 | 0 |
+| Спортс.ру | 20 | 148 | 3 | 3 |
 | My Modern Met | 10 | 15 | 3 | 3 |
 | Reasons to be Cheerful | 4 | 5 | 2 | 0 |
-| Al Jazeera | 25 | 75 | 2 | 0 |
-| Deutsche Welle | 25 | 44 | 2 | 0 |
+| Deutsche Welle | 25 | 45 | 2 | 0 |
 | CBC | 19 | 19 | 2 | 0 |
-| Space.com | 13 | 21 | 2 | 1 |
 | ESA | 9 | 10 | 2 | 0 |
 | Good News Network Дети | 3 | 2 | 2 | 1 |
-| BBC | 27 | 46 | 1 | 0 |
+| BBC | 28 | 47 | 1 | 0 |
 | The Japan Times | 30 | 72 | 1 | 0 |
 | Africanews | 25 | 33 | 1 | 0 |
 | Science Daily Здоровье | 2 | 1 | 1 | 0 |
 | Good News Network Земля | 1 | 2 | 1 | 1 |
-| The Verge | 10 | 24 | 1 | 1 |
+| The Verge | 10 | 25 | 1 | 1 |
 | The Art Newspaper | 11 | 10 | 1 | 1 |
 | Colossal | 10 | 14 | 1 | 0 |
 | Такие дела | 1 | 0 | 0 | 0 |
