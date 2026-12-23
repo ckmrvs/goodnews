@@ -610,6 +610,9 @@ def write_report(collected: int, to_publish: list, sent: int, queue: list,
     lines.append(f"- модель: {REPORT['model']}")
     if REPORT.get("rewritten"):
         lines.append(f"- переписано неудачных текстов: {REPORT['rewritten']}")
+    if REPORT.get("repeats"):
+        lines.append(f"- убрано повторов: {len(REPORT['repeats'])}")
+        lines += [f"  - {t} = {o}" for t, o in REPORT["repeats"]]
     lines.append(f"- добавлено в очередь: {REPORT.get('queue_added', 0)}"
                  + (f", протухло: {REPORT['queue_stale']}" if REPORT.get("queue_stale") else ""))
     lines.append(f"- опубликовано: {sent}, осталось в запасе: {REPORT.get('queue_left', len(queue))}")
@@ -695,7 +698,13 @@ def main() -> int:
     fresh = select(items, state, queue_store.by_category(queue))
 
     # пополняем запас
-    added = queue_store.add(queue, fresh, state.get("published_roots", [])[-60:])
+    added = queue_store.add(queue, fresh, state.get("published_roots", []))
+    for item in queue:
+        queue_store.fix_category(item)
+    queue, repeats = queue_store.drop_repeats(queue, state.get("published", []), llm.find_repeats)
+    for title, same in repeats:
+        print(f"  — повтор: {title[:60]} = {same[:60]}")
+    REPORT["repeats"] = repeats
     if stale:
         print(f"  Протухло в очереди: {stale}")
     print(f"  Добавлено в очередь: {added}, всего в запасе: {len(queue)}")
@@ -790,6 +799,7 @@ def main() -> int:
             bump(state, item["source"], "posted")
             state["published"].append({
                 "title": item.get("title_ru") or item["title"],
+                "post": item.get("post", ""),
                 "link": item["link"],
                 "source": item["source"],
                 "score": item["score"],

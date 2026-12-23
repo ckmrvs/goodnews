@@ -3,10 +3,54 @@
 чередуя категории. Если свежих новостей нет, берётся запас из очереди.
 """
 import json
+import re
 from datetime import datetime, timedelta, timezone
 
 import config
 import dedup
+
+
+# Однозначно космические слова в заголовке: такая новость всегда идёт в «космос»,
+# даже если модель решила иначе. Слова вроде «звезда», «спутник» и «планета» сюда
+# не входят: «звезда матча», «спутник жизни», «старейший житель планеты».
+SPACE_RE = re.compile(
+    r"\b(?:космос|космич|космодром|космонав|астронав|астроном(?!и?ческ\w* (?:цен|сумм))|астрофиз|роскосмос|"
+    r"телескоп|галакти|астероид|экзопланет|туманност|марсоход|луноход|лунн\w+ (?:баз|модул|грунт|мисси)|"
+    r"суперлун|метеорн\w+ поток|звездопад|ч[её]рн\w+ дыр|солнечной систем|ракет\w*[- ]носител|"
+    r"многоразов\w+ ракет|ступен\w+ ракет|мкс\b|starship\b|falcon\b)"
+    r"|\bна (?:луне|марсе|титане|венере|юпитере|сатурне)\b", re.I)
+
+
+def fix_category(item: dict) -> None:
+    if SPACE_RE.search(item.get("title_ru") or item.get("title", "")):
+        item["category"] = "космос"
+
+
+def drop_repeats(items: list, published: list, find) -> tuple:
+    """Убирает из запаса то, что по смыслу уже вышло или уже лежит в запасе.
+
+    find — llm.find_repeats. Проверенные новости помечаются "checked", чтобы не
+    платить за них дважды. Если модель не ответила, новость ждёт следующего запуска.
+    Возвращает (запас, [(что убрали, на что похоже)]).
+    """
+    removed = []
+    for _ in range(config.REPEATS_BATCHES):
+        new = [i for i in items if not i.get("checked")][:config.REPEATS_BATCH]
+        if not new:
+            break
+        known = published[-config.REPEATS_MEMORY:] + [i for i in items if i.get("checked")]
+        found = find(new, known)
+        if found is None:
+            break
+        gone = set()
+        for n, item in enumerate(new):
+            if n in found:
+                removed.append((item.get("title_ru") or item["title"], found[n]))
+                gone.add(item["id"])
+            else:
+                item["checked"] = True
+        items = [i for i in items if i["id"] not in gone]
+    return items, removed
 
 
 def load() -> list:
@@ -51,8 +95,9 @@ def add(items: list, candidates: list, published_roots: list = None) -> int:
     for c in candidates:
         if c["id"] in known_ids:
             continue
-        if dedup.is_duplicate(c["title"], known_roots):
+        if dedup.is_duplicate(c.get("title_ru") or c["title"], known_roots):
             continue
+        fix_category(c)
         # по русскому заголовку: именно его увидит читатель, и именно
         # по нему видно, что два издания написали об одном событии
         roots = sorted(dedup.roots(c.get("title_ru") or c["title"]))
@@ -101,19 +146,23 @@ def take(items: list, last_category: str) -> tuple:
     if not items:
         return None, items, "очередь пуста"
 
+    # непроверенные на повтор — только если проверенных не осталось
+    everything = items
+    items = [i for i in everything if i.get("checked")] or everything
+
     for position, category in enumerate(next_category(last_category)):
         in_category = [i for i in items if i.get("category") == category]
         if not in_category:
             continue
         best = max(in_category, key=lambda x: (x["score"], x["queued_at"]))
-        rest = [i for i in items if i["id"] != best["id"]]
+        rest = [i for i in everything if i["id"] != best["id"]]
         how = (f"категория «{category}» по очереди" if position == 0
                else f"категория «{category}» — в предыдущих новостей не было")
         return best, rest, how
 
     # категории кончились — берём лучшее, что есть
     best = max(items, key=lambda x: (x["score"], x["queued_at"]))
-    return best, [i for i in items if i["id"] != best["id"]], "лучшее из очереди"
+    return best, [i for i in everything if i["id"] != best["id"]], "лучшее из очереди"
 
 
 def by_category(items: list) -> dict:
