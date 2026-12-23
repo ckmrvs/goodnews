@@ -1,29 +1,5 @@
 [
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/a-7-year-old-indiana-boy-waited-1044-days-for-a-heart-transplant-and-spent-510-of-them-in-a-hospital-he-got-his-new-heart-on-november-1-and-is-heading-home-for-christmas-with-a-taco-stop-as-his-first-request/articleshow/136946690.cms",
-  "title": "Boy, 7, waited 1,044 days for heart transplant; now heads home for Christmas",
-  "title_ru": "Мальчик дождался пересадки сердца после трех лет ожидания",
-  "post": "Семилетний Генри Джонс провел в ожидании донорского сердца почти три года. После успешной пересадки мальчик, родившийся с редким пороком сердца, наконец готовится вернуться домой к праздникам.",
-  "summary": "After 1,044 days awaiting a donor, Henry Jones received a heart transplant and is preparing to return home for Christmas. Born with hypoplastic left heart syndrome, he endured multiple surgeries, which made matching a donor heart especially challenging. His family kept a Christmas tree in his hospital room throughout the wait. Before heading home, Henry hopes to visit Taco Bell, Salem, and a playground.",
-  "image": "https://static.toiimg.com/photo/msid-136947598,imgsize-493862.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/a-7-year-old-indiana-boy-waited-1044-days-for-a-heart-transplant-and-spent-510-of-them-in-a-hospital-he-got-his-new-heart-on-november-1-and-is-heading-home-for-christmas-with-a-taco-stop-as-his-first-request/articleshow/136946690.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "медицина",
-  "score": 10.0,
-  "fingerprint": "2561e3644c72ce31",
-  "roots": [
-   "дожд",
-   "маль",
-   "ожид",
-   "пере",
-   "посл",
-   "серд"
-  ],
-  "queued_at": "2026-12-23T12:01:45+00:00",
-  "checked": true
- },
- {
   "id": "https://nplus1.ru/news/2026/12/23/anito-cel-go",
   "title": "FDA одобрило CAR-T-терапию нового поколения при множественной миеломе",
   "title_ru": "Одобрена новая CAR-T-терапия для лечения множественной миеломы",
@@ -330,6 +306,29 @@
    "givi"
   ],
   "queued_at": "2026-12-21T05:32:13+00:00",
+  "checked": true
+ },
+ {
+  "id": "news717243184",
+  "title": "Schoolgirl's fossil tooth likely came from a steppe mammoth, scientists say",
+  "title_ru": "Школьница нашла зуб древнего мамонта на пляже",
+  "post": "Двенадцатилетняя школьница нашла на пляже окаменелый зуб, который, по мнению ученых, принадлежал степному мамонту. Находка была сделана в графстве Саффолк, после чего специалисты университета подтвердили древнее происхождение артефакта.",
+  "summary": "A fossilized tooth found on a beach by a Suffolk schoolgirl likely came from a prehistoric steppe mammoth, according to analysis at the University of East Anglia. The fossil was discovered at Covehithe, near Southwold, by 12-year-old Jess Davey of Halesworth in Suffolk.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/schoolgirls-mammoth-di.jpg",
+  "link": "https://phys.org/news/2026-12-schoolgirl-fossil-tooth-steppe-mammoth.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "436a78a38880eba1",
+  "roots": [
+   "древ",
+   "мамо",
+   "нашл",
+   "пляж",
+   "школ"
+  ],
+  "queued_at": "2026-12-23T15:46:14+00:00",
   "checked": true
  },
  {
@@ -1815,6 +1814,76 @@
   "checked": true
  },
  {
+  "id": "news717240601",
+  "title": "A crystal with handedness could enable low-power brain-inspired computing",
+  "title_ru": "Новый кристалл с хиральностью ускорит создание нейроморфных компьютеров",
+  "post": "Разработка имитирует работу человеческого мозга, объединяя память и обработку данных в одном устройстве. Это позволит технике обучаться по принципу синапсов, значительно снижая энергопотребление.",
+  "summary": "Conventional computers constantly move information between memory and processing units, consuming time and energy. The brain works differently: It learns by strengthening or weakening synapses, the connections between nerve cells. Brain-inspired, or neuromorphic, electronics aim to mimic this ability by bringing memory and processing closer together.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-crystal-with-handedn.jpg",
+  "link": "https://phys.org/news/2026-12-crystal-handedness-enable-power-brain.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "3bcc65c2fb439321",
+  "roots": [
+   "комп",
+   "крис",
+   "нейр",
+   "созд",
+   "уско",
+   "хира"
+  ],
+  "queued_at": "2026-12-23T15:46:14+00:00",
+  "checked": true
+ },
+ {
+  "id": "news717240498",
+  "title": "Beyond diet and exercise: Why social connections matter for heart health",
+  "title_ru": "Почему общение важно для здоровья сердца",
+  "post": "Кардиологи подчеркивают, что социальные связи так же важны для здоровья сердца, как правильное питание и физическая активность. Поддержание общения помогает снизить риски сердечно-сосудистых заболеваний и улучшить общее состояние организма.",
+  "summary": "Eating a nutritious diet, being physically active, and having controlled blood pressure and healthy cholesterol levels are associated with heart health. Social connections deserve attention alongside those familiar measures of cardiovascular health, says Francisco Lopez-Jimenez, M.D., a cardiologist and the founder and immediate past chair of the Division of Preventive Cardiology at Mayo Clinic in Rochester, Minnesota.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/beyond-diet-and-exerci.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-diet-social-heart-health.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "e27c82a016b52dfe",
+  "roots": [
+   "важн",
+   "здор",
+   "обще",
+   "поче",
+   "серд"
+  ],
+  "queued_at": "2026-12-23T15:46:14+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/23/loshadi-przhevalskogo-v-rossiyskom-zapovednike-poluchat-na-novyy-god-prazdnichnyy-oves/",
+  "title": "Лошади Пржевальского в российском заповеднике получат на Новый год праздничный овес",
+  "title_ru": "Лошади Пржевальского получат праздничное угощение",
+  "post": "В российском заповеднике решили порадовать лошадей Пржевальского праздничным угощением. К Новому году животные получат порцию овса, что стало доброй традицией для сотрудников, заботящихся о сохранении редкого вида.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/23/17/20261223175419938/pic_a4805268f1f693d0be5c790ac152f615.jpg",
+  "link": "https://lenta.ru/news/2026/12/23/loshadi-przhevalskogo-v-rossiyskom-zapovednike-poluchat-na-novyy-god-prazdnichnyy-oves/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "животные",
+  "score": 7.0,
+  "fingerprint": "cdd09be50b438f1f",
+  "roots": [
+   "лоша",
+   "полу",
+   "праз",
+   "прже",
+   "угощ"
+  ],
+  "queued_at": "2026-12-23T15:46:14+00:00",
+  "checked": true
+ },
+ {
   "id": "0ae907846822c9b679073caf0a10af85",
   "title": "Образцы с астероидов показали: больше половины земной ртути доставлено издалека",
   "title_ru": "Астероиды принесли на Землю половину ее ртути",
@@ -2760,74 +2829,6 @@
    "разм"
   ],
   "queued_at": "2026-12-23T02:31:35+00:00",
-  "checked": true
- },
- {
-  "id": "https://tass.ru/ekonomika/28444641",
-  "title": "В Забайкалье в 2026 году открыли месторождение с запасами 37 тонн золота",
-  "title_ru": "В Забайкалье открыли месторождение с запасами 37 тонн золота",
-  "post": "Глава Минприроды Александр Козлов сообщил, что помимо драгоценного металла, геологи обнаружили залежи стратегического и дефицитного для экономики сырья.",
-  "summary": "Глава Минприроды Александр Козлов добавил, что также были открыты запасы стратегического и дефицитного для экономики сырья",
-  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261223/9669835.jpg",
-  "link": "https://tass.ru/ekonomika/28444641",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "b6c055d00e44f9e7",
-  "roots": [
-   "заба",
-   "запа",
-   "золо",
-   "мест",
-   "откр"
-  ],
-  "queued_at": "2026-12-23T02:01:54+00:00",
-  "checked": true
- },
- {
-  "id": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/always-a-pleasure-to-watch-vaibhav-abhishek-sharma-opens-up-on-explosive-partnership-with-sooryavanshi/articleshow/136959757.cms",
-  "title": "‘Always a pleasure to watch Sooryavanshi’: Abhishek opens up on explosive partnership",
-  "title_ru": "Индийские крикетисты одержали яркую победу",
-  "post": "Молодые игроки сборной Индии по крикету показали впечатляющую игру в матче против Шри-Ланки. Дуэт Абхишека Шармы и Вайбхава Сурьяванши набрал 50 очков всего за 2,3 овера, обеспечив команде уверенную победу.",
-  "summary": "Abhishek Sharma lauded Vaibhav Sooryavanshi after their rapid partnership powered India to victory over Sri Lanka in Rajkot. The duo brought up 50 in just 2.3 overs, with debutant Sooryavanshi making 23 and Abhishek smashing 48 off 19 balls. Ishan Kishan contributed 41. Axar Patel helped limit Sri Lanka to 168 despite half-centuries from Udara and Mendis. India now lead 1-0; Cuttack hosts Thursday’s next game.",
-  "image": "https://static.toiimg.com/photo/msid-136959873,imgsize-399966.cms",
-  "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/always-a-pleasure-to-watch-vaibhav-abhishek-sharma-opens-up-on-explosive-partnership-with-sooryavanshi/articleshow/136959757.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "60794ca510abb6e1",
-  "roots": [
-   "инди",
-   "крик",
-   "одер",
-   "побе",
-   "ярку"
-  ],
-  "queued_at": "2026-12-23T02:01:54+00:00",
-  "checked": true
- },
- {
-  "id": "news717167177",
-  "title": "New method patterns water-loving and water-repelling zones on 3D objects",
-  "title_ru": "Разработан новый метод сбора воды из воздуха",
-  "post": "Ученые разработали новый способ создания поверхностей, которые эффективно собирают влагу из воздуха. Технология поможет добывать питьевую воду даже в засушливых регионах.",
-  "summary": "Fog harvesting uses specially engineered surfaces to obtain fresh water from tiny droplets suspended in air. However, designing efficient water-collecting surfaces with complex three-dimensional structures remains challenging. To address this issue, researchers have developed a method for creating precisely patterned water-attracting and water-repelling regions on 3D-printed objects. Their approach produced durable surfaces that greatly improved water collection, pointing to new possibilities for fog harvesting and other technologies that rely on precisely controlling liquid movement.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/jeonbuk-national-unive-14.jpg",
-  "link": "https://phys.org/news/2026-12-method-patterns-repelling-zones-3d.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "ed1ea4d55a2c1286",
-  "roots": [
-   "возд",
-   "мето",
-   "разр",
-   "сбор"
-  ],
-  "queued_at": "2026-12-23T01:31:37+00:00",
   "checked": true
  }
 ]
