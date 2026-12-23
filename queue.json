@@ -1,5 +1,27 @@
 [
  {
+  "id": "news717246302",
+  "title": "IV Huntington's therapy shows early signs of benefit in first human trial",
+  "title_ru": "Первые успехи в лечении болезни Гентингтона",
+  "post": "Впервые протестированная на людях терапия показала обнадеживающие результаты в борьбе с болезнью Гентингтона. Это важный шаг к созданию эффективного лечения для пациентов с этим тяжелым диагнозом.",
+  "summary": "First-in-human results for ER2001, an intravenously administered siRNA therapy for Huntington's disease, have been published in NEJM Evidence.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/intravenous.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-iv-huntington-therapy-early-benefit.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "9275ab09ad990e23",
+  "roots": [
+   "боле",
+   "гент",
+   "лече",
+   "успе"
+  ],
+  "queued_at": "2026-12-23T16:46:16+00:00",
+  "checked": true
+ },
+ {
   "id": "https://nplus1.ru/news/2026/12/23/anito-cel-go",
   "title": "FDA одобрило CAR-T-терапию нового поколения при множественной миеломе",
   "title_ru": "Одобрена новая CAR-T-терапия для лечения множественной миеломы",
@@ -306,6 +328,52 @@
    "givi"
   ],
   "queued_at": "2026-12-21T05:32:13+00:00",
+  "checked": true
+ },
+ {
+  "id": "0532cb1beb2e82b55e1fe28ec831343d",
+  "title": "Ученые раскрыли тайну туманности Лагуна, остававшуюся неразгаданной более 80 лет",
+  "title_ru": "Ученые разгадали 80-летнюю тайну туманности Лагуна",
+  "post": "Астрофизики наконец объяснили, почему оценки химического состава туманности Лагуна различались на протяжении 80 лет. Использовав данные четырех телескопов, ученые смогли устранить противоречия и лучше понять процессы рождения звезд.",
+  "summary": "Новые наблюдения с помощью четырех телескопов помогли астрофизикам установить причину многолетних расхождений в оценках химического состава одной из известных областей звездообразования. Астрономам удалось разрешить давнюю научную загадку, связанную с туманностью Лагуна (М8). Благодаря созданию детальной карты этого космического объекта исследователи выяснили, почему на протяжении более восьми десятилетий разные методы анализа давали противоречивые сведения о содержании химических элементов в межзвездном газе. Работу выполнила международная исследовательская группа, в которую вошли ученые обсерваторий Carnegie Science и студенты Чилийского университета. Итоги исследования представлены в научном журнале The Astrophysical Journal. Туманность Лагуна представляет собой масштабное скопление газа и космической пыли внутри Млечного Пути. В этой области активно появляются новые звезды, поэтому подобные объекты принято называть звездными колыбелями. Изучение их химического состава позволяет ученым понять, как формируются и развиваются галактики, какие вещества образуются внутри звезд, как они распространяются после взрывов сверхновых и впоследствии участвуют в создании новых светил. На протяжении десятилетий специалисты сталкивались с существенными различиями в результатах измерения концентрации тяжелых элементов, в частности кислорода и серы. Для определения их количества применяются два основных подхода. Один предполагает исследование свечения, возникающего при передаче энергии от электронов атомам во время столкновений. Другой основан на анализе излучения, сопровождающего присоединение свободных электронов к атомам. Несмотря на надежность обоих методов, полученные данные зачастую расходились. Причину этого явления долгое время установить не удавалось.",
+  "image": "https://resizer.mail.ru/p/9a5c2297-3c06-54e6-8c0a-fce0650b224f/AQAKABTYKn6Ql6nlyjVzl52Wfxaor3_fKPZeYAs2uCg4BDdoQbiLIV2rplFScNy-U4nrFtv_NG_iXiiCFMbM17QLJAY.jpg",
+  "link": "https://hi-tech.mail.ru/news/164343-uchenye-raskryli-tajnu-tumannosti-laguna-ostavavshuyusya-nerazgadannoj-bolee-80-let/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "космос",
+  "score": 8.0,
+  "fingerprint": "0e3b0d24a3cc7d63",
+  "roots": [
+   "лагу",
+   "летн",
+   "разг",
+   "тайн",
+   "тума"
+  ],
+  "queued_at": "2026-12-23T16:46:16+00:00",
+  "checked": true
+ },
+ {
+  "id": "news717245821",
+  "title": "Tiny quantum device turns hidden shifts in light into visible images",
+  "title_ru": "Создано квантовое устройство для визуализации невидимого",
+  "post": "Физики создали крошечное квантовое устройство, которое делает видимыми скрытые детали объектов, например, прозрачных клеток. Технологию можно интегрировать в обычный чип, что открывает новые возможности для микроскопии.",
+  "summary": "Physicists have invented a minute quantum device that can reveal the invisible by unveiling phase information in light that the eye cannot distinguish, for example, in transparent cells. The new system is microscopic enough to be integrated onto a chip, unlike current systems that, although they can detect phase information, need bulky optical components with mechanical operation. The system is documented in Optica.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tiny-quantum-light-sys.jpg",
+  "link": "https://phys.org/news/2026-12-tiny-quantum-device-hidden-shifts.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "технологии",
+  "score": 8.0,
+  "fingerprint": "e9d8d902a4fa8379",
+  "roots": [
+   "визу",
+   "кван",
+   "неви",
+   "созд",
+   "устр"
+  ],
+  "queued_at": "2026-12-23T16:46:16+00:00",
   "checked": true
  },
  {
@@ -754,28 +822,6 @@
    "нашл"
   ],
   "queued_at": "2026-12-23T02:31:35+00:00",
-  "checked": true
- },
- {
-  "id": "https://timesofindia.indiatimes.com/sports/cricket/news/smriti-mandhana-shafali-verma-shine-with-centuries-as-india-sweep-south-africa-3-0/articleshow/136966253.cms",
-  "title": "Mandhana, Shafali shine with centuries as India sweep South Africa 3-0",
-  "title_ru": "Индийские крикетистки разгромили сборную ЮАР",
-  "post": "Женская сборная Индии по крикету завершила серию против ЮАР с сухим счетом 3:0. В решающем матче спортсменки показали выдающийся результат, набрав 378 очков и одержав победу с отрывом в 154 очка.",
-  "summary": "India defeated South Africa by 154 runs in the third Women's ODI to complete a 3-0 series clean sweep. Smriti Mandhana scored 137, while Shafali Verma smashed 131 as India posted 378/5. Shafali also impressed with the ball, taking four wickets for 31 runs as South Africa were bowled out for 224.",
-  "image": "https://static.toiimg.com/photo/msid-136966349,imgsize-105978.cms",
-  "link": "https://timesofindia.indiatimes.com/sports/cricket/news/smriti-mandhana-shafali-verma-shine-with-centuries-as-india-sweep-south-africa-3-0/articleshow/136966253.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "спорт",
-  "score": 8.0,
-  "fingerprint": "1c8caf3fc61b4efd",
-  "roots": [
-   "инди",
-   "крик",
-   "разг",
-   "сбор"
-  ],
-  "queued_at": "2026-12-23T02:01:54+00:00",
   "checked": true
  },
  {
@@ -1835,6 +1881,52 @@
   "checked": true
  },
  {
+  "id": "news717245361",
+  "title": "Drought-tolerant variants discovered in Amazonian cacao trees",
+  "title_ru": "В Амазонии нашли устойчивые к засухе сорта какао",
+  "post": "Эти деревья помогут защитить урожай от изменения климата и болезней. Открытие позволит фермерам сохранить производство сырья для шоколада в условиях глобального дефицита.",
+  "summary": "Cacao trees on farms have a limited ability to adapt to our changing climate and, at the same time, are being attacked by persistent diseases. These two factors have caused a global shortage of cacao seeds—the unique and valuable ingredient needed to make chocolate. As weather conditions become more challenging, cacao trees that cannot adapt due to their genetic makeup will be vulnerable, risking farmers' livelihoods and the supply of cacao for chocolate.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/chocolate-threatened-b.jpg",
+  "link": "https://phys.org/news/2026-12-drought-tolerant-variants-amazonian-cacao.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "природа",
+  "score": 7.0,
+  "fingerprint": "ba3d742eda4040a6",
+  "roots": [
+   "амаз",
+   "засу",
+   "кака",
+   "нашл",
+   "сорт",
+   "усто"
+  ],
+  "queued_at": "2026-12-23T16:46:16+00:00",
+  "checked": true
+ },
+ {
+  "id": "4a06b5e9053fe3063bd10d04eb589e3c",
+  "title": "В России вывели новогодние яблоки со вкусом корицы",
+  "title_ru": "В России вывели яблоки со вкусом корицы",
+  "post": "Российские разработчики представили технологию, позволяющую придавать яблокам вкус корицы, не меняя их структуру и внешний вид. Инновация была создана командой ученых и студентов.",
+  "summary": "Новая технология позволяет менять вкусовые свойства целых фруктов, сохраняя их естественный внешний вид, структуру и хрусткость. Команда российских разработчиков, в которую вошли ученые и студенты РТУ МИРЭА, представила инновационный способ изменения вкуса спелых яблок без нарушения их целостности. Благодаря новой технологии удалось создать фрукты с ароматами и вкусами, которые обычно ассоциируются с десертами и экзотическими лакомствами. Об этом сообщает пресс-служба университета. Разработчики рассматривают свою продукцию как потенциальную альтернативу привычным сладостям и калорийным перекусам. В первую коллекцию вошли яблоки со вкусом японского белого персика, холодного личи, рождественской корицы, меда с перцем чили и соленой карамели. Необычные вкусовые характеристики достигаются за счет технологии вакуумной пропитки. На первом этапе фрукты очищают и помещают в специальный раствор с выбранным вкусом. Затем яблоки обрабатывают в вакуумной установке, выдерживают при низкой температуре и высушивают. Благодаря разнице давлений ароматизированный состав проникает через естественные поры непосредственно в мякоть. В результате вкусовые добавки распределяются внутри плода, а не просто покрывают его поверхность. По словам авторов проекта, одной из главных задач было добиться изменения вкуса без потери привычных свойств яблока. Разработка уже получила финансовую поддержку Фонда содействия инновациям. Кроме того, участники команды стали выпускниками программы «Акселератор РТУ МИРЭА», направленной на развитие и продвижение перспективных технологических проектов.",
+  "image": "https://resizer.mail.ru/p/8ca0da19-0826-5d59-9bea-3b9a9349a61f/AQAKpd1QbEkYjgoK_NizYwpGFHoXEEg8FLBxn0rkJ-LuUZLvdlOF9ekO4Ngj-ZiHqmFj6nKVgJziBzlhbS-a4rqZoqI.jpg",
+  "link": "https://hi-tech.mail.ru/news/164342-v-rossii-vyveli-novogodnie-yabloki-so-vkusom-koricy/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "a8b098371902c7eb",
+  "roots": [
+   "вкус",
+   "выве",
+   "кори",
+   "ябло"
+  ],
+  "queued_at": "2026-12-23T16:46:16+00:00",
+  "checked": true
+ },
+ {
   "id": "https://www.nasa.gov/?p=1075877",
   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
   "title_ru": "Марсоход Curiosity побил рекорд по длительности работы на Марсе",
@@ -2727,77 +2819,6 @@
    "оста"
   ],
   "queued_at": "2026-12-23T04:31:39+00:00",
-  "checked": true
- },
- {
-  "id": "https://tass.ru/obschestvo/28444861",
-  "title": "Эксперт Цыганкова заявила о росте микропожертвований на благотворительность",
-  "title_ru": "В России выросло число микропожертвований на благотворительность",
-  "post": "Количество небольших пожертвований на добрые дела выросло на треть за последний год. Это говорит о том, что все больше людей готовы помогать системно, даже небольшими суммами.",
-  "summary": "Директор благотворительного фонда \"Люди-маяки\" отметила, что за год их стало больше на 34%",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28444861",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "d4c95c996fe9d941",
-  "roots": [
-   "благ",
-   "выро",
-   "микр",
-   "числ"
-  ],
-  "queued_at": "2026-12-23T04:01:50+00:00",
-  "checked": true
- },
- {
-  "id": "https://www.sports.ru/football/1117486895-nojer-vpervye-trenirovalsya-na-pole-posle-travmy-vratar-bavarii-ne-igr.html",
-  "title": "Нойер впервые тренировался на поле после травмы. Вратарь «Баварии» не играл полтора месяца",
-  "title_ru": "Мануэль Нойер начал индивидуальные тренировки на поле",
-  "post": "Вратарь «Баварии» приступил к занятиям спустя полтора месяца после разрыва сухожилия стопы. Игрок получил повреждение в матче против «Майнца» в начале ноября.",
-  "summary": "Вратарь «Баварии» Мануэль Нойер продолжает восстановление после частичного разрыва сухожилия правой стопы. Во вторник 40-летний немец провел первую тренировку на поле, он занимался индивидуально. Нойер получил травму в начале ноября во время матча Бундеслиги против «Майнца» (2:1).",
-  "image": "",
-  "link": "https://www.sports.ru/football/1117486895-nojer-vpervye-trenirovalsya-na-pole-posle-travmy-vratar-bavarii-ne-igr.html",
-  "source": "Спортс.ру",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "de33ea169031290e",
-  "roots": [
-   "инди",
-   "ману",
-   "нача",
-   "нойе",
-   "трен"
-  ],
-  "queued_at": "2026-12-23T04:01:50+00:00",
-  "checked": true
- },
- {
-  "id": "news717173042",
-  "title": "Aluminum catalyst builds unusually long chains in recyclable sulfur-containing plastics",
-  "title_ru": "Ученые нашли способ улучшить переработку пластика с помощью нового катализатора",
-  "post": "Немецкие исследователи разработали новый алюминиевый катализатор, позволяющий создавать более прочные и длинные полимерные цепочки. Это открытие упростит переработку серосодержащих пластиков и сделает их производство более экологичным.",
-  "summary": "Researchers at the University of Bayreuth and the Karlsruhe Institute of Technology (KIT) have discovered a way to produce sulfur-containing plastics with particularly long polymer chains using an aluminum catalyst. This makes these plastics better suited to industrially relevant processing methods. The researchers have published their findings in Angewandte Chemie.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-insights-into-the-11.jpg",
-  "link": "https://phys.org/news/2026-12-aluminum-catalyst-unusually-chains-recyclable.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "4c9ee218714a7408",
-  "roots": [
-   "ката",
-   "нашл",
-   "ново",
-   "пере",
-   "плас",
-   "помо",
-   "спос",
-   "улуч"
-  ],
-  "queued_at": "2026-12-23T03:32:23+00:00",
   "checked": true
  }
 ]

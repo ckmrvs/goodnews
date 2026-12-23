@@ -3910,7 +3910,37 @@
   "2d6139e929f5b0b99f5c0bb2ecdb6dac",
   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/everybodys-talking-about-it-taylor-swifts-pregnancy-rumours-get-a-reaction-from-eras-tour-choreographer-mandy-moore-as-travis-kelce-opens-up-about-fatherhood-good-for-her-if-it-is-true/articleshow/136988954.cms",
   "news717080461",
-  "https://www.sports.ru/football/1117488634-ronaldu-provodit-38-j-final-v-karere-za-klub-i-sbornuyu.html"
+  "https://www.sports.ru/football/1117488634-ronaldu-provodit-38-j-final-v-karere-za-klub-i-sbornuyu.html",
+  "https://tass.ru/proisshestviya/28448051",
+  "https://lenta.ru/news/2026/12/23/rossiyskiy-turist-izbil-prishedshego-na-pomosch-feldshera-skoroy/",
+  "https://www.goodnewsnetwork.org/?p=245279",
+  "https://timesofindia.indiatimes.com/city/delhi/dont-act-like-my-mother-in-law-delhi-cm-rekha-gupta-hits-back-at-aap-over-saree-jibe/articleshow/136989790.cms",
+  "https://timesofindia.indiatimes.com/sports/more-sports/shooting/indian-woman-coach-can-be-demeaned-and-humiliated-deepalis-damning-indictment-of-rifle-federation/articleshow/136990117.cms",
+  "https://www.smithsonianmag.com/smart-news/could-the-star-of-bethlehem-have-been-a-real-celestial-object-a-new-study-suggests-it-would-have-defied-the-laws-of-physics-180990109/",
+  "f9d408cd36b6e91a273d167d47c35601",
+  "https://tass.ru/sport/28448129",
+  "https://www.sports.ru/hockey/1117488867-lyuzenkov-o-21-s-admiralom-sopernik-ochen-neploxo-dvigalsya-byl-zaryaz.html",
+  "https://timesofindia.indiatimes.com/india/courage-knows-no-altitude-pm-modi-meets-hero-pilot-smit-machchhar/articleshow/136989448.cms",
+  "news717245361",
+  "https://www.aljazeera.com/?t=1798035080",
+  "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo#5",
+  "news717246302",
+  "https://nplus1.ru/news/2026/12/23/immune-oral-precancer",
+  "https://lenta.ru/news/2026/12/23/redchayshuyu-rybu-s-otpechatkom-apostola-petra-vylovili-v-chernom-more/",
+  "9KNqNCwFBiP5gAjricxgdn",
+  "https://www.theverge.com/?p=1060629",
+  "c7adf2b8-feec-11f1-9f54-7113a9fcab60",
+  "0532cb1beb2e82b55e1fe28ec831343d",
+  "https://tass.ru/ekonomika/28448019",
+  "https://www.sports.ru/figure-skating/1117488834-chempionat-rossii-po-pryzhkam-projdet-s-5-po-8-fevralya-na-navka-arene.html",
+  "https://timesofindia.indiatimes.com/world/us/a-washington-woman-faced-19000-in-medical-debt-collections-after-a-2018-car-crash-even-though-she-had-insurance-eight-years-later-judges-have-upheld-a-3-7-million-damages-award-against-her-own-insurer/articleshow/136989170.cms",
+  "news717245821",
+  "https://www.aljazeera.com/?t=1797854374",
+  "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o#3",
+  "news717246558",
+  "https://lenta.ru/news/2026/12/23/beshenaya-volchitsa-pokusala-suprugov-i-ih-soseda/",
+  "ZE7Bp3tcqfXgSg5k84Yc9J",
+  "4a06b5e9053fe3063bd10d04eb589e3c"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -4215,7 +4245,8 @@
   "4941050898504d6c",
   "79f3653e4864a482",
   "2561e3644c72ce31",
-  "41ac9269a8eb7205"
+  "41ac9269a8eb7205",
+  "1c8caf3fc61b4efd"
  ],
  "published": [
   {
@@ -6372,6 +6403,15 @@
    "score": 8.0,
    "category": "природа",
    "at": "2026-12-23T16:16:15+00:00"
+  },
+  {
+   "title": "Индийские крикетистки разгромили сборную ЮАР",
+   "post": "Женская сборная Индии по крикету завершила серию против ЮАР с сухим счетом 3:0. В решающем матче спортсменки показали выдающийся результат, набрав 378 очков и одержав победу с отрывом в 154 очка.",
+   "link": "https://timesofindia.indiatimes.com/sports/cricket/news/smriti-mandhana-shafali-verma-shine-with-centuries-as-india-sweep-south-africa-3-0/articleshow/136966253.cms",
+   "source": "Times of India",
+   "score": 8.0,
+   "category": "спорт",
+   "at": "2026-12-23T16:46:21+00:00"
   }
  ],
  "published_roots": [
@@ -8910,11 +8950,17 @@
    "прир",
    "теха",
    "ферм"
+  ],
+  [
+   "инди",
+   "крик",
+   "разг",
+   "сбор"
   ]
  ],
- "last_category": "природа",
+ "last_category": "спорт",
  "served": {
-  "Smithsonian": "2026-12-23T15:46:14+00:00",
+  "Smithsonian": "2026-12-23T16:46:16+00:00",
   "My Modern Met": "2026-12-23T15:02:02+00:00",
   "The Art Newspaper": "2026-12-23T10:31:31+00:00",
   "Mongabay": "2026-12-23T16:16:11+00:00",
@@ -8922,33 +8968,33 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-23T09:32:44+00:00",
   "Colossal": "2026-12-23T15:46:14+00:00",
-  "ТАСС": "2026-12-23T16:16:11+00:00",
-  "Лента.ру": "2026-12-23T16:16:11+00:00",
-  "Hi-Tech Mail": "2026-12-23T16:16:11+00:00",
-  "Спортс.ру": "2026-12-23T16:16:11+00:00",
+  "ТАСС": "2026-12-23T16:46:16+00:00",
+  "Лента.ру": "2026-12-23T16:46:16+00:00",
+  "Hi-Tech Mail": "2026-12-23T16:46:16+00:00",
+  "Спортс.ру": "2026-12-23T16:46:16+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
-  "France 24": "2026-12-23T16:16:11+00:00",
-  "Times of India": "2026-12-23T16:16:11+00:00",
-  "Phys.org": "2026-12-23T16:16:11+00:00",
-  "Medical Xpress": "2026-12-23T16:16:11+00:00",
+  "France 24": "2026-12-23T16:46:16+00:00",
+  "Times of India": "2026-12-23T16:46:16+00:00",
+  "Phys.org": "2026-12-23T16:46:16+00:00",
+  "Medical Xpress": "2026-12-23T16:46:16+00:00",
   "Naked Science": "2026-12-23T15:02:02+00:00",
   "Good News Network": "2026-12-23T16:16:11+00:00",
   "BBC": "2026-12-23T16:16:11+00:00",
   "BBC Наука": "2026-12-23T06:33:00+00:00",
-  "Al Jazeera": "2026-12-23T16:16:11+00:00",
+  "Al Jazeera": "2026-12-23T16:46:16+00:00",
   "Deutsche Welle": "2026-12-23T16:16:11+00:00",
-  "BBC Sport": "2026-12-23T16:16:11+00:00",
-  "N+1": "2026-12-23T16:16:11+00:00",
+  "BBC Sport": "2026-12-23T16:46:16+00:00",
+  "N+1": "2026-12-23T16:46:16+00:00",
   "CBC": "2026-12-23T10:31:31+00:00",
   "ABC Australia": "2026-12-23T14:31:34+00:00",
   "The Japan Times": "2026-12-23T12:01:45+00:00",
   "Africanews": "2026-12-23T15:46:14+00:00",
   "Science Daily": "2026-12-22T19:01:42+00:00",
   "NASA": "2026-12-23T16:16:11+00:00",
-  "Space.com": "2026-12-23T16:16:11+00:00",
-  "The Verge": "2026-12-23T16:16:11+00:00",
+  "Space.com": "2026-12-23T16:46:16+00:00",
+  "The Verge": "2026-12-23T16:46:16+00:00",
   "Science Daily Здоровье": "2026-12-22T16:01:48+00:00"
  },
  "stats": {
@@ -9114,11 +9160,11 @@
   },
   "2026-12-23": {
    "BBC Sport": {
-    "seen": 52,
+    "seen": 54,
     "good": 3
    },
    "Спортс.ру": {
-    "seen": 92,
+    "seen": 94,
     "good": 3,
     "posted": 2
    },
@@ -9128,32 +9174,32 @@
     "posted": 3
    },
    "ТАСС": {
-    "seen": 95,
+    "seen": 97,
     "good": 21,
     "posted": 5
    },
    "Лента.ру": {
-    "seen": 87,
+    "seen": 89,
     "good": 4,
     "posted": 2
    },
    "Times of India": {
-    "seen": 91,
+    "seen": 93,
     "good": 18,
-    "posted": 6
+    "posted": 7
    },
    "Phys.org": {
-    "seen": 43,
-    "good": 15,
+    "seen": 45,
+    "good": 17,
     "posted": 2
    },
    "Medical Xpress": {
-    "seen": 20,
-    "good": 5
+    "seen": 22,
+    "good": 6
    },
    "Hi-Tech Mail": {
-    "seen": 58,
-    "good": 17,
+    "seen": 61,
+    "good": 19,
     "posted": 4
    },
    "ABC Australia": {
@@ -9162,11 +9208,11 @@
     "posted": 3
    },
    "Al Jazeera": {
-    "seen": 42,
+    "seen": 44,
     "good": 2
    },
    "France 24": {
-    "seen": 20,
+    "seen": 21,
     "good": 2
    },
    "The Japan Times": {
@@ -9191,7 +9237,7 @@
     "good": 4
    },
    "N+1": {
-    "seen": 9,
+    "seen": 10,
     "good": 2
    },
    "BBC": {
@@ -9224,14 +9270,14 @@
     "seen": 1
    },
    "The Verge": {
-    "seen": 9
+    "seen": 10
    },
    "Space.com": {
-    "seen": 5,
+    "seen": 7,
     "good": 2
    },
    "Smithsonian": {
-    "seen": 6,
+    "seen": 7,
     "good": 1,
     "posted": 1
    },
