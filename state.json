@@ -4138,7 +4138,34 @@
   "https://lenta.ru/news/2026/12/23/izvestnaya-yumoristka-posetila-evropeyskiy-prazdnik-na-kladbische-i-podelilas-vpechatleniyami/",
   "https://www.aljazeera.com/?t=1798047103",
   "news717158373",
-  "https://timesofindia.indiatimes.com/world/us/a-missouri-mother-fought-for-compensation-after-her-disabled-son-was-assaulted-by-a-nurse-in-a-state-care-facility-in-2017-appeals-judges-have-now-upheld-an-order-requiring-the-state-to-pay-8-million-plus-interest/articleshow/136995314.cms"
+  "https://timesofindia.indiatimes.com/world/us/a-missouri-mother-fought-for-compensation-after-her-disabled-son-was-assaulted-by-a-nurse-in-a-state-care-facility-in-2017-appeals-judges-have-now-upheld-an-order-requiring-the-state-to-pay-8-million-plus-interest/articleshow/136995314.cms",
+  "https://tass.ru/proisshestviya/28448525",
+  "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
+  "a5e9bc93e087fb3f8a57cc54c01c4af5",
+  "news717260042",
+  "https://timesofindia.indiatimes.com/world/us/a-pennsylvania-couple-maintained-a-road-beside-their-home-for-40-years-planting-shrubs-and-clearing-snow-when-a-neighbour-laid-stones-to-create-an-access-route-judges-ruled-his-right-of-access-must-remain/articleshow/136962383.cms",
+  "https://www.sports.ru/football/1117490153-bulykin-o-perexode-v-aziyu-eto-budet-shag-nazad-dlya-razvitiya-nashego.html",
+  "https://tass.ru/ekonomika/28448531",
+  "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o#0",
+  "https://www.abc.net.au/news/2026-12-24/how-the-uk-privatised-its-water-and-sewerage/107480722",
+  "news717250321",
+  "https://www.aljazeera.com/?t=1798055461",
+  "d77153180805b83b5e9fea0d0a0fc648",
+  "news717140865",
+  "https://timesofindia.indiatimes.com/world/australia/an-australian-woman-bought-land-beneath-a-hungry-jacks-restaurant-for-2-million-in-2015-then-disputed-how-its-rent-should-be-calculated-appeal-judges-have-sided-with-her-in-a-case-involving-an-83000-annual-gap/articleshow/136969724.cms",
+  "https://www.sports.ru/football/1117490117-cherdanczev-o-mnenii-chto-zenit-blokiruet-kommentatorov-ne-znayu-otkud.html",
+  "https://tass.ru/obschestvo/28448513",
+  "https://www.bbc.co.uk/sport/darts/articles/c8g44q77q4p5o#0",
+  "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058",
+  "news717263401",
+  "https://www.aljazeera.com/?t=1798054690",
+  "6a6479d745c33aa35a0fbd38f51188d0",
+  "news717262081",
+  "https://timesofindia.indiatimes.com/science/wildlife/scientists-once-estimated-that-blue-suckers-could-live-for-about-40-years-but-a-study-of-fish-from-montanas-missouri-river-found-some-had-hatched-in-the-1890s-and-lived-for-up-to-130-years/articleshow/136944970.cms",
+  "https://www.sports.ru/football/1117490126-benfika-i-prestianni-prodlili-kontrakt-do-2031-goda-vingerom-interesov.html",
+  "https://tass.ru/mezhdunarodnaya-panorama/28448529",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/cm0qjqd24qzeo#4",
+  "https://www.abc.net.au/news/2026-12-24/cristiano-ronaldo-scores-in-saudi-super-cup/107534076"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -4451,7 +4478,8 @@
   "dfda717e1ebc9a1e",
   "efc767a646dc6aad",
   "93f3147e9c2a1da9",
-  "b50b1bfa012415d8"
+  "b50b1bfa012415d8",
+  "dacacf3ec90875e2"
  ],
  "published": [
   {
@@ -6680,6 +6708,15 @@
    "score": 9.0,
    "category": "природа",
    "at": "2026-12-23T20:31:50+00:00"
+  },
+  {
+   "title": "Астон Вилла обыграла Челси на Стэмфорд Бридж",
+   "post": "Дубль Алиссона помог команде, оставшейся вдесятером, одержать победу. Этот результат позволил клубу продлить беспроигрышную серию в АПЛ до 12 матчей.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "score": 8.0,
+   "category": "спорт",
+   "at": "2026-12-23T21:02:31+00:00"
   }
  ],
  "published_roots": [
@@ -9275,9 +9312,17 @@
    "путе",
    "собр",
    "тонн"
+  ],
+  [
+   "асто",
+   "брид",
+   "вилл",
+   "обыг",
+   "стэм",
+   "челс"
   ]
  ],
- "last_category": "природа",
+ "last_category": "спорт",
  "served": {
   "Smithsonian": "2026-12-23T20:01:49+00:00",
   "My Modern Met": "2026-12-23T20:31:45+00:00",
@@ -9287,27 +9332,27 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-23T09:32:44+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-23T20:31:45+00:00",
+  "ТАСС": "2026-12-23T21:02:27+00:00",
   "Лента.ру": "2026-12-23T20:31:45+00:00",
-  "Hi-Tech Mail": "2026-12-23T20:31:45+00:00",
-  "Спортс.ру": "2026-12-23T20:31:45+00:00",
+  "Hi-Tech Mail": "2026-12-23T21:02:27+00:00",
+  "Спортс.ру": "2026-12-23T21:02:27+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-23T19:31:29+00:00",
-  "Times of India": "2026-12-23T20:31:45+00:00",
-  "Phys.org": "2026-12-23T20:31:45+00:00",
-  "Medical Xpress": "2026-12-23T20:31:45+00:00",
+  "Times of India": "2026-12-23T21:02:27+00:00",
+  "Phys.org": "2026-12-23T21:02:27+00:00",
+  "Medical Xpress": "2026-12-23T21:02:27+00:00",
   "Naked Science": "2026-12-23T15:02:02+00:00",
   "Good News Network": "2026-12-23T20:01:49+00:00",
   "BBC": "2026-12-23T17:16:46+00:00",
   "BBC Наука": "2026-12-23T06:33:00+00:00",
-  "Al Jazeera": "2026-12-23T20:31:45+00:00",
+  "Al Jazeera": "2026-12-23T21:02:27+00:00",
   "Deutsche Welle": "2026-12-23T19:31:29+00:00",
-  "BBC Sport": "2026-12-23T20:31:45+00:00",
+  "BBC Sport": "2026-12-23T21:02:27+00:00",
   "N+1": "2026-12-23T16:46:16+00:00",
   "CBC": "2026-12-23T19:31:29+00:00",
-  "ABC Australia": "2026-12-23T20:31:45+00:00",
+  "ABC Australia": "2026-12-23T21:02:27+00:00",
   "The Japan Times": "2026-12-23T12:01:45+00:00",
   "Africanews": "2026-12-23T20:31:45+00:00",
   "Science Daily": "2026-12-23T19:01:48+00:00",
@@ -9479,11 +9524,12 @@
   },
   "2026-12-23": {
    "BBC Sport": {
-    "seen": 68,
-    "good": 3
+    "seen": 71,
+    "good": 3,
+    "posted": 1
    },
    "Спортс.ру": {
-    "seen": 109,
+    "seen": 112,
     "good": 3,
     "posted": 2
    },
@@ -9493,8 +9539,8 @@
     "posted": 3
    },
    "ТАСС": {
-    "seen": 111,
-    "good": 23,
+    "seen": 114,
+    "good": 24,
     "posted": 5
    },
    "Лента.ру": {
@@ -9503,32 +9549,32 @@
     "posted": 2
    },
    "Times of India": {
-    "seen": 109,
-    "good": 19,
+    "seen": 112,
+    "good": 20,
     "posted": 8
    },
    "Phys.org": {
-    "seen": 61,
+    "seen": 63,
     "good": 23,
     "posted": 3
    },
    "Medical Xpress": {
-    "seen": 35,
-    "good": 15,
+    "seen": 38,
+    "good": 16,
     "posted": 1
    },
    "Hi-Tech Mail": {
-    "seen": 76,
-    "good": 22,
+    "seen": 79,
+    "good": 25,
     "posted": 4
    },
    "ABC Australia": {
-    "seen": 46,
+    "seen": 49,
     "good": 3,
     "posted": 3
    },
    "Al Jazeera": {
-    "seen": 57,
+    "seen": 59,
     "good": 3
    },
    "France 24": {
@@ -9621,7 +9667,6 @@
   }
  },
  "retries": {
-  "news717151098": 1,
-  "d77153180805b83b5e9fea0d0a0fc648": 1
+  "news717151098": 1
  }
 }

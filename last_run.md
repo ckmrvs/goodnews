@@ -1,21 +1,21 @@
-# Последний запуск — 23.12.2026 23:31 МСК
+# Последний запуск — 24.12.2026 00:02 МСК
 
-- собрано свежих новостей: 914
-- отсеяно: уже видели — 529, стоп-слово — 2, дубль — 19
-- дошло до оценки: 364
+- собрано свежих новостей: 712
+- отсеяно: уже видели — 508, стоп-слово — 2, дубль — 7
+- дошло до оценки: 195
 - модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 3 из 4
-- добавлено в очередь: 5
+- переписано неудачных текстов: 2 из 2
+- добавлено в очередь: 6
 - опубликовано: 1, осталось в запасе: 119
 
 ## Что опубликовано
 
-- **Путешественник собрал тонны мусора на побережье Португалии** (Good News Network, природа) — категория «природа» по очереди
-- картинка: 938×610
+- **Астон Вилла обыграла Челси на Стэмфорд Бридж** (BBC Sport, спорт) — категория «спорт» по очереди
+- картинка: 1024×576
 
 ## Запас по категориям
 
-медицина — 38, общество — 31, космос — 13, животные — 10, наука — 9, природа — 8, технологии — 7, спорт — 3
+медицина — 37, общество — 31, космос — 13, животные — 11, технологии — 9, наука — 8, природа — 7, спорт — 2, культура — 1
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -34,6 +34,8 @@
 | 9 | В США разрешили передавать приютам товары с истекающим сроком годности | общество | Good News Network Животные |
 | 9 | Поющий курьер получил поддержку от незнакомцев после вирусного видео | общество | Good News Network |
 | 9 | Благотворители открыли бесплатный магазин игрушек для нуждающихся семей | общество | ABC Australia |
+| 8 | Сеть ресторанов Haidilao подарила сотрудникам золото на 15 миллионов долларов | общество | ТАСС |
+| 8 | Ученые установили, что голубые чукучаны живут до 131 года | животные | Times of India |
 | 8 | Житель США открыл публичную выставку в память о коллекции снеговиков своей жены | общество | My Modern Met |
 | 8 | Новый метод превращает организм пациента в фабрику по производству лекарств | медицина | Medical Xpress |
 | 8 | Найден способ лечения легочной гипертензии существующим лекарством | медицина | Medical Xpress |
@@ -59,8 +61,6 @@
 | 8 | Как филиппинцы в Японии сохраняют свои традиции на Рождество | общество | The Japan Times |
 | 8 | В Улан-Удэ наградили героев, спасавших пациентов из горящей больницы | общество | ТАСС |
 | 8 | Индийский инженер стал успешным тренером по шахматам | общество | Times of India |
-| 8 | Молодожены устроили необычный свадебный кортеж на экскаваторе | общество | Times of India |
-| 8 | Бывшие охотники на акул в Индонезии стали их защитниками | животные | Mongabay |
 
 </details>
 
@@ -68,31 +68,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | Man Creates Public Christmas Village Display To Honor Late Wife’s 50-Year Collection  | My Modern Met | Трогательная история о сохранении памяти о близком человеке через коллекциониров |
-| 8 | Turning the body into its own drug factory: The rise of in vivo cell therapy | Medical Xpress | Важное медицинское открытие, новый подход к лечению. |
-| 7 | Ученые выяснили, почему разрушается зеленая краска на картинах XIX века | Hi-Tech Mail | Интересное научное исследование, помогающее сохранить культурное наследие. |
-| 7 | For cancer patients 65+, this tool may help treatment decisions | Medical Xpress | Медицинский инструмент, помогающий улучшить качество лечения пожилых людей. |
-| 7 | GamesVoice выпустила русскую озвучку Silent Hill 4: The Room | Hi-Tech Mail | Хорошая новость для фанатов видеоигр, культурное событие. |
-| 7 | How AI and Lean helped us develop a conditional proof of the Yang–Mills mass gap | Phys.org | Важное научное достижение, подтвержденное машинным методом. |
-| 6 | Stacked graphene hosts unusual magnetic and superconducting states at its surfaces | Phys.org | Научное открытие в области физики материалов. |
-| 5 | JFK refused to replace battered Hermès briefcase; it may fetch over $2m | Times of India | Любопытный факт об историческом предмете. |
-| 4 | Известная юмористка посетила европейский праздник на кладбище и поделилась впечатлени | Лента.ру | Любопытная заметка о путешествиях. |
-| 3 | В NVIDIA App нашли баг: программа изнашивает SSD | Hi-Tech Mail | Техническая проблема, предупреждение о баге. |
-| 3 | Тренер «Сочи» Миронов об 1:5 с минским «Динамо»: «Не люблю критиковать вратарей, но,  | Спортс.ру | Рядовой спортивный комментарий, критика игрока. |
-| 3 | Why are players complaining of an Ally Pally draught? | BBC Sport | Спортивный курьез, не является значимым событием. |
-| 3 | Steve Smith signs deal worth reported $1.1m in Pakistan Super League | ABC Australia | Рядовая новость о трансфере в спорте. |
-| 3 | ‘Toyflation’ hits Christmas gift prices in US | Al Jazeera | Экономическая новость, негативный контекст. |
-| 3 | Михайлов о Костылевой в шоу Плющенко: «Мама Ира выбрала такую политику, что у нас не  | Спортс.ру | Скандал в спортивной среде. |
-| 3 | It's been agreed about half the penalties were possibly incorrect - Baxter | BBC Sport | Спортивный инцидент, обсуждение судейства. |
-| 3 | Депутат Шошкич получил мандат на формирование правительства Сербии | ТАСС | Политическая новость. |
-| 3 | Aussie who stunned former darts champ knocked out of world titles | ABC Australia | Рядовой результат спортивного матча. |
-| 2 | Nigeria court upholds bar on opposition presidential hopeful Atiku Abubakar | Africanews | Политическая новость, судебное решение. |
-| 2 | 11 days after Chinakuri mine blast, West Bengal police arrest all 10 accused | Times of India | Криминальная хроника, последствия трагедии. |
-| 2 | В Израиле призвали привлечь Нетаньяху к ответственности за приказ атаковать Иран | ТАСС | Политический скандал. |
-| 2 | Зеленский умолял Трампа предотвратить удары России по Киеву | Лента.ру | Политическая новость. |
-| 2 | Drone attacks target three oil tankers near Basra, Iraq halts oil exports | Al Jazeera | Военная тема, негатив. |
-| 2 | Missouri mum's disabled son assaulted by nurse; court upholds $8m award | Times of India | Криминальная новость, судебное разбирательство. |
-| 0 | MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole | Phys.org | Дубликат новости из списка уже опубликованных (NASA разрабатывает лунные дроны). |
+| 8 | SCMP: сеть ресторанов Haidilao премировала своих сотрудников золотом на $15 млн | ТАСС | Приятная новость о заботе работодателя о своих сотрудниках. |
+| 8 | Montana's blue suckers thought to live 40 years can reach 130, study finds | Times of India | Удивительное открытие о долголетии животных. |
+| 7 | Создан дисплей-«вторая кожа»: он растягивается, дышит и выводит текст на руке | Hi-Tech Mail | Интересная технологическая разработка, которая может быть полезна в будущем. |
+| 7 | GamesVoice выпустила русскую озвучку Silent Hill 4: The Room | Hi-Tech Mail | Хорошая новость для фанатов видеоигр, качественная фанатская работа. |
+| 7 | ИИ-браслет Juno Band для людей с хронической усталостью: как он работает | Hi-Tech Mail | Полезное изобретение для людей с хроническими заболеваниями. |
+| 7 | GLP-1 use linked to lower cardiovascular risk among adults with liver disease | Medical Xpress | Важная медицинская новость о снижении рисков для пациентов. |
+| 5 | Поддержку в продвижении местных брендов получили более 180 предпринимателей Смоленщин | ТАСС | Нейтральная новость о поддержке бизнеса, без конкретных историй успеха. |
+| 4 | Pennsylvania couple cared for road for 40 years; court backs neighbour's access | Times of India | Бытовой спор, не несет радости или значимой пользы для широкой аудитории. |
+| 4 | 'Bat-friendly' amber lighting may not be so bat-friendly after all | Phys.org | Уточнение научных данных, не является радостным событием. |
+| 4 | Australian woman bought restaurant land for A$2m; wins rent dispute on appeal | Times of India | Частный судебный спор, не несет общественной пользы. |
+| 4 | The hidden language barrier of math word problems | Phys.org | Любопытный факт о лингвистике и образовании. |
+| 3 | Smoking doesn't just cause lung cancer—it shapes which mutations help tumors grow | Medical Xpress | Новость о вреде курения, не является позитивной новостью. |
+| 3 | Only eight to go... Ronaldo nears historic landmark with cup final goal | BBC Sport | Рядовая спортивная новость, не является выдающимся событием для широкой аудитори |
+| 3 | Higher levels of inflammation marker associated with faster cognitive decline | Medical Xpress | Медицинское предупреждение о рисках для здоровья. |
+| 3 | Why are players complaining of an Ally Pally draught? | BBC Sport | Жалобы спортсменов на бытовые условия, не является хорошей новостью. |
+| 3 | Live: ASX set to rise after strong results on Wall Street | ABC Australia | Биржевые сводки, не является хорошей новостью. |
+| 3 | «Бенфика» и Престианни продлили контракт до 2031 года. Вингером интересовался «ПСЖ» | Спортс.ру | Рядовая новость о трансферном рынке и контрактах. |
+| 3 | Can you name Prem rugby's all-time top try-scorers? | BBC Sport | Спортивная викторина, не является новостью. |
+| 2 | Булыкин о переходе в Азию: «Это будет шаг назад для развития нашего футбола и молодых | Спортс.ру | Спор о политике и спортивных функционерах, не является хорошей новостью. |
+| 2 | What Victoria can learn from sewerage privatisation in the UK | ABC Australia | Политическая и экономическая дискуссия о приватизации. |
+| 2 | Черданцев о мнении, что «Зенит» блокирует комментаторов: «Не знаю, откуда вы это бере | Спортс.ру | Внутрицеховые разборки комментаторов, не является хорошей новостью. |
+| 2 | Is Iran’s influence in the Middle East waning? | Al Jazeera | Политическая новость о конфликтах на Ближнем Востоке. |
+| 2 | Axios узнал о контактах европейцев с РФ по возобновлению диалога по безопасности | ТАСС | Политическая новость о международных отношениях. |
+| 1 | Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire | Al Jazeera | Трагическая новость о гибели людей. |
+| 0 | Ronaldo penalty helps Postecoglou win another trophy | ABC Australia | дубль другой новости |
 
 </details>
 
@@ -100,32 +100,32 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Phys.org | 30 | 100 | 38 | 5 |
-| Hi-Tech Mail | 50 | 129 | 35 | 8 |
-| ТАСС | 99 | 162 | 31 | 7 |
-| Medical Xpress | 30 | 80 | 28 | 3 |
-| Times of India | 45 | 155 | 22 | 8 |
+| Hi-Tech Mail | 50 | 132 | 38 | 8 |
+| Phys.org | 30 | 102 | 38 | 5 |
+| ТАСС | 99 | 165 | 32 | 7 |
+| Medical Xpress | 30 | 83 | 29 | 3 |
+| Times of India | 45 | 158 | 23 | 8 |
 | Mongabay | 32 | 27 | 12 | 3 |
 | Good News Network | 11 | 16 | 11 | 6 |
 | Science Daily | 9 | 12 | 10 | 4 |
 | BBC Наука | 19 | 19 | 9 | 3 |
-| ABC Australia | 25 | 82 | 9 | 4 |
-| Лента.ру | 200 | 147 | 8 | 2 |
+| ABC Australia | 25 | 85 | 9 | 4 |
+| Лента.ру | — | 147 | 8 | 2 |
 | Naked Science | 18 | 20 | 7 | 1 |
 | NASA | 8 | 14 | 6 | 2 |
 | France 24 | 24 | 53 | 5 | 1 |
 | My Modern Met | 10 | 19 | 5 | 3 |
-| Al Jazeera | 25 | 91 | 4 | 0 |
+| Al Jazeera | 25 | 93 | 4 | 0 |
 | Science Daily Здоровье | 5 | 4 | 4 | 0 |
 | Smithsonian | 10 | 21 | 4 | 2 |
 | N+1 | 10 | 16 | 3 | 0 |
 | Space.com | 17 | 25 | 3 | 1 |
 | Good News Network Животные | 2 | 4 | 3 | 2 |
-| BBC Sport | 37 | 112 | 3 | 0 |
-| Спортс.ру | 20 | 165 | 3 | 3 |
+| BBC Sport | 37 | 115 | 3 | 1 |
+| Спортс.ру | 20 | 168 | 3 | 3 |
 | Reasons to be Cheerful | 4 | 5 | 2 | 0 |
 | Deutsche Welle | 24 | 47 | 2 | 0 |
-| CBC | 20 | 21 | 2 | 0 |
+| CBC | 18 | 21 | 2 | 0 |
 | Africanews | 28 | 38 | 2 | 0 |
 | ESA | 9 | 10 | 2 | 0 |
 | Good News Network Дети | 3 | 2 | 2 | 1 |
@@ -139,3 +139,9 @@
 | Open Culture | 4 | 3 | 0 | 0 |
 
 </details>
+
+## Ленты, которые не ответили
+
+Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.
+
+- Лента.ру (ConnectionError)
