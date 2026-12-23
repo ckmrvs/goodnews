@@ -3497,7 +3497,42 @@
   "35d83bbc55737623ed8882c5c753d11c",
   "https://www.sports.ru/basketball/1117487539-gubernator-kentukki-krupnejshij-medijnyj-rynok-v-strane-bez-komandy-iz.html",
   "https://tass.ru/politika/28446087",
-  "https://lenta.ru/news/2026/12/23/stalo-izvestno-o-raketnoy-atake-na-kievskuyu-ges/"
+  "https://lenta.ru/news/2026/12/23/stalo-izvestno-o-raketnoy-atake-na-kievskuyu-ges/",
+  "287744d219e289c64d3ae0e5b4889caa",
+  "31fa0dedb43ed1b42a94e9b61ad5a00d",
+  "870649decdae611a3f8cd5a1fd6d9596",
+  "https://tass.ru/mezhdunarodnaya-panorama/28446303",
+  "https://tass.ru/interviews/28445953",
+  "https://tass.ru/armiya-i-opk/28446233",
+  "https://tass.ru/politika/28446225",
+  "https://timesofindia.indiatimes.com/science/wildlife/a-white-tiger-named-saber-was-rescued-in-2016-when-a-colorado-animal-facility-closed-after-its-owner-fell-ill-he-spent-his-last-10-years-at-a-north-carolina-sanctuary-and-has-died-at-16/articleshow/136941806.cms",
+  "https://www.sports.ru/football/1117487601-lion-proshhajte-mister-istvud-gordimsya-chto-smogli-provesti-vecher-v-.html",
+  "https://www.sports.ru/basketball/1117487623-sergej-kozin-o-zamene-dzhejlenu-blekmonu-klub-naxoditsya-v-poiskax-sta.html",
+  "9.7472785",
+  "http://www.africanews.com/2026/12/23/ai-still-struggling-to-solve-scientific-problems-due-to-limited-resources/",
+  "news717066241",
+  "news717210446",
+  "https://www.sports.ru/hockey/1117487646-11-klubov-finskoj-ligi-otkazalis-uchastvovat-v-novom-turnire-kotoryj-x.html",
+  "https://timesofindia.indiatimes.com/world/us/five-female-professors-sued-new-yorks-vassar-college-originally-founded-to-educate-women-over-alleged-gender-pay-discrimination-a-federal-judge-has-now-approved-a-5-million-settlement-covering-around-84-professors/articleshow/136943697.cms",
+  "3cdd2b9d605b5307beefcb6b4edba7a7",
+  "https://tass.ru/ekonomika/28446237",
+  "https://www.bbc.co.uk/sport/tennis/articles/c3j44dgpv5p2o#0",
+  "https://www.japantimes.co.jp/article/650685/",
+  "https://lenta.ru/news/2026/12/23/v-kitae-nazvany-krupneyshie-avtoproizvoditeli-po-ob-emu-prodazh/",
+  "https://www.aljazeera.com/?t=1798015816",
+  "https://www.sports.ru/automoto/1117487626-xuan-pablo-montojya-xorner-idealno-podoshel-by-esli-by-v-ferrari-xotel.html",
+  "https://timesofindia.indiatimes.com/world/rest-of-world/journalist-bruna-carvalho-was-reporting-in-brazil-when-her-phone-was-snatched-during-a-live-broadcast-the-phone-continued-transmitting-footage-of-thief-and-heres-what-happened-next/articleshow/136969005.cms",
+  "019b1cbd0f062155feac22cb16bd994c",
+  "https://tass.ru/ekonomika/28446309",
+  "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC#13",
+  "https://www.japantimes.co.jp/article/650671/",
+  "https://lenta.ru/news/2026/12/23/v-sankt-peterburge-zalozhili-semnadtsatyy-aleksandrit/",
+  "https://www.aljazeera.com/?t=1797968899",
+  "https://www.sports.ru/hockey/1117487625-merkli-o-vozvrashhenii-sbornoj-rossii-ne-znayu-kakoe-otnoshenie-sports.html",
+  "https://timesofindia.indiatimes.com/life-style/people/he-broke-his-leg-while-rescuing-a-sloth-bear-rajasthan-wildlife-rescuer-jaskaran-meena-has-helped-save-around-50-tigers-and-nearly-100-leopards-and-bears/articleshow/136951786.cms",
+  "973c562f8a7328a7791a6eb8e14240a2",
+  "https://tass.ru/sport/28446257",
+  "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo#3"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -3789,7 +3824,8 @@
   "2364211e8a336661",
   "0c3cbeebd54b005d",
   "979d545f7eb04839",
-  "f71ba3f663269f2b"
+  "f71ba3f663269f2b",
+  "d4f48008377f7385"
  ],
  "published": [
   {
@@ -5829,6 +5865,15 @@
    "score": 9.0,
    "category": "животные",
    "at": "2026-12-23T09:32:49+00:00"
+  },
+  {
+   "title": "Создан живой компьютер на основе бактерий",
+   "post": "Ученые создали живой компьютер, использующий быстро размножающиеся бактерии для параллельных вычислений. Такая система требует значительно меньше ресурсов, чем традиционные процессоры, и может помочь в решении сложных задач ИИ.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+   "source": "Science Daily",
+   "score": 8.0,
+   "category": "технологии",
+   "at": "2026-12-23T10:01:53+00:00"
   }
  ],
  "published_roots": [
@@ -8270,9 +8315,16 @@
    "соба",
    "спус",
    "угна"
+  ],
+  [
+   "бакт",
+   "живо",
+   "комп",
+   "осно",
+   "созд"
   ]
  ],
- "last_category": "животные",
+ "last_category": "технологии",
  "served": {
   "Smithsonian": "2026-12-22T21:31:52+00:00",
   "My Modern Met": "2026-12-22T20:31:27+00:00",
@@ -8282,29 +8334,29 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-23T09:32:44+00:00",
   "Colossal": "2026-12-22T19:31:39+00:00",
-  "ТАСС": "2026-12-23T09:32:44+00:00",
-  "Лента.ру": "2026-12-23T09:32:44+00:00",
-  "Hi-Tech Mail": "2026-12-23T09:32:44+00:00",
-  "Спортс.ру": "2026-12-23T09:32:44+00:00",
+  "ТАСС": "2026-12-23T10:01:47+00:00",
+  "Лента.ру": "2026-12-23T10:01:47+00:00",
+  "Hi-Tech Mail": "2026-12-23T10:01:47+00:00",
+  "Спортс.ру": "2026-12-23T10:01:47+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
   "France 24": "2026-12-23T09:32:44+00:00",
-  "Times of India": "2026-12-23T09:32:44+00:00",
-  "Phys.org": "2026-12-23T08:31:53+00:00",
-  "Medical Xpress": "2026-12-23T09:02:28+00:00",
+  "Times of India": "2026-12-23T10:01:47+00:00",
+  "Phys.org": "2026-12-23T10:01:47+00:00",
+  "Medical Xpress": "2026-12-23T10:01:47+00:00",
   "Naked Science": "2026-12-23T09:02:28+00:00",
   "Good News Network": "2026-12-23T08:31:53+00:00",
   "BBC": "2026-12-23T09:32:44+00:00",
   "BBC Наука": "2026-12-23T06:33:00+00:00",
-  "Al Jazeera": "2026-12-23T09:32:44+00:00",
+  "Al Jazeera": "2026-12-23T10:01:47+00:00",
   "Deutsche Welle": "2026-12-23T09:02:28+00:00",
-  "BBC Sport": "2026-12-23T09:32:44+00:00",
+  "BBC Sport": "2026-12-23T10:01:47+00:00",
   "N+1": "2026-12-23T08:31:53+00:00",
-  "CBC": "2026-12-23T02:01:54+00:00",
+  "CBC": "2026-12-23T10:01:47+00:00",
   "ABC Australia": "2026-12-23T08:01:36+00:00",
-  "The Japan Times": "2026-12-23T09:32:44+00:00",
-  "Africanews": "2026-12-23T08:01:36+00:00",
+  "The Japan Times": "2026-12-23T10:01:47+00:00",
+  "Africanews": "2026-12-23T10:01:47+00:00",
   "Science Daily": "2026-12-22T19:01:42+00:00",
   "NASA": "2026-12-23T06:33:00+00:00",
   "Space.com": "2026-12-22T21:31:52+00:00",
@@ -8474,11 +8526,11 @@
   },
   "2026-12-23": {
    "BBC Sport": {
-    "seen": 24,
+    "seen": 27,
     "good": 3
    },
    "Спортс.ру": {
-    "seen": 58,
+    "seen": 61,
     "good": 3,
     "posted": 1
    },
@@ -8488,32 +8540,32 @@
     "posted": 2
    },
    "ТАСС": {
-    "seen": 63,
+    "seen": 66,
     "good": 12,
     "posted": 2
    },
    "Лента.ру": {
-    "seen": 58,
+    "seen": 60,
     "good": 2,
     "posted": 2
    },
    "Times of India": {
-    "seen": 61,
-    "good": 13,
+    "seen": 64,
+    "good": 14,
     "posted": 3
    },
    "Phys.org": {
-    "seen": 25,
+    "seen": 26,
     "good": 12,
     "posted": 2
    },
    "Medical Xpress": {
-    "seen": 7,
+    "seen": 8,
     "good": 1
    },
    "Hi-Tech Mail": {
-    "seen": 32,
-    "good": 9,
+    "seen": 35,
+    "good": 10,
     "posted": 3
    },
    "ABC Australia": {
@@ -8522,13 +8574,13 @@
     "posted": 2
    },
    "Al Jazeera": {
-    "seen": 23
+    "seen": 25
    },
    "France 24": {
     "seen": 8
    },
    "The Japan Times": {
-    "seen": 36,
+    "seen": 38,
     "good": 1
    },
    "Deutsche Welle": {
@@ -8536,7 +8588,8 @@
     "good": 1
    },
    "CBC": {
-    "seen": 1
+    "seen": 2,
+    "good": 1
    },
    "Mongabay": {
     "seen": 5,
@@ -8563,13 +8616,16 @@
     "seen": 1
    },
    "Africanews": {
-    "seen": 2
+    "seen": 3
    },
    "Reasons to be Cheerful": {
     "seen": 1
    },
    "Open Culture": {
     "seen": 1
+   },
+   "Science Daily": {
+    "posted": 1
    }
   }
  },

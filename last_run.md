@@ -1,21 +1,21 @@
-# Последний запуск — 23.12.2026 12:32 МСК
+# Последний запуск — 23.12.2026 13:01 МСК
 
-- собрано свежих новостей: 883
-- отсеяно: уже видели — 549, стоп-слово — 8, дубль — 19
+- собрано свежих новостей: 885
+- отсеяно: уже видели — 551, стоп-слово — 10, дубль — 17
 - дошло до оценки: 307
 - модель: gemini-3.1-flash-lite, оценено 25
 - переписано неудачных текстов: 1 из 1
-- добавлено в очередь: 0
+- добавлено в очередь: 1
 - опубликовано: 1, осталось в запасе: 108
 
 ## Что опубликовано
 
-- **В российском регионе спустя две недели домой вернулась собака из угнанной машины** (Лента.ру, животные) — категория «животные» по очереди
-- картинка: 1280×960
+- **Создан живой компьютер на основе бактерий** (Science Daily, технологии) — категория «технологии» по очереди
+- картинка: 1920×1080
 
 ## Запас по категориям
 
-общество — 34, медицина — 22, наука — 17, животные — 9, спорт — 7, космос — 6, природа — 5, технологии — 5, культура — 3
+общество — 34, медицина — 22, наука — 17, животные — 9, спорт — 7, космос — 7, природа — 5, технологии — 4, культура — 3
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -68,31 +68,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 9 | SpaceX makes historic double catch of Starship rocket | BBC | Выдающееся инженерное достижение в освоении космоса. |
-| 6 | The Ancient School Where Aristotle Taught Alexander the Great Has Been Unearthed in G | Open Culture | Интересная археологическая находка, связанная с историческими личностями. |
-| 5 | EU antideforestation law goes into effect — finally | Mongabay | Важная экологическая инициатива, но новость носит бюрократический характер. |
-| 5 | Росатом изготовил рекордное количество активных зон для энергореакторов | ТАСС | Производственный отчет, не является событием для широкой аудитории. |
-| 4 | Для Hollow Knight: Silksong анонсировали бесплатное дополнение Steelslayer | Hi-Tech Mail | Анонс дополнения к игре, узкоспециальная новость. |
-| 3 | Джон Тернус о планах на 2027 год: «Мы не хотим выпускать ИИ просто ради ИИ» | Hi-Tech Mail | Корпоративные планы и прогнозы, не является свершившимся событием. |
-| 3 | WOW CUP при поддержке WINLINE набрал 57,2 млн просмотров | Спортс.ру | Статистика просмотров турнира, не является общественно значимым событием. |
-| 3 | Россиянка почти год переводила средства в помощь иностранному государству | Лента.ру | Недостаточно информации, звучит как криминальная хроника или частное дело. |
-| 3 | England retain Pope for final South Africa Tests | BBC Sport | Рядовая спортивная новость о составе команды. |
-| 3 | Jake Paul pledges to test ‘titanium jaw’ as barbs fly before Doumbe clash | Al Jazeera | Спортивная новость о подготовке к бою, не является значимым событием. |
-| 3 | Лыжи. Кубок Восточной Европы. Булычева победила в классическом масс-старте на 20 км,  | Спортс.ру | Рядовые результаты спортивных соревнований. |
-| 3 | Axar Patel creates unwanted T20I record, becomes first bowler to register this feat | Times of India | Спортивная статистика. |
-| 3 | Anderson celebrates birthday with win over Smith | BBC Sport | Рядовой спортивный результат. |
-| 3 | GitHub удалил 2441 репозиторий с неофициальными портами GTA 6 для ПК | Hi-Tech Mail | Корпоративная блокировка, не является позитивной новостью. |
-| 3 | Губернатор Кентукки о переезде «Пеликанс»: «Крупнейший медийный рынок в стране без ко | Спортс.ру | Спортивные слухи и бизнес-переговоры. |
-| 2 | Bloomberg: Япония может потратить на обслуживание госдолга рекордные $215 млрд | ТАСС | Экономическая сводка, негативный контекст. |
-| 2 | 'Get power by any means': Rajbhar attacks Akhilesh over seat-sharing deal | Times of India | Политические дрязги. |
-| 2 | Thailand’s Gen Z led a protest wave. Then the streets went quiet. | The Japan Times | Политическое преследование и протесты. |
-| 2 | Стало известно о попытке прорыва ВСУ в зоне СВО | Лента.ру | Военная тематика. |
-| 2 | Malaysia’s safe-bet status under threat from political strains, chip curbs | The Japan Times | Экономические проблемы и биржевые показатели. |
-| 2 | ‘Outrageous’: Florida blacklists EU nations over Israeli settlement curbs | Al Jazeera | Политический конфликт. |
-| 2 | В РФ заявили о стремлении восстановить полноценную работу Арктического совета | ТАСС | Политика. |
-| 2 | Раскрыта цель массированной ракетной атаки на Украину | Лента.ру | Военная тематика. |
-| 0 | Russia strikes Ukraine ahead of truce | France 24 | Политика и военный конфликт. |
-| 0 | Clint Eastwood dies at 96 | France 24 | Смерть человека. |
+| 10 | Rajasthan rescuer broke his leg saving a bear; has helped save around 50 tigers | Times of India | Героический поступок человека, спасающего животных. |
+| 8 | Kenya declares end of Ebola outbreak after 42-day countdown | CBC | Победа над эпидемией — отличная новость для общества. |
+| 7 | В гало Млечного Пути найдены 10 неизвестных звездных потоков | Hi-Tech Mail | Красивое и интересное открытие в космосе. |
+| 6 | RAYE performs her Mercury Prize-winning album with a live orchestra | BBC Sport | Красивое культурное событие. |
+| 5 | Histone signals shift within minutes as genes switch on and off | Phys.org | Любопытное научное наблюдение, но узкоспециальное. |
+| 5 | Вышел неофициальный порт Batman: Arkham Asylum для Android | Hi-Tech Mail | Интересно для геймеров, но это неофициальный порт. |
+| 4 | AI still struggling to solve scientific problems due to limited resources | Africanews | Нейтральная новость о текущем состоянии технологий. |
+| 4 | Росатом заявил о рекорде в изготовлении активных зон в 2026 году | ТАСС | Корпоративный отчет, не является новостью для широкой аудитории. |
+| 4 | В Китае названы крупнейшие автопроизводители по объему продаж | Лента.ру | Статистика продаж, нейтральная информация. |
+| 4 | Brazilian reporter's phone snatched live on air; it keeps filming the thief | Times of India | Криминальная хроника, хотя и курьезная. |
+| 4 | СИБУР ввел Золотой стандарт корпоративной поддержки демографии на 28 предприятиях | ТАСС | Корпоративная новость, не является общественно значимым событием. |
+| 4 | В Санкт-Петербурге заложили семнадцатый «Александрит» | Лента.ру | Производственная новость, нейтрально. |
+| 4 | Исследование VK Play: каким был игровой год | Hi-Tech Mail | Корпоративный отчет платформы. |
+| 3 | A guide to the (sometimes strange) health advice you may have seen in 2026 | Medical Xpress | Это советы и предупреждения, а не событие. |
+| 3 | 11 клубов финской лиги отказались участвовать в новом турнире, который хотят создать  | Спортс.ру | Корпоративные конфликты и спортивная политика. |
+| 3 | Anthropic AI agents lied, cheated more than company knew, independent evaluator says | The Japan Times | Критика технологий, негативный контекст. |
+| 3 | Хуан-Пабло Монтойя: «Хорнер идеально подошел бы, если бы в «Феррари» хотели доминиров | Спортс.ру | Мнение эксперта, не событие. |
+| 3 | Education costs rise as private elementary school expenses top ¥2 million per year | The Japan Times | Статистика расходов, не является хорошей новостью. |
+| 3 | Меркли о недопуске сборной России: «Не знаю, какое отношение спортсмены имеют к полит | Спортс.ру | Мнение спортсмена о политике. |
+| 3 | Чемпионка Европы Абраамян надеется войти в топ-20 мирового рейтинга | ТАСС | Рядовая спортивная новость, планы спортсмена. |
+| 3 | Ipswich close to appointing England assistant Barry | BBC Sport | Спортивные слухи и трансферы. |
+| 2 | Five Vassar professors sued over gender pay bias; judge approves $5m settlement | Times of India | Судебные разбирательства и скандалы. |
+| 2 | Santillan given record seven-year ban over doping offences | BBC Sport | Спортивный скандал, допинг. |
+| 2 | Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire | Al Jazeera | Военная тематика, трагедия. |
+| 2 | Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza | Al Jazeera | Тяжелая ситуация в зоне конфликта. |
 
 </details>
 
@@ -100,37 +100,37 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Phys.org | 30 | 64 | 27 | 4 |
-| Hi-Tech Mail | 50 | 85 | 22 | 7 |
-| ТАСС | 100 | 114 | 20 | 4 |
-| Times of India | 44 | 107 | 16 | 3 |
-| Medical Xpress | 30 | 52 | 14 | 2 |
+| Phys.org | 30 | 65 | 27 | 4 |
+| Hi-Tech Mail | 50 | 88 | 23 | 7 |
+| ТАСС | 100 | 117 | 20 | 4 |
+| Times of India | 45 | 110 | 17 | 3 |
+| Medical Xpress | 30 | 53 | 14 | 2 |
 | BBC Наука | 23 | 19 | 9 | 2 |
 | ABC Australia | 25 | 69 | 9 | 3 |
 | Mongabay | 28 | 22 | 9 | 2 |
 | Good News Network | 7 | 12 | 8 | 4 |
-| Лента.ру | 200 | 103 | 6 | 2 |
-| Science Daily | 5 | 7 | 6 | 2 |
+| Лента.ру | 200 | 105 | 6 | 2 |
+| Science Daily | 5 | 7 | 6 | 3 |
 | Naked Science | 14 | 13 | 4 | 1 |
 | N+1 | 10 | 8 | 3 | 0 |
 | France 24 | 24 | 36 | 3 | 1 |
 | NASA | 8 | 11 | 3 | 1 |
 | Good News Network Животные | 2 | 4 | 3 | 2 |
-| BBC Sport | 35 | 68 | 3 | 0 |
-| Спортс.ру | 20 | 114 | 3 | 2 |
-| Smithsonian | 9 | 12 | 3 | 1 |
+| BBC Sport | 35 | 71 | 3 | 0 |
+| Спортс.ру | 20 | 117 | 3 | 2 |
+| Smithsonian | 8 | 12 | 3 | 1 |
 | My Modern Met | 10 | 14 | 3 | 3 |
 | Reasons to be Cheerful | 5 | 5 | 2 | 0 |
 | Deutsche Welle | 25 | 35 | 2 | 0 |
+| CBC | 20 | 18 | 2 | 0 |
 | ESA | 8 | 9 | 2 | 0 |
 | Good News Network Дети | 3 | 2 | 2 | 1 |
 | BBC | 29 | 42 | 1 | 0 |
-| Al Jazeera | 25 | 57 | 1 | 0 |
-| CBC | 18 | 17 | 1 | 0 |
-| The Japan Times | 30 | 62 | 1 | 0 |
-| Africanews | 16 | 26 | 1 | 0 |
+| Al Jazeera | 25 | 59 | 1 | 0 |
+| The Japan Times | 30 | 64 | 1 | 0 |
+| Africanews | 17 | 27 | 1 | 0 |
 | Science Daily Здоровье | 2 | 1 | 1 | 0 |
-| Space.com | 11 | 17 | 1 | 1 |
+| Space.com | 10 | 17 | 1 | 1 |
 | Good News Network Земля | 2 | 2 | 1 | 1 |
 | The Verge | 10 | 16 | 1 | 1 |
 | The Art Newspaper | 10 | 9 | 1 | 1 |
