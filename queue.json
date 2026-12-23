@@ -1,5 +1,74 @@
 [
  {
+  "id": "https://tass.ru/obschestvo/28445431",
+  "title": "В РФ впервые провели CAR-T-терапию ребенку с тяжелой формой системной красной волчанки",
+  "title_ru": "В России впервые спасли ребенка с волчанкой с помощью CAR-T-терапии",
+  "post": "В России впервые применили CAR-T-терапию для лечения ребенка с тяжелой формой системной красной волчанки. Этот метод, ранее использовавшийся в основном в онкологии, помог справиться с опасным аутоиммунным заболеванием.",
+  "summary": "",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28445431",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 10.0,
+  "fingerprint": "3d1cb6d6aeedd1d6",
+  "roots": [
+   "волч",
+   "впер",
+   "помо",
+   "ребе",
+   "спас",
+   "тера"
+  ],
+  "queued_at": "2026-12-23T07:01:51+00:00"
+ },
+ {
+  "id": "news717210405",
+  "title": "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability",
+  "title_ru": "SpaceX впервые успешно поймала обе ступени ракеты Starship",
+  "post": "Возвращение системы на стартовую площадку произошло во вторник. Манипуляторы башни обслуживания захватили аппарат прямо из орбитального полета, что стало новым этапом в развитии многоразовых технологий.",
+  "summary": "SpaceX's Starship returned from orbit into the embrace of its immense launch pad arms Tuesday, adding another first for Elon Musk's rocket repertoire: full reusability.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/spacex-starship-launch-23.jpg",
+  "link": "https://phys.org/news/2026-12-spacex-scores-starship-elon-musk.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "космос",
+  "score": 9.0,
+  "fingerprint": "9e21c486cc16db09",
+  "roots": [
+   "spac",
+   "star",
+   "впер",
+   "пойм",
+   "раке",
+   "ступ",
+   "успе"
+  ],
+  "queued_at": "2026-12-23T07:01:51+00:00"
+ },
+ {
+  "id": "92fd4760aa5a5e3b79c4e8987718f487",
+  "title": "SpaceX и Маск подарили 9,2 млн детей акции компании на $2,8 млрд",
+  "title_ru": "Маск и SpaceX подарили акции на 2,8 млрд долларов 9 млн детей в США",
+  "post": "На каждый активированный инвестиционный счет Trump Accounts зачислили по две бумаги компании. Согласно правилам Минфина, активы необходимо удерживать минимум пять лет или до достижения ребенком 17-летнего возраста.",
+  "summary": "SpaceX и Илон Маск зачислили по две акции компании на инвестиционные счета более 9 млн детей в США. По цене закрытия 21 декабря весь подарок оценивается примерно в $2,8 млрд. Речь о счетах Trump Accounts — инвестиционных счетах для детей до 18 лет с налоговыми льготами. Их ввели налоговым законом республиканцев, а Минфин США открыл такой счет каждому ребенку с номером социального страхования. Чтобы получить акции, родитель должен активировать счет в официальном приложении, подтвердив личность и родство с ребенком. На каждый активный счет зачислили одну акцию SpaceX от Маска — из его личного пакета — и еще одну, которую выпустила сама компания. По цене закрытия 21 декабря (около $151,77 за бумагу) две акции стоили примерно $300, а весь подарок — около $2,8 млрд. Продать подаренные акции сразу нельзя. По временным правилам Минфина США их нужно удерживать не менее пяти лет или до конца года, в котором ребенку исполнится 17 лет, — смотря что наступит раньше. Право на подарок есть у всех детей, родившихся не позже 31 декабря 2026 года. Активировать счет можно до декабря 2028 года, а новые партии акций Маск пообещал зачислять ежемесячно. Дети, родившиеся с 2025 по 2028 год, дополнительно получают от государства разовый взнос в $1 000. Всего на программу могут претендовать около 70 млн детей, но родители пока активировали лишь 9,2 млн счетов. Если активируют все, подарок Маска и SpaceX превысит $21 млрд — это сделает его одним из крупнейших благотворительных пожертвований в истории. Сам Маск объяснил раздачу просто: «Гораздо лучше отдавать напрямую людям и позволить им решать, что делать».",
+  "image": "https://resizer.mail.ru/p/a5fa2e38-ac38-58dc-a20b-cb5f2e5cd49c/AQAKROb-yKhMY1zUOoOjP_4A4f_3ibzVR1WLh4rctDX6OItAsg81p-POvjZeV8UjyKjVLIcgoWY-bHYgHN7QRk12EwQ.png",
+  "link": "https://hi-tech.mail.ru/news/164300-spacex-i-mask-podarili-akcii-detyam-v-ssha/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "979d545f7eb04839",
+  "roots": [
+   "spac",
+   "акци",
+   "дете",
+   "долл",
+   "пода"
+  ],
+  "queued_at": "2026-12-23T07:01:51+00:00"
+ },
+ {
   "id": "https://nplus1.ru/news/2026/12/23/anito-cel-go",
   "title": "FDA одобрило CAR-T-терапию нового поколения при множественной миеломе",
   "title_ru": "Одобрена новая CAR-T-терапия для лечения множественной миеломы",
@@ -412,6 +481,72 @@
   "queued_at": "2026-12-21T05:32:13+00:00"
  },
  {
+  "id": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
+  "title": "Kenya: Ebola outbreak over, says Health Ministry",
+  "title_ru": "В Кении официально завершилась вспышка лихорадки Эбола",
+  "post": "Последнего пациента выписали из больницы 11 ноября, после чего начался отсчет периода безопасности. При этом в Демократической Республике Конго эпидемия продолжается.",
+  "summary": "The countdown to Ebola-free status began when the last patient was discharged from the hospital on November 11. But the outbreak continues in DR Congo.",
+  "image": "",
+  "link": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
+  "source": "Deutsche Welle",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "b5be56b9742cf689",
+  "roots": [
+   "вспы",
+   "заве",
+   "кени",
+   "лихо",
+   "офиц",
+   "эбол"
+  ],
+  "queued_at": "2026-12-23T07:01:51+00:00"
+ },
+ {
+  "id": "https://www.japantimes.co.jp/article/650660/",
+  "title": "For Filipinos in Japan, Christmas celebrations help them feel closer to home",
+  "title_ru": "Как филиппинцы в Японии сохраняют свои традиции на Рождество",
+  "post": "Для филиппинцев, живущих в Японии, рождественские праздники стали способом почувствовать связь с родиной. В отличие от японских коммерческих традиций, их торжества длятся несколько месяцев.",
+  "summary": "In Japan, Christmas is a strictly commercial affair with cake and fried chicken. But for the large Filipino community, the party lasts for months.",
+  "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/23/580249.jpg",
+  "link": "https://www.japantimes.co.jp/community/2026/12/23/our-lives/filipino-christmas-celebrations-japan/",
+  "source": "The Japan Times",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "6e362d7224cbb7aa",
+  "roots": [
+   "рожд",
+   "сохр",
+   "трад",
+   "фили",
+   "япон"
+  ],
+  "queued_at": "2026-12-23T07:01:51+00:00"
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/science/discovery/for-more-than-30-years-a-woman-slipped-into-a-hibernation-like-state-every-winter-with-her-body-temperature-falling-as-low-as-31c-and-dutch-scientists-are-now-reading-her-genome-to-find-out-why/articleshow/136942998.cms",
+  "title": "Woman slipped into a hibernation-like state each winter; DNA may reveal why",
+  "title_ru": "Ученые исследуют женщину, впадающую в зимнюю спячку",
+  "post": "Ученые изучают случай женщины, которая каждую зиму впадает в состояние, похожее на спячку. Генетический анализ может помочь понять механизмы этого редкого явления.",
+  "summary": "",
+  "image": "https://static.toiimg.com/photo/msid-136943216,imgsize-1027670.cms",
+  "link": "https://timesofindia.indiatimes.com/science/discovery/for-more-than-30-years-a-woman-slipped-into-a-hibernation-like-state-every-winter-with-her-body-temperature-falling-as-low-as-31c-and-dutch-scientists-are-now-reading-her-genome-to-find-out-why/articleshow/136942998.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "0c3cbeebd54b005d",
+  "roots": [
+   "впад",
+   "женщ",
+   "зимн",
+   "спяч"
+  ],
+  "queued_at": "2026-12-23T07:01:51+00:00"
+ },
+ {
   "id": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo#4",
   "title": "Mistletoe claims world record for its super-sized genome",
   "title_ru": "У омелы нашли самый большой геном в мире",
@@ -475,30 +610,6 @@
    "трен",
    "успе",
    "шахм"
-  ],
-  "queued_at": "2026-12-23T05:01:44+00:00"
- },
- {
-  "id": "https://www.sports.ru/hockey/1117487001-dorofeev-nabral-11-v-matche-s-nyu-dzhersi-i-stal-1-j-zvezdoj-forvard-r.html",
-  "title": "Дорофеев набрал 1+1 в матче с «Нью-Джерси» и стал 1-й звездой. Форвард «Рейнджерс» провел 2-ю игру после пропуска 3 недель из-за травмы",
-  "title_ru": "Павел Дорофеев стал первой звездой матча после возвращения в строй",
-  "post": "Российский форвард Павел Дорофеев ярко вернулся на лед после трехнедельного перерыва из-за травмы. В матче против Нью-Джерси он набрал два очка и был признан первой звездой встречи.",
-  "summary": "Форвард « Рейнджерс » Павел Дорофеев забросил шайбу и сделал результативную передачу в матче регулярного чемпионата НХЛ с « Нью-Джерси » (3:2). 26-летний россиянин, который провел 2-ю игру после пропуска 3 недель из-за травмы, был признан первой звездой встречи. В текущем сезоне у него 14 (7+7) очков в 24 играх при полезности «минус 17». Сегодня Дорофеев (15:41, 1:36 – в большинстве) завершил встречу с «+2». У него 2 броска в створ, 3 промаха (1 – в штангу) и 1 блок.",
-  "image": "",
-  "link": "https://www.sports.ru/hockey/1117487001-dorofeev-nabral-11-v-matche-s-nyu-dzhersi-i-stal-1-j-zvezdoj-forvard-r.html",
-  "source": "Спортс.ру",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 8.0,
-  "fingerprint": "84d14598e3acd43e",
-  "roots": [
-   "возв",
-   "доро",
-   "звез",
-   "матч",
-   "паве",
-   "посл",
-   "стро"
   ],
   "queued_at": "2026-12-23T05:01:44+00:00"
  },
@@ -1852,6 +1963,51 @@
   "queued_at": "2026-12-21T04:02:31+00:00"
  },
  {
+  "id": "https://timesofindia.indiatimes.com/world/us/an-indian-origin-man-began-his-career-answering-calls-anant-singh-helped-build-a-voice-ai-business-to-100-million-in-annual-recurring-revenue-and-has-now-joined-a-san-francisco-ai-firm-as-co-founder/articleshow/136942754.cms",
+  "title": "He answered calls; helped build AI firm with $100m in annual recurring revenue",
+  "title_ru": "История успеха: от оператора колл-центра до сооснователя ИИ-компании",
+  "post": "Анант Сингх, начинавший карьеру с работы в колл-центре, помог превратить стартап в компанию с годовой выручкой в 100 миллионов долларов. Сейчас он стал сооснователем нового проекта в сфере ИИ.",
+  "summary": "Anant Singh, who started his career answering calls at a contact centre, helped build Sanas AI's enterprise business to $100 million in annual recurring revenue in 3.5 years. He has now joined San Francisco-based Smallest AI as co-founder and Chief Revenue Officer to lead its enterprise expansion.",
+  "image": "https://static.toiimg.com/photo/msid-136943483,imgsize-61110.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/an-indian-origin-man-began-his-career-answering-calls-anant-singh-helped-build-a-voice-ai-business-to-100-million-in-annual-recurring-revenue-and-has-now-joined-a-san-francisco-ai-firm-as-co-founder/articleshow/136942754.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "d3b40866a078de4e",
+  "roots": [
+   "исто",
+   "комп",
+   "опер",
+   "соос",
+   "успе",
+   "цент"
+  ],
+  "queued_at": "2026-12-23T07:01:51+00:00"
+ },
+ {
+  "id": "b6d5579c47729b4f27bca57c9a8e76c1",
+  "title": "Sony запатентовала геймпад с нейросетью: он срабатывает до нажатия кнопки",
+  "title_ru": "Sony запатентовала геймпад с нейросетью для предсказания нажатий",
+  "post": "Система с магнитами и датчиками отслеживает движение кнопки и передает сигнал за несколько миллисекунд до физического контакта. Технология, описанная в декабрьской заявке, может быть внедрена в PlayStation 6.",
+  "summary": "Sony запатентовала геймпад, который регистрирует нажатие кнопки раньше, чем игрок физически ее нажмет. Технология с магнитами, датчиками и нейросетью может появиться в PlayStation 6. Sony подала патентную заявку на геймпад, который срабатывает еще до того, как игрок физически нажмет кнопку, — обратил внимание портал Insider Gaming. Документ под номером 20260402569 называется «Multi-sensor controller button system» и опубликован 17 декабря 2026 года. Идея в том, чтобы встроить внутрь кнопки магнит, а под ней разместить магнитный датчик, который в реальном времени отслеживает положение магнита. Нейросеть анализирует временной ряд аналоговых данных о положении и предугадывает нажатие за несколько миллисекунд до срабатывания механического переключателя. В обычных контроллерах задержка возникает именно потому, что система ждет, пока этот переключатель сработает. Сигнал от нейросети запускает действие контроллера раньше, чем сработает сам механический переключатель. На практике это означает так называемую отрицательную задержку, когда система выполняет действие до того, как игрок его совершил. Это сокращает задержку ввода и повышает отзывчивость устройства — что особенно важно в соревновательных играх, где счет идет на доли секунды. Чтобы геймпад не реагировал на каждое лишнее движение, модель учат отличать настоящие нажатия от ложных. Нейросеть отфильтровывает случайные движения пальцев и наведение над кнопкой. Для этого ее обучают на наборах данных, где есть и подтвержденные нажатия, и «холостые» события вроде наведения пальца над кнопкой.",
+  "image": "https://resizer.mail.ru/p/76027aa2-39d9-579d-977f-b8e54a1caed9/AQAKQx-NkvUdvfslhXnmYRCW6vHGkrI8jU9YRih5mwGFusHa33NtawsIc2LaVKxvhM_Zc6NDud6zY5eQ02EFzIPuVhw.jpg",
+  "link": "https://hi-tech.mail.ru/news/164299-sony-zapatentovala-geympad-ugadyvayushchiy-nazhatiya-knopok/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "3c3fa81da8919e3e",
+  "roots": [
+   "гейм",
+   "запа",
+   "нажа",
+   "нейр",
+   "пред"
+  ],
+  "queued_at": "2026-12-23T07:01:51+00:00"
+ },
+ {
   "id": "https://www.bbc.co.uk/news/videos/cw62pm50vpl6o#2",
   "title": "Christmas Eve supermoon set to light up sky",
   "title_ru": "В канун Рождества небо осветит «Холодная луна»",
@@ -2544,160 +2700,5 @@
    "энер"
   ],
   "queued_at": "2026-12-22T22:01:46+00:00"
- },
- {
-  "id": "97bde31de5c738996fb967ede4c6e8fb",
-  "title": "Как заброшенный Boeing 737 превратили в шикарную виллу (фото)",
-  "title_ru": "Заброшенный Boeing 737 на Бали превратили в роскошную виллу",
-  "post": "Предприниматель Феликс Демин установил корпус самолета на утесе над пляжем Ньянг-Ньянг. Внутри оборудовали спальни и ванную комнату, а рядом с объектом появились бассейн и вертолетная площадка.",
-  "summary": "Огромный самолет, расположенный на крутом утесе над пляжем Ньянг-Ньянг на Бали, претерпел радикальные изменения и превратился в роскошное место для отдыха. Показываем, как он выглядит внутри и снаружи. На Бали есть вилла, в которой можно переночевать в корпусе настоящего Boeing 737. Заброшенный самолет индонезийской авиакомпании Mandala Air предприниматель Феликс Демин превратил в частную резиденцию прямо на утесе над пляжем Ньянг-Ньянг. Внутри нее есть все необходимое для комфортной жизни, включая спальню (и даже не одну!) с огромной кроватью и впечатляющую ванную комнату. Неподалеку также расположены бассейн и собственная вертолетная площадка. Где стоит самолет Борт установлен на скалистом утесе в южной части Бали — над пляжем Ньянг-Ньянг. Местоположение дает панорамный вид на Индийский океан: из иллюминаторов и с бассейна на борту открывается широкий морской горизонт. Сам пляж Ньянг-Ньянг считается одним из наименее многолюдных на юге острова. Как его переделали Строительная бригада разобрала самолет и собрала его заново на новом месте. Все кресла и приборы управления демонтированы, кабина пилотов была переоборудована в ванную комнату с элементами оригинального интерьера. Сколько стоит аренда Ночь на борту начинается от $4000. За эти деньги гости получают эксклюзивное пространство внутри фюзеляжа с видом на Индийский океан — без соседей и с полной приватностью утеса.",
-  "image": "https://resizer.mail.ru/p/69e7438a-e9a6-5d2b-aeff-d34b8f486c51/AQAKGAf9nhCaWfc-Ak2zYGHLYXgu0t5K6u-eBjy8MbIijHIAEfla4nleWLUaZkfpqZ6KittIBxNDexX92thZX7Ib82Y.jpg",
-  "link": "https://hi-tech.mail.ru/news/61508-zabroshennyy-boeing-737-prevratili-v-shikarnuyu-villu-foto/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "7afddd6afdd9bff1",
-  "roots": [
-   "boei",
-   "вилл",
-   "забр",
-   "прев",
-   "роск"
-  ],
-  "queued_at": "2026-12-22T21:31:52+00:00"
- },
- {
-  "id": "https://news.mongabay.com/?post_type=podcasts&p=340353",
-  "title": "What’s in a name? For little-known kelp forests, the chance at protection",
-  "title_ru": "Защита уникальных лесов ламинарии",
-  "post": "Организация, созданная авторами фильма Мой учитель — осьминог, добивается официального статуса защиты для лесов ламинарии. Эти подводные заросли играют ключевую роль в поддержании биоразнообразия океана.",
-  "summary": "Swati Thiyagarajan and Craig Foster are two of the filmmakers behind the Oscar-winning documentary feature My Octopus Teacher, which won for Best Documentary Feature at the 93rd Academy Awards in 2020. Their organization, the Sea Change Project, has been documenting the biodiversity of the Great African Seaforest, one of only a few named kelp forests […]",
-  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22210346/Kelp-1-Helen-Walne-768x512.jpg",
-  "link": "https://news.mongabay.com/podcast/2026/12/whats-in-a-name-for-little-known-kelp-forests-the-chance-at-protection/",
-  "source": "Mongabay",
-  "lang": "en",
-  "category": "природа",
-  "score": 7.0,
-  "fingerprint": "b52c76c500b5cf6d",
-  "roots": [
-   "защи",
-   "лами",
-   "лесо",
-   "уник"
-  ],
-  "queued_at": "2026-12-22T21:31:52+00:00"
- },
- {
-  "id": "news717160261",
-  "title": "Physicists predict 'magic angles' in new family of twisted materials",
-  "title_ru": "Физики нашли новые материалы с уникальными свойствами",
-  "post": "Физики обнаружили, что новые ультратонкие материалы могут обладать уникальными свойствами, похожими на магические углы графена. Это открытие может помочь в создании сверхпроводников нового поколения.",
-  "summary": "Loughborough University physicists have shown that a recently made class of ultrathin materials could share the remarkable \"magic angle\" properties of twisted graphene.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-uncover-mag.jpg",
-  "link": "https://phys.org/news/2026-12-physicists-magic-angles-family-materials.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "87690178a6eb87c5",
-  "roots": [
-   "мате",
-   "нашл",
-   "свой",
-   "уник",
-   "физи"
-  ],
-  "queued_at": "2026-12-22T21:31:52+00:00"
- },
- {
-  "id": "news717160081",
-  "title": "What makes a cat keep purring—math may have the answer",
-  "title_ru": "Ученые объяснили мурлыканье кошек с помощью математики",
-  "post": "Ученые из Университета Сассекса разработали математическую модель, объясняющую, почему кошки продолжают мурлыкать даже после того, как их перестали гладить. Исследование объединило нейронные и механические аспекты работы этого звукового сигнала.",
-  "summary": "Researchers at the University of Sussex have developed a mathematical model that offers an explanation for why cats purr after you stop stroking them, combining neural and mechanical aspects of how the sound is produced.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/cat-grooming.jpg",
-  "link": "https://phys.org/news/2026-12-cat-purring-math.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "a1d6414807c83708",
-  "roots": [
-   "коше",
-   "мате",
-   "мурл",
-   "объя",
-   "помо"
-  ],
-  "queued_at": "2026-12-22T21:02:00+00:00"
- },
- {
-  "id": "news717174361",
-  "title": "Researchers develop an H₂O₂- and light-triggered nanoswitch to target high-risk atherosclerotic plaques",
-  "title_ru": "Создан нанопереключатель для лечения атеросклероза",
-  "post": "Разработан нанопереключатель, который активируется светом и перекисью водорода для прицельного воздействия на опасные атеросклеротические бляшки. Метод позволяет проводить терапию даже в условиях воспаления, где обычные способы неэффективны.",
-  "summary": "High-risk atherosclerotic plaques are characterized by a hypoxic and inflammatory microenvironment that contributes to disease progression. Low oxygen levels also limit photodynamic therapy (PDT), an approach that depends on oxygen to generate its therapeutic effects. Activated macrophages contribute to inflammation and local oxygen depletion within these plaques, making both macrophages and the plaque microenvironment important targets for treatment.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/korea-university-resea-3.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-ho-triggered-nanoswitch-high-atherosclerotic.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "1c0ca652cc6f7ee8",
-  "roots": [
-   "атер",
-   "лече",
-   "нано",
-   "созд"
-  ],
-  "queued_at": "2026-12-22T20:31:27+00:00"
- },
- {
-  "id": "news717172081",
-  "title": "'Brainless' sea anemone reveals unexpected neural complexity around its mouth",
-  "title_ru": "У безмозглых морских анемон нашли сложную нервную систему",
-  "post": "Ученые обнаружили, что морские анемоны, у которых нет мозга, обладают сложной нейронной сетью вокруг рта. Это позволяет им координировать процесс кормления и захвата добычи, что ранее считалось невозможным для организмов такого типа.",
-  "summary": "For humans, behavior that involves thinking, feeling and moving seems inseparable from having a brain and spinal cord. The sea anemone Nematostella vectensis has neither, yet it can coordinate a multistep feeding routine, snaring swimming brine shrimp with its tentacles and passing them to its mouth.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/stowers-scientists-dis.jpg",
-  "link": "https://phys.org/news/2026-12-brainless-sea-anemone-reveals-unexpected.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "13ec285fd3accb54",
-  "roots": [
-   "анем",
-   "безм",
-   "морс",
-   "нашл",
-   "нерв",
-   "сист",
-   "слож"
-  ],
-  "queued_at": "2026-12-22T20:31:27+00:00"
- },
- {
-  "id": "e09250afb593d523fc06e269c185a6c7",
-  "title": "Не болит голова у дятла: ученые объяснили, почему",
-  "title_ru": "Ученые выяснили, почему у дятлов не болит голова от ударов",
-  "post": "Исследователи выяснили, что секрет дятлов не только в амортизации ударов, но и в особом строении клюва и черепа, которые распределяют нагрузку. Это открытие помогает лучше понять эволюционные адаптации птиц.",
-  "summary": "Дятлы наносят по дереву тысячи ударов в день с такой силой, которая разрушила бы череп любой другой птицы. Десятилетиями ученые объясняли эту способность прежде всего амортизацией — дескать, кости черепа и мягкие ткани головы поглощают ударную энергию, как своеобразная подушка безопасности. Теперь специалисты выяснили , что все устроено гораздо сложнее и интереснее. Оказывается, дятел не столько гасит удары, сколько управляет тем, как силы распределяются по черепу. Авторы новой работы — группа орнитологов из Национального университета Ла-Платы и Университета Джонса Хопкинса сравнили стратегию дятла с техникой боксера. Когда боксер прижимает подбородок и напрягает шею, принимая удар, сила проходит вдоль стабильных осей, не вызывая опасного вращения головы. Дятел добивается того же эффекта, но не каким-то особым поведением, а самой архитектурой черепа. «Череп дятла не предназначен для поглощения ударов, — объясняет руководитель исследования Себастьян Лайонс. — Его форма управляет направлением силы, снижая вращательные нагрузки, которые могли бы вызвать дестабилизацию суставов и смещение костей». У птиц, в отличие от млекопитающих, нижняя челюсть соединена с черепной коробкой не напрямую, а через отдельную, так называемую квадратную кость. Это дает подвижность, но создает потенциальную нестабильность при сильных ударах. У дятлов ключевые элементы черепа — верхний клюв и квадратная кость — имеют уменьшенную вертикальную высоту по сравнению с другими птицами. Благодаря этому нижняя челюсть приподнимается, и клюв оказываются на одной оси с черепом. Благодаря «соосной» геометрии клюва и головы дятла, удар распространяется строго вдоль оси, не вызывая скручивания. Это позволяет птице выдерживать экстремальные нагрузки без травм.",
-  "image": "https://resizer.mail.ru/p/2e110989-70f8-5938-9f37-edf18a44cad2/AQAK0GGHQozlEjsATNHULS96MWgEWk-ct0W-iQnfOb-3ab-G3QkHz4FVFHXWXk67cvNDM1tRynHWsLo0wJJoDiyKP10.jpg",
-  "link": "https://hi-tech.mail.ru/news/143902-ne-bolit-golova-u-dyatla-uchenye-obyasnili-pochemu/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "e1e6a552cbdcfa70",
-  "roots": [
-   "боли",
-   "выяс",
-   "голо",
-   "дятл",
-   "поче",
-   "удар"
-  ],
-  "queued_at": "2026-12-22T19:31:39+00:00"
  }
 ]
