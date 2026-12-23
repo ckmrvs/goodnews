@@ -1,20 +1,21 @@
-# Последний запуск — 23.12.2026 17:01 МСК
+# Последний запуск — 23.12.2026 17:31 МСК
 
 - собрано свежих новостей: 895
-- отсеяно: уже видели — 551, стоп-слово — 5, дубль — 13
-- дошло до оценки: 326
+- отсеяно: уже видели — 538, стоп-слово — 8, дубль — 11
+- дошло до оценки: 338
 - модель: gemini-3.1-flash-lite, оценено 25
-- добавлено в очередь: 2
+- переписано неудачных текстов: 1 из 1
+- добавлено в очередь: 5
 - опубликовано: 1, осталось в запасе: 119
 
 ## Что опубликовано
 
-- **Девятилетний мальчик отказался от подарков ради спасения собак** (Times of India, животные) — категория «животные» по очереди
-- картинка: 1280×720
+- **Белорусская АЭС установила рекорд годовой выработки энергии** (ТАСС, технологии) — категория «технологии» по очереди
+- картинка: без картинки (картинки нет)
 
 ## Запас по категориям
 
-общество — 39, медицина — 21, наука — 18, животные — 10, космос — 8, спорт — 7, природа — 6, технологии — 6, культура — 4
+общество — 39, медицина — 23, наука — 19, животные — 10, космос — 7, спорт — 7, природа — 6, технологии — 5, культура — 3
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -34,6 +35,7 @@
 | 9 | В США разрешили передавать приютам товары с истекающим сроком годности | общество | Good News Network Животные |
 | 9 | Поющий курьер получил поддержку от незнакомцев после вирусного видео | общество | Good News Network |
 | 9 | Благотворители открыли бесплатный магазин игрушек для нуждающихся семей | общество | ABC Australia |
+| 8 | 102-летняя прабабушка шьет игрушки для правнуков | общество | Good News Network |
 | 8 | Индия готовит пилотируемый полет в космос на 2028 год | космос | Times of India |
 | 8 | Собаки помогают людям справляться с депрессией | животные | Naked Science |
 | 8 | Биологи спасли редкий вид рыб после лесных пожаров | животные | Phys.org |
@@ -59,7 +61,6 @@
 | 8 | Разработан ИИ для подбора индивидуального лечения сердечно-сосудистых заболеваний | медицина | Medical Xpress |
 | 8 | Собаки помогут спасать деревья от вредителей | животные | ABC Australia |
 | 8 | Группа поддержки помогает мужчинам справляться с жизненными трудностями | общество | ABC Australia |
-| 8 | Испания отпраздновала итоги рождественской лотереи | общество | Deutsche Welle |
 
 </details>
 
@@ -67,31 +68,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 10 | Kenya declares end of Ebola outbreak after 42 days without new case | France 24 | Отличная новость о победе над опасной болезнью. |
-| 7 | Kenya’s all-female biker group raise road safety awareness | Al Jazeera | Хорошая история о преодолении стереотипов. |
-| 7 | These 15 Joyful Photos of Winter Wonderlands and Family Traditions Will Put You in th | Smithsonian | Красивая и добрая подборка фотографий. |
-| 6 | Researchers combine an antibiotic with two metals that could help track the drug insi | Phys.org | Научное достижение, которое поможет в медицине. |
-| 5 | Почему Вселенная не опустела после Большого взрыва: ответ ученых | Hi-Tech Mail | Научно-популярная заметка о космологии. |
-| 4 | Robert Eggers' 'Werwulf' Is the Filmmaker's 'Darkest Horror Movie' Yet. Before You Se | Smithsonian | Культурная заметка о фильмах ужасов. |
-| 4 | Where soccer players first touch a corner kick matters most: Study finds three danger | Phys.org | Спортивная аналитика, не является хорошей новостью. |
-| 3 | Россиянам объяснили, почему люди верят в «клонов» знаменитостей | Hi-Tech Mail | Психологическое объяснение теорий заговора, не является хорошей новостью. |
-| 3 | Илья Авербух: «Надеюсь, участие в ледовом спектакле поможет Петросян в ее спортивной  | Спортс.ру | Цитата тренера, не является хорошей новостью. |
-| 3 | Олимпийская чемпионка Петрова отметила ценность приза ТАСС "За верность" | ТАСС | Рядовая новость о награждении, не является хорошей новостью. |
-| 3 | Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge | BBC Sport | Спортивный конфликт, не является хорошей новостью. |
-| 3 | Fined, handed a demerit point: Why Naman Dhir was penalised after India's 1st T20I wi | Times of India | Спортивный штраф, не является хорошей новостью. |
-| 3 | Ханретти оценил произвольную программу Трусовой | Лента.ру | Спортивная критика, не является хорошей новостью. |
-| 3 | Childhood adversity linked to rheumatoid arthritis in later life among 44,000 Canadia | Medical Xpress | Исследование о связи детских травм и болезней, не является хорошей новостью. |
-| 3 | Энрике о заявлениях «Реала» про «Барсу» и судей: «Если они плохо о нас говорят, значи | Спортс.ру | Спортивный конфликт, не является хорошей новостью. |
-| 3 | Maresca happy with Donnarumma despite mistakes | BBC Sport | Спортивные новости о составе команды, не является хорошей новостью. |
-| 3 | 'Bring in Tukaram Mundhe': HC's 'otherwise' remark at BMC on garbage crisis | Times of India | Городские проблемы, не является хорошей новостью. |
-| 3 | Россиянам дали неутешительный прогноз по ценам на шаурму | Лента.ру | Прогноз цен, не является хорошей новостью. |
-| 3 | German cities turn to controversial tax to bolster budgets | Deutsche Welle | Налоговые новости, не является хорошей новостью. |
-| 3 | AI is already part of your health care, often without you knowing | Medical Xpress | Информационная заметка о технологиях, не является хорошей новостью. |
-| 2 | Hezbollah supporters cripple traffic in Beirut with roadblock protests | Al Jazeera | Политика и протесты. |
-| 2 | DR Congo: Fighting  threatens efforts to contain Ebola | Deutsche Welle | Военный конфликт и эпидемия. |
-| 2 | Венгерская "Лимонная премия" за неудачи присуждена Орбану, Вучичу и Нетаньяху | ТАСС | Политика и антипремии. |
-| 2 | US President: "No immediate plan" for more stikres on Iran | France 24 | Политика и международные отношения. |
-| 0 | Hera’s asteroids spotlit in sunlight | ESA | Дубликат новости про астероиды. |
+| 8 | 102-Year-Old ‘Mimmie’ Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great | Good News Network | Трогательная история о заботе и семейных ценностях. |
+| 7 | A trip through a wolf’s gut helps blueberries grow | Mongabay | Интересный факт о природе и экосистеме, который показывает пользу животных для р |
+| 7 | Living alone doesn't mean being lonely | Medical Xpress | Позитивное исследование, помогающее людям чувствовать себя лучше. |
+| 7 | ФВВСР: олимпийская чемпионка Шурочкина находится дома | ТАСС | Хорошая новость о выздоровлении известного человека. |
+| 7 | Higher physical activity linked to more deep sleep in postmenopausal women | Medical Xpress | Полезное исследование о здоровье. |
+| 6 | Cheated male birds spy on their neighbors more often | Phys.org | Любопытное наблюдение из жизни птиц. |
+| 4 | Ozon расширил программу поддержки российских спортсменов | ТАСС | Корпоративная новость о поддержке спорта, нейтрально. |
+| 4 | Study examines how people judge public-sector corruption | Phys.org | Научное исследование, любопытно, но не радостно. |
+| 4 | Mumbai’s EV charging boom faces highway gaps despite 52,718 public charging stations | Times of India | Техническая проблема инфраструктуры, нейтрально. |
+| 3 | Friend’s AI pendant is now $999 per month | The Verge | Новость о дорогом гаджете и маркетинговых стратегиях, не является хорошей новост |
+| 3 | Обзор ТВ Сбер серии 9000: купил телевизор — получил кинотеатр | Hi-Tech Mail | Рекламный обзор техники. |
+| 3 | Роман Ротенберг: «Для меня лично событие года – победа в Кубке Первого канала. Было о | Спортс.ру | Рядовая спортивная победа, не является выдающимся событием для широкой аудитории |
+| 3 | Булычева выиграла масс-старт на Кубке Восточной Европы | Лента.ру | Рядовой спортивный результат. |
+| 3 | Henderson on Ulster bench but Baloucoune ruled out | BBC Sport | Спортивная новость о составе команды. |
+| 3 | Gold vs silver: Which precious metal should you buy in 2027? | Times of India | Финансовый совет, не является хорошей новостью. |
+| 3 | В каталоге skills.sh нашли более 8000 вредоносных навыков для ИИ-агентов | Hi-Tech Mail | Предупреждение о киберугрозах. |
+| 3 | Та о Мусиале: «Странно, когда «Бавария» говорит: «Мы что, должны продолжать ему плати | Спортс.ру | Спортивные сплетни и обсуждение контрактов. |
+| 3 | Man City’s Maresca defends under-fire Donnarumma as Newcastle trip looms | Al Jazeera | Спортивная критика игрока. |
+| 3 | Авербух усомнился в допуске россиян на чемпионат мира | Лента.ру | Мнение о спортивной политике. |
+| 3 | How the Welsh teams line up for Boxing Day derbies | BBC Sport | Анонс спортивных матчей. |
+| 2 | Retail faces double-edged sword as landscape changes ahead of Boxing Day sales | ABC Australia | Экономическая новость, не несущая позитива для широкой аудитории. |
+| 2 | Advocates file lawsuit against Trump plan to deport Somali refugees from US | Africanews | Политический конфликт и депортация. |
+| 2 | Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza | Al Jazeera | Политический контекст. |
+| 2 | Balochistan attack hits Pakistan's mineral ambitions | Deutsche Welle | Нападение и политическая нестабильность. |
+| 2 | Deadly blast puts spotlight on problematic Serbia-Russia relations | France 24 | Трагедия, взрыв, погибшие. |
 
 </details>
 
@@ -99,39 +100,39 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Phys.org | 30 | 74 | 28 | 4 |
-| Hi-Tech Mail | 50 | 102 | 27 | 8 |
-| ТАСС | 100 | 138 | 26 | 6 |
-| Times of India | 47 | 129 | 21 | 4 |
-| Medical Xpress | 30 | 60 | 15 | 2 |
-| Mongabay | 28 | 23 | 10 | 3 |
-| Good News Network | 8 | 13 | 9 | 4 |
+| Phys.org | 30 | 76 | 28 | 4 |
+| Hi-Tech Mail | 50 | 104 | 27 | 8 |
+| ТАСС | 100 | 140 | 27 | 7 |
+| Times of India | 44 | 131 | 21 | 4 |
+| Medical Xpress | 30 | 62 | 17 | 2 |
+| Mongabay | 29 | 24 | 11 | 3 |
+| Good News Network | 9 | 14 | 10 | 4 |
 | BBC Наука | 20 | 19 | 9 | 3 |
-| ABC Australia | 25 | 70 | 9 | 4 |
+| ABC Australia | 25 | 71 | 9 | 4 |
 | Naked Science | 20 | 19 | 7 | 1 |
-| Лента.ру | 200 | 125 | 7 | 2 |
+| Лента.ру | 200 | 127 | 7 | 2 |
 | Science Daily | 5 | 7 | 6 | 3 |
-| France 24 | 24 | 45 | 5 | 1 |
+| France 24 | 24 | 46 | 5 | 1 |
 | Smithsonian | 10 | 17 | 4 | 1 |
 | N+1 | 10 | 12 | 3 | 0 |
 | NASA | 6 | 11 | 3 | 1 |
 | Good News Network Животные | 2 | 4 | 3 | 2 |
-| BBC Sport | 36 | 90 | 3 | 0 |
-| Спортс.ру | 20 | 140 | 3 | 3 |
+| BBC Sport | 36 | 92 | 3 | 0 |
+| Спортс.ру | 20 | 142 | 3 | 3 |
 | My Modern Met | 10 | 14 | 3 | 3 |
 | Reasons to be Cheerful | 5 | 5 | 2 | 0 |
-| Al Jazeera | 25 | 68 | 2 | 0 |
-| Deutsche Welle | 25 | 42 | 2 | 0 |
+| Al Jazeera | 25 | 70 | 2 | 0 |
+| Deutsche Welle | 25 | 43 | 2 | 0 |
 | CBC | 19 | 19 | 2 | 0 |
 | Space.com | 13 | 20 | 2 | 1 |
 | ESA | 9 | 10 | 2 | 0 |
 | Good News Network Дети | 3 | 2 | 2 | 1 |
 | BBC | 24 | 44 | 1 | 0 |
 | The Japan Times | 30 | 72 | 1 | 0 |
-| Africanews | 22 | 31 | 1 | 0 |
+| Africanews | 23 | 32 | 1 | 0 |
 | Science Daily Здоровье | 2 | 1 | 1 | 0 |
 | Good News Network Земля | 1 | 2 | 1 | 1 |
-| The Verge | 10 | 21 | 1 | 1 |
+| The Verge | 10 | 22 | 1 | 1 |
 | The Art Newspaper | 11 | 10 | 1 | 1 |
 | Colossal | 10 | 13 | 1 | 0 |
 | Такие дела | 1 | 0 | 0 | 0 |

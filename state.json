@@ -3779,7 +3779,40 @@
   "https://lenta.ru/news/2026/12/23/rossiyanam-dali-neuteshitelnyy-prognoz-po-tsenam-na-shaurmu/",
   "https://www.dw.com/en/german-cities-turn-to-controversial-tax-to-bolster-budgets/a-80247514?maca=en-rss-en-all-1573-rdf",
   "news717226517",
-  "a166c6f2-fec9-11f1-bae6-ed5a7c10e3aa"
+  "a166c6f2-fec9-11f1-bae6-ed5a7c10e3aa",
+  "https://tass.ru/proisshestviya/28447639",
+  "https://tass.ru/proisshestviya/28447647",
+  "https://tass.ru/proisshestviya/28447577",
+  "https://tass.ru/proisshestviya/28447535",
+  "https://www.aljazeera.com/?t=1798019705",
+  "https://www.abc.net.au/news/2026-12-24/ukraine-russia-ceasefire-strikes/107533644",
+  "https://timesofindia.indiatimes.com/india/after-terrorism-punjab-losing-another-generation-to-drugs-raghav-chadha-in-rajya-sabha/articleshow/136986196.cms",
+  "https://www.sports.ru/football/1117488235-zashhitnika-boltona-tejlora-obvinili-v-iznasilovanii-klub-otstranil-eg.html",
+  "https://news.mongabay.com/?post_type=short-article&p=340376",
+  "https://www.goodnewsnetwork.org/?p=245181",
+  "https://www.abc.net.au/news/2026-12-24/retail-sector-struggling-with-tough-economy-before-boxing-day/107527444",
+  "https://www.theverge.com/?p=1061968",
+  "http://www.africanews.com/2026/12/23/advocates-file-lawsuit-against-trump-plan-to-deport-somali-refugees-from-us/",
+  "7e5df8d91a784cb7b3ed28e4ac0cbf4b",
+  "https://tass.ru/sport/28447593",
+  "https://www.sports.ru/hockey/1117488324-roman-rotenberg-dlya-menya-lichno-sobytie-goda-pobeda-v-kubke-pervogo-.html",
+  "https://www.aljazeera.com/?t=1798035155",
+  "https://lenta.ru/news/2026/12/23/bulycheva-vyigrala-mass-start-na-kubke-vostochnoy-evropy/",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/cm6225pn903no#12",
+  "https://timesofindia.indiatimes.com/business/india-business/gold-vs-silver-after-spectacular-crash-in-2026-which-precious-metal-has-a-better-future-in-2027/articleshow/136985705.cms",
+  "news717234435",
+  "https://www.dw.com/en/balochistan-attack-hits-pakistan-s-mineral-ambitions/a-80287877?maca=en-rss-en-all-1573-rdf",
+  "0a4792e4-fedb-11f1-ae51-cb4f0a09ce47",
+  "news717238981",
+  "cf0cfa0a566bc721d23cf19c653b1ef4",
+  "https://tass.ru/sport/28447651",
+  "https://www.sports.ru/football/1117488306-ta-o-musiale-stranno-kogda-bavariya-govorit-my-chto-dolzhny-prodolzhat.html",
+  "https://www.aljazeera.com/?p=5271267",
+  "https://lenta.ru/news/2026/12/23/averbuh-usomnilsya-v-dopuske-rossiyan-na-chempionat-mira/",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/c8kgg0dn149ro#12",
+  "https://timesofindia.indiatimes.com/city/mumbai/mumbais-ev-charging-boom-hides-highway-gap-with-84-operational-wayside-amenities-against-52718-public-stations-73-of-chargers-below-30-kw-and-rs-2000-crore-pm-e-drive-push-yet-to-prove-itself/articleshow/136985739.cms",
+  "news717239281",
+  "news717230961"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -4080,7 +4113,8 @@
   "f4fab6be4f1edbe7",
   "edecb19bc1e5b8d9",
   "ed87562c1147f9a8",
-  "2a649f1f0fbc1981"
+  "2a649f1f0fbc1981",
+  "4941050898504d6c"
  ],
  "published": [
   {
@@ -6201,6 +6235,15 @@
    "score": 9.0,
    "category": "животные",
    "at": "2026-12-23T14:01:56+00:00"
+  },
+  {
+   "title": "Белорусская АЭС установила рекорд годовой выработки энергии",
+   "post": "Белорусская АЭС выработала 17 миллиардов кВт·ч электроэнергии с начала года. Это рекордный показатель для станции, подтверждающий высокую эффективность работы энергоблоков.",
+   "link": "https://tass.ru/ekonomika/28447337",
+   "source": "ТАСС",
+   "score": 7.0,
+   "category": "технологии",
+   "at": "2026-12-23T14:31:38+00:00"
   }
  ],
  "published_roots": [
@@ -8710,45 +8753,53 @@
    "пода",
    "соба",
    "спас"
+  ],
+  [
+   "бело",
+   "выра",
+   "годо",
+   "реко",
+   "уста",
+   "энер"
   ]
  ],
- "last_category": "животные",
+ "last_category": "технологии",
  "served": {
   "Smithsonian": "2026-12-23T14:01:53+00:00",
   "My Modern Met": "2026-12-22T20:31:27+00:00",
   "The Art Newspaper": "2026-12-23T10:31:31+00:00",
-  "Mongabay": "2026-12-23T11:01:46+00:00",
+  "Mongabay": "2026-12-23T14:31:34+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-23T09:32:44+00:00",
   "Colossal": "2026-12-22T19:31:39+00:00",
-  "ТАСС": "2026-12-23T14:01:53+00:00",
-  "Лента.ру": "2026-12-23T14:01:53+00:00",
-  "Hi-Tech Mail": "2026-12-23T14:01:53+00:00",
-  "Спортс.ру": "2026-12-23T14:01:53+00:00",
+  "ТАСС": "2026-12-23T14:31:34+00:00",
+  "Лента.ру": "2026-12-23T14:31:34+00:00",
+  "Hi-Tech Mail": "2026-12-23T14:31:34+00:00",
+  "Спортс.ру": "2026-12-23T14:31:34+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
-  "France 24": "2026-12-23T14:01:53+00:00",
-  "Times of India": "2026-12-23T14:01:53+00:00",
-  "Phys.org": "2026-12-23T14:01:53+00:00",
-  "Medical Xpress": "2026-12-23T14:01:53+00:00",
+  "France 24": "2026-12-23T14:31:34+00:00",
+  "Times of India": "2026-12-23T14:31:34+00:00",
+  "Phys.org": "2026-12-23T14:31:34+00:00",
+  "Medical Xpress": "2026-12-23T14:31:34+00:00",
   "Naked Science": "2026-12-23T13:01:40+00:00",
-  "Good News Network": "2026-12-23T13:01:40+00:00",
+  "Good News Network": "2026-12-23T14:31:34+00:00",
   "BBC": "2026-12-23T11:31:37+00:00",
   "BBC Наука": "2026-12-23T06:33:00+00:00",
-  "Al Jazeera": "2026-12-23T14:01:53+00:00",
-  "Deutsche Welle": "2026-12-23T14:01:53+00:00",
-  "BBC Sport": "2026-12-23T14:01:53+00:00",
+  "Al Jazeera": "2026-12-23T14:31:34+00:00",
+  "Deutsche Welle": "2026-12-23T14:31:34+00:00",
+  "BBC Sport": "2026-12-23T14:31:34+00:00",
   "N+1": "2026-12-23T13:01:40+00:00",
   "CBC": "2026-12-23T10:31:31+00:00",
-  "ABC Australia": "2026-12-23T13:31:16+00:00",
+  "ABC Australia": "2026-12-23T14:31:34+00:00",
   "The Japan Times": "2026-12-23T12:01:45+00:00",
-  "Africanews": "2026-12-23T13:31:16+00:00",
+  "Africanews": "2026-12-23T14:31:34+00:00",
   "Science Daily": "2026-12-22T19:01:42+00:00",
   "NASA": "2026-12-23T06:33:00+00:00",
   "Space.com": "2026-12-23T13:01:40+00:00",
-  "The Verge": "2026-12-23T13:31:16+00:00",
+  "The Verge": "2026-12-23T14:31:34+00:00",
   "Science Daily Здоровье": "2026-12-22T16:01:48+00:00"
  },
  "stats": {
@@ -8914,11 +8965,11 @@
   },
   "2026-12-23": {
    "BBC Sport": {
-    "seen": 46,
+    "seen": 48,
     "good": 3
    },
    "Спортс.ру": {
-    "seen": 84,
+    "seen": 86,
     "good": 3,
     "posted": 2
    },
@@ -8928,45 +8979,45 @@
     "posted": 3
    },
    "ТАСС": {
-    "seen": 87,
-    "good": 18,
-    "posted": 4
+    "seen": 89,
+    "good": 19,
+    "posted": 5
    },
    "Лента.ру": {
-    "seen": 80,
+    "seen": 82,
     "good": 3,
     "posted": 2
    },
    "Times of India": {
-    "seen": 83,
+    "seen": 85,
     "good": 18,
     "posted": 4
    },
    "Phys.org": {
-    "seen": 35,
+    "seen": 37,
     "good": 13,
     "posted": 2
    },
    "Medical Xpress": {
-    "seen": 15,
-    "good": 2
+    "seen": 17,
+    "good": 4
    },
    "Hi-Tech Mail": {
-    "seen": 49,
+    "seen": 51,
     "good": 14,
     "posted": 4
    },
    "ABC Australia": {
-    "seen": 34,
+    "seen": 35,
     "good": 3,
     "posted": 3
    },
    "Al Jazeera": {
-    "seen": 34,
+    "seen": 36,
     "good": 1
    },
    "France 24": {
-    "seen": 17,
+    "seen": 18,
     "good": 2
    },
    "The Japan Times": {
@@ -8974,7 +9025,7 @@
     "good": 1
    },
    "Deutsche Welle": {
-    "seen": 14,
+    "seen": 15,
     "good": 1
    },
    "CBC": {
@@ -8982,8 +9033,8 @@
     "good": 1
    },
    "Mongabay": {
-    "seen": 6,
-    "good": 3,
+    "seen": 7,
+    "good": 4,
     "posted": 1
    },
    "Naked Science": {
@@ -9004,11 +9055,11 @@
    },
    "Good News Network": {
     "posted": 1,
-    "seen": 2,
-    "good": 1
+    "seen": 3,
+    "good": 2
    },
    "Africanews": {
-    "seen": 7
+    "seen": 8
    },
    "Reasons to be Cheerful": {
     "seen": 1
@@ -9023,7 +9074,7 @@
     "seen": 1
    },
    "The Verge": {
-    "seen": 5
+    "seen": 6
    },
    "Space.com": {
     "seen": 3,
