@@ -308,6 +308,32 @@
   "checked": true
  },
  {
+  "id": "news717259441",
+  "title": "National trial finds free mobile app improves teen recovery after spine surgery",
+  "title_ru": "Приложение SurgeryPal помогло подросткам восстановиться после операции на позвоночнике",
+  "post": "Исследование, опубликованное в журнале PAIN, показало, что использование этой программы после коррекции сколиоза снижает влияние хронической боли на повседневную жизнь пациентов.",
+  "summary": "Nearly half a million children and adolescents undergo major inpatient surgery each year, and for some, pain lingers long after they heal. A new study published in PAIN found that teens who used a mobile app, SurgeryPal, after spinal fusion surgery for scoliosis had greater, lasting improvement in how much pain interfered with their daily lives.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/teen-on-phone-3.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "6c38a9ba48143ed1",
+  "roots": [
+   "surg",
+   "восс",
+   "опер",
+   "подр",
+   "позв",
+   "помо",
+   "посл",
+   "прил"
+  ],
+  "queued_at": "2026-12-23T21:31:27+00:00",
+  "checked": true
+ },
+ {
   "id": "https://tass.ru/ekonomika/28448531",
   "title": "SCMP: сеть ресторанов Haidilao премировала своих сотрудников золотом на $15 млн",
   "title_ru": "Сеть ресторанов Haidilao подарила сотрудникам золото на 15 миллионов долларов",
@@ -492,30 +518,6 @@
    "диет",
    "сниж",
    "сред"
-  ],
-  "queued_at": "2026-12-23T18:01:51+00:00",
-  "checked": true
- },
- {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
-  "title": "James Webb spots a tiny red dot that could solve a giant black hole mystery",
-  "title_ru": "Джеймс Уэбб нашел объект, проливающий свет на тайну черных дыр",
-  "post": "Телескоп Джеймс Уэбб обнаружил крайне удаленный объект, который может быть ранней стадией формирования сверхмассивной черной дыры. Находка относится к периоду всего через 400-500 миллионов лет после Большого взрыва.",
-  "summary": "The James Webb Space Telescope has uncovered the most distant Little Red Dot ever discovered, dating back to just 400 to 500 million years after the Big Bang. These mysterious cosmic objects may represent an early stage in the formation of supermassive black holes. The discovery offers a rare glimpse into the infant universe and could help explain how enormous black holes grew so astonishingly quickly.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "космос",
-  "score": 8.0,
-  "fingerprint": "4a5db13bb291da2f",
-  "roots": [
-   "джей",
-   "наше",
-   "объе",
-   "прол",
-   "тайн",
-   "черн"
   ],
   "queued_at": "2026-12-23T18:01:51+00:00",
   "checked": true
@@ -2049,6 +2051,29 @@
   "checked": true
  },
  {
+  "id": "news717261358",
+  "title": "Astrocytes—rising stars in the fight against brain metastases",
+  "title_ru": "Ученые нашли способ борьбы с метастазами рака в мозге",
+  "post": "Ученые обнаружили, что астроциты — клетки мозга — могут препятствовать распространению раковых метастаз. Это открытие дает надежду на создание новых методов терапии для борьбы с онкологическими заболеваниями.",
+  "summary": "When cancer spreads from the primary tumor to a distant organ, the relationships it forges with its new cellular neighbors may decide the fate of the disease. It now turns out that cancer cells trying to seed metastases in the brain initially meet with a chilly reception from a previously unrecognized population of local cells. A new study from the lab of Professor Neta Erez at the Weizmann Institute of Science has uncovered a subpopulation of astrocytes—star-shaped support cells in the brain—that take on a new role when cancer invades: They tip off the immune system to the invaders' presence.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/astrocytesrising-stars.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-astrocytes-stars-brain-metastases.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "acf33e4c4e1c12b0",
+  "roots": [
+   "борь",
+   "мета",
+   "мозг",
+   "нашл",
+   "спос"
+  ],
+  "queued_at": "2026-12-23T21:31:27+00:00",
+  "checked": true
+ },
+ {
   "id": "a5e9bc93e087fb3f8a57cc54c01c4af5",
   "title": "Создан дисплей-«вторая кожа»: он растягивается, дышит и выводит текст на руке",
   "title_ru": "Японские ученые создали дисплей-вторую кожу",
@@ -2773,52 +2798,6 @@
    "серд"
   ],
   "queued_at": "2026-12-23T15:46:14+00:00",
-  "checked": true
- },
- {
-  "id": "https://lenta.ru/news/2026/12/23/loshadi-przhevalskogo-v-rossiyskom-zapovednike-poluchat-na-novyy-god-prazdnichnyy-oves/",
-  "title": "Лошади Пржевальского в российском заповеднике получат на Новый год праздничный овес",
-  "title_ru": "Лошади Пржевальского получат праздничное угощение",
-  "post": "В российском заповеднике решили порадовать лошадей Пржевальского праздничным угощением. К Новому году животные получат порцию овса, что стало доброй традицией для сотрудников, заботящихся о сохранении редкого вида.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/23/17/20261223175419938/pic_a4805268f1f693d0be5c790ac152f615.jpg",
-  "link": "https://lenta.ru/news/2026/12/23/loshadi-przhevalskogo-v-rossiyskom-zapovednike-poluchat-na-novyy-god-prazdnichnyy-oves/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "животные",
-  "score": 7.0,
-  "fingerprint": "cdd09be50b438f1f",
-  "roots": [
-   "лоша",
-   "полу",
-   "праз",
-   "прже",
-   "угощ"
-  ],
-  "queued_at": "2026-12-23T15:46:14+00:00",
-  "checked": true
- },
- {
-  "id": "0ae907846822c9b679073caf0a10af85",
-  "title": "Образцы с астероидов показали: больше половины земной ртути доставлено издалека",
-  "title_ru": "Астероиды принесли на Землю половину ее ртути",
-  "post": "Анализ образцов с астероидов показал, что почти половина ртути на нашей планете имеет внеземное происхождение. Вещество было доставлено на Землю из внешних областей Солнечной системы в процессе формирования планеты.",
-  "summary": "Земля сформировалась преимущественно из местного космического сырья. Но почти половину ее ртути астероиды доставили из внешних областей Солнечной системы. Земля могла получить значительную часть своей ртути из тех областей Солнечной системы, которые находятся далеко за пределами ее нынешнего космического окружения. К такому выводу пришла международная группа ученых, изучившая образцы двух астероидов — Рюгу и Бенну. Согласно расчетам, примерно половина ртути нашей планеты могла иметь внеземное происхождение в буквальном смысле: ее доставили «курьеры» из внешних областей Солнечной системы. Результаты исследования опубликованы в журнале Nature. Ученые под руководством Фредерика Муанье из Парижского института физики Земли сопоставили химические характеристики астероидного вещества с данными о метеоритах. На первый взгляд, речь идет всего лишь об одном химическом элементе. Однако ртуть оказалась своеобразным космическим детективом: ее изотопы помогают восстановить историю вещества, из которого сформировалась наша планета. Космическая посылка с двух астероидов Для исследования использовали материалы, доставленные на Землю двумя автоматическими миссиями. Японский аппарат Hayabusa2 привез образцы астероида Рюгу, а американская миссия OSIRIS-REx — грунт Бенну . Преимущество такого материала перед обычными метеоритами принципиальное. Последние во время и после падения на Землю могут измениться под воздействием высокой температуры, воды, кислорода и механического воздействия окружающей среды. Кроме того, содержание ртути в разных частях одного и того же метеорита бывает очень неоднородным.",
-  "image": "https://resizer.mail.ru/p/e4fe89e1-5d18-545a-b67c-5d65224e221f/AQAKwyccMy3s1xdvqSQfdZFLPZ5We_YUU7jxRDb_MpzcWG1nBgLaUDk-es8nuDuRNt6XpT48Iq5QGt8_OE9HIVnW4Bg.jpg",
-  "link": "https://hi-tech.mail.ru/news/164427-obrazcy-s-asteroidov-pokazali-bolshe-poloviny-zemnoj-rtuti-dostavleno-izdaleka/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "aec6ab393e2bb21d",
-  "roots": [
-   "асте",
-   "земл",
-   "поло",
-   "прин",
-   "ртут"
-  ],
-  "queued_at": "2026-12-23T15:02:02+00:00",
   "checked": true
  }
 ]

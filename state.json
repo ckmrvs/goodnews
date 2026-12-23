@@ -4165,7 +4165,36 @@
   "https://www.sports.ru/football/1117490126-benfika-i-prestianni-prodlili-kontrakt-do-2031-goda-vingerom-interesov.html",
   "https://tass.ru/mezhdunarodnaya-panorama/28448529",
   "https://www.bbc.co.uk/sport/rugby-union/articles/cm0qjqd24qzeo#4",
-  "https://www.abc.net.au/news/2026-12-24/cristiano-ronaldo-scores-in-saudi-super-cup/107534076"
+  "https://www.abc.net.au/news/2026-12-24/cristiano-ronaldo-scores-in-saudi-super-cup/107534076",
+  "https://timesofindia.indiatimes.com/india/2578-minor-drivers-killed-6101-hurt-in-crashes-last-year-government/articleshow/136996073.cms",
+  "https://timesofindia.indiatimes.com/india/1000-plus-died-in-sewers-septic-tanks-since-1993-government/articleshow/136996111.cms",
+  "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o#3",
+  "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o#13",
+  "https://www.theartnewspaper.com/2026/12/23/big-name-art-projects-land-at-new-yorks-new-42bn-airport-terminal",
+  "https://www.sports.ru/basketball/1117488346-nba-filadelfiya-primet-xyuston-lejkers-sygrayut-protiv-denvera-i-drugi.html",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/c65yy50vz3gyo#8",
+  "https://www.theverge.com/?p=1062349",
+  "7627b466-ff13-11f1-b462-7ff1a28e8a33",
+  "9.7473608",
+  "https://lenta.ru/news/2026/12/23/genassambleya-oon-vpervye-v-istorii-naznachila-vrio-genseka-zhenschinu/",
+  "news717261358",
+  "https://timesofindia.indiatimes.com/india/cbi-brings-back-fugitive-from-philippines-in-rs-239cr-nafed-scam/articleshow/136996043.cms",
+  "https://tass.ru/mezhdunarodnaya-panorama/28448561",
+  "https://www.abc.net.au/news/2026-12-24/living-with-legacy-road-trauma/107527434",
+  "news717252961",
+  "https://www.aljazeera.com/?t=1798058624",
+  "https://www.sports.ru/basketball/1117487360-chempionat-franczii-limozh-primet-gravlin-dyunkerk-dizhon-vstretitsya-.html",
+  "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o#8",
+  "https://lenta.ru/news/2026/12/24/zhitelyam-zaporozhya-prigrozili-adom-i-posovetovali-pokinut-gorod/",
+  "news717259441",
+  "https://timesofindia.indiatimes.com/india/parliament-to-adjourn-early-today-to-let-mps-be-part-of-christmas-festivities/articleshow/136993602.cms",
+  "https://tass.ru/armiya-i-opk/28448547",
+  "https://www.abc.net.au/news/2026-12-24/nhulunbuy-east-arnhem-woolworths-exit-food-supply-gap-farms/107478858",
+  "news717248821",
+  "https://www.aljazeera.com/?t=1798039540",
+  "https://www.sports.ru/football/1117490229-v-bolivii-tebe-dayut-viagru-potomu-chto-ona-yakoby-uluchshaet-krovoobr.html",
+  "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o#3",
+  "https://lenta.ru/news/2026/12/24/24-dekabrya-kakoy-prazdnik-otmechayut-v-rossii-i-mire/"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -4479,7 +4508,8 @@
   "efc767a646dc6aad",
   "93f3147e9c2a1da9",
   "b50b1bfa012415d8",
-  "dacacf3ec90875e2"
+  "dacacf3ec90875e2",
+  "4a5db13bb291da2f"
  ],
  "published": [
   {
@@ -6717,6 +6747,15 @@
    "score": 8.0,
    "category": "спорт",
    "at": "2026-12-23T21:02:31+00:00"
+  },
+  {
+   "title": "Джеймс Уэбб нашел объект, проливающий свет на тайну черных дыр",
+   "post": "Телескоп Джеймс Уэбб обнаружил крайне удаленный объект, который может быть ранней стадией формирования сверхмассивной черной дыры. Находка относится к периоду всего через 400-500 миллионов лет после Большого взрыва.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
+   "source": "Science Daily",
+   "score": 8.0,
+   "category": "космос",
+   "at": "2026-12-23T21:31:31+00:00"
   }
  ],
  "published_roots": [
@@ -9320,45 +9359,53 @@
    "обыг",
    "стэм",
    "челс"
+  ],
+  [
+   "джей",
+   "наше",
+   "объе",
+   "прол",
+   "тайн",
+   "черн"
   ]
  ],
- "last_category": "спорт",
+ "last_category": "космос",
  "served": {
   "Smithsonian": "2026-12-23T20:01:49+00:00",
   "My Modern Met": "2026-12-23T20:31:45+00:00",
-  "The Art Newspaper": "2026-12-23T10:31:31+00:00",
+  "The Art Newspaper": "2026-12-23T21:31:27+00:00",
   "Mongabay": "2026-12-23T16:16:11+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-23T09:32:44+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-23T21:02:27+00:00",
-  "Лента.ру": "2026-12-23T20:31:45+00:00",
+  "ТАСС": "2026-12-23T21:31:27+00:00",
+  "Лента.ру": "2026-12-23T21:31:27+00:00",
   "Hi-Tech Mail": "2026-12-23T21:02:27+00:00",
-  "Спортс.ру": "2026-12-23T21:02:27+00:00",
+  "Спортс.ру": "2026-12-23T21:31:27+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
-  "France 24": "2026-12-23T19:31:29+00:00",
-  "Times of India": "2026-12-23T21:02:27+00:00",
-  "Phys.org": "2026-12-23T21:02:27+00:00",
-  "Medical Xpress": "2026-12-23T21:02:27+00:00",
+  "France 24": "2026-12-23T21:31:27+00:00",
+  "Times of India": "2026-12-23T21:31:27+00:00",
+  "Phys.org": "2026-12-23T21:31:27+00:00",
+  "Medical Xpress": "2026-12-23T21:31:27+00:00",
   "Naked Science": "2026-12-23T15:02:02+00:00",
   "Good News Network": "2026-12-23T20:01:49+00:00",
   "BBC": "2026-12-23T17:16:46+00:00",
   "BBC Наука": "2026-12-23T06:33:00+00:00",
-  "Al Jazeera": "2026-12-23T21:02:27+00:00",
+  "Al Jazeera": "2026-12-23T21:31:27+00:00",
   "Deutsche Welle": "2026-12-23T19:31:29+00:00",
-  "BBC Sport": "2026-12-23T21:02:27+00:00",
+  "BBC Sport": "2026-12-23T21:31:27+00:00",
   "N+1": "2026-12-23T16:46:16+00:00",
-  "CBC": "2026-12-23T19:31:29+00:00",
-  "ABC Australia": "2026-12-23T21:02:27+00:00",
+  "CBC": "2026-12-23T21:31:27+00:00",
+  "ABC Australia": "2026-12-23T21:31:27+00:00",
   "The Japan Times": "2026-12-23T12:01:45+00:00",
   "Africanews": "2026-12-23T20:31:45+00:00",
   "Science Daily": "2026-12-23T19:01:48+00:00",
   "NASA": "2026-12-23T17:16:46+00:00",
   "Space.com": "2026-12-23T19:01:48+00:00",
-  "The Verge": "2026-12-23T19:01:48+00:00",
+  "The Verge": "2026-12-23T21:31:27+00:00",
   "Science Daily Здоровье": "2026-12-23T18:31:34+00:00"
  },
  "stats": {
@@ -9524,12 +9571,12 @@
   },
   "2026-12-23": {
    "BBC Sport": {
-    "seen": 71,
+    "seen": 74,
     "good": 3,
     "posted": 1
    },
    "Спортс.ру": {
-    "seen": 112,
+    "seen": 115,
     "good": 3,
     "posted": 2
    },
@@ -9539,28 +9586,28 @@
     "posted": 3
    },
    "ТАСС": {
-    "seen": 114,
+    "seen": 116,
     "good": 24,
     "posted": 5
    },
    "Лента.ру": {
-    "seen": 102,
+    "seen": 105,
     "good": 4,
     "posted": 2
    },
    "Times of India": {
-    "seen": 112,
+    "seen": 114,
     "good": 20,
     "posted": 8
    },
    "Phys.org": {
-    "seen": 63,
+    "seen": 65,
     "good": 23,
     "posted": 3
    },
    "Medical Xpress": {
-    "seen": 38,
-    "good": 16,
+    "seen": 40,
+    "good": 18,
     "posted": 1
    },
    "Hi-Tech Mail": {
@@ -9569,16 +9616,16 @@
     "posted": 4
    },
    "ABC Australia": {
-    "seen": 49,
+    "seen": 51,
     "good": 3,
     "posted": 3
    },
    "Al Jazeera": {
-    "seen": 59,
+    "seen": 61,
     "good": 3
    },
    "France 24": {
-    "seen": 25,
+    "seen": 26,
     "good": 2
    },
    "The Japan Times": {
@@ -9590,8 +9637,8 @@
     "good": 1
    },
    "CBC": {
-    "seen": 5,
-    "good": 1
+    "seen": 6,
+    "good": 2
    },
    "Mongabay": {
     "seen": 10,
@@ -9631,15 +9678,15 @@
     "seen": 1
    },
    "Science Daily": {
-    "posted": 2,
+    "posted": 3,
     "seen": 5,
     "good": 4
    },
    "The Art Newspaper": {
-    "seen": 1
+    "seen": 2
    },
    "The Verge": {
-    "seen": 12
+    "seen": 13
    },
    "Space.com": {
     "seen": 8,
