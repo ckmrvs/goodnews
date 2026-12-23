@@ -4112,7 +4112,33 @@
   "https://www.aljazeera.com/?t=1798052610",
   "75d3b226773b41eee958873e674fc8c7",
   "news717248402",
-  "https://timesofindia.indiatimes.com/world/us/a-tennessee-man-and-his-sons-built-a-fence-in-the-1990s-to-settle-a-land-dispute-three-decades-later-his-ex-wife-has-won-ownership-of-the-disputed-strip-after-new-neighbours-removed-part-of-the-fence/articleshow/136995365.cms"
+  "https://timesofindia.indiatimes.com/world/us/a-tennessee-man-and-his-sons-built-a-fence-in-the-1990s-to-settle-a-land-dispute-three-decades-later-his-ex-wife-has-won-ownership-of-the-disputed-strip-after-new-neighbours-removed-part-of-the-fence/articleshow/136995365.cms",
+  "https://tass.ru/mezhdunarodnaya-panorama/28448489",
+  "https://tass.ru/mezhdunarodnaya-panorama/28448471",
+  "https://mymodernmet.com/?p=866876",
+  "http://www.africanews.com/2026/12/23/nigeria-court-upholds-bar-on-opposition-presidential-hopeful-atiku-abubakar/",
+  "8c96569e9646a9eadbba6506f7aaddd0",
+  "news717260701",
+  "https://timesofindia.indiatimes.com/india/11-days-after-chinakuri-mine-blast-west-bengal-police-arrest-all-10-accused/articleshow/136993345.cms",
+  "https://www.sports.ru/hockey/1117490033-trener-sochi-mironov-ob-15-s-minskim-dinamo-ne-lyublyu-kritikovat-vrat.html",
+  "https://www.bbc.co.uk/sport/darts/articles/c8g44q77q4p5o#3",
+  "https://tass.ru/mezhdunarodnaya-panorama/28448433",
+  "https://www.abc.net.au/news/2026-12-24/steve-smith-multan-sultans-pakistan-super-league/107534042",
+  "news717171368",
+  "https://lenta.ru/news/2026/12/23/zelenskiy-umolyal-trampa-predotvratit-udary-rossii-po-kievu/",
+  "https://www.aljazeera.com/?t=1798055883",
+  "5d06661013ea6db9c9ca7a14bf449cb4",
+  "news717063002",
+  "https://timesofindia.indiatimes.com/world/us/john-f-kennedy-refused-to-replace-this-battered-herms-briefcase-despite-its-broken-handle-and-worn-seams-the-crocodile-skin-bag-even-followed-him-to-his-final-trip-to-dallas-it-is-now-expected-to-sell-for-over-2-million/articleshow/136968769.cms",
+  "https://www.sports.ru/figure-skating/1117489996-mixajlov-o-kostylevoj-v-shou-plyushhenko-mama-ira-vybrala-takuyu-polit.html",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/c6233kdymg9eo#5",
+  "https://tass.ru/mezhdunarodnaya-panorama/28448373",
+  "https://www.abc.net.au/news/2026-12-24/raymond-smith-knocked-out-of-pdc-world-darts-championship/107534012",
+  "news717260161",
+  "https://lenta.ru/news/2026/12/23/izvestnaya-yumoristka-posetila-evropeyskiy-prazdnik-na-kladbische-i-podelilas-vpechatleniyami/",
+  "https://www.aljazeera.com/?t=1798047103",
+  "news717158373",
+  "https://timesofindia.indiatimes.com/world/us/a-missouri-mother-fought-for-compensation-after-her-disabled-son-was-assaulted-by-a-nurse-in-a-state-care-facility-in-2017-appeals-judges-have-now-upheld-an-order-requiring-the-state-to-pay-8-million-plus-interest/articleshow/136995314.cms"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -4424,7 +4450,8 @@
   "afc6240fc1fc89a8",
   "dfda717e1ebc9a1e",
   "efc767a646dc6aad",
-  "93f3147e9c2a1da9"
+  "93f3147e9c2a1da9",
+  "b50b1bfa012415d8"
  ],
  "published": [
   {
@@ -6644,6 +6671,15 @@
    "score": 9.0,
    "category": "медицина",
    "at": "2026-12-23T20:02:10+00:00"
+  },
+  {
+   "title": "Путешественник собрал тонны мусора на побережье Португалии",
+   "post": "Андреас Ное завершил свой семилетний проект, в ходе которого он пешком обошел все побережье Португалии. За это время путешественник собрал около 1,6 тонны пластика и более миллиона окурков, очищая пляжи и острова от мусора.",
+   "link": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
+   "source": "Good News Network",
+   "score": 9.0,
+   "category": "природа",
+   "at": "2026-12-23T20:31:50+00:00"
   }
  ],
  "published_roots": [
@@ -9231,41 +9267,49 @@
    "моле",
    "серд",
    "созд"
+  ],
+  [
+   "мусо",
+   "побе",
+   "порт",
+   "путе",
+   "собр",
+   "тонн"
   ]
  ],
- "last_category": "медицина",
+ "last_category": "природа",
  "served": {
   "Smithsonian": "2026-12-23T20:01:49+00:00",
-  "My Modern Met": "2026-12-23T18:31:34+00:00",
+  "My Modern Met": "2026-12-23T20:31:45+00:00",
   "The Art Newspaper": "2026-12-23T10:31:31+00:00",
   "Mongabay": "2026-12-23T16:16:11+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-23T09:32:44+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-23T20:01:49+00:00",
-  "Лента.ру": "2026-12-23T20:01:49+00:00",
-  "Hi-Tech Mail": "2026-12-23T20:01:49+00:00",
-  "Спортс.ру": "2026-12-23T20:01:49+00:00",
+  "ТАСС": "2026-12-23T20:31:45+00:00",
+  "Лента.ру": "2026-12-23T20:31:45+00:00",
+  "Hi-Tech Mail": "2026-12-23T20:31:45+00:00",
+  "Спортс.ру": "2026-12-23T20:31:45+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-23T19:31:29+00:00",
-  "Times of India": "2026-12-23T20:01:49+00:00",
-  "Phys.org": "2026-12-23T20:01:49+00:00",
-  "Medical Xpress": "2026-12-23T20:01:49+00:00",
+  "Times of India": "2026-12-23T20:31:45+00:00",
+  "Phys.org": "2026-12-23T20:31:45+00:00",
+  "Medical Xpress": "2026-12-23T20:31:45+00:00",
   "Naked Science": "2026-12-23T15:02:02+00:00",
   "Good News Network": "2026-12-23T20:01:49+00:00",
   "BBC": "2026-12-23T17:16:46+00:00",
   "BBC Наука": "2026-12-23T06:33:00+00:00",
-  "Al Jazeera": "2026-12-23T20:01:49+00:00",
+  "Al Jazeera": "2026-12-23T20:31:45+00:00",
   "Deutsche Welle": "2026-12-23T19:31:29+00:00",
-  "BBC Sport": "2026-12-23T20:01:49+00:00",
+  "BBC Sport": "2026-12-23T20:31:45+00:00",
   "N+1": "2026-12-23T16:46:16+00:00",
   "CBC": "2026-12-23T19:31:29+00:00",
-  "ABC Australia": "2026-12-23T20:01:49+00:00",
+  "ABC Australia": "2026-12-23T20:31:45+00:00",
   "The Japan Times": "2026-12-23T12:01:45+00:00",
-  "Africanews": "2026-12-23T19:01:48+00:00",
+  "Africanews": "2026-12-23T20:31:45+00:00",
   "Science Daily": "2026-12-23T19:01:48+00:00",
   "NASA": "2026-12-23T17:16:46+00:00",
   "Space.com": "2026-12-23T19:01:48+00:00",
@@ -9435,11 +9479,11 @@
   },
   "2026-12-23": {
    "BBC Sport": {
-    "seen": 66,
+    "seen": 68,
     "good": 3
    },
    "Спортс.ру": {
-    "seen": 107,
+    "seen": 109,
     "good": 3,
     "posted": 2
    },
@@ -9449,42 +9493,42 @@
     "posted": 3
    },
    "ТАСС": {
-    "seen": 109,
+    "seen": 111,
     "good": 23,
     "posted": 5
    },
    "Лента.ру": {
-    "seen": 100,
+    "seen": 102,
     "good": 4,
     "posted": 2
    },
    "Times of India": {
-    "seen": 106,
+    "seen": 109,
     "good": 19,
     "posted": 8
    },
    "Phys.org": {
-    "seen": 58,
-    "good": 22,
+    "seen": 61,
+    "good": 23,
     "posted": 3
    },
    "Medical Xpress": {
-    "seen": 33,
-    "good": 13,
+    "seen": 35,
+    "good": 15,
     "posted": 1
    },
    "Hi-Tech Mail": {
-    "seen": 73,
-    "good": 21,
+    "seen": 76,
+    "good": 22,
     "posted": 4
    },
    "ABC Australia": {
-    "seen": 44,
+    "seen": 46,
     "good": 3,
     "posted": 3
    },
    "Al Jazeera": {
-    "seen": 55,
+    "seen": 57,
     "good": 3
    },
    "France 24": {
@@ -9526,12 +9570,12 @@
     "good": 3
    },
    "Good News Network": {
-    "posted": 2,
+    "posted": 3,
     "seen": 5,
     "good": 3
    },
    "Africanews": {
-    "seen": 13,
+    "seen": 14,
     "good": 1
    },
    "Reasons to be Cheerful": {
@@ -9564,8 +9608,8 @@
     "seen": 1
    },
    "My Modern Met": {
-    "seen": 4,
-    "good": 1
+    "seen": 5,
+    "good": 2
    },
    "Colossal": {
     "seen": 2
@@ -9577,6 +9621,7 @@
   }
  },
  "retries": {
-  "news717151098": 1
+  "news717151098": 1,
+  "d77153180805b83b5e9fea0d0a0fc648": 1
  }
 }

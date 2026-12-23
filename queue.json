@@ -1,29 +1,5 @@
 [
  {
-  "id": "https://www.goodnewsnetwork.org/?p=245266",
-  "title": "Man Spent 7 Years Picking up Plastic on Portugal’s Coastline–1.6 Tons and a Million Cigarettes",
-  "title_ru": "Путешественник собрал тонны мусора на побережье Португалии",
-  "post": "Андреас Ное завершил свой семилетний проект, в ходе которого он пешком обошел все побережье Португалии. За это время путешественник собрал около 1,6 тонны пластика и более миллиона окурков, очищая пляжи и острова от мусора.",
-  "summary": "A nomad’s 7-year journey around Portugal’s coastline and islands has come to an end with news that he collected an estimated 1.6 tons of plastic waste and 1.1 million cigarette butts along the way. Known as the Trash Traveller and originally from Germany, Andreas Noe began the project in 2019 with a 715-mile trek along […] The post Man Spent 7 Years Picking up Plastic on Portugal’s Coastline–1.6 Tons and a Million Cigarettes appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "природа",
-  "score": 9.0,
-  "fingerprint": "b50b1bfa012415d8",
-  "roots": [
-   "мусо",
-   "побе",
-   "порт",
-   "путе",
-   "собр",
-   "тонн"
-  ],
-  "queued_at": "2026-12-23T20:01:49+00:00",
-  "checked": true
- },
- {
   "id": "news717246302",
   "title": "IV Huntington's therapy shows early signs of benefit in first human trial",
   "title_ru": "Первые успехи в лечении болезни Гентингтона",
@@ -329,6 +305,57 @@
    "givi"
   ],
   "queued_at": "2026-12-21T05:32:13+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://mymodernmet.com/?p=866876",
+  "title": "Man Creates Public Christmas Village Display To Honor Late Wife’s 50-Year Collection of Snow People Figurines",
+  "title_ru": "Житель США открыл публичную выставку в память о коллекции снеговиков своей жены",
+  "post": "Роберт Данкан выставил на всеобщее обозрение фигурки, которые его супруга Кэти собирала на протяжении 50 лет, начиная с 1974 года.",
+  "summary": "Man Creates Public Christmas Village Display To Honor Late Wife’s 50-Year Collection of Snow People Figurines View this post on Instagram A post shared by Spencer L. Duncan (@spencerlduncan) For 50 years, Kathy Allen Duncan made collecting snowmen figurines part of her Christmas traditions. She began collecting them in 1974 when she and her husband, Robert (Tuck) Duncan, were newlyweds. Her initial small display of snow people eventually grew […]",
+  "image": "",
+  "link": "https://mymodernmet.com/kathy-allen-duncan-snow-people-village/",
+  "source": "My Modern Met",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "11b86a7ee67dd644",
+  "roots": [
+   "выст",
+   "жите",
+   "колл",
+   "откр",
+   "памя",
+   "публ",
+   "свое",
+   "снег"
+  ],
+  "queued_at": "2026-12-23T20:31:45+00:00",
+  "checked": true
+ },
+ {
+  "id": "news717171368",
+  "title": "Turning the body into its own drug factory: The rise of in vivo cell therapy",
+  "title_ru": "Новый метод превращает организм пациента в фабрику по производству лекарств",
+  "post": "Ученые разрабатывают метод терапии, при котором организм пациента сам начинает вырабатывать необходимые лекарства. Это избавляет от необходимости извлекать клетки для модификации в лаборатории, делая лечение более доступным и эффективным.",
+  "summary": "Rather than extract a patient's immune cells, re-engineer them in a special lab and infuse them back into the bloodstream, scientists are increasingly turning the human body into its own manufacturing plant.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/body-drug.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-body-drug-factory-vivo-cell.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "6ff151112129f57f",
+  "roots": [
+   "лека",
+   "мето",
+   "орга",
+   "паци",
+   "прев",
+   "прои",
+   "фабр"
+  ],
+  "queued_at": "2026-12-23T20:31:45+00:00",
   "checked": true
  },
  {
@@ -2000,6 +2027,79 @@
   "checked": true
  },
  {
+  "id": "5d06661013ea6db9c9ca7a14bf449cb4",
+  "title": "Ученые выяснили, почему разрушается зеленая краска на картинах XIX века",
+  "title_ru": "Ученые нашли способ спасти зеленую краску на картинах XIX века",
+  "post": "Исследователи выяснили, почему изумрудная краска на картинах XIX века со временем разрушается. Понимание влияния света и влажности на этот пигмент поможет реставраторам лучше защищать шедевры мировой живописи от старения.",
+  "summary": "Специалисты не только раскрыли, как именно свет и влажность влияют на шедевры мировой живописи, но и предложили стратегию их сохранения. Изумрудная зелень — яркий пигмент на основе арсенита меди — появился во время Второй промышленной революции и быстро завоевал популярность благодаря своей насыщенности и блеску. Его активно использовали великие живописцы XIX и XX веков — Поль Сезанн, Клод Моне, Винсент ван Гог, Эдвард Мунк и Робер Делоне. Некоторые художники, в частности, Ван Гог, быстро заметили, что эта краска со временем теряет свой первоначальный блестящий цвет и покрывается трещинами. Позже выяснилось, что пигмент еще и крайне токсичен. Команда специалистов под руководством Института химических наук и технологий «Джулио Натта» в Италии совместно с Европейским синхротроном (ESRF) и Университетом Антверпена выснила , что именно запускает процесс деградации. «Было известно, что изумрудная зелень разрушается со временем, но мы хотели понять точную роль света и влажности в этой деградации», — объясняет Летиция Монико, старший научный сотрудник SCITEC-CNR и ведущий автор публикации. Для исследования ученые выбрали знаковую картину Джеймса Энсора «Интрига» (1890) из Королевского музея изящных искусств в Антверпене. Сначала был проведен неинвазивный анализ прямо в музее, а затем микроскопические образцы краски изучили на синхротроне ESRF с помощью мощного рентгеновского излучения.",
+  "image": "https://resizer.mail.ru/p/c940dc6c-8f80-5237-a748-ca4c67f94be6/AQAKTM2lh6lMpTDkeqhZP2rBFwECnDT5r_nQkvn4qZMKZg1-f_W8whfktoQRSxDeS6GNxw9SY9Il8Sd4qdcekFbpAQM.jpg",
+  "link": "https://hi-tech.mail.ru/news/137816-uchenye-vyyasnili-pochemu-razrushaetsya-zelenaya-kraska-na-kartinah-xix-veka/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "04a82fc8dd99feeb",
+  "roots": [
+   "зеле",
+   "карт",
+   "крас",
+   "нашл",
+   "спас",
+   "спос"
+  ],
+  "queued_at": "2026-12-23T20:31:45+00:00",
+  "checked": true
+ },
+ {
+  "id": "news717260161",
+  "title": "For cancer patients 65+, this tool may help treatment decisions",
+  "title_ru": "Ученые разработали систему для выбора тактики лечения онкобольных старше 65 лет",
+  "post": "Исследование Калифорнийского университета в Сан-Франциско показало, что специальный инструмент для структурированного общения врача с пациентом помогает избежать ошибок при назначении терапии.",
+  "summary": "A tool that guides oncologists through a structured conversation with older patients about their cancer treatment may reduce overtreatment as well as undertreatment, a new study led by UC San Francisco suggests.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/older-patients.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-cancer-patients-tool-treatment-decisions.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "00b3150d71ced680",
+  "roots": [
+   "выбо",
+   "лече",
+   "онко",
+   "разр",
+   "сист",
+   "стар",
+   "такт"
+  ],
+  "queued_at": "2026-12-23T20:31:45+00:00",
+  "checked": true
+ },
+ {
+  "id": "news717158373",
+  "title": "How AI and Lean helped us develop a conditional proof of the Yang–Mills mass gap",
+  "title_ru": "Математики представили условное доказательство гипотезы Янга-Миллса",
+  "post": "Работа опубликована в виде препринта на arXiv, а все ее результаты прошли проверку с помощью системы машинного доказательства Lean.",
+  "summary": "We have a conditional proof of the Yang–Mills mass gap, one of the seven Clay Millennium Prize Problems. Our study, \"Spectral Convergence and Continuum Gap Persistence in Yang-Mills Theory,\" is posted on arXiv as a preprint, and every numbered result is machine-verified by Lean [Release v1.0.0—Complete Lean 4 Proof Archive].",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-ai-and-lean-helped.jpg",
+  "link": "https://phys.org/news/2026-12-ai-conditional-proof-yangmills-mass.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "ebaac8ed110d722e",
+  "roots": [
+   "гипо",
+   "дока",
+   "мате",
+   "милл",
+   "пред",
+   "усло"
+  ],
+  "queued_at": "2026-12-23T20:31:45+00:00",
+  "checked": true
+ },
+ {
   "id": "https://tass.ru/obschestvo/28447773",
   "title": "Число очистных на Волге с нормативными показателями выросло почти в 1,5 раза",
   "title_ru": "На Волге и Байкале стало больше качественных очистных сооружений",
@@ -2717,104 +2817,6 @@
    "мото"
   ],
   "queued_at": "2026-12-23T14:01:53+00:00",
-  "checked": true
- },
- {
-  "id": "ff4ccdffa8232bbd4676d4541cfd3bf1",
-  "title": "Мужчины стали чаще покупать цветы после выхода GTA VI",
-  "title_ru": "Мужчины стали чаще покупать цветы после выхода GTA VI",
-  "post": "После выхода игры мужчины стали чаще покупать цветы, вдохновившись заботой главного героя Джейсона о своей спутнице Люсии. Флористы уже окрестили этот тренд эффектом Люсии.",
-  "summary": "После выхода GTA VI американские флористы обнаружили, что мужчин среди покупателей цветов стало заметно больше. Игроки переносят в жизнь повадки героя игры, а СМИ уже назвали явление эффектом Люсии. Причину нашли в сюжете: главный герой Джейсон дарит Люсии цветы и украшения и окружает ее заботой. Этот пример влияния игр на повседневные привычки привел для Hi-Tech Mail глава Организации развития видеоигровой индустрии (РВИ) Василий Овчинников. GTA VI стала событием для всей индустрии развлечений, а не только для геймеров. По данным Rockstar, за первые сутки игра принесла 3,79 млрд долларов, установив рекорд по масштабу запуска среди развлекательных продуктов. Видеоигры всерьез конкурируют за внимание аудитории с кино и музыкой, а крупнейшие релизы задают ориентиры всему рынку. Индустрия при этом продолжает расти: по последнему прогнозу Newzoo, мировой рынок видеоигр в 2026 году достигнет 216,9 млрд долларов, увеличившись на 7,6%. Хиты такого масштаба влияют на поведение миллионов людей, и эффект Люсии стал самым наглядным подтверждением. В РВИ ждут, что влияние игр продолжит выходить за пределы досуга и в 2027 году: видеоигры давно перестали быть нишей для хобби и превратились в часть повседневной культуры с миллиардными оборотами. Ранее мы рассказывали , что исполнительница роли Лусии в GTA 6 столкнулась с выгоранием.",
-  "image": "https://resizer.mail.ru/p/a951ef21-9684-5e35-b8f4-0f6291c34fc4/AQAKw-u_uNc-uoBlsZ3huczldKKDOb__FGh0DnggSmgzb1uCqj9QEnC9lvD-1d--njMWSHIKvYWhTOam-QKka_8PmMk.png",
-  "link": "https://hi-tech.mail.ru/news/164288-muzhchiny-stali-chasche-pokupat-cvety-posle-vyhoda-gta-vi/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "de7be77e7e52fb5f",
-  "roots": [
-   "выхо",
-   "мужч",
-   "поку",
-   "посл",
-   "цвет"
-  ],
-  "queued_at": "2026-12-23T13:31:16+00:00",
-  "checked": true
- },
- {
-  "id": "https://www.goodnewsnetwork.org/?p=245263",
-  "title": "Largest Wind Farm in the World Starts Powering 1 Million UK Homes",
-  "title_ru": "Крупнейшая в мире ветряная электростанция начала работу в Великобритании",
-  "post": "В Великобритании запустили крупнейшую в мире ветряную электростанцию. Когда все 95 турбин выйдут на полную мощность, они смогут обеспечивать электричеством около миллиона домов.",
-  "summary": "The East Anglia Three wind project off the coast of the UK is beginning to power on its 85 wind turbines totaling 1.2 gigawatts of energy generation. Costing a consortium of energy companies a handsome $5 billion, when all 95 of the planned offshore turbines are assembled and operational, it will pass Hornsea One to […] The post Largest Wind Farm in the World Starts Powering 1 Million UK Homes appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "природа",
-  "score": 7.0,
-  "fingerprint": "0a4ca4cb6be3bbf6",
-  "roots": [
-   "вели",
-   "ветр",
-   "круп",
-   "нача",
-   "рабо",
-   "элек"
-  ],
-  "queued_at": "2026-12-23T13:01:40+00:00",
-  "checked": true
- },
- {
-  "id": "https://naked-science.ru/?p=1236469",
-  "title": "Японские физики обнаружили скрытые узоры внутри гладких снежинок",
-  "title_ru": "Японские физики обнаружили скрытые узоры внутри снежинок",
-  "post": "Японские физики выяснили, что за кажущейся гладкостью граней снежинок скрываются сложные узоры. Чтобы увидеть их, ученым пришлось использовать электронный микроскоп и проследить процесс сублимации льда слой за слоем.",
-  "summary": "Под оптическим микроскопом на гранях снежинки хорошо видны тонкие линии и разветвления. Когда японские физики рассмотрели тот же кристалл под электронным микроскопом, почти весь рисунок исчез. Чтобы понять, куда он делся, ученые проследили, как лед слой за слоем превращался в пар.",
-  "image": "https://naked-science.ru/wp-content/uploads/2026/12/snow-crystal-pair.jpg",
-  "link": "https://naked-science.ru/article/physics/snow-crystals",
-  "source": "Naked Science",
-  "lang": "ru",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "01756b972f65a0f9",
-  "roots": [
-   "внут",
-   "обна",
-   "скры",
-   "снеж",
-   "узор",
-   "физи",
-   "япон"
-  ],
-  "queued_at": "2026-12-23T12:31:36+00:00",
-  "checked": true
- },
- {
-  "id": "https://tass.ru/obschestvo/28447173",
-  "title": "Путин наградил многодетную семью священника орденом \"Родительская слава\"",
-  "title_ru": "Путин наградил многодетную семью священника орденом Родительская слава",
-  "post": "Семья священника была отмечена государственной наградой за вклад в укрепление семейных ценностей и воспитание детей. Орден Родительская слава вручается гражданам, которые уделяют особое внимание заботе о подрастающем поколении.",
-  "summary": "Награду вручили за большие заслуги в укреплении института семьи и воспитании детей",
-  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20251016/8529949.jpg",
-  "link": "https://tass.ru/obschestvo/28447173",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "b302dc259bac3f20",
-  "roots": [
-   "мног",
-   "нагр",
-   "орде",
-   "пути",
-   "роди",
-   "свящ",
-   "семь",
-   "слав"
-  ],
-  "queued_at": "2026-12-23T12:31:36+00:00",
   "checked": true
  }
 ]
