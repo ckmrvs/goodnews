@@ -1,29 +1,5 @@
 [
  {
-  "id": "https://tass.ru/obschestvo/28445431",
-  "title": "В РФ впервые провели CAR-T-терапию ребенку с тяжелой формой системной красной волчанки",
-  "title_ru": "В России впервые спасли ребенка с волчанкой с помощью CAR-T-терапии",
-  "post": "В России впервые применили CAR-T-терапию для лечения ребенка с тяжелой формой системной красной волчанки. Этот метод, ранее использовавшийся в основном в онкологии, помог справиться с опасным аутоиммунным заболеванием.",
-  "summary": "",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28445431",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 10.0,
-  "fingerprint": "3d1cb6d6aeedd1d6",
-  "roots": [
-   "волч",
-   "впер",
-   "помо",
-   "ребе",
-   "спас",
-   "тера"
-  ],
-  "queued_at": "2026-12-23T07:01:51+00:00",
-  "checked": true
- },
- {
   "id": "https://nplus1.ru/news/2026/12/23/anito-cel-go",
   "title": "FDA одобрило CAR-T-терапию нового поколения при множественной миеломе",
   "title_ru": "Одобрена новая CAR-T-терапия для лечения множественной миеломы",
@@ -2564,6 +2540,53 @@
    "успе"
   ],
   "queued_at": "2026-12-23T10:31:31+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://news.mongabay.com/?post_type=short-article&p=340440",
+  "title": "This ancient plant is saving Mali’s herds",
+  "title_ru": "Древнее растение помогает спасать стада в Мали",
+  "post": "Местные фермеры начали выращивать водное растение бургу, которое отлично приживается в заболоченных местах. Это помогает обеспечить скот кормом даже в периоды сильной засухи, вызванной изменением климата.",
+  "summary": "As climate change intensifies droughts across the Sahel, livestock herders in Mali are struggling to find enough pasture to feed their animals. In northern Mali, along the Niger River, local communities are cultivating bourgou, a native aquatic forage plant that thrives in wetlands and provides nutritious feed during the long dry season. Bourgou cultivation is […]",
+  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23104632/Mongabay_Thumbnail_MaliHerds_Featured-338x512.jpg",
+  "link": "https://news.mongabay.com/short-article/2026/12/this-ancient-plant-is-saving-malis-herds/",
+  "source": "Mongabay",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "53fbaa0ef9dba347",
+  "roots": [
+   "древ",
+   "помо",
+   "раст",
+   "спас",
+   "стад"
+  ],
+  "queued_at": "2026-12-23T11:01:46+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28446561",
+  "title": "Губернатор Тверской области вручил подарки детям-участникам \"Елка желаний\"",
+  "title_ru": "Губернатор Тверской области исполнил желания детей",
+  "post": "Губернатор Тверской области принял участие в акции «Елка желаний», исполнив мечты детей из одной семьи. Ребята получили в подарок коньки, гравер и беговел.",
+  "summary": "В частности, Виталий Королев подарил детям из одной семьи коньки, гравер, беговел",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28446561",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "d5456becf14a03d1",
+  "roots": [
+   "губе",
+   "дете",
+   "жела",
+   "испо",
+   "обла",
+   "твер"
+  ],
+  "queued_at": "2026-12-23T11:01:46+00:00",
   "checked": true
  }
 ]

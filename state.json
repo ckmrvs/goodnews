@@ -3565,7 +3565,36 @@
   "https://www.aljazeera.com/?t=1798009786",
   "43fbfeaa-feb1-11f1-be76-156d14d67dae",
   "https://www.sports.ru/football/1117487687-cherdanczev-schitaet-sebya-futbolnym-chelovekom-so-mnoj-obshhayutsya-v.html",
-  "077cffb3f8105e56f353226ab78eccf8"
+  "077cffb3f8105e56f353226ab78eccf8",
+  "https://tass.ru/proisshestviya/28446581",
+  "https://tass.ru/proisshestviya/28446511",
+  "https://www.aljazeera.com/?t=1798020399",
+  "https://www.sports.ru/football/1117487758-promes-prigovoren-k-8-godam-tyurmy-za-kontrabandu-narkotikov-i-napaden.html",
+  "https://www.theverge.com/?p=1061905",
+  "https://news.mongabay.com/?post_type=short-article&p=340440",
+  "https://tass.ru/obschestvo/28446561",
+  "https://www.sports.ru/figure-skating/1117487774-mariya-zaxarova-u-nas-esli-trenirovka-ne-zadalas-vse-tilt-ty-zakanchiv.html",
+  "https://lenta.ru/news/2026/12/23/rossiyanin-ukral-iz-samoleta-spasatelnyy-zhilet-i-raskayalsya/",
+  "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo#3",
+  "https://timesofindia.indiatimes.com/india/kisano-ki-chandi-pm-modi-says-trade-deals-open-rs-100-lakh-crore-market-to-farmers/articleshow/136979158.cms",
+  "https://www.aljazeera.com/?t=1798019561",
+  "https://www.japantimes.co.jp/article/650681/",
+  "4e935342-feb4-11f1-85dd-39ace1b78309",
+  "https://tass.ru/politika/28446675",
+  "https://www.sports.ru/figure-skating/1117487755-mariya-zaxarova-trojnoj-aksel-shel-xorosho-poetomu-voprosa-vstavlyat-l.html",
+  "https://lenta.ru/news/2026/12/23/v-rossii-sprognozirovali-rekord-odnomu-segmentu-avtomobilnogo-rynka/",
+  "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno#5",
+  "https://timesofindia.indiatimes.com/technology/tech-news/whatsapp-starts-sim-checks-in-india-as-sim-binding-goes-into-effect-from-january-1-users-get-sim-check-required-alert-saying-if-you-remove-or-replace-it-you-may-not-/articleshow/136976540.cms",
+  "https://www.aljazeera.com/?t=1798012662",
+  "https://www.japantimes.co.jp/article/650676/",
+  "https://tass.ru/sport/28446609",
+  "https://www.sports.ru/hockey/1117487780-kucherova-ne-vypustili-bit-bullity-v-matche-s-sent-luisom-tampa-proigr.html",
+  "https://lenta.ru/news/2026/12/23/tailand/",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno#3",
+  "https://timesofindia.indiatimes.com/world/us/a-california-woman-accused-her-neighbour-of-throwing-rubbish-over-their-fence-the-neighbour-presented-a-video-and-a-letter-sent-to-her-employer-and-judges-upheld-35435-in-appeal-fees-and-costs/articleshow/136973088.cms",
+  "https://www.japantimes.co.jp/article/650690/",
+  "https://tass.ru/ekonomika/28446531",
+  "https://www.sports.ru/basketball/1117487751-stiv-kerr-dumal-o-rabote-v-evrope-radi-opyta-zvuchit-zaxvatyvayushhe.html"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -3859,7 +3888,8 @@
   "979d545f7eb04839",
   "f71ba3f663269f2b",
   "d4f48008377f7385",
-  "b7db66bca1361501"
+  "b7db66bca1361501",
+  "3d1cb6d6aeedd1d6"
  ],
  "published": [
   {
@@ -5917,6 +5947,15 @@
    "score": 8.0,
    "category": "культура",
    "at": "2026-12-23T10:31:46+00:00"
+  },
+  {
+   "title": "В России впервые спасли ребенка с волчанкой с помощью CAR-T-терапии",
+   "post": "В России впервые применили CAR-T-терапию для лечения ребенка с тяжелой формой системной красной волчанки. Этот метод, ранее использовавшийся в основном в онкологии, помог справиться с опасным аутоиммунным заболеванием.",
+   "link": "https://tass.ru/obschestvo/28445431",
+   "source": "ТАСС",
+   "score": 10.0,
+   "category": "медицина",
+   "at": "2026-12-23T11:01:51+00:00"
   }
  ],
  "published_roots": [
@@ -8373,45 +8412,53 @@
    "поло",
    "свит",
    "храм"
+  ],
+  [
+   "волч",
+   "впер",
+   "помо",
+   "ребе",
+   "спас",
+   "тера"
   ]
  ],
- "last_category": "культура",
+ "last_category": "медицина",
  "served": {
   "Smithsonian": "2026-12-22T21:31:52+00:00",
   "My Modern Met": "2026-12-22T20:31:27+00:00",
   "The Art Newspaper": "2026-12-23T10:31:31+00:00",
-  "Mongabay": "2026-12-23T09:32:44+00:00",
+  "Mongabay": "2026-12-23T11:01:46+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-23T09:32:44+00:00",
   "Colossal": "2026-12-22T19:31:39+00:00",
-  "ТАСС": "2026-12-23T10:31:31+00:00",
-  "Лента.ру": "2026-12-23T10:31:31+00:00",
+  "ТАСС": "2026-12-23T11:01:46+00:00",
+  "Лента.ру": "2026-12-23T11:01:46+00:00",
   "Hi-Tech Mail": "2026-12-23T10:31:31+00:00",
-  "Спортс.ру": "2026-12-23T10:31:31+00:00",
+  "Спортс.ру": "2026-12-23T11:01:46+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
-  "France 24": "2026-12-23T10:31:31+00:00",
-  "Times of India": "2026-12-23T10:31:31+00:00",
+  "France 24": "2026-12-23T11:01:46+00:00",
+  "Times of India": "2026-12-23T11:01:46+00:00",
   "Phys.org": "2026-12-23T10:01:47+00:00",
   "Medical Xpress": "2026-12-23T10:01:47+00:00",
   "Naked Science": "2026-12-23T09:02:28+00:00",
   "Good News Network": "2026-12-23T08:31:53+00:00",
   "BBC": "2026-12-23T10:31:31+00:00",
   "BBC Наука": "2026-12-23T06:33:00+00:00",
-  "Al Jazeera": "2026-12-23T10:31:31+00:00",
+  "Al Jazeera": "2026-12-23T11:01:46+00:00",
   "Deutsche Welle": "2026-12-23T09:02:28+00:00",
-  "BBC Sport": "2026-12-23T10:31:31+00:00",
+  "BBC Sport": "2026-12-23T11:01:46+00:00",
   "N+1": "2026-12-23T08:31:53+00:00",
   "CBC": "2026-12-23T10:31:31+00:00",
   "ABC Australia": "2026-12-23T08:01:36+00:00",
-  "The Japan Times": "2026-12-23T10:31:31+00:00",
+  "The Japan Times": "2026-12-23T11:01:46+00:00",
   "Africanews": "2026-12-23T10:31:31+00:00",
   "Science Daily": "2026-12-22T19:01:42+00:00",
   "NASA": "2026-12-23T06:33:00+00:00",
   "Space.com": "2026-12-22T21:31:52+00:00",
-  "The Verge": "2026-12-22T23:00:03+00:00",
+  "The Verge": "2026-12-23T11:01:46+00:00",
   "Science Daily Здоровье": "2026-12-22T16:01:48+00:00"
  },
  "stats": {
@@ -8577,11 +8624,11 @@
   },
   "2026-12-23": {
    "BBC Sport": {
-    "seen": 29,
+    "seen": 32,
     "good": 3
    },
    "Спортс.ру": {
-    "seen": 64,
+    "seen": 68,
     "good": 3,
     "posted": 1
    },
@@ -8591,17 +8638,17 @@
     "posted": 2
    },
    "ТАСС": {
-    "seen": 68,
-    "good": 12,
-    "posted": 3
+    "seen": 72,
+    "good": 13,
+    "posted": 4
    },
    "Лента.ру": {
-    "seen": 62,
+    "seen": 65,
     "good": 2,
     "posted": 2
    },
    "Times of India": {
-    "seen": 66,
+    "seen": 69,
     "good": 15,
     "posted": 3
    },
@@ -8625,14 +8672,14 @@
     "posted": 2
    },
    "Al Jazeera": {
-    "seen": 27
+    "seen": 29
    },
    "France 24": {
-    "seen": 11,
+    "seen": 12,
     "good": 1
    },
    "The Japan Times": {
-    "seen": 40,
+    "seen": 43,
     "good": 1
    },
    "Deutsche Welle": {
@@ -8644,8 +8691,8 @@
     "good": 1
    },
    "Mongabay": {
-    "seen": 5,
-    "good": 2
+    "seen": 6,
+    "good": 3
    },
    "Naked Science": {
     "seen": 6,
@@ -8680,6 +8727,9 @@
     "posted": 1
    },
    "The Art Newspaper": {
+    "seen": 1
+   },
+   "The Verge": {
     "seen": 1
    }
   }
