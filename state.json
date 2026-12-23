@@ -3100,7 +3100,35 @@
   "https://lenta.ru/news/2026/12/23/rossiyanka-udivila-amerikanku-rasskazom-o-traditsiyah-prazdnovaniya-novogo-goda-v-sssr/",
   "https://www.abc.net.au/news/2026-12-23/jess-wilson-battle-to-pass-laws-before-christmas/107531018",
   "https://tass.ru/obschestvo/28444765",
-  "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-remember-exactly-what-someone-said-during-an-argument-years-ago-may-process-emotional-experiences-differently/articleshow/136948968.cms"
+  "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-remember-exactly-what-someone-said-during-an-argument-years-ago-may-process-emotional-experiences-differently/articleshow/136948968.cms",
+  "https://tass.ru/obschestvo/28444815",
+  "https://tass.ru/obschestvo/28444819",
+  "https://tass.ru/politika/28444809",
+  "fe6164bf082b8325d1a43ce8ebaea4d1",
+  "https://www.aljazeera.com/?t=1797995287",
+  "14829746-fe76-11f1-a9a8-73e0bf53d87d",
+  "https://tass.ru/ekonomika/28444831",
+  "https://timesofindia.indiatimes.com/world/middle-east/no-future-for-gaza-with-armed-hamas-board-of-peace-lays-down-terms-after-trump-eisenkot-talks/articleshow/136967905.cms",
+  "https://www.sports.ru/hockey/1117486879-varlamov-otrazil-17-iz-19-broskov-v-matche-s-bostonom-4-ya-pobeda-v-14.html",
+  "https://www.japantimes.co.jp/article/650663/",
+  "news717173042",
+  "https://news.mongabay.com/?p=340218",
+  "https://www.abc.net.au/news/2026-12-23/surfing-picklum-indisputable-after-latest-world-title/107531918",
+  "ad9d62a4341fbe3d3a8b5aa88b875bba",
+  "https://www.aljazeera.com/?t=1797989762",
+  "https://tass.ru/armiya-i-opk/28444797",
+  "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-december-23-2026-titan-company-infosys-avanti-feeds-best-stocks-to-buy-today/articleshow/136967706.cms",
+  "https://www.sports.ru/football/1117486882-gazizov-o-maxachkale-zhdem-budet-li-transfernyj-byudzhet-esli-ne-budet.html",
+  "https://www.japantimes.co.jp/article/650652/",
+  "news717178921",
+  "https://www.abc.net.au/news/2026-12-23/tom-gilbert-cowboys-deal-dolphins-release/107531920",
+  "2e15f7981ae73cd21f6f74c83b5a0666",
+  "https://www.aljazeera.com/?t=1797985401",
+  "https://tass.ru/ekonomika/28444787",
+  "https://timesofindia.indiatimes.com/technology/tech-news/nvidias-rating-cut-by-sp-after-the-us-house-passed-the-bill-that-targets-china-and-says-americas-enemies-should-not-get-/articleshow/136967201.cms",
+  "https://www.sports.ru/basketball/1117475791-lejkers-denver-vo-skolko-i-gde-smotret-translyacziyu-matcha-nba-2026-2.html",
+  "https://www.japantimes.co.jp/article/650649/",
+  "news717173761"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -3379,7 +3407,8 @@
   "c57e7da10ad38eee",
   "c5842c404cbc304b",
   "70f2900958a63f30",
-  "5b1f013e1b5583a5"
+  "5b1f013e1b5583a5",
+  "5dcc26a419865b34"
  ],
  "published": [
   {
@@ -5085,6 +5114,14 @@
    "score": 9.0,
    "category": "спорт",
    "at": "2026-12-23T03:02:03+00:00"
+  },
+  {
+   "title": "Ученые научились превращать нитраты из сточных вод в полезные удобрения",
+   "link": "https://phys.org/news/2026-12-metal-molecularly-catalyst-nitrate-ammonia.html",
+   "source": "Phys.org",
+   "score": 8.0,
+   "category": "наука",
+   "at": "2026-12-23T03:32:24+00:00"
   }
  ],
  "published_roots": [
@@ -7422,40 +7459,48 @@
    "пояс",
    "семь",
    "черн"
+  ],
+  [
+   "науч",
+   "нитр",
+   "поле",
+   "прев",
+   "сточ",
+   "удоб"
   ]
  ],
- "last_category": "спорт",
+ "last_category": "наука",
  "served": {
   "Smithsonian": "2026-12-22T21:31:52+00:00",
   "My Modern Met": "2026-12-22T20:31:27+00:00",
   "The Art Newspaper": "2026-12-22T19:31:39+00:00",
-  "Mongabay": "2026-12-23T03:02:00+00:00",
+  "Mongabay": "2026-12-23T03:32:23+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-22T10:31:32+00:00",
   "Colossal": "2026-12-22T19:31:39+00:00",
-  "ТАСС": "2026-12-23T03:02:00+00:00",
+  "ТАСС": "2026-12-23T03:32:23+00:00",
   "Лента.ру": "2026-12-23T03:02:00+00:00",
-  "Hi-Tech Mail": "2026-12-23T01:31:37+00:00",
-  "Спортс.ру": "2026-12-23T03:02:00+00:00",
+  "Hi-Tech Mail": "2026-12-23T03:32:23+00:00",
+  "Спортс.ру": "2026-12-23T03:32:23+00:00",
   "Reasons to be Cheerful": "2026-12-22T09:31:44+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
-  "France 24": "2026-12-23T02:31:35+00:00",
-  "Times of India": "2026-12-23T03:02:00+00:00",
-  "Phys.org": "2026-12-23T03:02:00+00:00",
+  "France 24": "2026-12-23T03:32:23+00:00",
+  "Times of India": "2026-12-23T03:32:23+00:00",
+  "Phys.org": "2026-12-23T03:32:23+00:00",
   "Medical Xpress": "2026-12-23T01:01:57+00:00",
   "Naked Science": "2026-12-22T20:01:45+00:00",
   "Good News Network": "2026-12-22T20:01:45+00:00",
   "BBC": "2026-12-22T22:01:46+00:00",
   "BBC Наука": "2026-12-23T02:01:54+00:00",
-  "Al Jazeera": "2026-12-23T02:31:35+00:00",
+  "Al Jazeera": "2026-12-23T03:32:23+00:00",
   "Deutsche Welle": "2026-12-23T01:31:37+00:00",
   "BBC Sport": "2026-12-23T02:01:54+00:00",
   "N+1": "2026-12-22T20:01:45+00:00",
   "CBC": "2026-12-23T02:01:54+00:00",
-  "ABC Australia": "2026-12-23T03:02:00+00:00",
-  "The Japan Times": "2026-12-23T03:02:00+00:00",
+  "ABC Australia": "2026-12-23T03:32:23+00:00",
+  "The Japan Times": "2026-12-23T03:32:23+00:00",
   "Africanews": "2026-12-22T22:31:36+00:00",
   "Science Daily": "2026-12-22T19:01:42+00:00",
   "NASA": "2026-12-22T23:31:29+00:00",
@@ -7630,7 +7675,7 @@
     "good": 2
    },
    "Спортс.ру": {
-    "seen": 15
+    "seen": 18
    },
    "BBC Наука": {
     "seen": 3,
@@ -7638,7 +7683,7 @@
     "posted": 1
    },
    "ТАСС": {
-    "seen": 19,
+    "seen": 22,
     "good": 3,
     "posted": 1
    },
@@ -7648,36 +7693,36 @@
     "posted": 1
    },
    "Times of India": {
-    "seen": 18,
+    "seen": 21,
     "good": 4
    },
    "Phys.org": {
-    "seen": 17,
-    "good": 8,
-    "posted": 1
+    "seen": 20,
+    "good": 10,
+    "posted": 2
    },
    "Medical Xpress": {
     "seen": 3,
     "good": 1
    },
    "Hi-Tech Mail": {
-    "seen": 7,
+    "seen": 10,
     "good": 2,
     "posted": 1
    },
    "ABC Australia": {
-    "seen": 15,
+    "seen": 17,
     "good": 1,
     "posted": 1
    },
    "Al Jazeera": {
-    "seen": 7
+    "seen": 10
    },
    "France 24": {
-    "seen": 3
+    "seen": 4
    },
    "The Japan Times": {
-    "seen": 11
+    "seen": 14
    },
    "Deutsche Welle": {
     "seen": 1
@@ -7686,8 +7731,8 @@
     "seen": 1
    },
    "Mongabay": {
-    "seen": 3,
-    "good": 1
+    "seen": 4,
+    "good": 2
    }
   }
  },

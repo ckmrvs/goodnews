@@ -1,29 +1,5 @@
 [
  {
-  "id": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo#0",
-  "title": "SpaceX completes first full recovery of Starship rocket",
-  "title_ru": "SpaceX впервые успешно вернула обе ступени ракеты Starship",
-  "post": "Во время 16-го испытательного полета компании удалось поймать верхнюю ступень системы. Это достижение стало важным этапом в разработке полностью многоразовых космических аппаратов.",
-  "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8246/live/1e373bf0-fe6e-11f1-b462-6bbda1ac84cb.jpg",
-  "link": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Наука",
-  "lang": "en",
-  "category": "космос",
-  "score": 9.0,
-  "fingerprint": "d28a7754a657b49c",
-  "roots": [
-   "spac",
-   "star",
-   "верн",
-   "впер",
-   "раке",
-   "ступ",
-   "успе"
-  ],
-  "queued_at": "2026-12-23T01:31:37+00:00"
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/us/an-idaho-firefighter-zipped-a-tortoise-named-yoda-into-his-coat-pocket-as-its-enclosure-burned-in-a-school-fire-in-2016-10-years-later-the-two-have-reunited-in-the-very-same-classroom/articleshow/136940733.cms",
   "title": "Firefighter rescued tortoise from school fire; reunites with it 10 years later",
   "title_ru": "Пожарный встретился с черепахой, которую спас из огня 10 лет назад",
@@ -390,27 +366,25 @@
   "queued_at": "2026-12-21T05:32:13+00:00"
  },
  {
-  "id": "news717172801",
-  "title": "Beyond the metal: Molecularly programmed catalyst turns nitrate into ammonia",
-  "title_ru": "Ученые научились превращать нитраты из сточных вод в полезные удобрения",
-  "post": "Ученые разработали катализатор, который превращает вредные нитраты из сточных вод в аммиак. Это позволяет очищать водоемы от загрязнений и одновременно получать ценное сырье для производства удобрений.",
-  "summary": "Nitrate pollution from intensive fertilizer use and industrial activities poses a growing threat to water quality. Yet nitrate also represents a valuable source of nitrogen: if converted into ammonia, a key ingredient in fertilizers and chemical manufacturing, it could turn an environmental liability into a useful resource. Achieving this transformation efficiently with electricity remains a major challenge.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/beyond-the-metal-a-mol.jpg",
-  "link": "https://phys.org/news/2026-12-metal-molecularly-catalyst-nitrate-ammonia.html",
-  "source": "Phys.org",
+  "id": "https://news.mongabay.com/?p=340218",
+  "title": "Former shark hunters turn frontline guardians in eastern Indonesia: Interview with Rafid Shidqi",
+  "title_ru": "Бывшие охотники на акул в Индонезии стали их защитниками",
+  "post": "В Индонезии бывшие охотники на акул переквалифицировались в защитников морской фауны. Теперь они помогают ученым отслеживать редкие виды и охранять их от браконьеров, помогая восстанавливать популяцию хищников в регионе.",
+  "summary": "COLOMBO – In the deep, current-swept straits of eastern Indonesia, protecting an elusive ocean predator begins on the shoreline. For marine conservationist Rafid Shidqi, co-founder and project leader of Thresher Shark Indonesia (TSI), safeguarding the endangered pelagic shark means rewriting the traditional conservation playbook — replacing top-down restrictions with trust, partnership, and shared stewardship. Working […]",
+  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22061041/Banner-DSC09373-768x512.jpg",
+  "link": "https://news.mongabay.com/2026/12/former-shark-hunters-turn-frontline-guardians-in-eastern-indonesia-interview-with-rafid-shidqi/",
+  "source": "Mongabay",
   "lang": "en",
-  "category": "наука",
+  "category": "животные",
   "score": 8.0,
-  "fingerprint": "5dcc26a419865b34",
+  "fingerprint": "ec1f63e1d594ec83",
   "roots": [
-   "науч",
-   "нитр",
-   "поле",
-   "прев",
-   "сточ",
-   "удоб"
+   "бывш",
+   "защи",
+   "индо",
+   "охот"
   ],
-  "queued_at": "2026-12-23T03:02:00+00:00"
+  "queued_at": "2026-12-23T03:32:23+00:00"
  },
  {
   "id": "https://timesofindia.indiatimes.com/science/archaeology/a-2600-year-old-gold-funerary-mask-found-in-a-warriors-grave-near-lake-ohrid-in-north-macedonia-is-unlike-any-found-before-decorated-with-patterns-instead-of-a-human-face-and-buried-with-a-helmet-shield-and-sword/articleshow/136929535.cms",
@@ -1720,6 +1694,53 @@
   "queued_at": "2026-12-21T04:02:31+00:00"
  },
  {
+  "id": "news717173042",
+  "title": "Aluminum catalyst builds unusually long chains in recyclable sulfur-containing plastics",
+  "title_ru": "Ученые нашли способ улучшить переработку пластика с помощью нового катализатора",
+  "post": "Немецкие исследователи разработали новый алюминиевый катализатор, позволяющий создавать более прочные и длинные полимерные цепочки. Это открытие упростит переработку серосодержащих пластиков и сделает их производство более экологичным.",
+  "summary": "Researchers at the University of Bayreuth and the Karlsruhe Institute of Technology (KIT) have discovered a way to produce sulfur-containing plastics with particularly long polymer chains using an aluminum catalyst. This makes these plastics better suited to industrially relevant processing methods. The researchers have published their findings in Angewandte Chemie.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-insights-into-the-11.jpg",
+  "link": "https://phys.org/news/2026-12-aluminum-catalyst-unusually-chains-recyclable.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "4c9ee218714a7408",
+  "roots": [
+   "ката",
+   "нашл",
+   "ново",
+   "пере",
+   "плас",
+   "помо",
+   "спос",
+   "улуч"
+  ],
+  "queued_at": "2026-12-23T03:32:23+00:00"
+ },
+ {
+  "id": "news717173761",
+  "title": "Catching viruses in the act: New method maps who infects whom in freshwater microbial communities",
+  "title_ru": "Ученые составили карту вирусных атак в пресных водоемах",
+  "post": "Исследователи из Испании и Швеции определили более 100 пар вирусов и их бактериальных хозяев. Результаты работы, опубликованные в журнале Nature Communications, помогают лучше понять устройство микромира озер.",
+  "summary": "In our lakes lies a microscopic and largely unknown battlefield, with myriads of viruses attacking and shaping the bacterial community. A Spanish-Swedish team of researchers has now provided a snapshot of who is attacking whom in a lake, linking more than 100 viruses to their bacterial hosts. The findings are published in Nature Communications.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/catching-viruses-in-th.jpg",
+  "link": "https://phys.org/news/2026-12-viruses-method-infects-freshwater-microbial.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "62f6da22d06f01b3",
+  "roots": [
+   "виру",
+   "водо",
+   "карт",
+   "прес",
+   "сост"
+  ],
+  "queued_at": "2026-12-23T03:32:23+00:00"
+ },
+ {
   "id": "https://news.mongabay.com/?p=340329",
   "title": "Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue",
   "title_ru": "В Бангладеш восстанавливается популяция горлиц после запрета на охоту",
@@ -2665,49 +2686,5 @@
    "токс"
   ],
   "queued_at": "2026-12-22T12:01:41+00:00"
- },
- {
-  "id": "news717066818",
-  "title": "Women are more resilient to age-related brain changes, study suggests",
-  "title_ru": "Женский мозг оказался более устойчив к старению",
-  "post": "Исследователи из Питтсбурга выяснили, что женский мозг обладает большей устойчивостью к возрастным изменениям. Это открытие может помочь в разработке новых методов ранней диагностики и поддержки пациентов с болезнью Альцгеймера.",
-  "summary": "Women are twice as likely to develop Alzheimer's disease compared to men, but emerging evidence suggests that women are less impacted by early pathological changes in the brain, potentially delaying diagnosis and care. Findings from researchers at the University of Pittsburgh, published in Alzheimer's & Dementia, offer new insights into how pathological burden impacts cognitive function and how gender may influence cognitive decline.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2022/old-couple-1.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-women-resilient-age-brain.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "2854489d9ae0e939",
-  "roots": [
-   "боле",
-   "женс",
-   "оказ",
-   "стар",
-   "усто"
-  ],
-  "queued_at": "2026-12-22T12:01:41+00:00"
- },
- {
-  "id": "dataobject_161825",
-  "title": "Hera closes in on worldlet in motion",
-  "title_ru": "Миссия Hera сделала детальные снимки астероидов",
-  "post": "Европейский аппарат Hera приблизился к астероидам Дидим и Диморф. Это позволило получить самые четкие на сегодняшний день изображения небесных тел, что поможет в изучении методов защиты Земли от астероидной опасности.",
-  "summary": "The European Space Agency’s Hera mission for planetary defence has moved closer to its target asteroids, providing the most detailed view yet of Didymos and Dimorphos.",
-  "image": "https://media.esa.int/global/public/common/misc/2026/12/403187/image-thumb__403187__fit_large/ds9-dec17.eeb1abdb.webp",
-  "link": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion",
-  "source": "ESA",
-  "lang": "en",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "86af116f414f5e02",
-  "roots": [
-   "асте",
-   "дета",
-   "мисс",
-   "сдел",
-   "сним"
-  ],
-  "queued_at": "2026-12-22T11:31:30+00:00"
  }
 ]
