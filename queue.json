@@ -235,31 +235,6 @@
   "checked": true
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=244952",
-  "title": "Congress Clears Way for Pet Shelters to Receive Donations That Would Otherwise Be Thrown Out",
-  "title_ru": "В США разрешили передавать приютам товары с истекающим сроком годности",
-  "post": "Новый федеральный закон защищает бизнес от юридической ответственности при пожертвовании кормов и аксессуаров. Это позволит компаниям направлять излишки продукции на помощь животным вместо утилизации.",
-  "summary": "Animal shelters are celebrating the passage of a bill that clears legal hurdles to donating pet food and other supplies. The federal law will guarantee liability protections for those looking to make good faith donations of expired or second hand products, and will particularly empower large businesses to divert expired goods to those in need. […] The post Congress Clears Way for Pet Shelters to Receive Donations That Would Otherwise Be Thrown Out appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
-  "source": "Good News Network Животные",
-  "lang": "en",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "ef74463162b48df5",
-  "roots": [
-   "годн",
-   "исте",
-   "пере",
-   "прию",
-   "разр",
-   "срок",
-   "това"
-  ],
-  "queued_at": "2026-12-22T09:31:44+00:00",
-  "checked": true
- },
- {
   "id": "https://www.goodnewsnetwork.org/?p=245145",
   "title": "Singing Amazon Driver Receives More than $5,000 After Viral Video",
   "title_ru": "Поющий курьер получил поддержку от незнакомцев после вирусного видео",
@@ -2799,6 +2774,50 @@
    "хира"
   ],
   "queued_at": "2026-12-23T15:46:14+00:00",
+  "checked": true
+ },
+ {
+  "id": "news717263461",
+  "title": "Experimental vaccine shows promise in protecting against stomach cancer",
+  "title_ru": "Создана экспериментальная вакцина против рака желудка",
+  "post": "Шведские ученые разработали экспериментальную вакцину, которая учит иммунную систему распознавать и уничтожать бактерии, провоцирующие развитие рака желудка. Эффективность препарата уже подтверждена в ходе испытаний на мышах.",
+  "summary": "Researchers at Umeå University in Sweden have discovered how the immune system can naturally protect the stomach against harmful bacteria. Building on this discovery, they have developed a vaccine that successfully prevents stomach cancer in mice.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-vaccine-shows-prom.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-experimental-vaccine-stomach-cancer.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "c3066db88684fd26",
+  "roots": [
+   "вакц",
+   "желу",
+   "прот",
+   "созд"
+  ],
+  "queued_at": "2026-12-23T22:31:38+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-24/tasmania-prize-papers-project-convict-letters/107500832",
+  "title": "Letters seized at sea reveal the voices of Australia's early convicts",
+  "title_ru": "Найдены письма первых каторжников Австралии",
+  "post": "Найденные в море письма каторжников, отправленных в Австралию в начале XIX века, помогают историкам восстановить судьбы людей того времени. Сейчас эксперты ищут потомков авторов этих посланий.",
+  "summary": "For the descendants of the HMS Calcutta, the letters offer a glimpse into the lives, hopes and fears of their ancestors. A German historian is now working to trace more families connected to the historic voyage.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/965e57d6e95c8e012615a078a602b5be?impolicy=wcms_crop_resize&cropH=1809&cropW=3216&xPos=0&yPos=740&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-24/tasmania-prize-papers-project-convict-letters/107500832",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "0d759d979f3fa111",
+  "roots": [
+   "авст",
+   "като",
+   "найд",
+   "пись"
+  ],
+  "queued_at": "2026-12-23T22:31:38+00:00",
   "checked": true
  }
 ]

@@ -4221,7 +4221,34 @@
   "https://www.sports.ru/football/1117490266-arteta-o-vozvrashhenii-saka-ne-budem-toropitsya-xotim-minimizirovat-ly.html",
   "https://www.bbc.co.uk/sport/cycling/articles/cwj335jrg6zko#3",
   "https://timesofindia.indiatimes.com/india/ed-searches-homes-of-punjab-cm-bhagwant-manns-relatives/articleshow/136996183.cms",
-  "https://tass.ru/mezhdunarodnaya-panorama/28448511"
+  "https://tass.ru/mezhdunarodnaya-panorama/28448511",
+  "https://tass.ru/proisshestviya/28448589",
+  "https://www.sports.ru/football/1117490438-advokaty-promesa-o-prigovore-esli-by-kvinsi-skazal-chto-byl-glavnym-v-.html",
+  "https://www.sports.ru/handball/1117490481-raspisanie-i-rezultaty-1-8-finala-kubka-rossii-po-gandbolu-sredi-muzhc.html",
+  "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo#3",
+  "https://www.bbc.co.uk/news/articles/ckgjj77x61neo#0",
+  "http://www.africanews.com/2026/12/23/baboon-influx-fuels-human-wildlife-conflict-in-southern-ethiopian-city/",
+  "4563c4536ec648246d3b50b079e0ca43",
+  "https://www.theverge.com/?p=1062395",
+  "https://timesofindia.indiatimes.com/india/lakshadweep-cargo-crisis-priyanka-asks-centre-to-intervene/articleshow/136998524.cms",
+  "news717263461",
+  "https://www.aljazeera.com/?t=1798062716",
+  "https://tass.ru/mezhdunarodnaya-panorama/28448475",
+  "https://www.abc.net.au/news/2026-12-24/vietnam-lobster-growth-australian-fishers-investigating/107529638",
+  "news717258445",
+  "https://lenta.ru/news/2026/12/24/doch-dzhonni-deppa-bez-byustgaltera-snyalas-dlya-glyantsa/",
+  "https://www.sports.ru/hockey/1117490452-legare-o-samom-slozhnom-sopernike-v-kxl-lokomotiv-samyj-interesnyj-avt.html",
+  "https://www.bbc.co.uk/sport/darts/articles/c8g44q77q4p5o#5",
+  "6c0b9455ea29616a097ff8c0464ed18c",
+  "https://timesofindia.indiatimes.com/india/chinakuri-blast-puts-spotlight-on-safety-gaps-in-coal-mines/articleshow/136997153.cms",
+  "news717253704",
+  "https://www.aljazeera.com/?t=1798060509",
+  "https://tass.ru/obschestvo/28448395",
+  "https://www.abc.net.au/news/2026-12-24/tasmania-prize-papers-project-convict-letters/107500832",
+  "news717261380",
+  "https://lenta.ru/news/2026/12/24/prezident-polshi-potreboval-vernut-pugovitsu/",
+  "https://www.sports.ru/football/1117490321-andrej-santos-xudshij-transfer-v-apl-po-versii-daily-mail-barkolya-2-j.html",
+  "https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o#5"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -4537,7 +4564,8 @@
   "b50b1bfa012415d8",
   "dacacf3ec90875e2",
   "4a5db13bb291da2f",
-  "416c7aeeae2bc433"
+  "416c7aeeae2bc433",
+  "ef74463162b48df5"
  ],
  "published": [
   {
@@ -6793,6 +6821,15 @@
    "score": 8.0,
    "category": "наука",
    "at": "2026-12-23T22:01:43+00:00"
+  },
+  {
+   "title": "В США разрешили передавать приютам товары с истекающим сроком годности",
+   "post": "Новый федеральный закон защищает бизнес от юридической ответственности при пожертвовании кормов и аксессуаров. Это позволит компаниям направлять излишки продукции на помощь животным вместо утилизации.",
+   "link": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
+   "source": "Good News Network Животные",
+   "score": 9.0,
+   "category": "общество",
+   "at": "2026-12-23T22:31:42+00:00"
   }
  ],
  "published_roots": [
@@ -9412,9 +9449,18 @@
    "маке",
    "маск",
    "нашл"
+  ],
+  [
+   "годн",
+   "исте",
+   "пере",
+   "прию",
+   "разр",
+   "срок",
+   "това"
   ]
  ],
- "last_category": "наука",
+ "last_category": "общество",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-23T20:31:45+00:00",
@@ -9424,33 +9470,33 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-23T09:32:44+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-23T22:01:40+00:00",
-  "Лента.ру": "2026-12-23T22:01:40+00:00",
-  "Hi-Tech Mail": "2026-12-23T21:02:27+00:00",
-  "Спортс.ру": "2026-12-23T22:01:40+00:00",
+  "ТАСС": "2026-12-23T22:31:38+00:00",
+  "Лента.ру": "2026-12-23T22:31:38+00:00",
+  "Hi-Tech Mail": "2026-12-23T22:31:38+00:00",
+  "Спортс.ру": "2026-12-23T22:31:38+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-23T21:31:27+00:00",
-  "Times of India": "2026-12-23T22:01:40+00:00",
-  "Phys.org": "2026-12-23T22:01:40+00:00",
-  "Medical Xpress": "2026-12-23T22:01:40+00:00",
+  "Times of India": "2026-12-23T22:31:38+00:00",
+  "Phys.org": "2026-12-23T22:31:38+00:00",
+  "Medical Xpress": "2026-12-23T22:31:38+00:00",
   "Naked Science": "2026-12-23T15:02:02+00:00",
   "Good News Network": "2026-12-23T20:01:49+00:00",
-  "BBC": "2026-12-23T17:16:46+00:00",
+  "BBC": "2026-12-23T22:31:38+00:00",
   "BBC Наука": "2026-12-23T22:01:40+00:00",
-  "Al Jazeera": "2026-12-23T22:01:40+00:00",
+  "Al Jazeera": "2026-12-23T22:31:38+00:00",
   "Deutsche Welle": "2026-12-23T22:01:40+00:00",
-  "BBC Sport": "2026-12-23T22:01:40+00:00",
+  "BBC Sport": "2026-12-23T22:31:38+00:00",
   "N+1": "2026-12-23T16:46:16+00:00",
   "CBC": "2026-12-23T21:31:27+00:00",
-  "ABC Australia": "2026-12-23T22:01:40+00:00",
+  "ABC Australia": "2026-12-23T22:31:38+00:00",
   "The Japan Times": "2026-12-23T12:01:45+00:00",
-  "Africanews": "2026-12-23T20:31:45+00:00",
+  "Africanews": "2026-12-23T22:31:38+00:00",
   "Science Daily": "2026-12-23T19:01:48+00:00",
   "NASA": "2026-12-23T17:16:46+00:00",
   "Space.com": "2026-12-23T19:01:48+00:00",
-  "The Verge": "2026-12-23T21:31:27+00:00",
+  "The Verge": "2026-12-23T22:31:38+00:00",
   "Science Daily Здоровье": "2026-12-23T18:31:34+00:00"
  },
  "stats": {
@@ -9616,12 +9662,12 @@
   },
   "2026-12-23": {
    "BBC Sport": {
-    "seen": 77,
+    "seen": 80,
     "good": 3,
     "posted": 1
    },
    "Спортс.ру": {
-    "seen": 118,
+    "seen": 121,
     "good": 3,
     "posted": 2
    },
@@ -9631,42 +9677,42 @@
     "posted": 3
    },
    "ТАСС": {
-    "seen": 119,
+    "seen": 121,
     "good": 25,
     "posted": 5
    },
    "Лента.ру": {
-    "seen": 107,
+    "seen": 109,
     "good": 4,
     "posted": 2
    },
    "Times of India": {
-    "seen": 117,
+    "seen": 119,
     "good": 20,
     "posted": 9
    },
    "Phys.org": {
-    "seen": 67,
+    "seen": 69,
     "good": 24,
     "posted": 3
    },
    "Medical Xpress": {
-    "seen": 42,
-    "good": 19,
+    "seen": 44,
+    "good": 20,
     "posted": 1
    },
    "Hi-Tech Mail": {
-    "seen": 79,
+    "seen": 81,
     "good": 25,
     "posted": 4
    },
    "ABC Australia": {
-    "seen": 53,
-    "good": 3,
+    "seen": 55,
+    "good": 4,
     "posted": 3
    },
    "Al Jazeera": {
-    "seen": 63,
+    "seen": 65,
     "good": 3
    },
    "France 24": {
@@ -9699,7 +9745,7 @@
     "good": 2
    },
    "BBC": {
-    "seen": 21,
+    "seen": 22,
     "good": 1
    },
    "NASA": {
@@ -9713,7 +9759,7 @@
     "good": 3
    },
    "Africanews": {
-    "seen": 14,
+    "seen": 15,
     "good": 1
    },
    "Reasons to be Cheerful": {
@@ -9731,7 +9777,7 @@
     "seen": 2
    },
    "The Verge": {
-    "seen": 13
+    "seen": 14
    },
    "Space.com": {
     "seen": 8,
@@ -9755,6 +9801,9 @@
    "Science Daily Здоровье": {
     "seen": 3,
     "good": 3
+   },
+   "Good News Network Животные": {
+    "posted": 1
    }
   }
  },
