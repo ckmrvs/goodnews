@@ -4051,7 +4051,36 @@
   "https://lenta.ru/news/2026/12/23/raskryty-plany-vsu-na-prazdnichnoe-peremirie/",
   "https://www.aljazeera.com/?t=1798024425",
   "https://www.abc.net.au/news/2026-12-24/russia-ukraine-war-maps-show-putins-advances-going-backwards/107429058",
-  "news717251483"
+  "news717251483",
+  "https://www.aljazeera.com/?t=1798051473",
+  "https://timesofindia.indiatimes.com/world/uk/uk-grooming-gangs-forced-children-to-undergo-abortions-dig-their-graves-report/articleshow/136977530.cms",
+  "https://www.sports.ru/football/1117489673-bulykin-o-prigovore-promesu-modzhno-bylo-ne-uezzhat-iz-rossii-bylo-by-.html",
+  "https://mymodernmet.com/?p=866802",
+  "https://www.smithsonianmag.com/smart-news/czech-painter-alphonse-mucha-slav-epic-shows-the-history-and-mythology-of-a-people-after-a-century-his-20-grand-canvases-are-finally-getting-a-permanent-home-in-prague-180990110/",
+  "https://www.sports.ru/figure-skating/1117489724-ignatov-stal-samymi-proveryaemym-rusada-figuristom-s-nachala-2026-goda.html",
+  "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o#3",
+  "https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-rdf",
+  "9.7473429",
+  "news717248041",
+  "https://timesofindia.indiatimes.com/world/canada/a-student-began-experimenting-with-seaweed-in-kitchen-his-canadian-startup-now-has-20-million-in-potential-orders-for-its-plastic-alternative/articleshow/136984398.cms",
+  "https://tass.ru/ekonomika/28448381",
+  "https://www.abc.net.au/news/2026-12-24/victoria-dereel-bushfire-south-ballarat-home-saved/107532402",
+  "news717247623",
+  "https://lenta.ru/news/2026/12/23/nazvana-prichina-sryva-plana-vsu-po-krymskomu-mostu/",
+  "https://www.aljazeera.com/?t=1798052819",
+  "ca7bd30c-ff00-11f1-bb6d-d744354a8edc",
+  "https://www.sports.ru/football/1117489680-milanu-interesny-arauxo-i-inasiu-iz-sportinga-oboix-mozhno-kupit-za-90.html",
+  "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo#8",
+  "news717248957",
+  "https://timesofindia.indiatimes.com/world/us/the-owners-of-41-california-condos-paid-to-use-shared-facilities-for-over-a-decade-before-the-hoa-sought-1-49-million-for-repairs-and-upkeep-appeals-judges-have-now-upheld-a-temporary-block-on-the-charge/articleshow/136990176.cms",
+  "https://tass.ru/nauka/28448305",
+  "https://www.abc.net.au/news/2026-12-24/how-long-can-party-food-stay-out-unrefridgerated/107402792",
+  "news717246859",
+  "https://lenta.ru/news/2026/12/23/putin-vyskazalsya-o-stabilnosti-v-rossii/",
+  "https://www.aljazeera.com/?t=1798050209",
+  "fdfd1bc8-fef6-11f1-b956-bf5eecb10a20",
+  "https://www.sports.ru/basketball/1117489726-miluoki-nanyal-kompaniyu-dlya-poiska-novogo-generalnogo-menedzhera.html",
+  "https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo#5"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -4361,7 +4390,8 @@
   "7a823a30f36b8cad",
   "436a78a38880eba1",
   "afc6240fc1fc89a8",
-  "dfda717e1ebc9a1e"
+  "dfda717e1ebc9a1e",
+  "efc767a646dc6aad"
  ],
  "published": [
   {
@@ -6563,6 +6593,15 @@
    "score": 9.0,
    "category": "животные",
    "at": "2026-12-23T19:01:52+00:00"
+  },
+  {
+   "title": "Студент превратил домашние опыты с водорослями в многомиллионный бизнес",
+   "post": "Студент, начавший эксперименты с морскими водорослями на собственной кухне, получил заказы на 20 миллионов долларов. Его разработка привлекла внимание канадской компании, которая планирует использовать экологичный материал в промышленных масштабах.",
+   "link": "https://timesofindia.indiatimes.com/world/canada/a-student-began-experimenting-with-seaweed-in-kitchen-his-canadian-startup-now-has-20-million-in-potential-orders-for-its-plastic-alternative/articleshow/136984398.cms",
+   "source": "Times of India",
+   "score": 8.0,
+   "category": "технологии",
+   "at": "2026-12-23T19:31:33+00:00"
   }
  ],
  "published_roots": [
@@ -9134,11 +9173,20 @@
    "осир",
    "слон",
    "стад"
+  ],
+  [
+   "бизн",
+   "водо",
+   "дома",
+   "мног",
+   "опыт",
+   "прев",
+   "студ"
   ]
  ],
- "last_category": "животные",
+ "last_category": "технологии",
  "served": {
-  "Smithsonian": "2026-12-23T16:46:16+00:00",
+  "Smithsonian": "2026-12-23T19:31:29+00:00",
   "My Modern Met": "2026-12-23T18:31:34+00:00",
   "The Art Newspaper": "2026-12-23T10:31:31+00:00",
   "Mongabay": "2026-12-23T16:16:11+00:00",
@@ -9146,27 +9194,27 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-23T09:32:44+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-23T19:01:48+00:00",
-  "Лента.ру": "2026-12-23T19:01:48+00:00",
+  "ТАСС": "2026-12-23T19:31:29+00:00",
+  "Лента.ру": "2026-12-23T19:31:29+00:00",
   "Hi-Tech Mail": "2026-12-23T19:01:48+00:00",
-  "Спортс.ру": "2026-12-23T19:01:48+00:00",
+  "Спортс.ру": "2026-12-23T19:31:29+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
-  "France 24": "2026-12-23T19:01:48+00:00",
-  "Times of India": "2026-12-23T19:01:48+00:00",
-  "Phys.org": "2026-12-23T19:01:48+00:00",
-  "Medical Xpress": "2026-12-23T19:01:48+00:00",
+  "France 24": "2026-12-23T19:31:29+00:00",
+  "Times of India": "2026-12-23T19:31:29+00:00",
+  "Phys.org": "2026-12-23T19:31:29+00:00",
+  "Medical Xpress": "2026-12-23T19:31:29+00:00",
   "Naked Science": "2026-12-23T15:02:02+00:00",
   "Good News Network": "2026-12-23T16:16:11+00:00",
   "BBC": "2026-12-23T17:16:46+00:00",
   "BBC Наука": "2026-12-23T06:33:00+00:00",
-  "Al Jazeera": "2026-12-23T19:01:48+00:00",
-  "Deutsche Welle": "2026-12-23T18:01:51+00:00",
-  "BBC Sport": "2026-12-23T19:01:48+00:00",
+  "Al Jazeera": "2026-12-23T19:31:29+00:00",
+  "Deutsche Welle": "2026-12-23T19:31:29+00:00",
+  "BBC Sport": "2026-12-23T19:31:29+00:00",
   "N+1": "2026-12-23T16:46:16+00:00",
-  "CBC": "2026-12-23T18:31:34+00:00",
-  "ABC Australia": "2026-12-23T19:01:48+00:00",
+  "CBC": "2026-12-23T19:31:29+00:00",
+  "ABC Australia": "2026-12-23T19:31:29+00:00",
   "The Japan Times": "2026-12-23T12:01:45+00:00",
   "Africanews": "2026-12-23T19:01:48+00:00",
   "Science Daily": "2026-12-23T19:01:48+00:00",
@@ -9338,11 +9386,11 @@
   },
   "2026-12-23": {
    "BBC Sport": {
-    "seen": 61,
+    "seen": 64,
     "good": 3
    },
    "Спортс.ру": {
-    "seen": 102,
+    "seen": 105,
     "good": 3,
     "posted": 2
    },
@@ -9352,28 +9400,28 @@
     "posted": 3
    },
    "ТАСС": {
-    "seen": 105,
+    "seen": 107,
     "good": 22,
     "posted": 5
    },
    "Лента.ру": {
-    "seen": 96,
+    "seen": 98,
     "good": 4,
     "posted": 2
    },
    "Times of India": {
-    "seen": 101,
-    "good": 18,
-    "posted": 7
+    "seen": 103,
+    "good": 19,
+    "posted": 8
    },
    "Phys.org": {
-    "seen": 53,
+    "seen": 55,
     "good": 22,
     "posted": 3
    },
    "Medical Xpress": {
-    "seen": 29,
-    "good": 11
+    "seen": 31,
+    "good": 12
    },
    "Hi-Tech Mail": {
     "seen": 70,
@@ -9381,16 +9429,16 @@
     "posted": 4
    },
    "ABC Australia": {
-    "seen": 40,
+    "seen": 42,
     "good": 3,
     "posted": 3
    },
    "Al Jazeera": {
-    "seen": 51,
-    "good": 2
+    "seen": 53,
+    "good": 3
    },
    "France 24": {
-    "seen": 23,
+    "seen": 25,
     "good": 2
    },
    "The Japan Times": {
@@ -9398,11 +9446,11 @@
     "good": 1
    },
    "Deutsche Welle": {
-    "seen": 18,
+    "seen": 19,
     "good": 1
    },
    "CBC": {
-    "seen": 4,
+    "seen": 5,
     "good": 1
    },
    "Mongabay": {
@@ -9458,7 +9506,7 @@
     "good": 2
    },
    "Smithsonian": {
-    "seen": 7,
+    "seen": 8,
     "good": 1,
     "posted": 1
    },

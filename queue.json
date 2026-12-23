@@ -1976,6 +1976,53 @@
   "checked": true
  },
  {
+  "id": "news717246859",
+  "title": "The right neighborhood landscape may protect your brain health",
+  "title_ru": "Зеленые районы помогают сохранить здоровье мозга в старости",
+  "post": "Исследователи из Мичиганского университета выяснили, что жизнь в озелененных районах с развитой инфраструктурой положительно влияет на здоровье мозга пожилых людей. Доступ к паркам и удобствам помогает поддерживать когнитивные функции лучше, чем жизнь в мегаполисах или глуши.",
+  "summary": "Older adults who live in neighborhoods that combine substantial greenery with nearby amenities may experience better brain health than those who live in predominantly urban or very rural areas, say University of Michigan researchers.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/green-neighborhood.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-neighborhood-landscape-brain-health.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "950c5dee569960ce",
+  "roots": [
+   "здор",
+   "зеле",
+   "мозг",
+   "помо",
+   "райо",
+   "сохр",
+   "стар"
+  ],
+  "queued_at": "2026-12-23T19:31:29+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.aljazeera.com/?t=1798050209",
+  "title": "England’s Ollie Robinson named cricket’s world number one Test bowler",
+  "title_ru": "Олли Робинсон стал лучшим боулером мира в крикете",
+  "post": "Английский боулер Олли Робинсон возглавил мировой рейтинг в тестовом крикете. Спортсмен назвал свое достижение сюрреалистичным, отметив, что путь к первой строчке был непростым и потребовал полной самоотдачи.",
+  "summary": "England seamer Ollie Robinson says his rise to top of Test bowling ranking, replacing Mitchell Starc, is 'surreal'.",
+  "image": "",
+  "link": "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss",
+  "source": "Al Jazeera",
+  "lang": "en",
+  "category": "спорт",
+  "score": 7.0,
+  "fingerprint": "ef9e94c06af9a5a8",
+  "roots": [
+   "боул",
+   "крик",
+   "лучш",
+   "роби"
+  ],
+  "queued_at": "2026-12-23T19:31:29+00:00",
+  "checked": true
+ },
+ {
   "id": "news717247923",
   "title": "Quantum interface links more than 100 atoms to one optical fiber while keeping each accessible",
   "title_ru": "Создан квантовый интерфейс для связи 100 атомов с оптоволокном",
@@ -2767,54 +2814,6 @@
    "созд"
   ],
   "queued_at": "2026-12-23T12:01:45+00:00",
-  "checked": true
- },
- {
-  "id": "https://timesofindia.indiatimes.com/world/uk/a-500-year-old-gold-pomander-that-could-be-worth-more-than-50000-was-found-in-hampshire-field-once-used-by-henry-viii-for-hunting-by-3-metal-detectorists-in-3-pieces-lying-20-yards-apart/articleshow/136980022.cms",
-  "title": "500-year-old gold pomander found in Henry VIII's hunting grounds may top £50k",
-  "title_ru": "В Англии нашли золотой флакон для духов эпохи Тюдоров",
-  "post": "Металлоискатели обнаружили в Англии золотой флакон для духов XVI века. Уникальный предмет, принадлежавший эпохе Тюдоров, был найден по частям и восстановлен экспертами, оценившими его историческую ценность.",
-  "summary": "Three metal detectorists in Hampshire uncovered a Tudor-era gold pomander while searching a field with permission. They found it in separate pieces and assembled them after noticing its unusual weight and ornate design. Experts say it was a rare perfume holder used by wealthy people to release fragrance. Possibly solid gold, it may be worth over $50,000. Reported to authorities, it was sent to the British Museum for examination.",
-  "image": "https://static.toiimg.com/photo/msid-136980092,imgsize-1091509.cms",
-  "link": "https://timesofindia.indiatimes.com/world/uk/a-500-year-old-gold-pomander-that-could-be-worth-more-than-50000-was-found-in-hampshire-field-once-used-by-henry-viii-for-hunting-by-3-metal-detectorists-in-3-pieces-lying-20-yards-apart/articleshow/136980022.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "1bb83a0902ec32e9",
-  "roots": [
-   "англ",
-   "духо",
-   "золо",
-   "нашл",
-   "тюдо",
-   "флак",
-   "эпох"
-  ],
-  "queued_at": "2026-12-23T12:01:45+00:00",
-  "checked": true
- },
- {
-  "id": "40c6574dc6d2399d4238e4b288d5577a",
-  "title": "Нейросети приспособили для ремонта старых машин",
-  "title_ru": "Нейросеть помогла отремонтировать ретро-автомобиль",
-  "post": "Владелец ретро-автомобиля Pontiac 1964 года использовал нейросеть для создания прибора, который помог настроить карбюраторный двигатель. Искусственный интеллект спроектировал электронную плату, решив проблему с работой мотора.",
-  "summary": "Программист хотел выяснить, почему его Pontiac Tempest 1964 года дергается при трогании с места. Электронную плату для прибора CarbScope спроектировала сама нейросеть. Владелец Pontiac Tempest 1964 года с помощью нейросети Claude от компании Anthropic разработал прибор для настройки карбюраторных двигателей. Устройство получило название CarbScope. Электронную плату для него спроектировала сама нейросеть, пишет The Drive. Автор проекта — программист с 30-летним стажем. Он взялся за разработку, чтобы разобраться, почему его Pontiac дергается при трогании с места. Под капотом автомобиля стоит двигатель V8 объемом 326 кубических дюймов с двухкамерным карбюратором Rochester 2GC. Во время поездки CarbScope снимает показания 25 раз в секунду. Прибор отслеживает соотношение воздуха и топлива в смеси, обороты двигателя, разрежение во впускном коллекторе и напряжение аккумулятора. По этим данным можно увидеть, в какой момент в смеси оказывается слишком много или слишком мало топлива. С учетом симптомов CarbScope подсказывает, что проверить и как скорректировать настройки. По мнению автора The Drive, такие инструменты могут помочь сохранить навыки обслуживания старых автомобилей. Он приводит в пример музей классических машин в штате Огайо, который закрылся из-за того, что поблизости не осталось специалистов по карбюраторам. С подсказками нейросети владельцы смогут сами освоить настройку карбюраторов и в дальнейшем применять полученные знания при других поломках, считает автор.",
-  "image": "https://resizer.mail.ru/p/a9dff1c8-290d-5d54-868a-34fa4574ead2/AQAK4I1zJWnIyGJLpXG3x-KsxSwGIKddRP3UAbJiG2ZCTi_4XlaJxPe2ZoicxpNpDTjYx6zwA93VXphofMBS94iWJ8A.png",
-  "link": "https://hi-tech.mail.ru/news/164365-vladelets-pontiac-s-pomoschyu-claude-sozdal-pribor-dlya/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "db381c72b8661360",
-  "roots": [
-   "авто",
-   "нейр",
-   "отре",
-   "помо",
-   "ретр"
-  ],
-  "queued_at": "2026-12-23T11:31:37+00:00",
   "checked": true
  }
 ]

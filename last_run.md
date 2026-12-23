@@ -1,21 +1,20 @@
-# Последний запуск — 23.12.2026 22:01 МСК
+# Последний запуск — 23.12.2026 22:31 МСК
 
-- собрано свежих новостей: 919
-- отсеяно: уже видели — 517, стоп-слово — 3, дубль — 12
-- дошло до оценки: 387
+- собрано свежих новостей: 913
+- отсеяно: уже видели — 545, стоп-слово — 4, дубль — 17
+- дошло до оценки: 347
 - модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 1 из 1
 - добавлено в очередь: 3
 - опубликовано: 1, осталось в запасе: 119
 
 ## Что опубликовано
 
-- **Ученые воссоединили осиротевшего слоненка с его стадом** (Science Daily, животные) — категория «животные» по очереди
-- картинка: 1920×1080
+- **Студент превратил домашние опыты с водорослями в многомиллионный бизнес** (Times of India, технологии) — категория «технологии» по очереди
+- картинка: 1280×720
 
 ## Запас по категориям
 
-медицина — 35, общество — 32, космос — 13, наука — 11, животные — 10, технологии — 8, природа — 8, спорт — 2
+медицина — 36, общество — 32, космос — 13, животные — 10, наука — 10, природа — 8, технологии — 7, спорт — 3
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -68,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 10 | Kenya declared Ebola-free after 42 days with no new infections | Africanews | Отличная новость о победе над опасной болезнью. |
-| 8 | Molecular switch helps explain how lung arteries narrow in a form of pulmonary hypert | Medical Xpress | Медицинское открытие, дающее надежду на лечение болезни. |
-| 7 | Quantum interface links more than 100 atoms to one optical fiber while keeping each a | Phys.org | Важное технологическое достижение в области квантовых сетей. |
-| 7 | Exercise does not cause atrial fibrillation in men, study shows | Medical Xpress | Хорошая новость для здоровья, опровергающая миф. |
-| 6 | A simpler route to polymers that change color under mechanical force | Phys.org | Интересное технологическое изобретение. |
-| 5 | Firefighter & guide-dog raiser Soutar battles through | BBC Sport | Рядовая спортивная новость, не является выдающимся событием. |
-| 4 | You have heard of Paris, but what about France's new third most populous city Toulous | France 24 | Нейтральная статистическая новость о демографии города. |
-| 4 | A bizarre contagious cancer is spreading from fish to fish | Science Daily | Научное наблюдение за болезнью, не является радостной новостью. |
-| 3 | 'Avengers: Doomsday' mid-credits and post-credits scenes explained | Space.com | Кликбейт и обсуждение киноконтента, не является хорошей новостью. |
-| 3 | The Kobo Libra Colour is a great Kindle alternative that’s $30 off today | The Verge | Рекламная новость о скидках на гаджеты. |
-| 3 | В интернете ежедневно голосуют, какую страну стереть с карты мира. Кто выбыл 23 декаб | Hi-Tech Mail | Развлекательная вирусная игра, не является хорошей новостью. |
-| 3 | Illicit tobacco shutdown powers used for first time in Tasmania | ABC Australia | Административная мера, не является хорошей новостью. |
-| 3 | Ученые обнаружили скрытую опасность некоторых подарков | Hi-Tech Mail | Предупреждение, не является хорошей новостью. |
-| 3 | Solar at Rs 5, grid at Rs 9: The hidden catch Maharashtra's industries cannot ignore  | Times of India | Экономическая аналитика, не является хорошей новостью. |
-| 2 | Фетисов о переносе ЧМ из Германии: «А куда в Азию переносить? ИИХФ должна просчитыват | Спортс.ру | Политика и спорт в контексте конфликта, не является хорошей новостью. |
-| 2 | BJP eyes coalition in 3 Ladakh councils, claims independents’ support | Times of India | Политическая новость, не является хорошей новостью. |
-| 2 | Путин поблагодарил крупный бизнес за неформальную поддержку финансовой системы | ТАСС | Политика и бизнес-отношения, не является хорошей новостью. |
-| 2 | Президент Путин вручил Баскову орден | Лента.ру | Светская хроника, не является хорошей новостью. |
-| 2 | IBU ban on Russian athletes remains in place after CAS ruling | Al Jazeera | Спорт в контексте политического конфликта. |
-| 2 | Порье объяснил обвинения Конора в том, что жена Дастина писала ему: «Она связывалась  | Спортс.ру | Скандал, личные разборки, не является хорошей новостью. |
-| 2 | Palmer's mansion burgled during Chelsea match | BBC Sport | Криминальная хроника, не является хорошей новостью. |
-| 2 | Басков заявил, что горд получить государственную награду от президента | ТАСС | Светская хроника, не является хорошей новостью. |
-| 2 | Раскрыты планы ВСУ на праздничное перемирие | Лента.ру | Военная тема, не является хорошей новостью. |
-| 2 | Did Anglo American bosses hide the cause of Chile’s toxic river spill? | Al Jazeera | Экологическая катастрофа и уголовное дело. |
-| 2 | These maps show Putin may be wrong about Russia winning Ukraine war | ABC Australia | Военная тема, не является хорошей новостью. |
+| 8 | Student tested seaweed in kitchen; Canadian firm has $20m in potential orders | Times of India | Успех студенческой разработки, экологическая польза. |
+| 7 | The right neighborhood landscape may protect your brain health | Medical Xpress | Полезное открытие для здоровья мозга. |
+| 7 | England’s Ollie Robinson named cricket’s world number one Test bowler | Al Jazeera | Спортивное достижение, успех атлета. |
+| 6 | Exploring the epigenetic mechanisms behind HTLV-1-associated inflammation | Medical Xpress | Медицинское исследование, потенциал для лечения воспалений. |
+| 5 | Czech Painter Alphonse Mucha's 'Slav Epic' Shows the History and Mythology of a Peopl | Smithsonian | Культурная новость, но процесс растянется на годы, нет события прямо сейчас. |
+| 5 | Camp dels Ninots reveals how European ecosystems changed during a period of global wa | Phys.org | Научное исследование, любопытно, но не радостно. |
+| 5 | Ковальчук: реактор ПИК позволит России создавать новые вакцины | ТАСС | Технологическое развитие, но без конкретного результата. |
+| 4 | Personal and political context incites young people to become activists, according to | Phys.org | Социологическое исследование, нейтрально. |
+| 3 | Ronaldo scores 992nd goal as Al-Nassr win Super Cup | BBC Sport | Рядовая спортивная новость, статистика голов. |
+| 3 | «Милану» интересны Араухо и Инасиу из «Спортинга». Обоих можно купить за 90 млн евро  | Спортс.ру | Трансферные слухи, спорт. |
+| 3 | The two-hour and four-hour rule on leaving food out at a party | ABC Australia | Инструкция, предупреждение. |
+| 3 | «Милуоки» нанял компанию для поиска нового генерального менеджера | Спортс.ру | Корпоративная новость, спорт. |
+| 2 | Игнатов стал самым проверяемым РУСАДА фигуристом с начала 2026 года | Спортс.ру | Спортивная статистика, не является хорошей новостью. |
+| 2 | AfD remigration plans in Saxony-Anhalt: How far can they go? | Deutsche Welle | Политическая новость, конфликтная тема. |
+| 2 | Spain boycotts 2027 Eurovision contest over Israel's presence | CBC | Политический бойкот, негативная повестка. |
+| 2 | На Ставрополье количество заключенных бойцами СВО соцконтрактов выросло на 60% | ТАСС | Административная новость, связана с СВО. |
+| 2 | Praise for firefighters who saved Victorian home as three others destroyed | ABC Australia | Есть пострадавшие дома, новость о пожаре. |
+| 2 | Срыв плана ВСУ по Крымскому мосту объяснили | Лента.ру | Военная тематика. |
+| 2 | The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests | Al Jazeera | Конфликт, расовая напряженность. |
+| 2 | Spain's conservatives take control of new parliament with support from far right | France 24 | Политика, парламентские перестановки. |
+| 2 | Sunderland's Brobbey suffers 'significant' injury setback | BBC Sport | Спортивная травма. |
+| 2 | California condo owners face $1.49m HOA charge; court upholds temporary block | Times of India | Судебный спор, финансовый конфликт. |
+| 2 | Путин высказался о стабильности в России | Лента.ру | Политика. |
+| 2 | Bad weather threatens havoc on US holiday travel | France 24 | Негатив, плохая погода, проблемы в поездках. |
+| 2 | Promes drug smuggling sentence extended | BBC Sport | Криминал, уголовное дело. |
 
 </details>
 
@@ -100,32 +99,32 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Phys.org | 30 | 92 | 37 | 5 |
+| Phys.org | 30 | 94 | 37 | 5 |
 | Hi-Tech Mail | 50 | 123 | 34 | 8 |
-| ТАСС | 100 | 156 | 30 | 7 |
-| Medical Xpress | 30 | 74 | 24 | 2 |
-| Times of India | 42 | 147 | 21 | 7 |
+| ТАСС | 99 | 158 | 30 | 7 |
+| Medical Xpress | 30 | 76 | 25 | 2 |
+| Times of India | 45 | 149 | 22 | 8 |
 | Mongabay | 32 | 27 | 12 | 3 |
 | Good News Network | 11 | 15 | 10 | 5 |
 | Science Daily | 9 | 12 | 10 | 4 |
 | BBC Наука | 19 | 19 | 9 | 3 |
-| ABC Australia | 25 | 76 | 9 | 4 |
-| Лента.ру | 200 | 141 | 8 | 2 |
+| ABC Australia | 25 | 78 | 9 | 4 |
+| Лента.ру | 200 | 143 | 8 | 2 |
 | Naked Science | 20 | 20 | 7 | 1 |
-| NASA | 8 | 14 | 6 | 2 |
-| France 24 | 24 | 51 | 5 | 1 |
+| NASA | — | 14 | 6 | 2 |
+| France 24 | 24 | 53 | 5 | 1 |
+| Al Jazeera | 25 | 87 | 4 | 0 |
 | Science Daily Здоровье | 5 | 4 | 4 | 0 |
-| Smithsonian | 10 | 19 | 4 | 2 |
+| Smithsonian | 10 | 20 | 4 | 2 |
 | My Modern Met | 10 | 18 | 4 | 3 |
 | N+1 | 10 | 16 | 3 | 0 |
-| Al Jazeera | 25 | 85 | 3 | 0 |
 | Space.com | 17 | 25 | 3 | 1 |
 | Good News Network Животные | 2 | 4 | 3 | 2 |
-| BBC Sport | 38 | 105 | 3 | 0 |
-| Спортс.ру | 20 | 158 | 3 | 3 |
+| BBC Sport | 38 | 108 | 3 | 0 |
+| Спортс.ру | 20 | 161 | 3 | 3 |
 | Reasons to be Cheerful | 4 | 5 | 2 | 0 |
-| Deutsche Welle | 26 | 46 | 2 | 0 |
-| CBC | 20 | 20 | 2 | 0 |
+| Deutsche Welle | 26 | 47 | 2 | 0 |
+| CBC | 20 | 21 | 2 | 0 |
 | Africanews | 28 | 37 | 2 | 0 |
 | ESA | 9 | 10 | 2 | 0 |
 | Good News Network Дети | 3 | 2 | 2 | 1 |
@@ -139,3 +138,9 @@
 | Open Culture | 4 | 3 | 0 | 0 |
 
 </details>
+
+## Ленты, которые не ответили
+
+Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.
+
+- NASA (HTTP 429)
