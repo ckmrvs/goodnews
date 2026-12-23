@@ -1,25 +1,27 @@
-# Последний запуск — 23.12.2026 22:31 МСК
+# Последний запуск — 23.12.2026 23:02 МСК
 
-- собрано свежих новостей: 913
-- отсеяно: уже видели — 545, стоп-слово — 4, дубль — 17
-- дошло до оценки: 347
+- собрано свежих новостей: 917
+- отсеяно: уже видели — 527, стоп-слово — 7, дубль — 18
+- дошло до оценки: 365
 - модель: gemini-3.1-flash-lite, оценено 25
+- переписано неудачных текстов: 1 из 1
 - добавлено в очередь: 3
 - опубликовано: 1, осталось в запасе: 119
 
 ## Что опубликовано
 
-- **Студент превратил домашние опыты с водорослями в многомиллионный бизнес** (Times of India, технологии) — категория «технологии» по очереди
-- картинка: 1280×720
+- **Ученые создали молекулярную губку для лечения сердца** (Medical Xpress, медицина) — категория «медицина» — в предыдущих новостей не было
+- картинка: 800×400
 
 ## Запас по категориям
 
-медицина — 36, общество — 32, космос — 13, животные — 10, наука — 10, природа — 8, технологии — 7, спорт — 3
+медицина — 36, общество — 32, космос — 13, природа — 10, животные — 10, наука — 8, технологии — 7, спорт — 3
 
 <details><summary>Что лежит в очереди</summary>
 
 | Оценка | Новость | Категория | Источник |
 |---:|---|---|---|
+| 9 | Путешественник собрал тонны мусора на побережье Португалии | природа | Good News Network |
 | 9 | Первые успехи в лечении болезни Гентингтона | медицина | Medical Xpress |
 | 9 | Одобрена новая CAR-T-терапия для лечения множественной миеломы | медицина | N+1 |
 | 9 | Разработан новый метод диагностики редкой болезни | медицина | ТАСС |
@@ -59,7 +61,6 @@
 | 8 | Молодожены устроили необычный свадебный кортеж на экскаваторе | общество | Times of India |
 | 8 | Бывшие охотники на акул в Индонезии стали их защитниками | животные | Mongabay |
 | 8 | В Македонии нашли древнюю золотую маску воина | наука | Times of India |
-| 8 | Астон Вилла обыграла Челси на Стэмфорд Бридж | спорт | BBC Sport |
 
 </details>
 
@@ -67,31 +68,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | Student tested seaweed in kitchen; Canadian firm has $20m in potential orders | Times of India | Успех студенческой разработки, экологическая польза. |
-| 7 | The right neighborhood landscape may protect your brain health | Medical Xpress | Полезное открытие для здоровья мозга. |
-| 7 | England’s Ollie Robinson named cricket’s world number one Test bowler | Al Jazeera | Спортивное достижение, успех атлета. |
-| 6 | Exploring the epigenetic mechanisms behind HTLV-1-associated inflammation | Medical Xpress | Медицинское исследование, потенциал для лечения воспалений. |
-| 5 | Czech Painter Alphonse Mucha's 'Slav Epic' Shows the History and Mythology of a Peopl | Smithsonian | Культурная новость, но процесс растянется на годы, нет события прямо сейчас. |
-| 5 | Camp dels Ninots reveals how European ecosystems changed during a period of global wa | Phys.org | Научное исследование, любопытно, но не радостно. |
-| 5 | Ковальчук: реактор ПИК позволит России создавать новые вакцины | ТАСС | Технологическое развитие, но без конкретного результата. |
-| 4 | Personal and political context incites young people to become activists, according to | Phys.org | Социологическое исследование, нейтрально. |
-| 3 | Ronaldo scores 992nd goal as Al-Nassr win Super Cup | BBC Sport | Рядовая спортивная новость, статистика голов. |
-| 3 | «Милану» интересны Араухо и Инасиу из «Спортинга». Обоих можно купить за 90 млн евро  | Спортс.ру | Трансферные слухи, спорт. |
-| 3 | The two-hour and four-hour rule on leaving food out at a party | ABC Australia | Инструкция, предупреждение. |
-| 3 | «Милуоки» нанял компанию для поиска нового генерального менеджера | Спортс.ру | Корпоративная новость, спорт. |
-| 2 | Игнатов стал самым проверяемым РУСАДА фигуристом с начала 2026 года | Спортс.ру | Спортивная статистика, не является хорошей новостью. |
-| 2 | AfD remigration plans in Saxony-Anhalt: How far can they go? | Deutsche Welle | Политическая новость, конфликтная тема. |
-| 2 | Spain boycotts 2027 Eurovision contest over Israel's presence | CBC | Политический бойкот, негативная повестка. |
-| 2 | На Ставрополье количество заключенных бойцами СВО соцконтрактов выросло на 60% | ТАСС | Административная новость, связана с СВО. |
-| 2 | Praise for firefighters who saved Victorian home as three others destroyed | ABC Australia | Есть пострадавшие дома, новость о пожаре. |
-| 2 | Срыв плана ВСУ по Крымскому мосту объяснили | Лента.ру | Военная тематика. |
-| 2 | The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests | Al Jazeera | Конфликт, расовая напряженность. |
-| 2 | Spain's conservatives take control of new parliament with support from far right | France 24 | Политика, парламентские перестановки. |
-| 2 | Sunderland's Brobbey suffers 'significant' injury setback | BBC Sport | Спортивная травма. |
-| 2 | California condo owners face $1.49m HOA charge; court upholds temporary block | Times of India | Судебный спор, финансовый конфликт. |
-| 2 | Путин высказался о стабильности в России | Лента.ру | Политика. |
-| 2 | Bad weather threatens havoc on US holiday travel | France 24 | Негатив, плохая погода, проблемы в поездках. |
-| 2 | Promes drug smuggling sentence extended | BBC Sport | Криминал, уголовное дело. |
+| 9 | Man Spent 7 Years Picking up Plastic on Portugal’s Coastline–1.6 Tons and a Million C | Good News Network | Вдохновляющая история о человеке, который в одиночку очистил побережье от огромн |
+| 9 | 'Molecular sponge' can reduce heart inflammation and preserve cardiac function | Medical Xpress | Важное медицинское открытие, которое поможет лечить сердечные заболевания. |
+| 7 | Число очистных на Волге с нормативными показателями выросло почти в 1,5 раза | ТАСС | Хорошая новость об улучшении экологической ситуации в регионах. |
+| 6 | ЦРУ показало «артефакт недели» — стрекозу-микродрон для прослушки из 1970-х | Hi-Tech Mail | Любопытный исторический факт из области технологий. |
+| 5 | Cooling locks CO₂ already captured by amines into ice-like crystals | Phys.org | Научная заметка, но без явной прикладной пользы для широкой аудитории. |
+| 5 | How citizen science keeps the memory of Fukushima alive | Phys.org | Культурно-социальное исследование, не является новостью о событии. |
+| 5 | Tuning tin film thickness helps convert electron spin into electrical signals | Phys.org | Узкоспециальная научная новость. |
+| 3 | Почему 2026 стал годом переработок и эмоционального истощения – исследование | Hi-Tech Mail | Предупреждение о выгорании, негативная повестка. |
+| 3 | Адам Сильвер: «Игроки уже сейчас очень серьезно относятся к Кубку НБА, и его значение | Спортс.ру | Спортивная аналитика, мнение функционера. |
+| 3 | Star sailor Jackson returns to Sydney to Hobart hunting more success | ABC Australia | Рядовая новость о возвращении спортсмена к соревнованиям. |
+| 3 | Глава Epic Games предупредил о риске массовых увольнений | Hi-Tech Mail | Прогноз о сокращении рабочих мест, негатив. |
+| 3 | Гришин о 2:1 с «Салаватом»: «Бывают победы игровые, а бывают рабочие. Противник выгля | Спортс.ру | Рядовой спортивный матч, цитата тренера. |
+| 3 | Henderson returns, Baloucoune out & Carbery starts - URC team news | BBC Sport | Спортивные новости о составах команд. |
+| 3 | Beyond counting pills: New score could help target medication reviews | Medical Xpress | Научное исследование без конкретного результата для пациентов. |
+| 3 | Cristiano Ronaldo goal helps Al-Nassr beat Al-Ahli to win Saudi Super Cup | Al Jazeera | Рядовой спортивный результат. |
+| 2 | Squishies Are at the Top of Kids' Christmas Lists, but Poison Control Logged 21,007 P | Smithsonian | Предупреждение об опасности, не является хорошей новостью. |
+| 2 | No flights? Sheikh Hasina may take land route; workers called to Petrapole by Dec 26 | Times of India | Политическая ситуация, неопределенность. |
+| 2 | Международный союз биатлонистов поддержал вердикт CAS по иску из России | Лента.ру | Спортивно-политический конфликт. |
+| 2 | Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge | BBC Sport | Спортивный скандал, дисциплинарное разбирательство. |
+| 2 | Q&A: Cuba’s top diplomat in Washington discusses US threats | Al Jazeera | Политика, международные отношения. |
+| 2 | UK widow, 89, faces rent more than doubling after tribunal sets seaside flat's rent a | Times of India | Бытовой конфликт, финансовые трудности. |
+| 2 | Sidra left Gaza for a prosthetic arm. Then its batteries were taken away | ABC Australia | Трагическая ситуация, гуманитарный кризис. |
+| 2 | Бастрыкин провел совещание по медицинской помощи ветеранам и участникам СВО | ТАСС | Политика, официальное совещание. |
+| 2 | Появились подробности об атаке на Ростов-на-Дону | Лента.ру | Военная тематика. |
+| 2 | Tennessee man built fence to settle land dispute; ex-wife wins land 30 years on | Times of India | Бытовой конфликт, судебная тяжба. |
 
 </details>
 
@@ -99,36 +100,36 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Phys.org | 30 | 94 | 37 | 5 |
-| Hi-Tech Mail | 50 | 123 | 34 | 8 |
-| ТАСС | 99 | 158 | 30 | 7 |
-| Medical Xpress | 30 | 76 | 25 | 2 |
-| Times of India | 45 | 149 | 22 | 8 |
+| Phys.org | 30 | 97 | 37 | 5 |
+| Hi-Tech Mail | 50 | 126 | 34 | 8 |
+| ТАСС | 99 | 160 | 31 | 7 |
+| Medical Xpress | 30 | 78 | 26 | 3 |
+| Times of India | 45 | 152 | 22 | 8 |
 | Mongabay | 32 | 27 | 12 | 3 |
-| Good News Network | 11 | 15 | 10 | 5 |
+| Good News Network | 11 | 16 | 11 | 5 |
 | Science Daily | 9 | 12 | 10 | 4 |
 | BBC Наука | 19 | 19 | 9 | 3 |
-| ABC Australia | 25 | 78 | 9 | 4 |
-| Лента.ру | 200 | 143 | 8 | 2 |
-| Naked Science | 20 | 20 | 7 | 1 |
-| NASA | — | 14 | 6 | 2 |
+| ABC Australia | 25 | 80 | 9 | 4 |
+| Лента.ру | 200 | 145 | 8 | 2 |
+| Naked Science | 19 | 20 | 7 | 1 |
+| NASA | 8 | 14 | 6 | 2 |
 | France 24 | 24 | 53 | 5 | 1 |
-| Al Jazeera | 25 | 87 | 4 | 0 |
+| Al Jazeera | 25 | 89 | 4 | 0 |
 | Science Daily Здоровье | 5 | 4 | 4 | 0 |
-| Smithsonian | 10 | 20 | 4 | 2 |
+| Smithsonian | 10 | 21 | 4 | 2 |
 | My Modern Met | 10 | 18 | 4 | 3 |
 | N+1 | 10 | 16 | 3 | 0 |
 | Space.com | 17 | 25 | 3 | 1 |
 | Good News Network Животные | 2 | 4 | 3 | 2 |
-| BBC Sport | 38 | 108 | 3 | 0 |
-| Спортс.ру | 20 | 161 | 3 | 3 |
+| BBC Sport | 37 | 110 | 3 | 0 |
+| Спортс.ру | 20 | 163 | 3 | 3 |
 | Reasons to be Cheerful | 4 | 5 | 2 | 0 |
 | Deutsche Welle | 26 | 47 | 2 | 0 |
 | CBC | 20 | 21 | 2 | 0 |
 | Africanews | 28 | 37 | 2 | 0 |
 | ESA | 9 | 10 | 2 | 0 |
 | Good News Network Дети | 3 | 2 | 2 | 1 |
-| BBC | 25 | 49 | 1 | 0 |
+| BBC | 23 | 49 | 1 | 0 |
 | The Japan Times | 30 | 72 | 1 | 0 |
 | Good News Network Земля | 1 | 2 | 1 | 1 |
 | The Verge | 10 | 28 | 1 | 1 |
@@ -138,9 +139,3 @@
 | Open Culture | 4 | 3 | 0 | 0 |
 
 </details>
-
-## Ленты, которые не ответили
-
-Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.
-
-- NASA (HTTP 429)

@@ -4080,7 +4080,39 @@
   "https://www.aljazeera.com/?t=1798050209",
   "fdfd1bc8-fef6-11f1-b956-bf5eecb10a20",
   "https://www.sports.ru/basketball/1117489726-miluoki-nanyal-kompaniyu-dlya-poiska-novogo-generalnogo-menedzhera.html",
-  "https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo#5"
+  "https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo#5",
+  "https://tass.ru/sport/28448455",
+  "https://tass.ru/proisshestviya/28448451",
+  "https://www.aljazeera.com/?t=1798054223",
+  "https://www.aljazeera.com/?t=1798050313",
+  "https://www.abc.net.au/news/2026-12-24/qld-christmas-eve-murders/107464180",
+  "https://timesofindia.indiatimes.com/world/australia/an-85-year-old-sydney-mother-transferred-her-two-thirds-share-of-a-family-home-worth-1-325-million-to-her-daughter-for-1-in-2013-13-years-later-a-judge-has-set-aside-the-deal-after-her-younger-daughter-challenged-it/articleshow/136946298.cms",
+  "news717258714",
+  "https://www.smithsonianmag.com/smart-news/squishies-are-at-the-top-of-kids-christmas-lists-but-poison-control-logged-21007-potentially-dangerous-exposures-to-the-toys-in-2026-180990111/",
+  "https://www.goodnewsnetwork.org/?p=245266",
+  "cf34d941aefbf33cc4b64b7930897474",
+  "news717248582",
+  "https://timesofindia.indiatimes.com/world/south-asia/no-flights-sheikh-hasina-to-take-the-land-route-awami-league-supremo-asks-workers-to-gather-at-petrapole-border-by-december-26/articleshow/136995282.cms",
+  "https://www.sports.ru/basketball/1117489886-adam-silver-igroki-uzhe-sejchas-ochen-serezno-otnosyatsya-k-kubku-nba-.html",
+  "https://www.abc.net.au/news/2026-12-24/stacey-jackson-on-palm-beach-xi-for-sydney-hobart-yacht-race/107534004",
+  "https://tass.ru/obschestvo/28447773",
+  "https://lenta.ru/news/2026/12/23/mezhdunarodnyy-soyuz-biatlonistov-podderzhal-verdikt-cas-po-isku-iz-rossii/",
+  "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo#5",
+  "news717259142",
+  "https://www.aljazeera.com/?t=1798043687",
+  "fe407a6089d8df29515a7eb8f589a1f5",
+  "news717259621",
+  "https://timesofindia.indiatimes.com/world/uk/an-89-year-old-uk-widow-has-rented-the-same-seaside-flat-for-25-years-her-landlord-sought-to-raise-the-rent-from-1502-to-4464-a-month-and-a-tribunal-has-now-set-it-at-3200-more-than-double-what-she-pays/articleshow/136995422.cms",
+  "https://www.sports.ru/hockey/1117489888-grishin-o-21-s-salavatom-byvayut-pobedy-igrovye-a-byvayut-rabochie-pro.html",
+  "https://www.abc.net.au/news/2026-12-24/israel-restrictions-prevent-gaza-amputees-from-prosthetic-limbs/107528086",
+  "https://tass.ru/obschestvo/28448263",
+  "https://lenta.ru/news/2026/12/23/poyavilis-podrobnosti-ob-atake-na-rostov-na-donu/",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/cm6225pn903no#13",
+  "news717258182",
+  "https://www.aljazeera.com/?t=1798052610",
+  "75d3b226773b41eee958873e674fc8c7",
+  "news717248402",
+  "https://timesofindia.indiatimes.com/world/us/a-tennessee-man-and-his-sons-built-a-fence-in-the-1990s-to-settle-a-land-dispute-three-decades-later-his-ex-wife-has-won-ownership-of-the-disputed-strip-after-new-neighbours-removed-part-of-the-fence/articleshow/136995365.cms"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -4391,7 +4423,8 @@
   "436a78a38880eba1",
   "afc6240fc1fc89a8",
   "dfda717e1ebc9a1e",
-  "efc767a646dc6aad"
+  "efc767a646dc6aad",
+  "93f3147e9c2a1da9"
  ],
  "published": [
   {
@@ -6602,6 +6635,15 @@
    "score": 8.0,
    "category": "технологии",
    "at": "2026-12-23T19:31:33+00:00"
+  },
+  {
+   "title": "Ученые создали молекулярную губку для лечения сердца",
+   "post": "Испанские исследователи разработали молекулярную губку, способную подавлять воспаление сердечной мышцы. Эксперименты на мышах показали, что метод эффективно защищает орган от повреждений при аутоиммунном миокардите, сохраняя его нормальную работу.",
+   "link": "https://medicalxpress.com/news/2026-12-molecular-sponge-heart-inflammation-cardiac.html",
+   "source": "Medical Xpress",
+   "score": 9.0,
+   "category": "медицина",
+   "at": "2026-12-23T20:02:10+00:00"
   }
  ],
  "published_roots": [
@@ -9182,11 +9224,18 @@
    "опыт",
    "прев",
    "студ"
+  ],
+  [
+   "губк",
+   "лече",
+   "моле",
+   "серд",
+   "созд"
   ]
  ],
- "last_category": "технологии",
+ "last_category": "медицина",
  "served": {
-  "Smithsonian": "2026-12-23T19:31:29+00:00",
+  "Smithsonian": "2026-12-23T20:01:49+00:00",
   "My Modern Met": "2026-12-23T18:31:34+00:00",
   "The Art Newspaper": "2026-12-23T10:31:31+00:00",
   "Mongabay": "2026-12-23T16:16:11+00:00",
@@ -9194,27 +9243,27 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-23T09:32:44+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-23T19:31:29+00:00",
-  "Лента.ру": "2026-12-23T19:31:29+00:00",
-  "Hi-Tech Mail": "2026-12-23T19:01:48+00:00",
-  "Спортс.ру": "2026-12-23T19:31:29+00:00",
+  "ТАСС": "2026-12-23T20:01:49+00:00",
+  "Лента.ру": "2026-12-23T20:01:49+00:00",
+  "Hi-Tech Mail": "2026-12-23T20:01:49+00:00",
+  "Спортс.ру": "2026-12-23T20:01:49+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-23T19:31:29+00:00",
-  "Times of India": "2026-12-23T19:31:29+00:00",
-  "Phys.org": "2026-12-23T19:31:29+00:00",
-  "Medical Xpress": "2026-12-23T19:31:29+00:00",
+  "Times of India": "2026-12-23T20:01:49+00:00",
+  "Phys.org": "2026-12-23T20:01:49+00:00",
+  "Medical Xpress": "2026-12-23T20:01:49+00:00",
   "Naked Science": "2026-12-23T15:02:02+00:00",
-  "Good News Network": "2026-12-23T16:16:11+00:00",
+  "Good News Network": "2026-12-23T20:01:49+00:00",
   "BBC": "2026-12-23T17:16:46+00:00",
   "BBC Наука": "2026-12-23T06:33:00+00:00",
-  "Al Jazeera": "2026-12-23T19:31:29+00:00",
+  "Al Jazeera": "2026-12-23T20:01:49+00:00",
   "Deutsche Welle": "2026-12-23T19:31:29+00:00",
-  "BBC Sport": "2026-12-23T19:31:29+00:00",
+  "BBC Sport": "2026-12-23T20:01:49+00:00",
   "N+1": "2026-12-23T16:46:16+00:00",
   "CBC": "2026-12-23T19:31:29+00:00",
-  "ABC Australia": "2026-12-23T19:31:29+00:00",
+  "ABC Australia": "2026-12-23T20:01:49+00:00",
   "The Japan Times": "2026-12-23T12:01:45+00:00",
   "Africanews": "2026-12-23T19:01:48+00:00",
   "Science Daily": "2026-12-23T19:01:48+00:00",
@@ -9386,11 +9435,11 @@
   },
   "2026-12-23": {
    "BBC Sport": {
-    "seen": 64,
+    "seen": 66,
     "good": 3
    },
    "Спортс.ру": {
-    "seen": 105,
+    "seen": 107,
     "good": 3,
     "posted": 2
    },
@@ -9400,41 +9449,42 @@
     "posted": 3
    },
    "ТАСС": {
-    "seen": 107,
-    "good": 22,
+    "seen": 109,
+    "good": 23,
     "posted": 5
    },
    "Лента.ру": {
-    "seen": 98,
+    "seen": 100,
     "good": 4,
     "posted": 2
    },
    "Times of India": {
-    "seen": 103,
+    "seen": 106,
     "good": 19,
     "posted": 8
    },
    "Phys.org": {
-    "seen": 55,
+    "seen": 58,
     "good": 22,
     "posted": 3
    },
    "Medical Xpress": {
-    "seen": 31,
-    "good": 12
+    "seen": 33,
+    "good": 13,
+    "posted": 1
    },
    "Hi-Tech Mail": {
-    "seen": 70,
+    "seen": 73,
     "good": 21,
     "posted": 4
    },
    "ABC Australia": {
-    "seen": 42,
+    "seen": 44,
     "good": 3,
     "posted": 3
    },
    "Al Jazeera": {
-    "seen": 53,
+    "seen": 55,
     "good": 3
    },
    "France 24": {
@@ -9477,8 +9527,8 @@
    },
    "Good News Network": {
     "posted": 2,
-    "seen": 4,
-    "good": 2
+    "seen": 5,
+    "good": 3
    },
    "Africanews": {
     "seen": 13,
@@ -9506,7 +9556,7 @@
     "good": 2
    },
    "Smithsonian": {
-    "seen": 8,
+    "seen": 9,
     "good": 1,
     "posted": 1
    },
