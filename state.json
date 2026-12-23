@@ -3011,7 +3011,38 @@
   "https://www.sports.ru/hockey/1117486148-anaxajm-vegas-smotret-onlajn-pryamuyu-translyacziyu-matcha-23-dekabrya.html",
   "https://tass.ru/obschestvo/28444531",
   "3d8791a28042bf5c8e25b37ef039db20",
-  "https://lenta.ru/news/2026/12/23/v-rosselhoznadzore-rasskazali-o-posledstviyah-pokupki-ikry-v-sotssetyah/"
+  "https://lenta.ru/news/2026/12/23/v-rosselhoznadzore-rasskazali-o-posledstviyah-pokupki-ikry-v-sotssetyah/",
+  "https://tass.ru/kultura/28444675",
+  "https://tass.ru/kultura/28444649",
+  "https://lenta.ru/news/2026/12/23/umer-klint-istvud/",
+  "https://lenta.ru/news/2026/12/23/tramp-sdelal-zayavlenie-o-srochnyh-voennyh-deystviyah-protiv-kuby/",
+  "9.7472708",
+  "d2b203b6-fe56-11f1-9e4d-4525cbdedfe1",
+  "https://www.bbc.co.uk/iplayer/episodes/m0033hjn?at_mid=jQKGOajVA1&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC#13",
+  "https://www.sports.ru/football/1117486779-kivu-ob-12-laczio-pokazyvaet-vpechatlyayushhuyu-igru-na-protyazhenii-c.html",
+  "9.7472685",
+  "https://news.mongabay.com/?p=340265",
+  "bd881562-fe73-11f1-835b-79713764bc9a",
+  "https://tass.ru/ekonomika/28444641",
+  "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo#2",
+  "https://timesofindia.indiatimes.com/city/visakhapatnam/an-andhra-woman-gave-42-curtains-for-dry-cleaning-in-2023-found-18-returned-with-holes-along-stitching-consumer-commission-orders-company-to-pay-rs-1-lakh-including-rs-69745-for-damaged-curtains-rs-21000-for-mental-agony/articleshow/136966364.cms",
+  "news717168181",
+  "https://www.japantimes.co.jp/article/650653/",
+  "https://lenta.ru/news/2026/12/23/zhelanie-trampa-naladit-otnosheniya-s-rossiey-otsenili/",
+  "https://www.aljazeera.com/?t=1797987516",
+  "https://www.abc.net.au/news/2026-12-23/sa-power-outage-absolute-last-resort-catastrophic-fire-condition/107530822",
+  "https://www.sports.ru/basketball/1117475811-miluoki-minnesota-vo-skolko-i-gde-smotret-translyacziyu-matcha-nba-202.html",
+  "https://tass.ru/obschestvo/28444657",
+  "https://timesofindia.indiatimes.com/sports/cricket/news/smriti-mandhana-shafali-verma-shine-with-centuries-as-india-sweep-south-africa-3-0/articleshow/136966253.cms",
+  "news717167900",
+  "https://www.japantimes.co.jp/article/650651/",
+  "https://lenta.ru/news/2026/12/23/uchenye-nashli-sposob-vernut-podvizhnost-paralizovannym-lyudyam/",
+  "https://www.abc.net.au/news/2026-12-23/victoria-teen-kidnapping-cryprocurrency-ransom-cardinia/107531436",
+  "https://www.sports.ru/hockey/1117486130-sietl-san-xose-smotret-onlajn-pryamuyu-translyacziyu-matcha-23-dekabry.html",
+  "https://tass.ru/obschestvo/28444639",
+  "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/always-a-pleasure-to-watch-vaibhav-abhishek-sharma-opens-up-on-explosive-partnership-with-sooryavanshi/articleshow/136959757.cms",
+  "news717162740",
+  "https://www.japantimes.co.jp/article/650650/"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -3287,7 +3318,8 @@
   "5ba2c8be1830a64b",
   "1f4a2f0ee9db9c5d",
   "ba8dd37960164c3d",
-  "c57e7da10ad38eee"
+  "c57e7da10ad38eee",
+  "c5842c404cbc304b"
  ],
  "published": [
   {
@@ -4969,6 +5001,14 @@
    "score": 8.0,
    "category": "культура",
    "at": "2026-12-23T01:31:39+00:00"
+  },
+  {
+   "title": "Найден способ вернуть подвижность парализованным людям",
+   "link": "https://lenta.ru/news/2026/12/23/uchenye-nashli-sposob-vernut-podvizhnost-paralizovannym-lyudyam/",
+   "source": "Лента.ру",
+   "score": 10.0,
+   "category": "медицина",
+   "at": "2026-12-23T02:01:59+00:00"
   }
  ],
  "published_roots": [
@@ -7281,40 +7321,48 @@
    "моде",
    "расш",
    "эрми"
+  ],
+  [
+   "верн",
+   "людя",
+   "найд",
+   "пара",
+   "подв",
+   "спос"
   ]
  ],
- "last_category": "культура",
+ "last_category": "медицина",
  "served": {
   "Smithsonian": "2026-12-22T21:31:52+00:00",
   "My Modern Met": "2026-12-22T20:31:27+00:00",
   "The Art Newspaper": "2026-12-22T19:31:39+00:00",
-  "Mongabay": "2026-12-22T23:31:29+00:00",
+  "Mongabay": "2026-12-23T02:01:54+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-22T10:31:32+00:00",
   "Colossal": "2026-12-22T19:31:39+00:00",
-  "ТАСС": "2026-12-23T01:31:37+00:00",
-  "Лента.ру": "2026-12-23T01:31:37+00:00",
+  "ТАСС": "2026-12-23T02:01:54+00:00",
+  "Лента.ру": "2026-12-23T02:01:54+00:00",
   "Hi-Tech Mail": "2026-12-23T01:31:37+00:00",
-  "Спортс.ру": "2026-12-23T01:31:37+00:00",
+  "Спортс.ру": "2026-12-23T02:01:54+00:00",
   "Reasons to be Cheerful": "2026-12-22T09:31:44+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-22T12:01:41+00:00",
-  "France 24": "2026-12-23T01:01:57+00:00",
-  "Times of India": "2026-12-23T01:31:37+00:00",
-  "Phys.org": "2026-12-23T01:31:37+00:00",
+  "France 24": "2026-12-23T02:01:54+00:00",
+  "Times of India": "2026-12-23T02:01:54+00:00",
+  "Phys.org": "2026-12-23T02:01:54+00:00",
   "Medical Xpress": "2026-12-23T01:01:57+00:00",
   "Naked Science": "2026-12-22T20:01:45+00:00",
   "Good News Network": "2026-12-22T20:01:45+00:00",
   "BBC": "2026-12-22T22:01:46+00:00",
-  "BBC Наука": "2026-12-23T01:31:37+00:00",
-  "Al Jazeera": "2026-12-23T01:31:37+00:00",
+  "BBC Наука": "2026-12-23T02:01:54+00:00",
+  "Al Jazeera": "2026-12-23T02:01:54+00:00",
   "Deutsche Welle": "2026-12-23T01:31:37+00:00",
-  "BBC Sport": "2026-12-23T01:31:37+00:00",
+  "BBC Sport": "2026-12-23T02:01:54+00:00",
   "N+1": "2026-12-22T20:01:45+00:00",
-  "CBC": "2026-12-22T23:31:29+00:00",
-  "ABC Australia": "2026-12-23T01:31:37+00:00",
-  "The Japan Times": "2026-12-23T01:31:37+00:00",
+  "CBC": "2026-12-23T02:01:54+00:00",
+  "ABC Australia": "2026-12-23T02:01:54+00:00",
+  "The Japan Times": "2026-12-23T02:01:54+00:00",
   "Africanews": "2026-12-22T22:31:36+00:00",
   "Science Daily": "2026-12-22T19:01:42+00:00",
   "NASA": "2026-12-22T23:31:29+00:00",
@@ -7485,32 +7533,33 @@
   },
   "2026-12-23": {
    "BBC Sport": {
-    "seen": 9,
+    "seen": 10,
     "good": 2
    },
    "Спортс.ру": {
-    "seen": 6
+    "seen": 9
    },
    "BBC Наука": {
-    "seen": 2,
-    "good": 2,
+    "seen": 3,
+    "good": 3,
     "posted": 1
    },
    "ТАСС": {
-    "seen": 9,
-    "good": 2,
+    "seen": 12,
+    "good": 3,
     "posted": 1
    },
    "Лента.ру": {
-    "seen": 9,
-    "good": 1
+    "seen": 11,
+    "good": 2,
+    "posted": 1
    },
    "Times of India": {
-    "seen": 8,
-    "good": 1
+    "seen": 11,
+    "good": 3
    },
    "Phys.org": {
-    "seen": 7,
+    "seen": 10,
     "good": 3
    },
    "Medical Xpress": {
@@ -7523,18 +7572,24 @@
     "posted": 1
    },
    "ABC Australia": {
-    "seen": 7
+    "seen": 9
    },
    "Al Jazeera": {
-    "seen": 4
+    "seen": 5
    },
    "France 24": {
-    "seen": 1
-   },
-   "The Japan Times": {
     "seen": 2
    },
+   "The Japan Times": {
+    "seen": 5
+   },
    "Deutsche Welle": {
+    "seen": 1
+   },
+   "CBC": {
+    "seen": 1
+   },
+   "Mongabay": {
     "seen": 1
    }
   }
