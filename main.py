@@ -702,6 +702,9 @@ def main() -> int:
     for item in queue:
         queue_store.fix_category(item)
     queue, repeats = queue_store.drop_repeats(queue, state.get("published", []), llm.find_repeats)
+    queue, extra = queue_store.drop_excess(queue)
+    if extra:
+        print(f"  — лишнее от одного источника: {extra}")
     for title, same in repeats:
         print(f"  — повтор: {title[:60]} = {same[:60]}")
     REPORT["repeats"] = repeats
@@ -726,7 +729,7 @@ def main() -> int:
     last_category = state.get("last_category", "")
     to_publish = []
     for _ in range(config.MAX_POSTS_PER_RUN):
-        item, queue, how = queue_store.take(queue, last_category)
+        item, queue, how = queue_store.take(queue, last_category, state["published"])
         if not item:
             break
         item["how"] = how
@@ -765,7 +768,7 @@ def main() -> int:
             dropped += 1
             print(f"  — уже публиковалась, убираю из очереди: "
                   f"{(stale.get('title_ru') or stale['title'])[:60]}")
-            item, queue, how = queue_store.take(queue, last_category)
+            item, queue, how = queue_store.take(queue, last_category, state["published"])
             if item:
                 item["how"] = how
                 to_publish.append(item)
@@ -783,7 +786,7 @@ def main() -> int:
         if result == "rejected":
             # негодная новость: в очередь не возвращаем, иначе застрянет навсегда
             rejected += 1
-            nxt, queue, how = queue_store.take(queue, last_category)
+            nxt, queue, how = queue_store.take(queue, last_category, state["published"])
             if nxt:
                 nxt["how"] = how
                 to_publish.append(nxt)

@@ -10,6 +10,7 @@ CATEGORIES = ["наука", "общество", "животные", "техно�
 # cat — подсказка категории; окончательную ставит модель по содержанию новости.
 # hours — своё окно свежести для лент, которые выходят редко (иначе LOOKBACK_HOURS).
 # ua: "bot" — представляться ботом, а не браузером: часть сайтов пускает только так.
+# daily — свой лимит постов в сутки (иначе SOURCE_DAILY_MAX).
 # by_lexicon — внутри этой ленты сначала брать новости с плюсами словаря. Помогает
 #   только в больших смешанных лентах (ТАСС, Лента); в остальных словарь не угадывает.
 SOURCES = [
@@ -34,7 +35,7 @@ SOURCES = [
     {"name": "ABC Australia", "url": "https://www.abc.net.au/news/feed/51120/rss.xml",           "lang": "en", "cat": "общество"},
     {"name": "France 24",     "url": "https://www.france24.com/en/rss",                          "lang": "en", "cat": "общество"},
     {"name": "The Japan Times", "url": "https://www.japantimes.co.jp/feed/",                     "lang": "en", "cat": "общество"},
-    {"name": "Times of India", "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms", "lang": "en", "cat": "общество"},
+    {"name": "Times of India", "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms", "lang": "en", "cat": "общество", "daily": 2},
     {"name": "Africanews",    "url": "https://www.africanews.com/feed/rss",                      "lang": "en", "cat": "общество"},
 
     # ——— Наука и медицина ———
@@ -101,6 +102,11 @@ LLM_MAX_TOKENS = 16000
 # --- Очередь: бот копит хорошие новости про запас ---
 QUEUE_FILE = "queue.json"
 QUEUE_TTL_HOURS = 72         # новость старше этого срока выбрасывается из очереди
+SOURCE_DAILY_MAX = 5         # не больше стольких постов в сутки из одного источника
+# лимиты на тему, из какого бы издания она ни пришла: (название, признак, постов в сутки)
+TOPIC_DAILY_MAX = [
+    ("Индия", r"\bинди(?:[яию]|ей|йск\w*|йц\w*|ец|анк\w*)\b", 2),
+]
 REPEATS_MEMORY = 300         # со сколькими последними постами сверять новость по смыслу
 REPEATS_BATCH = 40           # сколько новостей проверять одним запросом
 REPEATS_BATCHES = 3          # и сколько таких запросов делать за запуск

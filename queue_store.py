@@ -26,6 +26,47 @@ def fix_category(item: dict) -> None:
         item["category"] = "космос"
 
 
+def source_limit(name: str) -> int:
+    for source in config.SOURCES:
+        if source["name"] == name:
+            return source.get("daily", config.SOURCE_DAILY_MAX)
+    return config.SOURCE_DAILY_MAX
+
+
+def item_topics(item: dict) -> list:
+    text = f"{item.get('title_ru') or item.get('title', '')} {item.get('post') or ''}"
+    return [name for name, pattern, _ in config.TOPIC_DAILY_MAX if re.search(pattern, text, re.I)]
+
+
+def within_limits(items: list, published: list) -> list:
+    """Новости, чей источник и тема ещё не выбрали лимит за последние сутки."""
+    edge = (datetime.now(timezone.utc) - timedelta(hours=24)).isoformat(timespec="seconds")
+    sources, topics = {}, {}
+    for post in published:
+        if post.get("at", "") < edge:
+            continue
+        sources[post.get("source")] = sources.get(post.get("source"), 0) + 1
+        for name in item_topics(post):
+            topics[name] = topics.get(name, 0) + 1
+    limits = {name: limit for name, _, limit in config.TOPIC_DAILY_MAX}
+    return [i for i in items
+            if sources.get(i["source"], 0) < source_limit(i["source"])
+            and all(topics.get(t, 0) < limits[t] for t in item_topics(i))]
+
+
+def drop_excess(items: list) -> tuple:
+    """Не копит от источника больше, чем он успеет опубликовать до протухания."""
+    days = config.QUEUE_TTL_HOURS / 24
+    kept, count = set(), {}
+    for item in sorted(items, key=lambda x: (x["score"], x["queued_at"]), reverse=True):
+        name = item["source"]
+        if count.get(name, 0) < source_limit(name) * days:
+            count[name] = count.get(name, 0) + 1
+            kept.add(item["id"])
+    left = [i for i in items if i["id"] in kept]
+    return left, len(items) - len(left)
+
+
 def drop_repeats(items: list, published: list, find) -> tuple:
     """Убирает из запаса то, что по смыслу уже вышло или уже лежит в запасе.
 
@@ -137,7 +178,7 @@ def next_category(last: str) -> list:
     return cats
 
 
-def take(items: list, last_category: str) -> tuple:
+def take(items: list, last_category: str, published: list = ()) -> tuple:
     """Берёт лучшую новость из очереди, соблюдая чередование категорий.
 
     Возвращает (новость, очередь без неё, как выбрана). Если в нужной категории
@@ -149,6 +190,8 @@ def take(items: list, last_category: str) -> tuple:
     # непроверенные на повтор — только если проверенных не осталось
     everything = items
     items = [i for i in everything if i.get("checked")] or everything
+    # лимиты источников и тем; если под них попало всё, канал важнее лимитов
+    items = within_limits(items, published) or items
 
     for position, category in enumerate(next_category(last_category)):
         in_category = [i for i in items if i.get("category") == category]
