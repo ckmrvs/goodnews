@@ -71,31 +71,6 @@
   "checked": true
  },
  {
-  "id": "https://timesofindia.indiatimes.com/life-style/people/his-father-collected-golf-balls-at-a-club-working-as-a-caddie-while-he-practised-with-used-balls-on-open-fields-now-17-year-old-prince-bainsla-from-haryanas-palwal-has-become-an-all-india-junior-golf-champion/articleshow/136976656.cms",
-  "title": "Palwal caddie's son practised with used balls; wins national junior golf title",
-  "title_ru": "Сын кедди из Индии стал чемпионом страны по гольфу среди юниоров",
-  "post": "Принс Байнсла одержал победу на турнире в Калькутте с отрывом в четыре удара. Его отец Гангадан годами восстанавливал старые мячи и искал площадки для тренировок, чтобы поддержать спортивную карьеру сына.",
-  "summary": "Prince Bainsla’s national junior golf title reflects years of practice and his father Gangadan’s sacrifices. Gangadan introduced him to golf, repaired used balls, and found training spaces around Palwal. He rode a motorcycle to the academy as relatives sold belongings and livestock to fund his journey. After placing third at Vietnam’s Faldo Series Asian Final, Prince won the All India Junior Boys Golf Championship in Kolkata by four shots.",
-  "image": "https://static.toiimg.com/photo/msid-136979101,imgsize-1311480.cms",
-  "link": "https://timesofindia.indiatimes.com/life-style/people/his-father-collected-golf-balls-at-a-club-working-as-a-caddie-while-he-practised-with-used-balls-on-open-fields-now-17-year-old-prince-bainsla-from-haryanas-palwal-has-become-an-all-india-junior-golf-champion/articleshow/136976656.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "спорт",
-  "score": 9.0,
-  "fingerprint": "26cdba24db7b9169",
-  "roots": [
-   "голь",
-   "инди",
-   "кедд",
-   "сред",
-   "стра",
-   "чемп",
-   "юнио"
-  ],
-  "queued_at": "2026-12-24T07:16:20+00:00",
-  "checked": true
- },
- {
   "id": "https://tass.ru/obschestvo/28448749",
   "title": "В Приамурье для выпуска в дикую природу вырастили девять редких журавлей",
   "title_ru": "В Приамурье подготовили к жизни в дикой природе девять редких журавлей",
@@ -354,6 +329,52 @@
    "созд"
   ],
   "queued_at": "2026-12-22T12:31:32+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo#0",
+  "title": "Australian mainland set for first white Christmas in 20 years",
+  "title_ru": "В Австралии ожидается редкое снежное Рождество",
+  "post": "В некоторых районах Нового Южного Уэльса выпал снег, что стало настоящим сюрпризом для местных жителей. В последний раз подобное явление в летний период наблюдалось в Австралии два десятилетия назад.",
+  "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aebd/live/38fb0cf0-ff8b-11f1-83aa-1be806eb3ef7.png",
+  "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "ba7d809cc86ff4ec",
+  "roots": [
+   "авст",
+   "ожид",
+   "редк",
+   "рожд",
+   "снеж"
+  ],
+  "queued_at": "2026-12-24T11:46:17+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28450341",
+  "title": "Мурашко рассказал о появлении новых методов терапии для пациентов с раком",
+  "title_ru": "В России начали применять новые методы лечения онкологии",
+  "post": "Министр здравоохранения Михаил Мурашко сообщил о внедрении дистанционной лучевой терапии и современных радиофармпрепаратов. Эти технологии позволяют повысить точность воздействия на опухоли.",
+  "summary": "Среди них дистанционная лучевая терапия и современные радиофармпрепараты, отметил министр здравоохранения",
+  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250529/8261871.jpg",
+  "link": "https://tass.ru/obschestvo/28450341",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "01f517f3605e4d72",
+  "roots": [
+   "лече",
+   "мето",
+   "нача",
+   "онко",
+   "прим"
+  ],
+  "queued_at": "2026-12-24T10:46:21+00:00",
   "checked": true
  },
  {
@@ -2222,6 +2243,76 @@
   "checked": true
  },
  {
+  "id": "https://timesofindia.indiatimes.com/world/us/a-26-year-old-bought-a-101-year-old-schooner-for-1-and-set-out-to-bring-it-home-to-maine-when-it-lost-power-and-began-flooding-at-sea-the-crew-got-the-water-under-control-before-the-coast-guard-reached-them/articleshow/136980126.cms",
+  "title": "Maine man, 26, buys 101-year-old schooner for $1, battles flooding at sea",
+  "title_ru": "Житель США купил за один доллар вековую шхуну для восстановления",
+  "post": "26-летний житель штата Мэн приобрел за один доллар заброшенную шхуну 1925 года постройки. Несмотря на трудности в пути и суровую погоду, молодой человек намерен восстановить историческое судно, которое ранее использовалось береговой охраной.",
+  "summary": "After discovering the abandoned schooner Roseway in Nova Scotia, Johannes Nightingale bought the 1925 vessel for one dollar. Once used for fishing and by the U.S. Coast Guard during wartime, it sailed for Maine with a crew. Rough weather sent two sailors back, and near Maine Roseway lost power as water entered. The crew restored power before Coast Guard responders arrived and escorted the schooner to Rockport Harbor.",
+  "image": "https://static.toiimg.com/photo/msid-136980365,imgsize-108836.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/a-26-year-old-bought-a-101-year-old-schooner-for-1-and-set-out-to-bring-it-home-to-maine-when-it-lost-power-and-began-flooding-at-sea-the-crew-got-the-water-under-control-before-the-coast-guard-reached-them/articleshow/136980126.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "d120277b56a3d698",
+  "roots": [
+   "веко",
+   "восс",
+   "долл",
+   "жите",
+   "купи",
+   "шхун"
+  ],
+  "queued_at": "2026-12-24T11:46:17+00:00",
+  "checked": true
+ },
+ {
+  "id": "news717244854",
+  "title": "Manufactured sponge traps microplastics and uses sunlight to clean them for recycling",
+  "title_ru": "Создана губка, очищающая воду от микропластика",
+  "post": "Ученые создали специальную губку, которая эффективно улавливает микропластик в воде. Благодаря воздействию солнечного света материал очищается от загрязнений, что позволяет использовать его повторно и упрощает переработку собранного пластика.",
+  "summary": "Microplastics can pick up dyes, drug residues and other chemicals as they move through water. The contamination makes the particles harder to recycle once they are captured.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/manufactured-sponge-tr.jpg",
+  "link": "https://phys.org/news/2026-12-sponge-microplastics-sunlight-recycling.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "природа",
+  "score": 7.0,
+  "fingerprint": "04a427b73329532d",
+  "roots": [
+   "губк",
+   "микр",
+   "очищ",
+   "созд"
+  ],
+  "queued_at": "2026-12-24T11:16:13+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://tass.ru/nauka/28450441",
+  "title": "Разработана инновационная система доставки лекарств в суставы",
+  "title_ru": "В России создали уникальную систему доставки лекарств в суставы",
+  "post": "Технология не имеет аналогов в странах Евразийского экономического союза. Разработка поможет повысить эффективность лечения заболеваний опорно-двигательного аппарата.",
+  "summary": "Такая лекарственная форма не имеет аналогов в России и странах Евразийского экономического союза",
+  "image": "",
+  "link": "https://tass.ru/nauka/28450441",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "07d8dee3b87c1166",
+  "roots": [
+   "дост",
+   "лека",
+   "сист",
+   "созд",
+   "суст",
+   "уник"
+  ],
+  "queued_at": "2026-12-24T11:16:13+00:00",
+  "checked": true
+ },
+ {
   "id": "https://tass.ru/obschestvo/28449933",
   "title": "В Подмосковье закрепили право на бесплатный отдых для детей участников СВО",
   "title_ru": "В Подмосковье ввели бесплатный отдых для детей участников СВО",
@@ -2687,123 +2778,6 @@
    "устр"
   ],
   "queued_at": "2026-12-24T01:01:39+00:00",
-  "checked": true
- },
- {
-  "id": "https://www.bbc.co.uk/sport/football/articles/cvp88ezz2l32o#6",
-  "title": "Bellingham on 'unconditional love' for hometown Dudley",
-  "title_ru": "Джуд Беллингем получил звание почетного гражданина города Дадли",
-  "post": "Футболист поблагодарил свою семью и местных жителей за поддержку, которую он получал с детства в родном городе.",
-  "summary": "Jude Bellingham pays tribute to his family and the community he grew up in after being granted the Freedom of the Borough of Dudley.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c61/live/28ac7840-fe26-11f1-83aa-1be806eb3ef7.jpg",
-  "link": "https://www.bbc.co.uk/sport/football/articles/cvp88ezz2l32o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Sport",
-  "lang": "en",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "346870d83d65dd54",
-  "roots": [
-   "белл",
-   "горо",
-   "граж",
-   "дадл",
-   "зван",
-   "полу",
-   "поче"
-  ],
-  "queued_at": "2026-12-24T01:01:39+00:00",
-  "checked": true
- },
- {
-  "id": "727a9facae2477b36b28297f692ab91a",
-  "title": "Видео в 720p смогли передать по Bluetooth 7",
-  "title_ru": "Видео в 720p теперь можно передавать через Bluetooth",
-  "post": "Новое расширение High Data Throughput позволило увеличить скорость передачи данных по Bluetooth до 7,5 Мбит/с. Этого достаточно для стабильной трансляции видео в разрешении 720p без использования Wi-Fi.",
-  "summary": "Трансляция стала возможной благодаря расширению High Data Throughput. Оно увеличило максимальную скорость передачи данных в режиме Bluetooth Low Energy с 2 до 7,5 Мбит/с. Американская компания Argenox показала на конференции Bluetooth Member Summit в Лондоне, как передавать видео в разрешении 720p напрямую по Bluetooth 7 , сообщает Notebookcheck. По словам представителей компании, это первая публичная демонстрация такой трансляции. По информации Notebookcheck, по Bluetooth можно передавать видео и в разрешении Full HD или выше. Передавать HD-видео позволило расширение High Data Throughput, которое утвердили в ноябре. Оно увеличило максимальную скорость передачи данных в энергоэффективном режиме Bluetooth Low Energy с 2 до 7,5 Мбит/с. Технология может пригодиться компактным устройствам, которые работают от аккумулятора. Например, умные очки с искусственным интеллектом могли бы передавать видео с камеры на смартфон для дальнейшей обработки. Среди других возможных применений Notebookcheck называет камеры наблюдения без Wi-Fi и небольшие беспроводные дисплеи. Соединить два устройства напрямую уже можно с помощью Wi-Fi Direct. Главное преимущество Bluetooth в этом случае — потенциально меньший расход энергии. Если оно сохранится и при непрерывной передаче видео, гаджеты смогут дольше работать без подзарядки. У производителей также появится возможность сделать устройства меньше и легче за счет менее емких аккумуляторов. Для просмотра фильмов, по оценке Notebookcheck, предпочтительным вариантом, скорее всего, останется Wi-Fi. У него значительно выше пропускная способность.",
-  "image": "https://resizer.mail.ru/p/25a66ffe-cc6e-545f-9c59-941970cc0b47/AQAKDx0P-FadH2iId-B-Rgr4V8lLUVm_LWfWG2oHYmPSYdRrndwxV0pNVNaCIl3k4TtwUbrpLHdIVFv5c4N9k132QLc.jpg",
-  "link": "https://hi-tech.mail.ru/news/164407-argenox-pokazala-kak-peredavat-video-v-720p-po-bluetooth-7/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "0a9f1ab9a9982a5a",
-  "roots": [
-   "blue",
-   "виде",
-   "можн",
-   "пере",
-   "тепе"
-  ],
-  "queued_at": "2026-12-24T00:02:35+00:00",
-  "checked": true
- },
- {
-  "id": "https://tass.ru/obschestvo/28450341",
-  "title": "Мурашко рассказал о появлении новых методов терапии для пациентов с раком",
-  "title_ru": "В России начали применять новые методы лечения онкологии",
-  "post": "Министр здравоохранения Михаил Мурашко сообщил о внедрении дистанционной лучевой терапии и современных радиофармпрепаратов. Эти технологии позволяют повысить точность воздействия на опухоли.",
-  "summary": "Среди них дистанционная лучевая терапия и современные радиофармпрепараты, отметил министр здравоохранения",
-  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250529/8261871.jpg",
-  "link": "https://tass.ru/obschestvo/28450341",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "01f517f3605e4d72",
-  "roots": [
-   "лече",
-   "мето",
-   "нача",
-   "онко",
-   "прим"
-  ],
-  "queued_at": "2026-12-24T10:46:21+00:00",
-  "checked": true
- },
- {
-  "id": "news717244854",
-  "title": "Manufactured sponge traps microplastics and uses sunlight to clean them for recycling",
-  "title_ru": "Создана губка, очищающая воду от микропластика",
-  "post": "Ученые создали специальную губку, которая эффективно улавливает микропластик в воде. Благодаря воздействию солнечного света материал очищается от загрязнений, что позволяет использовать его повторно и упрощает переработку собранного пластика.",
-  "summary": "Microplastics can pick up dyes, drug residues and other chemicals as they move through water. The contamination makes the particles harder to recycle once they are captured.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/manufactured-sponge-tr.jpg",
-  "link": "https://phys.org/news/2026-12-sponge-microplastics-sunlight-recycling.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "природа",
-  "score": 7.0,
-  "fingerprint": "04a427b73329532d",
-  "roots": [
-   "губк",
-   "микр",
-   "очищ",
-   "созд"
-  ],
-  "queued_at": "2026-12-24T11:16:13+00:00",
-  "checked": true
- },
- {
-  "id": "https://tass.ru/nauka/28450441",
-  "title": "Разработана инновационная система доставки лекарств в суставы",
-  "title_ru": "В России создали уникальную систему доставки лекарств в суставы",
-  "post": "Технология не имеет аналогов в странах Евразийского экономического союза. Разработка поможет повысить эффективность лечения заболеваний опорно-двигательного аппарата.",
-  "summary": "Такая лекарственная форма не имеет аналогов в России и странах Евразийского экономического союза",
-  "image": "",
-  "link": "https://tass.ru/nauka/28450441",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "07d8dee3b87c1166",
-  "roots": [
-   "дост",
-   "лека",
-   "сист",
-   "созд",
-   "суст",
-   "уник"
-  ],
-  "queued_at": "2026-12-24T11:16:13+00:00",
   "checked": true
  }
 ]
