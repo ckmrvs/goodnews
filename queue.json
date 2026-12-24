@@ -660,29 +660,6 @@
   "checked": true
  },
  {
-  "id": "https://www.abc.net.au/news/2026-12-24/photos-show-how-close-waverley-mill-came-to-disaster/107533954",
-  "title": "Photos show how close historic Waverley Mills came to disaster",
-  "title_ru": "В Тасмании спасли от пожара историческую мельницу",
-  "post": "Пожарным удалось остановить огонь, угрожавший 152-летней мельнице в Тасмании. Основное здание и производственные мощности исторического объекта удалось сохранить.",
-  "summary": "Firefighters managed to contain a massive blaze to outbuildings at Tasmania's 152-year-old Waverley Mills, preserving the production facility and main building.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/78bdcf1d9620c2b6db3398ebad6751f5?impolicy=wcms_crop_resize&cropH=843&cropW=1498&xPos=437&yPos=430&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2026-12-24/photos-show-how-close-waverley-mill-came-to-disaster/107533954",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "культура",
-  "score": 8.0,
-  "fingerprint": "bfbfafb783a70c77",
-  "roots": [
-   "исто",
-   "мель",
-   "пожа",
-   "спас",
-   "тасм"
-  ],
-  "queued_at": "2026-12-24T01:01:39+00:00",
-  "checked": true
- },
- {
   "id": "https://tass.ru/obschestvo/28448615",
   "title": "На Камчатке впервые провели трехуровневую гибридную реконструкцию тазового дна",
   "title_ru": "На Камчатке впервые провели трехуровневую гибридную реконструкцию тазового дна",
@@ -2830,6 +2807,32 @@
    "тепе"
   ],
   "queued_at": "2026-12-24T00:02:35+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://nplus1.ru/news/2026/12/24/spinal-transplant-ongoing",
+  "title": "У пациента с пересаженным участком спинного мозга частично восстановилась чувствительность",
+  "title_ru": "Пациент с пересаженным участком спинного мозга начал чувствовать прикосновения",
+  "post": "Это достижение нейрохирургов открывает новые возможности для лечения тяжелых травм позвоночника.",
+  "summary": "У пациента с пересаженным участком спинного мозга частично восстановилась чувствительность",
+  "image": "https://minio.nplus1.ru/app-images/media-revisions/1168022/9adc5f59-3aaf-42bb-8f88-931fc123d158/6b2ce91a0c676_cover-share.png",
+  "link": "https://nplus1.ru/news/2026/12/24/spinal-transplant-ongoing",
+  "source": "N+1",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 10.0,
+  "fingerprint": "1df4e6625534c785",
+  "roots": [
+   "мозг",
+   "нача",
+   "паци",
+   "пере",
+   "прик",
+   "спин",
+   "учас",
+   "чувс"
+  ],
+  "queued_at": "2026-12-24T10:16:23+00:00",
   "checked": true
  }
 ]
