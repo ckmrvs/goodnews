@@ -5350,7 +5350,37 @@
   "news717334081",
   "https://www.bbc.co.uk/sport/articles/cmdeen04w042o#1",
   "https://lenta.ru/news/2026/12/24/zvezda-mastera-i-margarity-obmateril-eltsina-iz-za-kino/",
-  "https://www.aljazeera.com/?t=1798122802"
+  "https://www.aljazeera.com/?t=1798122802",
+  "https://tass.ru/politika/28451935",
+  "https://timesofindia.indiatimes.com/world/us/a-venomous-yellow-bellied-sea-snake-washed-up-on-a-california-beach-as-el-nino-brings-rare-marine-life-north-experts-warn-more-could-appear-along-southern-california-coast/articleshow/137023395.cms",
+  "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo#6",
+  "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o#9",
+  "https://www.sports.ru/football/1117495895-robino-osvobodili-iz-tyurmy-na-rozhdestvo-i-novyj-god-eks-futbolist-pe.html",
+  "https://news.mongabay.com/?p=340527",
+  "https://www.theverge.com/?p=1062692",
+  "hWwVyECS2MqaqjannX2gmm",
+  "48879f114599b6c39c241bad54a9a1d4",
+  "https://tass.ru/obschestvo/28451921",
+  "https://www.sports.ru/football/1117495990-ponomarev-o-czska-ne-nado-inostrannyx-trenerov-nashi-chto-nichego-ne-s.html",
+  "https://timesofindia.indiatimes.com/india/cabinet-clears-railways-act-changes-to-pave-way-for-bullet-train-operations/articleshow/137024381.cms",
+  "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/c6lyylrz8112o#14",
+  "https://lenta.ru/news/2026/12/24/stalo-izvestno-o-pobyvavshih-na-kube-do-kolumba-vikingah/",
+  "https://www.aljazeera.com/?t=1798133009",
+  "http://www.africanews.com/2026/12/24/saddam-haftar-attends-military-drills-after-appointment-as-eastern-libya-army-chief/",
+  "news717169078",
+  "news717335341",
+  "a314792e5858237068b4dddb4415d3f3",
+  "https://tass.ru/obschestvo/28451799",
+  "https://www.sports.ru/football/1117495963-sportivnyj-yurist-zajczev-esli-rfs-fifa-uefa-i-afk-dogovoryatsya-vyxod.html",
+  "https://timesofindia.indiatimes.com/science/archaeology/texas-man-buys-193-acre-ranch-to-renovate-and-sell-discovers-98-million-year-old-dinosaur-footprints-turning-the-property-into-a-fossil-site-now-listed-for-2-99-million/articleshow/137008367.cms",
+  "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/cm2kkdg145w3o#2",
+  "https://lenta.ru/news/2026/12/24/kandidat-v-prezidenty-frantsii-predlozhil-zhurnalistu-otpravitsya-na-donbass/",
+  "https://www.aljazeera.com/?t=1798121482",
+  "news717335604",
+  "b4cbe8a052b2dbeb0825bdd7833c01a0",
+  "https://tass.ru/politika/28451937"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -5705,7 +5735,8 @@
   "b22024454ba3fe05",
   "e31a51fd1a9bc11c",
   "a80d5e53c0e38b6f",
-  "20273bf1359cea8c"
+  "20273bf1359cea8c",
+  "46cb38746765dbee"
  ],
  "published": [
   {
@@ -8312,6 +8343,15 @@
    "score": 8.0,
    "category": "наука",
    "at": "2026-12-24T17:47:19+00:00"
+  },
+  {
+   "title": "Заключенные спасли детей и бабушку из горящего дома",
+   "post": "Трое заключенных, ехавших на работу, заметили дым, идущий из частного дома. Они бросились внутрь, вынесли двоих детей и их бабушку, а затем согрели малышей своими куртками до приезда спасателей.",
+   "link": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
+   "source": "Good News Network",
+   "score": 10.0,
+   "category": "общество",
+   "at": "2026-12-24T18:16:17+00:00"
   }
  ],
  "published_roots": [
@@ -11214,45 +11254,52 @@
    "лесо",
    "пери",
    "юрск"
+  ],
+  [
+   "бабу",
+   "горя",
+   "дете",
+   "закл",
+   "спас"
   ]
  ],
- "last_category": "наука",
+ "last_category": "общество",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-24T17:46:13+00:00",
   "The Art Newspaper": "2026-12-24T11:16:13+00:00",
-  "Mongabay": "2026-12-24T15:46:11+00:00",
+  "Mongabay": "2026-12-24T18:16:13+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-24T17:46:13+00:00",
-  "Лента.ру": "2026-12-24T17:46:13+00:00",
-  "Hi-Tech Mail": "2026-12-24T17:46:13+00:00",
-  "Спортс.ру": "2026-12-24T17:46:13+00:00",
+  "ТАСС": "2026-12-24T18:16:13+00:00",
+  "Лента.ру": "2026-12-24T18:16:13+00:00",
+  "Hi-Tech Mail": "2026-12-24T18:16:13+00:00",
+  "Спортс.ру": "2026-12-24T18:16:13+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-24T17:46:13+00:00",
-  "Times of India": "2026-12-24T17:46:13+00:00",
-  "Phys.org": "2026-12-24T17:46:13+00:00",
-  "Medical Xpress": "2026-12-24T17:46:13+00:00",
+  "Times of India": "2026-12-24T18:16:13+00:00",
+  "Phys.org": "2026-12-24T18:16:13+00:00",
+  "Medical Xpress": "2026-12-24T18:16:13+00:00",
   "Naked Science": "2026-12-24T15:17:05+00:00",
   "Good News Network": "2026-12-24T16:46:09+00:00",
   "BBC": "2026-12-24T17:46:13+00:00",
   "BBC Наука": "2026-12-24T15:17:05+00:00",
-  "Al Jazeera": "2026-12-24T17:46:13+00:00",
+  "Al Jazeera": "2026-12-24T18:16:13+00:00",
   "Deutsche Welle": "2026-12-24T16:16:22+00:00",
-  "BBC Sport": "2026-12-24T17:46:13+00:00",
+  "BBC Sport": "2026-12-24T18:16:13+00:00",
   "N+1": "2026-12-24T16:46:09+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
   "ABC Australia": "2026-12-24T13:16:19+00:00",
   "The Japan Times": "2026-12-24T12:16:30+00:00",
-  "Africanews": "2026-12-24T17:46:13+00:00",
-  "Science Daily": "2026-12-24T17:46:13+00:00",
+  "Africanews": "2026-12-24T18:16:13+00:00",
+  "Science Daily": "2026-12-24T18:16:13+00:00",
   "NASA": "2026-12-24T11:16:13+00:00",
-  "Space.com": "2026-12-24T16:16:22+00:00",
-  "The Verge": "2026-12-24T15:46:11+00:00",
+  "Space.com": "2026-12-24T18:16:13+00:00",
+  "The Verge": "2026-12-24T18:16:13+00:00",
   "Science Daily Здоровье": "2026-12-24T17:46:13+00:00"
  },
  "stats": {
@@ -11564,37 +11611,37 @@
   },
   "2026-12-24": {
    "Hi-Tech Mail": {
-    "seen": 69,
+    "seen": 72,
     "good": 19,
     "posted": 5
    },
    "Times of India": {
-    "seen": 108,
-    "good": 22,
+    "seen": 110,
+    "good": 23,
     "posted": 6
    },
    "ТАСС": {
-    "seen": 115,
-    "good": 15,
+    "seen": 118,
+    "good": 16,
     "posted": 5
    },
    "Al Jazeera": {
-    "seen": 51,
+    "seen": 53,
     "good": 2,
     "posted": 1
    },
    "BBC Sport": {
-    "seen": 66,
+    "seen": 68,
     "good": 3,
     "posted": 2
    },
    "Medical Xpress": {
-    "seen": 19,
+    "seen": 20,
     "posted": 1,
     "good": 6
    },
    "Спортс.ру": {
-    "seen": 103,
+    "seen": 105,
     "good": 1
    },
    "BBC": {
@@ -11608,7 +11655,7 @@
     "posted": 2
    },
    "Phys.org": {
-    "seen": 24,
+    "seen": 26,
     "posted": 1,
     "good": 3
    },
@@ -11617,7 +11664,7 @@
     "good": 1
    },
    "Лента.ру": {
-    "seen": 102,
+    "seen": 104,
     "posted": 1,
     "good": 4
    },
@@ -11625,7 +11672,7 @@
     "seen": 33
    },
    "Mongabay": {
-    "seen": 8,
+    "seen": 9,
     "posted": 2,
     "good": 2
    },
@@ -11642,7 +11689,7 @@
     "posted": 1
    },
    "Good News Network": {
-    "posted": 2,
+    "posted": 3,
     "seen": 4,
     "good": 3
    },
@@ -11660,7 +11707,7 @@
     "posted": 1
    },
    "Africanews": {
-    "seen": 21,
+    "seen": 22,
     "good": 6,
     "posted": 2
    },
@@ -11668,13 +11715,13 @@
     "seen": 1
    },
    "The Verge": {
-    "seen": 7
+    "seen": 8
    },
    "CBC": {
     "seen": 2
    },
    "Space.com": {
-    "seen": 6,
+    "seen": 7,
     "good": 3,
     "posted": 1
    },
@@ -11687,8 +11734,8 @@
     "good": 1
    },
    "Science Daily": {
-    "seen": 2,
-    "good": 1
+    "seen": 4,
+    "good": 3
    }
   }
  },

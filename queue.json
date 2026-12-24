@@ -519,30 +519,6 @@
   "checked": true
  },
  {
-  "id": "https://timesofindia.indiatimes.com/life-style/people/bengaluru-couple-quit-their-rs-30-lpa-jobs-to-sell-samosas-they-now-run-multiple-outlets-across-the-country-and-have-built-a-rs-200-crore-business/articleshow/136976390.cms",
-  "title": "Bengaluru couple quit Rs 30 LPA jobs, build Rs 200 crore samosa business",
-  "title_ru": "Пара построила бизнес на самосах после ухода из офиса",
-  "post": "Семейная пара из Бангалора оставила успешную карьеру в офисе, чтобы открыть бизнес по производству самос. Риск оправдался: сегодня их компания оценивается в 200 крор рупий, а их продукция стала невероятно популярной.",
-  "summary": "Entrepreneurs Shikhar and Nidhi Singh left corporate jobs to launch Samosa Singh, now valued at Rs 200 crore. They spotted demand for consistent samosa quality and opened their first outlet with savings. They sold their Bengaluru flat for Rs 80 lakh to fund production. Product development supported growth in retail, catering and institutional supply. After pandemic setbacks, the company reached 50 cloud kitchens in eight cities by January 2023.",
-  "image": "https://static.toiimg.com/photo/msid-136976478,imgsize-2382271.cms",
-  "link": "https://timesofindia.indiatimes.com/life-style/people/bengaluru-couple-quit-their-rs-30-lpa-jobs-to-sell-samosas-they-now-run-multiple-outlets-across-the-country-and-have-built-a-rs-200-crore-business/articleshow/136976390.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "fc88a12c2280f2c8",
-  "roots": [
-   "бизн",
-   "офис",
-   "посл",
-   "пост",
-   "само",
-   "уход"
-  ],
-  "queued_at": "2026-12-24T03:01:39+00:00",
-  "checked": true
- },
- {
   "id": "https://tass.ru/obschestvo/28448615",
   "title": "На Камчатке впервые провели трехуровневую гибридную реконструкцию тазового дна",
   "title_ru": "На Камчатке впервые провели трехуровневую гибридную реконструкцию тазового дна",
@@ -2186,29 +2162,6 @@
   "checked": true
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=245234",
-  "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
-  "title_ru": "Заключенные спасли детей и бабушку из горящего дома",
-  "post": "Трое заключенных, ехавших на работу, заметили дым, идущий из частного дома. Они бросились внутрь, вынесли двоих детей и их бабушку, а затем согрели малышей своими куртками до приезда спасателей.",
-  "summary": "Three inmates on their morning commute to work spotted smoke pouring from a house and ran inside. They brought out a 2-year-old, a 4-year-old and the children’s grandmother, then gave the shivering kids their own sweatshirts. Kevin Dennis, George Ridener and Michael Talley are serving time for low-level felonies at Logan County Detention Center in […] The post Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "общество",
-  "score": 10.0,
-  "fingerprint": "46cb38746765dbee",
-  "roots": [
-   "бабу",
-   "горя",
-   "дете",
-   "закл",
-   "спас"
-  ],
-  "queued_at": "2026-12-24T15:17:05+00:00",
-  "checked": true
- },
- {
   "id": "50df713a8ae8aef268738fe293384da0",
   "title": "Ученые выяснили, что общение с близкими повышает энергию и снижает усталость",
   "title_ru": "Общение с близкими помогает восстановить силы",
@@ -2649,6 +2602,99 @@
    "успе"
   ],
   "queued_at": "2026-12-24T17:46:13+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+  "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+  "title_ru": "Ученые нашли способ обратить потерю памяти через микрофлору кишечника",
+  "post": "Ученые обнаружили, что старение кишечных бактерий нарушает связь между кишечником и мозгом, что ведет к потере памяти. Восстановление баланса микрофлоры у подопытных мышей позволило обратить процесс вспять, что дает надежду на новые методы борьбы с когнитивными нарушениями у людей.",
+  "summary": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+  "source": "Science Daily",
+  "lang": "en",
+  "category": "медицина",
+  "score": 10.0,
+  "fingerprint": "7d99257cd177c2bb",
+  "roots": [
+   "кише",
+   "микр",
+   "нашл",
+   "обра",
+   "памя",
+   "поте",
+   "спос"
+  ],
+  "queued_at": "2026-12-24T18:16:13+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/science/archaeology/texas-man-buys-193-acre-ranch-to-renovate-and-sell-discovers-98-million-year-old-dinosaur-footprints-turning-the-property-into-a-fossil-site-now-listed-for-2-99-million/articleshow/137008367.cms",
+  "title": "Texas man bought ranch to resell, found 98-million-year-old dinosaur footprints",
+  "title_ru": "На техасском ранчо нашли следы динозавра возрастом 98 млн лет",
+  "post": "Владелец ранчо в Техасе, купивший землю для перепродажи, обнаружил на участке следы динозавра возрастом 98 миллионов лет. Уникальная находка была сделана случайно во время осмотра территории, теперь место изучают палеонтологи.",
+  "summary": "",
+  "image": "https://static.toiimg.com/photo/msid-137008699,imgsize-1082838.cms",
+  "link": "https://timesofindia.indiatimes.com/science/archaeology/texas-man-buys-193-acre-ranch-to-renovate-and-sell-discovers-98-million-year-old-dinosaur-footprints-turning-the-property-into-a-fossil-site-now-listed-for-2-99-million/articleshow/137008367.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "наука",
+  "score": 9.0,
+  "fingerprint": "9e0f7b6ef0a5b0b8",
+  "roots": [
+   "возр",
+   "дино",
+   "нашл",
+   "ранч",
+   "след",
+   "теха"
+  ],
+  "queued_at": "2026-12-24T18:16:13+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+  "title": "Scientists discover a surprisingly human trait in baboons",
+  "title_ru": "Ученые обнаружили у павианов тягу к знаниям",
+  "post": "Ученые выяснили, что павианы способны находить удовольствие в самом процессе обучения. В ходе эксперимента обезьяны неоднократно выбирали более сложные задачи вместо легкого доступа к еде, что указывает на наличие у них любопытства, схожего с человеческим.",
+  "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+  "source": "Science Daily",
+  "lang": "en",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "550911a40ef9f472",
+  "roots": [
+   "знан",
+   "обна",
+   "пави"
+  ],
+  "queued_at": "2026-12-24T18:16:13+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28451921",
+  "title": "В Рыбинске увеличили единовременную выплату медикам до 4,2 млн рублей",
+  "title_ru": "В Рыбинске увеличили подъемные для врачей до 4,2 млн рублей",
+  "post": "В Рыбинске значительно увеличили размер единовременной выплаты для медиков. В ближайшие два года финансовую поддержку получат десятки специалистов, что поможет привлечь новые кадры в региональные больницы.",
+  "summary": "В 2027 году такую поддержку в регионе получат более 60 специалистов",
+  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261224/9677733.jpg",
+  "link": "https://tass.ru/obschestvo/28451921",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "e94a5420efb5bd3c",
+  "roots": [
+   "врач",
+   "подъ",
+   "рубл",
+   "рыби",
+   "увел"
+  ],
+  "queued_at": "2026-12-24T18:16:13+00:00",
   "checked": true
  }
 ]
