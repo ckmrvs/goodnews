@@ -309,29 +309,6 @@
   "checked": true
  },
  {
-  "id": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo#0",
-  "title": "Australian mainland set for first white Christmas in 20 years",
-  "title_ru": "В Австралии ожидается редкое снежное Рождество",
-  "post": "В некоторых районах Нового Южного Уэльса выпал снег, что стало настоящим сюрпризом для местных жителей. В последний раз подобное явление в летний период наблюдалось в Австралии два десятилетия назад.",
-  "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aebd/live/38fb0cf0-ff8b-11f1-83aa-1be806eb3ef7.png",
-  "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC",
-  "lang": "en",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "ba7d809cc86ff4ec",
-  "roots": [
-   "авст",
-   "ожид",
-   "редк",
-   "рожд",
-   "снеж"
-  ],
-  "queued_at": "2026-12-24T11:46:17+00:00",
-  "checked": true
- },
- {
   "id": "https://tass.ru/obschestvo/28450341",
   "title": "Мурашко рассказал о появлении новых методов терапии для пациентов с раком",
   "title_ru": "В России начали применять новые методы лечения онкологии",
@@ -586,30 +563,6 @@
    "уход"
   ],
   "queued_at": "2026-12-24T03:01:39+00:00",
-  "checked": true
- },
- {
-  "id": "https://timesofindia.indiatimes.com/world/us/california-construction-workers-helped-build-a-palm-springs-hotel-on-a-redevelopment-project-that-received-over-51-million-in-public-funding-a-nine-year-wage-dispute-has-now-recovered-nearly-4-1-million-for-86-workers/articleshow/136970164.cms",
-  "title": "86 California hotel workers recover $4.1 million after nine-year wage dispute",
-  "title_ru": "Работники отелей в США отсудили 4,1 млн долларов задолженности по зарплате",
-  "post": "Сотрудники отелей в Калифорнии добились выплаты 4,1 миллиона долларов после девятилетних судебных разбирательств. Работники боролись за честную оплату труда и наконец получили причитающиеся им средства.",
-  "summary": "",
-  "image": "https://static.toiimg.com/photo/msid-136970245,imgsize-1352756.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/california-construction-workers-helped-build-a-palm-springs-hotel-on-a-redevelopment-project-that-received-over-51-million-in-public-funding-a-nine-year-wage-dispute-has-now-recovered-nearly-4-1-million-for-86-workers/articleshow/136970164.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "7196c342a367bc35",
-  "roots": [
-   "долл",
-   "задо",
-   "зарп",
-   "отел",
-   "отсу",
-   "рабо"
-  ],
-  "queued_at": "2026-12-24T02:02:03+00:00",
   "checked": true
  },
  {
@@ -2484,6 +2437,124 @@
    "откр"
   ],
   "queued_at": "2026-12-24T15:17:05+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/a-70-year-old-wildlife-rehabilitator-nearly-shut-down-her-centre-when-it-had-just-300-ellen-kalish-kept-ravensbeard-alive-after-the-rockefeller-christmas-tree-owl-brought-her-rescue-work-national-attention/articleshow/136968866.cms",
+  "title": "US wildlife centre had $300 left; Rockefeller Christmas tree owl helped save it",
+  "title_ru": "Сова из нью-йоркской елки помогла спасти центр помощи животных",
+  "post": "Маленькая сова случайно запуталась в ветках главного новогоднего дерева в Нью-Йорке. После реабилитации птицу успешно выпустили на волю, а история ее спасения привлекла внимание к местному центру помощи животных.",
+  "summary": "In 2000, Ellen Kalish founded Ravensbeard Wildlife Center in New York to treat and rehabilitate animals. In November 2020, workers discovered an owl among branches of Manhattan’s Rockefeller Center tree. Kalish helped Rocky regain strength before releasing him in a wooded area. News of the rescue attracted donations and public attention, easing the center’s financial troubles, inspiring a children’s book, and advancing plans for a rehabilitation and education property.",
+  "image": "https://static.toiimg.com/photo/msid-136968913,imgsize-1044400.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/a-70-year-old-wildlife-rehabilitator-nearly-shut-down-her-centre-when-it-had-just-300-ellen-kalish-kept-ravensbeard-alive-after-the-rockefeller-christmas-tree-owl-brought-her-rescue-work-national-attention/articleshow/136968866.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "животные",
+  "score": 9.0,
+  "fingerprint": "e666f24b684f4053",
+  "roots": [
+   "живо",
+   "йорк",
+   "помо",
+   "спас",
+   "цент"
+  ],
+  "queued_at": "2026-12-24T15:46:11+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://mymodernmet.com/?p=864754",
+  "title": "Artist Turns Personal Memories Into Paintings Exploring the Spiritual and Physical Worlds [Interview]",
+  "title_ru": "Художница превращает личные воспоминания в глубокие картины",
+  "post": "Художница из Майами использует холст как способ осмыслить прошлое и передать то, что скрыто от глаз. В своих работах она исследует связь между духовным и физическим мирами.",
+  "summary": "Artist Turns Personal Memories Into Paintings Exploring the Spiritual and Physical Worlds [Interview] For artist Natalie Galindo, painting offers a way to revisit the past, make sense of the present, and give form to what lies beyond what we can see. The Miami-based artist draws inspiration from personal photographs and family histories, translating these fragments of lived experience into expressive oil paintings. Characterized by vibrant color and gestural […]",
+  "image": "",
+  "link": "https://mymodernmet.com/natalie-galindo-expressive-paintings-interview/",
+  "source": "My Modern Met",
+  "lang": "en",
+  "category": "культура",
+  "score": 8.0,
+  "fingerprint": "78a96c40365ca551",
+  "roots": [
+   "восп",
+   "глуб",
+   "карт",
+   "личн",
+   "прев",
+   "худо"
+  ],
+  "queued_at": "2026-12-24T15:46:11+00:00",
+  "checked": true
+ },
+ {
+  "id": "8Sn4L48k5g39PKUiaBzFU5",
+  "title": "Earth glows like Christmas lights | Space photo of the day for Dec. 24, 2026",
+  "title_ru": "Астронавт NASA запечатлел Землю, сияющую как новогодняя гирлянда",
+  "post": "Астронавт НАСА сделал потрясающий снимок Юго-Восточной Азии с борту МКС. На фотографии ночные огни городов и рыбацких судов сияют на поверхности планеты словно рождественская гирлянда.",
+  "summary": "NASA astronaut Luke Delaney on the International Space Station captured this long exposure shot of the colorful lights from fishing boats and cities across Southeast Asia on Nov. 28, 2026.",
+  "image": "https://cdn.mos.cms.futurecdn.net/yugRDabbw3goczbUF2rHsX-1920-80.jpg",
+  "link": "https://www.space.com/astronomy/earth/earth-glows-like-christmas-lights-space-photo-of-the-day-for-dec-24-2026",
+  "source": "Space.com",
+  "lang": "en",
+  "category": "космос",
+  "score": 8.0,
+  "fingerprint": "21ad82c3a0b21949",
+  "roots": [
+   "астр",
+   "гирл",
+   "запе",
+   "земл",
+   "ново",
+   "сияю"
+  ],
+  "queued_at": "2026-12-24T15:46:11+00:00",
+  "checked": true
+ },
+ {
+  "id": "http://www.africanews.com/2026/12/24/christmas-traditions-bring-bethlehems-manger-square-to-life/",
+  "title": "Christmas traditions bring Bethlehem's Manger Square to life",
+  "title_ru": "Вифлеем ожил благодаря праздничным традициям и детским оркестрам",
+  "post": "В канун праздника на площади собрались сотни местных скаутских оркестров с волынками и барабанами. Участники шествия подарили жителям атмосферу надежды и поддержки.",
+  "summary": "On Christmas Eve, Bethlehem’s Manger Square came alive with festive decorations, families and hundreds of Palestinian Christian scout bands playing bagpipes and drums, carrying a message of peace, hope and solidarity with the Palestinian people.",
+  "image": "http://images.euronews.com/articles/stories/10/04/76/76/640x360_cmsv2_1dfdc700-d1c0-54ce-8144-28a30fc10714-10047676.jpg?1798123682",
+  "link": "http://www.africanews.com/2026/12/24/christmas-traditions-bring-bethlehems-manger-square-to-life/",
+  "source": "Africanews",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "014709bf90155e9a",
+  "roots": [
+   "благ",
+   "вифл",
+   "детс",
+   "орке",
+   "праз",
+   "трад"
+  ],
+  "queued_at": "2026-12-24T15:46:11+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.sports.ru/hockey/1117495186-mogilnyj-o-vklyuchenii-v-zal-slavy-v-2025-m-byl-ochen-rad-i-udivlen-ka.html",
+  "title": "Могильный о включении в Зал славы в 2025-м: «Был очень рад и удивлен, камень с плеч упал. Приятно быть признанным во всем мире, это очень почетно»",
+  "title_ru": "Александр Могильный вошел в Зал хоккейной славы",
+  "post": "Знаменитый хоккеист после долгих лет ожидания вошел в Зал хоккейной славы. Спортсмен признался, что испытал огромное облегчение и радость от мирового признания.",
+  "summary": "Бывший нападающий «Баффало», «Ванкувера», «Нью-Джерси» и «Торонто», обладатель Кубка Стэнли Александр Могильный высказался о включении в Зал хоккейной славы. Могильный стал членом Зала славы в 2025 году. Он мог быть избран с 2009 года. «После стольких лет ожидания и стольких дискуссий лично я уже успокоился и ни о чем не думал. Признаюсь, со временем уже стало все равно, попаду я в Зал славы или нет. Но так вышло, что в прошлом году меня все же решили принять. Был очень рад этому и удивлен. Камень с плеч все-таки упал. Конечно, приятно быть признанным во всем мире, это очень почетно. Свой перстень члена Зала славы я уже получил», – сказал Могильный.",
+  "image": "",
+  "link": "https://www.sports.ru/hockey/1117495186-mogilnyj-o-vklyuchenii-v-zal-slavy-v-2025-m-byl-ochen-rad-i-udivlen-ka.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 7.0,
+  "fingerprint": "d563a6cb2c9c6aaa",
+  "roots": [
+   "алек",
+   "воше",
+   "моги",
+   "слав",
+   "хокк"
+  ],
+  "queued_at": "2026-12-24T15:46:11+00:00",
   "checked": true
  }
 ]
