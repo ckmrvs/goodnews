@@ -1,5 +1,52 @@
 [
  {
+  "id": "http://www.africanews.com/2026/12/24/dr-congo-christmas-brings-a-rare-moment-of-joy-to-war-hit-goma/",
+  "title": "DR Congo: Christmas brings a rare moment of joy to war-hit Goma",
+  "title_ru": "Праздник для детей в зоне конфликта в Конго",
+  "post": "В охваченном конфликтом городе Гома дети получили редкую возможность отвлечься от тяжелых будней. Волонтеры устроили для них праздник с подарками, играми и визитом Санта-Клауса, подарив семьям несколько часов спокойствия и радости.",
+  "summary": "Children in war-hit Goma enjoyed a rare moment of festive cheer as Santa Claus arrived with sweets, games and Christmas entertainment. The initiative offered families a welcome respite from the hardships of conflict.",
+  "image": "http://images.euronews.com/articles/stories/10/04/71/18/640x360_cmsv2_92fc516f-20c7-56f3-af92-f151fab3411d-10047118.jpg?1798098862",
+  "link": "http://www.africanews.com/2026/12/24/dr-congo-christmas-brings-a-rare-moment-of-joy-to-war-hit-goma/",
+  "source": "Africanews",
+  "lang": "en",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "08af2dce19dd2ed7",
+  "roots": [
+   "дете",
+   "конг",
+   "конф",
+   "праз"
+  ],
+  "queued_at": "2026-12-24T09:16:18+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/sports/chess/watch-12-year-old-chess-prodigy-vyom-malhotra-holds-world-no-2-hikaru-nakamura-to-a-draw-calls-mother-immediately/articleshow/137004716.cms",
+  "title": "Watch: 12-yo prodigy Vyom holds World No. 2 Hikaru, calls mother immediately",
+  "title_ru": "12-летний шахматист Вьом Малхотра сыграл вничью со второй ракеткой мира",
+  "post": "На турнире Czech Open 2026 юный спортсмен из Харьяны выполнил вторую норму международного мастера и преодолел отметку в 2400 пунктов Эло. Несмотря на технические неполадки с ноутбуком, он добился ничьей с Хикару Накамурой и сразу после партии поделился новостью с мамой.",
+  "summary": "Twelve-year-old Haryana chess prodigy Vyom Malhotra impressed after holding World No. 2 Hikaru Nakamura to a draw, immediately calling his mother to share the achievement. Vyom also secured his second IM norm at the Czech Open 2026, crossing 2400 Elo despite laptop troubles. With strong performances and continued support from his coaches, he is moving closer to his Grandmaster dream.",
+  "image": "https://static.toiimg.com/photo/msid-137005719,imgsize-77144.cms",
+  "link": "https://timesofindia.indiatimes.com/sports/chess/watch-12-year-old-chess-prodigy-vyom-malhotra-holds-world-no-2-hikaru-nakamura-to-a-draw-calls-mother-immediately/articleshow/137004716.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "дети",
+  "score": 9.0,
+  "fingerprint": "d7f5eb0b41805e83",
+  "roots": [
+   "внич",
+   "втор",
+   "летн",
+   "малх",
+   "раке",
+   "сыгр",
+   "шахм"
+  ],
+  "queued_at": "2026-12-24T09:16:18+00:00",
+  "checked": true
+ },
+ {
   "id": "https://tass.ru/obschestvo/28449591",
   "title": "В \"Склифе\" сообщили, что операции по пересадке кистей рук поставлены \"на поток\"",
   "title_ru": "В Склифе поставили на поток операции по пересадке кистей рук",
@@ -44,28 +91,6 @@
    "стра",
    "чемп",
    "юнио"
-  ],
-  "queued_at": "2026-12-24T07:16:20+00:00",
-  "checked": true
- },
- {
-  "id": "https://timesofindia.indiatimes.com/world/us/a-pittsburgh-couple-made-their-fortune-in-real-estate-and-are-now-giving-47-5-million-to-a-zoo-and-botanical-garden-the-gifts-are-the-largest-in-the-history-of-both-and-will-help-bring-orangutans-back-to-the-city/articleshow/137001626.cms",
-  "title": "Pittsburgh couple give $47.5m to zoo and garden to help bring back orangutans",
-  "title_ru": "Пара пожертвовала 47,5 млн долларов на помощь орангутанам",
-  "post": "Пара из Питтсбурга пожертвовала 47,5 миллионов долларов местному зоопарку и ботаническому саду. Средства пойдут на создание условий для возвращения орангутанов и развитие среды обитания для редких видов.",
-  "summary": "",
-  "image": "https://static.toiimg.com/photo/msid-137001663,imgsize-1102610.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/a-pittsburgh-couple-made-their-fortune-in-real-estate-and-are-now-giving-47-5-million-to-a-zoo-and-botanical-garden-the-gifts-are-the-largest-in-the-history-of-both-and-will-help-bring-orangutans-back-to-the-city/articleshow/137001626.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "животные",
-  "score": 9.0,
-  "fingerprint": "523502f77c377d93",
-  "roots": [
-   "долл",
-   "оран",
-   "поже",
-   "помо"
   ],
   "queued_at": "2026-12-24T07:16:20+00:00",
   "checked": true
@@ -353,6 +378,29 @@
    "созд"
   ],
   "queued_at": "2026-12-22T12:31:32+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o#5",
+  "title": "Robinson ranked world's best bowler - two years after nearly retiring",
+  "title_ru": "История возвращения крикетиста в мировой рейтинг",
+  "post": "Олли Робинсон, который два года назад был близок к уходу из крикета, совершил невероятный камбэк. После потери контракта и личных трудностей он сумел вернуться в форму и был признан лучшим боулером мира в своем виде спорта.",
+  "summary": "Seam bowler was dropped by England in 2024, lost his central contract and considered a dramatic career change.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b211/live/2ffe9730-fed1-11f1-839e-310ed0f73c2d.jpg",
+  "link": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "lang": "en",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "b22024454ba3fe05",
+  "roots": [
+   "возв",
+   "исто",
+   "крик",
+   "миро",
+   "рейт"
+  ],
+  "queued_at": "2026-12-24T09:16:18+00:00",
   "checked": true
  },
  {
@@ -2270,6 +2318,28 @@
   "checked": true
  },
  {
+  "id": "7736ddbab2d35ab2c2d68719b63674db",
+  "title": "Сотрудник Anthropic воссоздал трехмерный Манхэттен с помощью 100 ИИ-агентов",
+  "title_ru": "Сотрудник Anthropic воссоздал 3D-Манхэттен с помощью ИИ",
+  "post": "Разработчик воссоздал Манхэттен в 3D, используя более сотни ИИ-агентов. Проект учитывает данные открытых карт, включая расположение деревьев и станций велопроката, и доступен для изучения прямо в браузере.",
+  "summary": "Улицы и здания воспроизвели по данным открытых карт, а деревья и станции велопроката — по городским источникам. Проект доступен бесплатно прямо в браузере. Сотрудник компании Anthropic Анмол Тукрел (Anmol Tukrel) с помощью более 100 ИИ-агентов на базе Claude Opus 5.6 воссоздал трехмерный Манхэттен для браузерной игры Bike Around NYC . Для прогулок по виртуальному городу разработчик рекомендует использовать компьютер. Тукрел создал игру в ходе тестирования новой модели Anthropic и представил проект 21 декабря, в день выхода Claude Opus 5.6. По его наблюдениям, лучше всего ИИ-агенты справлялись с небольшими задачами. Например, один занимался исключительно деревьями, а другой проверил все 670 станций велопроката. Для поиска ошибок агенты по поручению Тукрела создали виртуального велосипедиста. Он искал места, где игрок мог застрять, а другие агенты исправляли ошибки. Впрочем, один из игроков рассказал, что все же застрял на площади Коламбус-Серкл. Еще двум агентам Тукрел поручил ускорить игру, не уточняя, как именно это сделать. В результате перед началом поездки вместо 48 секунд приходилось ждать менее 20 секунд. Расположение улиц и очертания зданий в игре воспроизвели по данным картографических проектов OpenStreetMap и Overture Maps. Местоположение деревьев определили по результатам городской переписи уличных деревьев Нью-Йорка. Координаты станций велопроката взяли у компании Lyft, оператора сервиса Citi Bike. Магазины тоже расположены там же, где в реальности, а вот названия у них вымышленные.",
+  "image": "https://resizer.mail.ru/p/0e3090a9-e5a7-5db1-af12-d6f8a3234344/AQAKr6xtJAUZfPvPKrifKLJi0SjSvpBEOZQjepu-Qlia90DjFcilQuZkl1DlCcv_y2Uhhhq25boez55gbGInHCcjvkc.png",
+  "link": "https://hi-tech.mail.ru/news/164494-sotrudnik-anthropic-s-pomoschyu-ii-vossozdal-manhetten-dlya/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "97e9f5c465337965",
+  "roots": [
+   "anth",
+   "восс",
+   "манх",
+   "помо"
+  ],
+  "queued_at": "2026-12-24T08:46:39+00:00",
+  "checked": true
+ },
+ {
   "id": "https://naked-science.ru/?p=1236878",
   "title": "Фотосинтез по всему миру ускорился на четверть",
   "title_ru": "Ученые выяснили, что фотосинтез на Земле ускорился на 25 процентов",
@@ -2761,78 +2831,6 @@
    "ядер"
   ],
   "queued_at": "2026-12-24T00:02:35+00:00",
-  "checked": true
- },
- {
-  "id": "https://tass.ru/obschestvo/28448641",
-  "title": "В Забайкалье более 23 тыс. работников школ и детсадов получат премии до Нового года",
-  "title_ru": "Более 23 тысяч педагогов Забайкалья получат премии к Новому году",
-  "post": "Выплаты сотрудникам школ и детских садов поступят на счета до конца декабря. Средства выделены из регионального бюджета в качестве поощрения перед праздниками.",
-  "summary": "",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28448641",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "1f1650ba70eb1cdf",
-  "roots": [
-   "боле",
-   "заба",
-   "ново",
-   "педа",
-   "полу",
-   "прем",
-   "тыся"
-  ],
-  "queued_at": "2026-12-23T23:31:34+00:00",
-  "checked": true
- },
- {
-  "id": "news717263701",
-  "title": "Rock added to farm fields can remove CO₂ from atmosphere without becoming a source",
-  "title_ru": "Фермеры начали использовать горные породы для очистки атмосферы от CO2",
-  "post": "Фермеры начали использовать метод усиленного выветривания горных пород, чтобы очищать воздух от углекислого газа. Рассыпая каменную крошку по полям, аграрии не только снижают уровень CO2 в атмосфере, но и восстанавливают питательные вещества в почве.",
-  "summary": "One way to remove carbon dioxide (CO2), the primary greenhouse gas emitted from human activities, from the atmosphere comes from an unusual source: farmers growing crops. Using a practice called enhanced rock weathering, farmers can balance soil acidity and replenish soil nutrients by spreading crushed limestone or silicate rocks like basalt on fields. The rocks consume atmospheric CO2 as they break down.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/adding-rock-to-farm-fi.jpg",
-  "link": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "природа",
-  "score": 7.0,
-  "fingerprint": "4da689825e736a47",
-  "roots": [
-   "атмо",
-   "горн",
-   "испо",
-   "нача",
-   "очис",
-   "поро",
-   "ферм"
-  ],
-  "queued_at": "2026-12-23T23:31:34+00:00",
-  "checked": true
- },
- {
-  "id": "7736ddbab2d35ab2c2d68719b63674db",
-  "title": "Сотрудник Anthropic воссоздал трехмерный Манхэттен с помощью 100 ИИ-агентов",
-  "title_ru": "Сотрудник Anthropic воссоздал 3D-Манхэттен с помощью ИИ",
-  "post": "Разработчик воссоздал Манхэттен в 3D, используя более сотни ИИ-агентов. Проект учитывает данные открытых карт, включая расположение деревьев и станций велопроката, и доступен для изучения прямо в браузере.",
-  "summary": "Улицы и здания воспроизвели по данным открытых карт, а деревья и станции велопроката — по городским источникам. Проект доступен бесплатно прямо в браузере. Сотрудник компании Anthropic Анмол Тукрел (Anmol Tukrel) с помощью более 100 ИИ-агентов на базе Claude Opus 5.6 воссоздал трехмерный Манхэттен для браузерной игры Bike Around NYC . Для прогулок по виртуальному городу разработчик рекомендует использовать компьютер. Тукрел создал игру в ходе тестирования новой модели Anthropic и представил проект 21 декабря, в день выхода Claude Opus 5.6. По его наблюдениям, лучше всего ИИ-агенты справлялись с небольшими задачами. Например, один занимался исключительно деревьями, а другой проверил все 670 станций велопроката. Для поиска ошибок агенты по поручению Тукрела создали виртуального велосипедиста. Он искал места, где игрок мог застрять, а другие агенты исправляли ошибки. Впрочем, один из игроков рассказал, что все же застрял на площади Коламбус-Серкл. Еще двум агентам Тукрел поручил ускорить игру, не уточняя, как именно это сделать. В результате перед началом поездки вместо 48 секунд приходилось ждать менее 20 секунд. Расположение улиц и очертания зданий в игре воспроизвели по данным картографических проектов OpenStreetMap и Overture Maps. Местоположение деревьев определили по результатам городской переписи уличных деревьев Нью-Йорка. Координаты станций велопроката взяли у компании Lyft, оператора сервиса Citi Bike. Магазины тоже расположены там же, где в реальности, а вот названия у них вымышленные.",
-  "image": "https://resizer.mail.ru/p/0e3090a9-e5a7-5db1-af12-d6f8a3234344/AQAKr6xtJAUZfPvPKrifKLJi0SjSvpBEOZQjepu-Qlia90DjFcilQuZkl1DlCcv_y2Uhhhq25boez55gbGInHCcjvkc.png",
-  "link": "https://hi-tech.mail.ru/news/164494-sotrudnik-anthropic-s-pomoschyu-ii-vossozdal-manhetten-dlya/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "97e9f5c465337965",
-  "roots": [
-   "anth",
-   "восс",
-   "манх",
-   "помо"
-  ],
-  "queued_at": "2026-12-24T08:46:39+00:00",
   "checked": true
  }
 ]
