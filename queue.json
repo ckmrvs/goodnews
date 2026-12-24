@@ -331,6 +331,75 @@
   "checked": true
  },
  {
+  "id": "https://tass.ru/obschestvo/28448853",
+  "title": "В Карелии поощрят медиков, которые перешли реку по льду ради спасения человека",
+  "title_ru": "Медики спасли пациентку, перейдя реку по льду",
+  "post": "Врачи проявили настоящий героизм, преодолев ледяную реку, чтобы вовремя оказать помощь пациентке. Сейчас женщина находится под наблюдением специалистов, ее состояние удалось стабилизировать.",
+  "summary": "Состояние женщины удалось стабилизировать",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28448853",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "27a5757ff354c0aa",
+  "roots": [
+   "меди",
+   "паци",
+   "пере",
+   "спас"
+  ],
+  "queued_at": "2026-12-24T03:01:39+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/a-chimpanzee-rescued-from-an-oregon-zoo-last-year-became-the-first-to-get-past-both-electric-fences-at-his-washington-sanctuary-since-2011-he-crossed-a-highway-and-walked-home-with-a-caregiver-unharmed/articleshow/136968678.cms",
+  "title": "Rescued chimpanzee escapes sanctuary fences, crosses highway and walks home safely",
+  "title_ru": "Сбежавший шимпанзе благополучно вернулся домой",
+  "post": "Шимпанзе по кличке Джордж совершил побег из заповедника, но благодаря слаженным действиям сотрудников и полиции благополучно вернулся обратно. Животное преодолело путь через шоссе и самостоятельно пришло домой, никто в ходе инцидента не пострадал.",
+  "summary": "After chimpanzee George escaped his Washington sanctuary on December 19, crossed a road, and returned with a caregiver, staff said no one was hurt. They activated emergency procedures and received help from county deputies and state patrol officers. George came back without sedation, later showed knuckle abrasions, and spent the night with chimpanzee Cy. The sanctuary is reviewing footage.",
+  "image": "https://static.toiimg.com/photo/msid-136968734,imgsize-890140.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/a-chimpanzee-rescued-from-an-oregon-zoo-last-year-became-the-first-to-get-past-both-electric-fences-at-his-washington-sanctuary-since-2011-he-crossed-a-highway-and-walked-home-with-a-caregiver-unharmed/articleshow/136968678.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "e9d402072c9a4e1f",
+  "roots": [
+   "благ",
+   "верн",
+   "домо",
+   "сбеж",
+   "шимп"
+  ],
+  "queued_at": "2026-12-24T03:01:39+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/life-style/people/bengaluru-couple-quit-their-rs-30-lpa-jobs-to-sell-samosas-they-now-run-multiple-outlets-across-the-country-and-have-built-a-rs-200-crore-business/articleshow/136976390.cms",
+  "title": "Bengaluru couple quit Rs 30 LPA jobs, build Rs 200 crore samosa business",
+  "title_ru": "Пара построила бизнес на самосах после ухода из офиса",
+  "post": "Семейная пара из Бангалора оставила успешную карьеру в офисе, чтобы открыть бизнес по производству самос. Риск оправдался: сегодня их компания оценивается в 200 крор рупий, а их продукция стала невероятно популярной.",
+  "summary": "Entrepreneurs Shikhar and Nidhi Singh left corporate jobs to launch Samosa Singh, now valued at Rs 200 crore. They spotted demand for consistent samosa quality and opened their first outlet with savings. They sold their Bengaluru flat for Rs 80 lakh to fund production. Product development supported growth in retail, catering and institutional supply. After pandemic setbacks, the company reached 50 cloud kitchens in eight cities by January 2023.",
+  "image": "https://static.toiimg.com/photo/msid-136976478,imgsize-2382271.cms",
+  "link": "https://timesofindia.indiatimes.com/life-style/people/bengaluru-couple-quit-their-rs-30-lpa-jobs-to-sell-samosas-they-now-run-multiple-outlets-across-the-country-and-have-built-a-rs-200-crore-business/articleshow/136976390.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "fc88a12c2280f2c8",
+  "roots": [
+   "бизн",
+   "офис",
+   "посл",
+   "пост",
+   "само",
+   "уход"
+  ],
+  "queued_at": "2026-12-24T03:01:39+00:00",
+  "checked": true
+ },
+ {
   "id": "https://timesofindia.indiatimes.com/world/us/california-construction-workers-helped-build-a-palm-springs-hotel-on-a-redevelopment-project-that-received-over-51-million-in-public-funding-a-nine-year-wage-dispute-has-now-recovered-nearly-4-1-million-for-86-workers/articleshow/136970164.cms",
   "title": "86 California hotel workers recover $4.1 million after nine-year wage dispute",
   "title_ru": "Работники отелей в США отсудили 4,1 млн долларов задолженности по зарплате",
@@ -350,27 +419,6 @@
    "отел",
    "отсу",
    "рабо"
-  ],
-  "queued_at": "2026-12-24T02:02:03+00:00",
-  "checked": true
- },
- {
-  "id": "64cc56899f100a12096612d36befde8c",
-  "title": "Ученые превратили клетки рыб в лазеры, и это может стать прорывом в медицине",
-  "title_ru": "Ученые создали лазеры из клеток рыб",
-  "post": "Физики научились превращать клетки аквариумных рыбок в микроскопические лазеры. Эти структуры, которые в природе отвечают за отражение света, теперь могут генерировать его, что открывает новые возможности для биомедицинских исследований.",
-  "summary": "Физики превратили клетки популярной аквариумной рыбки, неоновой тетры, в набор микроскопических лазеров. Структуры, которые эволюция создала для отражения света, удалось заставить его генерировать. Неоновая тетра родом из пресных вод Южной Америки и обязана своей популярностью ярко-голубой полосе вдоль боков. Цвет этой полосы создают не только пигменты, но и сама физика. В особых клетках, иридофорах, лежат стопки микроскопических кристаллов гуанина, одного из четырех «символов» генетического кода. Между кристаллами расположены слои водянистой цитоплазмы. Свет отражается от них так, что одни длины волн усиливают друг друга, а другие гасятся. Это явление называют структурным цветом. Меняя наклон кристаллов, рыбка меняет цвет отраженного света и переливается. Такая конструкция напоминает брэгговский отражатель, оптический элемент, который широко используют в технике. Поэтому тетра оказалась удобным кандидатом на роль биологического лазера. В обычном лазере источник энергии возбуждает электроны в рабочей среде. Возвращаясь в исходное состояние, они испускают фотоны, а те заставляют другие возбужденные электроны излучать синхронно. Поддерживать процесс помогают зеркала. У тетры их роль могут играть многократные отражения от стопок примерно из 20 кристаллов гуанина. Не хватало рабочей среды и мощной порции энергии. Рабочую среду специалисты Флоридского политехнического университета и Университета Янгстауна создали сами: пропитали клетки законсервированных рыбок светящимся красителем флуоресцеином и облучили трехнаносекундным импульсом синего лазера. Когда энергия превышала критический порог, свет приобретал признаки лазерного: становился более узким по спектру, поляризованным и направленным. После повторных импульсов пик излучения даже сместился с 530 до 547 нанометров, потому что структура клеток деформировалась.",
-  "image": "https://resizer.mail.ru/p/89532286-e340-5e34-a12d-f8a76d8ef02c/AQAK2HWMV3va0AHM8A1-mcAno-2eWZjTRlQ9QUeZrVJ4fIWE2jFqKIwAuDGm5bGe8xl-2jbI3hCqA6IpJoFlb_1MxD8.jpg",
-  "link": "https://hi-tech.mail.ru/news/164389-uchenye-prevratili-kletki-ryb-v-lazery-i-eto-mozhet-stat-proryvom-v-medicine/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "8a0f7d059531b456",
-  "roots": [
-   "клет",
-   "лазе",
-   "созд"
   ],
   "queued_at": "2026-12-24T02:02:03+00:00",
   "checked": true
@@ -2175,6 +2223,30 @@
   "checked": true
  },
  {
+  "id": "2ab61882b26ffdb6eb345c8f51d67c89",
+  "title": "На старых жестких дисках нашли файлы невышедшей консоли Nintendo PlayStation",
+  "title_ru": "Найдена прошивка невышедшей консоли Nintendo PlayStation",
+  "post": "В архивах игровой студии обнаружили уникальные файлы невыпущенной консоли Nintendo PlayStation. Среди находок — прошивка устройства и исходные коды игр, которые считались утраченными десятилетиями.",
+  "summary": "В архиве обнаружили прошивку консоли, инструменты для разработки игр и исходный код Night Trap и Sewer Shark. В резервных копиях жестких дисков игровой студии Digital Pictures нашли архив файлов Nintendo PlayStation — совместной консоли Nintendo и Sony, которая так и не вышла. Об этом сообщил бывший глава издательства Limited Run Games Джош Фэрхерст (Josh Fairhurst). Файлы обнаружил основатель студии Screaming Villains Тайлер Хогл. Как пишет Time Extension, Хогл работает над обновленными версиями игр Digital Pictures для современных платформ. По словам Фэрхерста, которые приводит Time Extension, в архиве есть исходный код двух игр — Night Trap и Sewer Shark. Также удалось найти системную прошивку консоли (BIOS), полный набор инструментов для создания игр и демонстрационный проект, который Nintendo и Sony передавали разработчикам. Подлинность находки еще предстоит проверить специалистам. Digital Pictures одной из первых начала разрабатывать игры для Nintendo PlayStation. Когда Nintendo и Sony прекратили сотрудничество , студии пришлось переключиться на Sega CD. В 1994 году Sony самостоятельно выпустила 32-битную консоль PlayStation. По оценке Фэрхерста, публикация архива может значительно ускорить изучение Nintendo PlayStation и разработку эмуляторов — программ, которые воспроизводят работу консоли на других устройствах. Фэрхерст и Хогл уже связались с организацией, которая может помочь сохранить файлы.",
+  "image": "https://resizer.mail.ru/p/588d9e4f-bb48-5431-b703-5b1be0e9681d/AQAKW69DVVKculQ5TevQaBXgYNbo63SmJVEwlDidn_XDTHWVv5azXCs3K3ussNQ7mV6kTC_lb37YvkAicT2EVEi7obs.jpg",
+  "link": "https://hi-tech.mail.ru/news/164338-nashli-arhiv-failov-tak-i-ne-vyshedshei-konsoli-nintendo/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "9100447c27d5248f",
+  "roots": [
+   "nint",
+   "play",
+   "конс",
+   "найд",
+   "невы",
+   "прош"
+  ],
+  "queued_at": "2026-12-24T03:01:39+00:00",
+  "checked": true
+ },
+ {
   "id": "b9447cd1b82837695afb0cd8061fe7b4",
   "title": "Ученые обнаружили удивительное свойство черники",
   "title_ru": "Черника улучшает работу мозга у пожилых людей",
@@ -2740,77 +2812,6 @@
    "соор"
   ],
   "queued_at": "2026-12-23T20:01:49+00:00",
-  "checked": true
- },
- {
-  "id": "news717246859",
-  "title": "The right neighborhood landscape may protect your brain health",
-  "title_ru": "Зеленые районы помогают сохранить здоровье мозга в старости",
-  "post": "Исследователи из Мичиганского университета выяснили, что жизнь в озелененных районах с развитой инфраструктурой положительно влияет на здоровье мозга пожилых людей. Доступ к паркам и удобствам помогает поддерживать когнитивные функции лучше, чем жизнь в мегаполисах или глуши.",
-  "summary": "Older adults who live in neighborhoods that combine substantial greenery with nearby amenities may experience better brain health than those who live in predominantly urban or very rural areas, say University of Michigan researchers.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/green-neighborhood.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-neighborhood-landscape-brain-health.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "950c5dee569960ce",
-  "roots": [
-   "здор",
-   "зеле",
-   "мозг",
-   "помо",
-   "райо",
-   "сохр",
-   "стар"
-  ],
-  "queued_at": "2026-12-23T19:31:29+00:00",
-  "checked": true
- },
- {
-  "id": "https://www.aljazeera.com/?t=1798050209",
-  "title": "England’s Ollie Robinson named cricket’s world number one Test bowler",
-  "title_ru": "Олли Робинсон стал лучшим боулером мира в крикете",
-  "post": "Английский боулер Олли Робинсон возглавил мировой рейтинг в тестовом крикете. Спортсмен назвал свое достижение сюрреалистичным, отметив, что путь к первой строчке был непростым и потребовал полной самоотдачи.",
-  "summary": "England seamer Ollie Robinson says his rise to top of Test bowling ranking, replacing Mitchell Starc, is 'surreal'.",
-  "image": "",
-  "link": "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss",
-  "source": "Al Jazeera",
-  "lang": "en",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "ef9e94c06af9a5a8",
-  "roots": [
-   "боул",
-   "крик",
-   "лучш",
-   "роби"
-  ],
-  "queued_at": "2026-12-23T19:31:29+00:00",
-  "checked": true
- },
- {
-  "id": "news717247923",
-  "title": "Quantum interface links more than 100 atoms to one optical fiber while keeping each accessible",
-  "title_ru": "Создан квантовый интерфейс для связи 100 атомов с оптоволокном",
-  "post": "Японским исследователям удалось связать более 100 атомов цезия с оптическим волокном. Это важный шаг для создания масштабных квантовых сетей, где каждый атом остается доступным для управления.",
-  "summary": "Connecting quantum devices into larger networks requires interfaces linking individually controllable atoms with photons in optical fibers. In a recent study, researchers from Japan developed a quantum interface coupling more than 100 individually addressable cesium atoms to an optical nanofiber. Their approach allows selected atoms to be excited with a focused laser and their emitted photons to couple into and travel along the nanofiber, providing a foundation for scalable quantum networks and distributed quantum computing.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/over-100-individually.jpg",
-  "link": "https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "01cade1f0cd85c0a",
-  "roots": [
-   "атом",
-   "инте",
-   "кван",
-   "опто",
-   "связ",
-   "созд"
-  ],
-  "queued_at": "2026-12-23T19:01:48+00:00",
   "checked": true
  }
 ]
