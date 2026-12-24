@@ -1713,28 +1713,6 @@
   "checked": true
  },
  {
-  "id": "879105957ee954be83b50007f5c7ebf6",
-  "title": "На калькуляторе Casio запустили разговорную нейросеть на 155 тыс. параметров",
-  "title_ru": "На калькуляторе Casio запустили нейросеть",
-  "post": "Энтузиаст смог запустить полноценную разговорную нейросеть на обычном графическом калькуляторе. Модель весит всего 98 КБ, но при этом способна поддерживать диалог на английском языке.",
-  "summary": "Разработчик под ником Mingay запустил на графическом калькуляторе Casio fx-9750GIII разговорную нейросеть USTM-1. Модель на 155 тыс. параметров умещается в 98 КБ памяти и поддерживает многоходовой диалог на английском. Разработчик под ником Mingay выложил в открытый доступ USTM-1 — разговорную нейросеть, которая работает прямо на графическом калькуляторе Casio fx-9750GIII. Проект опубликован на Hugging Face, там же лежат готовые веса и файл для калькулятора. Название расшифровывается как Ultra Small Tsundere Model v1. Это чат-бот на 155 472 параметра, обученный с нуля в нативном 4-битном формате MXFP4. Вместе с токенизатором модель занимает 98,25 КБ флеш-памяти и использует около 67,8 КБ оперативной памяти. Готовое приложение TSUNCHAT.g1a весит 146,11 КБ: его копируют на калькулятор через USB и запускают из главного меню. Процессор у калькулятора — 29 МГц без аппаратного блока вычислений с плавающей точкой, поэтому отвечает модель медленно: примерно по одному токену в секунду. Общение идет на монохромном экране в стиле «цундере». На «How are you doing today?» бот отвечает «I am fine, but why are you asking me?», а на «Thanks for always talking with me!» — «Don't get used to it, you dummy». Мировых знаний, математики или программирования модель не хранит: это экспериментальная игрушка для коротких реплик в характере. На вопрос «What is 47 times 83?» она отвечает «Why are you asking me?», а на набор случайных символов — «What is wrong with you? Speak properly».",
-  "image": "https://resizer.mail.ru/p/e9e335b4-4f0e-5ce9-a247-dfd27b251db4/AQAKcenvR5dW79Iy9W6AbnZhfDxBadEGxQBOveLufo8VGpNTegB68GiaRvZkZ1hZQ1Dht61hVPWnflTdHXNaS1Y-L8E.png",
-  "link": "https://hi-tech.mail.ru/news/164306-na-kalkulyatore-casio-zapustili-razgovornuyu-nejroset/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "1c0104f1778cc695",
-  "roots": [
-   "casi",
-   "запу",
-   "каль",
-   "нейр"
-  ],
-  "queued_at": "2026-12-24T07:16:20+00:00",
-  "checked": true
- },
- {
   "id": "https://www.abc.net.au/news/2026-12-24/michelin-arrival-brings-booking-spike-extra-jobs-tourism/107534748",
   "title": "Michelin's arrival brings booking spike, extra jobs and overseas visitors to SA",
   "title_ru": "Ресторан в ЮАР расцвел после получения признания от гида Michelin",
@@ -2368,27 +2346,6 @@
   "checked": true
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
-  "title": "Scientists discover a surprisingly human trait in baboons",
-  "title_ru": "Ученые обнаружили у павианов тягу к знаниям",
-  "post": "Ученые выяснили, что павианы способны находить удовольствие в самом процессе обучения. В ходе эксперимента обезьяны неоднократно выбирали более сложные задачи вместо легкого доступа к еде, что указывает на наличие у них любопытства, схожего с человеческим.",
-  "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "550911a40ef9f472",
-  "roots": [
-   "знан",
-   "обна",
-   "пави"
-  ],
-  "queued_at": "2026-12-24T18:16:13+00:00",
-  "checked": true
- },
- {
   "id": "https://tass.ru/obschestvo/28451963",
   "title": "Расстрелянного под Смоленском белого лебедя успешно прооперировали",
   "title_ru": "Под Смоленском спасли подстреленного лебедя",
@@ -2649,6 +2606,76 @@
    "пожи"
   ],
   "queued_at": "2026-12-24T21:16:13+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://news.mongabay.com/?p=340544",
+  "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
+  "title_ru": "В горах Танзании нашли новый вид орхидеи с пурпурными цветами",
+  "post": "Растение с одним широким листом обитает в зоне брызг водопадов в двух долинах гор Удзунгва. Ученые насчитали около тысячи экземпляров этого редкого вида.",
+  "summary": "Botanists have discovered a new species of orchid in Tanzania, with magenta flowers and a single broad leaf, growing within the spray zone of rushing water in just two valleys in the south of the Udzungwa Mountains. No other populations of the orchids, estimated to total around 1,000 individual plants growing in a few isolated […]",
+  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24202749/image004-scaled-1-768x512.jpg",
+  "link": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
+  "source": "Mongabay",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "2dd3d8ee311820f0",
+  "roots": [
+   "гора",
+   "нашл",
+   "орхи",
+   "пурп",
+   "танз",
+   "цвет"
+  ],
+  "queued_at": "2026-12-24T21:46:17+00:00",
+  "checked": true
+ },
+ {
+  "id": "f9a71c4185c1d09eeb416507b3154ade",
+  "title": "Для роботов создали искусственную кожу, способную уловить вес стикера",
+  "title_ru": "Инженеры разработали чувствительную кожу MoiréSkin для роботов",
+  "post": "Разработка Мичиганского университета на основе силиконовой мембраны распознает вес бумажного стикера. Технология позволяет манипулировать хрупкими объектами, например, поднимать клубнику без повреждений.",
+  "summary": "Во время испытаний инженеры с помощью захвата с искусственной кожей MoiréSkin смогли поднять клубнику, не помяв ягоду. Жесткость кончика пальца можно регулировать, меняя давление воздуха внутри. Инженеры Мичиганского университета разработали искусственную кожу MoiréSkin для пальцев роботов. Она настолько чувствительна, что способна уловить вес одного бумажного стикера, сообщает Interesting Engineering. В основе технологии лежит силиконовая мембрана с двумя слоями тонких полосок, которые образуют муаровый узор. За его изменениями следит встроенная камера. При прикосновении рисунок искажается в месте контакта, а программа определяет его положение и силу давления. Жесткость пальца можно регулировать с помощью воздуха внутри конструкции. В испытаниях MoiréSkin распознала предмет массой 0,67 грамма, а средняя погрешность измерения силы при легких касаниях составила 3,78 миллиньютона. Датчик также помог роботизированной руке поднимать стакан с водой, постепенно увеличивая силу захвата по мере роста его массы. С помощью MoiréSkin исследователи подняли клубнику, голубику и кусочек тофу, не повредив их. Теперь инженеры планируют установить датчики на подвижные пальцы роботов и проверить их долговечность. Результаты работы опубликованы в материалах конференции MobiCom. Разработчики подали заявки на патенты и ищут партнеров для коммерциализации технологии. Точно контролировать силу захвата роботам приходится и при работе с тонкими нитями. Китайскую роботизированную кисть OmniHand 3 Ultra с тактильными датчиками научили разделять шелковую нить на отдельные волокна и вышивать.",
+  "image": "https://resizer.mail.ru/p/251d9f2b-3e5f-54c4-b38c-50dbab08a2c6/AQAKYG5tVd_eTLMgFtXFBStgrteCdRJjC_wnxil_ayhiQKyxzgQ-jyz3nZgSpJwssKgd_JGrInAEvDfI704M1N_uqYk.png",
+  "link": "https://hi-tech.mail.ru/news/164555-dlya-robotov-sozdali-iskusstvennuyu-kozhu-sposobnuyu-ulovit-ves/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 8.0,
+  "fingerprint": "52c38f1dda3116ee",
+  "roots": [
+   "инже",
+   "разр",
+   "робо",
+   "чувс"
+  ],
+  "queued_at": "2026-12-24T21:46:17+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-25/tasmania-working-on-christmas-day/107535872",
+  "title": "Why these Tasmanians are heading to work on Christmas Day",
+  "title_ru": "Жители Тасмании устроили благотворительный обед для тех, кто работает в Рождество",
+  "post": "Жители Тасмании, работающие в Рождество, организовали праздничный обед для сотен людей. Несмотря на смену в больницах и на паромных переправах, они находят способ создать атмосферу праздника для окружающих.",
+  "summary": "From an emergency department to a ferry terminal, these Tasmanians are working on Christmas Day, with rocky road, Santa hats and a charity lunch for hundreds along the way.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/2a74221aca97f2f454f0e9f480983be3?impolicy=wcms_crop_resize&cropH=2264&cropW=4024&xPos=0&yPos=30&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-25/tasmania-working-on-christmas-day/107535872",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "72053b091758e65b",
+  "roots": [
+   "благ",
+   "жите",
+   "рабо",
+   "рожд",
+   "тасм",
+   "устр"
+  ],
+  "queued_at": "2026-12-24T21:46:17+00:00",
   "checked": true
  }
 ]
