@@ -468,29 +468,6 @@
   "checked": true
  },
  {
-  "id": "https://timesofindia.indiatimes.com/sports/cricket/news/new-world-record-for-india-keralas-sajana-sajeevan-creates-cricket-history-with-nine-maiden-overs/articleshow/137000174.cms",
-  "title": "New world record for India! Kerala’s Sajana creates history with maiden overs",
-  "title_ru": "Индийская спортсменка установила рекорд в крикете",
-  "post": "Индийская спортсменка Саджана Садживан вошла в историю крикета, сделав серию из девяти «мейден-оверов» и оформив хет-трик в одном матче. Ее выдающаяся игра помогла команде одержать победу с разгромным счетом.",
-  "summary": "Kerala all-rounder Sajana Sajeevan created history by bowling nine maiden overs and taking three wickets, including a hat-trick, against Uttarakhand in a senior women's one-day match. She also scored 47 runs as Kerala won by 148 runs. Sajana now leads the tournament's wicket charts with 10 wickets from three matches.",
-  "image": "https://static.toiimg.com/photo/msid-137000207,imgsize-28252.cms",
-  "link": "https://timesofindia.indiatimes.com/sports/cricket/news/new-world-record-for-india-keralas-sajana-sajeevan-creates-cricket-history-with-nine-maiden-overs/articleshow/137000174.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "спорт",
-  "score": 8.0,
-  "fingerprint": "a90c69434f5725fd",
-  "roots": [
-   "инди",
-   "крик",
-   "реко",
-   "спор",
-   "уста"
-  ],
-  "queued_at": "2026-12-24T02:02:03+00:00",
-  "checked": true
- },
- {
   "id": "https://www.abc.net.au/news/2026-12-24/photos-show-how-close-waverley-mill-came-to-disaster/107533954",
   "title": "Photos show how close historic Waverley Mills came to disaster",
   "title_ru": "В Тасмании спасли от пожара историческую мельницу",
@@ -2783,6 +2760,52 @@
    "спос"
   ],
   "queued_at": "2026-12-23T21:31:27+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/cr1553welkl7o#1",
+  "title": "Beavers return to valley after 500-year absence",
+  "title_ru": "Бобры вернулись в долину спустя 500 лет",
+  "post": "Семейство бобров поселилось на обширной территории заповедника в Уэст-Йоркшире. Это произошло впервые за пять веков отсутствия этих животных в регионе.",
+  "summary": "The family of beavers is making their home on a 2,500-acre estate in West Yorkshire",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/deb7/live/700e97e0-fe1c-11f1-8a12-ff4890b186c7.jpg",
+  "link": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Наука",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "b20353639a84040f",
+  "roots": [
+   "бобр",
+   "верн",
+   "доли",
+   "спус"
+  ],
+  "queued_at": "2026-12-24T06:46:44+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://tass.ru/nauka/28449243",
+  "title": "РТУ МИРЭА запустил платформу, создающую цифровые двойники квантовых компьютеров",
+  "title_ru": "В вузе создали платформу для цифровых двойников квантовых компьютеров",
+  "post": "Новый инструмент полностью создан университетскими специалистами. Он позволяет моделировать работу квантовых систем прямо на компьютере.",
+  "summary": "Новый функционал платформы полностью разработан специалистам вуза",
+  "image": "",
+  "link": "https://tass.ru/nauka/28449243",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "58f4354b863a8ae9",
+  "roots": [
+   "двой",
+   "кван",
+   "комп",
+   "плат",
+   "созд",
+   "цифр"
+  ],
+  "queued_at": "2026-12-24T06:46:44+00:00",
   "checked": true
  }
 ]
