@@ -5189,7 +5189,34 @@
   "news717326221",
   "https://www.bbc.co.uk/news/articles/cr200g58l81yo#0",
   "news717325938",
-  "https://www.sports.ru/football/1117494801-toshich-o-rossii-v-afk-kak-pochti-russkij-vystupayu-za-to-chtoby-rossi.html"
+  "https://www.sports.ru/football/1117494801-toshich-o-rossii-v-afk-kak-pochti-russkij-vystupayu-za-to-chtoby-rossi.html",
+  "https://tass.ru/proisshestviya/28451551",
+  "https://www.aljazeera.com/?t=1798122492",
+  "https://www.sports.ru/boxing/1117495060-dzho-rogan-czarukyana-ne-dolzhny-byli-nakazyvat-za-otkaz-ot-poedinka-p.html",
+  "https://www.bbc.co.uk/sport/football/articles/cwx22l76rg43o#13",
+  "https://www.bbc.co.uk/news/articles/cr200g58l81yo#2",
+  "https://www.goodnewsnetwork.org/?p=245234",
+  "https://naked-science.ru/?p=1236855",
+  "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf",
+  "50df713a8ae8aef268738fe293384da0",
+  "https://timesofindia.indiatimes.com/india/sheikh-hasinas-dhaka-flight-ticket-booked-from-kolkata-for-december-27-awami-league-leader/articleshow/137019141.cms",
+  "https://tass.ru/ekonomika/28451469",
+  "https://lenta.ru/news/2026/12/24/otseneny-shansy-mahacheva-sohranit-chempionskiy-poyas-ufc-do-kontsa-2027-goda/",
+  "https://news.mongabay.com/?post_type=short-article&p=340521",
+  "news716821206",
+  "https://www.aljazeera.com/?t=1798109072",
+  "news717328809",
+  "https://www.sports.ru/football/1117493782-gubnaya-garmoshka-dlya-mbappe-kurtua-vytyanul-jo-jo-rodrigo-noski-igro.html",
+  "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo#1",
+  "be3fb26e8460b0703dfa51aed47b002e",
+  "https://timesofindia.indiatimes.com/world/us/billionaire-leona-helmsley-left-her-dog-12-million-and-cut-two-grandchildren-out-of-her-will-a-judge-later-reduced-the-pets-fortune-to-2-million-and-awarded-the-pair-6-million/articleshow/137009419.cms",
+  "https://tass.ru/obschestvo/28451419",
+  "https://lenta.ru/news/2026/12/24/gazprom-postavit-kitayu-rekordnye-ob-emy-gaza/",
+  "https://news.mongabay.com/?post_type=short-article&p=340511",
+  "news717328621",
+  "https://www.aljazeera.com/?t=1798098742",
+  "news717328741",
+  "https://www.sports.ru/football/1117494998-medvedev-o-perexode-rfs-v-aziyu-davno-pora-vchera-rano-zavtra-pozdno.html"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -5538,7 +5565,8 @@
   "1ac15b6ed85d3cf6",
   "08af2dce19dd2ed7",
   "12ea63be883fb5d4",
-  "71a297e74558dc96"
+  "71a297e74558dc96",
+  "b06faaa1b6718afc"
  ],
  "published": [
   {
@@ -8091,6 +8119,15 @@
    "score": 7.0,
    "category": "культура",
    "at": "2026-12-24T14:46:15+00:00"
+  },
+  {
+   "title": "В Склифе поставили на поток операции по пересадке кистей рук",
+   "post": "В НИИ Склифосовского запустили программу пересадки кистей рук на постоянной основе. Это первый подобный опыт в России, позволяющий вернуть пациентам функциональность конечностей после тяжелых травм.",
+   "link": "https://tass.ru/obschestvo/28449591",
+   "source": "ТАСС",
+   "score": 9.0,
+   "category": "медицина",
+   "at": "2026-12-24T15:17:29+00:00"
   }
  ],
  "published_roots": [
@@ -10947,36 +10984,44 @@
    "таил",
    "част",
    "ямай"
+  ],
+  [
+   "кист",
+   "опер",
+   "пере",
+   "пост",
+   "пото",
+   "скли"
   ]
  ],
- "last_category": "культура",
+ "last_category": "медицина",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-23T20:31:45+00:00",
   "The Art Newspaper": "2026-12-24T11:16:13+00:00",
-  "Mongabay": "2026-12-24T14:46:11+00:00",
+  "Mongabay": "2026-12-24T15:17:05+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-24T14:46:11+00:00",
-  "Лента.ру": "2026-12-24T14:46:11+00:00",
-  "Hi-Tech Mail": "2026-12-24T14:46:11+00:00",
-  "Спортс.ру": "2026-12-24T14:46:11+00:00",
+  "ТАСС": "2026-12-24T15:17:05+00:00",
+  "Лента.ру": "2026-12-24T15:17:05+00:00",
+  "Hi-Tech Mail": "2026-12-24T15:17:05+00:00",
+  "Спортс.ру": "2026-12-24T15:17:05+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-24T14:16:16+00:00",
-  "Times of India": "2026-12-24T14:46:11+00:00",
-  "Phys.org": "2026-12-24T14:46:11+00:00",
-  "Medical Xpress": "2026-12-24T14:46:11+00:00",
-  "Naked Science": "2026-12-24T14:16:16+00:00",
-  "Good News Network": "2026-12-24T13:16:19+00:00",
+  "Times of India": "2026-12-24T15:17:05+00:00",
+  "Phys.org": "2026-12-24T15:17:05+00:00",
+  "Medical Xpress": "2026-12-24T15:17:05+00:00",
+  "Naked Science": "2026-12-24T15:17:05+00:00",
+  "Good News Network": "2026-12-24T15:17:05+00:00",
   "BBC": "2026-12-24T14:46:11+00:00",
-  "BBC Наука": "2026-12-24T11:46:17+00:00",
-  "Al Jazeera": "2026-12-24T14:46:11+00:00",
-  "Deutsche Welle": "2026-12-24T14:16:16+00:00",
-  "BBC Sport": "2026-12-24T14:46:11+00:00",
+  "BBC Наука": "2026-12-24T15:17:05+00:00",
+  "Al Jazeera": "2026-12-24T15:17:05+00:00",
+  "Deutsche Welle": "2026-12-24T15:17:05+00:00",
+  "BBC Sport": "2026-12-24T15:17:05+00:00",
   "N+1": "2026-12-24T14:46:11+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
   "ABC Australia": "2026-12-24T13:16:19+00:00",
@@ -11297,37 +11342,37 @@
   },
   "2026-12-24": {
    "Hi-Tech Mail": {
-    "seen": 56,
-    "good": 15,
+    "seen": 58,
+    "good": 16,
     "posted": 5
    },
    "Times of India": {
-    "seen": 96,
+    "seen": 98,
     "good": 21,
     "posted": 6
    },
    "ТАСС": {
-    "seen": 102,
+    "seen": 104,
     "good": 15,
-    "posted": 4
+    "posted": 5
    },
    "Al Jazeera": {
-    "seen": 41,
+    "seen": 43,
     "good": 2,
     "posted": 1
    },
    "BBC Sport": {
-    "seen": 53,
+    "seen": 55,
     "good": 3,
     "posted": 1
    },
    "Medical Xpress": {
-    "seen": 10,
+    "seen": 12,
     "posted": 1,
     "good": 4
    },
    "Спортс.ру": {
-    "seen": 88
+    "seen": 91
    },
    "BBC": {
     "seen": 20,
@@ -11339,7 +11384,7 @@
     "posted": 2
    },
    "Phys.org": {
-    "seen": 12,
+    "seen": 14,
     "posted": 1,
     "good": 3
    },
@@ -11348,7 +11393,7 @@
     "good": 1
    },
    "Лента.ру": {
-    "seen": 90,
+    "seen": 92,
     "posted": 1,
     "good": 3
    },
@@ -11356,28 +11401,29 @@
     "seen": 33
    },
    "Mongabay": {
-    "seen": 4,
-    "posted": 1
+    "seen": 6,
+    "posted": 1,
+    "good": 2
    },
    "Deutsche Welle": {
-    "seen": 10
+    "seen": 11
    },
    "France 24": {
     "seen": 12
    },
    "BBC Наука": {
-    "seen": 7,
-    "good": 4,
+    "seen": 8,
+    "good": 5,
     "posted": 1
    },
    "Good News Network": {
     "posted": 1,
-    "seen": 2,
-    "good": 1
+    "seen": 3,
+    "good": 2
    },
    "Naked Science": {
-    "seen": 12,
-    "good": 4,
+    "seen": 13,
+    "good": 5,
     "posted": 1
    },
    "The Art Newspaper": {
