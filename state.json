@@ -5325,7 +5325,32 @@
   "https://www.sports.ru/hockey/1117495641-nikitin-provodit-800-j-match-v-kxl-v-kachestve-trenera-protiv-lokomoti.html",
   "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o#5",
   "7837a4bdc2d01ef5a9e28e576e80adbf",
-  "https://tass.ru/obschestvo/28451771"
+  "https://tass.ru/obschestvo/28451771",
+  "https://mymodernmet.com/?p=863783",
+  "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+  "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+  "https://www.sports.ru/automoto/1117495705-7-pilotov-f-1-v-tom-chisle-ferstappen-mogut-vystupit-na-24-chasax-spa-.html",
+  "f58474f223a0a8752ec6cf708ba07bd1",
+  "https://tass.ru/obschestvo/28451901",
+  "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/india-script-history-as-ishan-kishans-82-powers-record-eighth-straight-t20i-win-over-sri-lanka-seal-series-2-0/articleshow/137023841.cms",
+  "http://www.africanews.com/2026/12/24/morocco-zoo-celebrates-first-ever-birth-of-endangered-hyacinth-macaw/",
+  "news717241256",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/c6lyylrz8112o#13",
+  "https://lenta.ru/news/2026/12/24/vor-v-zakone-pichuga-rasteryal-byluyu-samouverennost-v-kolonii-chernyy-delfin/",
+  "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o#2",
+  "https://www.aljazeera.com/?t=1798130720",
+  "d54b61e0-ffae-11f1-8ac2-c13ecfbb3894",
+  "news717244774",
+  "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+  "https://www.sports.ru/figure-skating/1117495825-lidiya-pleskacheva-inogda-byvayut-silno-nepriyatnye-kommentarii-no-ya-.html",
+  "b7ecb4b626f5717217faf07c0e48c0a6",
+  "https://tass.ru/obschestvo/28451899",
+  "https://timesofindia.indiatimes.com/science/watch-indian-origin-astronaut-anil-menon-canadian-colleague-begin-emergency-spacewalk-to-repair-iss-cooling-system/articleshow/137022544.cms",
+  "http://www.africanews.com/2026/12/24/cairo-tops-global-pollution-ranking-as-thick-haze-blankets-capital/",
+  "news717334081",
+  "https://www.bbc.co.uk/sport/articles/cmdeen04w042o#1",
+  "https://lenta.ru/news/2026/12/24/zvezda-mastera-i-margarity-obmateril-eltsina-iz-za-kino/",
+  "https://www.aljazeera.com/?t=1798122802"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -5679,7 +5704,8 @@
   "ba7d809cc86ff4ec",
   "b22024454ba3fe05",
   "e31a51fd1a9bc11c",
-  "a80d5e53c0e38b6f"
+  "a80d5e53c0e38b6f",
+  "20273bf1359cea8c"
  ],
  "published": [
   {
@@ -8277,6 +8303,15 @@
    "score": 10.0,
    "category": "дети",
    "at": "2026-12-24T17:16:12+00:00"
+  },
+  {
+   "title": "Ученые воссоздали звуки лесов юрского периода",
+   "post": "Ученые смогли воссоздать звуковую среду юрского периода, используя данные об ископаемых насекомых, найденных в Китае. Теперь можно услышать, как звучал лес миллионы лет назад.",
+   "link": "https://news.mongabay.com/short-article/2026/12/we-now-know-what-the-jurassic-era-sounded-like/",
+   "source": "Mongabay",
+   "score": 8.0,
+   "category": "наука",
+   "at": "2026-12-24T17:47:19+00:00"
   }
  ],
  "published_roots": [
@@ -11172,46 +11207,53 @@
    "роди",
    "рожд",
    "срок"
+  ],
+  [
+   "восс",
+   "звук",
+   "лесо",
+   "пери",
+   "юрск"
   ]
  ],
- "last_category": "дети",
+ "last_category": "наука",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
-  "My Modern Met": "2026-12-24T15:46:11+00:00",
+  "My Modern Met": "2026-12-24T17:46:13+00:00",
   "The Art Newspaper": "2026-12-24T11:16:13+00:00",
   "Mongabay": "2026-12-24T15:46:11+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-24T17:16:08+00:00",
-  "Лента.ру": "2026-12-24T17:16:08+00:00",
-  "Hi-Tech Mail": "2026-12-24T17:16:08+00:00",
-  "Спортс.ру": "2026-12-24T17:16:08+00:00",
+  "ТАСС": "2026-12-24T17:46:13+00:00",
+  "Лента.ру": "2026-12-24T17:46:13+00:00",
+  "Hi-Tech Mail": "2026-12-24T17:46:13+00:00",
+  "Спортс.ру": "2026-12-24T17:46:13+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
-  "France 24": "2026-12-24T17:16:08+00:00",
-  "Times of India": "2026-12-24T17:16:08+00:00",
-  "Phys.org": "2026-12-24T17:16:08+00:00",
-  "Medical Xpress": "2026-12-24T17:16:08+00:00",
+  "France 24": "2026-12-24T17:46:13+00:00",
+  "Times of India": "2026-12-24T17:46:13+00:00",
+  "Phys.org": "2026-12-24T17:46:13+00:00",
+  "Medical Xpress": "2026-12-24T17:46:13+00:00",
   "Naked Science": "2026-12-24T15:17:05+00:00",
   "Good News Network": "2026-12-24T16:46:09+00:00",
-  "BBC": "2026-12-24T17:16:08+00:00",
+  "BBC": "2026-12-24T17:46:13+00:00",
   "BBC Наука": "2026-12-24T15:17:05+00:00",
-  "Al Jazeera": "2026-12-24T17:16:08+00:00",
+  "Al Jazeera": "2026-12-24T17:46:13+00:00",
   "Deutsche Welle": "2026-12-24T16:16:22+00:00",
-  "BBC Sport": "2026-12-24T17:16:08+00:00",
+  "BBC Sport": "2026-12-24T17:46:13+00:00",
   "N+1": "2026-12-24T16:46:09+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
   "ABC Australia": "2026-12-24T13:16:19+00:00",
   "The Japan Times": "2026-12-24T12:16:30+00:00",
-  "Africanews": "2026-12-24T17:16:08+00:00",
-  "Science Daily": "2026-12-23T19:01:48+00:00",
+  "Africanews": "2026-12-24T17:46:13+00:00",
+  "Science Daily": "2026-12-24T17:46:13+00:00",
   "NASA": "2026-12-24T11:16:13+00:00",
   "Space.com": "2026-12-24T16:16:22+00:00",
   "The Verge": "2026-12-24T15:46:11+00:00",
-  "Science Daily Здоровье": "2026-12-23T18:31:34+00:00"
+  "Science Daily Здоровье": "2026-12-24T17:46:13+00:00"
  },
  "stats": {
   "2026-12-22": {
@@ -11522,41 +11564,41 @@
   },
   "2026-12-24": {
    "Hi-Tech Mail": {
-    "seen": 67,
-    "good": 17,
+    "seen": 69,
+    "good": 19,
     "posted": 5
    },
    "Times of India": {
-    "seen": 106,
+    "seen": 108,
     "good": 22,
     "posted": 6
    },
    "ТАСС": {
-    "seen": 113,
+    "seen": 115,
     "good": 15,
     "posted": 5
    },
    "Al Jazeera": {
-    "seen": 49,
+    "seen": 51,
     "good": 2,
     "posted": 1
    },
    "BBC Sport": {
-    "seen": 64,
+    "seen": 66,
     "good": 3,
     "posted": 2
    },
    "Medical Xpress": {
-    "seen": 18,
+    "seen": 19,
     "posted": 1,
     "good": 6
    },
    "Спортс.ру": {
-    "seen": 101,
+    "seen": 103,
     "good": 1
    },
    "BBC": {
-    "seen": 22,
+    "seen": 23,
     "good": 2,
     "posted": 1
    },
@@ -11566,7 +11608,7 @@
     "posted": 2
    },
    "Phys.org": {
-    "seen": 22,
+    "seen": 24,
     "posted": 1,
     "good": 3
    },
@@ -11575,7 +11617,7 @@
     "good": 1
    },
    "Лента.ру": {
-    "seen": 100,
+    "seen": 102,
     "posted": 1,
     "good": 4
    },
@@ -11584,14 +11626,15 @@
    },
    "Mongabay": {
     "seen": 8,
-    "posted": 1,
+    "posted": 2,
     "good": 2
    },
    "Deutsche Welle": {
     "seen": 12
    },
    "France 24": {
-    "seen": 19
+    "seen": 20,
+    "good": 1
    },
    "BBC Наука": {
     "seen": 8,
@@ -11617,8 +11660,8 @@
     "posted": 1
    },
    "Africanews": {
-    "seen": 19,
-    "good": 5,
+    "seen": 21,
+    "good": 6,
     "posted": 2
    },
    "Open Culture": {
@@ -11636,7 +11679,15 @@
     "posted": 1
    },
    "My Modern Met": {
+    "seen": 2,
+    "good": 2
+   },
+   "Science Daily Здоровье": {
     "seen": 1,
+    "good": 1
+   },
+   "Science Daily": {
+    "seen": 2,
     "good": 1
    }
   }

@@ -1501,29 +1501,6 @@
   "checked": true
  },
  {
-  "id": "https://news.mongabay.com/?post_type=short-article&p=340152",
-  "title": "We now know what the Jurassic era sounded like",
-  "title_ru": "Ученые воссоздали звуки лесов юрского периода",
-  "post": "Ученые смогли воссоздать звуковую среду юрского периода, используя данные об ископаемых насекомых, найденных в Китае. Теперь можно услышать, как звучал лес миллионы лет назад.",
-  "summary": "Scientists used fossilized insects found in China’s Inner Mongolia to recreate the sounds of a Jurassic-era forest.",
-  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21172642/Mongabay_Thumbnail_Jurasik_Featured-338x512.jpg",
-  "link": "https://news.mongabay.com/short-article/2026/12/we-now-know-what-the-jurassic-era-sounded-like/",
-  "source": "Mongabay",
-  "lang": "en",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "20273bf1359cea8c",
-  "roots": [
-   "восс",
-   "звук",
-   "лесо",
-   "пери",
-   "юрск"
-  ],
-  "queued_at": "2026-12-22T11:01:44+00:00",
-  "checked": true
- },
- {
   "id": "dataobject_161852",
   "title": "Extended Hera mission will go to unknown asteroid",
   "title_ru": "Миссия Hera отправится к новому астероиду",
@@ -1970,30 +1947,6 @@
    "тече"
   ],
   "queued_at": "2026-12-24T04:01:41+00:00",
-  "checked": true
- },
- {
-  "id": "2ab61882b26ffdb6eb345c8f51d67c89",
-  "title": "На старых жестких дисках нашли файлы невышедшей консоли Nintendo PlayStation",
-  "title_ru": "Найдена прошивка невышедшей консоли Nintendo PlayStation",
-  "post": "В архивах игровой студии обнаружили уникальные файлы невыпущенной консоли Nintendo PlayStation. Среди находок — прошивка устройства и исходные коды игр, которые считались утраченными десятилетиями.",
-  "summary": "В архиве обнаружили прошивку консоли, инструменты для разработки игр и исходный код Night Trap и Sewer Shark. В резервных копиях жестких дисков игровой студии Digital Pictures нашли архив файлов Nintendo PlayStation — совместной консоли Nintendo и Sony, которая так и не вышла. Об этом сообщил бывший глава издательства Limited Run Games Джош Фэрхерст (Josh Fairhurst). Файлы обнаружил основатель студии Screaming Villains Тайлер Хогл. Как пишет Time Extension, Хогл работает над обновленными версиями игр Digital Pictures для современных платформ. По словам Фэрхерста, которые приводит Time Extension, в архиве есть исходный код двух игр — Night Trap и Sewer Shark. Также удалось найти системную прошивку консоли (BIOS), полный набор инструментов для создания игр и демонстрационный проект, который Nintendo и Sony передавали разработчикам. Подлинность находки еще предстоит проверить специалистам. Digital Pictures одной из первых начала разрабатывать игры для Nintendo PlayStation. Когда Nintendo и Sony прекратили сотрудничество , студии пришлось переключиться на Sega CD. В 1994 году Sony самостоятельно выпустила 32-битную консоль PlayStation. По оценке Фэрхерста, публикация архива может значительно ускорить изучение Nintendo PlayStation и разработку эмуляторов — программ, которые воспроизводят работу консоли на других устройствах. Фэрхерст и Хогл уже связались с организацией, которая может помочь сохранить файлы.",
-  "image": "https://resizer.mail.ru/p/588d9e4f-bb48-5431-b703-5b1be0e9681d/AQAKW69DVVKculQ5TevQaBXgYNbo63SmJVEwlDidn_XDTHWVv5azXCs3K3ussNQ7mV6kTC_lb37YvkAicT2EVEi7obs.jpg",
-  "link": "https://hi-tech.mail.ru/news/164338-nashli-arhiv-failov-tak-i-ne-vyshedshei-konsoli-nintendo/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "9100447c27d5248f",
-  "roots": [
-   "nint",
-   "play",
-   "конс",
-   "найд",
-   "невы",
-   "прош"
-  ],
-  "queued_at": "2026-12-24T03:01:39+00:00",
   "checked": true
  },
  {
@@ -2551,6 +2504,151 @@
    "рыба"
   ],
   "queued_at": "2026-12-24T17:16:08+00:00",
+  "checked": true
+ },
+ {
+  "id": "http://www.africanews.com/2026/12/24/morocco-zoo-celebrates-first-ever-birth-of-endangered-hyacinth-macaw/",
+  "title": "Morocco Zoo Celebrates First-Ever Birth of Endangered Hyacinth Macaw",
+  "title_ru": "В зоопарке Марокко впервые родился редкий гиацинтовый ара",
+  "post": "В зоопарке Марокко впервые на свет появился птенец гиацинтового ара — одного из самых редких видов попугаев в мире. Успешное размножение дает надежду на сохранение популяции этих птиц в будущем.",
+  "summary": "The zoo hopes the successful birth will pave the way for further breeding in the coming years.",
+  "image": "http://images.euronews.com/articles/stories/10/04/63/71/640x360_cmsv2_25389d4c-68e3-5794-b93c-26235c1b7e48-10046371.jpg?1798028878",
+  "link": "http://www.africanews.com/2026/12/24/morocco-zoo-celebrates-first-ever-birth-of-endangered-hyacinth-macaw/",
+  "source": "Africanews",
+  "lang": "en",
+  "category": "животные",
+  "score": 9.0,
+  "fingerprint": "53852aa94c890ad2",
+  "roots": [
+   "впер",
+   "гиац",
+   "зооп",
+   "маро",
+   "редк",
+   "роди"
+  ],
+  "queued_at": "2026-12-24T17:46:13+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+  "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
+  "title_ru": "Ученые нашли биологический механизм связи клетчатки и давления",
+  "post": "Исследователи выяснили, что пищевые волокна питают кишечные бактерии, которые повышают кислотность в кишечнике. Это подавляет воспаление, влияющее на рост артериального давления, что открывает новые способы лечения гипертонии.",
+  "summary": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new ways to prevent and treat hypertension.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+  "source": "Science Daily Здоровье",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "b7eadea7fe7cb8c1",
+  "roots": [
+   "биол",
+   "давл",
+   "клет",
+   "меха",
+   "нашл",
+   "связ"
+  ],
+  "queued_at": "2026-12-24T17:46:13+00:00",
+  "checked": true
+ },
+ {
+  "id": "d54b61e0-ffae-11f1-8ac2-c13ecfbb3894",
+  "title": "ISS astronauts make Christmas Eve spacewalk to replace failed pump",
+  "title_ru": "Астронавты МКС вышли в открытый космос в канун Рождества",
+  "post": "Канадец Джошуа Кутрик и американец Анил Менон приступили к замене неисправного внешнего насоса системы охлаждения станции. В субботу запланирован второй выход для завершения работ.",
+  "summary": "Canadian astronaut Joshua Kutryk and NASA’s Anil Menon started a Christmas Eve spacewalk outside the International Space Station on Thursday to replace a failed external cooling pump. A follow-up spacewalk is scheduled for Saturday.",
+  "image": "https://s.france24.com/media/display/3a7f9c0e-ffbc-11f1-ac81-93f4f5b28d02/w:1024/p:16x9/AFP-20261224-E3DB9KE-v2-HighRes-TopshotUsSpaceIss.jpg",
+  "link": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump",
+  "source": "France 24",
+  "lang": "en",
+  "category": "космос",
+  "score": 8.0,
+  "fingerprint": "e5f66ff5453ce786",
+  "roots": [
+   "астр",
+   "вышл",
+   "кану",
+   "косм",
+   "откр",
+   "рожд"
+  ],
+  "queued_at": "2026-12-24T17:46:13+00:00",
+  "checked": true
+ },
+ {
+  "id": "b7ecb4b626f5717217faf07c0e48c0a6",
+  "title": "Мозаика из гидрофильных и гидрофобных поверхностей соберет воду из тумана",
+  "title_ru": "Южнокорейские ученые создали эффективный сборщик воды из тумана",
+  "post": "Исследователи из Университета Чонбук разработали 3D-печатные поверхности, сочетающие гидрофильные и гидрофобные участки. Технология, описанная в журнале Desalination, позволяет собирать влагу из воздуха в семь раз лучше прежних аналогов.",
+  "summary": "А мы едем за туманом! Обычный пластик превратили в ловушку для атмосферного конденсата. Новая аддитивная технология позволяет собирать влагу из тумана в семь раз эффективнее прежнего. Исследователи из Университета Чонбук в Южной Корее разработали технологию, которая позволяет превращать обычные 3D-печатные изделия в эффективные сборщики атмосферной влаги. Секрет заключается в том, что разные участки поверхности одного предмета могут по-разному взаимодействовать с водой: одни притягивают капли, другие отталкивают их. Результаты исследования опубликованы в научном журнале Desalination. Работа посвящена созданию специальных поверхностей для получения пресной воды из тумана. Идея не нова: существуют устройства, которые улавливают мельчайшие капли воды, находящиеся во взвешенном состоянии в воздухе. Однако у таких систем есть слабое место. Если капли просто оседают на плоской поверхности, они могут задерживаться на ней, сливаться в крупные лужицы и мешать дальнейшему сбору влаги. Ученые решили использовать сочетание двух противоположных свойств. Водоотталкивающие (гидрофобные) участки помогают каплям легче скатываться, а гидрофильные (водолюбивые) собирают влагу из окружающего воздуха. Причем теперь такие зоны можно создавать не только на плоских пластинах, но и на сложных трехмерных объектах. Как два вида пластика превратили в водяную ловушку Для эксперимента использовали 3D-принтер с двумя соплами. Он позволял создавать комбинированные изделия из двух популярных полимеров — ABS (акрилонитрилбутадиенстирола) и PLA (полилактида). Затем готовые объекты погружали в смесь ацетона и этанола, содержащую наночастицы ZIF-8 с водоотталкивающими свойствами. Здесь и сработала разница между материалами.",
+  "image": "https://resizer.mail.ru/p/ed7afaa7-de23-5933-b629-5137d1f6d89e/AQAKvkTVnC-CJBBqjhBtBKSuZGDieGib-9N_1zzhCWrBY0nk6A-FSMuoBL36OBP4BM9vokBU9PwcvD8-19aXpOzdaFc.png",
+  "link": "https://hi-tech.mail.ru/news/164545-lyubit-ne-lyubit-mozaika-iz-gidrofilnyh-i-gidrofobnyh-poverhnostej-soberet-vodu-iz-tumana/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 8.0,
+  "fingerprint": "dc5d2ca0a6698180",
+  "roots": [
+   "сбор",
+   "созд",
+   "тума",
+   "эффе",
+   "южно"
+  ],
+  "queued_at": "2026-12-24T17:46:13+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://mymodernmet.com/?p=863783",
+  "title": "Adorable Video of Penguins Playing and Frolicking in Heavy Snowfall at a Pittsburgh Zoo",
+  "title_ru": "Пингвины из зоопарка Питтсбурга впервые за долгое время поиграли в снегу",
+  "post": "В январе 2026 года сотрудники зоопарка выпустили группу субантарктических пингвинов в свежий снег. Птицы активно бегали, скользили и преследовали друг друга, что попало на видео, ставшее вирусным.",
+  "summary": "Adorable Video of Penguins Playing and Frolicking in Heavy Snowfall at a Pittsburgh Zoo These gentoo penguins unleashed onto fresh snow can’t seem to get enough. A viral video from the Pittsburgh Zoo & Aquarium captured penguins waddling like it’s their first time seeing snow. Flapping, sliding, and chasing each other around, they’re capturing the hearts of everyone who watches. The video was first posted in January 2026 during […]",
+  "image": "",
+  "link": "https://mymodernmet.com/penguins-playing-in-the-snow/",
+  "source": "My Modern Met",
+  "lang": "en",
+  "category": "животные",
+  "score": 7.0,
+  "fingerprint": "01aa47a99d8432e0",
+  "roots": [
+   "впер",
+   "врем",
+   "долг",
+   "зооп",
+   "пинг",
+   "питт",
+   "поиг",
+   "снег"
+  ],
+  "queued_at": "2026-12-24T17:46:13+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+  "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+  "title_ru": "Чат-боты успешно помогают людям менять ошибочные убеждения",
+  "post": "Пятиминутный диалог с чат-ботом помог почти трети участников отказаться от ложных убеждений. Примечательно, что ИИ оказался наиболее убедительным, когда собеседники считали, что общаются с экспертом-человеком.",
+  "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+  "source": "Science Daily",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "7ee13e268ce018d2",
+  "roots": [
+   "людя",
+   "меня",
+   "ошиб",
+   "помо",
+   "убеж",
+   "успе"
+  ],
+  "queued_at": "2026-12-24T17:46:13+00:00",
   "checked": true
  }
 ]
