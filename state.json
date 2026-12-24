@@ -4305,7 +4305,35 @@
   "news717246661",
   "https://lenta.ru/news/2026/12/24/nahodka-v-filtre-dlya-vody-vyzvala-otvraschenie-u-polzovateley-seti/",
   "45dbd5fa7a3245a03c95363d5f6b3ac3",
-  "https://timesofindia.indiatimes.com/world/us/a-washington-couple-bought-a-new-motorhome-in-2022-that-spent-104-days-out-of-service-signed-a-4843-agreement-with-the-maker-and-later-won-386582-64-in-damages-appeals-judges-have-now-overturned-the-award/articleshow/136989483.cms"
+  "https://timesofindia.indiatimes.com/world/us/a-washington-couple-bought-a-new-motorhome-in-2022-that-spent-104-days-out-of-service-signed-a-4843-agreement-with-the-maker-and-later-won-386582-64-in-damages-appeals-judges-have-now-overturned-the-award/articleshow/136989483.cms",
+  "https://tass.ru/proisshestviya/28448661",
+  "9.7473887",
+  "ed2f09fe-ff29-11f1-baa7-a18370c449ca",
+  "367a10649660270aea8c1b90b6ee29c6",
+  "https://timesofindia.indiatimes.com/india/congress-cites-news-report-on-sonia-name-deletion-bjp-calls-it-a-lie/articleshow/136998916.cms",
+  "https://tass.ru/proisshestviya/28448653",
+  "https://www.aljazeera.com/?t=1798067986",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/c50mmzv7z930o#3",
+  "news717258541",
+  "https://www.sports.ru/basketball/1117475958-novyj-orlean-oklaxoma-siti-smotret-onlajn-pryamuyu-translyacziyu-match.html",
+  "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo#0",
+  "https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202",
+  "news717245881",
+  "727a9facae2477b36b28297f692ab91a",
+  "https://timesofindia.indiatimes.com/india/rechristen-all-roads-buildings-named-after-mughals-bjp-mp/articleshow/136998782.cms",
+  "https://tass.ru/obschestvo/28448615",
+  "https://www.aljazeera.com/?t=1798045019",
+  "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o#5",
+  "news717246799",
+  "https://www.bbc.co.uk/news/articles/cw200m0pekdro#1",
+  "https://www.abc.net.au/news/2026-12-24/search-for-overdue-boat-off-tasmania-east-coast/107533156",
+  "news717249462",
+  "d7e29525b2587ca847784358469ded38",
+  "https://timesofindia.indiatimes.com/world/us/a-maryland-nurse-lived-in-america-for-nearly-30-years-before-ice-deported-her-to-ghana-she-ended-up-in-sierra-leone-where-a-judge-had-barred-her-removal-and-is-now-suing-donald-trumps-administration/articleshow/136994994.cms",
+  "https://tass.ru/obschestvo/28448645",
+  "https://www.aljazeera.com/?t=1798049355",
+  "https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo#8",
+  "https://www.abc.net.au/news/2026-12-24/what-happens-in-the-act-during-a-heatwave/107530458"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -4624,7 +4652,8 @@
   "416c7aeeae2bc433",
   "ef74463162b48df5",
   "1d4705c2250a65f8",
-  "36e3c88235575e74"
+  "36e3c88235575e74",
+  "8df12096414edee9"
  ],
  "published": [
   {
@@ -6907,6 +6936,15 @@
    "score": 8.0,
    "category": "технологии",
    "at": "2026-12-23T23:31:38+00:00"
+  },
+  {
+   "title": "Вышла полная русская озвучка Silent Hill 4",
+   "post": "Студия GamesVoice выпустила полную русскую озвучку для культового хоррора Silent Hill 4: The Room. Над проектом работали профессиональные актеры, а локализация уже доступна для бесплатного скачивания всем желающим.",
+   "link": "https://hi-tech.mail.ru/news/164393-gamesvoice-vypustila-russkii-dublyazh-silent-hill-4-the-room/",
+   "source": "Hi-Tech Mail",
+   "score": 7.0,
+   "category": "культура",
+   "at": "2026-12-24T00:02:40+00:00"
   }
  ],
  "published_roots": [
@@ -9548,9 +9586,16 @@
    "прев",
    "проз",
    "проч"
+  ],
+  [
+   "sile",
+   "вышл",
+   "озву",
+   "полн",
+   "русс"
   ]
  ],
- "last_category": "технологии",
+ "last_category": "культура",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-23T20:31:45+00:00",
@@ -9560,27 +9605,27 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-23T09:32:44+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-23T23:31:34+00:00",
+  "ТАСС": "2026-12-24T00:02:35+00:00",
   "Лента.ру": "2026-12-23T23:31:34+00:00",
-  "Hi-Tech Mail": "2026-12-23T23:31:34+00:00",
-  "Спортс.ру": "2026-12-23T23:31:34+00:00",
+  "Hi-Tech Mail": "2026-12-24T00:02:35+00:00",
+  "Спортс.ру": "2026-12-24T00:02:35+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-23T21:31:27+00:00",
-  "Times of India": "2026-12-23T23:31:34+00:00",
-  "Phys.org": "2026-12-23T23:31:34+00:00",
-  "Medical Xpress": "2026-12-23T23:31:34+00:00",
+  "Times of India": "2026-12-24T00:02:35+00:00",
+  "Phys.org": "2026-12-24T00:02:35+00:00",
+  "Medical Xpress": "2026-12-24T00:02:35+00:00",
   "Naked Science": "2026-12-23T15:02:02+00:00",
   "Good News Network": "2026-12-23T20:01:49+00:00",
-  "BBC": "2026-12-23T23:31:34+00:00",
+  "BBC": "2026-12-24T00:02:35+00:00",
   "BBC Наука": "2026-12-23T22:01:40+00:00",
-  "Al Jazeera": "2026-12-23T23:31:34+00:00",
+  "Al Jazeera": "2026-12-24T00:02:35+00:00",
   "Deutsche Welle": "2026-12-23T23:31:34+00:00",
-  "BBC Sport": "2026-12-23T23:31:34+00:00",
+  "BBC Sport": "2026-12-24T00:02:35+00:00",
   "N+1": "2026-12-23T16:46:16+00:00",
   "CBC": "2026-12-23T23:01:44+00:00",
-  "ABC Australia": "2026-12-23T23:31:34+00:00",
+  "ABC Australia": "2026-12-24T00:02:35+00:00",
   "The Japan Times": "2026-12-23T12:01:45+00:00",
   "Africanews": "2026-12-23T23:31:34+00:00",
   "Science Daily": "2026-12-23T19:01:48+00:00",
@@ -9895,10 +9940,44 @@
    "Good News Network Животные": {
     "posted": 1
    }
+  },
+  "2026-12-24": {
+   "Hi-Tech Mail": {
+    "seen": 3,
+    "good": 2,
+    "posted": 1
+   },
+   "Times of India": {
+    "seen": 3
+   },
+   "ТАСС": {
+    "seen": 3,
+    "good": 1
+   },
+   "Al Jazeera": {
+    "seen": 3
+   },
+   "BBC Sport": {
+    "seen": 3
+   },
+   "Medical Xpress": {
+    "seen": 2
+   },
+   "Спортс.ру": {
+    "seen": 1
+   },
+   "BBC": {
+    "seen": 2
+   },
+   "ABC Australia": {
+    "seen": 3
+   },
+   "Phys.org": {
+    "seen": 2
+   }
   }
  },
  "retries": {
-  "news717151098": 1,
-  "https://tass.ru/obschestvo/28448615": 1
+  "news717151098": 1
  }
 }

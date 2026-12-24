@@ -1,21 +1,21 @@
-# Последний запуск — 24.12.2026 02:31 МСК
+# Последний запуск — 24.12.2026 03:02 МСК
 
-- собрано свежих новостей: 908
-- отсеяно: уже видели — 604, стоп-слово — 5, дубль — 21
-- дошло до оценки: 278
+- собрано свежих новостей: 708
+- отсеяно: уже видели — 563, стоп-слово — 3, дубль — 10
+- дошло до оценки: 132
 - модель: gemini-3.1-flash-lite, оценено 25
 - переписано неудачных текстов: 1 из 1
-- добавлено в очередь: 5
+- добавлено в очередь: 3
 - опубликовано: 1, осталось в запасе: 119
 
 ## Что опубликовано
 
-- **Древесину превратили в прочный прозрачный материал** (Science Daily, технологии) — категория «технологии» по очереди
-- картинка: 1920×1080
+- **Вышла полная русская озвучка Silent Hill 4** (Hi-Tech Mail, культура) — категория «культура» по очереди
+- картинка: 1200×675
 
 ## Запас по категориям
 
-медицина — 41, общество — 33, животные — 10, наука — 9, космос — 9, технологии — 7, природа — 6, спорт — 3, культура — 1
+медицина — 42, общество — 33, космос — 10, животные — 10, наука — 8, технологии — 7, природа — 6, спорт — 3
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -34,6 +34,7 @@
 | 9 | Российские ученые создали VR-программу для реабилитации после инсульта | медицина | Naked Science |
 | 9 | Поющий курьер получил поддержку от незнакомцев после вирусного видео | общество | Good News Network |
 | 9 | Благотворители открыли бесплатный магазин игрушек для нуждающихся семей | общество | ABC Australia |
+| 8 | На Камчатке впервые провели трехуровневую гибридную реконструкцию тазового дна | медицина | ТАСС |
 | 8 | Индийский врач борется с фармгигантами ради спасения детей | медицина | BBC |
 | 8 | Ученые нашли способ восстанавливать сердце после инфаркта | медицина | Medical Xpress |
 | 8 | Актриса Шрилела получила диплом врача после шести лет обучения | общество | Times of India |
@@ -60,7 +61,6 @@
 | 8 | Сотрудников охраны наградили за спасение пассажиров при ЧП | общество | ТАСС |
 | 8 | Neuralink готовит к испытаниям на людях имплант для возвращения зрения | медицина | Hi-Tech Mail |
 | 8 | Найденная ребенком карточка Майкла Джордана продана за 5,5 млн долларов | общество | Times of India |
-| 8 | В Кении официально завершилась вспышка лихорадки Эбола | медицина | Deutsche Welle |
 
 </details>
 
@@ -68,31 +68,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | The doctor taking on India's healthcare giants to save children | BBC | История о враче, который борется за доступность лечения для детей. |
-| 8 | Enabling heart repair with self-amplifying RNA | Medical Xpress | Медицинский прорыв в лечении последствий инфаркта. |
-| 7 | В Забайкалье более 23 тыс. работников школ и детсадов получат премии до Нового года | ТАСС | Хорошая новость о социальной поддержке работников бюджетной сферы. |
-| 7 | Rock added to farm fields can remove CO₂ from atmosphere without becoming a source | Phys.org | Интересное экологическое решение с понятной пользой. |
-| 7 | A dual-atom electrode enables stable hydrogen production at high current densities | Phys.org | Важное технологическое достижение в области зеленой энергетики. |
-| 6 | Российская нейросеть распознала более 54 ДТП в Белоруссии | Hi-Tech Mail | Технологическое решение, помогающее спасать жизни на дорогах. |
-| 5 | Fried chicken, strawberry cake and a date: Christmas, Japanese style | BBC | Любопытная культурная заметка, но не несет значимой радостной новости. |
-| 5 | Finland: Final Christmas preparations are underway at Santa's Arctic home | Africanews | Атмосферная новость, но это ежегодный ритуал, а не событие. |
-| 5 | Morgan Rogers 'grateful' to receive civic honour | BBC Sport | Локальная новость о награждении, не имеет широкого интереса. |
-| 4 | Baby Jesus painted in a keffiyeh on Bethlehem separation wall | Al Jazeera | Культурный комментарий, не является значимым событием. |
-| 3 | Когда ребенку пора покупать смартфон: психологи назвали возраст | Hi-Tech Mail | Советы и рекомендации, не является новостью. |
-| 3 | Men's shed that saved lives could close due to lack of funding | ABC Australia | Новость о возможной проблеме, а не о решении. |
-| 3 | Can't sleep? What to know before you reach for melatonin | Medical Xpress | Советы по здоровью, не является новостью. |
-| 3 | Бостон – Портленд: смотреть онлайн прямую трансляцию матча, 24 декабря 2026 | Спортс.ру | Спортивный анонс матча. |
-| 3 | Раскрыта опасность покупки умных устройств в подарок | Лента.ру | Предупреждение об опасности. |
-| 3 | Psychology: Why some parents struggle to accept their children's interests | Times of India | Психологическое исследование, не является новостью. |
-| 3 | Final Aussies knocked out of PDC World Darts Championship | ABC Australia | Спортивный результат, не является выдающимся событием. |
-| 3 | Находка в фильтре для воды вызвала отвращение у пользователей сети | Лента.ру | Негатив, кликбейт. |
-| 3 | Вайб как критерий найма: где заканчивается интуиция и начинается HR | Hi-Tech Mail | Аналитическая статья, не является новостью. |
-| 3 | Washington couple's motorhome out of service 104 days; $387k award overturned | Times of India | Судебное разбирательство. |
-| 2 | Steinmeier: German democracy 'stronger than some believe' | Deutsche Welle | Политическое заявление, не является новостным событием. |
-| 2 | US, China extend trade truce by six months as Trump seeks to avoid fresh tariff war | Times of India | Политика и торговые споры. |
-| 2 | В ХДС исключили договоренности с АдГ после ее победы в Саксонии-Анхальте | ТАСС | Политика. |
-| 2 | Is Trump planning to invade Cuba? What we know | Al Jazeera | Политика и военные угрозы. |
-| 2 | Palmer's mansion burgled during Chelsea match | BBC Sport | Криминальная хроника. |
+| 8 | На Камчатке впервые провели трехуровневую гибридную реконструкцию тазового дна | ТАСС | Успешная сложная медицинская операция. |
+| 7 | Видео в 720p смогли передать по Bluetooth 7 | Hi-Tech Mail | Технологическое достижение, расширяющее возможности беспроводной связи. |
+| 7 | Ядерная миссия к Церере может стать началом эры межпланетных перевозок | Hi-Tech Mail | Научная перспектива освоения космоса. |
+| 6 | Microplastics transfer from sea turtles to their eggs, scientists find | Phys.org | Важное научное открытие об экологии, хотя и тревожное, оно информирует о проблем |
+| 3 | 'Shark or seal?' - Sanderson on Sale's form turnaround | BBC Sport | Спортивная аналитика, не является выдающимся событием. |
+| 3 | Looking for a family doctor? Here are some tips from the trenches | Medical Xpress | Советы по поиску врача, не является новостью. |
+| 3 | Новый Орлеан – Оклахома-Сити: смотреть онлайн прямую трансляцию матча, 24 декабря 202 | Спортс.ру | Рядовой матч регулярного чемпионата НБА. |
+| 3 | AI toy for kids divulges chemical weapons recipe | ABC Australia | Предупреждение об опасности игрушки. |
+| 3 | Ekitike, Bradley recovery 'slower than expected' - Iraola | BBC Sport | Спортивные новости о травмах игроков. |
+| 3 | Cities should be more proactive when dealing with rats | Medical Xpress | Муниципальные меры по борьбе с грызунами. |
+| 3 | How to watch the last supermoon of the year | Phys.org | Инструкция, как наблюдать за астрономическим явлением. |
+| 3 | Эксперт Чечулин сообщил о стабильности ситуации с кибербезопасностью банков в РФ | ТАСС | Экспертное мнение о кибербезопасности. |
+| 3 | US new home sales hit four-year low amid mortgage rate spike | Al Jazeera | Экономическая статистика рынка недвижимости. |
+| 3 | A broken jaw and a thriving business - why is Paul still fighting? | BBC Sport | Спортивная статья о боксере. |
+| 3 | Heat a 'killer' in the ACT, says territory ambulance boss | ABC Australia | Предупреждение о жаре. |
+| 2 | Мошенники обещают россиянам вернуть украденные деньги за плату | Hi-Tech Mail | Предупреждение о мошенниках, не является хорошей новостью. |
+| 2 | Congress cites news report on Sonia name deletion, BJP calls it a lie | Times of India | Политический конфликт. |
+| 2 | Против Блиновской открыли новое производство о конфискации имущества | ТАСС | Уголовное дело и конфискация имущества. |
+| 2 | Zelenskyy condemns Russian strikes ahead of Christmas ceasefire | Al Jazeera | Военный конфликт. |
+| 2 | Musk's SpaceX says it restricted Starlink in Ukraine over drone use | BBC | Конфликт, связанный с военными действиями. |
+| 2 | Rechristen all roads, buildings named after Mughals: BJP MP | Times of India | Политическая инициатива. |
+| 2 | Record El Nino unleashes deadly South American floods ahead of holidays | Al Jazeera | Трагедия, стихийное бедствие с пострадавшими. |
+| 2 | Finland says unmanned object shot down after crossing eastern border with Russia | BBC | Военный инцидент, нарушение границы. |
+| 2 | Adults, children missing in 'treacherous' waters off Tasmania's east coast | ABC Australia | Поисково-спасательная операция с пропавшими людьми. |
+| 2 | Maryland nurse deported after nearly 30 years in US; sues Trump administration | Times of India | История депортации, негатив. |
 
 </details>
 
@@ -100,32 +100,32 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Phys.org | 30 | 112 | 42 | 5 |
-| Hi-Tech Mail | 50 | 140 | 40 | 8 |
-| ТАСС | 99 | 176 | 34 | 7 |
-| Medical Xpress | 30 | 93 | 34 | 3 |
-| Times of India | 45 | 171 | 24 | 10 |
+| Hi-Tech Mail | 50 | 143 | 42 | 9 |
+| Phys.org | 30 | 114 | 42 | 5 |
+| ТАСС | 99 | 179 | 35 | 7 |
+| Medical Xpress | 30 | 95 | 34 | 3 |
+| Times of India | 45 | 174 | 24 | 10 |
 | Mongabay | 32 | 27 | 12 | 3 |
-| Good News Network | 11 | 16 | 11 | 6 |
-| ABC Australia | 25 | 95 | 11 | 4 |
-| Science Daily | 9 | 12 | 10 | 6 |
+| Good News Network | 10 | 16 | 11 | 6 |
+| ABC Australia | 25 | 98 | 11 | 4 |
+| Science Daily | 8 | 12 | 10 | 6 |
 | BBC Наука | 18 | 20 | 9 | 3 |
-| Лента.ру | 200 | 158 | 8 | 2 |
+| Лента.ру | — | 158 | 8 | 2 |
 | Naked Science | 16 | 20 | 7 | 1 |
 | NASA | 8 | 14 | 6 | 2 |
 | France 24 | 24 | 54 | 5 | 1 |
 | Smithsonian | 10 | 22 | 5 | 2 |
 | My Modern Met | 10 | 19 | 5 | 3 |
-| Al Jazeera | 25 | 103 | 4 | 0 |
+| Al Jazeera | 25 | 106 | 4 | 0 |
 | CBC | 18 | 23 | 4 | 0 |
 | Science Daily Здоровье | 4 | 4 | 4 | 0 |
 | N+1 | 10 | 16 | 3 | 0 |
 | Space.com | 16 | 25 | 3 | 1 |
 | Good News Network Животные | 2 | 4 | 3 | 3 |
-| BBC Sport | 35 | 129 | 3 | 1 |
-| Спортс.ру | 20 | 181 | 3 | 3 |
+| BBC Sport | 36 | 132 | 3 | 1 |
+| Спортс.ру | 20 | 182 | 3 | 3 |
 | Reasons to be Cheerful | 4 | 5 | 2 | 0 |
-| BBC | 26 | 52 | 2 | 0 |
+| BBC | 27 | 54 | 2 | 0 |
 | Deutsche Welle | 21 | 49 | 2 | 0 |
 | Africanews | 30 | 40 | 2 | 0 |
 | ESA | 9 | 10 | 2 | 0 |
@@ -139,3 +139,9 @@
 | Open Culture | 4 | 3 | 0 | 0 |
 
 </details>
+
+## Ленты, которые не ответили
+
+Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.
+
+- Лента.ру (ReadTimeout)
