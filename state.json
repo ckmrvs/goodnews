@@ -5099,7 +5099,38 @@
   "https://naked-science.ru/?p=1236930",
   "https://nplus1.ru/news/2026/12/24/activity-atrial-fibrillation",
   "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo#2",
-  "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-all-1573-rdf"
+  "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-all-1573-rdf",
+  "https://tass.ru/proisshestviya/28451037",
+  "https://tass.ru/mezhdunarodnaya-panorama/28451127",
+  "https://lenta.ru/news/2026/12/24/vzryv-progremel-na-territorii-syrnogo-tseha-v-rossiyskom-regione/",
+  "https://lenta.ru/news/2026/12/24/rossiyanin-v-komandirovke-iznasiloval-chetyreh-zhenschin-i-vylozhil-pornograficheskie-materialy/",
+  "https://timesofindia.indiatimes.com/city/bhopal/an-eight-year-old-girl-died-of-kidney-failure-after-treatment-at-gwalior-nursing-home-records-her-weight-3-2kg-higher-than-actual-parents-cite-excessive-medication-consumer-commission-holds-hospital-and-doctor-liable-orders-rs-15-lakh-compensation/articleshow/137013474.cms",
+  "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o#5",
+  "https://www.sports.ru/football/1117494473-merson-o-vinisiuse-i-arsenale-v-apl-ne-tak-mnogo-mirovyx-zvezd-mogu-s-.html",
+  "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo#13",
+  "e65d04358387dcf38a0026a65909cc5c",
+  "https://tass.ru/politika/28451157",
+  "https://lenta.ru/news/2026/12/24/byvshiy-spasatel-nazval-glavnye-oshibki-pri-zapuske-feyerverkov/",
+  "https://timesofindia.indiatimes.com/india/oil-tanker-hit-by-projectile-off-oman-coast-2-indian-seafarers-missing-mea-condemns-attack/articleshow/137016832.cms",
+  "news716639150",
+  "news717312675",
+  "https://www.aljazeera.com/?t=1798117448",
+  "https://nplus1.ru/news/2026/12/24/acute-necrotizing-encephalopathy",
+  "https://naked-science.ru/?p=1236857",
+  "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo#1",
+  "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-rdf",
+  "http://www.africanews.com/2026/12/24/sonko-dismisses-anti-corruption-investigation-as-diversionary-tactic/",
+  "CYDQLyVNAfdiQHKKyvwXpi",
+  "https://www.theverge.com/?p=1057836",
+  "https://www.sports.ru/basketball/1117494545-fakundo-kampaczczo-poluchil-perelom-rebra-sroki-vosstanovleniya-neizve.html",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/cqvggxk33k30o#0",
+  "042c95c2195d334dd3e4144af457d402",
+  "https://tass.ru/ekonomika/28451165",
+  "https://lenta.ru/news/2026/12/24/rekordno-upali/",
+  "https://timesofindia.indiatimes.com/india/up-ke-ladke-out-of-sync-why-akhilesh-yadav-has-pushed-back-against-rahul-gandhis-gaddar-tag-for-allies/articleshow/137015685.cms",
+  "news717312799",
+  "news717311595",
+  "https://www.aljazeera.com/?t=1798117864"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -5445,7 +5476,8 @@
   "26cdba24db7b9169",
   "628a61abc4f18a4e",
   "7854d60419868ffd",
-  "1ac15b6ed85d3cf6"
+  "1ac15b6ed85d3cf6",
+  "08af2dce19dd2ed7"
  ],
  "published": [
   {
@@ -7971,6 +8003,15 @@
    "score": 9.0,
    "category": "наука",
    "at": "2026-12-24T13:16:25+00:00"
+  },
+  {
+   "title": "Праздник для детей в зоне конфликта в Конго",
+   "post": "В охваченном конфликтом городе Гома дети получили редкую возможность отвлечься от тяжелых будней. Волонтеры устроили для них праздник с подарками, играми и визитом Санта-Клауса, подарив семьям несколько часов спокойствия и радости.",
+   "link": "http://www.africanews.com/2026/12/24/dr-congo-christmas-brings-a-rare-moment-of-joy-to-war-hit-goma/",
+   "source": "Africanews",
+   "score": 9.0,
+   "category": "общество",
+   "at": "2026-12-24T13:46:16+00:00"
   }
  ],
  "published_roots": [
@@ -10806,9 +10847,15 @@
    "плас",
    "прев",
    "созд"
+  ],
+  [
+   "дете",
+   "конг",
+   "конф",
+   "праз"
   ]
  ],
- "last_category": "наука",
+ "last_category": "общество",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-23T20:31:45+00:00",
@@ -10818,33 +10865,33 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-24T13:16:19+00:00",
-  "Лента.ру": "2026-12-24T13:16:19+00:00",
-  "Hi-Tech Mail": "2026-12-24T13:16:19+00:00",
-  "Спортс.ру": "2026-12-24T13:16:19+00:00",
+  "ТАСС": "2026-12-24T13:46:12+00:00",
+  "Лента.ру": "2026-12-24T13:46:12+00:00",
+  "Hi-Tech Mail": "2026-12-24T13:46:12+00:00",
+  "Спортс.ру": "2026-12-24T13:46:12+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-24T13:16:19+00:00",
-  "Times of India": "2026-12-24T13:16:19+00:00",
-  "Phys.org": "2026-12-24T13:16:19+00:00",
-  "Medical Xpress": "2026-12-24T13:16:19+00:00",
-  "Naked Science": "2026-12-24T13:16:19+00:00",
+  "Times of India": "2026-12-24T13:46:12+00:00",
+  "Phys.org": "2026-12-24T13:46:12+00:00",
+  "Medical Xpress": "2026-12-24T13:46:12+00:00",
+  "Naked Science": "2026-12-24T13:46:12+00:00",
   "Good News Network": "2026-12-24T13:16:19+00:00",
-  "BBC": "2026-12-24T13:16:19+00:00",
+  "BBC": "2026-12-24T13:46:12+00:00",
   "BBC Наука": "2026-12-24T11:46:17+00:00",
-  "Al Jazeera": "2026-12-24T13:16:19+00:00",
-  "Deutsche Welle": "2026-12-24T13:16:19+00:00",
-  "BBC Sport": "2026-12-24T13:16:19+00:00",
-  "N+1": "2026-12-24T13:16:19+00:00",
+  "Al Jazeera": "2026-12-24T13:46:12+00:00",
+  "Deutsche Welle": "2026-12-24T13:46:12+00:00",
+  "BBC Sport": "2026-12-24T13:46:12+00:00",
+  "N+1": "2026-12-24T13:46:12+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
   "ABC Australia": "2026-12-24T13:16:19+00:00",
   "The Japan Times": "2026-12-24T12:16:30+00:00",
-  "Africanews": "2026-12-24T13:16:19+00:00",
+  "Africanews": "2026-12-24T13:46:12+00:00",
   "Science Daily": "2026-12-23T19:01:48+00:00",
   "NASA": "2026-12-24T11:16:13+00:00",
-  "Space.com": "2026-12-24T13:16:19+00:00",
-  "The Verge": "2026-12-24T13:16:19+00:00",
+  "Space.com": "2026-12-24T13:46:12+00:00",
+  "The Verge": "2026-12-24T13:46:12+00:00",
   "Science Daily Здоровье": "2026-12-23T18:31:34+00:00"
  },
  "stats": {
@@ -11156,40 +11203,40 @@
   },
   "2026-12-24": {
    "Hi-Tech Mail": {
-    "seen": 50,
-    "good": 14,
+    "seen": 52,
+    "good": 15,
     "posted": 5
    },
    "Times of India": {
-    "seen": 90,
+    "seen": 92,
     "good": 21,
     "posted": 6
    },
    "ТАСС": {
-    "seen": 96,
-    "good": 14,
+    "seen": 98,
+    "good": 15,
     "posted": 4
    },
    "Al Jazeera": {
-    "seen": 35,
+    "seen": 37,
     "good": 2,
     "posted": 1
    },
    "BBC Sport": {
-    "seen": 47,
+    "seen": 49,
     "good": 3,
     "posted": 1
    },
    "Medical Xpress": {
-    "seen": 4,
+    "seen": 6,
     "posted": 1,
-    "good": 1
+    "good": 2
    },
    "Спортс.ру": {
-    "seen": 81
+    "seen": 83
    },
    "BBC": {
-    "seen": 15,
+    "seen": 16,
     "good": 1
    },
    "ABC Australia": {
@@ -11198,7 +11245,7 @@
     "posted": 2
    },
    "Phys.org": {
-    "seen": 7,
+    "seen": 9,
     "posted": 1,
     "good": 2
    },
@@ -11207,7 +11254,7 @@
     "good": 1
    },
    "Лента.ру": {
-    "seen": 84,
+    "seen": 86,
     "posted": 1,
     "good": 2
    },
@@ -11219,7 +11266,7 @@
     "posted": 1
    },
    "Deutsche Welle": {
-    "seen": 8
+    "seen": 9
    },
    "France 24": {
     "seen": 11
@@ -11235,32 +11282,33 @@
     "good": 1
    },
    "Naked Science": {
-    "seen": 10,
+    "seen": 11,
     "good": 4
    },
    "The Art Newspaper": {
     "seen": 2
    },
    "N+1": {
-    "seen": 7,
+    "seen": 8,
     "good": 3,
     "posted": 1
    },
    "Africanews": {
-    "seen": 9,
-    "good": 4
+    "seen": 10,
+    "good": 4,
+    "posted": 1
    },
    "Open Culture": {
     "seen": 1
    },
    "The Verge": {
-    "seen": 4
+    "seen": 5
    },
    "CBC": {
     "seen": 2
    },
    "Space.com": {
-    "seen": 2,
+    "seen": 3,
     "good": 2,
     "posted": 1
    }

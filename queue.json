@@ -1,27 +1,5 @@
 [
  {
-  "id": "http://www.africanews.com/2026/12/24/dr-congo-christmas-brings-a-rare-moment-of-joy-to-war-hit-goma/",
-  "title": "DR Congo: Christmas brings a rare moment of joy to war-hit Goma",
-  "title_ru": "Праздник для детей в зоне конфликта в Конго",
-  "post": "В охваченном конфликтом городе Гома дети получили редкую возможность отвлечься от тяжелых будней. Волонтеры устроили для них праздник с подарками, играми и визитом Санта-Клауса, подарив семьям несколько часов спокойствия и радости.",
-  "summary": "Children in war-hit Goma enjoyed a rare moment of festive cheer as Santa Claus arrived with sweets, games and Christmas entertainment. The initiative offered families a welcome respite from the hardships of conflict.",
-  "image": "http://images.euronews.com/articles/stories/10/04/71/18/640x360_cmsv2_92fc516f-20c7-56f3-af92-f151fab3411d-10047118.jpg?1798098862",
-  "link": "http://www.africanews.com/2026/12/24/dr-congo-christmas-brings-a-rare-moment-of-joy-to-war-hit-goma/",
-  "source": "Africanews",
-  "lang": "en",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "08af2dce19dd2ed7",
-  "roots": [
-   "дете",
-   "конг",
-   "конф",
-   "праз"
-  ],
-  "queued_at": "2026-12-24T09:16:18+00:00",
-  "checked": true
- },
- {
   "id": "https://timesofindia.indiatimes.com/sports/chess/watch-12-year-old-chess-prodigy-vyom-malhotra-holds-world-no-2-hikaru-nakamura-to-a-draw-calls-mother-immediately/articleshow/137004716.cms",
   "title": "Watch: 12-yo prodigy Vyom holds World No. 2 Hikaru, calls mother immediately",
   "title_ru": "12-летний шахматист Вьом Малхотра сыграл вничью со второй ракеткой мира",
@@ -2256,7 +2234,8 @@
    "рожд",
    "срок"
   ],
-  "queued_at": "2026-12-24T13:16:19+00:00"
+  "queued_at": "2026-12-24T13:16:19+00:00",
+  "checked": true
  },
  {
   "id": "https://naked-science.ru/?p=1236930",
@@ -2279,7 +2258,8 @@
    "спир",
    "эйнш"
   ],
-  "queued_at": "2026-12-24T13:16:19+00:00"
+  "queued_at": "2026-12-24T13:16:19+00:00",
+  "checked": true
  },
  {
   "id": "https://naked-science.ru/?p=1236932",
@@ -2302,7 +2282,8 @@
    "нашл",
    "пуст"
   ],
-  "queued_at": "2026-12-24T13:16:19+00:00"
+  "queued_at": "2026-12-24T13:16:19+00:00",
+  "checked": true
  },
  {
   "id": "https://nplus1.ru/news/2026/12/24/nautilus-pearl",
@@ -2323,7 +2304,8 @@
    "иден",
    "наут"
   ],
-  "queued_at": "2026-12-24T13:16:19+00:00"
+  "queued_at": "2026-12-24T13:16:19+00:00",
+  "checked": true
  },
  {
   "id": "news717314659",
@@ -2345,28 +2327,8 @@
    "улуч",
    "част"
   ],
-  "queued_at": "2026-12-24T13:16:19+00:00"
- },
- {
-  "id": "news717311299",
-  "title": "Building design affects our mood and energy—what architecture can learn from brain science",
-  "title_ru": "Как дизайн зданий и архитектура влияют на настроение",
-  "post": "Ученые изучают, как теснота, плодное освещение и недостаток воздуха в помещении постепенно повышают уровень стресса и утомляемости.",
-  "summary": "Imagine a cramped, humid bedroom or an old, dark office with stale air and flickering lights. Over time, such surroundings can quietly work against you, leaving you stressed, fatigued, demotivated or unable to focus.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/building-design-affect.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-affects-mood-energy-architecture-brain.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "a8fbcb9da983a6f3",
-  "roots": [
-   "архи",
-   "влия",
-   "диза",
-   "здан"
-  ],
-  "queued_at": "2026-12-24T13:16:19+00:00"
+  "queued_at": "2026-12-24T13:16:19+00:00",
+  "checked": true
  },
  {
   "id": "http://www.africanews.com/2026/12/24/from-jamaica-to-thailand-how-reggae-found-a-home-in-buddhist-culture/",
@@ -2389,7 +2351,8 @@
    "част",
    "ямай"
   ],
-  "queued_at": "2026-12-24T13:16:19+00:00"
+  "queued_at": "2026-12-24T13:16:19+00:00",
+  "checked": true
  },
  {
   "id": "yZTTFRrKgRirxAeusqyxEN",
@@ -2411,6 +2374,82 @@
    "люби",
    "явле"
   ],
-  "queued_at": "2026-12-24T13:16:19+00:00"
+  "queued_at": "2026-12-24T13:16:19+00:00",
+  "checked": true
+ },
+ {
+  "id": "042c95c2195d334dd3e4144af457d402",
+  "title": "Антибиотик снабдили редкоземельным «фонариком», чтобы не потерять его в пациенте",
+  "title_ru": "Антибиотик снабдили светящейся меткой для контроля в организме пациента",
+  "post": "Ученые добавили к антибиотикам редкоземельные металлы тербий и европий. Это позволяет отслеживать перемещение лекарства внутри организма с помощью свечения, что поможет врачам точнее контролировать процесс лечения и не терять препарат из виду.",
+  "summary": "Ученые добавили к антибиотику тербий и европий. Получившиеся комплексы светятся даже в сложной биологической среде. Исследователи из университетов Гранады и Хаэна (Испания) предложили необычный способ наблюдения за антибиотиками: они объединили лекарственное вещество с комплексами редкоземельных металлов, способными излучать свет. Получившиеся соединения сохраняют способность светиться даже в среде, имитирующей условия внутри живых клеток. В перспективе технология поможет выяснять, куда именно попадает лекарство и взаимодействует ли оно с нужными биологическими мишенями. Результаты исследования опубликованы в журнале Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy. В центре экспериментов оказался левофлоксацин — антибиотик, который применяют при бактериальных инфекциях, в том числе дыхательных и мочевыводящих путей. У этого препарата есть интересная особенность: он способен поглощать свет, а затем испускать его. Ученые решили использовать это свойство, чтобы заставить светиться и другие вещества. В роли световой антенны Исследователи объединили левофлоксацин с солями двух металлов — тербия и европия. Оба относятся к редкоземельным ма и давно нашли применение в технологиях отображения информации, светодиодах и системах обнаружения веществ. В получившихся соединениях заработал так называемый антенный эффект. Молекулы антибиотика поглощают поступающую световую энергию и передают ее ионам металлов. В результате те начинают испускать более выраженный характерный световой сигнал.",
+  "image": "https://resizer.mail.ru/p/6668e080-5d6f-509f-96c4-cf5ed1db220c/AQAKzbVxtCJGho2YMA4uPqSylWIngiYiRNZsS7zYh3_h-XCyGtPAR4AQl69tqBa6xU9pwFnNluwNtJJLDs3pzKItdwI.jpg",
+  "link": "https://hi-tech.mail.ru/news/164578-antibiotik-snabdili-redkozemelnym-fonarikom-chtoby-ne-poteryat-ego-v-paciente/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "6e606ede9e8e1a3b",
+  "roots": [
+   "анти",
+   "конт",
+   "метк",
+   "орга",
+   "паци",
+   "свет",
+   "снаб"
+  ],
+  "queued_at": "2026-12-24T13:46:12+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://tass.ru/ekonomika/28451165",
+  "title": "Группа \"Арнест\" направила более 128 млн рублей на поддержку семей сотрудников",
+  "title_ru": "Группа Арнест направила 128 млн рублей на поддержку семей сотрудников",
+  "post": "Компания направила средства на помощь семьям своих работников. За время действия программы в семьях сотрудников родилось более 200 детей, что стало важным вкладом в поддержку благополучия коллектива.",
+  "summary": "За это время у работников родился 231 ребенок, рассказала гендиректор компании Елена Тябутова",
+  "image": "",
+  "link": "https://tass.ru/ekonomika/28451165",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "9d84c7dc76bf77c1",
+  "roots": [
+   "арне",
+   "груп",
+   "напр",
+   "подд",
+   "рубл",
+   "семе"
+  ],
+  "queued_at": "2026-12-24T13:46:12+00:00",
+  "checked": true
+ },
+ {
+  "id": "news717311595",
+  "title": "The gift of volunteering goes two ways",
+  "title_ru": "Волонтерство помогает пожилым людям обрести новых друзей и смысл жизни",
+  "post": "Исследование показало, что добровольческая деятельность помогает пожилым людям обрести новых друзей и почувствовать свою значимость. Волонтерство становится для них источником радости и помогает лучше ощущать связь с обществом.",
+  "summary": "As many Australians prepare to give back to their communities this Christmas, new research from Flinders University has found that volunteering can offer older people friendship, purpose and a stronger sense of belonging.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-gift-of-volunteeri.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-gift-volunteering-ways.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "7233924d5b7fd2f7",
+  "roots": [
+   "воло",
+   "друз",
+   "жизн",
+   "людя",
+   "обре",
+   "пожи",
+   "помо",
+   "смыс"
+  ],
+  "queued_at": "2026-12-24T13:46:12+00:00",
+  "checked": true
  }
 ]
