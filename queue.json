@@ -305,6 +305,29 @@
   "checked": true
  },
  {
+  "id": "https://www.abc.net.au/news/2026-12-24/photos-show-how-close-waverley-mill-came-to-disaster/107533954",
+  "title": "Photos show how close historic Waverley Mills came to disaster",
+  "title_ru": "В Тасмании спасли от пожара историческую мельницу",
+  "post": "Пожарным удалось остановить огонь, угрожавший 152-летней мельнице в Тасмании. Основное здание и производственные мощности исторического объекта удалось сохранить.",
+  "summary": "Firefighters managed to contain a massive blaze to outbuildings at Tasmania's 152-year-old Waverley Mills, preserving the production facility and main building.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/78bdcf1d9620c2b6db3398ebad6751f5?impolicy=wcms_crop_resize&cropH=843&cropW=1498&xPos=437&yPos=430&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-24/photos-show-how-close-waverley-mill-came-to-disaster/107533954",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "культура",
+  "score": 8.0,
+  "fingerprint": "bfbfafb783a70c77",
+  "roots": [
+   "исто",
+   "мель",
+   "пожа",
+   "спас",
+   "тасм"
+  ],
+  "queued_at": "2026-12-24T01:01:39+00:00",
+  "checked": true
+ },
+ {
   "id": "https://tass.ru/obschestvo/28448615",
   "title": "На Камчатке впервые провели трехуровневую гибридную реконструкцию тазового дна",
   "title_ru": "На Камчатке впервые провели трехуровневую гибридную реконструкцию тазового дна",
@@ -1545,28 +1568,6 @@
   "checked": true
  },
  {
-  "id": "https://lenta.ru/news/2026/12/22/rossiyskie-shkolniki-nashli-v-detskom-lagere-redkoe-rastenie-i-spasli-ego/",
-  "title": "Российские школьники нашли в детском лагере редкое растение и спасли его",
-  "title_ru": "Российские школьники спасли редкое растение",
-  "post": "Школьники обнаружили редкий вид растения во время отдыха в лагере. Ребята не прошли мимо, а приняли меры, чтобы сохранить находку в безопасности.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/22/14/20261222143323640/pic_d93911862be1f542dac22577c0e83449.jpg",
-  "link": "https://lenta.ru/news/2026/12/22/rossiyskie-shkolniki-nashli-v-detskom-lagere-redkoe-rastenie-i-spasli-ego/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "8d0d1842edd8c9c2",
-  "roots": [
-   "раст",
-   "редк",
-   "спас",
-   "школ"
-  ],
-  "queued_at": "2026-12-22T12:01:41+00:00",
-  "checked": true
- },
- {
   "id": "https://lenta.ru/news/2026/12/22/rossiyanka-v-odinochku-snyala-film-na-vershine-everesta-i-popala-v-knigu-rekordov/",
   "title": "Россиянка в одиночку сняла фильм на вершине Эвереста и попала в Книгу рекордов",
   "title_ru": "Россиянка сняла фильм на вершине Эвереста и попала в Книгу рекордов",
@@ -2122,6 +2123,101 @@
    "пост"
   ],
   "queued_at": "2026-12-21T04:02:31+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.aljazeera.com/?t=1798072703",
+  "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+  "title_ru": "Кэтрин Поллард впервые возглавила ООН на временной основе",
+  "post": "Уроженка Гайаны назначена исполняющей обязанности генерального секретаря организации.",
+  "summary": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
+  "image": "",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+  "source": "Al Jazeera",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "cbd17399c35ed95d",
+  "roots": [
+   "возг",
+   "впер",
+   "врем",
+   "кэтр",
+   "осно",
+   "полл"
+  ],
+  "queued_at": "2026-12-24T01:01:39+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC#14",
+  "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
+  "title_ru": "RAYE выступила с оркестром в Королевском Альберт-холле",
+  "post": "Певица RAYE исполнила свой альбом, удостоенный премии Mercury Prize, в сопровождении оркестра и хора в Королевском Альберт-холле.",
+  "summary": "RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa7a/live/06622340-f86b-11f1-a177-cdd300155b36.jpg",
+  "link": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC",
+  "source": "BBC Sport",
+  "lang": "en",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "b2cacd2c86b662e2",
+  "roots": [
+   "альб",
+   "выст",
+   "коро",
+   "орке",
+   "холл"
+  ],
+  "queued_at": "2026-12-24T01:01:39+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/life-style/parenting/moments/saif-ali-khans-moon-gazing-evening-with-sons-ibrahim-taimur-and-jeh-offers-a-heartwarming-glimpse-into-his-parenting-style-family-bonding-and-the-importance-of-creating-childhood-memories/articleshow/136973468.cms",
+  "title": "Saif Ali Khan goes moon gazing with sons Ibrahim, Taimur and Jeh",
+  "title_ru": "Саиф Али Хан устроил семейный вечер наблюдения за Луной",
+  "post": "Актер Саиф Али Хан поделился семейными кадрами, на которых он вместе с сыновьями наблюдает за Луной в телескоп. В детстве такие моменты разделяла с ним его мама, актриса Шармила Тагор.",
+  "summary": "Saif Ali Khan posted family photos on Instagram with sons Ibrahim, Taimur and Jeh. They watched the moon through a telescope, and Ibrahim later read Dog Man Unleashed to Jeh. Saif recalled that his mother, Sharmila Tagore, called whenever she saw the moon during his childhood. He said mythology, poetry and stories now connect him with his children. The post followed discussion of Sara and Ibrahim after a TV appearance.",
+  "image": "https://static.toiimg.com/photo/msid-136973503,imgsize-137476.cms",
+  "link": "https://timesofindia.indiatimes.com/life-style/parenting/moments/saif-ali-khans-moon-gazing-evening-with-sons-ibrahim-taimur-and-jeh-offers-a-heartwarming-glimpse-into-his-parenting-style-family-bonding-and-the-importance-of-creating-childhood-memories/articleshow/136973468.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "4b1a58bb337bc907",
+  "roots": [
+   "вече",
+   "луно",
+   "набл",
+   "семе",
+   "устр"
+  ],
+  "queued_at": "2026-12-24T01:01:39+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.bbc.co.uk/sport/football/articles/cvp88ezz2l32o#6",
+  "title": "Bellingham on 'unconditional love' for hometown Dudley",
+  "title_ru": "Джуд Беллингем получил звание почетного гражданина города Дадли",
+  "post": "Футболист поблагодарил свою семью и местных жителей за поддержку, которую он получал с детства в родном городе.",
+  "summary": "Jude Bellingham pays tribute to his family and the community he grew up in after being granted the Freedom of the Borough of Dudley.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c61/live/28ac7840-fe26-11f1-83aa-1be806eb3ef7.jpg",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cvp88ezz2l32o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "346870d83d65dd54",
+  "roots": [
+   "белл",
+   "горо",
+   "граж",
+   "дадл",
+   "зван",
+   "полу",
+   "поче"
+  ],
+  "queued_at": "2026-12-24T01:01:39+00:00",
   "checked": true
  },
  {
@@ -2729,102 +2825,6 @@
    "улуч"
   ],
   "queued_at": "2026-12-23T18:31:34+00:00",
-  "checked": true
- },
- {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
-  "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
-  "title_ru": "Звезда у черной дыры поможет проверить теорию Эйнштейна",
-  "post": "Астрономы обнаружили звезду, вращающуюся вокруг сверхмассивной черной дыры в центре нашей Галактики. Ее экстремальная орбита позволит ученым проверить теорию относительности Эйнштейна в условиях сильнейшей гравитации и приблизиться к разгадке тайн Вселенной.",
-  "summary": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of gravity and bring them closer to solving one of the biggest mysteries in physics.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "7aba9151893c5af3",
-  "roots": [
-   "звез",
-   "помо",
-   "пров",
-   "теор",
-   "черн",
-   "эйнш"
-  ],
-  "queued_at": "2026-12-23T18:31:34+00:00",
-  "checked": true
- },
- {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
-  "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
-  "title_ru": "Ранний прием статинов может защитить сердце молодых людей",
-  "post": "Исследование с участием 20 тысяч молодых людей показало, что ранний прием статинов может значительно снизить риск проблем с сердцем в будущем. Ученые полагают, что такой подход обеспечит более надежную защиту организма в долгосрочной перспективе.",
-  "summary": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering treatment earlier in life could offer meaningful heart protection.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
-  "source": "Science Daily Здоровье",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "13c6539968726c82",
-  "roots": [
-   "защи",
-   "люде",
-   "моло",
-   "прие",
-   "ранн",
-   "серд",
-   "стат"
-  ],
-  "queued_at": "2026-12-23T18:01:51+00:00",
-  "checked": true
- },
- {
-  "id": "f02e1a41242d0f9eba5bae820111a47a",
-  "title": "LG вывела миниатюрную камеру за пределы Земли",
-  "title_ru": "Камера LG весом 12 граммов прислала первые снимки Земли из космоса",
-  "post": "Аппарат с разрешением 5 Мп установили на спутник Ulysses, который южнокорейская ракета Nuri вывела на орбиту. Устройство успешно прошло испытания на экстремальные вибрации и перепады температур от -50 до 100 градусов.",
-  "summary": "12-граммовый аппарат с разрешением 5 Мп сделал первые снимки Земли. Южнокорейская ракета Nuri вывела на орбиту микрокамеру с разрешением 5 мегапикселей, которая успешно сняла Землю из космоса. Устройство установили на спутнике Ulysses, разработанном корейским Институтом исследования Луны. Спутник относится к классу 6U и имеет размеры примерно 10 × 20 × 30 см, так что LG Innotek пришлось работать в стесненных условиях. Камера имеет размеры всего 3,7 × 2,7 × 2,1 см и весит около 12 граммов. Несмотря на это, она снимает с разрешением 5 мегапикселей, а в основе ее оптической системы лежит технология производства высокоточных компонентов для камер смартфонов. Вывод устройства на орбиту тоже был сложной задачей: оборудование должно выдерживать экстремальные вибрации и удары при запуске, а в космосе — вакуум и резкие перепады температур. LG Innotek испытала модуль на вибрацию с перегрузкой до 10G и провела термовакуумные тесты при температурах от −50 до 100 °C. По словам компании, испытания подтвердили, что камера способна выдерживать космические условия. Вместо разработки каждого компонента с нуля Innotek адаптировала часть своей существующей технологии автомобильных камер для космоса. Специалисты компании использовали уже разработанные компоненты и инженерные методы. При этом, срок разработки сократился примерно до одной трети от обычного. Создание аналогичного космического оборудования может занять больше года.",
-  "image": "https://resizer.mail.ru/p/71e0d2e8-7c5a-5998-ba84-d9efb7227dae/AQAKOUUZhaBEZ4jc7_pmemAk9iCE0XgvTl6SQK73IxSyusY_kBRbAh8EZjRnmelWZ4zAGAf6mkRlnqWoqFJi9tIuXzg.jpg",
-  "link": "https://hi-tech.mail.ru/news/164415-lg-innotek-sdelala-pervye-snimki-zemli-iz-kosmosa-s-pomoshyu-5-megapikselnoj-kamery-mikrosputnika/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "d8f4b7a54130a3f0",
-  "roots": [
-   "весо",
-   "грам",
-   "земл",
-   "каме",
-   "косм",
-   "прис",
-   "сним"
-  ],
-  "queued_at": "2026-12-23T18:01:51+00:00",
-  "checked": true
- },
- {
-  "id": "news717246914",
-  "title": "AI shows promise in diagnosing lymphoma in dogs",
-  "title_ru": "ИИ поможет ветеринарам диагностировать рак у собак",
-  "post": "Искусственный интеллект помогает ветеринарам точнее определять лимфому у собак. Система анализирует образцы клеток, позволяя быстрее выявить наличие раковых образований и начать лечение.",
-  "summary": "When evaluating a dog for lymphoma, veterinary specialists sometimes face a question that requires a closer count: Are enough abnormal-looking cells present to indicate cancer?",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-researchers-looks-in.jpg",
-  "link": "https://phys.org/news/2026-12-ai-lymphoma-dogs.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "1421f9e7b413a906",
-  "roots": [
-   "вете",
-   "диаг",
-   "помо",
-   "соба"
-  ],
-  "queued_at": "2026-12-23T17:16:46+00:00",
   "checked": true
  }
 ]
