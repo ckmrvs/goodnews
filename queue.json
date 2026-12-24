@@ -2308,30 +2308,6 @@
   "checked": true
  },
  {
-  "id": "http://www.africanews.com/2026/12/24/from-jamaica-to-thailand-how-reggae-found-a-home-in-buddhist-culture/",
-  "title": "From Jamaica to Thailand: How reggae found a home in Buddhist culture",
-  "title_ru": "Как ямайский регги стал частью буддийской культуры в Таиланде",
-  "post": "Ямайский музыкальный жанр находит новые формы на концертных площадках Бангкока благодаря местным музыкантам.",
-  "summary": "From its Jamaican origins to Bangkok's concert stages, the genre continues to evolve as musicians reinterpret it through their own cultural experiences.",
-  "image": "http://images.euronews.com/articles/stories/10/04/63/79/640x360_cmsv2_cc85340e-1623-5f5d-8fcf-a285b91a7afc-10046379.jpg?1798029791",
-  "link": "http://www.africanews.com/2026/12/24/from-jamaica-to-thailand-how-reggae-found-a-home-in-buddhist-culture/",
-  "source": "Africanews",
-  "lang": "en",
-  "category": "культура",
-  "score": 7.0,
-  "fingerprint": "71a297e74558dc96",
-  "roots": [
-   "будд",
-   "куль",
-   "регг",
-   "таил",
-   "част",
-   "ямай"
-  ],
-  "queued_at": "2026-12-24T13:16:19+00:00",
-  "checked": true
- },
- {
   "id": "yZTTFRrKgRirxAeusqyxEN",
   "title": "6 skywatching highlights that made 2026 unforgettable",
   "title_ru": "Главные астрономические явления года для любителей космоса",
@@ -2449,6 +2425,29 @@
    "расш"
   ],
   "queued_at": "2026-12-24T14:16:16+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/24/rossiyanin-pobedil-ozhirenie-i-stal-masterom-sporta-po-pauerliftingu/",
+  "title": "Россиянин победил ожирение и стал мастером спорта по пауэрлифтингу",
+  "title_ru": "Россиянин победил ожирение и стал мастером спорта по пауэрлифтингу",
+  "post": "Мужчина смог кардинально изменить свою жизнь, победив ожирение и добившись высоких результатов в спорте. Теперь он официально является мастером спорта по пауэрлифтингу.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/24/17/20261224172405171/pic_ebdfbd6c70f85e95e6d3c21428d0ed56.jpg",
+  "link": "https://lenta.ru/news/2026/12/24/rossiyanin-pobedil-ozhirenie-i-stal-masterom-sporta-po-pauerliftingu/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "общество",
+  "score": 10.0,
+  "fingerprint": "1cc6195f06c6ac7d",
+  "roots": [
+   "маст",
+   "ожир",
+   "пауэ",
+   "побе",
+   "спор"
+  ],
+  "queued_at": "2026-12-24T14:46:11+00:00",
   "checked": true
  }
 ]
