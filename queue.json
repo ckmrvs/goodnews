@@ -2411,30 +2411,6 @@
   "checked": true
  },
  {
-  "id": "news717331588",
-  "title": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
-  "title_ru": "Хаббл заснял, как звезда поглощает атмосферу планеты",
-  "post": "Телескоп Хаббл зафиксировал, как магнитное поле звезды буквально «сдувает» атмосферу с близко расположенной экзопланеты. Это редкое наблюдение помогает ученым лучше понять процессы эволюции молодых планет.",
-  "summary": "Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star's powerful winds and strong radiation can strip the planet's atmosphere, blowing it away into space. Astronomers using NASA's Hubble Space Telescope have found a planet whose atmosphere is not only being removed but also being funneled toward the star by the star's magnetic field. This represents a never-before-seen example of magnetic siphoning, a type of phenomenon known as magnetic star-planet interaction.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ds-tucanae-a-system-ar.jpg",
-  "link": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "космос",
-  "score": 8.0,
-  "fingerprint": "d86fb6f1381e0c8f",
-  "roots": [
-   "атмо",
-   "засн",
-   "звез",
-   "план",
-   "погл",
-   "хабб"
-  ],
-  "queued_at": "2026-12-24T18:47:03+00:00",
-  "checked": true
- },
- {
   "id": "https://tass.ru/nauka/28452005",
   "title": "Создан нейроимплантат, восстанавливающий работу органов таза у паралитиков",
   "title_ru": "Создан нейроимплантат для восстановления работы органов таза",
@@ -2650,6 +2626,29 @@
    "уник"
   ],
   "queued_at": "2026-12-24T20:16:20+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://takiedela.live/?p=354494",
+  "title": "Клуб неисправимых оптимистов",
+  "title_ru": "Клуб неисправимых оптимистов: как пожилые люди готовятся к Новому году",
+  "post": "В одной из социальных служб пожилые люди готовятся к празднику: они репетируют новогодний концерт, чтобы создать атмосферу радости для себя и окружающих. Участники хора с энтузиазмом разучивают песни, доказывая, что возраст не помеха для творчества и хорошего настроения.",
+  "summary": "«Маленькой елочке холодно зимой, Из лесу елочку взяли мы домой…» — тянет детскую песенку стройный хор очень взрослых голосов. Я заглядываю в комнату, где десяток дам солидного возраста, усевшись в кружок, поют о том, как весело-весело встретят Новый год. Идет репетиция новогоднего огонька. Всем участницам хора уже за 80 лет. Самый веселый семейный праздник многие […] The post Клуб неисправимых оптимистов appeared first on Такие дела .",
+  "image": "",
+  "link": "/2026/12/klub-neispravimykh-optimistov/",
+  "source": "Такие дела",
+  "lang": "ru",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "d132eaafe686185e",
+  "roots": [
+   "гото",
+   "неис",
+   "ново",
+   "опти",
+   "пожи"
+  ],
+  "queued_at": "2026-12-24T21:16:13+00:00",
   "checked": true
  }
 ]

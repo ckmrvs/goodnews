@@ -5518,7 +5518,33 @@
   "https://tass.ru/politika/28452093",
   "https://timesofindia.indiatimes.com/nri/us-canada-news/us-hikes-amount-for-investor-linked-green-cards-1-25m-required-for-non-priority-sector/articleshow/137026562.cms",
   "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/cw8ddm600evno#5",
-  "https://lenta.ru/news/2026/12/24/mid-odnoy-strany-vyskazalas-v-adres-rossii/"
+  "https://lenta.ru/news/2026/12/24/mid-odnoy-strany-vyskazalas-v-adres-rossii/",
+  "https://tass.ru/obschestvo/28452125",
+  "https://www.sports.ru/basketball/1117496825-yaksel-lendeborg-fizicheski-ya-polnostyu-vymotan-nogi-uzhe-ne-derzhat-.html",
+  "https://www.bbc.co.uk/sport/football/articles/crd911y1n7n7o#9",
+  "https://takiedela.live/?p=354494",
+  "https://www.bbc.co.uk/sounds/play/w3ct978s#5",
+  "71ef8461eda837b5bfe7a5a366a54d2a",
+  "https://tass.ru/sport/28452099",
+  "https://timesofindia.indiatimes.com/india/rahul-rebuffs-akhileshs-advice-for-restraint-on-using-traitor-tag/articleshow/137027306.cms",
+  "https://lenta.ru/news/2026/12/25/long-katolicheskoe-rozhdestvo/",
+  "https://www.aljazeera.com/?t=1798138869",
+  "https://www.abc.net.au/news/2026-12-25/study-finds-earth-s-history-preserved-in-sand/107523468",
+  "https://www.sports.ru/football/1117496819-koloskov-o-perexode-rossii-v-afk-vse-zabyvayut-pro-zapret-na-uchastie-.html",
+  "https://www.bbc.co.uk/sport/articles/cmdeen04w042o#2",
+  "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo#0",
+  "3d5eeb56d17892ab2035eb1893ec7ca8",
+  "https://tass.ru/ekonomika/28452107",
+  "https://timesofindia.indiatimes.com/world/us/an-everglades-python-hunter-thought-he-had-spotted-a-fallen-tree-lying-across-a-levee-road-but-it-was-a-17-foot-3-inch-burmese-python-weighing-nearly-200-pounds-the-biggest-he-has-ever-caught/articleshow/136975792.cms",
+  "https://lenta.ru/news/2026/12/25/poyavilos-soobschenie-o-peredache-turtsiey-s-400-v-blizhayshie-chasy/",
+  "https://www.abc.net.au/news/2026-12-25/news-quiz-december-25/107534428",
+  "https://www.sports.ru/hockey/1117496753-kvartalnov-o-porazhenii-ot-czska-takaya-chereda-oshibok-xoroshuyu-igru.html",
+  "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo#0",
+  "227fcedb852d7f67ef2edacdabac1583",
+  "https://tass.ru/proisshestviya/28452105",
+  "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-want-every-part-of-a-task-to-be-perfect-may-put-off-starting-it-when-they-value-immediate-rewards-a-new-mathematical-model-explains-why-perfectionism-can-have-opposite-effects/articleshow/137006992.cms",
+  "https://lenta.ru/news/2026/12/25/25-dekabrya-kakoy-prazdnik-otmechayut-v-rossii-i-mire/",
+  "https://www.abc.net.au/news/2026-12-25/australia-new-zealand-boxing-day-test-melbourne-how-to-watch/107527480"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -5879,7 +5905,8 @@
   "78a96c40365ca551",
   "7d99257cd177c2bb",
   "5c48f95f78c1b152",
-  "4a1d64f75ab2b49d"
+  "4a1d64f75ab2b49d",
+  "d86fb6f1381e0c8f"
  ],
  "published": [
   {
@@ -8540,6 +8567,15 @@
    "score": 8.0,
    "category": "спорт",
    "at": "2026-12-24T20:46:34+00:00"
+  },
+  {
+   "title": "Хаббл заснял, как звезда поглощает атмосферу планеты",
+   "post": "Телескоп Хаббл зафиксировал, как магнитное поле звезды буквально «сдувает» атмосферу с близко расположенной экзопланеты. Это редкое наблюдение помогает ученым лучше понять процессы эволюции молодых планет.",
+   "link": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html",
+   "source": "Phys.org",
+   "score": 8.0,
+   "category": "космос",
+   "at": "2026-12-24T21:16:16+00:00"
   }
  ],
  "published_roots": [
@@ -11488,9 +11524,17 @@
    "поби",
    "реко",
    "рыба"
+  ],
+  [
+   "атмо",
+   "засн",
+   "звез",
+   "план",
+   "погл",
+   "хабб"
   ]
  ],
- "last_category": "спорт",
+ "last_category": "космос",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-24T20:16:20+00:00",
@@ -11500,34 +11544,35 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-24T20:46:28+00:00",
-  "Лента.ру": "2026-12-24T20:46:28+00:00",
-  "Hi-Tech Mail": "2026-12-24T20:46:28+00:00",
-  "Спортс.ру": "2026-12-24T20:46:28+00:00",
+  "ТАСС": "2026-12-24T21:16:13+00:00",
+  "Лента.ру": "2026-12-24T21:16:13+00:00",
+  "Hi-Tech Mail": "2026-12-24T21:16:13+00:00",
+  "Спортс.ру": "2026-12-24T21:16:13+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-24T20:16:20+00:00",
-  "Times of India": "2026-12-24T20:46:28+00:00",
+  "Times of India": "2026-12-24T21:16:13+00:00",
   "Phys.org": "2026-12-24T20:46:28+00:00",
   "Medical Xpress": "2026-12-24T20:46:28+00:00",
   "Naked Science": "2026-12-24T15:17:05+00:00",
   "Good News Network": "2026-12-24T20:16:20+00:00",
   "BBC": "2026-12-24T18:47:02+00:00",
-  "BBC Наука": "2026-12-24T18:47:02+00:00",
-  "Al Jazeera": "2026-12-24T20:46:28+00:00",
+  "BBC Наука": "2026-12-24T21:16:13+00:00",
+  "Al Jazeera": "2026-12-24T21:16:13+00:00",
   "Deutsche Welle": "2026-12-24T19:16:31+00:00",
-  "BBC Sport": "2026-12-24T20:46:28+00:00",
+  "BBC Sport": "2026-12-24T21:16:13+00:00",
   "N+1": "2026-12-24T19:16:31+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
-  "ABC Australia": "2026-12-24T20:46:28+00:00",
+  "ABC Australia": "2026-12-24T21:16:13+00:00",
   "The Japan Times": "2026-12-24T12:16:30+00:00",
   "Africanews": "2026-12-24T18:16:13+00:00",
   "Science Daily": "2026-12-24T18:16:13+00:00",
   "NASA": "2026-12-24T11:16:13+00:00",
   "Space.com": "2026-12-24T19:16:31+00:00",
   "The Verge": "2026-12-24T18:16:13+00:00",
-  "Science Daily Здоровье": "2026-12-24T17:46:13+00:00"
+  "Science Daily Здоровье": "2026-12-24T17:46:13+00:00",
+  "Такие дела": "2026-12-24T21:16:13+00:00"
  },
  "stats": {
   "2026-12-22": {
@@ -11838,27 +11883,27 @@
   },
   "2026-12-24": {
    "Hi-Tech Mail": {
-    "seen": 87,
+    "seen": 90,
     "good": 21,
     "posted": 5
    },
    "Times of India": {
-    "seen": 124,
-    "good": 25,
+    "seen": 127,
+    "good": 26,
     "posted": 6
    },
    "ТАСС": {
-    "seen": 133,
+    "seen": 136,
     "good": 19,
     "posted": 5
    },
    "Al Jazeera": {
-    "seen": 61,
+    "seen": 62,
     "good": 2,
     "posted": 1
    },
    "BBC Sport": {
-    "seen": 81,
+    "seen": 84,
     "good": 3,
     "posted": 2
    },
@@ -11868,7 +11913,7 @@
     "good": 7
    },
    "Спортс.ру": {
-    "seen": 118,
+    "seen": 121,
     "good": 1
    },
    "BBC": {
@@ -11877,13 +11922,13 @@
     "posted": 1
    },
    "ABC Australia": {
-    "seen": 50,
+    "seen": 53,
     "good": 4,
     "posted": 2
    },
    "Phys.org": {
     "seen": 31,
-    "posted": 1,
+    "posted": 2,
     "good": 7
    },
    "NASA": {
@@ -11891,7 +11936,7 @@
     "good": 1
    },
    "Лента.ру": {
-    "seen": 115,
+    "seen": 118,
     "posted": 2,
     "good": 4
    },
@@ -11911,7 +11956,7 @@
     "good": 2
    },
    "BBC Наука": {
-    "seen": 9,
+    "seen": 11,
     "good": 5,
     "posted": 1
    },
@@ -11965,6 +12010,10 @@
     "seen": 4,
     "good": 3,
     "posted": 1
+   },
+   "Такие дела": {
+    "seen": 1,
+    "good": 1
    }
   }
  },
