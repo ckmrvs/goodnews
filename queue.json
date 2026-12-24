@@ -1,5 +1,28 @@
 [
  {
+  "id": "https://tass.ru/nauka/28450633",
+  "title": "Создан штамм бактерий, превращающий отработанный пластик в витамины",
+  "title_ru": "Созданы бактерии, превращающие пластик в витамины",
+  "post": "Ученые разработали бактерии, способные перерабатывать пластиковые отходы в полезные витамины и лекарства. Это инновационное решение помогает бороться с загрязнением планеты и создавать ценные ресурсы из мусора.",
+  "summary": "Таким образом можно получать не только нутриенты, но и другие полезные материалы, в том числе шелк, разные химикаты или лекарства, заявил профессор MIT Кристофер Фойгт",
+  "image": "",
+  "link": "https://tass.ru/nauka/28450633",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "наука",
+  "score": 9.0,
+  "fingerprint": "1ac15b6ed85d3cf6",
+  "roots": [
+   "бакт",
+   "вита",
+   "плас",
+   "прев",
+   "созд"
+  ],
+  "queued_at": "2026-12-24T12:16:30+00:00",
+  "checked": true
+ },
+ {
   "id": "http://www.africanews.com/2026/12/24/dr-congo-christmas-brings-a-rare-moment-of-joy-to-war-hit-goma/",
   "title": "DR Congo: Christmas brings a rare moment of joy to war-hit Goma",
   "title_ru": "Праздник для детей в зоне конфликта в Конго",
@@ -329,6 +352,29 @@
    "созд"
   ],
   "queued_at": "2026-12-22T12:31:32+00:00",
+  "checked": true
+ },
+ {
+  "id": "1cb5389303c3857d9df59ad313d13756",
+  "title": "Claude придумала бургер, который не разваливается",
+  "title_ru": "ИИ нашел способ сделать идеальный бургер",
+  "post": "Пользователь попросил нейросеть найти способ сделать бургер, который не разваливается при еде. ИИ провел тысячи симуляций и вычислил идеальную форму булочки и котлеты, чтобы начинка оставалась на месте.",
+  "summary": "Пользователь X под ником Walrus попросил нейросеть Claude Opus 5.6 решить знакомую проблему бургеров — выпадающую начинку. ИИ провел более тысячи симуляций и нашел оптимальную форму котлеты и булочки. ИИ развернул масштабный эксперимент с более чем тысячей симуляций и вычислил оптимальную форму котлеты и булочки. Всего нейросеть сравнила шесть вариантов бургера: состав начинки не менялся, различались только форма котлеты и тип булочки. У классического бургера выпадали овощи, у варианта с выпуклой котлетой выскальзывала сама котлета, а мягкая бриошь сильно сминалась. У бургера с хрустящей чиабаттой приподнималась верхняя половина булочки, а вариант с двумя тонкими котлетами быстро разваливался. ИИ также протестировал 15 разных диаметров котлеты относительно булочки — в сумме получилось 90 комбинаций и 1 080 компьютерных симуляций. Учитывались три критерия: сохранность булочки, положение котлеты и выпадение овощей после трех укусов. Со всеми испытаниями справились только четыре комбинации — и во всех использовались котлета с углублением и булочка с бортиками. Лучше всего показали себя варианты, где диаметр готовой котлеты составлял 84–88% диаметра булочки: они набрали 96 баллов из 100. «Я просто хотел съесть бургер. А в итоге провел чертов краш-тест», — пошутил автор эксперимента. По его словам, для всех испытаний хватило обычной подписки на Claude за 20 долларов (около 1 650 рублей) в месяц.",
+  "image": "https://resizer.mail.ru/p/83a771c5-a218-5759-904b-1a23c34d2f1d/AQAK8VFtQXzbCHbDvNOs61rDdV_OQfrIohsZu_yggQHLyahi3W-DZiua7PK9nqzU-QGDPV_DrdxmK97YAfrxOIXInz0.jpg",
+  "link": "https://hi-tech.mail.ru/news/164537-claude-pridumala-idealnyj-burger/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 8.0,
+  "fingerprint": "ed7dc55e7c355b4b",
+  "roots": [
+   "бург",
+   "идеа",
+   "наше",
+   "сдел",
+   "спос"
+  ],
+  "queued_at": "2026-12-24T12:16:30+00:00",
   "checked": true
  },
  {
@@ -731,32 +777,6 @@
   "checked": true
  },
  {
-  "id": "https://timesofindia.indiatimes.com/life-style/people/sreeleela-wanted-to-become-a-doctor-like-her-mother-but-also-pursued-films-studied-for-exams-between-movie-shoots-how-the-actor-managed-both-ambitions-and-completed-mbbs/articleshow/136950858.cms",
-  "title": "Sreeleela studied for exams between film shoots; completes her MBBS",
-  "title_ru": "Актриса Шрилела получила диплом врача после шести лет обучения",
-  "post": "В феврале 2026 года выпускница университета DY Patil успешно завершила курс MBBS, специализируясь на гинекологии. Артистка планирует совмещать медицинскую практику в Мумбаи с кинокарьерой.",
-  "summary": "After six years of study, Sreeleela completed her MBBS at DY Patil University in February 2026, balancing classes and exams with film work. She thanked production teams for adjusting schedules, while her mother said she studied between shoots and excelled in gynaecology. Mumbai internship duties limited her film choices for two years, but Sreeleela plans to pursue both medicine and acting.",
-  "image": "https://static.toiimg.com/photo/msid-136950940,imgsize-1250458.cms",
-  "link": "https://timesofindia.indiatimes.com/life-style/people/sreeleela-wanted-to-become-a-doctor-like-her-mother-but-also-pursued-films-studied-for-exams-between-movie-shoots-how-the-actor-managed-both-ambitions-and-completed-mbbs/articleshow/136950858.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "b8cb93ad10173c67",
-  "roots": [
-   "актр",
-   "врач",
-   "дипл",
-   "обуч",
-   "полу",
-   "посл",
-   "шест",
-   "шрил"
-  ],
-  "queued_at": "2026-12-23T23:01:44+00:00",
-  "checked": true
- },
- {
   "id": "news717262501",
   "title": "Atomic-scale images map a brain receptor that could guide the search for addiction treatments",
   "title_ru": "Ученые создали первые снимки рецептора мозга для борьбы с зависимостями",
@@ -999,28 +1019,6 @@
   "checked": true
  },
  {
-  "id": "mKnMY8Q3zcA6EPdXFNnLP6",
-  "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
-  "title_ru": "Астрономы услышали 100 новых сигналов гравитационных волн",
-  "post": "Колебания пространства-времени, пришедшие из глубин космоса с расстояния миллионов световых лет, помогут исследователям лучше понять природу черных дыр.",
-  "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
-  "image": "https://cdn.mos.cms.futurecdn.net/xuUxmfYCVq5KCaksUHAdVZ-1920-80.png",
-  "link": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
-  "source": "Space.com",
-  "lang": "en",
-  "category": "космос",
-  "score": 8.0,
-  "fingerprint": "628a61abc4f18a4e",
-  "roots": [
-   "астр",
-   "грав",
-   "сигн",
-   "услы"
-  ],
-  "queued_at": "2026-12-23T16:16:11+00:00",
-  "checked": true
- },
- {
   "id": "cf258bcace43b572b143fe932ef483fe",
   "title": "Мужчина продолжал видеть жену 15 минут после ее ухода: как это возможно",
   "title_ru": "Врачи вылечили пациента, страдавшего от зрительных галлюцинаций",
@@ -1064,29 +1062,6 @@
    "прав"
   ],
   "queued_at": "2026-12-23T14:31:34+00:00",
-  "checked": true
- },
- {
-  "id": "https://timesofindia.indiatimes.com/india/gaganyaan-test-flight-early-2027-indians-in-space-by-2028/articleshow/136984975.cms",
-  "title": "Gaganyaan: Test flight early 2027, Indians in space by 2028",
-  "title_ru": "Индия готовит пилотируемый полет в космос на 2028 год",
-  "post": "Индия планирует отправить первых астронавтов в космос в 2028 году. Перед этим, в начале 2027-го, состоится тестовый беспилотный полет в рамках программы Гаганьян.",
-  "summary": "India’s first uncrewed Gaganyaan mission is planned for early 2027, Parliament was told Wednesday. Two uncrewed missions are scheduled before the first crewed flight, targeted for 2028, Singh said. Development of the human-rated launch vehicle, modules, escape system and ground facilities is complete. Two integrated air-drop tests validated parachute-based deceleration, while Gaganyatris trained in Russia and India. Mission preparations continue, and spending totals Rs 6,709 crore.",
-  "image": "https://static.toiimg.com/photo/msid-136985091,imgsize-1458918.cms",
-  "link": "https://timesofindia.indiatimes.com/india/gaganyaan-test-flight-early-2027-indians-in-space-by-2028/articleshow/136984975.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "космос",
-  "score": 8.0,
-  "fingerprint": "df54d6d4fa8964ae",
-  "roots": [
-   "гото",
-   "инди",
-   "косм",
-   "пило",
-   "поле"
-  ],
-  "queued_at": "2026-12-23T13:31:16+00:00",
   "checked": true
  },
  {
@@ -1212,31 +1187,6 @@
   "checked": true
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/a-nine-year-old-cleveland-boy-found-a-signed-michael-jordan-card-in-a-pack-in-1998-and-later-sold-it-back-to-the-same-card-shop-28-years-later-the-card-has-fetched-5-551-million-at-auction/articleshow/136971809.cms",
-  "title": "Boy found signed Michael Jordan card at 9; it fetches $5.551m 28 years later",
-  "title_ru": "Найденная ребенком карточка Майкла Джордана продана за 5,5 млн долларов",
-  "post": "Дэнни Новак нашел редкую карточку с автографом Майкла Джордана в обычном наборе еще ребенком в 1998 году. Спустя 28 лет коллекционный предмет был продан на аукционе за 5,5 миллионов долларов.",
-  "summary": "A Michael Jordan signed jersey card fetched $5.551 million at auction in late December 2026. Nine-year-old Danny Nowak found it in a pack in 1998. Numbered 14/23, it combines Jordan’s autograph with jersey material from the 1992 NBA All-Star Game. The 1997 Upper Deck series helped define sports-card collecting by pairing signatures with game-worn apparel. It ranks second among Jordan cards, behind a dual-autograph card featuring Kobe Bryant.",
-  "image": "https://static.toiimg.com/photo/msid-136972024,imgsize-175510.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/a-nine-year-old-cleveland-boy-found-a-signed-michael-jordan-card-in-a-pack-in-1998-and-later-sold-it-back-to-the-same-card-shop-28-years-later-the-card-has-fetched-5-551-million-at-auction/articleshow/136971809.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "d9fe23ff3f697a8e",
-  "roots": [
-   "джор",
-   "долл",
-   "карт",
-   "майк",
-   "найд",
-   "прод",
-   "ребе"
-  ],
-  "queued_at": "2026-12-23T07:31:52+00:00",
-  "checked": true
- },
- {
   "id": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
   "title": "Kenya: Ebola outbreak over, says Health Ministry",
   "title_ru": "В Кении официально завершилась вспышка лихорадки Эбола",
@@ -1305,53 +1255,6 @@
    "спас"
   ],
   "queued_at": "2026-12-23T05:31:39+00:00",
-  "checked": true
- },
- {
-  "id": "https://timesofindia.indiatimes.com/sports/chess/no-godfather-no-grandmaster-title-how-an-andhra-father-went-from-chess-novice-to-coaching-some-of-indias-sharpest-minds/articleshow/136967827.cms",
-  "title": "No godfather, no GM tag: How Andhra father became coach of India's sharpest minds",
-  "title_ru": "Индийский инженер стал успешным тренером по шахматам",
-  "post": "Инженер из Индии прошел путь от офицера на нефтеперерабатывающем заводе до успешного тренера по шахматам. Несмотря на финансовые сложности, он смог создать собственную академию и воспитать талантливых игроков.",
-  "summary": "Moogi Lokeswararao's journey from an HPCL refinery officer to a chess coach tells a story of determination, sacrifice and passion. Inspired by a neighbour's challenge, he went on to learn the game, work alongside India's top players and build an academy of his own. Despite financial struggles and health setbacks, his dedication helped nurture several promising chess talents, including his daughter Sahithi, who will represent India in the women's section of the upcoming FIDE World Rapid and Blitz Championships.",
-  "image": "https://static.toiimg.com/photo/msid-136968703,imgsize-89219.cms",
-  "link": "https://timesofindia.indiatimes.com/sports/chess/no-godfather-no-grandmaster-title-how-an-andhra-father-went-from-chess-novice-to-coaching-some-of-indias-sharpest-minds/articleshow/136967827.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "51f0d6d7e2b0d8ca",
-  "roots": [
-   "инди",
-   "инже",
-   "трен",
-   "успе",
-   "шахм"
-  ],
-  "queued_at": "2026-12-23T05:01:44+00:00",
-  "checked": true
- },
- {
-  "id": "https://timesofindia.indiatimes.com/life-style/people/no-luxury-car-just-a-jcb-meghalaya-bride-and-groom-choose-a-flower-decked-construction-machine-for-their-first-ride-together-leaving-the-internet-curious/articleshow/136968425.cms",
-  "title": "Meghalaya newlyweds choose flower-decked JCB for their first ride together",
-  "title_ru": "Молодожены устроили необычный свадебный кортеж на экскаваторе",
-  "post": "Молодожены из индийского штата Мегхалая решили отказаться от традиционного автомобиля в пользу украшенного цветами экскаватора. Необычный кортеж стал главной достопримечательностью их свадебного дня.",
-  "summary": "Meghalaya newlyweds Balarilin Kurbah and Ridando Suting left their church wedding aboard a decorated JCB, rather than a traditional car. The construction vehicle featured pink and white flowers, a seating platform and a green velvet footrest. Photographer Rishotbaskhem Kharlyngdoh captured the ride and shared it on Instagram through Rishot Visual Works. Viewers offered congratulations, marveled at the choice and joked about married life.",
-  "image": "https://static.toiimg.com/photo/msid-136968447,imgsize-90035.cms",
-  "link": "https://timesofindia.indiatimes.com/life-style/people/no-luxury-car-just-a-jcb-meghalaya-bride-and-groom-choose-a-flower-decked-construction-machine-for-their-first-ride-together-leaving-the-internet-curious/articleshow/136968425.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "a2dd132424d89aa5",
-  "roots": [
-   "корт",
-   "моло",
-   "необ",
-   "свад",
-   "устр",
-   "экск"
-  ],
-  "queued_at": "2026-12-23T05:01:44+00:00",
   "checked": true
  },
  {
@@ -1469,31 +1372,6 @@
    "счас"
   ],
   "queued_at": "2026-12-22T23:59:16+00:00",
-  "checked": true
- },
- {
-  "id": "https://timesofindia.indiatimes.com/world/uk/a-derbyshire-council-fenced-an-81-year-old-woman-off-from-a-path-she-had-used-to-reach-her-garden-gate-for-59-years-a-tribunal-backed-her-right-of-way-and-has-now-ordered-the-council-to-pay-her-32810/articleshow/136937732.cms",
-  "title": "Woman, 81, blocked from path used for 59 years; council ordered to pay £32,810",
-  "title_ru": "81-летняя женщина отсудила право пользоваться привычной дорогой",
-  "post": "81-летняя жительница Великобритании отстояла в суде право пользоваться тропинкой, по которой ходила почти 60 лет. Местные власти пытались перекрыть проход, но суд встал на сторону пенсионерки и обязал совет выплатить ей компенсацию.",
-  "summary": "After decades of using a passageway from her Matlock home, 81-year-old Helene Ball has been awarded £32,810 in her dispute with Derbyshire County Council. The council blocked the route in 2023, but a tribunal recognised her rights to pedestrian and specified vehicle access based on uninterrupted use since 1967. Payment is due by January 8, 2027; Ball and her son may pursue further costs.",
-  "image": "https://static.toiimg.com/photo/msid-136937753,imgsize-1388017.cms",
-  "link": "https://timesofindia.indiatimes.com/world/uk/a-derbyshire-council-fenced-an-81-year-old-woman-off-from-a-path-she-had-used-to-reach-her-garden-gate-for-59-years-a-tribunal-backed-her-right-of-way-and-has-now-ordered-the-council-to-pay-her-32810/articleshow/136937732.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "1a79c74f93bd9ca3",
-  "roots": [
-   "доро",
-   "женщ",
-   "летн",
-   "отсу",
-   "поль",
-   "прав",
-   "прив"
-  ],
-  "queued_at": "2026-12-22T22:31:36+00:00",
   "checked": true
  },
  {
@@ -1783,30 +1661,6 @@
   "checked": true
  },
  {
-  "id": "https://tass.ru/obschestvo/28442605",
-  "title": "Российские полярники помогли судам КНР выйти из припайного льда в Антарктике",
-  "title_ru": "Российские полярники помогли судам КНР выйти из припайного льда в Антарктике",
-  "post": "Участники китайской экспедиции направили письмо с благодарностью за оперативную помощь в сложной ледовой обстановке.",
-  "summary": "Представители китайской экспедиции в письме поблагодарили россиян за оперативную поддержку",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28442605",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "a5bb96fb0b069f1d",
-  "roots": [
-   "анта",
-   "выйт",
-   "поля",
-   "помо",
-   "прип",
-   "суда"
-  ],
-  "queued_at": "2026-12-22T12:31:32+00:00",
-  "checked": true
- },
- {
   "id": "https://lenta.ru/news/2026/12/22/rossiyanka-v-odinochku-snyala-film-na-vershine-everesta-i-popala-v-knigu-rekordov/",
   "title": "Россиянка в одиночку сняла фильм на вершине Эвереста и попала в Книгу рекордов",
   "title_ru": "Россиянка сняла фильм на вершине Эвереста и попала в Книгу рекордов",
@@ -1927,28 +1781,6 @@
   "checked": true
  },
  {
-  "id": "https://tass.ru/obschestvo/28441733",
-  "title": "В Екатеринбургском зоопарке за год родились около 60 детенышей",
-  "title_ru": "В Екатеринбургском зоопарке пополнение: 60 новых обитателей",
-  "post": "За прошедший год потомство принесли белорукие гиббоны, двупалые ленивцы, восточные колобусы, зеленые мартышки, сурикаты и кинкажу.",
-  "summary": "Потомство появилось у белоруких гиббонов, двупалых ленивцев, восточных колобусов, зеленых мартышек, сурикатов, кинкажу и других животных",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28441733",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "животные",
-  "score": 8.0,
-  "fingerprint": "af7000ac023b4e74",
-  "roots": [
-   "екат",
-   "зооп",
-   "обит",
-   "попо"
-  ],
-  "queued_at": "2026-12-22T09:02:13+00:00",
-  "checked": true
- },
- {
   "id": "https://news.mongabay.com/?post_type=short-article&p=340174",
   "title": "Combatting trafficking: Giant African rats demonstrate scent detection skills at California zoo",
   "title_ru": "Африканские крысы помогают бороться с незаконной торговлей",
@@ -1994,32 +1826,6 @@
    "улиц"
   ],
   "queued_at": "2026-12-22T08:01:41+00:00",
-  "checked": true
- },
- {
-  "id": "https://timesofindia.indiatimes.com/city/bhopal/grandkids-of-pla-soldier-jailed-for-spying-in-1963-win-obc-battle-after-years-of-struggle-in-mp/articleshow/136932449.cms",
-  "title": "Grandkids of Chinese soldier jailed for spying in 1963 get OBC certificates",
-  "title_ru": "Внуки китайского солдата в Индии получили документы спустя десятилетия",
-  "post": "Внуки китайского солдата, застрявшего в Индии после войны 1962 года, наконец получили официальные документы. Семья десятилетиями жила в разлуке, но теперь смогла восстановить свои права и связь с корнями.",
-  "summary": "Wang Qi, a Chinese soldier, settled in Balaghat after detention following the 1962 India-China war. He married Sushila Mohite in 1974, raised children, and remained separated from relatives for decades. In 2017, he reunited with relatives in China, then returned to wife after three months. His grandchildren Kanak and Praneet received OBC certificates based on grandmother’s Kunbi community after delays.",
-  "image": "https://static.toiimg.com/photo/msid-136936242,imgsize-1483100.cms",
-  "link": "https://timesofindia.indiatimes.com/city/bhopal/grandkids-of-pla-soldier-jailed-for-spying-in-1963-win-obc-battle-after-years-of-struggle-in-mp/articleshow/136932449.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "2f5693224cf74a02",
-  "roots": [
-   "внук",
-   "деся",
-   "доку",
-   "инди",
-   "кита",
-   "полу",
-   "солд",
-   "спус"
-  ],
-  "queued_at": "2026-12-22T03:32:17+00:00",
   "checked": true
  },
  {
@@ -2072,32 +1878,6 @@
   "checked": true
  },
  {
-  "id": "https://tass.ru/obschestvo/28440333",
-  "title": "Фестиваль Дедов Морозов в Ярославской области посетили 20 тыс. человек",
-  "title_ru": "Фестиваль Дедов Морозов в Ярославской области собрал 20 тысяч человек",
-  "post": "Рекордное количество гостей собрал фестиваль в Ярославской области. Тысячи людей приехали, чтобы увидеть сказочных персонажей и принять участие в зимних гуляньях, что стало самым масштабным событием такого рода в регионе.",
-  "summary": "Число гостей мероприятия стало рекордным",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28440333",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "bc1cd409ee0f78d7",
-  "roots": [
-   "дедо",
-   "моро",
-   "обла",
-   "собр",
-   "тыся",
-   "фест",
-   "чело",
-   "ярос"
-  ],
-  "queued_at": "2026-12-21T20:02:34+00:00",
-  "checked": true
- },
- {
   "id": "https://news.mongabay.com/?p=340168",
   "title": "How a Galápagos flycatcher is winning the battle against habitat loss",
   "title_ru": "На Галапагосах спасли от вымирания редкую птицу-мухоловку",
@@ -2119,30 +1899,6 @@
    "спас"
   ],
   "queued_at": "2026-12-21T19:21:55+00:00",
-  "checked": true
- },
- {
-  "id": "https://tass.ru/nauka/28439917",
-  "title": "В данных МРТ выявили связанные с первыми признаками развития аутизма сигналы",
-  "title_ru": "В данных МРТ нашли ранние сигналы развития аутизма",
-  "post": "Врачи научились распознавать специфические сигналы в результатах МРТ, свидетельствующие о предрасположенности к аутизму. Метод позволит оказывать необходимую поддержку детям с первых месяцев жизни.",
-  "summary": "Это позволит максимально рано выявлять детей с высоким риском развития аутизма",
-  "image": "",
-  "link": "https://tass.ru/nauka/28439917",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "ca9b5aeeb2a2e39f",
-  "roots": [
-   "аути",
-   "данн",
-   "нашл",
-   "разв",
-   "ранн",
-   "сигн"
-  ],
-  "queued_at": "2026-12-21T16:18:20+00:00",
   "checked": true
  },
  {
@@ -2173,97 +1929,76 @@
   "checked": true
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/an-indian-origin-woman-arrived-in-the-us-at-24-with-just-80-harvard-psychologist-mahzarin-banaji-helped-create-a-test-taken-by-over-40-million-people-and-has-now-been-named-winner-of-a-100000-award/articleshow/136921923.cms",
-  "title": "Indian-origin woman arrived in US with $80; Harvard psychologist wins $100k award",
-  "title_ru": "Психолог из Гарварда получила престижную премию за исследование скрытых предрассудков",
-  "post": "Махзарин Банаджи удостоена престижной премии Гравемейера за многолетнее изучение неосознанных предвзятостей. Разработанный ею тест прошли уже более сорока миллионов человек по всему миру.",
-  "summary": "Harvard psychologist Mahzarin Banaji won the 2027 Grawemeyer Award for research into implicit bias. With Anthony Greenwald, she developed the Implicit Association Test, taken by over 40 million people. Her work traces how unconscious attitudes shape memory, choices, and judgments. New findings show AI can also reproduce human bias, reinforcing calls for expert oversight and fairness testing. Banaji will accept the $100,000 award in Louisville in April 2027.",
-  "image": "https://static.toiimg.com/photo/msid-136922672,imgsize-672297.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/an-indian-origin-woman-arrived-in-the-us-at-24-with-just-80-harvard-psychologist-mahzarin-banaji-helped-create-a-test-taken-by-over-40-million-people-and-has-now-been-named-winner-of-a-100000-award/articleshow/136921923.cms",
-  "source": "Times of India",
-  "lang": "en",
+  "id": "1e8941ceaf97c63307aa3fdea40d2f88",
+  "title": "В России есть источник света «ярче Солнца»",
+  "title_ru": "В России запустили источник синхротронного излучения высокой мощности",
+  "post": "Новосибирский синхротрон СКИФ по своей мощности сопоставим с передовыми мировыми аналогами. Установка позволит ученым детально изучать структуру материалов на атомном уровне, что открывает новые возможности для исследований.",
+  "summary": "Новосибирский источник синхротронного излучения СКИФ не уступает по мощности китайскому HEPS — источнику света «ярче Солнца». Об этом заявил член РАН Виктор Викторов. Источники синхротронного излучения позволяют изучать структуру материалов на уровне атомов: разогнанные почти до скорости света электроны испускают мощное рентгеновское излучение, которое используют физики, химики, биологи и материаловеды. «У нас тоже удалось в Новосибирске получить рентгеновское излучение за счет разгона электронов до скорости, близкой к скорости света. Мы на этой установке получили параметры разгона существенно более близкие, вошли глубже в этот диапазон, чем китайцы», — сказал он. По словам Викторова, по характеристикам российская установка опередила «где-то на 10–20 лет остальные все устройства в мире». Китаю, по его оценке, понадобится еще несколько лет, чтобы достичь мощностей СКИФ. Член-корреспондент РАН, специалист по физике элементарных частиц и космологии Дмитрий Горбунов отметил, что новосибирский комплекс разрастается и увеличивает масштабы работы: исследователи смогут размещать свои материалы и получать фотоны для экспериментов. СКИФ — объект научной инфраструктуры класса мегасайенс с синхротроном поколения 4+. Комплекс из 34 зданий расположен в новосибирском наукограде Кольцово. Строительство началось в 2021 году, а в эксплуатацию установку ввели в августе 2026 года.",
+  "image": "https://resizer.mail.ru/p/14a1780a-b11f-5552-a0fa-cb4740b2bfde/AQAKKA_KDGrKszm_YP3-udddOuZnq_encXxIUhprDF9U7fN63nnApKXAeddc58tkrPlwZi-3UwEHdUoZgQspM3SJ2R0.jpg",
+  "link": "https://hi-tech.mail.ru/news/164542-skif-ne-ustupaet-kitajskomu-heps/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
   "category": "наука",
-  "score": 8.0,
-  "fingerprint": "a40435108a117830",
-  "roots": [
-   "гарв",
-   "полу",
-   "пред",
-   "прем",
-   "прес",
-   "псих",
-   "скры"
-  ],
-  "queued_at": "2026-12-21T12:47:12+00:00",
-  "checked": true
- },
- {
-  "id": "https://tass.ru/nauka/28439143",
-  "title": "Открытие ученых из России удешевит синтез сырья для противоопухолевых препаратов",
-  "title_ru": "Российские ученые удешевили синтез сырья для противоопухолевых лекарств",
-  "post": "Новая российская разработка позволяет синтезировать сырье для лекарств от опухолей без дорогостоящих и токсичных металлов. Это значительно удешевит и упростит производство жизненно важных препаратов.",
-  "summary": "Предложенный подход не требует использования токсичных или дорогих металлических катализаторов",
-  "image": "",
-  "link": "https://tass.ru/nauka/28439143",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "87b4ce5adae624d3",
-  "roots": [
-   "лека",
-   "прот",
-   "синт",
-   "сырь",
-   "удеш"
-  ],
-  "queued_at": "2026-12-21T12:47:12+00:00",
-  "checked": true
- },
- {
-  "id": "https://nplus1.ru/news/2026/12/21/first-ever-leadless-pacemaker-in-a-great-ape",
-  "title": "Ветеринары установили шимпанзе безэлектродный кардиостимулятор",
-  "title_ru": "Шимпанзе успешно установили кардиостимулятор",
-  "post": "Ветеринары провели уникальную операцию, установив шимпанзе современный безэлектродный кардиостимулятор. Это позволит животному вести полноценную жизнь, не ограничивая его активность проводами.",
-  "summary": "Ветеринары установили шимпанзе безэлектродный кардиостимулятор",
-  "image": "https://minio.nplus1.ru/app-images/media-revisions/1166860/3e813a75-a583-4429-837a-dcee110e2661/6b2864c949928_cover-share.png",
-  "link": "https://nplus1.ru/news/2026/12/21/first-ever-leadless-pacemaker-in-a-great-ape",
-  "source": "N+1",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "5def344c53f3c539",
-  "roots": [
-   "кард",
-   "успе",
-   "уста",
-   "шимп"
-  ],
-  "queued_at": "2026-12-21T12:13:07+00:00",
-  "checked": true
- },
- {
-  "id": "https://timesofindia.indiatimes.com/world/us/a-26-year-old-bought-a-101-year-old-schooner-for-1-and-set-out-to-bring-it-home-to-maine-when-it-lost-power-and-began-flooding-at-sea-the-crew-got-the-water-under-control-before-the-coast-guard-reached-them/articleshow/136980126.cms",
-  "title": "Maine man, 26, buys 101-year-old schooner for $1, battles flooding at sea",
-  "title_ru": "Житель США купил за один доллар вековую шхуну для восстановления",
-  "post": "26-летний житель штата Мэн приобрел за один доллар заброшенную шхуну 1925 года постройки. Несмотря на трудности в пути и суровую погоду, молодой человек намерен восстановить историческое судно, которое ранее использовалось береговой охраной.",
-  "summary": "After discovering the abandoned schooner Roseway in Nova Scotia, Johannes Nightingale bought the 1925 vessel for one dollar. Once used for fishing and by the U.S. Coast Guard during wartime, it sailed for Maine with a crew. Rough weather sent two sailors back, and near Maine Roseway lost power as water entered. The crew restored power before Coast Guard responders arrived and escorted the schooner to Rockport Harbor.",
-  "image": "https://static.toiimg.com/photo/msid-136980365,imgsize-108836.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/a-26-year-old-bought-a-101-year-old-schooner-for-1-and-set-out-to-bring-it-home-to-maine-when-it-lost-power-and-began-flooding-at-sea-the-crew-got-the-water-under-control-before-the-coast-guard-reached-them/articleshow/136980126.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
   "score": 7.0,
-  "fingerprint": "d120277b56a3d698",
+  "fingerprint": "fd5766b325faebae",
   "roots": [
-   "веко",
-   "восс",
-   "долл",
-   "жите",
-   "купи",
-   "шхун"
+   "высо",
+   "запу",
+   "излу",
+   "исто",
+   "мощн",
+   "синх"
   ],
-  "queued_at": "2026-12-24T11:46:17+00:00",
+  "queued_at": "2026-12-24T12:16:30+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/24/70-letniy-muzhchina-poymal-redkuyu-rybu-i-ustanovil-rekord/",
+  "title": "70-летний мужчина поймал редкую рыбу и установил новый рекорд",
+  "title_ru": "70-летний рыбак поймал редкую рыбу и установил новый рекорд",
+  "post": "Мужчина выловил экземпляр, который позволил ему официально обновить достижение в рыболовном спорте.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/23/15/20261223151344752/pic_06916b0ba051ede32e9698854f15b86f.jpg",
+  "link": "https://lenta.ru/news/2026/12/24/70-letniy-muzhchina-poymal-redkuyu-rybu-i-ustanovil-rekord/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 7.0,
+  "fingerprint": "53b1e8a1eb1069e4",
+  "roots": [
+   "летн",
+   "пойм",
+   "редк",
+   "реко",
+   "рыба",
+   "уста"
+  ],
+  "queued_at": "2026-12-24T12:16:30+00:00",
+  "checked": true
+ },
+ {
+  "id": "http://www.africanews.com/2026/12/24/iran-christmas-traditions-transcend-religious-boundaries-in-tehran/",
+  "title": "Iran: Christmas traditions transcend religious boundaries in Tehran",
+  "title_ru": "Рождественские традиции в Тегеране объединяют людей разных религий",
+  "post": "В Тегеране жители активно готовятся к Рождеству, покупая праздничные украшения и елки. Интерес к традициям проявляют не только христиане, но и мусульмане, что подчеркивает дух добрососедства и праздника.",
+  "summary": "Christmas shopping is underway across Tehran, attracting both Christian and Muslim customers seeking trees, ornaments, wreaths and Father Christmas figurines. The seasonal demand reflects the growing appeal of Christmas traditions beyond Iran’s Christian communities.",
+  "image": "http://images.euronews.com/articles/stories/10/04/73/26/640x360_cmsv2_72dee055-28e1-5f2c-8dba-f6a09cb42ec3-10047326.jpg?1798109269",
+  "link": "http://www.africanews.com/2026/12/24/iran-christmas-traditions-transcend-religious-boundaries-in-tehran/",
+  "source": "Africanews",
+  "lang": "en",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "a2fa54d69d264a83",
+  "roots": [
+   "люде",
+   "объе",
+   "разн",
+   "рели",
+   "рожд",
+   "теге",
+   "трад"
+  ],
+  "queued_at": "2026-12-24T12:16:30+00:00",
   "checked": true
  },
  {
@@ -2286,54 +2021,6 @@
    "созд"
   ],
   "queued_at": "2026-12-24T11:16:13+00:00",
-  "checked": true
- },
- {
-  "id": "https://tass.ru/nauka/28450441",
-  "title": "Разработана инновационная система доставки лекарств в суставы",
-  "title_ru": "В России создали уникальную систему доставки лекарств в суставы",
-  "post": "Технология не имеет аналогов в странах Евразийского экономического союза. Разработка поможет повысить эффективность лечения заболеваний опорно-двигательного аппарата.",
-  "summary": "Такая лекарственная форма не имеет аналогов в России и странах Евразийского экономического союза",
-  "image": "",
-  "link": "https://tass.ru/nauka/28450441",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "07d8dee3b87c1166",
-  "roots": [
-   "дост",
-   "лека",
-   "сист",
-   "созд",
-   "суст",
-   "уник"
-  ],
-  "queued_at": "2026-12-24T11:16:13+00:00",
-  "checked": true
- },
- {
-  "id": "https://tass.ru/obschestvo/28449933",
-  "title": "В Подмосковье закрепили право на бесплатный отдых для детей участников СВО",
-  "title_ru": "В Подмосковье ввели бесплатный отдых для детей участников СВО",
-  "post": "В Подмосковье законодательно закрепили право детей участников СВО на бесплатный отдых. Аналогичная льгота также доступна детям из многодетных семей региона.",
-  "summary": "Такое право имеют также дети из многодетных семей",
-  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261224/9674907.jpg",
-  "link": "https://tass.ru/obschestvo/28449933",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "3a406388c89d71c7",
-  "roots": [
-   "бесп",
-   "ввел",
-   "дете",
-   "отды",
-   "подм",
-   "учас"
-  ],
-  "queued_at": "2026-12-24T09:46:17+00:00",
   "checked": true
  },
  {
@@ -2450,124 +2137,6 @@
   "checked": true
  },
  {
-  "id": "https://tass.ru/nauka/28449243",
-  "title": "РТУ МИРЭА запустил платформу, создающую цифровые двойники квантовых компьютеров",
-  "title_ru": "В вузе создали платформу для цифровых двойников квантовых компьютеров",
-  "post": "Новый инструмент полностью создан университетскими специалистами. Он позволяет моделировать работу квантовых систем прямо на компьютере.",
-  "summary": "Новый функционал платформы полностью разработан специалистам вуза",
-  "image": "",
-  "link": "https://tass.ru/nauka/28449243",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "58f4354b863a8ae9",
-  "roots": [
-   "двой",
-   "кван",
-   "комп",
-   "плат",
-   "созд",
-   "цифр"
-  ],
-  "queued_at": "2026-12-24T06:46:44+00:00",
-  "checked": true
- },
- {
-  "id": "https://tass.ru/kosmos/28449255",
-  "title": "NASA: марсоход Curiosity установил рекорд по продолжительности миссии на Марсе",
-  "title_ru": "Марсоход Curiosity установил рекорд по длительности работы на Марсе",
-  "post": "Марсоход Curiosity продолжает свою работу на Красной планете уже более 5000 дней. Аппарат успешно исследует поверхность Марса с 2012 года, что стало абсолютным рекордом для подобных миссий.",
-  "summary": "Аппарат \"примарсился\" в 2012 году и с тех пор проработал 5 112 марсианских дней",
-  "image": "",
-  "link": "https://tass.ru/kosmos/28449255",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "a9c3db8538665216",
-  "roots": [
-   "curi",
-   "длит",
-   "марс",
-   "рабо",
-   "реко",
-   "уста"
-  ],
-  "queued_at": "2026-12-24T06:16:13+00:00",
-  "checked": true
- },
- {
-  "id": "https://timesofindia.indiatimes.com/sports/nfl/news/travis-and-jason-kelces-100-million-success-story-has-a-humble-family-chapter-their-dad-once-took-a-second-job-for-christmas/articleshow/136970034.cms",
-  "title": "Travis and Jason Kelce’s $100 million success: Their dad’s Christmas sacrifice",
-  "title_ru": "История успеха братьев Келси и жертвенности их отца",
-  "post": "Братья Келси заключили сделку на 100 миллионов долларов, но их путь к успеху начался с детства. Их отец работал на сезонных подработках, продавая сладости, чтобы обеспечить сыновьям достойные праздники, и эта история стала для них символом поддержки и любви.",
-  "summary": "Travis and Jason Kelce’s success now extends beyond football, with their New Heights podcast reportedly securing an Amazon Wondery deal worth more than $100 million. But one of their most cherished stories comes from childhood: their father, Ed, took seasonal work selling candy to afford Christmas gifts. After spotting a hidden Xbox, Jason stopped searching and pretended surprise, appreciating the effort behind the holiday magic.",
-  "image": "https://static.toiimg.com/photo/msid-136970084,imgsize-1230845.cms",
-  "link": "https://timesofindia.indiatimes.com/sports/nfl/news/travis-and-jason-kelces-100-million-success-story-has-a-humble-family-chapter-their-dad-once-took-a-second-job-for-christmas/articleshow/136970034.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "0fc2ac41d6ae413b",
-  "roots": [
-   "брат",
-   "жерт",
-   "исто",
-   "келс",
-   "успе"
-  ],
-  "queued_at": "2026-12-24T05:46:11+00:00",
-  "checked": true
- },
- {
-  "id": "https://timesofindia.indiatimes.com/legal/news/insurer-rejects-mans-rs-3-34-lakh-hospital-claim-citing-pre-existing-disease-but-amritsar-consumer-commission-finds-no-proof-of-prior-illness-and-orders-payment-with-6-percent-interest-rs-15000-compensation/articleshow/137002812.cms",
-  "title": "Insurer rejects man's claim over prior illness; court finds no proof, orders Rs 3.4L relief",
-  "title_ru": "Суд обязал страховую компанию выплатить компенсацию пациенту",
-  "post": "Суд встал на сторону пациента, которому страховая компания незаконно отказала в выплате за лечение. Страховщики пытались доказать, что болезнь была хронической, но не предоставили доказательств, и теперь обязаны возместить расходы.",
-  "summary": "A Punjab consumer commission held Star Health liable for wrongly rejecting a policyholder’s medical insurance claim. The insurer had argued that he concealed coronary artery disease, but supplied no earlier records confirming diagnosis. The customer incurred Rs 3,34,136 during hospitalisation at Ivy Hospital between February 5 and February 14, 2025. The commission said medicines in discharge notes and an unproven investigation report did not establish pre-policy illness.",
-  "image": "https://static.toiimg.com/photo/msid-137002875,imgsize-978237.cms",
-  "link": "https://timesofindia.indiatimes.com/legal/news/insurer-rejects-mans-rs-3-34-lakh-hospital-claim-citing-pre-existing-disease-but-amritsar-consumer-commission-finds-no-proof-of-prior-illness-and-orders-payment-with-6-percent-interest-rs-15000-compensation/articleshow/137002812.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "7acba46eae9f70e6",
-  "roots": [
-   "выпл",
-   "комп",
-   "обяз",
-   "паци",
-   "стра"
-  ],
-  "queued_at": "2026-12-24T05:16:25+00:00",
-  "checked": true
- },
- {
-  "id": "https://timesofindia.indiatimes.com/sports/more-sports/others/deepa-malik-on-10-years-of-rio-glory-that-medal-opened-doors-for-so-many-young-girls/articleshow/137001242.cms",
-  "title": "Deepa Malik on 10 years of Rio glory: 'That medal opened doors for so many young girls'",
-  "title_ru": "Дипа Малик о том, как её паралимпийская медаль вдохновила тысячи девушек",
-  "post": "Десять лет назад Дипа Малик стала первой индийской женщиной, завоевавшей паралимпийскую медаль. На встрече в Нью-Дели спортсменка отметила, как её успех помог открыть новые возможности для девушек в паралимпийском спорте.",
-  "summary": "Ten years after becoming the first Indian woman to win a Paralympic medal, Deepa Malik reflected on how her historic Rio 2016 silver opened doors for young female para-athletes. At the 'Inspiring Abilities: Rio to Rise' event in New Delhi, Paralympic medallists Avani Lekhara and Simran Sharma acknowledged Malik's contribution to Indian para-sports. The event also highlighted disability inclusion, equal sporting opportunities and the importance of the upcoming Census 2027.",
-  "image": "https://static.toiimg.com/photo/msid-137001309,imgsize-110904.cms",
-  "link": "https://timesofindia.indiatimes.com/sports/more-sports/others/deepa-malik-on-10-years-of-rio-glory-that-medal-opened-doors-for-so-many-young-girls/articleshow/137001242.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "24bade2ff4562c05",
-  "roots": [
-   "вдох",
-   "деву",
-   "мали",
-   "меда",
-   "пара",
-   "тыся"
-  ],
-  "queued_at": "2026-12-24T04:31:41+00:00",
-  "checked": true
- },
- {
   "id": "https://www.abc.net.au/news/2026-12-24/michelin-arrival-brings-booking-spike-extra-jobs-tourism/107534748",
   "title": "Michelin's arrival brings booking spike, extra jobs and overseas visitors to SA",
   "title_ru": "Ресторан в ЮАР расцвел после получения признания от гида Michelin",
@@ -2589,29 +2158,6 @@
    "рест"
   ],
   "queued_at": "2026-12-24T04:31:41+00:00",
-  "checked": true
- },
- {
-  "id": "https://timesofindia.indiatimes.com/world/us/texas-researchers-heated-cement-paste-that-had-hardened-for-over-a-year-for-just-60-seconds-it-regained-its-binding-ability-and-modelling-suggests-the-process-could-cut-emissions-by-60-and-costs-by-35/articleshow/136978157.cms",
-  "title": "Texas researchers revive year-old cement paste in 60 seconds, eye 60% lower emissions",
-  "title_ru": "Ученые нашли способ переработки старого цемента",
-  "post": "Исследователи из Техаса научились восстанавливать свойства старого цемента всего за минуту. Эта технология поможет перерабатывать строительные отходы и сократить вредные выбросы в атмосферу на 60%.",
-  "summary": "",
-  "image": "https://static.toiimg.com/photo/msid-136978396,imgsize-928889.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/texas-researchers-heated-cement-paste-that-had-hardened-for-over-a-year-for-just-60-seconds-it-regained-its-binding-ability-and-modelling-suggests-the-process-could-cut-emissions-by-60-and-costs-by-35/articleshow/136978157.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "1d6995e731a9d635",
-  "roots": [
-   "нашл",
-   "пере",
-   "спос",
-   "стар",
-   "цеме"
-  ],
-  "queued_at": "2026-12-24T04:01:41+00:00",
   "checked": true
  },
  {
@@ -2730,52 +2276,6 @@
    "кэтр",
    "осно",
    "полл"
-  ],
-  "queued_at": "2026-12-24T01:01:39+00:00",
-  "checked": true
- },
- {
-  "id": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC#14",
-  "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
-  "title_ru": "RAYE выступила с оркестром в Королевском Альберт-холле",
-  "post": "Певица RAYE исполнила свой альбом, удостоенный премии Mercury Prize, в сопровождении оркестра и хора в Королевском Альберт-холле.",
-  "summary": "RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa7a/live/06622340-f86b-11f1-a177-cdd300155b36.jpg",
-  "link": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC",
-  "source": "BBC Sport",
-  "lang": "en",
-  "category": "культура",
-  "score": 7.0,
-  "fingerprint": "b2cacd2c86b662e2",
-  "roots": [
-   "альб",
-   "выст",
-   "коро",
-   "орке",
-   "холл"
-  ],
-  "queued_at": "2026-12-24T01:01:39+00:00",
-  "checked": true
- },
- {
-  "id": "https://timesofindia.indiatimes.com/life-style/parenting/moments/saif-ali-khans-moon-gazing-evening-with-sons-ibrahim-taimur-and-jeh-offers-a-heartwarming-glimpse-into-his-parenting-style-family-bonding-and-the-importance-of-creating-childhood-memories/articleshow/136973468.cms",
-  "title": "Saif Ali Khan goes moon gazing with sons Ibrahim, Taimur and Jeh",
-  "title_ru": "Саиф Али Хан устроил семейный вечер наблюдения за Луной",
-  "post": "Актер Саиф Али Хан поделился семейными кадрами, на которых он вместе с сыновьями наблюдает за Луной в телескоп. В детстве такие моменты разделяла с ним его мама, актриса Шармила Тагор.",
-  "summary": "Saif Ali Khan posted family photos on Instagram with sons Ibrahim, Taimur and Jeh. They watched the moon through a telescope, and Ibrahim later read Dog Man Unleashed to Jeh. Saif recalled that his mother, Sharmila Tagore, called whenever she saw the moon during his childhood. He said mythology, poetry and stories now connect him with his children. The post followed discussion of Sara and Ibrahim after a TV appearance.",
-  "image": "https://static.toiimg.com/photo/msid-136973503,imgsize-137476.cms",
-  "link": "https://timesofindia.indiatimes.com/life-style/parenting/moments/saif-ali-khans-moon-gazing-evening-with-sons-ibrahim-taimur-and-jeh-offers-a-heartwarming-glimpse-into-his-parenting-style-family-bonding-and-the-importance-of-creating-childhood-memories/articleshow/136973468.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "4b1a58bb337bc907",
-  "roots": [
-   "вече",
-   "луно",
-   "набл",
-   "семе",
-   "устр"
   ],
   "queued_at": "2026-12-24T01:01:39+00:00",
   "checked": true

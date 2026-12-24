@@ -5024,7 +5024,39 @@
   "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o#3",
   "https://www.bbc.co.uk/news/articles/c57448wrem4po#2",
   "https://www.aljazeera.com/?t=1798089200",
-  "http://www.africanews.com/2026/12/24/leadership-crisis-in-top-nigerian-opposition-party-deepens-ahead-of-january-polls/"
+  "http://www.africanews.com/2026/12/24/leadership-crisis-in-top-nigerian-opposition-party-deepens-ahead-of-january-polls/",
+  "https://tass.ru/proisshestviya/28450701",
+  "https://tass.ru/mezhdunarodnaya-panorama/28450695",
+  "https://tass.ru/proisshestviya/28450559",
+  "https://tass.ru/sport/28450665",
+  "https://lenta.ru/news/2026/12/24/reshivshiysya-na-terakt-na-rossiyskoy-uchebnoy-baze-muzhchina-zayavil-ob-ugrozah/",
+  "https://lenta.ru/news/2026/12/24/istyazaniya-vodoy-zakovannyh-v-naruchniki-rossiyan-v-holodnom-podvale-priznali-prestupleniem/",
+  "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/vaibhav-sooryavanshi-picks-hardik-pandya-for-death-overs-chase-targets-virat-kohlis-odi-record/articleshow/137013932.cms",
+  "https://www.sports.ru/figure-skating/1117493917-sixarulidze-o-kostylevoj-my-videli-kak-plyushhenko-dorozhit-sportsmenk.html",
+  "https://www.bbc.co.uk/sport/football/articles/crd911y1n7n7o#8",
+  "rLjg4pMi82V5Auzv2UDDbX",
+  "news717261394",
+  "https://news.mongabay.com/?p=340377",
+  "news717308476",
+  "1e8941ceaf97c63307aa3fdea40d2f88",
+  "https://tass.ru/novosti-regionov/28450673",
+  "https://lenta.ru/news/2026/12/24/70-letniy-muzhchina-poymal-redkuyu-rybu-i-ustanovil-rekord/",
+  "https://timesofindia.indiatimes.com/business/india-business/paychecks-in-bengaluru-pink-slips-in-nashville-donald-trump-takes-aim-at-indias-gcc-boom/articleshow/137013662.cms",
+  "https://www.aljazeera.com/?t=1798112163",
+  "https://www.japantimes.co.jp/article/650734/",
+  "http://www.africanews.com/2026/12/24/iran-christmas-traditions-transcend-religious-boundaries-in-tehran/",
+  "https://www.theverge.com/?p=1058124",
+  "https://www.sports.ru/hockey/1117493953-agent-plotnikova-o-budushhem-forvarda-variantov-i-predlozhenij-ot-ruko.html",
+  "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo#4",
+  "69cf047ba64f05fadae56d45c4e7dbbf",
+  "https://tass.ru/nauka/28450633",
+  "https://lenta.ru/news/2026/12/24/rossiyanam-nazvali-glavnye-oshibki-pri-ispolzovanii-elektroobogrevatelya/",
+  "https://timesofindia.indiatimes.com/india/my-way-or-highway-wont-work-pm-modis-sharp-message-on-rahul-gandhi-branding-allies-as-gaddars/articleshow/137013198.cms",
+  "https://www.aljazeera.com/?t=1798109888",
+  "https://www.sports.ru/football/1117471863-prilozhenie-sportsa-skoro-obnovitsya-chto-izmenitsya.html",
+  "https://www.bbc.co.uk/sport/football/articles/crlyy454l2dlo#1",
+  "1cb5389303c3857d9df59ad313d13756",
+  "https://tass.ru/obschestvo/28450623"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -5367,7 +5399,8 @@
   "bfbfafb783a70c77",
   "1df4e6625534c785",
   "b20353639a84040f",
-  "26cdba24db7b9169"
+  "26cdba24db7b9169",
+  "628a61abc4f18a4e"
  ],
  "published": [
   {
@@ -7866,6 +7899,15 @@
    "score": 9.0,
    "category": "спорт",
    "at": "2026-12-24T11:46:22+00:00"
+  },
+  {
+   "title": "Астрономы услышали 100 новых сигналов гравитационных волн",
+   "post": "Колебания пространства-времени, пришедшие из глубин космоса с расстояния миллионов световых лет, помогут исследователям лучше понять природу черных дыр.",
+   "link": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
+   "source": "Space.com",
+   "score": 8.0,
+   "category": "космос",
+   "at": "2026-12-24T12:16:36+00:00"
   }
  ],
  "published_roots": [
@@ -10681,45 +10723,51 @@
    "стра",
    "чемп",
    "юнио"
+  ],
+  [
+   "астр",
+   "грав",
+   "сигн",
+   "услы"
   ]
  ],
- "last_category": "спорт",
+ "last_category": "космос",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-23T20:31:45+00:00",
   "The Art Newspaper": "2026-12-24T11:16:13+00:00",
-  "Mongabay": "2026-12-24T06:16:13+00:00",
+  "Mongabay": "2026-12-24T12:16:30+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-24T11:46:17+00:00",
-  "Лента.ру": "2026-12-24T11:46:17+00:00",
-  "Hi-Tech Mail": "2026-12-24T11:46:17+00:00",
-  "Спортс.ру": "2026-12-24T11:46:17+00:00",
+  "ТАСС": "2026-12-24T12:16:30+00:00",
+  "Лента.ру": "2026-12-24T12:16:30+00:00",
+  "Hi-Tech Mail": "2026-12-24T12:16:30+00:00",
+  "Спортс.ру": "2026-12-24T12:16:30+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-24T11:46:17+00:00",
-  "Times of India": "2026-12-24T11:46:17+00:00",
-  "Phys.org": "2026-12-24T11:16:13+00:00",
-  "Medical Xpress": "2026-12-24T00:02:35+00:00",
+  "Times of India": "2026-12-24T12:16:30+00:00",
+  "Phys.org": "2026-12-24T12:16:30+00:00",
+  "Medical Xpress": "2026-12-24T12:16:30+00:00",
   "Naked Science": "2026-12-24T10:16:23+00:00",
   "Good News Network": "2026-12-24T08:46:39+00:00",
   "BBC": "2026-12-24T11:46:17+00:00",
   "BBC Наука": "2026-12-24T11:46:17+00:00",
-  "Al Jazeera": "2026-12-24T11:46:17+00:00",
+  "Al Jazeera": "2026-12-24T12:16:30+00:00",
   "Deutsche Welle": "2026-12-24T11:46:17+00:00",
-  "BBC Sport": "2026-12-24T11:46:17+00:00",
+  "BBC Sport": "2026-12-24T12:16:30+00:00",
   "N+1": "2026-12-24T11:16:13+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
   "ABC Australia": "2026-12-24T08:46:39+00:00",
-  "The Japan Times": "2026-12-24T11:46:17+00:00",
-  "Africanews": "2026-12-24T11:46:17+00:00",
+  "The Japan Times": "2026-12-24T12:16:30+00:00",
+  "Africanews": "2026-12-24T12:16:30+00:00",
   "Science Daily": "2026-12-23T19:01:48+00:00",
   "NASA": "2026-12-24T11:16:13+00:00",
-  "Space.com": "2026-12-23T19:01:48+00:00",
-  "The Verge": "2026-12-24T11:46:17+00:00",
+  "Space.com": "2026-12-24T12:16:30+00:00",
+  "The Verge": "2026-12-24T12:16:30+00:00",
   "Science Daily Здоровье": "2026-12-23T18:31:34+00:00"
  },
  "stats": {
@@ -11031,35 +11079,35 @@
   },
   "2026-12-24": {
    "Hi-Tech Mail": {
-    "seen": 46,
-    "good": 12,
+    "seen": 49,
+    "good": 14,
     "posted": 5
    },
    "Times of India": {
-    "seen": 87,
+    "seen": 89,
     "good": 21,
     "posted": 6
    },
    "ТАСС": {
-    "seen": 92,
-    "good": 13,
+    "seen": 95,
+    "good": 14,
     "posted": 3
    },
    "Al Jazeera": {
-    "seen": 32,
+    "seen": 34,
     "good": 2
    },
    "BBC Sport": {
-    "seen": 42,
+    "seen": 45,
     "good": 3,
     "posted": 1
    },
    "Medical Xpress": {
-    "seen": 2,
+    "seen": 3,
     "posted": 1
    },
    "Спортс.ру": {
-    "seen": 76
+    "seen": 79
    },
    "BBC": {
     "seen": 13,
@@ -11071,7 +11119,7 @@
     "posted": 2
    },
    "Phys.org": {
-    "seen": 5,
+    "seen": 6,
     "posted": 1,
     "good": 1
    },
@@ -11080,15 +11128,15 @@
     "good": 1
    },
    "Лента.ру": {
-    "seen": 81,
+    "seen": 83,
     "posted": 1,
-    "good": 1
+    "good": 2
    },
    "The Japan Times": {
-    "seen": 32
+    "seen": 33
    },
    "Mongabay": {
-    "seen": 2,
+    "seen": 3,
     "posted": 1
    },
    "Deutsche Welle": {
@@ -11119,17 +11167,22 @@
     "posted": 1
    },
    "Africanews": {
-    "seen": 7,
-    "good": 2
+    "seen": 8,
+    "good": 3
    },
    "Open Culture": {
     "seen": 1
    },
    "The Verge": {
-    "seen": 2
+    "seen": 3
    },
    "CBC": {
     "seen": 2
+   },
+   "Space.com": {
+    "seen": 1,
+    "good": 1,
+    "posted": 1
    }
   }
  },
