@@ -1,28 +1,5 @@
 [
  {
-  "id": "https://tass.ru/nauka/28450633",
-  "title": "Создан штамм бактерий, превращающий отработанный пластик в витамины",
-  "title_ru": "Созданы бактерии, превращающие пластик в витамины",
-  "post": "Ученые разработали бактерии, способные перерабатывать пластиковые отходы в полезные витамины и лекарства. Это инновационное решение помогает бороться с загрязнением планеты и создавать ценные ресурсы из мусора.",
-  "summary": "Таким образом можно получать не только нутриенты, но и другие полезные материалы, в том числе шелк, разные химикаты или лекарства, заявил профессор MIT Кристофер Фойгт",
-  "image": "",
-  "link": "https://tass.ru/nauka/28450633",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "наука",
-  "score": 9.0,
-  "fingerprint": "1ac15b6ed85d3cf6",
-  "roots": [
-   "бакт",
-   "вита",
-   "плас",
-   "прев",
-   "созд"
-  ],
-  "queued_at": "2026-12-24T12:16:30+00:00",
-  "checked": true
- },
- {
   "id": "http://www.africanews.com/2026/12/24/dr-congo-christmas-brings-a-rare-moment-of-joy-to-war-hit-goma/",
   "title": "DR Congo: Christmas brings a rare moment of joy to war-hit Goma",
   "title_ru": "Праздник для детей в зоне конфликта в Конго",
@@ -2256,5 +2233,184 @@
   ],
   "queued_at": "2026-12-24T01:01:39+00:00",
   "checked": true
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=244856",
+  "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+  "title_ru": "Родившиеся раньше срока близнецы впервые встретили Рождество дома",
+  "post": "Братья появились на свет на четыре месяца раньше срока и весили чуть больше 700 граммов каждый. Меньшему из них потребовалось полтора года в отделении интенсивной терапии, прежде чем он смог наконец отправиться домой к семье.",
+  "summary": "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each. After a 509-day NICU stay for Cooper, the Katy, Texas, brothers are spending their first Christmas together under one roof with their family. The boys arrived on Dec. 27, 2024, at 23 weeks and 4 days by emergency C-section, […] The post Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "дети",
+  "score": 10.0,
+  "fingerprint": "a80d5e53c0e38b6f",
+  "roots": [
+   "близ",
+   "впер",
+   "встр",
+   "рань",
+   "роди",
+   "рожд",
+   "срок"
+  ],
+  "queued_at": "2026-12-24T13:16:19+00:00"
+ },
+ {
+  "id": "https://naked-science.ru/?p=1236930",
+  "title": "Астрономы обнаружили первую спираль Эйнштейна",
+  "title_ru": "Астрономы впервые обнаружили космическую спираль Эйнштейна",
+  "post": "Гравитационное линзирование исказило свет далекого объекта необычным образом, превратив его в четкую спираль. Это позволило обнаружить космического монстра массой в 23 миллиарда солнечных масс.",
+  "summary": "Массивные объекты часто искажают свет от далеких галактик, лежащих за ними, — это называют гравитационным линзированием. Теперь астрономы впервые за всю историю наблюдений обнаружили линзу, которая «превратила» далекий объект в спираль. Это помогло найти крайне необычную черную дыру, в 23 миллиарда раз массивнее Солнца.",
+  "image": "https://naked-science.ru/wp-content/uploads/2026/12/spi.jpg",
+  "link": "https://naked-science.ru/article/astronomy/obnaruzhili-pervuyu-spiral",
+  "source": "Naked Science",
+  "lang": "ru",
+  "category": "космос",
+  "score": 9.0,
+  "fingerprint": "e31a51fd1a9bc11c",
+  "roots": [
+   "астр",
+   "впер",
+   "косм",
+   "обна",
+   "спир",
+   "эйнш"
+  ],
+  "queued_at": "2026-12-24T13:16:19+00:00"
+ },
+ {
+  "id": "https://naked-science.ru/?p=1236932",
+  "title": "Археологи обнаружили в китайской пустыне 243 километра средневековых оросительных каналов",
+  "title_ru": "В китайской пустыне нашли 243 километра древних каналов",
+  "post": "Система была создана монгольскими правителями для снабжения войск продовольствием. Ее общая протяженность превысила 240 километров на северо-западе Китая.",
+  "summary": "Для снабжения войск продовольствием монгольские правители Китая создавали на окраинах своих владений военно-земледельческие поселения. Археологи обнаружили на северо-западе Китая остатки оросительной системы, которая охватывала территорию площадью более 11 тысяч футбольных полей, а общая протяженность ее крупных каналов превышала 240 километров.",
+  "image": "https://naked-science.ru/wp-content/uploads/2026/12/qiemo_canal_aerial.webp",
+  "link": "https://naked-science.ru/article/archeology/orositeli-v-kitae",
+  "source": "Naked Science",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "d0c66191873dc29b",
+  "roots": [
+   "древ",
+   "кана",
+   "кило",
+   "кита",
+   "нашл",
+   "пуст"
+  ],
+  "queued_at": "2026-12-24T13:16:19+00:00"
+ },
+ {
+  "id": "https://nplus1.ru/news/2026/12/24/nautilus-pearl",
+  "title": "Жемчужину наутилуса впервые идентифицировали с помощью анализа ДНК",
+  "title_ru": "Жемчужину наутилуса впервые идентифицировали по ДНК",
+  "post": "Метод позволяет точно определить происхождение органического материала без повреждения самой жемчужины.",
+  "summary": "Жемчужину наутилуса впервые идентифицировали с помощью анализа ДНК",
+  "image": "https://minio.nplus1.ru/app-images/media-revisions/1168191/4441dcfd-341f-4074-b365-0f0de4c1614a/6b2d0f481f141_cover-share.png",
+  "link": "https://nplus1.ru/news/2026/12/24/nautilus-pearl",
+  "source": "N+1",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "69b1a238df2651bb",
+  "roots": [
+   "впер",
+   "жемч",
+   "иден",
+   "наут"
+  ],
+  "queued_at": "2026-12-24T13:16:19+00:00"
+ },
+ {
+  "id": "news717314659",
+  "title": "Gallium oxide detector achieves improved energy resolution",
+  "title_ru": "Ученые улучшили разрешение детектора альфа-частиц",
+  "post": "Новое исследование позволило улучшить разрешение прибора на основе оксида галлия, что повысило точность измерений.",
+  "summary": "A new study has improved the energy resolution of a gallium oxide (Ga2O3)-based alpha-particle detector from 4.3% to 3.05%, further enhancing its spectroscopic performance.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/gallium-oxide-detector.jpg",
+  "link": "https://phys.org/news/2026-12-gallium-oxide-detector-energy-resolution.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "b692f2df42b18622",
+  "roots": [
+   "альф",
+   "дете",
+   "разр",
+   "улуч",
+   "част"
+  ],
+  "queued_at": "2026-12-24T13:16:19+00:00"
+ },
+ {
+  "id": "news717311299",
+  "title": "Building design affects our mood and energy—what architecture can learn from brain science",
+  "title_ru": "Как дизайн зданий и архитектура влияют на настроение",
+  "post": "Ученые изучают, как теснота, плодное освещение и недостаток воздуха в помещении постепенно повышают уровень стресса и утомляемости.",
+  "summary": "Imagine a cramped, humid bedroom or an old, dark office with stale air and flickering lights. Over time, such surroundings can quietly work against you, leaving you stressed, fatigued, demotivated or unable to focus.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/building-design-affect.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-affects-mood-energy-architecture-brain.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "a8fbcb9da983a6f3",
+  "roots": [
+   "архи",
+   "влия",
+   "диза",
+   "здан"
+  ],
+  "queued_at": "2026-12-24T13:16:19+00:00"
+ },
+ {
+  "id": "http://www.africanews.com/2026/12/24/from-jamaica-to-thailand-how-reggae-found-a-home-in-buddhist-culture/",
+  "title": "From Jamaica to Thailand: How reggae found a home in Buddhist culture",
+  "title_ru": "Как ямайский регги стал частью буддийской культуры в Таиланде",
+  "post": "Ямайский музыкальный жанр находит новые формы на концертных площадках Бангкока благодаря местным музыкантам.",
+  "summary": "From its Jamaican origins to Bangkok's concert stages, the genre continues to evolve as musicians reinterpret it through their own cultural experiences.",
+  "image": "http://images.euronews.com/articles/stories/10/04/63/79/640x360_cmsv2_cc85340e-1623-5f5d-8fcf-a285b91a7afc-10046379.jpg?1798029791",
+  "link": "http://www.africanews.com/2026/12/24/from-jamaica-to-thailand-how-reggae-found-a-home-in-buddhist-culture/",
+  "source": "Africanews",
+  "lang": "en",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "71a297e74558dc96",
+  "roots": [
+   "будд",
+   "куль",
+   "регг",
+   "таил",
+   "част",
+   "ямай"
+  ],
+  "queued_at": "2026-12-24T13:16:19+00:00"
+ },
+ {
+  "id": "yZTTFRrKgRirxAeusqyxEN",
+  "title": "6 skywatching highlights that made 2026 unforgettable",
+  "title_ru": "Главные астрономические явления года для любителей космоса",
+  "post": "Специалисты составили список наиболее ярких и запоминающихся небесных явлений, за которыми наблюдали астрономы-любители в течение года.",
+  "summary": "Here are our six favorite skywatching memories of 2026.",
+  "image": "https://cdn.mos.cms.futurecdn.net/ccRi6WdNK9qVVphWd2nMbY-1920-80.jpg",
+  "link": "https://www.space.com/stargazing/6-skywatching-highlights-that-made-2026-unforgettable",
+  "source": "Space.com",
+  "lang": "en",
+  "category": "космос",
+  "score": 7.0,
+  "fingerprint": "5fb3962e9096704d",
+  "roots": [
+   "астр",
+   "глав",
+   "косм",
+   "люби",
+   "явле"
+  ],
+  "queued_at": "2026-12-24T13:16:19+00:00"
  }
 ]

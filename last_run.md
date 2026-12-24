@@ -1,26 +1,26 @@
-# Последний запуск — 24.12.2026 15:46 МСК
+# Последний запуск — 24.12.2026 16:16 МСК
 
-- собрано свежих новостей: 884
-- отсеяно: уже видели — 534, стоп-слово — 9, дубль — 14
-- дошло до оценки: 327
-- модель: НЕ РАБОТАЕТ (gemini-3.1-flash-lite → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.5-flash-lite → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.8-flash → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-2.5-flash-lite → HTTP 404: This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the lates; gemini-2.5-flash → HTTP 404: This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fea. Доступны ключу: gemini-2.5-flash-preview-tts, gemini-flash-latest, gemini-flash-lite-latest, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-flash-lite-preview) — работал словарь
-- добавлено в очередь: 0
-- опубликовано: 1, осталось в запасе: 95
+- собрано свежих новостей: 886
+- отсеяно: уже видели — 496, стоп-слово — 9, дубль — 14
+- дошло до оценки: 367
+- модель: gemini-3.5-flash-lite, оценено 25
+- добавлено в очередь: 8
+- опубликовано: 1, осталось в запасе: 102
 
 ## Что опубликовано
 
-- **Чтение книг помогает детям в Газе справляться со стрессом** (Al Jazeera, дети) — категория «дети» по очереди
-- картинка: 1920×1440
+- **Созданы бактерии, превращающие пластик в витамины** (ТАСС, наука) — категория «наука» по очереди
+- картинка: без картинки (картинки нет)
 
 ## Запас по категориям
 
-медицина — 33, общество — 28, животные — 10, технологии — 7, наука — 6, космос — 4, природа — 3, спорт — 2, дети — 1, культура — 1
+медицина — 33, общество — 28, животные — 10, наука — 9, технологии — 7, космос — 6, природа — 3, дети — 2, спорт — 2, культура — 2
 
 <details><summary>Что лежит в очереди</summary>
 
 | Оценка | Новость | Категория | Источник |
 |---:|---|---|---|
-| 9 | Созданы бактерии, превращающие пластик в витамины | наука | ТАСС |
+| 10 | Родившиеся раньше срока близнецы впервые встретили Рождество дома | дети | Good News Network |
 | 9 | Праздник для детей в зоне конфликта в Конго | общество | Africanews |
 | 9 | 12-летний шахматист Вьом Малхотра сыграл вничью со второй ракеткой мира | дети | Times of India |
 | 9 | В Склифе поставили на поток операции по пересадке кистей рук | медицина | ТАСС |
@@ -35,6 +35,7 @@
 | 9 | Ученые научились восстанавливать донорские органы перед пересадкой | медицина | Medical Xpress |
 | 9 | Раскрыта тайна маскировки возбудителя сонной болезни | медицина | Hi-Tech Mail |
 | 9 | Российские ученые создали VR-программу для реабилитации после инсульта | медицина | Naked Science |
+| 9 | Астрономы впервые обнаружили космическую спираль Эйнштейна | космос | Naked Science |
 | 8 | ИИ нашел способ сделать идеальный бургер | технологии | Hi-Tech Mail |
 | 8 | В Австралии ожидается редкое снежное Рождество | природа | BBC |
 | 8 | В России начали применять новые методы лечения онкологии | медицина | ТАСС |
@@ -59,7 +60,6 @@
 | 8 | Новый метод превращает организм пациента в фабрику по производству лекарств | медицина | Medical Xpress |
 | 8 | Найден способ лечения легочной гипертензии существующим лекарством | медицина | Medical Xpress |
 | 8 | Студентку наградили за помощь пострадавшим | общество | ТАСС |
-| 8 | Средиземноморская диета снижает риск диабета на 31% | медицина | Science Daily Здоровье |
 
 </details>
 
@@ -67,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 4 | Для роботов создали искусственную кожу, способную уловить вес стикера | Hi-Tech Mail | плюсы: создал |
-| 4 | Цивилева вручила награды медикам и бойцам СВО | ТАСС | плюсы: вручил, наград |
-| 4 | В КБР в 2027 году дополнительно направят свыше 380 млн рублей на закупку лекарств | ТАСС | плюсы: лекарств |
-| 2 | Антон Сихарулидзе: «Колоссальная работа по взаимодействию с ISU, которую ФФККР продел | Спортс.ру | нейтрально |
-| 2 | Цены на газ в Европе рекордно упали | Лента.ру | плюсы: рекорд |
-| 2 | Gallium oxide detector achieves improved energy resolution | Phys.org | плюсы: improve |
-| 1 | Астрономы обнаружили первую спираль Эйнштейна | Naked Science | нейтрально |
-| 1 | How Joe Burrow's foundation is helping children across 10 US states | Times of India | нейтрально |
-| 1 | Higher triglyceride-glucose index linked to depression, anxiety in patients with lupu | Medical Xpress | нейтрально |
-| 0 | Wales flanker Botham signs new Cardiff contract | BBC Sport | нейтрально |
-| 0 | Sale of Meta smart glasses banned in Netherlands | BBC | нейтрально |
-| 0 | Govt mulls easing pilot notice periods, relaxing international flying rules: Report | Times of India | нейтрально |
-| 0 | Gut bacteria linked to cognitive function in Okinawa's older adults | Medical Xpress | нейтрально |
-| 0 | From Jamaica to Thailand: How reggae found a home in Buddhist culture | Africanews | нейтрально |
-| 0 | Quiz: Can you guess our EFL festive footballers XI? | BBC Sport | нейтрально |
-| 0 | Число вымышленных ссылок в научных работах за 2025 год оценили в 128 тысяч: основным  | Naked Science | нейтрально |
-| 0 | Ukrainians relieved as 48-hour Christmas ceasefire begins | BBC | нейтрально |
-| 0 | В Красной Поляне нашелся шпион с боеприпасами | Лента.ру | нейтрально |
-| 0 | New annealing method enables low-loss scaling of perovskite solar modules | Phys.org | нейтрально |
-| 0 | India vs Sri Lanka LIVE: Second T20 cricket international | Al Jazeera | нейтрально |
-| -0 | Фетисов о финале ОИ-2018: «Поражение России было бы позорищем. Гусев сотворил чудо, с | Спортс.ру | скучное: шайб |
-| -2 | Turkiye begins transfer of Russian S-400 missile systems | Al Jazeera | минусы: sanction |
-| -2 | Китайские компании планируют купить более 2 млн ИИ-ускорителей Intel | Hi-Tech Mail | минусы: ограничен |
-| -2 | Факел Ямал  Кузбасс: смотреть онлайн прямую трансляцию матча, 24.12.2026 | Спортс.ру | скучное: тур чемпионат |
-| -3 | Germany: Teenager 'trainsurfs' from Hamburg to Hanover | Deutsche Welle | минусы: arrest, warn |
+| 10 | Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU | Good News Network | Трогательная история: недоношенные близнецы воссоединились дома после долгого ле |
+| 9 | Астрономы обнаружили первую спираль Эйнштейна | Naked Science | Важное и красивое астрономическое открытие: первая спираль Эйнштейна и черная ды |
+| 7 | Археологи обнаружили в китайской пустыне 243 километра средневековых оросительных кан | Naked Science | Интересная археологическая находка масштабного древнего сооружения. |
+| 7 | Жемчужину наутилуса впервые идентифицировали с помощью анализа ДНК | N+1 | Научное достижение: впервые идентифицировали жемчужину редкого моллюска с помощь |
+| 7 | Gallium oxide detector achieves improved energy resolution | Phys.org | Научное улучшение характеристик детектора. |
+| 7 | Building design affects our mood and energy—what architecture can learn from brain sc | Medical Xpress | Интересное исследование на стыке архитектуры и неврологии. |
+| 7 | From Jamaica to Thailand: How reggae found a home in Buddhist culture | Africanews | Любопытная культурная история о распространении музыки. |
+| 7 | 6 skywatching highlights that made 2026 unforgettable | Space.com | Подборка красивых астрономических событий года. |
+| 5 | France prepares for the traditional Christmas Eve feast | France 24 | Культурная или бытовая зарисовка о подготовке к праздникам во Франции. |
+| 5 | Физическая активность не повлияла на риск фибрилляции предсердий у пожилых мужчин | N+1 | Результаты медицинского исследования без ярко выраженного позитивного эффекта. |
+| 4 | Dutch court bans sale of Meta glasses, citing privacy concerns | ABC Australia | Судебный запрет продаж устройств, нейтральная технологическая новость. |
+| 4 | Why Japan's LGBTQ+ campaigners see resistance as progress | Deutsche Welle | Общественно-правовая новость об изменениях и судебных исках. |
+| 3 | Ишмуратова о завершении карьеры Загитовой: «Надеюсь, Алина все же будет рядом с больш | Спортс.ру | Спортивная новость о завершении карьеры, не подходит по правилам для спорта. |
+| 3 | Tribe doubtful for Test after missing training | BBC Sport | Рядовая спортивная новость про пропущенную тренировку. |
+| 3 | Доцент предупредил о мошенниках под видом новогодней доставки | Hi-Tech Mail | Предупреждение о мошенниках, новость построена на угрозе. |
+| 3 | Цивилева вручила награды медикам и бойцам СВО | ТАСС | Официальное награждение, близко к административным новостям. |
+| 3 | В обращении президента Германии впервые с 2022 года не оказалось Украины | Лента.ру | Политическая новость на основе анализа речи. |
+| 3 | Trump's Miami presidential library clears legal hurdle as judge tosses lawsuit | Times of India | Юридические новости вокруг политического лица. |
+| 3 | Meta employees knew AI answers might ‘drive traffic away from publishers’ | The Verge | Судебные и корпоративные разбирательства вокруг ИИ. |
+| 3 | Почеттино о зимних трансферах «МЮ»: «Нужны бойцы, которые не поддаются давлению и нас | Спортс.ру | Цитаты тренера о трансферах, рядовая спортивная новость. |
+| 3 | Barry to remain with England as Ipswich move off | BBC Sport | Спортивная новость о перестановках в тренерском штабе. |
+| 2 | India and Pakistan close 2026 with old rows, new accusations | Deutsche Welle | Политический негатив и взаимные обвинения. |
+| 2 | ‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot | Al Jazeera | Политика и международные отношения. |
+| 2 | 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire | BBC | Тема связана с военным конфликтом, оценка низкая по правилам. |
+| 0 | Sale of Meta smart glasses banned in Netherlands | BBC | дубль другой новости |
 
 </details>
 
@@ -99,40 +99,40 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Hi-Tech Mail | 50 | 189 | 54 | 13 |
-| ТАСС | 99 | 271 | 48 | 10 |
-| Times of India | 44 | 260 | 45 | 16 |
-| Phys.org | 30 | 118 | 43 | 6 |
-| Medical Xpress | 30 | 96 | 34 | 4 |
-| ABC Australia | 25 | 131 | 15 | 6 |
+| Hi-Tech Mail | 50 | 190 | 54 | 13 |
+| ТАСС | 99 | 272 | 48 | 11 |
+| Times of India | 44 | 261 | 45 | 16 |
+| Phys.org | 30 | 119 | 44 | 6 |
+| Medical Xpress | 30 | 97 | 35 | 4 |
+| ABC Australia | 25 | 132 | 15 | 6 |
 | BBC Наука | 16 | 27 | 13 | 4 |
+| Good News Network | 8 | 18 | 12 | 7 |
 | Mongabay | 32 | 30 | 12 | 4 |
-| Good News Network | 7 | 17 | 11 | 7 |
-| Лента.ру | 200 | 241 | 10 | 3 |
+| Naked Science | 20 | 30 | 11 | 1 |
+| Лента.ру | 200 | 242 | 10 | 3 |
 | Science Daily | 3 | 12 | 10 | 6 |
-| Naked Science | 20 | 28 | 9 | 1 |
 | NASA | 7 | 17 | 7 | 2 |
-| Al Jazeera | 25 | 137 | 6 | 1 |
-| BBC Sport | 38 | 174 | 6 | 2 |
-| N+1 | 10 | 21 | 5 | 1 |
-| France 24 | 24 | 64 | 5 | 1 |
-| Africanews | 30 | 48 | 5 | 0 |
+| N+1 | 10 | 23 | 6 | 1 |
+| Al Jazeera | 25 | 138 | 6 | 1 |
+| Africanews | 30 | 49 | 6 | 0 |
+| BBC Sport | 38 | 176 | 6 | 2 |
+| France 24 | 24 | 65 | 5 | 1 |
+| Space.com | 10 | 27 | 5 | 2 |
 | Smithsonian | 10 | 22 | 5 | 2 |
 | My Modern Met | 10 | 19 | 5 | 3 |
-| CBC | 13 | 25 | 4 | 0 |
+| CBC | 14 | 25 | 4 | 0 |
 | Science Daily Здоровье | 2 | 4 | 4 | 0 |
-| Space.com | 9 | 26 | 4 | 2 |
-| BBC | 26 | 65 | 3 | 0 |
+| BBC | 26 | 67 | 3 | 0 |
 | Good News Network Животные | 2 | 4 | 3 | 3 |
-| Спортс.ру | 20 | 260 | 3 | 3 |
+| Спортс.ру | 20 | 262 | 3 | 3 |
 | Reasons to be Cheerful | 3 | 5 | 2 | 0 |
-| Deutsche Welle | 21 | 55 | 2 | 0 |
-| ESA | 7 | 10 | 2 | 0 |
-| Good News Network Дети | 3 | 2 | 2 | 1 |
+| Deutsche Welle | 21 | 57 | 2 | 0 |
+| ESA | 6 | 10 | 2 | 0 |
+| Good News Network Дети | 4 | 2 | 2 | 1 |
 | The Japan Times | 30 | 105 | 1 | 0 |
 | Good News Network Земля | 1 | 2 | 1 | 1 |
-| The Verge | 10 | 33 | 1 | 1 |
-| The Art Newspaper | 14 | 13 | 1 | 1 |
+| The Verge | 10 | 34 | 1 | 1 |
+| The Art Newspaper | 13 | 13 | 1 | 1 |
 | Colossal | 10 | 15 | 1 | 0 |
 | Такие дела | 0 | 0 | 0 | 0 |
 | Open Culture | 3 | 4 | 0 | 0 |
