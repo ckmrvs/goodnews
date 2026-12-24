@@ -355,31 +355,6 @@
   "checked": true
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/a-pennsylvania-woman-buys-an-old-camera-at-goodwill-develops-its-forgotten-film-and-discovers-a-strangers-christmas-memories-search-launched-to-identify-the-family/articleshow/137005003.cms",
-  "title": "Pennsylvania woman buys old camera; finds Christmas photos, seeks family",
-  "title_ru": "Женщина ищет владельцев старых рождественских фото, найденных в купленной камере",
-  "post": "Жительница Пенсильвании купила старый фотоаппарат и обнаружила в нем пленку с праздничными снимками. Теперь она ищет семью, которой принадлежали эти кадры, чтобы вернуть им память.",
-  "summary": "",
-  "image": "https://static.toiimg.com/photo/msid-137005175,imgsize-723322.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/a-pennsylvania-woman-buys-an-old-camera-at-goodwill-develops-its-forgotten-film-and-discovers-a-strangers-christmas-memories-search-launched-to-identify-the-family/articleshow/137005003.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "84de39c19488fded",
-  "roots": [
-   "влад",
-   "женщ",
-   "каме",
-   "купл",
-   "найд",
-   "рожд",
-   "стар"
-  ],
-  "queued_at": "2026-12-24T08:16:34+00:00",
-  "checked": true
- },
- {
   "id": "https://lenta.ru/news/2026/12/24/neymar-pozhertvoval-700-tysyach-dollarov-postradavshim-ot-navodneniy-v-brazilii/",
   "title": "Неймар пожертвовал 700 тысяч долларов пострадавшим от наводнений в Бразилии",
   "title_ru": "Неймар пожертвовал 700 тысяч долларов пострадавшим от наводнений",
@@ -852,34 +827,6 @@
    "спас"
   ],
   "queued_at": "2026-12-23T12:01:45+00:00",
-  "checked": true
- },
- {
-  "id": "https://tass.ru/obschestvo/28446671",
-  "title": "Помогавший выводить людей из ресторана Butler аниматор получит премию Кеосаяна",
-  "title_ru": "Аниматор Арслан Яковлев получит премию Кеосаяна за спасение людей из ресторана Butler",
-  "post": "Во время пожара в заведении он помогал посетителям эвакуироваться, поставив своей главной задачей вывести из огня как можно больше гостей.",
-  "summary": "Арслан Яковлев рассказал, что главной задачей было спасти из огня как можно больше посетителей",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28446671",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "d6f984370a0a457e",
-  "roots": [
-   "butl",
-   "аним",
-   "арсл",
-   "кеос",
-   "люде",
-   "полу",
-   "прем",
-   "рест",
-   "спас",
-   "яков"
-  ],
-  "queued_at": "2026-12-23T11:31:37+00:00",
   "checked": true
  },
  {
@@ -2494,31 +2441,6 @@
   "checked": true
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=245269",
-  "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
-  "title_ru": "Разработчик создал приложение для поиска уникальных древних деревьев",
-  "post": "Приложение Ancient Trees помогает находить в округе старые и необычные деревья, которые стоит увидеть. Программист создал этот сервис, чтобы вдохновить людей на прогулки и внимание к природному наследию.",
-  "summary": "A new pastime is taking root across the world thanks to a software designer who loves old trees. Ancient Trees is an app that lets you see which old or quirky trees are nearby in your area, and which are “worth a detour,” as the designer, Hidde Burgmans, always says. He planted this digital seed […] The post Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’ appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "5a924cc2b34b215c",
-  "roots": [
-   "дере",
-   "древ",
-   "поис",
-   "прил",
-   "разр",
-   "созд",
-   "уник"
-  ],
-  "queued_at": "2026-12-24T20:16:20+00:00",
-  "checked": true
- },
- {
   "id": "https://takiedela.live/?p=354494",
   "title": "Клуб неисправимых оптимистов",
   "title_ru": "Клуб неисправимых оптимистов: как пожилые люди готовятся к Новому году",
@@ -2656,6 +2578,56 @@
    "помо"
   ],
   "queued_at": "2026-12-24T22:46:47+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28452219",
+  "title": "Снявших собак со льдины камчатских спасателей номинировали на международную премию",
+  "title_ru": "Спасателей, вызволивших собак из ледового плена, номинировали на премию",
+  "post": "Камчатские спасатели, которые вызволили собак из ледового плена, получили признание на международном уровне. Их поступок номинировали на престижную премию, подчеркнув важность гуманного отношения к животным.",
+  "summary": "",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28452219",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "41d8cade1990dd1d",
+  "roots": [
+   "вызв",
+   "ледо",
+   "номи",
+   "плен",
+   "прем",
+   "соба",
+   "спас"
+  ],
+  "queued_at": "2026-12-24T23:17:13+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/life-style/people/a-delhi-corporate-professional-quit-his-job-five-years-ago-and-began-studying-why-himachals-fields-lay-unused-prithvi-raj-das-now-works-with-35-farmers-to-grow-turmeric-on-45-bighas-and-pays-them-to-cultivate-their-own-land/articleshow/137007448.cms",
+  "title": "Delhi man quit corporate job, now helps 35 Himachal farmers grow turmeric",
+  "title_ru": "Житель Индии помог фермерам возродить заброшенные земли",
+  "post": "Бывший офисный сотрудник организовал фермерский кооператив, вернув к жизни заброшенные земли. Теперь 35 местных фермеров выращивают куркуму, а женщины получили приоритет в трудоустройстве, что позволило им зарабатывать, не покидая родные деревни.",
+  "summary": "In Kangra’s villages, Das has brought 45 bighas of neglected farmland back into use by organizing 35 farmers to cultivate turmeric. The project pays landowners for their work, while women receive priority for planting and weeding, earning locally instead of travelling for jobs. With technical support from ATMA, the crop is valued at Rs 1 crore to Rs 1.5 crore, with processing and exports planned.",
+  "image": "https://static.toiimg.com/photo/msid-137007621,imgsize-217400.cms",
+  "link": "https://timesofindia.indiatimes.com/life-style/people/a-delhi-corporate-professional-quit-his-job-five-years-ago-and-began-studying-why-himachals-fields-lay-unused-prithvi-raj-das-now-works-with-35-farmers-to-grow-turmeric-on-45-bighas-and-pays-them-to-cultivate-their-own-land/articleshow/137007448.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "13131668aba59d73",
+  "roots": [
+   "возр",
+   "жите",
+   "забр",
+   "земл",
+   "инди",
+   "помо",
+   "ферм"
+  ],
+  "queued_at": "2026-12-24T23:17:13+00:00",
   "checked": true
  }
 ]
