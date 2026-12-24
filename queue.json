@@ -449,31 +449,6 @@
   "checked": true
  },
  {
-  "id": "https://timesofindia.indiatimes.com/life-style/people/a-nagaland-woman-became-the-first-commerce-postgraduate-from-her-village-then-left-a-finance-job-to-bake-from-home-her-business-now-reports-rs-15-20-lakh-annual-turnover-employs-five-villagers-and-trains-others/articleshow/136974946.cms",
-  "title": "Nagaland woman quits finance job, builds Rs 20 lakh bakery employing five villagers",
-  "title_ru": "Жительница Индии открыла пекарню и обеспечила работой односельчан",
-  "post": "Жительница индийского штата Нагаленд оставила работу в финансах, чтобы открыть собственную пекарню. Сейчас её бизнес обеспечивает работой пятерых местных жителей и приносит стабильный доход.",
-  "summary": "After earning a postgraduate degree and working for World Vision India, Nyahloi Phom launched Bake_Me_Aan in Nagaland in 2024. Her bakery sells cakes, pastries and cookies, with annual turnover reported at Rs 15 lakh to Rs 20 lakh. It employs five villagers, takes wedding catering orders in Longleng and Dimapur, and offers baking and entrepreneurship sessions. Drawing on her education and past experience, she also encourages independent income.",
-  "image": "https://static.toiimg.com/photo/msid-136977585,imgsize-67624.cms",
-  "link": "https://timesofindia.indiatimes.com/life-style/people/a-nagaland-woman-became-the-first-commerce-postgraduate-from-her-village-then-left-a-finance-job-to-bake-from-home-her-business-now-reports-rs-15-20-lakh-annual-turnover-employs-five-villagers-and-trains-others/articleshow/136974946.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "b51eb186c2553b9d",
-  "roots": [
-   "жите",
-   "инди",
-   "обес",
-   "одно",
-   "откр",
-   "пека",
-   "рабо"
-  ],
-  "queued_at": "2026-12-24T04:01:41+00:00",
-  "checked": true
- },
- {
   "id": "https://tass.ru/obschestvo/28448853",
   "title": "В Карелии поощрят медиков, которые перешли реку по льду ради спасения человека",
   "title_ru": "Медики спасли пациентку, перейдя реку по льду",
@@ -2272,28 +2247,6 @@
   "checked": true
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=245309",
-  "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
-  "title_ru": "В реку Хан в Сеуле вернулись евразийские выдры",
-  "post": "Спустя 30 лет отсутствия хищники вновь заселили водоем. Ученые фиксируют рост популяции: если в 2016 году здесь видели лишь одну особь, то сейчас их число значительно увеличилось.",
-  "summary": "An apex predator has reclaimed its spot at the top of the food chain in a crowded river in one of the world’s largest metropolises. Over the past decade, Seoul scientists have recorded the gradual return of the Eurasian river otter to the Han River, with a solitary individual in 2016 growing to at least […] The post Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "природа",
-  "score": 9.0,
-  "fingerprint": "5c48f95f78c1b152",
-  "roots": [
-   "верн",
-   "выдр",
-   "евра",
-   "сеул"
-  ],
-  "queued_at": "2026-12-24T16:46:09+00:00",
-  "checked": true
- },
- {
   "id": "https://lenta.ru/news/2026/12/24/poymavshaya-ogromnuyu-rybu-13-letnyaya-devochka-pobila-dva-mirovyh-rekorda/",
   "title": "Поймавшая огромную рыбу 13-летняя девочка побила два мировых рекорда",
   "title_ru": "13-летняя девочка побила два мировых рекорда по рыбалке",
@@ -2697,6 +2650,54 @@
    "теат"
   ],
   "queued_at": "2026-12-24T19:46:24+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/uk/a-welsh-father-of-two-was-diagnosed-with-stage-3-cancer-in-december-2025-less-than-a-year-later-he-set-off-across-the-atlantic-alone-sailed-2800-nautical-miles-in-20-days-and-is-now-home-for-christmas/articleshow/136980716.cms",
+  "title": "Welsh dad diagnosed with cancer sails solo across Atlantic, home for Christmas",
+  "title_ru": "Победивший рак мужчина в одиночку пересек Атлантику",
+  "post": "После курса химиотерапии от лимфомы Люк Росситер в одиночку пересек Атлантику на паруснике. Мужчина мечтал об этом путешествии и, несмотря на диагноз, успешно завершил путь к Рождеству.",
+  "summary": "After a 2025 Hodgkin lymphoma diagnosis and six weeks of chemotherapy, Luke Rossiter decided not to keep postponing his dream of crossing the Atlantic solo. He set off from Tenerife for Antigua on November 22, 2026, facing a 2,800-nautical-mile journey. A lightning storm and the strain of isolation challenged him, but he completed the crossing in 20 days and returned to Newport for Christmas with his family.",
+  "image": "https://static.toiimg.com/photo/msid-136981068,imgsize-150882.cms",
+  "link": "https://timesofindia.indiatimes.com/world/uk/a-welsh-father-of-two-was-diagnosed-with-stage-3-cancer-in-december-2025-less-than-a-year-later-he-set-off-across-the-atlantic-alone-sailed-2800-nautical-miles-in-20-days-and-is-now-home-for-christmas/articleshow/136980716.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "30b892b3cfe5b7f1",
+  "roots": [
+   "атла",
+   "мужч",
+   "один",
+   "пере",
+   "побе"
+  ],
+  "queued_at": "2026-12-24T20:16:20+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245269",
+  "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
+  "title_ru": "Разработчик создал приложение для поиска уникальных древних деревьев",
+  "post": "Приложение Ancient Trees помогает находить в округе старые и необычные деревья, которые стоит увидеть. Программист создал этот сервис, чтобы вдохновить людей на прогулки и внимание к природному наследию.",
+  "summary": "A new pastime is taking root across the world thanks to a software designer who loves old trees. Ancient Trees is an app that lets you see which old or quirky trees are nearby in your area, and which are “worth a detour,” as the designer, Hidde Burgmans, always says. He planted this digital seed […] The post Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’ appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "5a924cc2b34b215c",
+  "roots": [
+   "дере",
+   "древ",
+   "поис",
+   "прил",
+   "разр",
+   "созд",
+   "уник"
+  ],
+  "queued_at": "2026-12-24T20:16:20+00:00",
   "checked": true
  }
 ]

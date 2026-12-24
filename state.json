@@ -5462,7 +5462,37 @@
   "https://www.sports.ru/basketball/1117496444-dzhejlen-branson-u-denvera-luchshee-preimushhestvo-domashnej-ploshhadk.html",
   "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo#5",
   "ec127b5b466829aee188545e5b505eb0",
-  "https://tass.ru/proisshestviya/28452021"
+  "https://tass.ru/proisshestviya/28452021",
+  "https://tass.ru/proisshestviya/28452081",
+  "https://tass.ru/proisshestviya/28451809",
+  "https://tass.ru/sport/28452073",
+  "https://www.aljazeera.com/?t=1798139106",
+  "https://www.aljazeera.com/?t=1798140381",
+  "https://mymodernmet.com/?p=858325",
+  "https://www.goodnewsnetwork.org/?p=245269",
+  "7d390f54-ffcf-11f1-8a41-8527cd958290",
+  "529bb62c293c79639c0adfc8a29ad4bd",
+  "https://tass.ru/nauka/28452069",
+  "https://timesofindia.indiatimes.com/world/us/more-than-2000-former-students-of-the-university-of-southern-california-claimed-they-were-misled-about-the-ranking-of-their-online-education-degrees-a-jury-has-now-awarded-them-24-6-million-in-damages/articleshow/136974621.cms",
+  "https://www.sports.ru/figure-skating/1117496597-volodin-o-zhizni-v-berline-ne-xvataet-semi-k-ostalnomu-privykaesh-skuc.html",
+  "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do#2",
+  "https://lenta.ru/news/2026/12/24/v-kieve-perekryty-pochti-vse-mosty-cherez-dnepr/",
+  "https://www.aljazeera.com/?t=1798141549",
+  "https://www.abc.net.au/news/2026-12-25/christmas-day-sunshine-qld-tropical-low-far-north/107534550",
+  "15332392e34609eca8db399a2b42f6f7",
+  "https://tass.ru/proisshestviya/28452061",
+  "https://timesofindia.indiatimes.com/life-style/people/she-started-playing-football-on-an-uneven-village-ground-despite-family-resistance-jharkhands-anushka-kumari-went-on-to-become-one-of-indias-youngest-u-17-goal-scorers/articleshow/136989535.cms",
+  "https://www.sports.ru/football/1117496563-eshhenko-o-perexode-v-aziyu-zachem-eto-potom-v-evropu-voobshhe-ne-vern.html",
+  "https://www.bbc.co.uk/sport/articles/cwkggn4emn4ko#14",
+  "https://lenta.ru/news/2026/12/24/putin-prokommentiroval-zhaloby-zelenskogo-na-trampa/",
+  "https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096",
+  "45b846220a3810eb35f5f23755c339e4",
+  "https://tass.ru/mezhdunarodnaya-panorama/28452075",
+  "https://timesofindia.indiatimes.com/world/uk/a-welsh-father-of-two-was-diagnosed-with-stage-3-cancer-in-december-2025-less-than-a-year-later-he-set-off-across-the-atlantic-alone-sailed-2800-nautical-miles-in-20-days-and-is-now-home-for-christmas/articleshow/136980716.cms",
+  "https://www.sports.ru/tennis/1117495710-the-six-vystavochnyj-turnir-rezultaty-25-dekabrya-2026.html",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o#2",
+  "https://lenta.ru/news/2026/12/24/populyarnyy-brazilskiy-gorod-planiruet-vvesti-turisticheskiy-nalog/",
+  "https://www.abc.net.au/news/2026-12-25/air-traffic-control-simulator-suggested-to-fix-industry-problems/107531352"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -5821,7 +5851,8 @@
   "46cb38746765dbee",
   "53852aa94c890ad2",
   "78a96c40365ca551",
-  "7d99257cd177c2bb"
+  "7d99257cd177c2bb",
+  "5c48f95f78c1b152"
  ],
  "published": [
   {
@@ -8464,6 +8495,15 @@
    "score": 10.0,
    "category": "медицина",
    "at": "2026-12-24T19:46:27+00:00"
+  },
+  {
+   "title": "В реку Хан в Сеуле вернулись евразийские выдры",
+   "post": "Спустя 30 лет отсутствия хищники вновь заселили водоем. Ученые фиксируют рост популяции: если в 2016 году здесь видели лишь одну особь, то сейчас их число значительно увеличилось.",
+   "link": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+   "source": "Good News Network",
+   "score": 9.0,
+   "category": "природа",
+   "at": "2026-12-24T20:16:23+00:00"
   }
  ],
  "published_roots": [
@@ -11398,39 +11438,45 @@
    "памя",
    "поте",
    "спос"
+  ],
+  [
+   "верн",
+   "выдр",
+   "евра",
+   "сеул"
   ]
  ],
- "last_category": "медицина",
+ "last_category": "природа",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
-  "My Modern Met": "2026-12-24T18:47:02+00:00",
+  "My Modern Met": "2026-12-24T20:16:20+00:00",
   "The Art Newspaper": "2026-12-24T11:16:13+00:00",
   "Mongabay": "2026-12-24T18:16:13+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-24T19:46:24+00:00",
-  "Лента.ру": "2026-12-24T19:46:24+00:00",
-  "Hi-Tech Mail": "2026-12-24T19:46:24+00:00",
-  "Спортс.ру": "2026-12-24T19:46:24+00:00",
+  "ТАСС": "2026-12-24T20:16:20+00:00",
+  "Лента.ру": "2026-12-24T20:16:20+00:00",
+  "Hi-Tech Mail": "2026-12-24T20:16:20+00:00",
+  "Спортс.ру": "2026-12-24T20:16:20+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
-  "France 24": "2026-12-24T19:16:31+00:00",
-  "Times of India": "2026-12-24T19:46:24+00:00",
+  "France 24": "2026-12-24T20:16:20+00:00",
+  "Times of India": "2026-12-24T20:16:20+00:00",
   "Phys.org": "2026-12-24T19:16:31+00:00",
   "Medical Xpress": "2026-12-24T19:46:24+00:00",
   "Naked Science": "2026-12-24T15:17:05+00:00",
-  "Good News Network": "2026-12-24T16:46:09+00:00",
+  "Good News Network": "2026-12-24T20:16:20+00:00",
   "BBC": "2026-12-24T18:47:02+00:00",
   "BBC Наука": "2026-12-24T18:47:02+00:00",
-  "Al Jazeera": "2026-12-24T19:46:24+00:00",
+  "Al Jazeera": "2026-12-24T20:16:20+00:00",
   "Deutsche Welle": "2026-12-24T19:16:31+00:00",
-  "BBC Sport": "2026-12-24T19:46:24+00:00",
+  "BBC Sport": "2026-12-24T20:16:20+00:00",
   "N+1": "2026-12-24T19:16:31+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
-  "ABC Australia": "2026-12-24T19:46:24+00:00",
+  "ABC Australia": "2026-12-24T20:16:20+00:00",
   "The Japan Times": "2026-12-24T12:16:30+00:00",
   "Africanews": "2026-12-24T18:16:13+00:00",
   "Science Daily": "2026-12-24T18:16:13+00:00",
@@ -11748,27 +11794,27 @@
   },
   "2026-12-24": {
    "Hi-Tech Mail": {
-    "seen": 81,
+    "seen": 84,
     "good": 21,
     "posted": 5
    },
    "Times of India": {
-    "seen": 118,
-    "good": 24,
+    "seen": 121,
+    "good": 25,
     "posted": 6
    },
    "ТАСС": {
-    "seen": 127,
+    "seen": 130,
     "good": 19,
     "posted": 5
    },
    "Al Jazeera": {
-    "seen": 58,
+    "seen": 59,
     "good": 2,
     "posted": 1
    },
    "BBC Sport": {
-    "seen": 75,
+    "seen": 78,
     "good": 3,
     "posted": 2
    },
@@ -11778,7 +11824,7 @@
     "good": 7
    },
    "Спортс.ру": {
-    "seen": 112,
+    "seen": 115,
     "good": 1
    },
    "BBC": {
@@ -11787,7 +11833,7 @@
     "posted": 1
    },
    "ABC Australia": {
-    "seen": 45,
+    "seen": 48,
     "good": 4,
     "posted": 2
    },
@@ -11801,7 +11847,7 @@
     "good": 1
    },
    "Лента.ру": {
-    "seen": 109,
+    "seen": 112,
     "posted": 1,
     "good": 4
    },
@@ -11817,7 +11863,7 @@
     "seen": 13
    },
    "France 24": {
-    "seen": 22,
+    "seen": 23,
     "good": 2
    },
    "BBC Наука": {
@@ -11826,9 +11872,9 @@
     "posted": 1
    },
    "Good News Network": {
-    "posted": 3,
-    "seen": 4,
-    "good": 3
+    "posted": 4,
+    "seen": 5,
+    "good": 4
    },
    "Naked Science": {
     "seen": 13,
@@ -11863,7 +11909,7 @@
     "posted": 1
    },
    "My Modern Met": {
-    "seen": 3,
+    "seen": 4,
     "good": 2,
     "posted": 1
    },
