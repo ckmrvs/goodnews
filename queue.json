@@ -1,5 +1,31 @@
 [
  {
+  "id": "https://tass.ru/obschestvo/28448749",
+  "title": "В Приамурье для выпуска в дикую природу вырастили девять редких журавлей",
+  "title_ru": "В Приамурье подготовили к жизни в дикой природе девять редких журавлей",
+  "post": "Шесть птенцов выросли под присмотром родителей, еще троих выходили специалисты ручным методом. Все птицы готовы к выпуску в естественную среду обитания.",
+  "summary": "Родительским методом - то есть самими птицами - выращено шесть птенцов, а полувольным ручным методом, с помощью специалистов - три",
+  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261224/9673865.jpg",
+  "link": "https://tass.ru/obschestvo/28448749",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "животные",
+  "score": 9.0,
+  "fingerprint": "0cbf97f5f3aa1c19",
+  "roots": [
+   "девя",
+   "дико",
+   "жизн",
+   "жура",
+   "подг",
+   "приа",
+   "прир",
+   "редк"
+  ],
+  "queued_at": "2026-12-24T02:02:03+00:00",
+  "checked": true
+ },
+ {
   "id": "news717263461",
   "title": "Experimental vaccine shows promise in protecting against stomach cancer",
   "title_ru": "Создана экспериментальная вакцина против рака желудка",
@@ -302,6 +328,74 @@
    "givi"
   ],
   "queued_at": "2026-12-21T05:32:13+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/california-construction-workers-helped-build-a-palm-springs-hotel-on-a-redevelopment-project-that-received-over-51-million-in-public-funding-a-nine-year-wage-dispute-has-now-recovered-nearly-4-1-million-for-86-workers/articleshow/136970164.cms",
+  "title": "86 California hotel workers recover $4.1 million after nine-year wage dispute",
+  "title_ru": "Работники отелей в США отсудили 4,1 млн долларов задолженности по зарплате",
+  "post": "Сотрудники отелей в Калифорнии добились выплаты 4,1 миллиона долларов после девятилетних судебных разбирательств. Работники боролись за честную оплату труда и наконец получили причитающиеся им средства.",
+  "summary": "",
+  "image": "https://static.toiimg.com/photo/msid-136970245,imgsize-1352756.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/california-construction-workers-helped-build-a-palm-springs-hotel-on-a-redevelopment-project-that-received-over-51-million-in-public-funding-a-nine-year-wage-dispute-has-now-recovered-nearly-4-1-million-for-86-workers/articleshow/136970164.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "7196c342a367bc35",
+  "roots": [
+   "долл",
+   "задо",
+   "зарп",
+   "отел",
+   "отсу",
+   "рабо"
+  ],
+  "queued_at": "2026-12-24T02:02:03+00:00",
+  "checked": true
+ },
+ {
+  "id": "64cc56899f100a12096612d36befde8c",
+  "title": "Ученые превратили клетки рыб в лазеры, и это может стать прорывом в медицине",
+  "title_ru": "Ученые создали лазеры из клеток рыб",
+  "post": "Физики научились превращать клетки аквариумных рыбок в микроскопические лазеры. Эти структуры, которые в природе отвечают за отражение света, теперь могут генерировать его, что открывает новые возможности для биомедицинских исследований.",
+  "summary": "Физики превратили клетки популярной аквариумной рыбки, неоновой тетры, в набор микроскопических лазеров. Структуры, которые эволюция создала для отражения света, удалось заставить его генерировать. Неоновая тетра родом из пресных вод Южной Америки и обязана своей популярностью ярко-голубой полосе вдоль боков. Цвет этой полосы создают не только пигменты, но и сама физика. В особых клетках, иридофорах, лежат стопки микроскопических кристаллов гуанина, одного из четырех «символов» генетического кода. Между кристаллами расположены слои водянистой цитоплазмы. Свет отражается от них так, что одни длины волн усиливают друг друга, а другие гасятся. Это явление называют структурным цветом. Меняя наклон кристаллов, рыбка меняет цвет отраженного света и переливается. Такая конструкция напоминает брэгговский отражатель, оптический элемент, который широко используют в технике. Поэтому тетра оказалась удобным кандидатом на роль биологического лазера. В обычном лазере источник энергии возбуждает электроны в рабочей среде. Возвращаясь в исходное состояние, они испускают фотоны, а те заставляют другие возбужденные электроны излучать синхронно. Поддерживать процесс помогают зеркала. У тетры их роль могут играть многократные отражения от стопок примерно из 20 кристаллов гуанина. Не хватало рабочей среды и мощной порции энергии. Рабочую среду специалисты Флоридского политехнического университета и Университета Янгстауна создали сами: пропитали клетки законсервированных рыбок светящимся красителем флуоресцеином и облучили трехнаносекундным импульсом синего лазера. Когда энергия превышала критический порог, свет приобретал признаки лазерного: становился более узким по спектру, поляризованным и направленным. После повторных импульсов пик излучения даже сместился с 530 до 547 нанометров, потому что структура клеток деформировалась.",
+  "image": "https://resizer.mail.ru/p/89532286-e340-5e34-a12d-f8a76d8ef02c/AQAK2HWMV3va0AHM8A1-mcAno-2eWZjTRlQ9QUeZrVJ4fIWE2jFqKIwAuDGm5bGe8xl-2jbI3hCqA6IpJoFlb_1MxD8.jpg",
+  "link": "https://hi-tech.mail.ru/news/164389-uchenye-prevratili-kletki-ryb-v-lazery-i-eto-mozhet-stat-proryvom-v-medicine/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "8a0f7d059531b456",
+  "roots": [
+   "клет",
+   "лазе",
+   "созд"
+  ],
+  "queued_at": "2026-12-24T02:02:03+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/sports/cricket/news/new-world-record-for-india-keralas-sajana-sajeevan-creates-cricket-history-with-nine-maiden-overs/articleshow/137000174.cms",
+  "title": "New world record for India! Kerala’s Sajana creates history with maiden overs",
+  "title_ru": "Индийская спортсменка установила рекорд в крикете",
+  "post": "Индийская спортсменка Саджана Садживан вошла в историю крикета, сделав серию из девяти «мейден-оверов» и оформив хет-трик в одном матче. Ее выдающаяся игра помогла команде одержать победу с разгромным счетом.",
+  "summary": "Kerala all-rounder Sajana Sajeevan created history by bowling nine maiden overs and taking three wickets, including a hat-trick, against Uttarakhand in a senior women's one-day match. She also scored 47 runs as Kerala won by 148 runs. Sajana now leads the tournament's wicket charts with 10 wickets from three matches.",
+  "image": "https://static.toiimg.com/photo/msid-137000207,imgsize-28252.cms",
+  "link": "https://timesofindia.indiatimes.com/sports/cricket/news/new-world-record-for-india-keralas-sajana-sajeevan-creates-cricket-history-with-nine-maiden-overs/articleshow/137000174.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "a90c69434f5725fd",
+  "roots": [
+   "инди",
+   "крик",
+   "реко",
+   "спор",
+   "уста"
+  ],
+  "queued_at": "2026-12-24T02:02:03+00:00",
   "checked": true
  },
  {
@@ -666,29 +760,6 @@
    "спос"
   ],
   "queued_at": "2026-12-23T17:16:46+00:00",
-  "checked": true
- },
- {
-  "id": "0532cb1beb2e82b55e1fe28ec831343d",
-  "title": "Ученые раскрыли тайну туманности Лагуна, остававшуюся неразгаданной более 80 лет",
-  "title_ru": "Ученые разгадали 80-летнюю тайну туманности Лагуна",
-  "post": "Астрофизики наконец объяснили, почему оценки химического состава туманности Лагуна различались на протяжении 80 лет. Использовав данные четырех телескопов, ученые смогли устранить противоречия и лучше понять процессы рождения звезд.",
-  "summary": "Новые наблюдения с помощью четырех телескопов помогли астрофизикам установить причину многолетних расхождений в оценках химического состава одной из известных областей звездообразования. Астрономам удалось разрешить давнюю научную загадку, связанную с туманностью Лагуна (М8). Благодаря созданию детальной карты этого космического объекта исследователи выяснили, почему на протяжении более восьми десятилетий разные методы анализа давали противоречивые сведения о содержании химических элементов в межзвездном газе. Работу выполнила международная исследовательская группа, в которую вошли ученые обсерваторий Carnegie Science и студенты Чилийского университета. Итоги исследования представлены в научном журнале The Astrophysical Journal. Туманность Лагуна представляет собой масштабное скопление газа и космической пыли внутри Млечного Пути. В этой области активно появляются новые звезды, поэтому подобные объекты принято называть звездными колыбелями. Изучение их химического состава позволяет ученым понять, как формируются и развиваются галактики, какие вещества образуются внутри звезд, как они распространяются после взрывов сверхновых и впоследствии участвуют в создании новых светил. На протяжении десятилетий специалисты сталкивались с существенными различиями в результатах измерения концентрации тяжелых элементов, в частности кислорода и серы. Для определения их количества применяются два основных подхода. Один предполагает исследование свечения, возникающего при передаче энергии от электронов атомам во время столкновений. Другой основан на анализе излучения, сопровождающего присоединение свободных электронов к атомам. Несмотря на надежность обоих методов, полученные данные зачастую расходились. Причину этого явления долгое время установить не удавалось.",
-  "image": "https://resizer.mail.ru/p/9a5c2297-3c06-54e6-8c0a-fce0650b224f/AQAKABTYKn6Ql6nlyjVzl52Wfxaor3_fKPZeYAs2uCg4BDdoQbiLIV2rplFScNy-U4nrFtv_NG_iXiiCFMbM17QLJAY.jpg",
-  "link": "https://hi-tech.mail.ru/news/164343-uchenye-raskryli-tajnu-tumannosti-laguna-ostavavshuyusya-nerazgadannoj-bolee-80-let/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "космос",
-  "score": 8.0,
-  "fingerprint": "0e3b0d24a3cc7d63",
-  "roots": [
-   "лагу",
-   "летн",
-   "разг",
-   "тайн",
-   "тума"
-  ],
-  "queued_at": "2026-12-23T16:46:16+00:00",
   "checked": true
  },
  {
@@ -2104,6 +2175,78 @@
   "checked": true
  },
  {
+  "id": "b9447cd1b82837695afb0cd8061fe7b4",
+  "title": "Ученые обнаружили удивительное свойство черники",
+  "title_ru": "Черника улучшает работу мозга у пожилых людей",
+  "post": "Ежедневное употребление чашки черники в течение трех месяцев улучшает кровообращение в мозге у пожилых людей на 7%. Исследователи также отметили значительный рост уровня антиоксидантов, что помогает поддерживать когнитивные функции.",
+  "summary": "Ежедневное употребление в пищу примерно одной чашки ягод черники за три месяца усилило кровоток в одной из ключевых областей мозга у пожилых людей примерно на 7%. Причем самым неожиданным оказался не сам факт усиления мозгового кровообращения, а то, что уровень глутатиона, главного антиоксиданта мозга, не изменился. Специалисты предполагали, что ягоды действуют именно как источник антиоксидантов, но результаты говорят скорее о прямом влиянии на сосуды. В эксперименте американских ученых участвовали 60 здоровых в когнитивном плане добровольцев в возрасте от 65 до 89 лет, которые обычно съедали не больше чашки ягод черники в неделю. Одна группа (29 человек) получала ежедневно 26 граммов сублимированного порошка из цельной черники (это количество эквивалентно чашке свежих ягод), другая (31 человек) — внешне похожее плацебо из простых сахаров с тем же количеством калорий. Ни участники, ни исследователи не знали, кто что принимает. До и после курса всем участникам проводили специальные МРТ-исследования: один метод позволял оценить содержание глутатиона, другой — отследить кровоток без контрастных веществ. Кровообращение активизировалось в передней поясной коре — это участок в передней части мозга, связанный с вниманием, принятием решений и самоконтролем. В группе черники прирост составил около 7%, тогда как в группе плацебо наблюдалось небольшое, статистически незначимое снижение.",
+  "image": "https://resizer.mail.ru/p/47e0d9b1-4a11-5133-a1ad-515efbe571cc/AQAKHOSR99JAs4ndkVjUcuju_TOI5lCtt68LtPFOUNCv9oXQXwMSp_Sq420L7wf4MwpGQuNjkwUXZN0BDc7oT2zaTbw.jpg",
+  "link": "https://hi-tech.mail.ru/news/164391-uchenye-obnaruzhili-udivitelnoe-svojstvo-cherniki/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "6ca28479b3c4ffd1",
+  "roots": [
+   "люде",
+   "мозг",
+   "пожи",
+   "рабо",
+   "улуч",
+   "черн"
+  ],
+  "queued_at": "2026-12-24T02:02:03+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-24/rain-tops-christmas-wish-list-pilbara-cattle-statiom/107527858",
+  "title": "Unconventional request tops Christmas list for station kids",
+  "title_ru": "Дети на ферме попросили у Санты дождь вместо игрушек",
+  "post": "Вместо привычных игрушек на Рождество три сестры из отдаленного региона Австралии попросили у Санты дождь. Семья живет на ферме, где из-за засухи остро не хватает воды, поэтому дети мечтают о спасении природы для своего дома.",
+  "summary": "While children across Australia wake up to toys this Christmas, three sisters from a cattle station in WA's remote Pilbara have given Santa the tough ask of bringing them some rain.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/cb94f2ac86bfa115e8ad45b69433b75f?impolicy=wcms_crop_resize&cropH=600&cropW=1067&xPos=0&yPos=317&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-24/rain-tops-christmas-wish-list-pilbara-cattle-statiom/107527858",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "дети",
+  "score": 7.0,
+  "fingerprint": "6f8368fd5a2cad27",
+  "roots": [
+   "вмес",
+   "дожд",
+   "игру",
+   "попр",
+   "сант",
+   "ферм"
+  ],
+  "queued_at": "2026-12-24T02:02:03+00:00",
+  "checked": true
+ },
+ {
+  "id": "0bd0740d67debdf7500e5266c28358a3",
+  "title": "Это прицеп-малютка разворачивается в дом на 6 человек",
+  "title_ru": "Компактный прицеп-трансформер для путешествий большой семьей",
+  "post": "Компактный прицеп Cube 3 от компании Sportcaravan за считанные минуты превращается в полноценное жилье для шести человек. Модульная конструкция позволяет использовать его как обычный грузовой трейлер, так и как комфортный дом для семейных экспедиций.",
+  "summary": "Благодаря модульному принципу компоновки этот кемпер станет отличным решением для любителей активного отдыха, семейных путешествий и экспедиций. Cube 3 — компактный, но невероятно функциональный кемпер от компании Sportcaravan, способный трансформироваться из грузового трейлера в полноценный дом на колесах. Благодаря модульной конструкции и трехуровневой системе спальных мест этот небольшой прицеп легко адаптируется под разные задачи: от перевозки спортивного инвентаря до создания комфортного пространства для путешествий. Компактность Cube 3 разработан с учетом современных тенденций к уменьшению размеров и повышению мобильности. Длина кемпера составляет всего 5,1 метра, а вес — 1250 кг, что делает его удобным даже для буксировки электромобилями. Несмотря на скромные габариты, прицеп может одновременно служить и грузовой платформой, и жилым модулем. В базовой комплектации Cube 3 представляет собой пустой фургон из стеклопластика с минимальным оснащением: внутри установлены направляющие для фиксации груза, освещение на батарейках, вентиляционные отверстия и небольшие окна. Однако ключевая особенность этой модели — возможность адаптации под конкретные нужды владельца. Трансформация от грузовика до кемпера Cube 3 позволяет владельцу выбирать модули, которые помогут превратить его в кемпер. В зависимости от комплектации можно установить:",
+  "image": "https://resizer.mail.ru/p/48008025-9065-5abb-ac6b-0bfae27b9342/AQAKKrguxWrPXf6AL1rNfp38Zc10XZC2td5axEwEjLmkDPr2oZWDCERBuNJ4LW33D1UsvSKKKnBQbvpWfyEIuh4Iqv4.jpg",
+  "link": "https://hi-tech.mail.ru/news/122393-predstavlen-trehurovnevyj-pricep-transformer-dlya-kempinga-malyutka-vmeshaet-do-6-chelovek/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "b8d8bf01828626ec",
+  "roots": [
+   "боль",
+   "комп",
+   "приц",
+   "путе",
+   "семь",
+   "тран"
+  ],
+  "queued_at": "2026-12-24T01:31:29+00:00",
+  "checked": true
+ },
+ {
   "id": "https://www.aljazeera.com/?t=1798072703",
   "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
   "title_ru": "Кэтрин Поллард впервые возглавила ООН на временной основе",
@@ -2692,141 +2835,6 @@
    "созд"
   ],
   "queued_at": "2026-12-23T19:01:48+00:00",
-  "checked": true
- },
- {
-  "id": "news717251483",
-  "title": "Exercise does not cause atrial fibrillation in men, study shows",
-  "title_ru": "Ученые доказали безопасность спорта для сердца",
-  "post": "Новое исследование университета Лидса показало, что интенсивные физические нагрузки не провоцируют мерцательную аритмию у мужчин. Это опровергает распространенное мнение о вреде спорта для сердца.",
-  "summary": "Doing more exercise does not cause the irregular heartbeat condition atrial fibrillation (AF), new University of Leeds research suggests.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/exercise-does-not-caus-1.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-atrial-fibrillation-men.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "15d4fa77e4094095",
-  "roots": [
-   "безо",
-   "дока",
-   "серд",
-   "спор"
-  ],
-  "queued_at": "2026-12-23T19:01:48+00:00",
-  "checked": true
- },
- {
-  "id": "https://mymodernmet.com/?p=865297",
-  "title": "Northern Lights Photographer of the Year Winners Reveal Stunning Auroras in Unexpected Places",
-  "title_ru": "Лучшие фотографии северного сияния года",
-  "post": "Победители ежегодного конкурса Capture the Atlas показали самые впечатляющие снимки северного сияния. В этом году жюри отметило кадры, сделанные в самых неожиданных уголках планеты, где это природное явление можно увидеть крайне редко.",
-  "summary": "Northern Lights Photographer of the Year Winners Reveal Stunning Auroras in Unexpected Places A photo contest recognizing amazing aurora images recently announced its top picks for 2026. Travel photography blog Capture the Atlas released the 9th edition of its annual Northern Lights Photographer of the Year, and the lauded pictures are as beautiful as they are awe-inspiring. The site selected 25 extraordinary aurora photographs from 1,500 submissions. They […]",
-  "image": "",
-  "link": "https://mymodernmet.com/2026-northern-lights-photographer-of-the-year/",
-  "source": "My Modern Met",
-  "lang": "en",
-  "category": "природа",
-  "score": 7.0,
-  "fingerprint": "0f7a131564eedd68",
-  "roots": [
-   "лучш",
-   "севе",
-   "сиян",
-   "фото"
-  ],
-  "queued_at": "2026-12-23T18:31:34+00:00",
-  "checked": true
- },
- {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
-  "title": "Eating less sugar early in life may protect your mental health for decades",
-  "title_ru": "Меньше сахара в детстве — крепче психика",
-  "post": "Исследование показало, что ограничение сахара в раннем детстве может снизить риск развития тревожности и депрессии во взрослом возрасте. Ученые проанализировали данные людей, чье детство пришлось на период жесткого нормирования сахара, и выявили долгосрочную пользу для психики.",
-  "summary": "A historical experiment involving British sugar rationing suggests that limiting sugar during pregnancy and early childhood may offer lasting protection against anxiety and depression. People exposed to sugar restrictions throughout their first 1,000 days had substantially lower risks of both conditions and received their first recorded diagnoses years later.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
-  "source": "Science Daily Здоровье",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "d883379a5ffa2095",
-  "roots": [
-   "детс",
-   "креп",
-   "мень",
-   "псих",
-   "саха"
-  ],
-  "queued_at": "2026-12-23T18:31:34+00:00",
-  "checked": true
- },
- {
-  "id": "news717247561",
-  "title": "Tough, self-healing hydrogels that mimic hagfish slime could help limit flood damage",
-  "title_ru": "Создан материал для защиты от наводнений",
-  "post": "Инженеры создали прочный самовосстанавливающийся материал, взяв за основу слизь миксины. Полимер способен быстро увеличиваться в объеме при контакте с морской водой, что может стать эффективным способом защиты прибрежных зон от наводнений.",
-  "summary": "Taking inspiration from the defensive mechanism used by hagfish, NTU Singapore scientists have created synthetic hydrogels that mirror the fish's slime. Synthesized from commonly used industrial chemicals, the hydrogel polymers swell within hours when immersed in seawater. They are also highly stretchable, reaching nearly 20 times their original length.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-create-toug.jpg",
-  "link": "https://phys.org/news/2026-12-tough-hydrogels-mimic-hagfish-slime.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "b34737a4eb61be48",
-  "roots": [
-   "защи",
-   "мате",
-   "наво",
-   "созд"
-  ],
-  "queued_at": "2026-12-23T18:31:34+00:00",
-  "checked": true
- },
- {
-  "id": "news717253677",
-  "title": "A single-gene knockout makes lab-grown heart cells less vulnerable to T cell attack",
-  "title_ru": "Ученые улучшили приживаемость клеток сердца",
-  "post": "Ученые нашли способ сделать выращенные в лаборатории клетки сердца менее уязвимыми для иммунной системы. Отключение одного гена помогает предотвратить отторжение при пересадке, что открывает новые перспективы в лечении сердечной недостаточности.",
-  "summary": "Heart failure is a chronic disease that affects millions worldwide. While allogeneic transplantation of human induced pluripotent stem cell (hiPSC)–derived cardiomyocytes (CMs) offers a promising therapy for heart failure, immunological rejection remains a major clinical challenge. A study from Fujita Health University and Heartseed Inc. discovered that knocking out the TAPBP gene in hiPSC-derived CMs reduces cytotoxic T cell–mediated immune responses while preserving cardiac function, potentially advancing the development of safer off-the-shelf cardiac cell therapies.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-single-gene-knockout.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-gene-knockout-lab-grown-heart.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "cd170fd8fe862433",
-  "roots": [
-   "клет",
-   "приж",
-   "серд",
-   "улуч"
-  ],
-  "queued_at": "2026-12-23T18:31:34+00:00",
-  "checked": true
- },
- {
-  "id": "0bd0740d67debdf7500e5266c28358a3",
-  "title": "Это прицеп-малютка разворачивается в дом на 6 человек",
-  "title_ru": "Компактный прицеп-трансформер для путешествий большой семьей",
-  "post": "Компактный прицеп Cube 3 от компании Sportcaravan за считанные минуты превращается в полноценное жилье для шести человек. Модульная конструкция позволяет использовать его как обычный грузовой трейлер, так и как комфортный дом для семейных экспедиций.",
-  "summary": "Благодаря модульному принципу компоновки этот кемпер станет отличным решением для любителей активного отдыха, семейных путешествий и экспедиций. Cube 3 — компактный, но невероятно функциональный кемпер от компании Sportcaravan, способный трансформироваться из грузового трейлера в полноценный дом на колесах. Благодаря модульной конструкции и трехуровневой системе спальных мест этот небольшой прицеп легко адаптируется под разные задачи: от перевозки спортивного инвентаря до создания комфортного пространства для путешествий. Компактность Cube 3 разработан с учетом современных тенденций к уменьшению размеров и повышению мобильности. Длина кемпера составляет всего 5,1 метра, а вес — 1250 кг, что делает его удобным даже для буксировки электромобилями. Несмотря на скромные габариты, прицеп может одновременно служить и грузовой платформой, и жилым модулем. В базовой комплектации Cube 3 представляет собой пустой фургон из стеклопластика с минимальным оснащением: внутри установлены направляющие для фиксации груза, освещение на батарейках, вентиляционные отверстия и небольшие окна. Однако ключевая особенность этой модели — возможность адаптации под конкретные нужды владельца. Трансформация от грузовика до кемпера Cube 3 позволяет владельцу выбирать модули, которые помогут превратить его в кемпер. В зависимости от комплектации можно установить:",
-  "image": "https://resizer.mail.ru/p/48008025-9065-5abb-ac6b-0bfae27b9342/AQAKKrguxWrPXf6AL1rNfp38Zc10XZC2td5axEwEjLmkDPr2oZWDCERBuNJ4LW33D1UsvSKKKnBQbvpWfyEIuh4Iqv4.jpg",
-  "link": "https://hi-tech.mail.ru/news/122393-predstavlen-trehurovnevyj-pricep-transformer-dlya-kempinga-malyutka-vmeshaet-do-6-chelovek/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "b8d8bf01828626ec",
-  "roots": [
-   "боль",
-   "комп",
-   "приц",
-   "путе",
-   "семь",
-   "тран"
-  ],
-  "queued_at": "2026-12-24T01:31:29+00:00",
   "checked": true
  }
 ]
