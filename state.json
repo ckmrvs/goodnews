@@ -5647,7 +5647,32 @@
   "https://timesofindia.indiatimes.com/world/us/a-new-york-man-paid-the-first-half-of-the-2018-tax-on-three-pieces-of-land-but-missed-the-second-and-the-county-took-all-three-judges-have-now-ruled-the-old-law-that-let-it-keep-them-was-unconstitutional-in-his-case/articleshow/137020964.cms",
   "https://tass.ru/mezhdunarodnaya-panorama/28452213",
   "https://timesofindia.indiatimes.com/world/rest-of-world/a-belgian-couple-and-their-daughter-have-been-living-off-grid-on-a-remote-indonesian-island-for-five-years-from-solar-power-and-rainwater-to-food-internet-and-healthcare-heres-how-they-make-it-work/articleshow/137020542.cms",
-  "https://tass.ru/obschestvo/28452211"
+  "https://tass.ru/obschestvo/28452211",
+  "https://lenta.ru/news/2026/12/25/curiosity-ustanovil-rekord-prodolzhitelnosti-missii-na-marse/",
+  "https://www.aljazeera.com/?t=1798148333",
+  "https://www.abc.net.au/news/2026-12-25/boxing-day-test-australia-vs-new-zealand/107534772",
+  "https://tass.ru/obschestvo/28452229",
+  "https://timesofindia.indiatimes.com/india/lakshadweep-administration-counters-priyanka-gandhis-blockade-claim-what-the-row-is-all-about/articleshow/137019339.cms",
+  "https://lenta.ru/news/2026/12/25/reshenie-otkazavsheysya-ot-postavok-oruzhiya-kievu-strany-vyzvalo-bespokoystvo-u-rossii/",
+  "https://www.aljazeera.com/?t=1798154801",
+  "https://tass.ru/mezhdunarodnaya-panorama/28452241",
+  "https://timesofindia.indiatimes.com/world/us/a-florida-woman-was-owed-340627-79-in-unpaid-alimony-when-her-ex-husband-asked-to-cut-his-9500-monthly-payments-to-as-little-as-1-appeals-judges-have-now-reversed-orders-putting-both-payments-on-hold/articleshow/137019709.cms",
+  "https://lenta.ru/news/2026/12/25/kongressmen-rasskazal-o-nordicheskih-inoplanetyanah-na-aviabaze-ssha/",
+  "https://tass.ru/armiya-i-opk/28452245",
+  "https://timesofindia.indiatimes.com/india/circumstances-are-greatest-villains-akhileshs-message-after-rahul-gandhi-stands-by-gaddar-remark/articleshow/137017622.cms",
+  "https://lenta.ru/news/2026/12/25/vblizi-ormuzskogo-proliva-zagorelis-esche-dva-tankera/",
+  "https://tass.ru/mezhdunarodnaya-panorama/28452243",
+  "https://timesofindia.indiatimes.com/sports/international-sports/from-wimbledon-glory-to-backing-a-wellness-brand-with-nearly-200-million-in-annual-sales-how-tennis-legends-andre-agassi-and-steffi-graf-made-an-unexpected-investment/articleshow/137010940.cms",
+  "https://lenta.ru/news/2026/12/24/long-pochti-90-letnee-zdanie-shkoly-obrushilos-v-tulskoy-oblasti-zayavleniya-mestnyh-vlastey-i-chto-izvestno-o-proisshestvii/",
+  "https://tass.ru/mezhdunarodnaya-panorama/28452239",
+  "https://timesofindia.indiatimes.com/sports/international-sports/quite-a-burden-andre-agassi-on-the-pressure-of-being-americas-next-tennis-hope-before-his-wimbledon-breakthrough/articleshow/136995089.cms",
+  "https://lenta.ru/news/2026/12/25/raskryta-veroyatnost-nastupleniya-tsifrovogo-apokalipsisa/",
+  "https://tass.ru/ekonomika/28452237",
+  "https://lenta.ru/news/2026/12/24/odno-reshenie-kitaya-udarilo-po-proizvodstvam-dronov-na-ukraine/",
+  "https://tass.ru/obschestvo/28452235",
+  "https://lenta.ru/news/2026/12/24/stilist-iz-rossii-udivila-polzovateley-seti-shodstvom-s-sharliz-teron/",
+  "https://tass.ru/obschestvo/28452227",
+  "https://lenta.ru/news/2026/12/24/putin-vyskazalsya-o-vyvode-voysk-s-ukrainy/"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -6013,7 +6038,8 @@
   "550911a40ef9f472",
   "1cc6195f06c6ac7d",
   "8fe2ff4c7a483661",
-  "5a924cc2b34b215c"
+  "5a924cc2b34b215c",
+  "a2fa54d69d264a83"
  ],
  "published": [
   {
@@ -8719,6 +8745,15 @@
    "score": 7.0,
    "category": "технологии",
    "at": "2026-12-24T23:17:17+00:00"
+  },
+  {
+   "title": "Рождественские традиции в Тегеране объединяют людей разных религий",
+   "post": "В Тегеране жители активно готовятся к Рождеству, покупая праздничные украшения и елки. Интерес к традициям проявляют не только христиане, но и мусульмане, что подчеркивает дух добрососедства и праздника.",
+   "link": "http://www.africanews.com/2026/12/24/iran-christmas-traditions-transcend-religious-boundaries-in-tehran/",
+   "source": "Africanews",
+   "score": 7.0,
+   "category": "культура",
+   "at": "2026-12-24T23:46:12+00:00"
   }
  ],
  "published_roots": [
@@ -11704,9 +11739,18 @@
    "разр",
    "созд",
    "уник"
+  ],
+  [
+   "люде",
+   "объе",
+   "разн",
+   "рели",
+   "рожд",
+   "теге",
+   "трад"
   ]
  ],
- "last_category": "технологии",
+ "last_category": "культура",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-24T20:16:20+00:00",
@@ -11716,27 +11760,27 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-24T23:17:13+00:00",
-  "Лента.ру": "2026-12-24T22:46:47+00:00",
+  "ТАСС": "2026-12-24T23:46:10+00:00",
+  "Лента.ру": "2026-12-24T23:46:10+00:00",
   "Hi-Tech Mail": "2026-12-24T22:46:47+00:00",
   "Спортс.ру": "2026-12-24T23:17:13+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-24T22:16:06+00:00",
-  "Times of India": "2026-12-24T23:17:13+00:00",
+  "Times of India": "2026-12-24T23:46:10+00:00",
   "Phys.org": "2026-12-24T20:46:28+00:00",
   "Medical Xpress": "2026-12-24T20:46:28+00:00",
   "Naked Science": "2026-12-24T15:17:05+00:00",
   "Good News Network": "2026-12-24T20:16:20+00:00",
   "BBC": "2026-12-24T22:16:06+00:00",
   "BBC Наука": "2026-12-24T22:46:47+00:00",
-  "Al Jazeera": "2026-12-24T22:46:47+00:00",
+  "Al Jazeera": "2026-12-24T23:46:10+00:00",
   "Deutsche Welle": "2026-12-24T21:46:17+00:00",
   "BBC Sport": "2026-12-24T23:17:13+00:00",
   "N+1": "2026-12-24T19:16:31+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
-  "ABC Australia": "2026-12-24T22:46:47+00:00",
+  "ABC Australia": "2026-12-24T23:46:10+00:00",
   "The Japan Times": "2026-12-24T23:17:13+00:00",
   "Africanews": "2026-12-24T18:16:13+00:00",
   "Science Daily": "2026-12-24T18:16:13+00:00",
@@ -12060,17 +12104,17 @@
     "posted": 5
    },
    "Times of India": {
-    "seen": 144,
+    "seen": 149,
     "good": 29,
     "posted": 6
    },
    "ТАСС": {
-    "seen": 154,
+    "seen": 162,
     "good": 23,
     "posted": 5
    },
    "Al Jazeera": {
-    "seen": 64,
+    "seen": 66,
     "good": 2,
     "posted": 1
    },
@@ -12094,7 +12138,7 @@
     "posted": 1
    },
    "ABC Australia": {
-    "seen": 56,
+    "seen": 57,
     "good": 5,
     "posted": 2
    },
@@ -12108,9 +12152,9 @@
     "good": 1
    },
    "Лента.ру": {
-    "seen": 127,
+    "seen": 136,
     "posted": 3,
-    "good": 4
+    "good": 5
    },
    "The Japan Times": {
     "seen": 34
@@ -12153,7 +12197,7 @@
    "Africanews": {
     "seen": 22,
     "good": 6,
-    "posted": 3
+    "posted": 4
    },
    "Open Culture": {
     "seen": 1

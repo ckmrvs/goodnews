@@ -1427,31 +1427,6 @@
   "checked": true
  },
  {
-  "id": "https://lenta.ru/news/2026/12/22/104-letnyaya-zhenschina-ispolnila-mechtu-vsey-zhizni-i-vyzvala-striptizera/",
-  "title": "104-летняя женщина исполнила мечту всей жизни и вызвала стриптизера",
-  "title_ru": "",
-  "post": "Жительница Великобритании отметила свой 104-й день рождения необычным способом. Женщина решила исполнить давнюю мечту и пригласила стриптизера на праздник.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/21/14/20261221144208107/pic_1eca010f69f40cb7a68b4df5e2edb013.jpg",
-  "link": "https://lenta.ru/news/2026/12/22/104-letnyaya-zhenschina-ispolnila-mechtu-vsey-zhizni-i-vyzvala-striptizera/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "442fd8ab3cf2cf15",
-  "roots": [
-   "вызв",
-   "женщ",
-   "жизн",
-   "испо",
-   "летн",
-   "мечт",
-   "стри"
-  ],
-  "queued_at": "2026-12-21T23:32:21+00:00",
-  "checked": true
- },
- {
   "id": "1e8941ceaf97c63307aa3fdea40d2f88",
   "title": "В России есть источник света «ярче Солнца»",
   "title_ru": "В России запустили источник синхротронного излучения высокой мощности",
@@ -1495,31 +1470,6 @@
    "реко",
    "рыба",
    "уста"
-  ],
-  "queued_at": "2026-12-24T12:16:30+00:00",
-  "checked": true
- },
- {
-  "id": "http://www.africanews.com/2026/12/24/iran-christmas-traditions-transcend-religious-boundaries-in-tehran/",
-  "title": "Iran: Christmas traditions transcend religious boundaries in Tehran",
-  "title_ru": "Рождественские традиции в Тегеране объединяют людей разных религий",
-  "post": "В Тегеране жители активно готовятся к Рождеству, покупая праздничные украшения и елки. Интерес к традициям проявляют не только христиане, но и мусульмане, что подчеркивает дух добрососедства и праздника.",
-  "summary": "Christmas shopping is underway across Tehran, attracting both Christian and Muslim customers seeking trees, ornaments, wreaths and Father Christmas figurines. The seasonal demand reflects the growing appeal of Christmas traditions beyond Iran’s Christian communities.",
-  "image": "http://images.euronews.com/articles/stories/10/04/73/26/640x360_cmsv2_72dee055-28e1-5f2c-8dba-f6a09cb42ec3-10047326.jpg?1798109269",
-  "link": "http://www.africanews.com/2026/12/24/iran-christmas-traditions-transcend-religious-boundaries-in-tehran/",
-  "source": "Africanews",
-  "lang": "en",
-  "category": "культура",
-  "score": 7.0,
-  "fingerprint": "a2fa54d69d264a83",
-  "roots": [
-   "люде",
-   "объе",
-   "разн",
-   "рели",
-   "рожд",
-   "теге",
-   "трад"
   ],
   "queued_at": "2026-12-24T12:16:30+00:00",
   "checked": true
@@ -2628,6 +2578,30 @@
    "ферм"
   ],
   "queued_at": "2026-12-24T23:17:13+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/25/curiosity-ustanovil-rekord-prodolzhitelnosti-missii-na-marse/",
+  "title": "Curiosity установил рекорд продолжительности миссии на Марсе",
+  "title_ru": "Марсоход Curiosity установил рекорд продолжительности работы на Марсе",
+  "post": "Марсоход Curiosity продолжает свою работу на Красной планете, установив новый рекорд по длительности миссии. Аппарат успешно исследует поверхность Марса уже более 4000 марсианских суток, передавая ценные данные для изучения геологии и климата планеты.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/24/12/20261224123607492/pic_789488736468bd4fc931e9912a39a055.jpg",
+  "link": "https://lenta.ru/news/2026/12/25/curiosity-ustanovil-rekord-prodolzhitelnosti-missii-na-marse/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "космос",
+  "score": 7.0,
+  "fingerprint": "a9c3db8538665216",
+  "roots": [
+   "curi",
+   "марс",
+   "прод",
+   "рабо",
+   "реко",
+   "уста"
+  ],
+  "queued_at": "2026-12-24T23:46:10+00:00",
   "checked": true
  }
 ]
