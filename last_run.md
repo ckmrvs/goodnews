@@ -1,20 +1,22 @@
-# Последний запуск — 24.12.2026 21:47 МСК
+# Последний запуск — 24.12.2026 22:16 МСК
 
-- собрано свежих новостей: 705
-- отсеяно: уже видели — 515, стоп-слово — 1, дубль — 8
-- дошло до оценки: 181
+- собрано свежих новостей: 910
+- отсеяно: уже видели — 560, стоп-слово — 4, дубль — 16
+- дошло до оценки: 330
 - модель: gemini-3.1-flash-lite, оценено 25
-- добавлено в очередь: 2
-- опубликовано: 1, осталось в запасе: 114
+- убрано повторов: 1
+  - Имплантат помог восстановить функции органов у парализованных крыс = Создан нейроимплантат для восстановления работы органов таза
+- добавлено в очередь: 5
+- опубликовано: 1, осталось в запасе: 116
 
 ## Что опубликовано
 
-- **В зоопарке Марокко впервые родился редкий гиацинтовый ара** (Africanews, животные) — категория «животные» по очереди
-- картинка: 640×360
+- **Художница превращает личные воспоминания в глубокие картины** (My Modern Met, культура) — категория «культура» — в предыдущих новостей не было
+- картинка: 1200×630
 
 ## Запас по категориям
 
-медицина — 35, общество — 28, животные — 13, наука — 11, космос — 10, технологии — 7, природа — 4, спорт — 3, культура — 2, дети — 1
+медицина — 37, общество — 27, животные — 13, наука — 13, космос — 10, технологии — 7, природа — 4, спорт — 3, дети — 1, культура — 1
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -38,6 +40,8 @@
 | 9 | В реку Хан в Сеуле вернулись евразийские выдры | природа | Good News Network |
 | 9 | На техасском ранчо нашли следы динозавра возрастом 98 млн лет | наука | Times of India |
 | 9 | Под Смоленском спасли подстреленного лебедя | животные | ТАСС |
+| 9 | Создан нейроимплантат для восстановления работы органов таза | медицина | ТАСС |
+| 9 | Во Франции ускорят доступ к новому лекарству от рака поджелудочной железы | медицина | France 24 |
 | 8 | ИИ нашел способ сделать идеальный бургер | технологии | Hi-Tech Mail |
 | 8 | В России начали применять новые методы лечения онкологии | медицина | ТАСС |
 | 8 | Квантовый датчик для навигации без GPS прошел испытания | технологии | Hi-Tech Mail |
@@ -58,8 +62,6 @@
 | 8 | Новый метод превращает организм пациента в фабрику по производству лекарств | медицина | Medical Xpress |
 | 8 | Найден способ лечения легочной гипертензии существующим лекарством | медицина | Medical Xpress |
 | 8 | Студентку наградили за помощь пострадавшим | общество | ТАСС |
-| 8 | Средиземноморская диета снижает риск диабета на 31% | медицина | Science Daily Здоровье |
-| 8 | Ученые нашли способ отслеживать состояние нейронов при болезни Паркинсона | медицина | Medical Xpress |
 
 </details>
 
@@ -67,31 +69,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 9 | Расстрелянного под Смоленском белого лебедя успешно прооперировали | ТАСС | Хорошая новость о спасении животного. |
-| 8 | Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmospher | Phys.org | Интересное научное открытие в космосе. |
-| 7 | Astronauts make Christmas Eve spacewalk to replace ISS cooling pump | Phys.org | Техническое достижение в космосе, работа астронавтов. |
-| 5 | Where's Santa? Follow his sleigh with US military's annual tracker | BBC | Милая традиция, но не является новостью, так как повторяется ежегодно. |
-| 5 | Епископ Дубинин поздравил российских католиков с Рождеством Христовым | ТАСС | Поздравление, протокольное событие. |
-| 5 | Friendships, fathers and sons – Caliban's Sydney-Hobart journey | ABC Australia | История о дружбе и спорте, но не является выдающимся событием. |
-| 4 | 1963 Bronx Zoo Exhibit Asked Visitors To Look at the “Most Dangerous Animal in the Wo | My Modern Met | Любопытный исторический факт, но не является новостью в классическом понимании. |
-| 4 | What keeps It’s a Wonderful Life sparkling, 80 years on? | ABC Australia | Аналитическая статья о старом фильме, не является новостью. |
-| 4 | The long and fraught road to rebooting Harry Potter | ABC Australia | Обсуждение культурного феномена, не является новостью. |
-| 4 | Почему ограбление банка в GTA VI в реальности пошло бы не по плану: мнение инженера | Hi-Tech Mail | Мнение эксперта, разбор игры, не является новостью. |
-| 3 | USA-made 'Brie'?: European producers slam US law targeting flagship food names | France 24 | Торговый спор, политика, экономика. |
-| 3 | Что может помешать развитию ИИ в 2027 году. Прогноз Дарио Амодеи | Hi-Tech Mail | Прогноз, мнение эксперта, не является свершившимся событием. |
-| 3 | Draper won't make injury comeback in Australia | BBC Sport | Спортивная новость, не является выдающимся событием. |
-| 3 | НФЛ. 16-я неделя. «Филадельфия» сыграет с «Хьюстоном», «Чикаго» против «Грин-Бэй» и д | Спортс.ру | Рядовое расписание спортивных матчей. |
-| 3 | How to take care of your mental health | Medical Xpress | Советы, инструкция, не является новостью. |
-| 3 | Россиян предупредили о рисках резкой смены режима в каникулы | Hi-Tech Mail | Предупреждение, совет, не является новостью. |
-| 3 | Tiger Woods faces key decision on PGA Tour future and leadership role | Times of India | Спортивная аналитика, не является новостью. |
-| 3 | Is Barrett the biggest signing in Prem history? | BBC Sport | Спортивная аналитика, не является новостью. |
-| 3 | Решетников возглавил набсовет ВТБ | ТАСС | Корпоративное назначение. |
-| 2 | Couple told to move caravan parked outside their flood-wrecked home | BBC Наука | Бытовая проблема, конфликт, негатив. |
-| 2 | Will she, won't she? Hasina's spokesperson contradicts party leader's claim of Dhaka  | Times of India | Политика, конфликт. |
-| 2 | Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters | Al Jazeera | Политика, протесты, насилие. |
-| 2 | Дюрэнт жестко ответил бывшим игрокам «Кливленда»: «Моей жизненной миссией было обгади | Спортс.ру | Скандал, конфликт, цитаты. |
-| 2 | Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border | Al Jazeera | Политика, военная угроза. |
-| 2 | Heavy snowfall, avalanches leave hundreds stranded in Ladakh; IAF evacuates over 200 | Times of India | Стихийное бедствие, люди в беде. |
+| 9 | Создан нейроимплантат, восстанавливающий работу органов таза у паралитиков | ТАСС | Важное медицинское достижение, помогающее людям с инвалидностью. |
+| 9 | France to get accelerated access to pancreatic cancer treatment Rasonque | France 24 | Хорошая новость о доступе к прорывному лечению рака. |
+| 8 | Nerve implant triggers urination in rats with spinal cord injuries | Medical Xpress | Медицинское исследование, дающее надежду людям с травмами спины. |
+| 7 | Custom protein scaffolds guide crystal growth with atomic precision | Phys.org | Интересное научное достижение с потенциалом для технологий. |
+| 7 | X-rays capture first atomic snapshot of key methane-making enzyme in its active state | Phys.org | Важное научное открытие, проливающее свет на процессы в природе. |
+| 6 | Christmas special time to keep Macanese culture alive for Sydney diaspora | ABC Australia | Трогательная история о сохранении культурных традиций. |
+| 5 | Astronauts spacewalk to fix International Space Station cooling equipment | Al Jazeera | Техническая новость о работе на МКС, но без значимого результата. |
+| 5 | В GTA 6 нашли рождественские пасхалки | Hi-Tech Mail | Любопытная деталь для фанатов видеоигр. |
+| 4 | Магия вместо технологий: почему сотрудники Кремниевой долины увлекаются эзотерикой | Hi-Tech Mail | Нейтральная аналитическая заметка о трендах в IT. |
+| 4 | 'A historic decision': Europe pushing for greater autonomy in space, less reliance on | Space.com | Геополитическая аналитика. |
+| 4 | Kent tenant faced curbs on girlfriend's visits; landlord must repay £2,900 | Times of India | Бытовой конфликт, решение суда. |
+| 3 | Christmas message reflects calls against injustice in Indonesia | ABC Australia | Религиозно-политическая повестка. |
+| 3 | PM asks ministers to list 10 key reforms, achievements of their ministries | Times of India | Корпоративный/правительственный анонс. |
+| 3 | «Локомотив» проиграл впервые за 4 матча – ЦСКА по буллитам. 18-летний Пустовой набрал | Спортс.ру | Рядовой спортивный результат, не является выдающимся событием. |
+| 3 | Saracens sign England and Lions prop Sinckler | BBC Sport | Рядовая новость о трансфере в спорте. |
+| 3 | Доля нормативных дорог опорной сети Херсонщины достигла показателя 2030 года | ТАСС | Отчет чиновника, канцелярит. |
+| 3 | Вьери об Эндрике в «Милане»: «Куда его ставить? Играть с Рамушем, который обошелся в  | Спортс.ру | Спортивные слухи и мнения. |
+| 3 | AI chatbots abandon safe medical advice when facing patient resistance | Medical Xpress | Предупреждение об опасности ИИ, не является хорошей новостью. |
+| 3 | Barry to remain with England as Ipswich move off | BBC Sport | Спортивная кадровая новость. |
+| 2 | Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding | Deutsche Welle | Политический конфликт, военная тематика. |
+| 2 | Украинский чиновник намеренно оставил энергообъекты Киева без защиты и стал миллионер | Лента.ру | Криминал, коррупция. |
+| 2 | Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects? | Al Jazeera | Международный конфликт, споры о ресурсах. |
+| 0 | Ученые направили минерализацию оксидов металлов заново сконструированными белками | N+1 | дубль другой новости |
+| 0 | Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted b | Space.com | дубль другой новости |
+| 0 | В России сделали заявление об Украине и перемирии | Лента.ру | дубль другой новости |
 
 </details>
 
@@ -99,34 +101,34 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Hi-Tech Mail | 50 | 215 | 59 | 13 |
-| ТАСС | 100 | 297 | 51 | 12 |
-| Times of India | 42 | 284 | 47 | 16 |
-| Phys.org | 30 | 140 | 47 | 6 |
-| Medical Xpress | 30 | 114 | 40 | 4 |
-| ABC Australia | 25 | 135 | 15 | 6 |
+| Hi-Tech Mail | 50 | 217 | 59 | 13 |
+| ТАСС | 100 | 299 | 52 | 12 |
+| Phys.org | 30 | 142 | 49 | 6 |
+| Times of India | 46 | 286 | 47 | 16 |
+| Medical Xpress | 30 | 116 | 41 | 4 |
+| ABC Australia | 25 | 137 | 15 | 6 |
 | Good News Network | 10 | 20 | 14 | 9 |
 | BBC Наука | 15 | 29 | 14 | 4 |
 | Mongabay | 32 | 36 | 14 | 5 |
 | Science Daily | 7 | 16 | 13 | 6 |
 | Naked Science | 20 | 33 | 12 | 3 |
-| Лента.ру | — | 262 | 12 | 3 |
-| Africanews | 43 | 62 | 8 | 3 |
+| Лента.ру | 200 | 264 | 12 | 3 |
+| Africanews | 42 | 62 | 8 | 3 |
+| France 24 | 24 | 76 | 7 | 1 |
 | NASA | 6 | 17 | 7 | 2 |
-| My Modern Met | 10 | 22 | 7 | 3 |
-| N+1 | 10 | 29 | 6 | 1 |
-| Al Jazeera | 25 | 158 | 6 | 1 |
-| France 24 | 24 | 75 | 6 | 1 |
-| Space.com | 15 | 32 | 6 | 2 |
-| BBC Sport | 37 | 199 | 6 | 3 |
+| My Modern Met | 10 | 22 | 7 | 4 |
+| N+1 | 10 | 30 | 6 | 1 |
+| Al Jazeera | 25 | 160 | 6 | 1 |
+| Space.com | 17 | 34 | 6 | 2 |
+| BBC Sport | 37 | 201 | 6 | 3 |
 | Science Daily Здоровье | 4 | 5 | 5 | 0 |
 | Smithsonian | 10 | 22 | 5 | 2 |
 | BBC | 24 | 76 | 4 | 1 |
 | CBC | 12 | 25 | 4 | 0 |
-| Спортс.ру | 20 | 288 | 4 | 3 |
+| Спортс.ру | 20 | 290 | 4 | 3 |
 | Good News Network Животные | 2 | 4 | 3 | 3 |
 | Reasons to be Cheerful | 3 | 5 | 2 | 0 |
-| Deutsche Welle | 23 | 61 | 2 | 0 |
+| Deutsche Welle | 23 | 62 | 2 | 0 |
 | ESA | 6 | 10 | 2 | 0 |
 | Good News Network Дети | 4 | 2 | 2 | 1 |
 | The Japan Times | 30 | 105 | 1 | 0 |
@@ -138,9 +140,3 @@
 | Open Culture | 3 | 4 | 0 | 0 |
 
 </details>
-
-## Ленты, которые не ответили
-
-Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.
-
-- Лента.ру (ConnectionError)

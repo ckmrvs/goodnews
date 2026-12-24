@@ -1071,29 +1071,6 @@
   "checked": true
  },
  {
-  "id": "https://tass.ru/obschestvo/28444531",
-  "title": "В Кузбассе восстановили отопление в домах почти 3 тыс. человек после аварии",
-  "title_ru": "В поселке Юрга-2 восстановили теплоснабжение для 3 тысяч жителей",
-  "post": "Подачу тепла возобновили после повреждения воздушной теплотрассы, которое ранее допустил водитель грузового автомобиля.",
-  "summary": "Ранее грузовой автомобиль повредил воздушную теплотрассу в поселке станции Юрга 2-я",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28444531",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "fcff6c393cb54b3a",
-  "roots": [
-   "восс",
-   "жите",
-   "посе",
-   "тепл",
-   "тыся"
-  ],
-  "queued_at": "2026-12-23T01:31:37+00:00",
-  "checked": true
- },
- {
   "id": "https://lenta.ru/news/2026/12/23/trizhdy-spasennogo-ot-kazni-muzhchinu-vypustili-na-volyu-posle-29-let-v-tyurme/",
   "title": "Трижды спасенного от казни мужчину выпустили на волю после 29 лет в тюрьме",
   "title_ru": "Трижды приговоренного к казни мужчину освободили после 29 лет в тюрьме",
@@ -2273,30 +2250,6 @@
   "checked": true
  },
  {
-  "id": "https://mymodernmet.com/?p=864754",
-  "title": "Artist Turns Personal Memories Into Paintings Exploring the Spiritual and Physical Worlds [Interview]",
-  "title_ru": "Художница превращает личные воспоминания в глубокие картины",
-  "post": "Художница из Майами использует холст как способ осмыслить прошлое и передать то, что скрыто от глаз. В своих работах она исследует связь между духовным и физическим мирами.",
-  "summary": "Artist Turns Personal Memories Into Paintings Exploring the Spiritual and Physical Worlds [Interview] For artist Natalie Galindo, painting offers a way to revisit the past, make sense of the present, and give form to what lies beyond what we can see. The Miami-based artist draws inspiration from personal photographs and family histories, translating these fragments of lived experience into expressive oil paintings. Characterized by vibrant color and gestural […]",
-  "image": "",
-  "link": "https://mymodernmet.com/natalie-galindo-expressive-paintings-interview/",
-  "source": "My Modern Met",
-  "lang": "en",
-  "category": "культура",
-  "score": 8.0,
-  "fingerprint": "78a96c40365ca551",
-  "roots": [
-   "восп",
-   "глуб",
-   "карт",
-   "личн",
-   "прев",
-   "худо"
-  ],
-  "queued_at": "2026-12-24T15:46:11+00:00",
-  "checked": true
- },
- {
   "id": "8Sn4L48k5g39PKUiaBzFU5",
   "title": "Earth glows like Christmas lights | Space photo of the day for Dec. 24, 2026",
   "title_ru": "Астронавт NASA запечатлел Землю, сияющую как новогодняя гирлянда",
@@ -2694,6 +2647,101 @@
    "хабб"
   ],
   "queued_at": "2026-12-24T18:47:03+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://tass.ru/nauka/28452005",
+  "title": "Создан нейроимплантат, восстанавливающий работу органов таза у паралитиков",
+  "title_ru": "Создан нейроимплантат для восстановления работы органов таза",
+  "post": "Разработка представляет собой гибкий нейроинтерфейс из 32 миниатюрных электродов. Устройство крепится на полимерной подложке и помогает восстановить контроль над функциями тазовых органов у людей с параличом.",
+  "summary": "Профессор Маллиарас и его коллеги создали гибкий нейроинтерфейс, представляющий собой набор из 32 миниатюрных электродов, прикрепленных к специальной полимерной подложке",
+  "image": "",
+  "link": "https://tass.ru/nauka/28452005",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "71463e494e7a72d5",
+  "roots": [
+   "восс",
+   "нейр",
+   "орга",
+   "рабо",
+   "созд"
+  ],
+  "queued_at": "2026-12-24T19:16:31+00:00",
+  "checked": true
+ },
+ {
+  "id": "e39f2746-ffc6-11f1-b7ed-176af685bf1e",
+  "title": "France to get accelerated access to pancreatic cancer treatment Rasonque",
+  "title_ru": "Во Франции ускорят доступ к новому лекарству от рака поджелудочной железы",
+  "post": "Препарат Rasonque стал первым значимым достижением в терапии рака поджелудочной железы за последние десятилетия. Благодаря договоренностям властей, французские пациенты получат ускоренный доступ к этому лекарству уже в ближайшее время.",
+  "summary": "US startup Revolution Medicines has agreed to speed up access in France to the pancreatic cancer treatment Rasonque, President Emmanuel Macron said Thursday. The drug, which marked the first significant breakthrough against pancreatic cancer in decades, could be available in the country as early as January.",
+  "image": "https://s.france24.com/media/display/39ef8806-ffbe-11f1-b085-c96e65c7c051/w:1024/p:16x9/Part-GTY-866755520-1-1-0.jpg",
+  "link": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque",
+  "source": "France 24",
+  "lang": "en",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "307d1e040b8dfbc2",
+  "roots": [
+   "дост",
+   "желе",
+   "лека",
+   "ново",
+   "подж",
+   "уско",
+   "фран"
+  ],
+  "queued_at": "2026-12-24T19:16:31+00:00",
+  "checked": true
+ },
+ {
+  "id": "news717258479",
+  "title": "Custom protein scaffolds guide crystal growth with atomic precision",
+  "title_ru": "Ученые научились управлять ростом кристаллов с помощью белков",
+  "post": "Исследователи научились программировать сборку неорганических материалов, создав белки, которые направляют рост минералов с атомной точностью. Это открывает новые возможности в создании высокотехнологичных материалов.",
+  "summary": "Researchers at the UW Medicine Institute for Protein Design have taken a major step toward programming the assembly of inorganic materials: They've created proteins that can guide the growth of minerals and do so with atomic-level precision.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/protein-scaffolds-hera.jpg",
+  "link": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "e9be327a4029d064",
+  "roots": [
+   "белк",
+   "крис",
+   "науч",
+   "помо",
+   "рост",
+   "упра"
+  ],
+  "queued_at": "2026-12-24T19:16:31+00:00",
+  "checked": true
+ },
+ {
+  "id": "news717326104",
+  "title": "X-rays capture first atomic snapshot of key methane-making enzyme in its active state",
+  "title_ru": "Ученые впервые сфотографировали фермент, производящий метан",
+  "post": "Ученые впервые получили детальный снимок фермента, который вырабатывает большую часть метана на планете. Это открытие стало результатом сорокалетних поисков и помогает лучше понять процессы, влияющие на состав атмосферы Земли.",
+  "summary": "After a search covering nearly four decades, researchers have captured the first snapshot of the active form of the microbial enzyme that makes most of the world's methane, which is a major component of natural gas, the second-most-used energy source in the U.S.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/x-rays-capture-first-a.jpg",
+  "link": "https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "9db5db98d6823e87",
+  "roots": [
+   "впер",
+   "мета",
+   "прои",
+   "сфот",
+   "ферм"
+  ],
+  "queued_at": "2026-12-24T19:16:31+00:00",
   "checked": true
  }
 ]
