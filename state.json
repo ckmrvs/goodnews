@@ -5056,7 +5056,16 @@
   "https://www.sports.ru/football/1117471863-prilozhenie-sportsa-skoro-obnovitsya-chto-izmenitsya.html",
   "https://www.bbc.co.uk/sport/football/articles/crlyy454l2dlo#1",
   "1cb5389303c3857d9df59ad313d13756",
-  "https://tass.ru/obschestvo/28450623"
+  "https://tass.ru/obschestvo/28450623",
+  "https://tass.ru/proisshestviya/28450819",
+  "https://tass.ru/obschestvo/28450779",
+  "75b44026-ff90-11f1-ae66-279184209ee8",
+  "9692e1b2-fdf6-11f1-ba4a-9b28dca8617f",
+  "db367bee-ff81-11f1-85e7-1dd064315972",
+  "https://timesofindia.indiatimes.com/city/delhi/sangam-vihar-crash-fresh-cctv-video-shows-man-caught-between-dtc-buss-front-wheels-child-and-other-victims-on-roadside-crushed-auto-overturned-e-rickshaw-paint-grim-picture/articleshow/137014053.cms",
+  "https://timesofindia.indiatimes.com/india/oh-siya-what-a-killer-year-the-crimes-that-read-like-fiction-in-2026/articleshow/137008614.cms",
+  "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o#1",
+  "https://www.sports.ru/football/1117494080-promes-obzhaluet-prigovor-v-verxovnom-sude-niderlandov-zayavili-ego-ad.html"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -5400,7 +5409,8 @@
   "1df4e6625534c785",
   "b20353639a84040f",
   "26cdba24db7b9169",
-  "628a61abc4f18a4e"
+  "628a61abc4f18a4e",
+  "7854d60419868ffd"
  ],
  "published": [
   {
@@ -7908,6 +7918,15 @@
    "score": 8.0,
    "category": "космос",
    "at": "2026-12-24T12:16:36+00:00"
+  },
+  {
+   "title": "Чтение книг помогает детям в Газе справляться со стрессом",
+   "post": "В секторе Газа запустили программу чтения для детей, которая помогает им отвлечься от переживаний и найти радость в книгах. Занятия дают ребятам возможность выразить свои эмоции и вернуться к обучению в безопасной обстановке.",
+   "link": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
+   "source": "Al Jazeera",
+   "score": 8.0,
+   "category": "дети",
+   "at": "2026-12-24T12:46:40+00:00"
   }
  ],
  "published_roots": [
@@ -10729,9 +10748,16 @@
    "грав",
    "сигн",
    "услы"
+  ],
+  [
+   "детя",
+   "помо",
+   "спра",
+   "стре",
+   "чтен"
   ]
  ],
- "last_category": "космос",
+ "last_category": "дети",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-23T20:31:45+00:00",
@@ -11095,7 +11121,8 @@
    },
    "Al Jazeera": {
     "seen": 34,
-    "good": 2
+    "good": 2,
+    "posted": 1
    },
    "BBC Sport": {
     "seen": 45,

@@ -543,29 +543,6 @@
   "checked": true
  },
  {
-  "id": "https://www.aljazeera.com/?t=1798047880",
-  "title": "‘He wants to tell stories again’: How reading sessions help Gaza children",
-  "title_ru": "Чтение книг помогает детям в Газе справляться со стрессом",
-  "post": "В секторе Газа запустили программу чтения для детей, которая помогает им отвлечься от переживаний и найти радость в книгах. Занятия дают ребятам возможность выразить свои эмоции и вернуться к обучению в безопасной обстановке.",
-  "summary": "Gaza reading campaing gives children space to express themselves, reconnect with learning and find moments of joy.",
-  "image": "",
-  "link": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
-  "source": "Al Jazeera",
-  "lang": "en",
-  "category": "дети",
-  "score": 8.0,
-  "fingerprint": "7854d60419868ffd",
-  "roots": [
-   "детя",
-   "помо",
-   "спра",
-   "стре",
-   "чтен"
-  ],
-  "queued_at": "2026-12-24T07:16:20+00:00",
-  "checked": true
- },
- {
   "id": "3a6057790a9cccfb9bde8620b41f7b10",
   "title": "Модель OpenAI спроектировала 64-битное процессорное ядро RISC-V",
   "title_ru": "ИИ спроектировал работающее процессорное ядро",

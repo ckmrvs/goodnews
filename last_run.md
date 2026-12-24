@@ -1,23 +1,20 @@
-# Последний запуск — 24.12.2026 15:16 МСК
+# Последний запуск — 24.12.2026 15:46 МСК
 
-- собрано свежих новостей: 879
-- отсеяно: уже видели — 536, стоп-слово — 7, дубль — 17
-- дошло до оценки: 319
-- модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 1 из 1
-- убрано повторов: 1
-  - Самое яркое суперлуние 2026 года = Луна будет на 16% ярче во время суперлуния в ночь на 24 декабря
-- добавлено в очередь: 6, протухло: 1
-- опубликовано: 1, осталось в запасе: 96
+- собрано свежих новостей: 884
+- отсеяно: уже видели — 534, стоп-слово — 9, дубль — 14
+- дошло до оценки: 327
+- модель: НЕ РАБОТАЕТ (gemini-3.1-flash-lite → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.5-flash-lite → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.8-flash → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-2.5-flash-lite → HTTP 404: This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the lates; gemini-2.5-flash → HTTP 404: This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fea. Доступны ключу: gemini-2.5-flash-preview-tts, gemini-flash-latest, gemini-flash-lite-latest, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-flash-lite-preview) — работал словарь
+- добавлено в очередь: 0
+- опубликовано: 1, осталось в запасе: 95
 
 ## Что опубликовано
 
-- **Астрономы услышали 100 новых сигналов гравитационных волн** (Space.com, космос) — категория «космос» по очереди
-- картинка: 1920×1080
+- **Чтение книг помогает детям в Газе справляться со стрессом** (Al Jazeera, дети) — категория «дети» по очереди
+- картинка: 1920×1440
 
 ## Запас по категориям
 
-медицина — 33, общество — 28, животные — 10, технологии — 7, наука — 6, космос — 4, природа — 3, дети — 2, спорт — 2, культура — 1
+медицина — 33, общество — 28, животные — 10, технологии — 7, наука — 6, космос — 4, природа — 3, спорт — 2, дети — 1, культура — 1
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -46,7 +43,6 @@
 | 8 | Женщина ищет владельцев старых рождественских фото, найденных в купленной камере | общество | Times of India |
 | 8 | Неймар пожертвовал 700 тысяч долларов пострадавшим от наводнений | общество | Лента.ру |
 | 8 | Выделены дополнительные средства на лекарства для редких заболеваний | медицина | ТАСС |
-| 8 | Чтение книг помогает детям в Газе справляться со стрессом | дети | Al Jazeera |
 | 8 | ИИ спроектировал работающее процессорное ядро | технологии | Hi-Tech Mail |
 | 8 | Жительница Индии открыла пекарню и обеспечила работой односельчан | общество | Times of India |
 | 8 | Медики спасли пациентку, перейдя реку по льду | медицина | ТАСС |
@@ -63,6 +59,7 @@
 | 8 | Новый метод превращает организм пациента в фабрику по производству лекарств | медицина | Medical Xpress |
 | 8 | Найден способ лечения легочной гипертензии существующим лекарством | медицина | Medical Xpress |
 | 8 | Студентку наградили за помощь пострадавшим | общество | ТАСС |
+| 8 | Средиземноморская диета снижает риск диабета на 31% | медицина | Science Daily Здоровье |
 
 </details>
 
@@ -70,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 9 | Создан штамм бактерий, превращающий отработанный пластик в витамины | ТАСС | Отличное научное открытие с практической пользой для экологии и медицины. |
-| 8 | Claude придумала бургер, который не разваливается | Hi-Tech Mail | Забавная и полезная история о применении ИИ для решения бытовой задачи. |
-| 7 | Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up  | Space.com | Красивое природное явление, которое радует людей по всему миру. |
-| 7 | В России есть источник света «ярче Солнца» | Hi-Tech Mail | Важное научное достижение, развитие технологий в России. |
-| 7 | 70-летний мужчина поймал редкую рыбу и установил новый рекорд | Лента.ру | История успеха и личного достижения, позитивная новость. |
-| 7 | Iran: Christmas traditions transcend religious boundaries in Tehran | Africanews | Трогательная история о том, как культурные традиции объединяют людей разных рели |
-| 5 | Human-made noise changes 80% of species studied, analysis finds | Mongabay | Научное исследование о влиянии шума на животных, любопытно, но не несет радостно |
-| 5 | Сотрудники "Синара-Девелопмент" удостоены федеральной премии имени Тихомирова | ТАСС | Корпоративная новость о награждении сотрудников, не представляет широкого интере |
-| 5 | The night sky is not your server farm | The Verge | Технологическая концепция, любопытно, но не является свершившимся событием. |
-| 5 | Инсайдер показал макеты iPhone 18, iPhone 18e и iPhone Air 2 | Hi-Tech Mail | Анонс будущих гаджетов, нейтральная новость. |
-| 5 | ДНР намерена отремонтировать не менее 800 км дорог в 2027 году | ТАСС | Планы по ремонту дорог, нейтральная новость о хозяйственной деятельности. |
-| 4 | Мы обновили приложение Спортса’‘ | Спортс.ру | Корпоративное обновление приложения, не является новостью для широкой аудитории. |
-| 3 | Triumph, heartache & towels - Welsh football's year | BBC Sport | Рядовой обзор спортивных событий года, не несет уникальной позитивной истории. |
-| 3 | Q&A: What happens when you stop drinking for Dry January? | Medical Xpress | Советы и рекомендации по здоровью, основанные на исследованиях, не являются ново |
-| 3 | A new way to read risk signals when energy markets are in turmoil | Phys.org | Аналитика энергетических рынков, узкоспециальная тема. |
-| 3 | Toyota car sales fall for tenth month as China slump worsens | The Japan Times | Статистика продаж компании, не является хорошей новостью. |
-| 3 | Take on BBC Sport's Christmas crossword | BBC Sport | Интерактив для читателей, не является новостью. |
-| 3 | Россиянам назвали главные ошибки при использовании электрообогревателя | Лента.ру | Инструкция по безопасности, не является новостью. |
-| 3 | Celtics rally past Blazers for 10th NBA win in row; Spurs, Hawks also win | Al Jazeera | Рядовой обзор результатов спортивных матчей. |
-| 3 | Who am I? Plus today's other quizzes | BBC Sport | Викторины и тесты, не являются новостями. |
-| 2 | Антон Сихарулидзе: «Костылева – очень талантливая спортсменка, не хотелось бы ее теря | Спортс.ру | Спортивные новости о трансферах и конфликтах не подходят для канала с хорошими н |
-| 2 | Bengaluru's gain, America's pain? Trump puts the hex on India's GCC gold rush | Times of India | Политическая аналитика и экономические прогнозы, не подходит для канала. |
-| 2 | Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance | Al Jazeera | Политический конфликт и военные альянсы, не подходит для канала. |
-| 2 | Агент Плотникова о будущем форварда: «Вариантов и предложений от руководства СКА нет. | Спортс.ру | Конфликт в спортивном клубе, негативная повестка. |
-| 2 | 'My way or highway' won't work: PM Modi on Rahul branding allies as 'gaddars' | Times of India | Политическая полемика, не подходит для канала. |
+| 4 | Для роботов создали искусственную кожу, способную уловить вес стикера | Hi-Tech Mail | плюсы: создал |
+| 4 | Цивилева вручила награды медикам и бойцам СВО | ТАСС | плюсы: вручил, наград |
+| 4 | В КБР в 2027 году дополнительно направят свыше 380 млн рублей на закупку лекарств | ТАСС | плюсы: лекарств |
+| 2 | Антон Сихарулидзе: «Колоссальная работа по взаимодействию с ISU, которую ФФККР продел | Спортс.ру | нейтрально |
+| 2 | Цены на газ в Европе рекордно упали | Лента.ру | плюсы: рекорд |
+| 2 | Gallium oxide detector achieves improved energy resolution | Phys.org | плюсы: improve |
+| 1 | Астрономы обнаружили первую спираль Эйнштейна | Naked Science | нейтрально |
+| 1 | How Joe Burrow's foundation is helping children across 10 US states | Times of India | нейтрально |
+| 1 | Higher triglyceride-glucose index linked to depression, anxiety in patients with lupu | Medical Xpress | нейтрально |
+| 0 | Wales flanker Botham signs new Cardiff contract | BBC Sport | нейтрально |
+| 0 | Sale of Meta smart glasses banned in Netherlands | BBC | нейтрально |
+| 0 | Govt mulls easing pilot notice periods, relaxing international flying rules: Report | Times of India | нейтрально |
+| 0 | Gut bacteria linked to cognitive function in Okinawa's older adults | Medical Xpress | нейтрально |
+| 0 | From Jamaica to Thailand: How reggae found a home in Buddhist culture | Africanews | нейтрально |
+| 0 | Quiz: Can you guess our EFL festive footballers XI? | BBC Sport | нейтрально |
+| 0 | Число вымышленных ссылок в научных работах за 2025 год оценили в 128 тысяч: основным  | Naked Science | нейтрально |
+| 0 | Ukrainians relieved as 48-hour Christmas ceasefire begins | BBC | нейтрально |
+| 0 | В Красной Поляне нашелся шпион с боеприпасами | Лента.ру | нейтрально |
+| 0 | New annealing method enables low-loss scaling of perovskite solar modules | Phys.org | нейтрально |
+| 0 | India vs Sri Lanka LIVE: Second T20 cricket international | Al Jazeera | нейтрально |
+| -0 | Фетисов о финале ОИ-2018: «Поражение России было бы позорищем. Гусев сотворил чудо, с | Спортс.ру | скучное: шайб |
+| -2 | Turkiye begins transfer of Russian S-400 missile systems | Al Jazeera | минусы: sanction |
+| -2 | Китайские компании планируют купить более 2 млн ИИ-ускорителей Intel | Hi-Tech Mail | минусы: ограничен |
+| -2 | Факел Ямал  Кузбасс: смотреть онлайн прямую трансляцию матча, 24.12.2026 | Спортс.ру | скучное: тур чемпионат |
+| -3 | Germany: Teenager 'trainsurfs' from Hamburg to Hanover | Deutsche Welle | минусы: arrest, warn |
 
 </details>
 
@@ -115,21 +112,21 @@
 | Science Daily | 3 | 12 | 10 | 6 |
 | Naked Science | 20 | 28 | 9 | 1 |
 | NASA | 7 | 17 | 7 | 2 |
-| Al Jazeera | 25 | 137 | 6 | 0 |
-| BBC Sport | 36 | 174 | 6 | 2 |
+| Al Jazeera | 25 | 137 | 6 | 1 |
+| BBC Sport | 38 | 174 | 6 | 2 |
 | N+1 | 10 | 21 | 5 | 1 |
 | France 24 | 24 | 64 | 5 | 1 |
-| Africanews | 29 | 48 | 5 | 0 |
+| Africanews | 30 | 48 | 5 | 0 |
 | Smithsonian | 10 | 22 | 5 | 2 |
 | My Modern Met | 10 | 19 | 5 | 3 |
 | CBC | 13 | 25 | 4 | 0 |
 | Science Daily Здоровье | 2 | 4 | 4 | 0 |
 | Space.com | 9 | 26 | 4 | 2 |
-| BBC | 25 | 65 | 3 | 0 |
+| BBC | 26 | 65 | 3 | 0 |
 | Good News Network Животные | 2 | 4 | 3 | 3 |
 | Спортс.ру | 20 | 260 | 3 | 3 |
 | Reasons to be Cheerful | 3 | 5 | 2 | 0 |
-| Deutsche Welle | 20 | 55 | 2 | 0 |
+| Deutsche Welle | 21 | 55 | 2 | 0 |
 | ESA | 7 | 10 | 2 | 0 |
 | Good News Network Дети | 3 | 2 | 2 | 1 |
 | The Japan Times | 30 | 105 | 1 | 0 |
