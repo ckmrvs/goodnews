@@ -2021,31 +2021,6 @@
   "checked": true
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=244856",
-  "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
-  "title_ru": "Родившиеся раньше срока близнецы впервые встретили Рождество дома",
-  "post": "Братья появились на свет на четыре месяца раньше срока и весили чуть больше 700 граммов каждый. Меньшему из них потребовалось полтора года в отделении интенсивной терапии, прежде чем он смог наконец отправиться домой к семье.",
-  "summary": "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each. After a 509-day NICU stay for Cooper, the Katy, Texas, brothers are spending their first Christmas together under one roof with their family. The boys arrived on Dec. 27, 2024, at 23 weeks and 4 days by emergency C-section, […] The post Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "дети",
-  "score": 10.0,
-  "fingerprint": "a80d5e53c0e38b6f",
-  "roots": [
-   "близ",
-   "впер",
-   "встр",
-   "рань",
-   "роди",
-   "рожд",
-   "срок"
-  ],
-  "queued_at": "2026-12-24T13:16:19+00:00",
-  "checked": true
- },
- {
   "id": "https://naked-science.ru/?p=1236932",
   "title": "Археологи обнаружили в китайской пустыне 243 километра средневековых оросительных каналов",
   "title_ru": "В китайской пустыне нашли 243 километра древних каналов",
@@ -2552,6 +2527,30 @@
    "сеул"
   ],
   "queued_at": "2026-12-24T16:46:09+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/24/poymavshaya-ogromnuyu-rybu-13-letnyaya-devochka-pobila-dva-mirovyh-rekorda/",
+  "title": "Поймавшая огромную рыбу 13-летняя девочка побила два мировых рекорда",
+  "title_ru": "13-летняя девочка побила два мировых рекорда по рыбалке",
+  "post": "Тринадцатилетняя рыбачка установила сразу два мировых рекорда, выловив гигантскую рыбу. Это достижение стало ярким примером упорства и мастерства в юном возрасте.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/24/14/20261224145050473/pic_ac3d7c54fa451f823294690c7b4ab839.jpg",
+  "link": "https://lenta.ru/news/2026/12/24/poymavshaya-ogromnuyu-rybu-13-letnyaya-devochka-pobila-dva-mirovyh-rekorda/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "4a1d64f75ab2b49d",
+  "roots": [
+   "дево",
+   "летн",
+   "миро",
+   "поби",
+   "реко",
+   "рыба"
+  ],
+  "queued_at": "2026-12-24T17:16:08+00:00",
   "checked": true
  }
 ]

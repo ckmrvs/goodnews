@@ -5298,7 +5298,34 @@
   "849a5ada-ffae-11f1-8278-bd805fd4ae78",
   "http://www.africanews.com/2026/12/24/libya-restarts-key-oil-pipeline-shuttered-by-militia/",
   "news717332041",
-  "https://www.sports.ru/hockey/1117491898-fonbet-chempionat-kxl-lada-protiv-avtomobilista-lokomotiv-primet-czska.html"
+  "https://www.sports.ru/hockey/1117491898-fonbet-chempionat-kxl-lada-protiv-avtomobilista-lokomotiv-primet-czska.html",
+  "https://lenta.ru/news/2026/12/24/stalo-izvestno-o-smerti-sestry-korolya-saudovskoy-aravii/",
+  "https://www.sports.ru/football/1117495589-kanchelskis-o-prigovore-promesa-mnogie-nachnut-zloradstvovat-govorit-k.html",
+  "https://www.sports.ru/football/1117495675-dzyuba-o-transfere-v-zenit-ya-otkazyvalsya-kak-poryadochnyj-spartakove.html",
+  "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do#1",
+  "https://www.bbc.co.uk/news/articles/c65yyrjn18vno#0",
+  "4557efdefe9a3231e8236c175dca65a2",
+  "https://tass.ru/obschestvo/28451787",
+  "https://timesofindia.indiatimes.com/world/us/i-will-destroy-you-cia-chief-john-ratcliffe-clashes-with-trump-housing-official-in-heated-mar-a-lago-exchange/articleshow/137022585.cms",
+  "https://lenta.ru/news/2026/12/24/poymavshaya-ogromnuyu-rybu-13-letnyaya-devochka-pobila-dva-mirovyh-rekorda/",
+  "news717335041",
+  "https://www.aljazeera.com/?t=1798126975",
+  "023d8274-ffbd-11f1-a9c8-d5a64744b35b",
+  "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/",
+  "news717333841",
+  "https://www.sports.ru/basketball/1117476146-nyu-jork-san-antonio-vo-skolko-i-gde-smotret-translyacziyu-matcha-nba-.html",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o#1",
+  "5b6393819645942f632cf1afc25ce508",
+  "https://tass.ru/mezhdunarodnaya-panorama/28451631",
+  "https://timesofindia.indiatimes.com/india/government-begins-consultation-to-frame-ai-regulations-in-india-seeks-public-comments-by-january-31/articleshow/137022295.cms",
+  "https://lenta.ru/news/2026/12/24/stas-yarushin-izvinilsya-pered-zvezdoy-kvn-iz-za-ee-docheri/",
+  "news717335545",
+  "bcd29a32-ffba-11f1-981b-276f6df0008d",
+  "news717332941",
+  "https://www.sports.ru/hockey/1117495641-nikitin-provodit-800-j-match-v-kxl-v-kachestve-trenera-protiv-lokomoti.html",
+  "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o#5",
+  "7837a4bdc2d01ef5a9e28e576e80adbf",
+  "https://tass.ru/obschestvo/28451771"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -5651,7 +5678,8 @@
   "b06faaa1b6718afc",
   "ba7d809cc86ff4ec",
   "b22024454ba3fe05",
-  "e31a51fd1a9bc11c"
+  "e31a51fd1a9bc11c",
+  "a80d5e53c0e38b6f"
  ],
  "published": [
   {
@@ -8240,6 +8268,15 @@
    "score": 9.0,
    "category": "космос",
    "at": "2026-12-24T16:46:13+00:00"
+  },
+  {
+   "title": "Родившиеся раньше срока близнецы впервые встретили Рождество дома",
+   "post": "Братья появились на свет на четыре месяца раньше срока и весили чуть больше 700 граммов каждый. Меньшему из них потребовалось полтора года в отделении интенсивной терапии, прежде чем он смог наконец отправиться домой к семье.",
+   "link": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+   "source": "Good News Network",
+   "score": 10.0,
+   "category": "дети",
+   "at": "2026-12-24T17:16:12+00:00"
   }
  ],
  "published_roots": [
@@ -11126,9 +11163,18 @@
    "обна",
    "спир",
    "эйнш"
+  ],
+  [
+   "близ",
+   "впер",
+   "встр",
+   "рань",
+   "роди",
+   "рожд",
+   "срок"
   ]
  ],
- "last_category": "космос",
+ "last_category": "дети",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-24T15:46:11+00:00",
@@ -11138,29 +11184,29 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-24T16:46:09+00:00",
-  "Лента.ру": "2026-12-24T16:46:09+00:00",
-  "Hi-Tech Mail": "2026-12-24T16:46:09+00:00",
-  "Спортс.ру": "2026-12-24T16:46:09+00:00",
+  "ТАСС": "2026-12-24T17:16:08+00:00",
+  "Лента.ру": "2026-12-24T17:16:08+00:00",
+  "Hi-Tech Mail": "2026-12-24T17:16:08+00:00",
+  "Спортс.ру": "2026-12-24T17:16:08+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
-  "France 24": "2026-12-24T16:46:09+00:00",
-  "Times of India": "2026-12-24T16:46:09+00:00",
-  "Phys.org": "2026-12-24T16:46:09+00:00",
-  "Medical Xpress": "2026-12-24T16:46:09+00:00",
+  "France 24": "2026-12-24T17:16:08+00:00",
+  "Times of India": "2026-12-24T17:16:08+00:00",
+  "Phys.org": "2026-12-24T17:16:08+00:00",
+  "Medical Xpress": "2026-12-24T17:16:08+00:00",
   "Naked Science": "2026-12-24T15:17:05+00:00",
   "Good News Network": "2026-12-24T16:46:09+00:00",
-  "BBC": "2026-12-24T16:16:22+00:00",
+  "BBC": "2026-12-24T17:16:08+00:00",
   "BBC Наука": "2026-12-24T15:17:05+00:00",
-  "Al Jazeera": "2026-12-24T16:46:09+00:00",
+  "Al Jazeera": "2026-12-24T17:16:08+00:00",
   "Deutsche Welle": "2026-12-24T16:16:22+00:00",
-  "BBC Sport": "2026-12-24T16:46:09+00:00",
+  "BBC Sport": "2026-12-24T17:16:08+00:00",
   "N+1": "2026-12-24T16:46:09+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
   "ABC Australia": "2026-12-24T13:16:19+00:00",
   "The Japan Times": "2026-12-24T12:16:30+00:00",
-  "Africanews": "2026-12-24T16:46:09+00:00",
+  "Africanews": "2026-12-24T17:16:08+00:00",
   "Science Daily": "2026-12-23T19:01:48+00:00",
   "NASA": "2026-12-24T11:16:13+00:00",
   "Space.com": "2026-12-24T16:16:22+00:00",
@@ -11476,41 +11522,41 @@
   },
   "2026-12-24": {
    "Hi-Tech Mail": {
-    "seen": 64,
+    "seen": 67,
     "good": 17,
     "posted": 5
    },
    "Times of India": {
-    "seen": 104,
+    "seen": 106,
     "good": 22,
     "posted": 6
    },
    "ТАСС": {
-    "seen": 110,
+    "seen": 113,
     "good": 15,
     "posted": 5
    },
    "Al Jazeera": {
-    "seen": 48,
+    "seen": 49,
     "good": 2,
     "posted": 1
    },
    "BBC Sport": {
-    "seen": 61,
+    "seen": 64,
     "good": 3,
     "posted": 2
    },
    "Medical Xpress": {
-    "seen": 16,
+    "seen": 18,
     "posted": 1,
-    "good": 5
+    "good": 6
    },
    "Спортс.ру": {
-    "seen": 98,
+    "seen": 101,
     "good": 1
    },
    "BBC": {
-    "seen": 21,
+    "seen": 22,
     "good": 2,
     "posted": 1
    },
@@ -11520,7 +11566,7 @@
     "posted": 2
    },
    "Phys.org": {
-    "seen": 20,
+    "seen": 22,
     "posted": 1,
     "good": 3
    },
@@ -11529,9 +11575,9 @@
     "good": 1
    },
    "Лента.ру": {
-    "seen": 98,
+    "seen": 100,
     "posted": 1,
-    "good": 3
+    "good": 4
    },
    "The Japan Times": {
     "seen": 33
@@ -11545,7 +11591,7 @@
     "seen": 12
    },
    "France 24": {
-    "seen": 17
+    "seen": 19
    },
    "BBC Наука": {
     "seen": 8,
@@ -11553,7 +11599,7 @@
     "posted": 1
    },
    "Good News Network": {
-    "posted": 1,
+    "posted": 2,
     "seen": 4,
     "good": 3
    },
@@ -11571,7 +11617,7 @@
     "posted": 1
    },
    "Africanews": {
-    "seen": 18,
+    "seen": 19,
     "good": 5,
     "posted": 2
    },
@@ -11596,7 +11642,6 @@
   }
  },
  "retries": {
-  "news717151098": 1,
-  "https://lenta.ru/news/2026/12/24/poymavshaya-ogromnuyu-rybu-13-letnyaya-devochka-pobila-dva-mirovyh-rekorda/": 1
+  "news717151098": 1
  }
 }
