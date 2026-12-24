@@ -4440,7 +4440,33 @@
   "https://www.japantimes.co.jp/article/650703/",
   "https://timesofindia.indiatimes.com/sports/cricket/news/new-world-record-for-india-keralas-sajana-sajeevan-creates-cricket-history-with-nine-maiden-overs/articleshow/137000174.cms",
   "https://tass.ru/obschestvo/28448749",
-  "https://lenta.ru/news/2026/12/24/46-letnyaya-biznesvumen-v-bikini-pohvastalas-rezultatom-plastiki-grudi/"
+  "https://lenta.ru/news/2026/12/24/46-letnyaya-biznesvumen-v-bikini-pohvastalas-rezultatom-plastiki-grudi/",
+  "https://tass.ru/mezhdunarodnaya-panorama/28448825",
+  "8755a90c-ff34-11f1-8fc5-05012aa53e57",
+  "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo#0",
+  "https://www.sports.ru/hockey/1117491414-kozhevnikov-o-xartli-v-shanxae-otlichno-uvidim-ego-realnyj-uroven.html",
+  "https://tass.ru/armiya-i-opk/28448771",
+  "https://timesofindia.indiatimes.com/business/international-business/oil-prices-continue-to-fall-as-trump-rules-out-immediate-military-action-against-iran/articleshow/137000594.cms",
+  "https://www.japantimes.co.jp/article/650714/",
+  "https://lenta.ru/news/2026/12/24/v-ssha-nazvali-oshibku-nato-v-otnoshenii-rossii/",
+  "https://www.abc.net.au/news/2026-12-24/us-trade-panel-recommends-increasing-tariffs-on-australian-lamb/107534178",
+  "https://www.sports.ru/hockey/1117491319-vladislav-tretyak-v-rossii-bylo-146-katkov-kogda-ya-prishel-v-fxr.html",
+  "https://tass.ru/obschestvo/28448781",
+  "https://timesofindia.indiatimes.com/world/us/trump-praises-air-india-for-buying-boeing-aircraft-as-airline-upgrades-mumbai-new-york-flights/articleshow/137000540.cms",
+  "https://www.japantimes.co.jp/article/650713/",
+  "https://lenta.ru/news/2026/12/24/long-nato-v-bolshoy-bede-professor-rasskazal-o-pugayuschem-evropeytsev-ishode-spetsoperatsii/",
+  "https://www.abc.net.au/news/2026-12-24/melbourne-university-dental-clinic-data-breach-victoria/107534284",
+  "https://www.sports.ru/basketball/1117475930-klippers-golden-stejt-smotret-onlajn-pryamuyu-translyacziyu-matcha-24-.html",
+  "https://tass.ru/armiya-i-opk/28448779",
+  "https://timesofindia.indiatimes.com/world/rest-of-world/new-zealand-farming-company-won-right-to-add-a-gate-on-neighbours-tree-lined-driveway-and-remove-a-native-tree-court-awarded-15000-in-damages/articleshow/136982960.cms",
+  "https://www.japantimes.co.jp/article/650712/",
+  "https://lenta.ru/news/2026/12/24/biolog-dala-sovet-po-bystroy-razmorozke-produktov-k-novogodnemu-stolu/",
+  "https://www.abc.net.au/news/2026-12-24/victoria-parliament-passes-adult-crime-adult-time-laws/107534420",
+  "https://tass.ru/obschestvo/28448783",
+  "https://timesofindia.indiatimes.com/city/noida/noida-workers-unrest-hc-gives-all-7-jailed-activists-bail/articleshow/136995276.cms",
+  "https://www.japantimes.co.jp/article/650711/",
+  "https://lenta.ru/news/2026/12/24/putin-soberet-zasedanie-soveta-o-sohranenii-istoriko-kulturnogo-naslediya/",
+  "https://tass.ru/obschestvo/28448785"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -4764,7 +4790,8 @@
   "07c7f02665294e09",
   "8d0d1842edd8c9c2",
   "9033166c911df7ea",
-  "0e3b0d24a3cc7d63"
+  "0e3b0d24a3cc7d63",
+  "6f8368fd5a2cad27"
  ],
  "published": [
   {
@@ -7092,6 +7119,15 @@
    "score": 8.0,
    "category": "космос",
    "at": "2026-12-24T02:02:10+00:00"
+  },
+  {
+   "title": "Дети на ферме попросили у Санты дождь вместо игрушек",
+   "post": "Вместо привычных игрушек на Рождество три сестры из отдаленного региона Австралии попросили у Санты дождь. Семья живет на ферме, где из-за засухи остро не хватает воды, поэтому дети мечтают о спасении природы для своего дома.",
+   "link": "https://www.abc.net.au/news/2026-12-24/rain-tops-christmas-wish-list-pilbara-cattle-statiom/107527858",
+   "source": "ABC Australia",
+   "score": 7.0,
+   "category": "дети",
+   "at": "2026-12-24T02:31:34+00:00"
   }
  ],
  "published_roots": [
@@ -9767,9 +9803,17 @@
    "разг",
    "тайн",
    "тума"
+  ],
+  [
+   "вмес",
+   "дожд",
+   "игру",
+   "попр",
+   "сант",
+   "ферм"
   ]
  ],
- "last_category": "космос",
+ "last_category": "дети",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-23T20:31:45+00:00",
@@ -9779,28 +9823,28 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-23T09:32:44+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-24T02:02:03+00:00",
-  "Лента.ру": "2026-12-24T02:02:03+00:00",
+  "ТАСС": "2026-12-24T02:31:30+00:00",
+  "Лента.ру": "2026-12-24T02:31:30+00:00",
   "Hi-Tech Mail": "2026-12-24T02:02:03+00:00",
-  "Спортс.ру": "2026-12-24T02:02:03+00:00",
+  "Спортс.ру": "2026-12-24T02:31:30+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
-  "France 24": "2026-12-23T21:31:27+00:00",
-  "Times of India": "2026-12-24T02:02:03+00:00",
+  "France 24": "2026-12-24T02:31:30+00:00",
+  "Times of India": "2026-12-24T02:31:30+00:00",
   "Phys.org": "2026-12-24T00:02:35+00:00",
   "Medical Xpress": "2026-12-24T00:02:35+00:00",
   "Naked Science": "2026-12-23T15:02:02+00:00",
   "Good News Network": "2026-12-23T20:01:49+00:00",
   "BBC": "2026-12-24T02:02:03+00:00",
-  "BBC Наука": "2026-12-23T22:01:40+00:00",
+  "BBC Наука": "2026-12-24T02:31:30+00:00",
   "Al Jazeera": "2026-12-24T02:02:03+00:00",
   "Deutsche Welle": "2026-12-24T01:31:29+00:00",
   "BBC Sport": "2026-12-24T01:01:39+00:00",
   "N+1": "2026-12-23T16:46:16+00:00",
   "CBC": "2026-12-23T23:01:44+00:00",
-  "ABC Australia": "2026-12-24T02:02:03+00:00",
-  "The Japan Times": "2026-12-24T02:02:03+00:00",
+  "ABC Australia": "2026-12-24T02:31:30+00:00",
+  "The Japan Times": "2026-12-24T02:31:30+00:00",
   "Africanews": "2026-12-23T23:31:34+00:00",
   "Science Daily": "2026-12-23T19:01:48+00:00",
   "NASA": "2026-12-24T00:31:48+00:00",
@@ -10122,11 +10166,11 @@
     "posted": 2
    },
    "Times of India": {
-    "seen": 16,
+    "seen": 20,
     "good": 3
    },
    "ТАСС": {
-    "seen": 16,
+    "seen": 21,
     "good": 3,
     "posted": 1
    },
@@ -10143,14 +10187,15 @@
     "seen": 2
    },
    "Спортс.ру": {
-    "seen": 10
+    "seen": 13
    },
    "BBC": {
     "seen": 6
    },
    "ABC Australia": {
-    "seen": 14,
-    "good": 2
+    "seen": 17,
+    "good": 2,
+    "posted": 1
    },
    "Phys.org": {
     "seen": 2
@@ -10159,17 +10204,24 @@
     "seen": 1
    },
    "Лента.ру": {
-    "seen": 14,
+    "seen": 18,
     "posted": 1
    },
    "The Japan Times": {
-    "seen": 8
+    "seen": 12
    },
    "Mongabay": {
     "seen": 1
    },
    "Deutsche Welle": {
     "seen": 1
+   },
+   "France 24": {
+    "seen": 1
+   },
+   "BBC Наука": {
+    "seen": 1,
+    "good": 1
    }
   }
  },
