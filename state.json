@@ -5595,7 +5595,32 @@
   "https://tass.ru/obschestvo/28452175",
   "https://lenta.ru/news/2026/12/25/nazvano-chislo-ostavshihsya-bez-tepla-domov-v-kieve/",
   "https://www.bbc.co.uk/news/articles/cr200g58l81yo#1",
-  "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo#2"
+  "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo#2",
+  "https://www.sports.ru/hockey/1117496850-orexovskij-o-matche-s-shanxaem-zdorovo-kogda-komanda-vyigryvaet-osoben.html",
+  "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo#0",
+  "https://www.aljazeera.com/?t=1798121921",
+  "https://www.abc.net.au/news/2026-12-25/christmas-weather-wrap/107536434",
+  "1ef9a9d1418ea7eb652ef6dee302647c",
+  "https://timesofindia.indiatimes.com/india/reports-of-blockade-false-says-lakshadweep-administration/articleshow/137029614.cms",
+  "https://tass.ru/obschestvo/28452189",
+  "https://lenta.ru/news/2026/12/25/poyavilis-podrobnosti-o-novogodney-eli-v-kabinete-putina/",
+  "https://www.bbc.co.uk/news/articles/c96228krg7leo#3",
+  "https://www.sports.ru/football/1117496865-dzyuba-ob-interese-tottenxema-zenit-obrubil-srazu-medvedev-i-miller-sk.html",
+  "922bc798665c62fe818f195992f7470e",
+  "https://timesofindia.indiatimes.com/world/us/lots-of-problems-trump-to-sign-ai-chip-bill-despite-warning-of-trade-fallout-with-china/articleshow/137027268.cms",
+  "https://tass.ru/mezhdunarodnaya-panorama/28452205",
+  "https://lenta.ru/news/2026/12/25/v-germanii-predskazali-porazhenie-mertsa-na-novyh-vyborah-iz-za-ukrainy/",
+  "https://www.sports.ru/basketball/1117496801-kendrik-perkins-kogda-lebron-igraet-protiv-byvshej-komandy-on-vyxodit-.html",
+  "dbb5180a6e980338e3561d779d03c39f",
+  "https://timesofindia.indiatimes.com/world/us/a-california-tenant-installed-air-conditioners-a-water-filter-and-a-generator-at-his-rented-home-then-agreed-to-leave-under-a-15000-settlement-appeals-judges-have-now-revived-his-claims-for-unpaid-money/articleshow/136980112.cms",
+  "https://tass.ru/obschestvo/28452199",
+  "https://lenta.ru/news/2026/12/25/minoborony-britanii-razreshilo-santa-klausu-proletet-nad-voennymi-bazami/",
+  "https://www.sports.ru/football/1117496790-otecz-leau-zayavil-chto-rafael-podal-protiv-nego-isk-iz-za-propazhi-2-.html",
+  "f38fb63cf23ecdb459e86f32d9012dc1",
+  "https://timesofindia.indiatimes.com/life-style/people/at-64-indian-bts-fan-meena-went-viral-for-leading-a-chant-on-a-singapore-bound-flight-then-attended-her-first-bts-concert-wearing-a-custom-saree-featuring-all-seven-members-with-her-daughter-by-her-side/articleshow/136940149.cms",
+  "https://tass.ru/obschestvo/28452197",
+  "https://lenta.ru/news/2026/12/25/rossiyanam-rasskazali-o-pogode-v-novogodnyuyu-noch/",
+  "https://www.sports.ru/figure-skating/1117496627-nikita-volodin-bojkova-i-kozlovskij-xoroshij-primer-togo-chto-ultra-si.html"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -5959,7 +5984,8 @@
   "4a1d64f75ab2b49d",
   "d86fb6f1381e0c8f",
   "550911a40ef9f472",
-  "1cc6195f06c6ac7d"
+  "1cc6195f06c6ac7d",
+  "8fe2ff4c7a483661"
  ],
  "published": [
   {
@@ -8647,6 +8673,15 @@
    "score": 10.0,
    "category": "общество",
    "at": "2026-12-24T22:16:13+00:00"
+  },
+  {
+   "title": "Шотландский ученый встречает Рождество на острове с 100 миллионами крабов",
+   "post": "Исследовательница проводит праздник за работой на острове Рождества. Она изучает местную экосистему и уникальное явление ежегодной миграции миллионов ракообразных.",
+   "link": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Наука",
+   "score": 8.0,
+   "category": "животные",
+   "at": "2026-12-24T22:46:51+00:00"
   }
  ],
  "published_roots": [
@@ -11615,9 +11650,17 @@
    "пауэ",
    "побе",
    "спор"
+  ],
+  [
+   "встр",
+   "краб",
+   "милл",
+   "остр",
+   "рожд",
+   "шотл"
   ]
  ],
- "last_category": "общество",
+ "last_category": "животные",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-24T20:16:20+00:00",
@@ -11627,27 +11670,27 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-24T22:16:06+00:00",
-  "Лента.ру": "2026-12-24T22:16:06+00:00",
-  "Hi-Tech Mail": "2026-12-24T22:16:06+00:00",
-  "Спортс.ру": "2026-12-24T22:16:06+00:00",
+  "ТАСС": "2026-12-24T22:46:47+00:00",
+  "Лента.ру": "2026-12-24T22:46:47+00:00",
+  "Hi-Tech Mail": "2026-12-24T22:46:47+00:00",
+  "Спортс.ру": "2026-12-24T22:46:47+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-24T22:16:06+00:00",
-  "Times of India": "2026-12-24T22:16:06+00:00",
+  "Times of India": "2026-12-24T22:46:47+00:00",
   "Phys.org": "2026-12-24T20:46:28+00:00",
   "Medical Xpress": "2026-12-24T20:46:28+00:00",
   "Naked Science": "2026-12-24T15:17:05+00:00",
   "Good News Network": "2026-12-24T20:16:20+00:00",
   "BBC": "2026-12-24T22:16:06+00:00",
-  "BBC Наука": "2026-12-24T22:16:06+00:00",
-  "Al Jazeera": "2026-12-24T21:46:17+00:00",
+  "BBC Наука": "2026-12-24T22:46:47+00:00",
+  "Al Jazeera": "2026-12-24T22:46:47+00:00",
   "Deutsche Welle": "2026-12-24T21:46:17+00:00",
-  "BBC Sport": "2026-12-24T22:16:06+00:00",
+  "BBC Sport": "2026-12-24T22:46:47+00:00",
   "N+1": "2026-12-24T19:16:31+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
-  "ABC Australia": "2026-12-24T21:46:17+00:00",
+  "ABC Australia": "2026-12-24T22:46:47+00:00",
   "The Japan Times": "2026-12-24T12:16:30+00:00",
   "Africanews": "2026-12-24T18:16:13+00:00",
   "Science Daily": "2026-12-24T18:16:13+00:00",
@@ -11966,27 +12009,27 @@
   },
   "2026-12-24": {
    "Hi-Tech Mail": {
-    "seen": 96,
-    "good": 22,
+    "seen": 100,
+    "good": 23,
     "posted": 5
    },
    "Times of India": {
-    "seen": 132,
-    "good": 26,
+    "seen": 136,
+    "good": 27,
     "posted": 6
    },
    "ТАСС": {
-    "seen": 141,
+    "seen": 145,
     "good": 22,
     "posted": 5
    },
    "Al Jazeera": {
-    "seen": 63,
+    "seen": 64,
     "good": 2,
     "posted": 1
    },
    "BBC Sport": {
-    "seen": 90,
+    "seen": 91,
     "good": 3,
     "posted": 2
    },
@@ -11996,7 +12039,7 @@
     "good": 7
    },
    "Спортс.ру": {
-    "seen": 127,
+    "seen": 132,
     "good": 1
    },
    "BBC": {
@@ -12005,7 +12048,7 @@
     "posted": 1
    },
    "ABC Australia": {
-    "seen": 55,
+    "seen": 56,
     "good": 5,
     "posted": 2
    },
@@ -12019,7 +12062,7 @@
     "good": 1
    },
    "Лента.ру": {
-    "seen": 123,
+    "seen": 127,
     "posted": 3,
     "good": 4
    },
@@ -12039,9 +12082,9 @@
     "good": 2
    },
    "BBC Наука": {
-    "seen": 16,
-    "good": 6,
-    "posted": 1
+    "seen": 17,
+    "good": 7,
+    "posted": 2
    },
    "Good News Network": {
     "posted": 4,
