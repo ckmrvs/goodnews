@@ -5570,7 +5570,32 @@
   "https://www.sports.ru/football/1117496918-samye-dotoshnye-arbitry-kazarczev-czyganok-fedorov-kukuyan-ochen-otkry.html",
   "https://www.bbc.co.uk/sport/rugby-union/articles/c50mmzv7z930o#9",
   "https://www.bbc.co.uk/news/articles/cqdrrd642v36o#1",
-  "9cd8186863dff0e816d19a5f6adaf7b2"
+  "9cd8186863dff0e816d19a5f6adaf7b2",
+  "https://www.sports.ru/basketball/1117476182-lejkers-filadelfiya-vo-skolko-i-gde-smotret-translyacziyu-matcha-nba-2.html",
+  "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o#9",
+  "20c2c8ac-ffe1-11f1-acbd-7d7104fecd5f",
+  "82678cc9db2a095710299ccdfaf8b98a",
+  "https://timesofindia.indiatimes.com/india/two-indian-sailors-missing-after-attack-on-vessel-off-oman-coast/articleshow/137027736.cms",
+  "https://tass.ru/obschestvo/28452173",
+  "https://lenta.ru/news/2026/12/25/samaya-krasivaya-sportsmenka-mira-pokazala-otkrovennye-obrazy-dlya-novogodney-nochi/",
+  "https://www.bbc.co.uk/news/videos/c37004k7zk2ro#2",
+  "https://www.bbc.co.uk/news/articles/c96228krg7leo#0",
+  "https://www.sports.ru/football/1117497049-insine-prodlil-kontrakt-s-sampdoriej-do-2028-goda-u-35-letnego-poluzas.html",
+  "https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo#9",
+  "596a950c4f3b62aab787aee74cc3b827",
+  "https://timesofindia.indiatimes.com/india/omcs-lost-rs-88k-crore-between-april-november-due-to-iran-crisis-government/articleshow/137027660.cms",
+  "https://tass.ru/obschestvo/28452103",
+  "https://lenta.ru/news/2026/12/25/poyavilis-dannye-ob-atake-vsu-posle-ob-yavleniya-peremiriya/",
+  "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo#0",
+  "https://www.bbc.co.uk/news/videos/cm5yyx78dqego#2",
+  "https://www.sports.ru/hockey/1117497015-trener-shanxaya-kozlov-o-porazhenii-ot-dinamo-ochen-mnogo-xoroshego-by.html",
+  "https://www.bbc.co.uk/sport/cycling/articles/cwj335jrg6zko#9",
+  "2a555c5bd5c4e37ca84aec02e13cd652",
+  "https://timesofindia.indiatimes.com/india/g-ram-g-50-extra-days-of-work-for-drought-hit/articleshow/137027434.cms",
+  "https://tass.ru/obschestvo/28452175",
+  "https://lenta.ru/news/2026/12/25/nazvano-chislo-ostavshihsya-bez-tepla-domov-v-kieve/",
+  "https://www.bbc.co.uk/news/articles/cr200g58l81yo#1",
+  "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo#2"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -5933,7 +5958,8 @@
   "5c48f95f78c1b152",
   "4a1d64f75ab2b49d",
   "d86fb6f1381e0c8f",
-  "550911a40ef9f472"
+  "550911a40ef9f472",
+  "1cc6195f06c6ac7d"
  ],
  "published": [
   {
@@ -8612,6 +8638,15 @@
    "score": 8.0,
    "category": "наука",
    "at": "2026-12-24T21:46:21+00:00"
+  },
+  {
+   "title": "Россиянин победил ожирение и стал мастером спорта по пауэрлифтингу",
+   "post": "Мужчина смог кардинально изменить свою жизнь, победив ожирение и добившись высоких результатов в спорте. Теперь он официально является мастером спорта по пауэрлифтингу.",
+   "link": "https://lenta.ru/news/2026/12/24/rossiyanin-pobedil-ozhirenie-i-stal-masterom-sporta-po-pauerliftingu/",
+   "source": "Лента.ру",
+   "score": 10.0,
+   "category": "общество",
+   "at": "2026-12-24T22:16:13+00:00"
   }
  ],
  "published_roots": [
@@ -11573,9 +11608,16 @@
    "знан",
    "обна",
    "пави"
+  ],
+  [
+   "маст",
+   "ожир",
+   "пауэ",
+   "побе",
+   "спор"
   ]
  ],
- "last_category": "наука",
+ "last_category": "общество",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-24T20:16:20+00:00",
@@ -11585,24 +11627,24 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-24T21:46:17+00:00",
-  "Лента.ру": "2026-12-24T21:46:17+00:00",
-  "Hi-Tech Mail": "2026-12-24T21:46:17+00:00",
-  "Спортс.ру": "2026-12-24T21:46:17+00:00",
+  "ТАСС": "2026-12-24T22:16:06+00:00",
+  "Лента.ру": "2026-12-24T22:16:06+00:00",
+  "Hi-Tech Mail": "2026-12-24T22:16:06+00:00",
+  "Спортс.ру": "2026-12-24T22:16:06+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
-  "France 24": "2026-12-24T20:16:20+00:00",
-  "Times of India": "2026-12-24T21:46:17+00:00",
+  "France 24": "2026-12-24T22:16:06+00:00",
+  "Times of India": "2026-12-24T22:16:06+00:00",
   "Phys.org": "2026-12-24T20:46:28+00:00",
   "Medical Xpress": "2026-12-24T20:46:28+00:00",
   "Naked Science": "2026-12-24T15:17:05+00:00",
   "Good News Network": "2026-12-24T20:16:20+00:00",
-  "BBC": "2026-12-24T21:46:17+00:00",
-  "BBC Наука": "2026-12-24T21:46:17+00:00",
+  "BBC": "2026-12-24T22:16:06+00:00",
+  "BBC Наука": "2026-12-24T22:16:06+00:00",
   "Al Jazeera": "2026-12-24T21:46:17+00:00",
   "Deutsche Welle": "2026-12-24T21:46:17+00:00",
-  "BBC Sport": "2026-12-24T21:46:17+00:00",
+  "BBC Sport": "2026-12-24T22:16:06+00:00",
   "N+1": "2026-12-24T19:16:31+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
   "ABC Australia": "2026-12-24T21:46:17+00:00",
@@ -11924,18 +11966,18 @@
   },
   "2026-12-24": {
    "Hi-Tech Mail": {
-    "seen": 93,
+    "seen": 96,
     "good": 22,
     "posted": 5
    },
    "Times of India": {
-    "seen": 129,
+    "seen": 132,
     "good": 26,
     "posted": 6
    },
    "ТАСС": {
-    "seen": 138,
-    "good": 20,
+    "seen": 141,
+    "good": 22,
     "posted": 5
    },
    "Al Jazeera": {
@@ -11944,7 +11986,7 @@
     "posted": 1
    },
    "BBC Sport": {
-    "seen": 87,
+    "seen": 90,
     "good": 3,
     "posted": 2
    },
@@ -11954,12 +11996,12 @@
     "good": 7
    },
    "Спортс.ру": {
-    "seen": 124,
+    "seen": 127,
     "good": 1
    },
    "BBC": {
-    "seen": 27,
-    "good": 2,
+    "seen": 30,
+    "good": 3,
     "posted": 1
    },
    "ABC Australia": {
@@ -11977,8 +12019,8 @@
     "good": 1
    },
    "Лента.ру": {
-    "seen": 120,
-    "posted": 2,
+    "seen": 123,
+    "posted": 3,
     "good": 4
    },
    "The Japan Times": {
@@ -11993,12 +12035,12 @@
     "seen": 14
    },
    "France 24": {
-    "seen": 23,
+    "seen": 24,
     "good": 2
    },
    "BBC Наука": {
-    "seen": 13,
-    "good": 5,
+    "seen": 16,
+    "good": 6,
     "posted": 1
    },
    "Good News Network": {
