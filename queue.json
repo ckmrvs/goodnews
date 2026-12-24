@@ -47,28 +47,6 @@
   "checked": true
  },
  {
-  "id": "news717263461",
-  "title": "Experimental vaccine shows promise in protecting against stomach cancer",
-  "title_ru": "Создана экспериментальная вакцина против рака желудка",
-  "post": "Шведские ученые разработали экспериментальную вакцину, которая учит иммунную систему распознавать и уничтожать бактерии, провоцирующие развитие рака желудка. Эффективность препарата уже подтверждена в ходе испытаний на мышах.",
-  "summary": "Researchers at Umeå University in Sweden have discovered how the immune system can naturally protect the stomach against harmful bacteria. Building on this discovery, they have developed a vaccine that successfully prevents stomach cancer in mice.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-vaccine-shows-prom.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-experimental-vaccine-stomach-cancer.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 9.0,
-  "fingerprint": "c3066db88684fd26",
-  "roots": [
-   "вакц",
-   "желу",
-   "прот",
-   "созд"
-  ],
-  "queued_at": "2026-12-23T22:31:38+00:00",
-  "checked": true
- },
- {
   "id": "news717246302",
   "title": "IV Huntington's therapy shows early signs of benefit in first human trial",
   "title_ru": "Первые успехи в лечении болезни Гентингтона",
@@ -301,28 +279,6 @@
    "созд"
   ],
   "queued_at": "2026-12-22T12:31:32+00:00",
-  "checked": true
- },
- {
-  "id": "https://www.abc.net.au/news/2026-12-21/bomaderry-christmas-toy-drive/107518104",
-  "title": "Giving the gift of 'dignity' to families in need over Christmas",
-  "title_ru": "Благотворители открыли бесплатный магазин игрушек для нуждающихся семей",
-  "post": "Благотворительная организация в Австралии открыла временный магазин игрушек, где семьи в трудной ситуации могут бесплатно выбрать подарки для своих детей к Рождеству.",
-  "summary": "A charity on the NSW South Coast opens a pop-up toy store to help struggling families find something for their loved ones for Christmas.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/1aea13d358f9757f25ec342226753b8a?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=469&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2026-12-21/bomaderry-christmas-toy-drive/107518104",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "5003ddeb1cc57e86",
-  "roots": [
-   "chri",
-   "dign",
-   "fami",
-   "givi"
-  ],
-  "queued_at": "2026-12-21T05:32:13+00:00",
   "checked": true
  },
  {
@@ -2828,6 +2784,53 @@
    "сниж"
   ],
   "queued_at": "2026-12-23T21:02:27+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/life-style/people/a-bengaluru-student-saw-his-uncle-struggling-with-manual-farm-work-and-began-designing-an-electric-tool-in-2023-now-17-he-is-developing-a-machine-for-five-farm-tasks-and-has-secured-a-rs-10-lakh-grant-commitment/articleshow/137001096.cms",
+  "title": "Bengaluru teen designs tool for 5 farm tasks; secures Rs 10 lakh grant pledge",
+  "title_ru": "Индийский подросток создал многофункциональный инструмент для фермеров",
+  "post": "Подросток из Индии разработал универсальный инструмент, который выполняет пять сельскохозяйственных задач: от вспашки до опрыскивания. Изобретение поможет фермерам автоматизировать тяжелый ручной труд, а проект уже получил грант на развитие в размере 10 лакхов рупий.",
+  "summary": "After watching his uncle struggle with manual farm work, Advaith Palam set out to build a machine that could plough, weed, sow, spray pesticides and irrigate. His venture, Raitu Agritech, has developed three prototypes, refining a frame after an early failure. Backed by five lakh rupees and a promised Haryana grant of ten lakh, the team tests rental options while Advaith balances Class 12 studies and field trials.",
+  "image": "https://static.toiimg.com/photo/msid-137001178,imgsize-96141.cms",
+  "link": "https://timesofindia.indiatimes.com/life-style/people/a-bengaluru-student-saw-his-uncle-struggling-with-manual-farm-work-and-began-designing-an-electric-tool-in-2023-now-17-he-is-developing-a-machine-for-five-farm-tasks-and-has-secured-a-rs-10-lakh-grant-commitment/articleshow/137001096.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "технологии",
+  "score": 9.0,
+  "fingerprint": "62f99357f7231e46",
+  "roots": [
+   "инди",
+   "инст",
+   "мног",
+   "подр",
+   "созд",
+   "ферм"
+  ],
+  "queued_at": "2026-12-24T05:46:11+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/sports/nfl/news/travis-and-jason-kelces-100-million-success-story-has-a-humble-family-chapter-their-dad-once-took-a-second-job-for-christmas/articleshow/136970034.cms",
+  "title": "Travis and Jason Kelce’s $100 million success: Their dad’s Christmas sacrifice",
+  "title_ru": "История успеха братьев Келси и жертвенности их отца",
+  "post": "Братья Келси заключили сделку на 100 миллионов долларов, но их путь к успеху начался с детства. Их отец работал на сезонных подработках, продавая сладости, чтобы обеспечить сыновьям достойные праздники, и эта история стала для них символом поддержки и любви.",
+  "summary": "Travis and Jason Kelce’s success now extends beyond football, with their New Heights podcast reportedly securing an Amazon Wondery deal worth more than $100 million. But one of their most cherished stories comes from childhood: their father, Ed, took seasonal work selling candy to afford Christmas gifts. After spotting a hidden Xbox, Jason stopped searching and pretended surprise, appreciating the effort behind the holiday magic.",
+  "image": "https://static.toiimg.com/photo/msid-136970084,imgsize-1230845.cms",
+  "link": "https://timesofindia.indiatimes.com/sports/nfl/news/travis-and-jason-kelces-100-million-success-story-has-a-humble-family-chapter-their-dad-once-took-a-second-job-for-christmas/articleshow/136970034.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "0fc2ac41d6ae413b",
+  "roots": [
+   "брат",
+   "жерт",
+   "исто",
+   "келс",
+   "успе"
+  ],
+  "queued_at": "2026-12-24T05:46:11+00:00",
   "checked": true
  }
 ]
