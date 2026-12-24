@@ -1,17 +1,16 @@
-# Последний запуск — 24.12.2026 03:02 МСК
+# Последний запуск — 24.12.2026 03:31 МСК
 
-- собрано свежих новостей: 708
-- отсеяно: уже видели — 563, стоп-слово — 3, дубль — 10
-- дошло до оценки: 132
+- собрано свежих новостей: 882
+- отсеяно: уже видели — 585, стоп-слово — 2, дубль — 25
+- дошло до оценки: 270
 - модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 1 из 1
-- добавлено в очередь: 3
+- добавлено в очередь: 1
 - опубликовано: 1, осталось в запасе: 119
 
 ## Что опубликовано
 
-- **Вышла полная русская озвучка Silent Hill 4** (Hi-Tech Mail, культура) — категория «культура» по очереди
-- картинка: 1200×675
+- **В Приморье врачи спасли моряка, отравившегося фреоном** (ТАСС, медицина) — категория «медицина» по очереди
+- картинка: без картинки (картинки нет)
 
 ## Запас по категориям
 
@@ -68,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | На Камчатке впервые провели трехуровневую гибридную реконструкцию тазового дна | ТАСС | Успешная сложная медицинская операция. |
-| 7 | Видео в 720p смогли передать по Bluetooth 7 | Hi-Tech Mail | Технологическое достижение, расширяющее возможности беспроводной связи. |
-| 7 | Ядерная миссия к Церере может стать началом эры межпланетных перевозок | Hi-Tech Mail | Научная перспектива освоения космоса. |
-| 6 | Microplastics transfer from sea turtles to their eggs, scientists find | Phys.org | Важное научное открытие об экологии, хотя и тревожное, оно информирует о проблем |
-| 3 | 'Shark or seal?' - Sanderson on Sale's form turnaround | BBC Sport | Спортивная аналитика, не является выдающимся событием. |
-| 3 | Looking for a family doctor? Here are some tips from the trenches | Medical Xpress | Советы по поиску врача, не является новостью. |
-| 3 | Новый Орлеан – Оклахома-Сити: смотреть онлайн прямую трансляцию матча, 24 декабря 202 | Спортс.ру | Рядовой матч регулярного чемпионата НБА. |
-| 3 | AI toy for kids divulges chemical weapons recipe | ABC Australia | Предупреждение об опасности игрушки. |
-| 3 | Ekitike, Bradley recovery 'slower than expected' - Iraola | BBC Sport | Спортивные новости о травмах игроков. |
-| 3 | Cities should be more proactive when dealing with rats | Medical Xpress | Муниципальные меры по борьбе с грызунами. |
-| 3 | How to watch the last supermoon of the year | Phys.org | Инструкция, как наблюдать за астрономическим явлением. |
-| 3 | Эксперт Чечулин сообщил о стабильности ситуации с кибербезопасностью банков в РФ | ТАСС | Экспертное мнение о кибербезопасности. |
-| 3 | US new home sales hit four-year low amid mortgage rate spike | Al Jazeera | Экономическая статистика рынка недвижимости. |
-| 3 | A broken jaw and a thriving business - why is Paul still fighting? | BBC Sport | Спортивная статья о боксере. |
-| 3 | Heat a 'killer' in the ACT, says territory ambulance boss | ABC Australia | Предупреждение о жаре. |
-| 2 | Мошенники обещают россиянам вернуть украденные деньги за плату | Hi-Tech Mail | Предупреждение о мошенниках, не является хорошей новостью. |
-| 2 | Congress cites news report on Sonia name deletion, BJP calls it a lie | Times of India | Политический конфликт. |
-| 2 | Против Блиновской открыли новое производство о конфискации имущества | ТАСС | Уголовное дело и конфискация имущества. |
-| 2 | Zelenskyy condemns Russian strikes ahead of Christmas ceasefire | Al Jazeera | Военный конфликт. |
-| 2 | Musk's SpaceX says it restricted Starlink in Ukraine over drone use | BBC | Конфликт, связанный с военными действиями. |
-| 2 | Rechristen all roads, buildings named after Mughals: BJP MP | Times of India | Политическая инициатива. |
-| 2 | Record El Nino unleashes deadly South American floods ahead of holidays | Al Jazeera | Трагедия, стихийное бедствие с пострадавшими. |
-| 2 | Finland says unmanned object shot down after crossing eastern border with Russia | BBC | Военный инцидент, нарушение границы. |
-| 2 | Adults, children missing in 'treacherous' waters off Tasmania's east coast | ABC Australia | Поисково-спасательная операция с пропавшими людьми. |
-| 2 | Maryland nurse deported after nearly 30 years in US; sues Trump administration | Times of India | История депортации, негатив. |
+| 10 | В Приморье спасли впавшего в кому из-за отравления фреоном моряка | ТАСС | Спасение человеческой жизни — это безусловно хорошая новость. |
+| 5 | Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars | NASA | Научная деятельность на Марсе — это интересно, но новость носит характер отчета  |
+| 5 | The lost art of nicknames, and why Brazilians are dropping them | BBC Sport | Культурологическое наблюдение, любопытно, но не является радостной новостью. |
+| 4 | Sony разослала владельцам PS5 советы по защите аккаунтов от кражи | Hi-Tech Mail | Это полезная инструкция по безопасности, но не новость о событии. |
+| 4 | В "Самокате" сообщили о росте спроса на имбирное печенье перед Новым годом | ТАСС | Рыночная статистика, не является значимым событием. |
+| 4 | Qld officers told to carry no more than two people in police vehicle | ABC Australia | Административное решение, бюрократическая новость. |
+| 4 | Почему антифрод-систему не обмануть: как алгоритмы ищут хищения электричества | Hi-Tech Mail | Техническое описание работы систем, не новость. |
+| 3 | Мемфис – Торонто: смотреть онлайн прямую трансляцию матча, 24 декабря 2026 | Спортс.ру | Рядовой спортивный матч, анонс трансляции. |
+| 3 | Эксперт рассказала, как ИИ помогает и вредит при составлении резюме | Hi-Tech Mail | Экспертное мнение, советы, предупреждение. |
+| 3 | Горные лыжи. Кубок мира. Расса победил в слаломе, Бротен – 2-й, Неф – 3-й | Спортс.ру | Рядовой результат спортивного этапа. |
+| 3 | Who am I? Plus today's other quizzes | BBC Sport | Развлекательный контент, викторина. |
+| 3 | 'What happened to us can happen today' -  Man Utd's relegation warning | BBC Sport | Историческая справка, не является актуальной новостью. |
+| 3 | Australians told to carry cash, avoid public wi-fi in new travel warnings | ABC Australia | Предупреждение для путешественников. |
+| 2 | Вызванный в МИД Канады посол напомнил о предупреждении России | Лента.ру | Политический конфликт, дипломатические трения. |
+| 2 | Rahul's repeat attack a hint to NCP-SP & RJD | Times of India | Политическая аналитика, узкоспециальная тема. |
+| 2 | Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead | Al Jazeera | Политика, нестабильность власти. |
+| 2 | Windy start to Victoria's Christmas with Gippsland warned of more to come | ABC Australia | Стихийное бедствие, последствия непогоды. |
+| 2 | Неизвестный беспилотник вторгся в Финляндию и пролетел более 300 километров. Над прик | Лента.ру | Военная угроза, инцидент с безопасностью. |
+| 2 | 1 1 ,000 Indians put on exit list as Canada targets overstayers | Times of India | Миграционная политика, депортация. |
+| 2 | В Новосибирске вернули отопление в 42 жилых дома после аварии | ТАСС | Авария, последствия которой устраняют. |
+| 2 | Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz | Al Jazeera | Военный конфликт, боевые действия. |
+| 2 | Опубликовано раскрывающее отношение европейских политиков к Украине видео | Лента.ру | Политика, скандал. |
+| 2 | Afghan forces hit Pakistan facility in retaliation, claim 60 casualties | Times of India | Военный конфликт, жертвы. |
+| 2 | Myanmar to pause offensives over Christmas as air strikes continue | Al Jazeera | Военный конфликт, авиаудары. |
+| 2 | Путин отметил традиционный характер встреч с бизнесом перед Новым годом | Лента.ру | Политика, протокольное мероприятие. |
 
 </details>
 
@@ -100,35 +99,35 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Hi-Tech Mail | 50 | 143 | 42 | 9 |
+| Hi-Tech Mail | 50 | 146 | 42 | 9 |
 | Phys.org | 30 | 114 | 42 | 5 |
-| ТАСС | 99 | 179 | 35 | 7 |
+| ТАСС | 100 | 182 | 36 | 8 |
 | Medical Xpress | 30 | 95 | 34 | 3 |
-| Times of India | 45 | 174 | 24 | 10 |
+| Times of India | 46 | 177 | 24 | 10 |
 | Mongabay | 32 | 27 | 12 | 3 |
 | Good News Network | 10 | 16 | 11 | 6 |
-| ABC Australia | 25 | 98 | 11 | 4 |
+| ABC Australia | 25 | 101 | 11 | 4 |
 | Science Daily | 8 | 12 | 10 | 6 |
-| BBC Наука | 18 | 20 | 9 | 3 |
-| Лента.ру | — | 158 | 8 | 2 |
-| Naked Science | 16 | 20 | 7 | 1 |
-| NASA | 8 | 14 | 6 | 2 |
-| France 24 | 24 | 54 | 5 | 1 |
+| BBC Наука | 16 | 20 | 9 | 3 |
+| Лента.ру | 200 | 162 | 8 | 2 |
+| Naked Science | 15 | 20 | 7 | 1 |
+| NASA | 9 | 15 | 6 | 2 |
+| France 24 | — | 54 | 5 | 1 |
 | Smithsonian | 10 | 22 | 5 | 2 |
 | My Modern Met | 10 | 19 | 5 | 3 |
-| Al Jazeera | 25 | 106 | 4 | 0 |
+| Al Jazeera | 25 | 109 | 4 | 0 |
 | CBC | 18 | 23 | 4 | 0 |
 | Science Daily Здоровье | 4 | 4 | 4 | 0 |
 | N+1 | 10 | 16 | 3 | 0 |
 | Space.com | 16 | 25 | 3 | 1 |
 | Good News Network Животные | 2 | 4 | 3 | 3 |
-| BBC Sport | 36 | 132 | 3 | 1 |
-| Спортс.ру | 20 | 182 | 3 | 3 |
+| BBC Sport | 36 | 135 | 3 | 1 |
+| Спортс.ру | 20 | 184 | 3 | 3 |
 | Reasons to be Cheerful | 4 | 5 | 2 | 0 |
 | BBC | 27 | 54 | 2 | 0 |
 | Deutsche Welle | 21 | 49 | 2 | 0 |
-| Africanews | 30 | 40 | 2 | 0 |
-| ESA | 9 | 10 | 2 | 0 |
+| Africanews | 29 | 40 | 2 | 0 |
+| ESA | 8 | 10 | 2 | 0 |
 | Good News Network Дети | 3 | 2 | 2 | 1 |
 | The Japan Times | 30 | 72 | 1 | 0 |
 | Good News Network Земля | 1 | 2 | 1 | 1 |
@@ -144,4 +143,4 @@
 
 Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.
 
-- Лента.ру (ReadTimeout)
+- France 24 (HTTP 403)
