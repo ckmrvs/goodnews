@@ -1527,30 +1527,6 @@
   "checked": true
  },
  {
-  "id": "https://www.abc.net.au/news/2026-12-22/hay-community-dinners-combat-isolation-loneliness/107500716",
-  "title": "Why wait til Christmas? Town's monthly dinners tackle 'crippling' isolation",
-  "title_ru": "Городские обеды помогают жителям победить одиночество",
-  "post": "В одном из городов организовали ежемесячные обеды для местных жителей, чтобы помочь людям справиться с одиночеством. Для многих участников это единственная возможность пообщаться с другими людьми.",
-  "summary": "Plates overflow with donated food, children play on the lawn, and for some people this monthly event is the only time they will speak with another person.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/c8e52e34151e47f15acbda38efe714fc?impolicy=wcms_crop_resize&cropH=2533&cropW=4503&xPos=0&yPos=0&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2026-12-22/hay-community-dinners-combat-isolation-loneliness/107500716",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "5304312cfa7f1dc2",
-  "roots": [
-   "горо",
-   "жите",
-   "обед",
-   "один",
-   "побе",
-   "помо"
-  ],
-  "queued_at": "2026-12-21T20:32:19+00:00",
-  "checked": true
- },
- {
   "id": "1e8941ceaf97c63307aa3fdea40d2f88",
   "title": "В России есть источник света «ярче Солнца»",
   "title_ru": "В России запустили источник синхротронного излучения высокой мощности",
@@ -2244,30 +2220,6 @@
    "чело"
   ],
   "queued_at": "2026-12-24T16:16:22+00:00",
-  "checked": true
- },
- {
-  "id": "https://lenta.ru/news/2026/12/24/poymavshaya-ogromnuyu-rybu-13-letnyaya-devochka-pobila-dva-mirovyh-rekorda/",
-  "title": "Поймавшая огромную рыбу 13-летняя девочка побила два мировых рекорда",
-  "title_ru": "13-летняя девочка побила два мировых рекорда по рыбалке",
-  "post": "Тринадцатилетняя рыбачка установила сразу два мировых рекорда, выловив гигантскую рыбу. Это достижение стало ярким примером упорства и мастерства в юном возрасте.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/24/14/20261224145050473/pic_ac3d7c54fa451f823294690c7b4ab839.jpg",
-  "link": "https://lenta.ru/news/2026/12/24/poymavshaya-ogromnuyu-rybu-13-letnyaya-devochka-pobila-dva-mirovyh-rekorda/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 8.0,
-  "fingerprint": "4a1d64f75ab2b49d",
-  "roots": [
-   "дево",
-   "летн",
-   "миро",
-   "поби",
-   "реко",
-   "рыба"
-  ],
-  "queued_at": "2026-12-24T17:16:08+00:00",
   "checked": true
  },
  {

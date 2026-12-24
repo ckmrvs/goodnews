@@ -5492,7 +5492,33 @@
   "https://www.sports.ru/tennis/1117495710-the-six-vystavochnyj-turnir-rezultaty-25-dekabrya-2026.html",
   "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o#2",
   "https://lenta.ru/news/2026/12/24/populyarnyy-brazilskiy-gorod-planiruet-vvesti-turisticheskiy-nalog/",
-  "https://www.abc.net.au/news/2026-12-25/air-traffic-control-simulator-suggested-to-fix-industry-problems/107531352"
+  "https://www.abc.net.au/news/2026-12-25/air-traffic-control-simulator-suggested-to-fix-industry-problems/107531352",
+  "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
+  "https://www.theartnewspaper.com/2026/12/24/digital-art-2026-six-superlatives",
+  "news717151087",
+  "news717239124",
+  "dd67f341fc23702bc07cb213bc0f54f9",
+  "https://www.sports.ru/hockey/1117496695-griczyuk-ob-ovechkine-s-detstva-mechtal-sygrat-protiv-nego-on-legenda-.html",
+  "https://tass.ru/proisshestviya/28452085",
+  "https://timesofindia.indiatimes.com/india/1-year-on-21-of-schools-ignore-sc-directive-on-sanitary-pads/articleshow/137027164.cms",
+  "https://www.bbc.co.uk/sport/football/articles/cm755l410g30o#14",
+  "https://lenta.ru/news/2026/12/24/stalo-izvestno-o-zhalobah-na-sostoyanie-obrushivsheysya-v-novomoskovske-shkoly/",
+  "https://www.aljazeera.com/?t=1798144068",
+  "https://www.abc.net.au/news/2026-12-25/vic-parliament-sitting-jess-wilson-crime-tax-reforms/107535466",
+  "69540823e26b4517bcf349a9c3685f90",
+  "https://www.sports.ru/basketball/1117496674-devin-buker-o-vzaimodejstvii-s-dedzhonte-myurreem-my-znali-chto-vse-bu.html",
+  "https://tass.ru/sport/28452095",
+  "https://timesofindia.indiatimes.com/india/farooq-moves-hc-against-lgs-5-mla-nominations/articleshow/137026563.cms",
+  "https://www.bbc.co.uk/sport/darts/articles/cwlyy2rq9djro#9",
+  "https://lenta.ru/news/2026/12/24/vospityvayuschiy-12-detey-televeduschiy-raskryl-mnogomillionnye-traty-na-nih/",
+  "https://www.aljazeera.com/?t=1798131444",
+  "https://www.abc.net.au/news/2026-12-25/swimming-gave-me-a-village-perspective/107284652",
+  "6e7fb19cb271016891f035c139f7cbd6",
+  "https://www.sports.ru/football/1117496683-sanshesh-mozhet-perejti-v-urugvajskij-nasonal-29-letnij-portugalecz-v-.html",
+  "https://tass.ru/politika/28452093",
+  "https://timesofindia.indiatimes.com/nri/us-canada-news/us-hikes-amount-for-investor-linked-green-cards-1-25m-required-for-non-priority-sector/articleshow/137026562.cms",
+  "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/cw8ddm600evno#5",
+  "https://lenta.ru/news/2026/12/24/mid-odnoy-strany-vyskazalas-v-adres-rossii/"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -5852,7 +5878,8 @@
   "53852aa94c890ad2",
   "78a96c40365ca551",
   "7d99257cd177c2bb",
-  "5c48f95f78c1b152"
+  "5c48f95f78c1b152",
+  "4a1d64f75ab2b49d"
  ],
  "published": [
   {
@@ -8504,6 +8531,15 @@
    "score": 9.0,
    "category": "природа",
    "at": "2026-12-24T20:16:23+00:00"
+  },
+  {
+   "title": "13-летняя девочка побила два мировых рекорда по рыбалке",
+   "post": "Тринадцатилетняя рыбачка установила сразу два мировых рекорда, выловив гигантскую рыбу. Это достижение стало ярким примером упорства и мастерства в юном возрасте.",
+   "link": "https://lenta.ru/news/2026/12/24/poymavshaya-ogromnuyu-rybu-13-letnyaya-devochka-pobila-dva-mirovyh-rekorda/",
+   "source": "Лента.ру",
+   "score": 8.0,
+   "category": "спорт",
+   "at": "2026-12-24T20:46:34+00:00"
   }
  ],
  "published_roots": [
@@ -11444,39 +11480,47 @@
    "выдр",
    "евра",
    "сеул"
+  ],
+  [
+   "дево",
+   "летн",
+   "миро",
+   "поби",
+   "реко",
+   "рыба"
   ]
  ],
- "last_category": "природа",
+ "last_category": "спорт",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-24T20:16:20+00:00",
-  "The Art Newspaper": "2026-12-24T11:16:13+00:00",
+  "The Art Newspaper": "2026-12-24T20:46:28+00:00",
   "Mongabay": "2026-12-24T18:16:13+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-24T20:16:20+00:00",
-  "Лента.ру": "2026-12-24T20:16:20+00:00",
-  "Hi-Tech Mail": "2026-12-24T20:16:20+00:00",
-  "Спортс.ру": "2026-12-24T20:16:20+00:00",
+  "ТАСС": "2026-12-24T20:46:28+00:00",
+  "Лента.ру": "2026-12-24T20:46:28+00:00",
+  "Hi-Tech Mail": "2026-12-24T20:46:28+00:00",
+  "Спортс.ру": "2026-12-24T20:46:28+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-24T20:16:20+00:00",
-  "Times of India": "2026-12-24T20:16:20+00:00",
-  "Phys.org": "2026-12-24T19:16:31+00:00",
-  "Medical Xpress": "2026-12-24T19:46:24+00:00",
+  "Times of India": "2026-12-24T20:46:28+00:00",
+  "Phys.org": "2026-12-24T20:46:28+00:00",
+  "Medical Xpress": "2026-12-24T20:46:28+00:00",
   "Naked Science": "2026-12-24T15:17:05+00:00",
   "Good News Network": "2026-12-24T20:16:20+00:00",
   "BBC": "2026-12-24T18:47:02+00:00",
   "BBC Наука": "2026-12-24T18:47:02+00:00",
-  "Al Jazeera": "2026-12-24T20:16:20+00:00",
+  "Al Jazeera": "2026-12-24T20:46:28+00:00",
   "Deutsche Welle": "2026-12-24T19:16:31+00:00",
-  "BBC Sport": "2026-12-24T20:16:20+00:00",
+  "BBC Sport": "2026-12-24T20:46:28+00:00",
   "N+1": "2026-12-24T19:16:31+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
-  "ABC Australia": "2026-12-24T20:16:20+00:00",
+  "ABC Australia": "2026-12-24T20:46:28+00:00",
   "The Japan Times": "2026-12-24T12:16:30+00:00",
   "Africanews": "2026-12-24T18:16:13+00:00",
   "Science Daily": "2026-12-24T18:16:13+00:00",
@@ -11794,37 +11838,37 @@
   },
   "2026-12-24": {
    "Hi-Tech Mail": {
-    "seen": 84,
+    "seen": 87,
     "good": 21,
     "posted": 5
    },
    "Times of India": {
-    "seen": 121,
+    "seen": 124,
     "good": 25,
     "posted": 6
    },
    "ТАСС": {
-    "seen": 130,
+    "seen": 133,
     "good": 19,
     "posted": 5
    },
    "Al Jazeera": {
-    "seen": 59,
+    "seen": 61,
     "good": 2,
     "posted": 1
    },
    "BBC Sport": {
-    "seen": 78,
+    "seen": 81,
     "good": 3,
     "posted": 2
    },
    "Medical Xpress": {
-    "seen": 24,
+    "seen": 25,
     "posted": 1,
     "good": 7
    },
    "Спортс.ру": {
-    "seen": 115,
+    "seen": 118,
     "good": 1
    },
    "BBC": {
@@ -11833,12 +11877,12 @@
     "posted": 1
    },
    "ABC Australia": {
-    "seen": 48,
+    "seen": 50,
     "good": 4,
     "posted": 2
    },
    "Phys.org": {
-    "seen": 30,
+    "seen": 31,
     "posted": 1,
     "good": 7
    },
@@ -11847,8 +11891,8 @@
     "good": 1
    },
    "Лента.ру": {
-    "seen": 112,
-    "posted": 1,
+    "seen": 115,
+    "posted": 2,
     "good": 4
    },
    "The Japan Times": {
@@ -11882,7 +11926,7 @@
     "posted": 2
    },
    "The Art Newspaper": {
-    "seen": 2
+    "seen": 3
    },
    "N+1": {
     "seen": 14,
