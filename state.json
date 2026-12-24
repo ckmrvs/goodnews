@@ -4520,7 +4520,38 @@
   "https://lenta.ru/news/2026/12/24/iskra/",
   "https://www.japantimes.co.jp/article/650719/",
   "https://timesofindia.indiatimes.com/technology/tech-news/google-shares-its-most-helpful-tips-and-prompts-of-2026-for-gemini-google-chrome-google-maps-and-google-photos/articleshow/137000872.cms",
-  "https://tass.ru/nedvizhimost/28448905"
+  "https://tass.ru/nedvizhimost/28448905",
+  "https://tass.ru/proisshestviya/28448961",
+  "https://tass.ru/kultura/28448937",
+  "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo#1",
+  "https://www.bbc.co.uk/news/articles/cmeww1742pv7o#1",
+  "7402c19e-ff4a-11f1-b97f-ffea998f5789",
+  "https://www.japantimes.co.jp/article/650723/",
+  "https://www.sports.ru/football/1117491779-semak-za-atmosferu-pozitiv-vsegda-podderzhit-pogovorit-v-plane-motivac.html",
+  "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
+  "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo#0",
+  "https://www.aljazeera.com/?t=1798082561",
+  "b2868f93d0fbb6b2f63408f3e38b8ad5",
+  "https://timesofindia.indiatimes.com/world/south-asia/in-spirit-of-good-neighbourly-relations-un-urges-india-bangladesh-to-resolve-hasinas-return/articleshow/137001784.cms",
+  "https://tass.ru/ekonomika/28448941",
+  "https://www.japantimes.co.jp/article/650702/",
+  "https://lenta.ru/news/2026/12/24/traty-roditeley-malchikov-i-devochek-na-detskuyu-odezhdu-sravnili/",
+  "https://www.abc.net.au/news/2026-12-24/nsw-christmas-snow-falls-in-snowy-mountains/107534266",
+  "https://www.sports.ru/football/1117491703-v-parizhe-ograbili-kvartiru-zashhitnika-pszh-dinya.html",
+  "337f537b79c2f238209dd852e46a76d6",
+  "https://timesofindia.indiatimes.com/world/us/texas-researchers-heated-cement-paste-that-had-hardened-for-over-a-year-for-just-60-seconds-it-regained-its-binding-ability-and-modelling-suggests-the-process-could-cut-emissions-by-60-and-costs-by-35/articleshow/136978157.cms",
+  "https://tass.ru/ekonomika/28448923",
+  "https://www.japantimes.co.jp/article/650707/",
+  "https://lenta.ru/news/2026/12/24/raskryty-luchshie-turisticheskie-napravleniya-na-vesnu/",
+  "https://www.abc.net.au/news/2026-12-24/cricket-cummins-hazlewood-set-for-boxing-day-return-australia/107535142",
+  "https://www.sports.ru/football/1117490847-venados-amerika-smotret-onlajn-pryamuyu-translyacziyu-matcha-24-dekabr.html",
+  "5fd16a6f346161daf68cca6f0d114069",
+  "https://timesofindia.indiatimes.com/life-style/people/a-nagaland-woman-became-the-first-commerce-postgraduate-from-her-village-then-left-a-finance-job-to-bake-from-home-her-business-now-reports-rs-15-20-lakh-annual-turnover-employs-five-villagers-and-trains-others/articleshow/136974946.cms",
+  "https://tass.ru/obschestvo/28448953",
+  "https://www.japantimes.co.jp/article/650704/",
+  "https://lenta.ru/news/2026/12/24/nazvany-bezopasnye-posle-40-let-nagruzki/",
+  "4066988b2c9062dc3fb9c28bc0f980c3",
+  "https://timesofindia.indiatimes.com/world/australia/australian-schoolchildren-began-snorkelling-near-their-school-in-2024-to-remove-an-invasive-species-they-have-now-collected-over-3000-starfish-from-the-waterway-sometimes-finding-more-than-250-on-a-trip/articleshow/136972271.cms"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -4847,7 +4878,8 @@
   "0e3b0d24a3cc7d63",
   "6f8368fd5a2cad27",
   "8a0f7d059531b456",
-  "d00a06750160856e"
+  "d00a06750160856e",
+  "561b360d7435d95c"
  ],
  "published": [
   {
@@ -7202,6 +7234,15 @@
    "score": 9.0,
    "category": "общество",
    "at": "2026-12-24T03:31:32+00:00"
+  },
+  {
+   "title": "Школьники из Тасмании выловили 3000 инвазивных морских звезд",
+   "post": "Ученики школы Таруна дважды в неделю занимаются снорклингом в эстуарии реки Дервент. Собранные данные о размере и репродуктивном потенциале особей помогают ученым защитить местную экосистему.",
+   "link": "https://timesofindia.indiatimes.com/world/australia/australian-schoolchildren-began-snorkelling-near-their-school-in-2024-to-remove-an-invasive-species-they-have-now-collected-over-3000-starfish-from-the-waterway-sometimes-finding-more-than-250-on-a-trip/articleshow/136972271.cms",
+   "source": "Times of India",
+   "score": 9.0,
+   "category": "животные",
+   "at": "2026-12-24T04:01:46+00:00"
   }
  ],
  "published_roots": [
@@ -9900,9 +9941,17 @@
    "полу",
    "посл",
    "поющ"
+  ],
+  [
+   "выло",
+   "звез",
+   "инва",
+   "морс",
+   "тасм",
+   "школ"
   ]
  ],
- "last_category": "общество",
+ "last_category": "животные",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-23T20:31:45+00:00",
@@ -9912,28 +9961,28 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-23T09:32:44+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-24T03:31:30+00:00",
-  "Лента.ру": "2026-12-24T03:31:30+00:00",
-  "Hi-Tech Mail": "2026-12-24T03:31:30+00:00",
-  "Спортс.ру": "2026-12-24T03:31:30+00:00",
+  "ТАСС": "2026-12-24T04:01:41+00:00",
+  "Лента.ру": "2026-12-24T04:01:41+00:00",
+  "Hi-Tech Mail": "2026-12-24T04:01:41+00:00",
+  "Спортс.ру": "2026-12-24T04:01:41+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-24T02:31:30+00:00",
-  "Times of India": "2026-12-24T03:31:30+00:00",
+  "Times of India": "2026-12-24T04:01:41+00:00",
   "Phys.org": "2026-12-24T00:02:35+00:00",
   "Medical Xpress": "2026-12-24T00:02:35+00:00",
   "Naked Science": "2026-12-23T15:02:02+00:00",
   "Good News Network": "2026-12-23T20:01:49+00:00",
-  "BBC": "2026-12-24T02:02:03+00:00",
+  "BBC": "2026-12-24T04:01:41+00:00",
   "BBC Наука": "2026-12-24T03:01:39+00:00",
-  "Al Jazeera": "2026-12-24T03:01:39+00:00",
-  "Deutsche Welle": "2026-12-24T01:31:29+00:00",
+  "Al Jazeera": "2026-12-24T04:01:41+00:00",
+  "Deutsche Welle": "2026-12-24T04:01:41+00:00",
   "BBC Sport": "2026-12-24T01:01:39+00:00",
   "N+1": "2026-12-23T16:46:16+00:00",
   "CBC": "2026-12-23T23:01:44+00:00",
-  "ABC Australia": "2026-12-24T03:31:30+00:00",
-  "The Japan Times": "2026-12-24T03:31:30+00:00",
+  "ABC Australia": "2026-12-24T04:01:41+00:00",
+  "The Japan Times": "2026-12-24T04:01:41+00:00",
   "Africanews": "2026-12-23T23:31:34+00:00",
   "Science Daily": "2026-12-23T19:01:48+00:00",
   "NASA": "2026-12-24T00:31:48+00:00",
@@ -10250,21 +10299,22 @@
   },
   "2026-12-24": {
    "Hi-Tech Mail": {
-    "seen": 22,
-    "good": 7,
+    "seen": 26,
+    "good": 8,
     "posted": 3
    },
    "Times of India": {
-    "seen": 28,
-    "good": 5
+    "seen": 32,
+    "good": 8,
+    "posted": 1
    },
    "ТАСС": {
-    "seen": 30,
+    "seen": 33,
     "good": 4,
     "posted": 1
    },
    "Al Jazeera": {
-    "seen": 12,
+    "seen": 13,
     "good": 1
    },
    "BBC Sport": {
@@ -10276,13 +10326,13 @@
     "seen": 2
    },
    "Спортс.ру": {
-    "seen": 19
+    "seen": 22
    },
    "BBC": {
-    "seen": 6
+    "seen": 7
    },
    "ABC Australia": {
-    "seen": 20,
+    "seen": 22,
     "good": 2,
     "posted": 1
    },
@@ -10293,17 +10343,17 @@
     "seen": 1
    },
    "Лента.ру": {
-    "seen": 25,
+    "seen": 28,
     "posted": 1
    },
    "The Japan Times": {
-    "seen": 19
+    "seen": 22
    },
    "Mongabay": {
     "seen": 1
    },
    "Deutsche Welle": {
-    "seen": 1
+    "seen": 2
    },
    "France 24": {
     "seen": 1
