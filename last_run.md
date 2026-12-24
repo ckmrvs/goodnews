@@ -1,20 +1,20 @@
-# Последний запуск — 24.12.2026 18:46 МСК
+# Последний запуск — 24.12.2026 19:16 МСК
 
-- собрано свежих новостей: 893
-- отсеяно: уже видели — 527, стоп-слово — 4, дубль — 16
-- дошло до оценки: 346
-- модель: gemini-3.5-flash-lite, оценено 25
-- добавлено в очередь: 5
+- собрано свежих новостей: 896
+- отсеяно: уже видели — 539, стоп-слово — 4, дубль — 17
+- дошло до оценки: 336
+- модель: gemini-3.1-flash-lite, оценено 25
+- добавлено в очередь: 2
 - опубликовано: 1, осталось в запасе: 108
 
 ## Что опубликовано
 
-- **В Австралии ожидается редкое снежное Рождество** (BBC, природа) — категория «природа» по очереди
+- **История возвращения крикетиста в мировой рейтинг** (BBC Sport, спорт) — категория «спорт» по очереди
 - картинка: 1024×576
 
 ## Запас по категориям
 
-медицина — 33, общество — 30, животные — 11, космос — 9, наука — 9, технологии — 6, спорт — 3, природа — 3, дети — 2, культура — 2
+медицина — 33, общество — 30, животные — 11, космос — 9, наука — 9, технологии — 7, природа — 3, дети — 2, спорт — 2, культура — 2
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -40,7 +40,6 @@
 | 8 | ИИ нашел способ сделать идеальный бургер | технологии | Hi-Tech Mail |
 | 8 | В России начали применять новые методы лечения онкологии | медицина | ТАСС |
 | 8 | Квантовый датчик для навигации без GPS прошел испытания | технологии | Hi-Tech Mail |
-| 8 | История возвращения крикетиста в мировой рейтинг | спорт | BBC Sport |
 | 8 | Женщина ищет владельцев старых рождественских фото, найденных в купленной камере | общество | Times of India |
 | 8 | Неймар пожертвовал 700 тысяч долларов пострадавшим от наводнений | общество | Лента.ру |
 | 8 | Выделены дополнительные средства на лекарства для редких заболеваний | медицина | ТАСС |
@@ -60,6 +59,7 @@
 | 8 | Найден способ лечения легочной гипертензии существующим лекарством | медицина | Medical Xpress |
 | 8 | Студентку наградили за помощь пострадавшим | общество | ТАСС |
 | 8 | Средиземноморская диета снижает риск диабета на 31% | медицина | Science Daily Здоровье |
+| 8 | Ученые нашли способ отслеживать состояние нейронов при болезни Паркинсона | медицина | Medical Xpress |
 
 </details>
 
@@ -67,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 9 | US wildlife centre had $300 left; Rockefeller Christmas tree owl helped save it | Times of India | Удивительная и добрая история спасения совы, которая помогла спасти центр дикой  |
-| 8 | Artist Turns Personal Memories Into Paintings Exploring the Spiritual and Physical Wo | My Modern Met | Трогательная история об artist, который воплощает воспоминания в живописи. |
-| 8 | Earth glows like Christmas lights / Space photo of the day for Dec. 24, 2026 | Space.com | Красивое космическое фото с МКС. |
-| 7 | Christmas traditions bring Bethlehem's Manger Square to life | Africanews | Праздничная атмосфера и радостное событие в Вифлееме. |
-| 7 | Могильный о включении в Зал славы в 2025-м: «Был очень рад и удивлен, камень с плеч у | Спортс.ру | Спортивное достижение и признание легендарного игрока. |
-| 6 | Researchers calculate how flying-focus laser pulses can increase gamma-ray yield | Phys.org | Научное исследование лазерных импульсов для создания источников гамма-излучения. |
-| 6 | Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter s | Phys.org | Новое исследование в области физики элементарных частиц и темной материи. |
-| 4 | Хитросплетения борщевика | N+1 | Научная или научно-популярная статья про растение, мало пользы. |
-| 4 | Higher triglyceride-glucose index linked to depression, anxiety in patients with lupu | Medical Xpress | Медицинское исследование взаимосвязи показателей здоровья и депрессии. |
-| 4 | Five extreme weather events in 2026 where climate change played a central role | Mongabay | Обзор климатических событий года, научная аналитика без радостного события. |
-| 4 | What Africa can learn from Latin America in building economic resilience {Business Af | Africanews | Экономическая аналитика и борьба с опустыниванием. |
-| 4 | Sri Lanka seizure highlights growing trade in unprotected insects and invertebrates | Mongabay | Сообщение о незаконной торговле редкими насекомыми. |
-| 3 | Saracens sign England and Lions prop Sinckler | BBC Sport | Трансфер игрока, рядовая спортивная новость. |
-| 3 | Aqara’s feature-rich smart thermostat is 25 percent off for today only | The Verge | Рекламная скидка на гаджет. |
-| 3 | 7 ошибок, которые делают утреннюю овсянку вредной для здоровья | Hi-Tech Mail | Советы и предупреждения об ошибках в приготовлении еды. |
-| 3 | В "Ростове" довольны итогами первой части сезона | ТАСС | Подведение итогов футбольного клуба, рядовая новость. |
-| 3 | How many seeds have been knocked out at World Darts Championship? | BBC Sport | Статистика ранних раундов турнира по дартсу. |
-| 3 | Почему после шампанского и мандаринов голова может болеть сильнее обычного | Hi-Tech Mail | Медицинское объяснение причин головной боли после праздников с советами. |
-| 3 | Владимир Балтер: задача — дать аграрию все необходимое в одной связке | ТАСС | Интервью о поставках сельхозтехники и корпоративных итогах. |
-| 2 | «Динамо» заслуженно лидирует в РПЛ, но все равно кажется, что до чемпионства им немно | Спортс.ру | Рядовая спортивная новость, мнение тренера. |
-| 2 | Macron condemns Tehran's 'hostile actions' against France in call with Iranian presid | France 24 | Политическое обвинение и конфликт. |
-| 2 | Захарова указала путь в поисках поддерживающих Залужного | Лента.ру | Политическая новость. |
-| 2 | Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract? | Al Jazeera | Конфликтная тема вокруг спутниковой связи. |
-| 2 | Missouri man loses 172-acre farmland case as court says trust never existed | Times of India | Судебный спор о недвижимости. |
-| 2 | Власти Украины обвинили в желании спасти мосты в Киеве живым щитом | Лента.ру | Политическое обвинение. |
+| 8 | New window into the human brain could unlock personalized treatments for depression | Medical Xpress | Медицинское открытие, дающее надежду на лечение депрессии. |
+| 7 | Роботизированный палец проверили на добровольцах: как отреагировал мозг | Hi-Tech Mail | Интересное исследование адаптивности мозга. |
+| 6 | Дома на Марсе будут строить из грибов и сельскохозяйственных отходов | Hi-Tech Mail | Любопытная научная концепция строительства вне Земли. |
+| 5 | Языковые модели договорились до семантического коллапса | N+1 | Научно-популярная заметка о проблемах ИИ. |
+| 5 | Bacteria can share defenses against viruses, a potential hurdle for phage therapy | Phys.org | Научная заметка, но без выраженного позитивного события. |
+| 5 | My favorite 'Christmas Star' is back, but why is it flashing red and blue? | Space.com | Познавательная заметка о звезде. |
+| 5 | Mosquitoes that don't bite humans reveal a smaller hearing gap between males and fema | Phys.org | Научное наблюдение за насекомыми. |
+| 4 | Jyothy Labs moves Delhi HC over spy camera-fitted Maxo mosquito repellent devices | Times of India | Криминальная хроника, судебный запрет. |
+| 4 | Pix of the Day: 24 December, 2026 - ‘Detty December’ in Nigeria | Africanews | Фоторепортаж, нейтрально. |
+| 3 | Ishan scripts history, surpasses Rizwan as highest T20I run-scorer in a calendar year | Times of India | Спортивная статистика, рядовое достижение. |
+| 3 | Абдель-Азиз не согласен с Роганом: «Деньги, заработанные в RAF, инвестируются в трени | Спортс.ру | Спортивный менеджмент, дискуссия о рисках. |
+| 3 | Is Barrett the biggest signing in Prem history? | BBC Sport | Трансферные новости спорта. |
+| 3 | «Зенит» выкупил все VIP-ложи на концерты Канье Уэста и планировал распространить част | Спортс.ру | Судебный спор о деньгах, не является хорошей новостью. |
+| 3 | Barry to remain with England as Ipswich move off | BBC Sport | Спортивные кадровые перестановки. |
+| 3 | India vs Sri Lanka LIVE: Second T20 cricket international | Al Jazeera | Спортивная трансляция. |
+| 3 | How to navigate hot-button debates during the Christmas holidays | France 24 | Советы по общению, не является новостью. |
+| 2 | Why talk of US military action against Cuba is growing | BBC | Политическая тема, международные отношения. |
+| 2 | Why the AfD wants to unravel the COVID debate again | Deutsche Welle | Политика, внутренние конфликты. |
+| 2 | Путин: РФ минскими соглашениями хотела восстановить украинскую государственность | ТАСС | Политика, официальные заявления. |
+| 2 | Путин раскрыл планы СВО | Лента.ру | Политика, военная тематика. |
+| 2 | Turkiye begins transfer of Russian S-400 missile systems | Al Jazeera | Политика, военные поставки. |
+| 2 | Ukraine and Russia trade blame over violations as Christmas truce begins | France 24 | Политика, конфликт. |
+| 2 | Guinea-Bissau's foreign minister announces resignation | Africanews | Политика, отставка. |
+| 2 | Путин: люди в Донбассе имели право сослаться на Устав ООН при воссоединении с РФ | ТАСС | Политика. |
+| 2 | Турист выпал из тук-тука во время отпуска мечты в Таиланде и остался с переломом чере | Лента.ру | Трагическое происшествие. |
 
 </details>
 
@@ -99,34 +99,34 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Hi-Tech Mail | 50 | 200 | 56 | 13 |
-| ТАСС | 96 | 282 | 49 | 12 |
-| Times of India | 44 | 271 | 46 | 16 |
-| Phys.org | 30 | 128 | 45 | 6 |
-| Medical Xpress | 30 | 106 | 38 | 4 |
+| Hi-Tech Mail | 50 | 202 | 57 | 13 |
+| ТАСС | 97 | 284 | 49 | 12 |
+| Times of India | 45 | 273 | 46 | 16 |
+| Phys.org | 30 | 130 | 45 | 6 |
+| Medical Xpress | 30 | 107 | 39 | 4 |
 | ABC Australia | 25 | 132 | 15 | 6 |
 | BBC Наука | 16 | 28 | 14 | 4 |
 | Mongabay | 32 | 35 | 14 | 4 |
 | Good News Network | 9 | 19 | 13 | 7 |
 | Naked Science | 20 | 33 | 12 | 2 |
-| Лента.ру | 200 | 252 | 11 | 3 |
+| Лента.ру | 200 | 254 | 11 | 3 |
 | Science Daily | 3 | 12 | 10 | 6 |
-| Africanews | 37 | 54 | 7 | 2 |
+| Africanews | 37 | 56 | 7 | 2 |
 | NASA | 7 | 17 | 7 | 2 |
-| N+1 | 10 | 27 | 6 | 1 |
-| Al Jazeera | 25 | 147 | 6 | 1 |
-| Space.com | 13 | 30 | 6 | 2 |
-| BBC Sport | 37 | 186 | 6 | 2 |
+| N+1 | 10 | 28 | 6 | 1 |
+| Al Jazeera | 25 | 149 | 6 | 1 |
+| Space.com | 14 | 31 | 6 | 2 |
+| BBC Sport | 37 | 188 | 6 | 3 |
 | My Modern Met | 10 | 20 | 6 | 3 |
-| France 24 | 24 | 67 | 5 | 1 |
+| France 24 | 24 | 69 | 5 | 1 |
 | Smithsonian | 10 | 22 | 5 | 2 |
-| BBC | 29 | 72 | 4 | 1 |
+| BBC | 28 | 73 | 4 | 1 |
 | CBC | 12 | 25 | 4 | 0 |
 | Science Daily Здоровье | 2 | 4 | 4 | 0 |
-| Спортс.ру | 20 | 274 | 4 | 3 |
+| Спортс.ру | 20 | 276 | 4 | 3 |
 | Good News Network Животные | 1 | 4 | 3 | 3 |
 | Reasons to be Cheerful | 3 | 5 | 2 | 0 |
-| Deutsche Welle | 22 | 60 | 2 | 0 |
+| Deutsche Welle | 23 | 61 | 2 | 0 |
 | ESA | 6 | 10 | 2 | 0 |
 | Good News Network Дети | 4 | 2 | 2 | 1 |
 | The Japan Times | 30 | 105 | 1 | 0 |

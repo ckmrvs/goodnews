@@ -5245,7 +5245,36 @@
   "https://lenta.ru/news/2026/12/24/raskryta-popytka-vsu-prikryt-mosty-v-kieve-zhivym-schitom/",
   "https://tass.ru/interviews/28451333",
   "news717239092",
-  "https://news.mongabay.com/?post_type=short-article&p=340513"
+  "https://news.mongabay.com/?post_type=short-article&p=340513",
+  "https://tass.ru/proisshestviya/28451711",
+  "https://tass.ru/obschestvo/28451627",
+  "https://tass.ru/proisshestviya/28451621",
+  "https://tass.ru/proisshestviya/28451593",
+  "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o#2",
+  "https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-rdf",
+  "87d01a8c493d0c2c42fb0df35f38b551",
+  "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ishan-kishan-scripts-history-surpasses-mohammad-rizwan-as-highest-t20i-run-scorer-in-a-calendar-year/articleshow/137019943.cms",
+  "https://www.sports.ru/boxing/1117495403-abdel-aziz-ne-soglasen-s-roganom-dengi-zarabotannye-v-raf-investiruyut.html",
+  "https://tass.ru/politika/28451679",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/cvx2x3x2pkyro#0",
+  "https://nplus1.ru/news/2026/12/24/llm-semantic-collapse",
+  "https://lenta.ru/news/2026/12/24/putin-raskryl-plany-svo/",
+  "https://www.aljazeera.com/?t=1798106527",
+  "48bd1948-ffaa-11f1-8e46-ef702172dde0",
+  "http://www.africanews.com/2026/12/24/guinea-bissaus-foreign-minister-announces-resignation/",
+  "news717330901",
+  "news717165841",
+  "yYo5XLaLMAA8XRejqKEupa",
+  "b4bba2e04963f6fd623a8753de126461",
+  "https://timesofindia.indiatimes.com/city/delhi/that-mosquito-repellent-in-your-room-could-be-hiding-a-spy-camera-on-jyothy-labs-plea-delhi-high-court-orders-sellers-of-rigged-maxo-devices-to-pull-listings-photos-videos-within-36-hours/articleshow/137018971.cms",
+  "https://www.sports.ru/football/1117495329-zenit-vykupil-vse-vip-lozhi-na-konczerty-kane-uesta-i-planiroval-raspr.html",
+  "https://tass.ru/politika/28451675",
+  "https://www.bbc.co.uk/sport/football/articles/c674480gm220o#13",
+  "https://lenta.ru/news/2026/12/24/turist-vypal-iz-tuk-tuka-vo-vremya-otpuska-mechty-v-tailande-i-ostalsya-s-perelomom-cherepa/",
+  "https://www.aljazeera.com/?t=1798110425",
+  "99e40918-ffa9-11f1-adb0-8f65aa47f257",
+  "http://www.africanews.com/2026/12/24/pix-of-the-day-24-december-2026-detty-december-in-nigeria/",
+  "news717331981"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -5596,7 +5625,8 @@
   "12ea63be883fb5d4",
   "71a297e74558dc96",
   "b06faaa1b6718afc",
-  "ba7d809cc86ff4ec"
+  "ba7d809cc86ff4ec",
+  "b22024454ba3fe05"
  ],
  "published": [
   {
@@ -8167,6 +8197,15 @@
    "score": 8.0,
    "category": "природа",
    "at": "2026-12-24T15:46:16+00:00"
+  },
+  {
+   "title": "История возвращения крикетиста в мировой рейтинг",
+   "post": "Олли Робинсон, который два года назад был близок к уходу из крикета, совершил невероятный камбэк. После потери контракта и личных трудностей он сумел вернуться в форму и был признан лучшим боулером мира в своем виде спорта.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "score": 8.0,
+   "category": "спорт",
+   "at": "2026-12-24T16:16:28+00:00"
   }
  ],
  "published_roots": [
@@ -11038,9 +11077,16 @@
    "редк",
    "рожд",
    "снеж"
+  ],
+  [
+   "возв",
+   "исто",
+   "крик",
+   "миро",
+   "рейт"
   ]
  ],
- "last_category": "природа",
+ "last_category": "спорт",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-24T15:46:11+00:00",
@@ -11050,32 +11096,32 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-24T15:46:11+00:00",
-  "Лента.ру": "2026-12-24T15:46:11+00:00",
-  "Hi-Tech Mail": "2026-12-24T15:46:11+00:00",
-  "Спортс.ру": "2026-12-24T15:46:11+00:00",
+  "ТАСС": "2026-12-24T16:16:22+00:00",
+  "Лента.ру": "2026-12-24T16:16:22+00:00",
+  "Hi-Tech Mail": "2026-12-24T16:16:22+00:00",
+  "Спортс.ру": "2026-12-24T16:16:22+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
-  "France 24": "2026-12-24T15:46:11+00:00",
-  "Times of India": "2026-12-24T15:46:11+00:00",
-  "Phys.org": "2026-12-24T15:46:11+00:00",
-  "Medical Xpress": "2026-12-24T15:46:11+00:00",
+  "France 24": "2026-12-24T16:16:22+00:00",
+  "Times of India": "2026-12-24T16:16:22+00:00",
+  "Phys.org": "2026-12-24T16:16:22+00:00",
+  "Medical Xpress": "2026-12-24T16:16:22+00:00",
   "Naked Science": "2026-12-24T15:17:05+00:00",
   "Good News Network": "2026-12-24T15:17:05+00:00",
-  "BBC": "2026-12-24T14:46:11+00:00",
+  "BBC": "2026-12-24T16:16:22+00:00",
   "BBC Наука": "2026-12-24T15:17:05+00:00",
-  "Al Jazeera": "2026-12-24T15:46:11+00:00",
-  "Deutsche Welle": "2026-12-24T15:17:05+00:00",
-  "BBC Sport": "2026-12-24T15:46:11+00:00",
-  "N+1": "2026-12-24T15:46:11+00:00",
+  "Al Jazeera": "2026-12-24T16:16:22+00:00",
+  "Deutsche Welle": "2026-12-24T16:16:22+00:00",
+  "BBC Sport": "2026-12-24T16:16:22+00:00",
+  "N+1": "2026-12-24T16:16:22+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
   "ABC Australia": "2026-12-24T13:16:19+00:00",
   "The Japan Times": "2026-12-24T12:16:30+00:00",
-  "Africanews": "2026-12-24T15:46:11+00:00",
+  "Africanews": "2026-12-24T16:16:22+00:00",
   "Science Daily": "2026-12-23T19:01:48+00:00",
   "NASA": "2026-12-24T11:16:13+00:00",
-  "Space.com": "2026-12-24T15:46:11+00:00",
+  "Space.com": "2026-12-24T16:16:22+00:00",
   "The Verge": "2026-12-24T15:46:11+00:00",
   "Science Daily Здоровье": "2026-12-23T18:31:34+00:00"
  },
@@ -11388,41 +11434,41 @@
   },
   "2026-12-24": {
    "Hi-Tech Mail": {
-    "seen": 60,
-    "good": 16,
+    "seen": 62,
+    "good": 17,
     "posted": 5
    },
    "Times of India": {
-    "seen": 100,
+    "seen": 102,
     "good": 22,
     "posted": 6
    },
    "ТАСС": {
-    "seen": 106,
+    "seen": 108,
     "good": 15,
     "posted": 5
    },
    "Al Jazeera": {
-    "seen": 44,
+    "seen": 46,
     "good": 2,
     "posted": 1
    },
    "BBC Sport": {
-    "seen": 57,
+    "seen": 59,
     "good": 3,
-    "posted": 1
+    "posted": 2
    },
    "Medical Xpress": {
-    "seen": 13,
+    "seen": 14,
     "posted": 1,
-    "good": 4
+    "good": 5
    },
    "Спортс.ру": {
-    "seen": 93,
+    "seen": 95,
     "good": 1
    },
    "BBC": {
-    "seen": 20,
+    "seen": 21,
     "good": 2,
     "posted": 1
    },
@@ -11432,7 +11478,7 @@
     "posted": 2
    },
    "Phys.org": {
-    "seen": 16,
+    "seen": 18,
     "posted": 1,
     "good": 3
    },
@@ -11441,7 +11487,7 @@
     "good": 1
    },
    "Лента.ру": {
-    "seen": 94,
+    "seen": 96,
     "posted": 1,
     "good": 3
    },
@@ -11454,10 +11500,10 @@
     "good": 2
    },
    "Deutsche Welle": {
-    "seen": 11
+    "seen": 12
    },
    "France 24": {
-    "seen": 13
+    "seen": 15
    },
    "BBC Наука": {
     "seen": 8,
@@ -11478,12 +11524,12 @@
     "seen": 2
    },
    "N+1": {
-    "seen": 11,
+    "seen": 12,
     "good": 3,
     "posted": 1
    },
    "Africanews": {
-    "seen": 14,
+    "seen": 16,
     "good": 5,
     "posted": 2
    },
@@ -11497,7 +11543,7 @@
     "seen": 2
    },
    "Space.com": {
-    "seen": 5,
+    "seen": 6,
     "good": 3,
     "posted": 1
    },
