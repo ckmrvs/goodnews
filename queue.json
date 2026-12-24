@@ -499,28 +499,6 @@
   "checked": true
  },
  {
-  "id": "https://www.bbc.co.uk/news/articles/cr1553welkl7o#1",
-  "title": "Beavers return to valley after 500-year absence",
-  "title_ru": "Бобры вернулись в долину спустя 500 лет",
-  "post": "Семейство бобров поселилось на обширной территории заповедника в Уэст-Йоркшире. Это произошло впервые за пять веков отсутствия этих животных в регионе.",
-  "summary": "The family of beavers is making their home on a 2,500-acre estate in West Yorkshire",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/deb7/live/700e97e0-fe1c-11f1-8a12-ff4890b186c7.jpg",
-  "link": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Наука",
-  "lang": "en",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "b20353639a84040f",
-  "roots": [
-   "бобр",
-   "верн",
-   "доли",
-   "спус"
-  ],
-  "queued_at": "2026-12-24T06:46:44+00:00",
-  "checked": true
- },
- {
   "id": "3a6057790a9cccfb9bde8620b41f7b10",
   "title": "Модель OpenAI спроектировала 64-битное процессорное ядро RISC-V",
   "title_ru": "ИИ спроектировал работающее процессорное ядро",
@@ -2244,32 +2222,6 @@
   "checked": true
  },
  {
-  "id": "https://tass.ru/obschestvo/28438461",
-  "title": "Цивилев исполнит детские мечты о работе полицейского, физике и балете",
-  "title_ru": "",
-  "post": "Министр энергетики России принял участие в акции «Елка желаний». В рамках благотворительного проекта он поможет исполнить мечты детей, которые хотят узнать больше о работе полиции, физике и искусстве балета.",
-  "summary": "Министр энергетики России принял участие в благотворительной акции \"Елка желаний\"",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28438461",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "0745390cbfb3aff3",
-  "roots": [
-   "бале",
-   "детс",
-   "испо",
-   "мечт",
-   "поли",
-   "рабо",
-   "физи",
-   "циви"
-  ],
-  "queued_at": "2026-12-21T10:47:04+00:00",
-  "checked": true
- },
- {
   "id": "https://tass.ru/obschestvo/28449933",
   "title": "В Подмосковье закрепили право на бесплатный отдых для детей участников СВО",
   "title_ru": "В Подмосковье ввели бесплатный отдых для детей участников СВО",
@@ -2806,6 +2758,52 @@
    "прим"
   ],
   "queued_at": "2026-12-24T10:46:21+00:00",
+  "checked": true
+ },
+ {
+  "id": "news717244854",
+  "title": "Manufactured sponge traps microplastics and uses sunlight to clean them for recycling",
+  "title_ru": "Создана губка, очищающая воду от микропластика",
+  "post": "Ученые создали специальную губку, которая эффективно улавливает микропластик в воде. Благодаря воздействию солнечного света материал очищается от загрязнений, что позволяет использовать его повторно и упрощает переработку собранного пластика.",
+  "summary": "Microplastics can pick up dyes, drug residues and other chemicals as they move through water. The contamination makes the particles harder to recycle once they are captured.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/manufactured-sponge-tr.jpg",
+  "link": "https://phys.org/news/2026-12-sponge-microplastics-sunlight-recycling.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "природа",
+  "score": 7.0,
+  "fingerprint": "04a427b73329532d",
+  "roots": [
+   "губк",
+   "микр",
+   "очищ",
+   "созд"
+  ],
+  "queued_at": "2026-12-24T11:16:13+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://tass.ru/nauka/28450441",
+  "title": "Разработана инновационная система доставки лекарств в суставы",
+  "title_ru": "В России создали уникальную систему доставки лекарств в суставы",
+  "post": "Технология не имеет аналогов в странах Евразийского экономического союза. Разработка поможет повысить эффективность лечения заболеваний опорно-двигательного аппарата.",
+  "summary": "Такая лекарственная форма не имеет аналогов в России и странах Евразийского экономического союза",
+  "image": "",
+  "link": "https://tass.ru/nauka/28450441",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "07d8dee3b87c1166",
+  "roots": [
+   "дост",
+   "лека",
+   "сист",
+   "созд",
+   "суст",
+   "уник"
+  ],
+  "queued_at": "2026-12-24T11:16:13+00:00",
   "checked": true
  }
 ]
