@@ -5274,7 +5274,31 @@
   "https://www.aljazeera.com/?t=1798110425",
   "99e40918-ffa9-11f1-adb0-8f65aa47f257",
   "http://www.africanews.com/2026/12/24/pix-of-the-day-24-december-2026-detty-december-in-nigeria/",
-  "news717331981"
+  "news717331981",
+  "https://www.sports.ru/hockey/1117495527-krikunov-o-xartli-v-shanxae-on-uzhe-stolko-raz-zakanchival-kareru-no-v.html",
+  "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o#0",
+  "https://www.goodnewsnetwork.org/?p=245309",
+  "e5487c5e9d233ac4c3de736adee93b7b",
+  "https://tass.ru/obschestvo/28451581",
+  "https://timesofindia.indiatimes.com/world/us/ohio-residents-opposed-a-2768-acre-solar-project-questioning-the-weight-given-to-local-officials-and-the-plan-for-emergency-services-the-state-supreme-court-has-upheld-approval-of-the-development/articleshow/137019833.cms",
+  "https://www.aljazeera.com/?t=1798128307",
+  "news717333303",
+  "https://nplus1.ru/news/2026/12/24/figure-ai-the-loop",
+  "7edeca8e-ffb0-11f1-bc63-5504c55fe7a3",
+  "http://www.africanews.com/2026/12/24/guinea-bissaus-interim-leader-pardons-9-jailed-over-failed-2022-coup/",
+  "news717332343",
+  "https://www.sports.ru/basketball/1117495487-derozan-samovolno-pokinul-match-s-lejkers-ego-budushhee-v-denvere-pod-.html",
+  "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero#5",
+  "b4fabd76d91594b912db88c952c2b2eb",
+  "https://tass.ru/mezhdunarodnaya-panorama/28451857",
+  "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ind-vs-sl-2nd-t20i-why-is-ishan-kishan-not-keeping-wickets-in-the-second-innings/articleshow/137021295.cms",
+  "https://lenta.ru/news/2026/12/24/ministr-kultury-zayavila-o-nehvatke-rezhisserov/",
+  "https://www.aljazeera.com/?t=1798121707",
+  "news717331261",
+  "849a5ada-ffae-11f1-8278-bd805fd4ae78",
+  "http://www.africanews.com/2026/12/24/libya-restarts-key-oil-pipeline-shuttered-by-militia/",
+  "news717332041",
+  "https://www.sports.ru/hockey/1117491898-fonbet-chempionat-kxl-lada-protiv-avtomobilista-lokomotiv-primet-czska.html"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -5626,7 +5650,8 @@
   "71a297e74558dc96",
   "b06faaa1b6718afc",
   "ba7d809cc86ff4ec",
-  "b22024454ba3fe05"
+  "b22024454ba3fe05",
+  "e31a51fd1a9bc11c"
  ],
  "published": [
   {
@@ -8206,6 +8231,15 @@
    "score": 8.0,
    "category": "спорт",
    "at": "2026-12-24T16:16:28+00:00"
+  },
+  {
+   "title": "Астрономы впервые обнаружили космическую спираль Эйнштейна",
+   "post": "Гравитационное линзирование исказило свет далекого объекта необычным образом, превратив его в четкую спираль. Это позволило обнаружить космического монстра массой в 23 миллиарда солнечных масс.",
+   "link": "https://naked-science.ru/article/astronomy/obnaruzhili-pervuyu-spiral",
+   "source": "Naked Science",
+   "score": 9.0,
+   "category": "космос",
+   "at": "2026-12-24T16:46:13+00:00"
   }
  ],
  "published_roots": [
@@ -11084,9 +11118,17 @@
    "крик",
    "миро",
    "рейт"
+  ],
+  [
+   "астр",
+   "впер",
+   "косм",
+   "обна",
+   "спир",
+   "эйнш"
   ]
  ],
- "last_category": "спорт",
+ "last_category": "космос",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-24T15:46:11+00:00",
@@ -11096,29 +11138,29 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-24T16:16:22+00:00",
-  "Лента.ру": "2026-12-24T16:16:22+00:00",
-  "Hi-Tech Mail": "2026-12-24T16:16:22+00:00",
-  "Спортс.ру": "2026-12-24T16:16:22+00:00",
+  "ТАСС": "2026-12-24T16:46:09+00:00",
+  "Лента.ру": "2026-12-24T16:46:09+00:00",
+  "Hi-Tech Mail": "2026-12-24T16:46:09+00:00",
+  "Спортс.ру": "2026-12-24T16:46:09+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
-  "France 24": "2026-12-24T16:16:22+00:00",
-  "Times of India": "2026-12-24T16:16:22+00:00",
-  "Phys.org": "2026-12-24T16:16:22+00:00",
-  "Medical Xpress": "2026-12-24T16:16:22+00:00",
+  "France 24": "2026-12-24T16:46:09+00:00",
+  "Times of India": "2026-12-24T16:46:09+00:00",
+  "Phys.org": "2026-12-24T16:46:09+00:00",
+  "Medical Xpress": "2026-12-24T16:46:09+00:00",
   "Naked Science": "2026-12-24T15:17:05+00:00",
-  "Good News Network": "2026-12-24T15:17:05+00:00",
+  "Good News Network": "2026-12-24T16:46:09+00:00",
   "BBC": "2026-12-24T16:16:22+00:00",
   "BBC Наука": "2026-12-24T15:17:05+00:00",
-  "Al Jazeera": "2026-12-24T16:16:22+00:00",
+  "Al Jazeera": "2026-12-24T16:46:09+00:00",
   "Deutsche Welle": "2026-12-24T16:16:22+00:00",
-  "BBC Sport": "2026-12-24T16:16:22+00:00",
-  "N+1": "2026-12-24T16:16:22+00:00",
+  "BBC Sport": "2026-12-24T16:46:09+00:00",
+  "N+1": "2026-12-24T16:46:09+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
   "ABC Australia": "2026-12-24T13:16:19+00:00",
   "The Japan Times": "2026-12-24T12:16:30+00:00",
-  "Africanews": "2026-12-24T16:16:22+00:00",
+  "Africanews": "2026-12-24T16:46:09+00:00",
   "Science Daily": "2026-12-23T19:01:48+00:00",
   "NASA": "2026-12-24T11:16:13+00:00",
   "Space.com": "2026-12-24T16:16:22+00:00",
@@ -11434,37 +11476,37 @@
   },
   "2026-12-24": {
    "Hi-Tech Mail": {
-    "seen": 62,
+    "seen": 64,
     "good": 17,
     "posted": 5
    },
    "Times of India": {
-    "seen": 102,
+    "seen": 104,
     "good": 22,
     "posted": 6
    },
    "ТАСС": {
-    "seen": 108,
+    "seen": 110,
     "good": 15,
     "posted": 5
    },
    "Al Jazeera": {
-    "seen": 46,
+    "seen": 48,
     "good": 2,
     "posted": 1
    },
    "BBC Sport": {
-    "seen": 59,
+    "seen": 61,
     "good": 3,
     "posted": 2
    },
    "Medical Xpress": {
-    "seen": 14,
+    "seen": 16,
     "posted": 1,
     "good": 5
    },
    "Спортс.ру": {
-    "seen": 95,
+    "seen": 98,
     "good": 1
    },
    "BBC": {
@@ -11478,7 +11520,7 @@
     "posted": 2
    },
    "Phys.org": {
-    "seen": 18,
+    "seen": 20,
     "posted": 1,
     "good": 3
    },
@@ -11487,7 +11529,7 @@
     "good": 1
    },
    "Лента.ру": {
-    "seen": 96,
+    "seen": 98,
     "posted": 1,
     "good": 3
    },
@@ -11503,7 +11545,7 @@
     "seen": 12
    },
    "France 24": {
-    "seen": 15
+    "seen": 17
    },
    "BBC Наука": {
     "seen": 8,
@@ -11512,24 +11554,24 @@
    },
    "Good News Network": {
     "posted": 1,
-    "seen": 3,
-    "good": 2
+    "seen": 4,
+    "good": 3
    },
    "Naked Science": {
     "seen": 13,
     "good": 5,
-    "posted": 1
+    "posted": 2
    },
    "The Art Newspaper": {
     "seen": 2
    },
    "N+1": {
-    "seen": 12,
+    "seen": 13,
     "good": 3,
     "posted": 1
    },
    "Africanews": {
-    "seen": 16,
+    "seen": 18,
     "good": 5,
     "posted": 2
    },
@@ -11554,6 +11596,7 @@
   }
  },
  "retries": {
-  "news717151098": 1
+  "news717151098": 1,
+  "https://lenta.ru/news/2026/12/24/poymavshaya-ogromnuyu-rybu-13-letnyaya-devochka-pobila-dva-mirovyh-rekorda/": 1
  }
 }

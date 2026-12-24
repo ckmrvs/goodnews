@@ -1,20 +1,21 @@
-# Последний запуск — 24.12.2026 19:16 МСК
+# Последний запуск — 24.12.2026 19:46 МСК
 
-- собрано свежих новостей: 896
-- отсеяно: уже видели — 539, стоп-слово — 4, дубль — 17
-- дошло до оценки: 336
+- собрано свежих новостей: 900
+- отсеяно: уже видели — 543, дубль — 24
+- дошло до оценки: 333
 - модель: gemini-3.1-flash-lite, оценено 25
-- добавлено в очередь: 2
+- переписано неудачных текстов: 1 из 2
+- добавлено в очередь: 1
 - опубликовано: 1, осталось в запасе: 108
 
 ## Что опубликовано
 
-- **История возвращения крикетиста в мировой рейтинг** (BBC Sport, спорт) — категория «спорт» по очереди
-- картинка: 1024×576
+- **Астрономы впервые обнаружили космическую спираль Эйнштейна** (Naked Science, космос) — категория «космос» по очереди
+- картинка: 1004×1002
 
 ## Запас по категориям
 
-медицина — 33, общество — 30, животные — 11, космос — 9, наука — 9, технологии — 7, природа — 3, дети — 2, спорт — 2, культура — 2
+медицина — 33, общество — 30, животные — 11, наука — 9, космос — 8, технологии — 7, природа — 4, дети — 2, спорт — 2, культура — 2
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -35,8 +36,8 @@
 | 9 | Ученые научились восстанавливать донорские органы перед пересадкой | медицина | Medical Xpress |
 | 9 | Раскрыта тайна маскировки возбудителя сонной болезни | медицина | Hi-Tech Mail |
 | 9 | Российские ученые создали VR-программу для реабилитации после инсульта | медицина | Naked Science |
-| 9 | Астрономы впервые обнаружили космическую спираль Эйнштейна | космос | Naked Science |
 | 9 | Сова из нью-йоркской елки помогла спасти центр помощи животных | животные | Times of India |
+| 9 | В реку Хан в Сеуле вернулись евразийские выдры | природа | Good News Network |
 | 8 | ИИ нашел способ сделать идеальный бургер | технологии | Hi-Tech Mail |
 | 8 | В России начали применять новые методы лечения онкологии | медицина | ТАСС |
 | 8 | Квантовый датчик для навигации без GPS прошел испытания | технологии | Hi-Tech Mail |
@@ -67,31 +68,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | New window into the human brain could unlock personalized treatments for depression | Medical Xpress | Медицинское открытие, дающее надежду на лечение депрессии. |
-| 7 | Роботизированный палец проверили на добровольцах: как отреагировал мозг | Hi-Tech Mail | Интересное исследование адаптивности мозга. |
-| 6 | Дома на Марсе будут строить из грибов и сельскохозяйственных отходов | Hi-Tech Mail | Любопытная научная концепция строительства вне Земли. |
-| 5 | Языковые модели договорились до семантического коллапса | N+1 | Научно-популярная заметка о проблемах ИИ. |
-| 5 | Bacteria can share defenses against viruses, a potential hurdle for phage therapy | Phys.org | Научная заметка, но без выраженного позитивного события. |
-| 5 | My favorite 'Christmas Star' is back, but why is it flashing red and blue? | Space.com | Познавательная заметка о звезде. |
-| 5 | Mosquitoes that don't bite humans reveal a smaller hearing gap between males and fema | Phys.org | Научное наблюдение за насекомыми. |
-| 4 | Jyothy Labs moves Delhi HC over spy camera-fitted Maxo mosquito repellent devices | Times of India | Криминальная хроника, судебный запрет. |
-| 4 | Pix of the Day: 24 December, 2026 - ‘Detty December’ in Nigeria | Africanews | Фоторепортаж, нейтрально. |
-| 3 | Ishan scripts history, surpasses Rizwan as highest T20I run-scorer in a calendar year | Times of India | Спортивная статистика, рядовое достижение. |
-| 3 | Абдель-Азиз не согласен с Роганом: «Деньги, заработанные в RAF, инвестируются в трени | Спортс.ру | Спортивный менеджмент, дискуссия о рисках. |
-| 3 | Is Barrett the biggest signing in Prem history? | BBC Sport | Трансферные новости спорта. |
-| 3 | «Зенит» выкупил все VIP-ложи на концерты Канье Уэста и планировал распространить част | Спортс.ру | Судебный спор о деньгах, не является хорошей новостью. |
-| 3 | Barry to remain with England as Ipswich move off | BBC Sport | Спортивные кадровые перестановки. |
-| 3 | India vs Sri Lanka LIVE: Second T20 cricket international | Al Jazeera | Спортивная трансляция. |
-| 3 | How to navigate hot-button debates during the Christmas holidays | France 24 | Советы по общению, не является новостью. |
-| 2 | Why talk of US military action against Cuba is growing | BBC | Политическая тема, международные отношения. |
-| 2 | Why the AfD wants to unravel the COVID debate again | Deutsche Welle | Политика, внутренние конфликты. |
-| 2 | Путин: РФ минскими соглашениями хотела восстановить украинскую государственность | ТАСС | Политика, официальные заявления. |
-| 2 | Путин раскрыл планы СВО | Лента.ру | Политика, военная тематика. |
-| 2 | Turkiye begins transfer of Russian S-400 missile systems | Al Jazeera | Политика, военные поставки. |
-| 2 | Ukraine and Russia trade blame over violations as Christmas truce begins | France 24 | Политика, конфликт. |
-| 2 | Guinea-Bissau's foreign minister announces resignation | Africanews | Политика, отставка. |
-| 2 | Путин: люди в Донбассе имели право сослаться на Устав ООН при воссоединении с РФ | ТАСС | Политика. |
-| 2 | Турист выпал из тук-тука во время отпуска мечты в Таиланде и остался с переломом чере | Лента.ру | Трагическое происшествие. |
+| 9 | Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River | Good News Network | Возвращение редкого вида животных в городскую среду — отличная новость о восстан |
+| 8 | Поймавшая огромную рыбу 13-летняя девочка побила два мировых рекорда | Лента.ру | Вдохновляющее достижение юной спортсменки. |
+| 5 | РСО: более 700 студентов впервые поработали на объектах водного транспорта в 2026 год | ТАСС | Нейтральная новость о трудовой практике студентов. |
+| 5 | Figure заставила 400 андроидов круглосуточно мыть посуду | N+1 | Любопытная новость о технологиях, но без явного позитивного эффекта для людей. |
+| 5 | HELLS is hard to miss as it helps cancer cells repair DNA damage | Medical Xpress | Научная информация о механизмах работы раковых клеток, требующая контекста. |
+| 5 | Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magn | Phys.org | Сложное научное открытие, понятное только специалистам. |
+| 5 | Libya restarts key oil pipeline shuttered by militia | Africanews | Экономическая новость о восстановлении инфраструктуры. |
+| 5 | Mouse model reveals systemic immune-related adverse events of radioimmunotherapy | Medical Xpress | Медицинское исследование на животных, требующее дальнейших испытаний. |
+| 3 | Крикунов о Хартли в «Шанхае»: «Он уже столько раз заканчивал карьеру, но возобновлял  | Спортс.ру | Спортивные слухи и обсуждение карьеры тренера не являются хорошей новостью. |
+| 3 | 'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal | BBC Sport | Рядовая новость о трансфере игрока. |
+| 3 | Эндокринолог объяснила, почему не стоит запивать алкоголь соком из пакета | Hi-Tech Mail | Советы по здоровью, основанные на предостережении. |
+| 3 | Ohio residents opposed 2,768-acre solar project; top court upholds approval | Times of India | Административные и судебные споры вокруг строительства. |
+| 3 | Wider pay gaps within unions can weaken their ability to collectively bargain | Phys.org | Аналитическая статья о профсоюзах и экономике. |
+| 3 | Дерозан самовольно покинул матч с «Лейкерс», его будущее в «Денвере» под вопросом | Спортс.ру | Скандал в спортивной команде. |
+| 3 | Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report | BBC Sport | Рейтинг игроков, узкоспециальная спортивная аналитика. |
+| 3 | Россиянам рассказали, как избежать финансовой ямы после новогодних праздников | Hi-Tech Mail | Советы по финансовой грамотности, основанные на страхе перед долгами. |
+| 3 | IND vs SL 2nd T20I: Why is Ishan Kishan not keeping wickets in the second innings? | Times of India | Спортивная новость о травме игрока. |
+| 3 | Министр культуры заявила о нехватке режиссеров | Лента.ру | Административная проблема в сфере культуры. |
+| 3 | Фонбет Чемпионат КХЛ. «Лада» против «Автомобилиста», «Локомотив» принимает ЦСКА, «Шан | Спортс.ру | Анонс спортивных матчей. |
+| 2 | 26 miners rescued from flooded gold mine in northern Bolivia | Al Jazeera | Спасение шахтеров из затопленной шахты — это новость о происшествии, где люди ок |
+| 2 | France's presidential election: Shorter campaigns "favour better-known candidates" | France 24 | Политическая новость о выборах. |
+| 2 | Guinea-Bissau's interim leader pardons 9 jailed over failed 2022 coup | Africanews | Политическая новость о помиловании участников переворота. |
+| 2 | WP: администрация Трампа готовится к достижению компромиссов с демократами | ТАСС | Политическая новость. |
+| 2 | Two Indian crew missing after tankers struck off Oman coast | Al Jazeera | Происшествие с танкерами и пропавшими людьми. |
+| 2 | Ukraine: The Christmas truce takes effect after days of intense strikes | France 24 | Политическая и военная тема. |
 
 </details>
 
@@ -99,32 +100,32 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Hi-Tech Mail | 50 | 202 | 57 | 13 |
-| ТАСС | 97 | 284 | 49 | 12 |
-| Times of India | 45 | 273 | 46 | 16 |
-| Phys.org | 30 | 130 | 45 | 6 |
-| Medical Xpress | 30 | 107 | 39 | 4 |
+| Hi-Tech Mail | 50 | 204 | 57 | 13 |
+| ТАСС | 97 | 286 | 49 | 12 |
+| Times of India | 44 | 275 | 46 | 16 |
+| Phys.org | 30 | 132 | 45 | 6 |
+| Medical Xpress | 30 | 109 | 39 | 4 |
 | ABC Australia | 25 | 132 | 15 | 6 |
+| Good News Network | 10 | 20 | 14 | 7 |
 | BBC Наука | 16 | 28 | 14 | 4 |
 | Mongabay | 32 | 35 | 14 | 4 |
-| Good News Network | 9 | 19 | 13 | 7 |
-| Naked Science | 20 | 33 | 12 | 2 |
-| Лента.ру | 200 | 254 | 11 | 3 |
+| Naked Science | 20 | 33 | 12 | 3 |
+| Лента.ру | 200 | 256 | 11 | 3 |
 | Science Daily | 3 | 12 | 10 | 6 |
-| Africanews | 37 | 56 | 7 | 2 |
+| Africanews | 40 | 58 | 7 | 2 |
 | NASA | 7 | 17 | 7 | 2 |
-| N+1 | 10 | 28 | 6 | 1 |
-| Al Jazeera | 25 | 149 | 6 | 1 |
+| N+1 | 10 | 29 | 6 | 1 |
+| Al Jazeera | 25 | 151 | 6 | 1 |
 | Space.com | 14 | 31 | 6 | 2 |
-| BBC Sport | 37 | 188 | 6 | 3 |
+| BBC Sport | 37 | 190 | 6 | 3 |
 | My Modern Met | 10 | 20 | 6 | 3 |
-| France 24 | 24 | 69 | 5 | 1 |
+| France 24 | 24 | 71 | 5 | 1 |
 | Smithsonian | 10 | 22 | 5 | 2 |
 | BBC | 28 | 73 | 4 | 1 |
 | CBC | 12 | 25 | 4 | 0 |
 | Science Daily Здоровье | 2 | 4 | 4 | 0 |
-| Спортс.ру | 20 | 276 | 4 | 3 |
-| Good News Network Животные | 1 | 4 | 3 | 3 |
+| Спортс.ру | 20 | 279 | 4 | 3 |
+| Good News Network Животные | 2 | 4 | 3 | 3 |
 | Reasons to be Cheerful | 3 | 5 | 2 | 0 |
 | Deutsche Welle | 23 | 61 | 2 | 0 |
 | ESA | 6 | 10 | 2 | 0 |

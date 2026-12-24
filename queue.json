@@ -2046,30 +2046,6 @@
   "checked": true
  },
  {
-  "id": "https://naked-science.ru/?p=1236930",
-  "title": "Астрономы обнаружили первую спираль Эйнштейна",
-  "title_ru": "Астрономы впервые обнаружили космическую спираль Эйнштейна",
-  "post": "Гравитационное линзирование исказило свет далекого объекта необычным образом, превратив его в четкую спираль. Это позволило обнаружить космического монстра массой в 23 миллиарда солнечных масс.",
-  "summary": "Массивные объекты часто искажают свет от далеких галактик, лежащих за ними, — это называют гравитационным линзированием. Теперь астрономы впервые за всю историю наблюдений обнаружили линзу, которая «превратила» далекий объект в спираль. Это помогло найти крайне необычную черную дыру, в 23 миллиарда раз массивнее Солнца.",
-  "image": "https://naked-science.ru/wp-content/uploads/2026/12/spi.jpg",
-  "link": "https://naked-science.ru/article/astronomy/obnaruzhili-pervuyu-spiral",
-  "source": "Naked Science",
-  "lang": "ru",
-  "category": "космос",
-  "score": 9.0,
-  "fingerprint": "e31a51fd1a9bc11c",
-  "roots": [
-   "астр",
-   "впер",
-   "косм",
-   "обна",
-   "спир",
-   "эйнш"
-  ],
-  "queued_at": "2026-12-24T13:16:19+00:00",
-  "checked": true
- },
- {
   "id": "https://naked-science.ru/?p=1236932",
   "title": "Археологи обнаружили в китайской пустыне 243 километра средневековых оросительных каналов",
   "title_ru": "В китайской пустыне нашли 243 километра древних каналов",
@@ -2554,6 +2530,28 @@
    "чело"
   ],
   "queued_at": "2026-12-24T16:16:22+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245309",
+  "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+  "title_ru": "В реку Хан в Сеуле вернулись евразийские выдры",
+  "post": "Спустя 30 лет отсутствия хищники вновь заселили водоем. Ученые фиксируют рост популяции: если в 2016 году здесь видели лишь одну особь, то сейчас их число значительно увеличилось.",
+  "summary": "An apex predator has reclaimed its spot at the top of the food chain in a crowded river in one of the world’s largest metropolises. Over the past decade, Seoul scientists have recorded the gradual return of the Eurasian river otter to the Han River, with a solitary individual in 2016 growing to at least […] The post Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "природа",
+  "score": 9.0,
+  "fingerprint": "5c48f95f78c1b152",
+  "roots": [
+   "верн",
+   "выдр",
+   "евра",
+   "сеул"
+  ],
+  "queued_at": "2026-12-24T16:46:09+00:00",
   "checked": true
  }
 ]
