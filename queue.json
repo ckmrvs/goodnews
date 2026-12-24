@@ -1,5 +1,29 @@
 [
  {
+  "id": "https://tass.ru/obschestvo/28449591",
+  "title": "В \"Склифе\" сообщили, что операции по пересадке кистей рук поставлены \"на поток\"",
+  "title_ru": "В Склифе поставили на поток операции по пересадке кистей рук",
+  "post": "В НИИ Склифосовского запустили программу пересадки кистей рук на постоянной основе. Это первый подобный опыт в России, позволяющий вернуть пациентам функциональность конечностей после тяжелых травм.",
+  "summary": "НИИ скорой помощи им. Н. В. Склифосовского первым в России запустил программу аллотрансплантации кистей рук",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28449591",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "b06faaa1b6718afc",
+  "roots": [
+   "кист",
+   "опер",
+   "пере",
+   "пост",
+   "пото",
+   "скли"
+  ],
+  "queued_at": "2026-12-24T08:16:34+00:00",
+  "checked": true
+ },
+ {
   "id": "https://timesofindia.indiatimes.com/life-style/people/his-father-collected-golf-balls-at-a-club-working-as-a-caddie-while-he-practised-with-used-balls-on-open-fields-now-17-year-old-prince-bainsla-from-haryanas-palwal-has-become-an-all-india-junior-golf-champion/articleshow/136976656.cms",
   "title": "Palwal caddie's son practised with used balls; wins national junior golf title",
   "title_ru": "Сын кедди из Индии стал чемпионом страны по гольфу среди юниоров",
@@ -329,6 +353,31 @@
    "созд"
   ],
   "queued_at": "2026-12-22T12:31:32+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/a-pennsylvania-woman-buys-an-old-camera-at-goodwill-develops-its-forgotten-film-and-discovers-a-strangers-christmas-memories-search-launched-to-identify-the-family/articleshow/137005003.cms",
+  "title": "Pennsylvania woman buys old camera; finds Christmas photos, seeks family",
+  "title_ru": "Женщина ищет владельцев старых рождественских фото, найденных в купленной камере",
+  "post": "Жительница Пенсильвании купила старый фотоаппарат и обнаружила в нем пленку с праздничными снимками. Теперь она ищет семью, которой принадлежали эти кадры, чтобы вернуть им память.",
+  "summary": "",
+  "image": "https://static.toiimg.com/photo/msid-137005175,imgsize-723322.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/a-pennsylvania-woman-buys-an-old-camera-at-goodwill-develops-its-forgotten-film-and-discovers-a-strangers-christmas-memories-search-launched-to-identify-the-family/articleshow/137005003.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "84de39c19488fded",
+  "roots": [
+   "влад",
+   "женщ",
+   "каме",
+   "купл",
+   "найд",
+   "рожд",
+   "стар"
+  ],
+  "queued_at": "2026-12-24T08:16:34+00:00",
   "checked": true
  },
  {
@@ -680,30 +729,6 @@
    "посл",
    "шест",
    "шрил"
-  ],
-  "queued_at": "2026-12-23T23:01:44+00:00",
-  "checked": true
- },
- {
-  "id": "b19be6cf52a281cd484910cec1ee088b",
-  "title": "У берегов Антарктиды обнаружены сотни неизвестных видов донной фауны",
-  "title_ru": "У берегов Антарктиды нашли сотни новых видов животных",
-  "post": "Генетический анализ донных отложений в Антарктике выявил сотни неизвестных ранее видов животных. Это открытие доказывает, что даже в самых суровых условиях планеты скрывается огромное разнообразие жизни.",
-  "summary": "Под ледяными водами Антарктики кипит жизнь, какой не снилась персонажам пьесы Максима Горького «На дне». Генетический анализ выявил сотни вариантов ДНК крошечных животных, многие из которых еще предстоит описать и назвать. Антарктида не кажется самым уютным и гостеприимным местом для жизни. Однако под холодными водами Южного океана обнаружился настоящий зоопарк, обитатели которого до сих пор почти не попадали в поле зрения ученых. Международная группа биологов нашла сотни генетических вариантов мелких животных, населяющих морское дно. Результаты исследования опубликованы в журнале Proceedings of the Royal Society B: Biological Sciences. Научная работа называется «Как сообщества мейофауны процветают в морских отложениях Антарктики несмотря на суровые условия среды». Исследователи из Мадридского университета Комплутенсе, итальянского института IRSA-CNR в Вербании и Генуэзского университета изучали мейофауну моря Росса — части тихоокеанской зоны Южного океана у берегов Западной Антарктиды. Мейофауна — это крошечные животные, обитающие среди частиц донных отложений. Из-за небольших размеров их легко не заметить и в теплой воде, а изучать в труднодоступных полярных районах особенно сложно. 747 генетических вариантов — и это только начало Для сбора материала ученые использовали исследовательские суда и помощь профессиональных водолазов. В одних случаях образцы грунта поднимали со дна специальным захватом, в других — водолазы собирали осадок непосредственно под водой. Затем из проб извлекали мелких животных, разделяя их с помощью специальных методов и сеток. После этого исследователи выделяли ДНК и анализировали генетические маркеры, позволяющие определить принадлежность организмов к основным таксономическим группам.",
-  "image": "https://resizer.mail.ru/p/cd39f7e2-0472-5f2c-97b0-bcf5a9ba7904/AQAKtOybcVZWOdaswq6N4OF-pHiYJJwQiwOI_2QbtxRMk0kidR4cIxMRi0SKej7YO0nUmAbFuE-56jDMmym9Z2h3eN4.jpg",
-  "link": "https://hi-tech.mail.ru/news/164406-u-beregov-antarktidy-obnaruzheny-sotni-neizvestnyh-vidov-donnoj-fauny/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "248a837a3f62b3d7",
-  "roots": [
-   "анта",
-   "бере",
-   "видо",
-   "живо",
-   "нашл",
-   "сотн"
   ],
   "queued_at": "2026-12-23T23:01:44+00:00",
   "checked": true
@@ -2268,6 +2293,52 @@
   "checked": true
  },
  {
+  "id": "https://naked-science.ru/?p=1236878",
+  "title": "Фотосинтез по всему миру ускорился на четверть",
+  "title_ru": "Ученые выяснили, что фотосинтез на Земле ускорился на 25 процентов",
+  "post": "Исследователи выяснили, что скорость фотосинтеза на планете выросла на четверть. Это опровергает прежние прогнозы о том, что эффективность процесса будет падать по мере увеличения площади листвы из-за потепления.",
+  "summary": "Спутниковые снимки уже много лет показывают рост площади листьев — примерно на одну восьмую с начала заметного глобального потепления в 1980-х. Но модели предсказывали, что скорость фотосинтеза на единицу площади листвы при этом упадет. Теперь исследователи проверили это предположение и выяснили строго обратное: скорость фотосинтеза на квадратный метр листьев сильно выросла. Получается, до сих пор ученые на десятки процентов недооценивали общий рост производительности растений из-за антропогенных выбросов углекислого газа. А именно от этой производительности зависят урожаи, средняя толщина деревьев в лесу и численность животных.",
+  "image": "https://naked-science.ru/wp-content/uploads/2026/12/2311469915_528a10b7e7_h_11zon.jpeg",
+  "link": "https://naked-science.ru/article/biology/fotosintez-uskorilsya",
+  "source": "Naked Science",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "69b47f18a284b4a9",
+  "roots": [
+   "выяс",
+   "земл",
+   "проц",
+   "уско",
+   "фото"
+  ],
+  "queued_at": "2026-12-24T08:16:34+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://naked-science.ru/?p=1236760",
+  "title": "Физики объяснили мозаичное строение вихрей в сверхпроводнике",
+  "title_ru": "Физики объяснили, как устроены вихри в сверхпроводниках",
+  "post": "Физики из ВШЭ и их коллеги раскрыли секрет мозаичного строения вихрей в сверхпроводящих пленках ниобия. Компьютерное моделирование показало, как именно меняются свойства электронов внутри этих структур.",
+  "summary": "Ученые МИЭМ ВШЭ вместе с коллегами из России и Франции исследовали, как устроены сверхпроводящие вихри в тонких пленках ниобия — металла, который используют в сверхпроводящей электронике. С помощью компьютерного моделирования они обнаружили, что электронные свойства внутри вихрей меняются скачкообразно, образуя рисунок, похожий на мозаику. Открытие помогает понять поведение вихрей, от которого зависят потери энергии в сверхпроводящих устройствах.",
+  "image": "https://naked-science.ru/wp-content/uploads/2026/12/image-5edeeb34.jpg",
+  "link": "https://naked-science.ru/article/column/mozaichnoe-stroenie-vihrej",
+  "source": "Naked Science",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "6b7e3747970ebf79",
+  "roots": [
+   "вихр",
+   "объя",
+   "свер",
+   "устр",
+   "физи"
+  ],
+  "queued_at": "2026-12-24T08:16:34+00:00",
+  "checked": true
+ },
+ {
   "id": "https://www.abc.net.au/news/2026-12-24/rfds-plane-makes-rare-eyre-highway-landing-eucla-sa-wa/107535088",
   "title": "Nullarbor travellers treated to RFDS plane landing on highway",
   "title_ru": "В Австралии самолет экстренно сел на шоссе из-за непогоды",
@@ -2763,76 +2834,6 @@
    "ферм"
   ],
   "queued_at": "2026-12-23T23:31:34+00:00",
-  "checked": true
- },
- {
-  "id": "news717248221",
-  "title": "A dual-atom electrode enables stable hydrogen production at high current densities",
-  "title_ru": "Разработан эффективный способ производства водорода",
-  "post": "Ученые разработали новый электрод, который позволяет эффективно и стабильно производить водород. Использование платино-кобальтового сплава значительно снижает затраты редких металлов, делая процесс получения экологически чистого топлива более доступным.",
-  "summary": "A newly developed platinum-cobalt dual-atom electrode enables efficient and stable hydrogen production at high current densities with ultralow platinum loading.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/schematic-diagram-for.jpg",
-  "link": "https://phys.org/news/2026-12-dual-atom-electrode-enables-stable.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "18430f3bd7668527",
-  "roots": [
-   "водо",
-   "прои",
-   "разр",
-   "спос",
-   "эффе"
-  ],
-  "queued_at": "2026-12-23T23:31:34+00:00",
-  "checked": true
- },
- {
-  "id": "https://www.abc.net.au/news/2026-12-24/mount-isa-pickleball-growth/107524384",
-  "title": "Pickleball offers hope for struggling outback tennis club",
-  "title_ru": "Пиклбол спас от закрытия теннисный клуб в глубинке",
-  "post": "Теннисный клуб в глубинке, находившийся на грани закрытия, обрел вторую жизнь благодаря популярности пиклбола. Новый вид спорта привлек местных жителей и помог сохранить спортивную площадку.",
-  "summary": "Once home to a young Pat Rafter, a struggling outback tennis club has been saved by an entirely different sport.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/fc67ca62558e35ca8c8784c7c65c972f?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2026-12-24/mount-isa-pickleball-growth/107524384",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "ce1e83c50caf3edf",
-  "roots": [
-   "глуб",
-   "закр",
-   "пикл",
-   "тенн"
-  ],
-  "queued_at": "2026-12-23T23:01:44+00:00",
-  "checked": true
- },
- {
-  "id": "news717261962",
-  "title": "'Bobwhite!' Male quail put an individual twist on their namesake call",
-  "title_ru": "Биологи обнаружили, что виргинские перепелки обладают уникальным тембром",
-  "post": "Исследователи из Университета Цинциннати установили, что индивидуальные особенности крика самцов помогут специалистам точнее отслеживать популяцию этих птиц, численность которых стремительно сокращается.",
-  "summary": "The bobwhite quail is known for the piercing \"bob-white\" call for which it's named. While these calls might sound the same to us, biologists at the University of Cincinnati discovered that each is unique to the individual. And that could help wildlife managers track a bird that is disappearing at an alarming rate across much of its historic range.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/bobwhite-this-quail-th-1.jpg",
-  "link": "https://phys.org/news/2026-12-bobwhite-male-quail-individual-namesake.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "животные",
-  "score": 7.0,
-  "fingerprint": "1bf3db9815e6ba5b",
-  "roots": [
-   "биол",
-   "вирг",
-   "обла",
-   "обна",
-   "пере",
-   "темб",
-   "уник"
-  ],
-  "queued_at": "2026-12-23T23:01:44+00:00",
   "checked": true
  }
 ]
