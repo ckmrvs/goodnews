@@ -1,20 +1,21 @@
-# Последний запуск — 24.12.2026 16:46 МСК
+# Последний запуск — 24.12.2026 17:16 МСК
 
-- собрано свежих новостей: 883
-- отсеяно: уже видели — 501, стоп-слово — 6, дубль — 9
-- дошло до оценки: 367
+- собрано свежих новостей: 884
+- отсеяно: уже видели — 510, стоп-слово — 4, дубль — 10
+- дошло до оценки: 360
 - модель: gemini-3.1-flash-lite, оценено 25
+- переписано неудачных текстов: 1 из 1
 - добавлено в очередь: 3
 - опубликовано: 1, осталось в запасе: 103
 
 ## Что опубликовано
 
-- **Праздник для детей в зоне конфликта в Конго** (Africanews, общество) — категория «общество» по очереди
-- картинка: 640×360
+- **Собаки помогают людям справляться с депрессией** (Naked Science, животные) — категория «животные» по очереди
+- картинка: 1470×980
 
 ## Запас по категориям
 
-медицина — 34, общество — 29, животные — 10, наука — 8, технологии — 7, космос — 6, природа — 3, дети — 2, спорт — 2, культура — 2
+медицина — 35, общество — 28, животные — 9, наука — 8, технологии — 7, космос — 7, природа — 3, дети — 2, спорт — 2, культура — 2
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -67,31 +68,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | Антибиотик снабдили редкоземельным «фонариком», чтобы не потерять его в пациенте | Hi-Tech Mail | Интересное научное решение, помогающее в лечении. |
-| 8 | Группа "Арнест" направила более 128 млн рублей на поддержку семей сотрудников | ТАСС | Хорошая новость о социальной поддержке сотрудников. |
-| 7 | The gift of volunteering goes two ways | Medical Xpress | Позитивное исследование о пользе волонтерства для пожилых людей. |
-| 6 | New annealing method enables low-loss scaling of perovskite solar modules | Phys.org | Технологическое достижение в области возобновляемой энергии. |
-| 5 | Age beats rank as a predictor of mating success in Guinea baboons | Phys.org | Научное наблюдение за поведением животных, нейтрально. |
-| 5 | On this day in space! Dec. 24, 1978: The Soviet Union's Venera 11 lands on Venus but  | Space.com | Исторический факт о космосе, любопытно, но не новость о событии. |
-| 4 | В интернете ежедневно голосуют, какую страну стереть с карты мира. Кто выбыл 24 декаб | Hi-Tech Mail | Развлекательный контент, не несет позитивной нагрузки. |
-| 4 | Число вымышленных ссылок в научных работах за 2025 год оценили в 128 тысяч: основным  | Naked Science | Техническая новость о проблемах в научном сообществе. |
-| 3 | Мерсон о Винисиусе и «Арсенале»: «В АПЛ не так много мировых звезд – могу с ходу назв | Спортс.ру | Спортивные трансферные слухи и мнение эксперта не являются хорошей новостью. |
-| 3 | ЕР поощрила грантами первичные отделения за реализацию народной программы | ТАСС | Корпоративные и политические новости не подходят для канала. |
-| 3 | Бывший спасатель назвал главные ошибки при запуске фейерверков | Лента.ру | Предупреждение об опасности, не является хорошей новостью. |
-| 3 | Development of a low-cost, multicomponent workplace program to promote physical activ | Medical Xpress | Советы по организации рабочего места и физической активности. |
-| 3 | Why a Baltimore imam carried a rifle during Friday prayer sermon | Al Jazeera | Новость о конфликте и ношении оружия, не подходит для канала. |
-| 3 | South Korea's 'divorce of the century' closes as court confirms $700m settlement | BBC | Новость о судебном процессе и разводе. |
-| 3 | Why are Iran's top universities slipping in the rankings? | Deutsche Welle | Аналитика о проблемах в образовательной системе, не позитивная новость. |
-| 3 | Here are 25 thoughtful digital gifts you can still pick up before Christmas | The Verge | Подборка советов по выбору подарков. |
-| 3 | Saracens sign England and Lions prop Sinckler | BBC Sport | Трансферная новость, рядовое событие в спорте. |
-| 3 | Цены на газ в Европе рекордно упали | Лента.ру | Биржевая сводка, не является хорошей новостью для широкой аудитории. |
-| 2 | Tribe doubtful for Test after missing training | BBC Sport | Спортивная новость о травме игрока, не является позитивной или вдохновляющей. |
-| 2 | Tanker hit by projectile off Oman; 2 Indian seafarers missing; MEA condemns attack | Times of India | Новость о нападении на судно и пропавших людях. |
-| 2 | Грипп привел к острой некротизирующей энцефалопатии у китайского подростка | N+1 | Новость о тяжелом заболевании без позитивного исхода. |
-| 2 | Sonko dismisses anti-corruption investigation as 'diversionary tactic' | Africanews | Политический скандал и расследование. |
-| 2 | Факундо Кампаццо получил перелом ребра, сроки восстановления неизвестны | Спортс.ру | Спортивная новость о травме игрока. |
-| 2 | Why 'UP ke ladke' are out of sync over Rahul's 'gaddar' campaign | Times of India | Политический конфликт, не подходит для канала. |
-| 2 | Huge fire rips through hundreds of homes in Cape Town | Al Jazeera | Трагедия, пожар с уничтожением домов. |
+| 8 | Too many Australians may be avoiding their 'poo test'—a new saliva DNA test could cha | Medical Xpress | Медицинская новость о новом методе ранней диагностики, повышающем шансы на выжив |
+| 7 | Looking to the stars, researchers use AI to decipher ancient Babylonian Astronomical  | Phys.org | Интересное научное исследование с использованием ИИ для расшифровки древних запи |
+| 7 | На Тамани 2500 лет назад похоронили мужчину с протезом | N+1 | Интересная археологическая находка, свидетельствующая о высоком уровне медицины  |
+| 7 | Gut bacteria linked to cognitive function in Okinawa's older adults | Medical Xpress | Научное открытие о связи микробиома и когнитивных функций. |
+| 6 | OPPO выпустила A7 Ultra с батареей на 12 000 мАч и зарядкой 80 Вт | Hi-Tech Mail | Технологическая новинка с необычными характеристиками аккумулятора. |
+| 5 | Watch: Santa's many faces and festivities around the world | BBC | Развлекательная подборка, любопытно, но не является значимой новостью. |
+| 4 | В Ленобласти планируют принять закон о поддержке ответственного бизнеса | ТАСС | Корпоративно-административная новость, нейтральная по содержанию. |
+| 4 | Emmy-winning puppeteer John Tartaglia on filming at the Kennedy Space Center for 'Fra | Space.com | Новость о съемках развлекательного контента, не несет значимой пользы. |
+| 3 | «Если вынести чемпионат России за скобки, мы смогли неплохо о себе заявить». Григорье | Спортс.ру | Спортивная новость о результатах, не являющаяся историей преодоления или выдающи |
+| 3 | Sutton's predictions v Everything Everything drummer Michael Spearman | BBC Sport | Рядовые прогнозы на спортивные матчи. |
+| 3 | Bethlehem celebrates Christmas with hopes for post-war future in occupied West Bank | France 24 | Новость о праздновании на фоне политической нестабильности и конфликтов. |
+| 3 | Врач посоветовала россиянам принимать витамин D круглый год | Hi-Tech Mail | Медицинский совет, основанный на предупреждении о дефиците. |
+| 3 | Топовый смартфон Apple подешевел в России | Лента.ру | Рядовая новость о ценах на технику. |
+| 3 | Meta ordered to stop selling smart glasses in the Netherlands | The Verge | Судебное решение против компании, корпоративная новость. |
+| 3 | Антон Сихарулидзе: «Колоссальная работа по взаимодействию с ISU, которую ФФККР продел | Спортс.ру | Корпоративные заявления федерации, не является хорошей новостью. |
+| 3 | Richarlison departs Spurs to join Trabzonspor in £10m deal | BBC Sport | Рядовой трансфер в спорте. |
+| 3 | Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations | Al Jazeera | Праздничное событие в зоне конфликта. |
+| 2 | 'You might end up all alone': Shah's warning to Rahul over branding allies 'traitors' | Times of India | Политический конфликт и взаимные обвинения. |
+| 2 | From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq | Al Jazeera | Геополитический конфликт. |
+| 2 | Kremlin dismisses calls to extend 48-hour Ukraine truce | BBC | Политическая новость о конфликте. |
+| 2 | Germany: Teenager 'trainsurfs' from Hamburg to Hanover | Deutsche Welle | Опасное правонарушение. |
+| 2 | SpaceX объявила о больших злоупотреблениях со стороны пользователей Starlink на Украи | Naked Science | Конфликтная ситуация, связанная с военными действиями. |
+| 2 | Sheikh Hasina's homecoming hangs in balance; ex-minister says return a 'matter of day | Times of India | Политическая ситуация в Бангладеш. |
+| 2 | Захарова назвала излишними поиски тех, кто поддерживает Залужного на Западе | ТАСС | Политическое заявление. |
+| 2 | В атаке на Ленобласть заметили иностранную ракету | Лента.ру | Военная тематика. |
 
 </details>
 
@@ -99,39 +100,39 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Hi-Tech Mail | 50 | 192 | 55 | 13 |
-| ТАСС | 99 | 274 | 49 | 11 |
-| Times of India | 44 | 263 | 45 | 16 |
-| Phys.org | 30 | 121 | 44 | 6 |
-| Medical Xpress | 30 | 99 | 36 | 4 |
+| Hi-Tech Mail | 50 | 194 | 55 | 13 |
+| ТАСС | 99 | 276 | 49 | 11 |
+| Times of India | 44 | 265 | 45 | 16 |
+| Phys.org | 30 | 122 | 45 | 6 |
+| Medical Xpress | 30 | 101 | 38 | 4 |
 | ABC Australia | 25 | 132 | 15 | 6 |
 | BBC Наука | 15 | 27 | 13 | 4 |
 | Good News Network | 8 | 18 | 12 | 7 |
 | Mongabay | 32 | 30 | 12 | 4 |
-| Naked Science | 20 | 31 | 11 | 1 |
-| Лента.ру | 200 | 244 | 10 | 3 |
+| Naked Science | 20 | 32 | 11 | 2 |
+| Лента.ру | 200 | 246 | 10 | 3 |
 | Science Daily | 3 | 12 | 10 | 6 |
 | NASA | 7 | 17 | 7 | 2 |
-| N+1 | 10 | 24 | 6 | 1 |
-| Al Jazeera | 25 | 140 | 6 | 1 |
+| N+1 | 10 | 25 | 6 | 1 |
+| Al Jazeera | 25 | 142 | 6 | 1 |
 | Africanews | 31 | 50 | 6 | 1 |
-| BBC Sport | 37 | 178 | 6 | 2 |
-| France 24 | 24 | 65 | 5 | 1 |
-| Space.com | 11 | 28 | 5 | 2 |
+| BBC Sport | 37 | 180 | 6 | 2 |
+| France 24 | 24 | 66 | 5 | 1 |
+| Space.com | 12 | 29 | 5 | 2 |
 | Smithsonian | 10 | 22 | 5 | 2 |
 | My Modern Met | 10 | 19 | 5 | 3 |
-| CBC | 13 | 25 | 4 | 0 |
+| CBC | 12 | 25 | 4 | 0 |
 | Science Daily Здоровье | 2 | 4 | 4 | 0 |
-| BBC | 25 | 68 | 3 | 0 |
-| Good News Network Животные | 2 | 4 | 3 | 3 |
-| Спортс.ру | 20 | 264 | 3 | 3 |
+| BBC | 27 | 70 | 3 | 0 |
+| Good News Network Животные | 1 | 4 | 3 | 3 |
+| Спортс.ру | 20 | 266 | 3 | 3 |
 | Reasons to be Cheerful | 3 | 5 | 2 | 0 |
-| Deutsche Welle | 21 | 58 | 2 | 0 |
+| Deutsche Welle | 21 | 59 | 2 | 0 |
 | ESA | 6 | 10 | 2 | 0 |
 | Good News Network Дети | 4 | 2 | 2 | 1 |
 | The Japan Times | 30 | 105 | 1 | 0 |
 | Good News Network Земля | 1 | 2 | 1 | 1 |
-| The Verge | 10 | 35 | 1 | 1 |
+| The Verge | 10 | 36 | 1 | 1 |
 | The Art Newspaper | 12 | 13 | 1 | 1 |
 | Colossal | 10 | 15 | 1 | 0 |
 | Такие дела | 0 | 0 | 0 | 0 |

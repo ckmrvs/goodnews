@@ -997,29 +997,6 @@
   "checked": true
  },
  {
-  "id": "https://naked-science.ru/?p=1236468",
-  "title": "Собаки уменьшили симптомы депрессии у людей",
-  "title_ru": "Собаки помогают людям справляться с депрессией",
-  "post": "Исследование показало, что владельцы собак легче справляются с симптомами депрессии. Ученые наблюдали за пожилыми людьми и выяснили, что наличие питомца помогает замедлить развитие эмоциональных трудностей с возрастом.",
-  "summary": "В начале наблюдений европейцы в возрасте 50 лет и старше, у которых жила собака, отмечали у себя чуть больше симптомов депрессии, чем их сверстники без питомцев. Со временем число жалоб росло в обеих группах, но у владельцев собак этот рост оказался медленнее. Для хозяев кошек, птиц и рыбок похожей связи не обнаружили.",
-  "image": "https://naked-science.ru/wp-content/uploads/2026/12/dog-owners-bristol.jpg",
-  "link": "https://naked-science.ru/article/psy/dogs-depression",
-  "source": "Naked Science",
-  "lang": "ru",
-  "category": "животные",
-  "score": 8.0,
-  "fingerprint": "12ea63be883fb5d4",
-  "roots": [
-   "депр",
-   "людя",
-   "помо",
-   "соба",
-   "спра"
-  ],
-  "queued_at": "2026-12-23T12:31:36+00:00",
-  "checked": true
- },
- {
   "id": "news717210771",
   "title": "Fish responders: How biologists saved a tiny endangered species after the Palisades Fire",
   "title_ru": "Биологи спасли редкий вид рыб после лесных пожаров",
@@ -2427,29 +2404,51 @@
   "checked": true
  },
  {
-  "id": "news717311595",
-  "title": "The gift of volunteering goes two ways",
-  "title_ru": "Волонтерство помогает пожилым людям обрести новых друзей и смысл жизни",
-  "post": "Исследование показало, что добровольческая деятельность помогает пожилым людям обрести новых друзей и почувствовать свою значимость. Волонтерство становится для них источником радости и помогает лучше ощущать связь с обществом.",
-  "summary": "As many Australians prepare to give back to their communities this Christmas, new research from Flinders University has found that volunteering can offer older people friendship, purpose and a stronger sense of belonging.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-gift-of-volunteeri.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-gift-volunteering-ways.html",
+  "id": "news717315569",
+  "title": "Too many Australians may be avoiding their 'poo test'—a new saliva DNA test could change that",
+  "title_ru": "Новый анализ слюны поможет в ранней диагностике рака кишечника",
+  "post": "Метод может стать альтернативой стандартному скринингу, который многие игнорируют. Своевременное обнаружение заболевания позволяет добиться выживаемости в 95% случаев.",
+  "summary": "The good news is that if bowel cancer is found early through a screening test, 95% of people survive.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2022/bowel.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-australians-poo-saliva-dna.html",
   "source": "Medical Xpress",
   "lang": "en",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "7233924d5b7fd2f7",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "e48eebaeff1ff2a3",
   "roots": [
-   "воло",
-   "друз",
-   "жизн",
-   "людя",
-   "обре",
-   "пожи",
+   "анал",
+   "диаг",
+   "кише",
    "помо",
-   "смыс"
+   "ранн",
+   "слюн"
   ],
-  "queued_at": "2026-12-24T13:46:12+00:00",
+  "queued_at": "2026-12-24T14:16:16+00:00",
+  "checked": true
+ },
+ {
+  "id": "news717324831",
+  "title": "Looking to the stars, researchers use AI to decipher ancient Babylonian Astronomical Diaries",
+  "title_ru": "ИИ помог расшифровать древние вавилонские астрономические записи",
+  "post": "Исследователи применили алгоритмы искусственного интеллекта, чтобы систематизировать тысячи вавилонских дневников. Эти записи содержат не только астрономические наблюдения, но и бытовые детали: цены на товары, уровень рек и погодные условия, что помогает лучше понять жизнь древних цивилизаций.",
+  "summary": "Thousands of years ago, Babylonian astronomers carefully recorded what they saw in the night sky. They tracked the relative positions of the moon, planets and stars, noting them alongside observations of the weather, commodity prices, river levels and other major events.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/looking-to-the-stars-r.jpg",
+  "link": "https://phys.org/news/2026-12-stars-ai-decipher-ancient-babylonian.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "космос",
+  "score": 7.0,
+  "fingerprint": "4b98c10d1717da08",
+  "roots": [
+   "астр",
+   "вави",
+   "древ",
+   "запи",
+   "помо",
+   "расш"
+  ],
+  "queued_at": "2026-12-24T14:16:16+00:00",
   "checked": true
  }
 ]
