@@ -2460,30 +2460,6 @@
   "checked": true
  },
  {
-  "id": "http://www.africanews.com/2026/12/24/morocco-zoo-celebrates-first-ever-birth-of-endangered-hyacinth-macaw/",
-  "title": "Morocco Zoo Celebrates First-Ever Birth of Endangered Hyacinth Macaw",
-  "title_ru": "В зоопарке Марокко впервые родился редкий гиацинтовый ара",
-  "post": "В зоопарке Марокко впервые на свет появился птенец гиацинтового ара — одного из самых редких видов попугаев в мире. Успешное размножение дает надежду на сохранение популяции этих птиц в будущем.",
-  "summary": "The zoo hopes the successful birth will pave the way for further breeding in the coming years.",
-  "image": "http://images.euronews.com/articles/stories/10/04/63/71/640x360_cmsv2_25389d4c-68e3-5794-b93c-26235c1b7e48-10046371.jpg?1798028878",
-  "link": "http://www.africanews.com/2026/12/24/morocco-zoo-celebrates-first-ever-birth-of-endangered-hyacinth-macaw/",
-  "source": "Africanews",
-  "lang": "en",
-  "category": "животные",
-  "score": 9.0,
-  "fingerprint": "53852aa94c890ad2",
-  "roots": [
-   "впер",
-   "гиац",
-   "зооп",
-   "маро",
-   "редк",
-   "роди"
-  ],
-  "queued_at": "2026-12-24T17:46:13+00:00",
-  "checked": true
- },
- {
   "id": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
   "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
   "title_ru": "Ученые нашли биологический механизм связи клетчатки и давления",
@@ -2675,26 +2651,49 @@
   "checked": true
  },
  {
-  "id": "https://tass.ru/obschestvo/28451921",
-  "title": "В Рыбинске увеличили единовременную выплату медикам до 4,2 млн рублей",
-  "title_ru": "В Рыбинске увеличили подъемные для врачей до 4,2 млн рублей",
-  "post": "В Рыбинске значительно увеличили размер единовременной выплаты для медиков. В ближайшие два года финансовую поддержку получат десятки специалистов, что поможет привлечь новые кадры в региональные больницы.",
-  "summary": "В 2027 году такую поддержку в регионе получат более 60 специалистов",
-  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261224/9677733.jpg",
-  "link": "https://tass.ru/obschestvo/28451921",
+  "id": "https://tass.ru/obschestvo/28451963",
+  "title": "Расстрелянного под Смоленском белого лебедя успешно прооперировали",
+  "title_ru": "Под Смоленском спасли подстреленного лебедя",
+  "post": "Птицу нашли под Смоленском с огнестрельными ранениями. Ветеринары успешно провели операцию, извлекли две пули и сейчас лебедь идет на поправку под присмотром специалистов.",
+  "summary": "У птицы извлекли две пули",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28451963",
   "source": "ТАСС",
   "lang": "ru",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "e94a5420efb5bd3c",
+  "category": "животные",
+  "score": 9.0,
+  "fingerprint": "953592ddb9719983",
   "roots": [
-   "врач",
-   "подъ",
-   "рубл",
-   "рыби",
-   "увел"
+   "лебе",
+   "подс",
+   "смол",
+   "спас"
   ],
-  "queued_at": "2026-12-24T18:16:13+00:00",
+  "queued_at": "2026-12-24T18:47:03+00:00",
+  "checked": true
+ },
+ {
+  "id": "news717331588",
+  "title": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
+  "title_ru": "Хаббл заснял, как звезда поглощает атмосферу планеты",
+  "post": "Телескоп Хаббл зафиксировал, как магнитное поле звезды буквально «сдувает» атмосферу с близко расположенной экзопланеты. Это редкое наблюдение помогает ученым лучше понять процессы эволюции молодых планет.",
+  "summary": "Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star's powerful winds and strong radiation can strip the planet's atmosphere, blowing it away into space. Astronomers using NASA's Hubble Space Telescope have found a planet whose atmosphere is not only being removed but also being funneled toward the star by the star's magnetic field. This represents a never-before-seen example of magnetic siphoning, a type of phenomenon known as magnetic star-planet interaction.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ds-tucanae-a-system-ar.jpg",
+  "link": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "космос",
+  "score": 8.0,
+  "fingerprint": "d86fb6f1381e0c8f",
+  "roots": [
+   "атмо",
+   "засн",
+   "звез",
+   "план",
+   "погл",
+   "хабб"
+  ],
+  "queued_at": "2026-12-24T18:47:03+00:00",
   "checked": true
  }
 ]

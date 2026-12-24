@@ -1,20 +1,20 @@
-# Последний запуск — 24.12.2026 21:16 МСК
+# Последний запуск — 24.12.2026 21:47 МСК
 
-- собрано свежих новостей: 908
-- отсеяно: уже видели — 542, стоп-слово — 5, дубль — 21
-- дошло до оценки: 340
+- собрано свежих новостей: 705
+- отсеяно: уже видели — 515, стоп-слово — 1, дубль — 8
+- дошло до оценки: 181
 - модель: gemini-3.1-flash-lite, оценено 25
-- добавлено в очередь: 4
+- добавлено в очередь: 2
 - опубликовано: 1, осталось в запасе: 114
 
 ## Что опубликовано
 
-- **Заключенные спасли детей и бабушку из горящего дома** (Good News Network, общество) — категория «общество» по очереди
-- картинка: 1280×720
+- **В зоопарке Марокко впервые родился редкий гиацинтовый ара** (Africanews, животные) — категория «животные» по очереди
+- картинка: 640×360
 
 ## Запас по категориям
 
-медицина — 36, общество — 28, животные — 13, наука — 11, космос — 9, технологии — 7, природа — 4, спорт — 3, культура — 2, дети — 1
+медицина — 35, общество — 28, животные — 13, наука — 11, космос — 10, технологии — 7, природа — 4, спорт — 3, культура — 2, дети — 1
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -36,8 +36,8 @@
 | 9 | Российские ученые создали VR-программу для реабилитации после инсульта | медицина | Naked Science |
 | 9 | Сова из нью-йоркской елки помогла спасти центр помощи животных | животные | Times of India |
 | 9 | В реку Хан в Сеуле вернулись евразийские выдры | природа | Good News Network |
-| 9 | В зоопарке Марокко впервые родился редкий гиацинтовый ара | животные | Africanews |
 | 9 | На техасском ранчо нашли следы динозавра возрастом 98 млн лет | наука | Times of India |
+| 9 | Под Смоленском спасли подстреленного лебедя | животные | ТАСС |
 | 8 | ИИ нашел способ сделать идеальный бургер | технологии | Hi-Tech Mail |
 | 8 | В России начали применять новые методы лечения онкологии | медицина | ТАСС |
 | 8 | Квантовый датчик для навигации без GPS прошел испытания | технологии | Hi-Tech Mail |
@@ -67,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 10 | Stanford scientists discover a surprising way to reverse memory loss through the gut | Science Daily | Прорыв в медицине, лечение возрастной потери памяти. |
-| 9 | Texas man bought ranch to resell, found 98-million-year-old dinosaur footprints | Times of India | Удивительная находка, трогательная история удачи. |
-| 8 | Scientists discover a surprisingly human trait in baboons | Science Daily | Интересное открытие в поведении животных, показывающее их когнитивные способност |
-| 7 | В Рыбинске увеличили единовременную выплату медикам до 4,2 млн рублей | ТАСС | Хорошая новость о поддержке врачей. |
-| 6 | 'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites cou | Space.com | Интересная инженерная концепция будущего. |
-| 6 | Synapse map reveals the hidden architecture of the brain's signaling stations | Medical Xpress | Важное исследование устройства мозга. |
-| 6 | How a parasite rewrites the rules of protein production | Phys.org | Научное открытие в области биологии. |
-| 5 | Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul | The Verge | Корпоративное обновление ПО, не несет значимой радости для широкой аудитории. |
-| 5 | Cabinet clears Railways Act changes to pave way for bullet train operations | Times of India | Административное решение, подготовка к инфраструктурному проекту. |
-| 5 | Стало известно о побывавших на Кубе до Колумба викингах | Лента.ру | Историческая гипотеза, не является подтвержденным открытием. |
-| 5 | Spotify тестирует Library Doctor для удаления неиспользуемых плейлистов | Hi-Tech Mail | Тестирование функции приложения, не является значимым событием. |
-| 5 | Героя России Михаила Миненкова избрали главой Белгородского округа | ТАСС | Кадровое назначение в органах власти. |
-| 4 | Capcom убрала защиту Denuvo из Resident Evil Requiem | Hi-Tech Mail | Техническая новость для геймеров, не является событием широкого масштаба. |
-| 4 | Europe's love‑hate relationship with foie gras and why it's still on the Christmas me | Phys.org | Аналитическая статья о культурных противоречиях. |
-| 4 | Huawei Nova 17 View раскрыт до анонса: подробности | Hi-Tech Mail | Анонс потребительского товара. |
-| 3 | From shark meat to turtle eggs, stories that helped make a difference | Mongabay | Общий обзор проблем медиаиндустрии, не является новостью о конкретном событии. |
-| 3 | Ospreys and Scarlets aim to prove who is best in west | BBC Sport | Рядовой анонс спортивного матча. |
-| 3 | Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0 | Al Jazeera | Рядовой спортивный результат. |
-| 3 | Why Dragons are hoping it's 24th time lucky | BBC Sport | Рядовой спортивный анонс. |
-| 2 | Пономарев о ЦСКА: «Не надо иностранных тренеров. Наши, что, ничего не стоят? К нам, в | Спортс.ру | Мнение ветерана спорта, не является новостью. |
-| 2 | Saddam Haftar attends military drills after appointment as eastern Libya army chief | Africanews | Политическая новость, конфликтный контекст. |
-| 2 | Большинство эвакуированных после атаки ВСУ ростовчан вернулись домой | ТАСС | Последствия атаки, новость о происшествии. |
-| 2 | Юрист Зайцев: «Если РФС, ФИФА, УЕФА и АФК договорятся, выход из УЕФА можно завершить  | Спортс.ру | Обсуждение политических и спортивных переходов. |
-| 2 | Кандидат в президенты Франции предложил журналисту отправиться в Донбасс | Лента.ру | Политическая риторика. |
-| 2 | Yemen’s children take on the burden of feeding families as war rages | Al Jazeera | Тяжелая социальная ситуация, детский труд в зоне конфликта. |
+| 9 | Расстрелянного под Смоленском белого лебедя успешно прооперировали | ТАСС | Хорошая новость о спасении животного. |
+| 8 | Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmospher | Phys.org | Интересное научное открытие в космосе. |
+| 7 | Astronauts make Christmas Eve spacewalk to replace ISS cooling pump | Phys.org | Техническое достижение в космосе, работа астронавтов. |
+| 5 | Where's Santa? Follow his sleigh with US military's annual tracker | BBC | Милая традиция, но не является новостью, так как повторяется ежегодно. |
+| 5 | Епископ Дубинин поздравил российских католиков с Рождеством Христовым | ТАСС | Поздравление, протокольное событие. |
+| 5 | Friendships, fathers and sons – Caliban's Sydney-Hobart journey | ABC Australia | История о дружбе и спорте, но не является выдающимся событием. |
+| 4 | 1963 Bronx Zoo Exhibit Asked Visitors To Look at the “Most Dangerous Animal in the Wo | My Modern Met | Любопытный исторический факт, но не является новостью в классическом понимании. |
+| 4 | What keeps It’s a Wonderful Life sparkling, 80 years on? | ABC Australia | Аналитическая статья о старом фильме, не является новостью. |
+| 4 | The long and fraught road to rebooting Harry Potter | ABC Australia | Обсуждение культурного феномена, не является новостью. |
+| 4 | Почему ограбление банка в GTA VI в реальности пошло бы не по плану: мнение инженера | Hi-Tech Mail | Мнение эксперта, разбор игры, не является новостью. |
+| 3 | USA-made 'Brie'?: European producers slam US law targeting flagship food names | France 24 | Торговый спор, политика, экономика. |
+| 3 | Что может помешать развитию ИИ в 2027 году. Прогноз Дарио Амодеи | Hi-Tech Mail | Прогноз, мнение эксперта, не является свершившимся событием. |
+| 3 | Draper won't make injury comeback in Australia | BBC Sport | Спортивная новость, не является выдающимся событием. |
+| 3 | НФЛ. 16-я неделя. «Филадельфия» сыграет с «Хьюстоном», «Чикаго» против «Грин-Бэй» и д | Спортс.ру | Рядовое расписание спортивных матчей. |
+| 3 | How to take care of your mental health | Medical Xpress | Советы, инструкция, не является новостью. |
+| 3 | Россиян предупредили о рисках резкой смены режима в каникулы | Hi-Tech Mail | Предупреждение, совет, не является новостью. |
+| 3 | Tiger Woods faces key decision on PGA Tour future and leadership role | Times of India | Спортивная аналитика, не является новостью. |
+| 3 | Is Barrett the biggest signing in Prem history? | BBC Sport | Спортивная аналитика, не является новостью. |
+| 3 | Решетников возглавил набсовет ВТБ | ТАСС | Корпоративное назначение. |
+| 2 | Couple told to move caravan parked outside their flood-wrecked home | BBC Наука | Бытовая проблема, конфликт, негатив. |
+| 2 | Will she, won't she? Hasina's spokesperson contradicts party leader's claim of Dhaka  | Times of India | Политика, конфликт. |
+| 2 | Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters | Al Jazeera | Политика, протесты, насилие. |
+| 2 | Дюрэнт жестко ответил бывшим игрокам «Кливленда»: «Моей жизненной миссией было обгади | Спортс.ру | Скандал, конфликт, цитаты. |
+| 2 | Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border | Al Jazeera | Политика, военная угроза. |
+| 2 | Heavy snowfall, avalanches leave hundreds stranded in Ladakh; IAF evacuates over 200 | Times of India | Стихийное бедствие, люди в беде. |
 
 </details>
 
@@ -99,31 +99,31 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Hi-Tech Mail | 50 | 212 | 59 | 13 |
-| ТАСС | 100 | 294 | 50 | 12 |
-| Times of India | 46 | 281 | 47 | 16 |
-| Phys.org | 30 | 138 | 45 | 6 |
-| Medical Xpress | 30 | 113 | 40 | 4 |
-| ABC Australia | 25 | 132 | 15 | 6 |
+| Hi-Tech Mail | 50 | 215 | 59 | 13 |
+| ТАСС | 100 | 297 | 51 | 12 |
+| Times of India | 42 | 284 | 47 | 16 |
+| Phys.org | 30 | 140 | 47 | 6 |
+| Medical Xpress | 30 | 114 | 40 | 4 |
+| ABC Australia | 25 | 135 | 15 | 6 |
 | Good News Network | 10 | 20 | 14 | 9 |
-| BBC Наука | 14 | 28 | 14 | 4 |
+| BBC Наука | 15 | 29 | 14 | 4 |
 | Mongabay | 32 | 36 | 14 | 5 |
 | Science Daily | 7 | 16 | 13 | 6 |
 | Naked Science | 20 | 33 | 12 | 3 |
-| Лента.ру | 200 | 262 | 12 | 3 |
-| Africanews | 43 | 62 | 8 | 2 |
+| Лента.ру | — | 262 | 12 | 3 |
+| Africanews | 43 | 62 | 8 | 3 |
 | NASA | 6 | 17 | 7 | 2 |
-| My Modern Met | 10 | 21 | 7 | 3 |
+| My Modern Met | 10 | 22 | 7 | 3 |
 | N+1 | 10 | 29 | 6 | 1 |
-| Al Jazeera | 25 | 156 | 6 | 1 |
-| France 24 | 24 | 74 | 6 | 1 |
+| Al Jazeera | 25 | 158 | 6 | 1 |
+| France 24 | 24 | 75 | 6 | 1 |
 | Space.com | 15 | 32 | 6 | 2 |
-| BBC Sport | 37 | 197 | 6 | 3 |
+| BBC Sport | 37 | 199 | 6 | 3 |
 | Science Daily Здоровье | 4 | 5 | 5 | 0 |
 | Smithsonian | 10 | 22 | 5 | 2 |
-| BBC | 24 | 75 | 4 | 1 |
+| BBC | 24 | 76 | 4 | 1 |
 | CBC | 12 | 25 | 4 | 0 |
-| Спортс.ру | 20 | 286 | 4 | 3 |
+| Спортс.ру | 20 | 288 | 4 | 3 |
 | Good News Network Животные | 2 | 4 | 3 | 3 |
 | Reasons to be Cheerful | 3 | 5 | 2 | 0 |
 | Deutsche Welle | 23 | 61 | 2 | 0 |
@@ -138,3 +138,9 @@
 | Open Culture | 3 | 4 | 0 | 0 |
 
 </details>
+
+## Ленты, которые не ответили
+
+Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.
+
+- Лента.ру (ConnectionError)

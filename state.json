@@ -5380,7 +5380,33 @@
   "https://www.aljazeera.com/?t=1798121482",
   "news717335604",
   "b4cbe8a052b2dbeb0825bdd7833c01a0",
-  "https://tass.ru/politika/28451937"
+  "https://tass.ru/politika/28451937",
+  "https://www.sports.ru/football/1117495859-barton-provedet-rozhdestvo-v-izolyatore-u-nego-nashli-zapreshhennye-ve.html",
+  "https://mymodernmet.com/?p=856441",
+  "https://www.abc.net.au/news/2026-12-25/australians-still-love-it-s-a-wonderful-life-movie/107535418",
+  "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo#0",
+  "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o#2",
+  "f6bd6802-ffbb-11f1-9af5-7b88fee4e8ea",
+  "244400b0d030dfdce6a8e49ce9c00843",
+  "https://tass.ru/obschestvo/28451963",
+  "https://timesofindia.indiatimes.com/india/will-she-wont-she-sheikh-hasinas-spokesperson-counters-awami-leaders-claim-of-her-bangladesh-return/articleshow/137022915.cms",
+  "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do#0",
+  "https://www.sports.ru/amfootball/1117496135-nfl-16-ya-nedelya-filadelfiya-sygraet-s-xyustonom-chikago-protiv-grin-.html",
+  "https://www.aljazeera.com/?t=1798132772",
+  "news717336715",
+  "news717327194",
+  "https://www.abc.net.au/news/2026-12-25/the-long-road-to-rebooting-harry-potter/107527768",
+  "910f14368ef105f894beee0d3d500c71",
+  "https://tass.ru/obschestvo/28451923",
+  "https://timesofindia.indiatimes.com/sports/international-sports/tiger-woods-faces-a-pivotal-decision-about-his-pga-tour-future-could-the-golf-icon-take-on-a-leadership-role-in-shaping-the-sports-next-chapter/articleshow/137004857.cms",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/cvx2x3x2pkyro#2",
+  "https://www.sports.ru/basketball/1117496130-dyurent-zhestko-otvetil-byvshim-igrokam-klivlenda-moej-zhiznennoj-miss.html",
+  "https://www.aljazeera.com/?t=1798128994",
+  "news717331588",
+  "https://www.abc.net.au/news/2026-12-25/friendships-fathers-sons-caliban-sydney-hobart-journey/107458142",
+  "f2f4dc7f7b2c105982281c0849642810",
+  "https://tass.ru/ekonomika/28451781",
+  "https://timesofindia.indiatimes.com/india/srinagarleh-road-shut-after-heavy-snowfall-iaf-airlifts-over-200-stranded-people-in-ladakh/articleshow/137022530.cms"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -5736,7 +5762,8 @@
   "e31a51fd1a9bc11c",
   "a80d5e53c0e38b6f",
   "20273bf1359cea8c",
-  "46cb38746765dbee"
+  "46cb38746765dbee",
+  "53852aa94c890ad2"
  ],
  "published": [
   {
@@ -8352,6 +8379,15 @@
    "score": 10.0,
    "category": "общество",
    "at": "2026-12-24T18:16:17+00:00"
+  },
+  {
+   "title": "В зоопарке Марокко впервые родился редкий гиацинтовый ара",
+   "post": "В зоопарке Марокко впервые на свет появился птенец гиацинтового ара — одного из самых редких видов попугаев в мире. Успешное размножение дает надежду на сохранение популяции этих птиц в будущем.",
+   "link": "http://www.africanews.com/2026/12/24/morocco-zoo-celebrates-first-ever-birth-of-endangered-hyacinth-macaw/",
+   "source": "Africanews",
+   "score": 9.0,
+   "category": "животные",
+   "at": "2026-12-24T18:47:06+00:00"
   }
  ],
  "published_roots": [
@@ -11261,39 +11297,47 @@
    "дете",
    "закл",
    "спас"
+  ],
+  [
+   "впер",
+   "гиац",
+   "зооп",
+   "маро",
+   "редк",
+   "роди"
   ]
  ],
- "last_category": "общество",
+ "last_category": "животные",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
-  "My Modern Met": "2026-12-24T17:46:13+00:00",
+  "My Modern Met": "2026-12-24T18:47:02+00:00",
   "The Art Newspaper": "2026-12-24T11:16:13+00:00",
   "Mongabay": "2026-12-24T18:16:13+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-24T18:16:13+00:00",
+  "ТАСС": "2026-12-24T18:47:02+00:00",
   "Лента.ру": "2026-12-24T18:16:13+00:00",
-  "Hi-Tech Mail": "2026-12-24T18:16:13+00:00",
-  "Спортс.ру": "2026-12-24T18:16:13+00:00",
+  "Hi-Tech Mail": "2026-12-24T18:47:02+00:00",
+  "Спортс.ру": "2026-12-24T18:47:02+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
-  "France 24": "2026-12-24T17:46:13+00:00",
-  "Times of India": "2026-12-24T18:16:13+00:00",
-  "Phys.org": "2026-12-24T18:16:13+00:00",
-  "Medical Xpress": "2026-12-24T18:16:13+00:00",
+  "France 24": "2026-12-24T18:47:02+00:00",
+  "Times of India": "2026-12-24T18:47:02+00:00",
+  "Phys.org": "2026-12-24T18:47:02+00:00",
+  "Medical Xpress": "2026-12-24T18:47:02+00:00",
   "Naked Science": "2026-12-24T15:17:05+00:00",
   "Good News Network": "2026-12-24T16:46:09+00:00",
-  "BBC": "2026-12-24T17:46:13+00:00",
-  "BBC Наука": "2026-12-24T15:17:05+00:00",
-  "Al Jazeera": "2026-12-24T18:16:13+00:00",
+  "BBC": "2026-12-24T18:47:02+00:00",
+  "BBC Наука": "2026-12-24T18:47:02+00:00",
+  "Al Jazeera": "2026-12-24T18:47:02+00:00",
   "Deutsche Welle": "2026-12-24T16:16:22+00:00",
-  "BBC Sport": "2026-12-24T18:16:13+00:00",
+  "BBC Sport": "2026-12-24T18:47:02+00:00",
   "N+1": "2026-12-24T16:46:09+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
-  "ABC Australia": "2026-12-24T13:16:19+00:00",
+  "ABC Australia": "2026-12-24T18:47:02+00:00",
   "The Japan Times": "2026-12-24T12:16:30+00:00",
   "Africanews": "2026-12-24T18:16:13+00:00",
   "Science Daily": "2026-12-24T18:16:13+00:00",
@@ -11611,53 +11655,53 @@
   },
   "2026-12-24": {
    "Hi-Tech Mail": {
-    "seen": 72,
+    "seen": 75,
     "good": 19,
     "posted": 5
    },
    "Times of India": {
-    "seen": 110,
+    "seen": 113,
     "good": 23,
     "posted": 6
    },
    "ТАСС": {
-    "seen": 118,
-    "good": 16,
+    "seen": 121,
+    "good": 17,
     "posted": 5
    },
    "Al Jazeera": {
-    "seen": 53,
+    "seen": 55,
     "good": 2,
     "posted": 1
    },
    "BBC Sport": {
-    "seen": 68,
+    "seen": 70,
     "good": 3,
     "posted": 2
    },
    "Medical Xpress": {
-    "seen": 20,
+    "seen": 21,
     "posted": 1,
     "good": 6
    },
    "Спортс.ру": {
-    "seen": 105,
+    "seen": 107,
     "good": 1
    },
    "BBC": {
-    "seen": 23,
+    "seen": 24,
     "good": 2,
     "posted": 1
    },
    "ABC Australia": {
-    "seen": 37,
+    "seen": 40,
     "good": 4,
     "posted": 2
    },
    "Phys.org": {
-    "seen": 26,
+    "seen": 28,
     "posted": 1,
-    "good": 3
+    "good": 5
    },
    "NASA": {
     "seen": 3,
@@ -11680,11 +11724,11 @@
     "seen": 12
    },
    "France 24": {
-    "seen": 20,
+    "seen": 21,
     "good": 1
    },
    "BBC Наука": {
-    "seen": 8,
+    "seen": 9,
     "good": 5,
     "posted": 1
    },
@@ -11709,7 +11753,7 @@
    "Africanews": {
     "seen": 22,
     "good": 6,
-    "posted": 2
+    "posted": 3
    },
    "Open Culture": {
     "seen": 1
@@ -11726,7 +11770,7 @@
     "posted": 1
    },
    "My Modern Met": {
-    "seen": 2,
+    "seen": 3,
     "good": 2
    },
    "Science Daily Здоровье": {
