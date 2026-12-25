@@ -2249,30 +2249,6 @@
   "checked": true
  },
  {
-  "id": "https://tass.ru/kultura/28452019",
-  "title": "Новгородский театр \"Малый\" представил фантастический спектакль о приключениях Коли на Луне",
-  "title_ru": "Новгородский театр «Малый» поставил спектакль о приключениях Коли на Луне",
-  "post": "На новогодние показы пригласили воспитанников Центра инклюзивного образования, детей из многодетных семей и ребят с особыми потребностями.",
-  "summary": "Новогоднюю сказку посетят воспитанники \"Центра инклюзивного образования\", дети из многодетных семей и дети с особыми потребностями",
-  "image": "",
-  "link": "https://tass.ru/kultura/28452019",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "космос",
-  "score": 8.0,
-  "fingerprint": "ac8fc920b18626b0",
-  "roots": [
-   "малы",
-   "новг",
-   "пост",
-   "прик",
-   "спек",
-   "теат"
-  ],
-  "queued_at": "2026-12-24T19:46:24+00:00",
-  "checked": true
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/uk/a-welsh-father-of-two-was-diagnosed-with-stage-3-cancer-in-december-2025-less-than-a-year-later-he-set-off-across-the-atlantic-alone-sailed-2800-nautical-miles-in-20-days-and-is-now-home-for-christmas/articleshow/136980716.cms",
   "title": "Welsh dad diagnosed with cancer sails solo across Atlantic, home for Christmas",
   "title_ru": "Победивший рак мужчина в одиночку пересек Атлантику",
@@ -2532,6 +2508,29 @@
    "супе"
   ],
   "queued_at": "2026-12-25T00:16:21+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.aljazeera.com/?t=1798156192",
+  "title": "Libya reopens Tripoli International Airport after 12 years of closure",
+  "title_ru": "В Ливии после 12 лет перерыва открылся международный аэропорт",
+  "post": "Международный аэропорт Триполи вновь открыл свои двери для пассажиров после 12 лет простоя. Власти Ливии уже запустили работу первого терминала и планируют строительство второго, чтобы полностью восстановить авиасообщение.",
+  "summary": "Prime Minister Dbeibah says Terminal 1 is ready for passengers, with construction to begin on a second terminal.",
+  "image": "",
+  "link": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
+  "source": "Al Jazeera",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "161d5f940fd9a46f",
+  "roots": [
+   "аэро",
+   "ливи",
+   "откр",
+   "пере",
+   "посл"
+  ],
+  "queued_at": "2026-12-25T01:46:11+00:00",
   "checked": true
  }
 ]
