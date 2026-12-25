@@ -1872,29 +1872,6 @@
   "checked": true
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/uk/a-cat-went-missing-from-his-home-in-stoke-on-trent-after-a-scary-vet-visit-and-5-months-later-he-was-found-35-miles-away-living-in-a-field-with-a-horse-named-fin-where-a-microchip-scan-finally-got-him-home/articleshow/137007824.cms",
-  "title": "Missing cat found 35 miles away after five months living in a field with a horse",
-  "title_ru": "Пропавший кот нашелся спустя пять месяцев жизни в поле",
-  "post": "Кот по кличке Стиви пропал пять месяцев назад после визита к ветеринару. Все это время он жил в поле вместе с лошадьми, где его и нашли. Благодаря микрочипу питомца удалось вернуть владельцам.",
-  "summary": "Stevie disappeared in May after a visit to the vet and was eventually found 35 miles from home, in a Telford field where Lindop kept horses. During the months he was away, he stayed near the animals and grew close to Fin. Lindop’s family arranged a microchip scan, leading to his owners, Natasha Scotchmer and Stefano Possente. Scotchmer called his return a Christmas miracle.",
-  "image": "https://static.toiimg.com/photo/msid-137007933,imgsize-268936.cms",
-  "link": "https://timesofindia.indiatimes.com/world/uk/a-cat-went-missing-from-his-home-in-stoke-on-trent-after-a-scary-vet-visit-and-5-months-later-he-was-found-35-miles-away-living-in-a-field-with-a-horse-named-fin-where-a-microchip-scan-finally-got-him-home/articleshow/137007824.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "животные",
-  "score": 9.0,
-  "fingerprint": "55fd92af0ed1337f",
-  "roots": [
-   "жизн",
-   "меся",
-   "наше",
-   "проп",
-   "спус"
-  ],
-  "queued_at": "2026-12-25T02:16:36+00:00",
-  "checked": true
- },
- {
   "id": "https://tass.ru/armiya-i-opk/28452349",
   "title": "Военнослужащие подарили машину на радиоуправлении мальчику, который не верил в Деда Мороза",
   "title_ru": "Военные подарили игрушку мальчику, переставшему верить в Деда Мороза",
@@ -2525,25 +2502,26 @@
   "checked": true
  },
  {
-  "id": "https://tass.ru/kosmos/28454089",
-  "title": "РФ и Армения запустят спутник для студенческих исследований в 2027 году",
-  "title_ru": "РФ и Армения запустят спутник для студенческих исследований в 2027 году",
-  "post": "Проект позволит школьникам и студентам проводить научные эксперименты в открытой лаборатории, о чем сообщил профессор СПбПУ Александр Коротков.",
-  "summary": "Российские и армянские студенты и школьники смогут заниматься научными работами в открытой лаборатории, а космос станет частью их учебных проектов, рассказал профессор Института электроники и телекоммуникаций Санкт-Петербургского политехнического университета Петра Великого Александр Коротков",
+  "id": "https://tass.ru/nauka/28454147",
+  "title": "В РФ создали первую в мире классификацию рака ротоглотки для щадящего лечения",
+  "title_ru": "Создана классификация для щадящего лечения рака ротоглотки",
+  "post": "Российские специалисты разработали систему, которая позволяет подбирать индивидуальное лечение для пациентов с раком ротоглотки. Учет молекулярных маркеров опухоли поможет врачам проводить терапию более бережно, сохраняя качество жизни пациентов.",
+  "summary": "При ее разработке специалисты учитывали ВПЧ-статус опухоли, характеристики белков p53 и p16, подавляющих опухолевый рост, а также показатель PD-L1, который используется для прогнозирования ответа на иммунотерапию",
   "image": "",
-  "link": "https://tass.ru/kosmos/28454089",
+  "link": "https://tass.ru/nauka/28454147",
   "source": "ТАСС",
   "lang": "ru",
-  "category": "дети",
-  "score": 7.0,
-  "fingerprint": "b15c7b1f5b5bb7b9",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "4344fbfd7808b2f0",
   "roots": [
-   "арме",
-   "запу",
-   "спут",
-   "студ"
+   "клас",
+   "лече",
+   "рото",
+   "созд",
+   "щадя"
   ],
-  "queued_at": "2026-12-25T11:46:13+00:00",
+  "queued_at": "2026-12-25T12:16:16+00:00",
   "checked": true
  }
 ]

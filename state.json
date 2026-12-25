@@ -6348,7 +6348,37 @@
   "0f7ccb45d2b873b8354a654a75eec871",
   "https://lenta.ru/news/2026/12/25/rossiyanam-dali-sovet-o-privivkah-v-puteshestviyah/",
   "https://www.sports.ru/basketball/1117500800-anton-sushhik-avtodor-vybyl-na-3-4-nedeli-posle-appendektomii.html",
-  "https://tass.ru/obschestvo/28454119"
+  "https://tass.ru/obschestvo/28454119",
+  "https://tass.ru/proisshestviya/28454267",
+  "https://lenta.ru/news/2026/12/25/raskryta-stoimost-dvuh-teraktov-v-rossii/",
+  "https://lenta.ru/news/2026/12/25/zhitelnitsa-dudinki-frazoy-nas-ne-slyshali-opisala-prichinu-gumanitarnoy-katastrofy/",
+  "https://timesofindia.indiatimes.com/city/lucknow/lucknow-aspiring-actor-found-dead-on-apartment-staircase-after-birthday-party-father-suspects-friends-role-in-death/articleshow/137038805.cms",
+  "https://www.sports.ru/hockey/1117500908-mama-kuzneczova-u-menya-est-takie-dokazatelstva-chto-tvoritsya-v-klube.html",
+  "https://www.theverge.com/?p=1057707",
+  "news717402096",
+  "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o#0",
+  "https://tass.ru/politika/28454263",
+  "https://timesofindia.indiatimes.com/world/us/chicago-woman-knocked-on-a-strangers-door-after-falling-in-love-with-his-1888-victorian-house-a-year-later-she-bought-it-and-discovered-vintage-christmas-decorations-antiques-and-a-mummified-rat/articleshow/137002978.cms",
+  "https://www.sports.ru/hockey/1117500958-sergej-andronov-czska-yavlyaetsya-pretendentom-na-kubok-gagarina-odnim.html",
+  "https://lenta.ru/news/2026/12/25/na-ukraine-raskryli-korruptsiyu-pri-stroitelstve-zaschity-dlya-podstantsiy-pod-kievom/",
+  "https://www.aljazeera.com/?t=1798180450",
+  "news717253631",
+  "https://www.theverge.com/?p=1058612",
+  "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo#0",
+  "https://tass.ru/nauka/28454069",
+  "https://timesofindia.indiatimes.com/sports/chess/fide-world-rapid-and-blitz-chess-championship-arjun-erigaisis-time-has-come-what-about-nihal-sarin-and-praggnanandhaa/articleshow/137038442.cms",
+  "https://www.sports.ru/figure-skating/1117500936-anna-pogorilaya-obyavlenie-zagitovoj-o-zavershenii-karery-eto-to-zhe-s.html",
+  "https://lenta.ru/news/2026/12/25/putin-podvel-itogi-uhodyaschego-goda/",
+  "https://www.aljazeera.com/?t=1798197825",
+  "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo#2",
+  "https://tass.ru/nauka/28454147",
+  "https://timesofindia.indiatimes.com/legal/news/student-claims-nta-changed-her-jee-application-number-madhya-pradesh-hc-dismisses-plea-with-rs-30000-fine/articleshow/137037567.cms",
+  "https://www.sports.ru/football/1117500952-silkin-pro-rolik-zenita-i-50-let-dna-oni-vse-sverxu-smotryat-schitayut.html",
+  "https://lenta.ru/news/2026/12/25/v-turtsii-raskryli-detali-peredachi-rossiyskih-s-400/",
+  "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo#3",
+  "https://tass.ru/sport/28454185",
+  "https://timesofindia.indiatimes.com/city/noida/hotel-staffs-are-you-a-sex-worker-question-to-russian-woman-ends-in-court-ordered-fir/articleshow/137026361.cms",
+  "https://www.sports.ru/football/1117500955-dinamo-vedet-peregovory-s-oserom-po-danua-22-letnij-xavbek-mozhet-pere.html"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -6739,7 +6769,8 @@
   "e5f66ff5453ce786",
   "c87ad7e8da6baf63",
   "1e84c71878fe1632",
-  "361e9235409cf808"
+  "361e9235409cf808",
+  "55fd92af0ed1337f"
  ],
  "published": [
   {
@@ -9670,6 +9701,15 @@
    "score": 8.0,
    "category": "общество",
    "at": "2026-12-25T11:46:18+00:00"
+  },
+  {
+   "title": "Пропавший кот нашелся спустя пять месяцев жизни в поле",
+   "post": "Кот по кличке Стиви пропал пять месяцев назад после визита к ветеринару. Все это время он жил в поле вместе с лошадьми, где его и нашли. Благодаря микрочипу питомца удалось вернуть владельцам.",
+   "link": "https://timesofindia.indiatimes.com/world/uk/a-cat-went-missing-from-his-home-in-stoke-on-trent-after-a-scary-vet-visit-and-5-months-later-he-was-found-35-miles-away-living-in-a-field-with-a-horse-named-fin-where-a-microchip-scan-finally-got-him-home/articleshow/137007824.cms",
+   "source": "Times of India",
+   "score": 9.0,
+   "category": "животные",
+   "at": "2026-12-25T12:16:20+00:00"
   }
  ],
  "published_roots": [
@@ -12846,9 +12886,16 @@
    "уста",
    "фана",
    "футб"
+  ],
+  [
+   "жизн",
+   "меся",
+   "наше",
+   "проп",
+   "спус"
   ]
  ],
- "last_category": "общество",
+ "last_category": "животные",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T11:16:18+00:00",
@@ -12858,24 +12905,24 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T11:46:13+00:00",
-  "Лента.ру": "2026-12-25T11:46:13+00:00",
+  "ТАСС": "2026-12-25T12:16:16+00:00",
+  "Лента.ру": "2026-12-25T12:16:16+00:00",
   "Hi-Tech Mail": "2026-12-25T11:46:13+00:00",
-  "Спортс.ру": "2026-12-25T11:46:13+00:00",
+  "Спортс.ру": "2026-12-25T12:16:16+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-25T11:46:13+00:00",
-  "Times of India": "2026-12-25T11:46:13+00:00",
-  "Phys.org": "2026-12-25T11:46:13+00:00",
-  "Medical Xpress": "2026-12-24T20:46:28+00:00",
+  "Times of India": "2026-12-25T12:16:16+00:00",
+  "Phys.org": "2026-12-25T12:16:16+00:00",
+  "Medical Xpress": "2026-12-25T12:16:16+00:00",
   "Naked Science": "2026-12-25T08:47:08+00:00",
   "Good News Network": "2026-12-25T10:16:11+00:00",
   "BBC": "2026-12-25T04:16:30+00:00",
   "BBC Наука": "2026-12-25T09:46:19+00:00",
-  "Al Jazeera": "2026-12-25T11:46:13+00:00",
+  "Al Jazeera": "2026-12-25T12:16:16+00:00",
   "Deutsche Welle": "2026-12-25T11:16:18+00:00",
-  "BBC Sport": "2026-12-25T10:48:10+00:00",
+  "BBC Sport": "2026-12-25T12:16:16+00:00",
   "N+1": "2026-12-25T10:16:11+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
   "ABC Australia": "2026-12-25T08:47:08+00:00",
@@ -12884,7 +12931,7 @@
   "Science Daily": "2026-12-24T18:16:13+00:00",
   "NASA": "2026-12-25T06:16:11+00:00",
   "Space.com": "2026-12-24T19:16:31+00:00",
-  "The Verge": "2026-12-24T18:16:13+00:00",
+  "The Verge": "2026-12-25T12:16:16+00:00",
   "Science Daily Здоровье": "2026-12-24T17:46:13+00:00",
   "Такие дела": "2026-12-24T21:16:13+00:00"
  },
@@ -13332,7 +13379,7 @@
   },
   "2026-12-25": {
    "BBC Sport": {
-    "seen": 23,
+    "seen": 27,
     "good": 1
    },
    "Hi-Tech Mail": {
@@ -13341,17 +13388,17 @@
     "posted": 4
    },
    "Times of India": {
-    "seen": 101,
+    "seen": 105,
     "good": 18,
-    "posted": 1
+    "posted": 2
    },
    "ТАСС": {
-    "seen": 129,
+    "seen": 133,
     "posted": 3,
-    "good": 19
+    "good": 21
    },
    "Лента.ру": {
-    "seen": 116,
+    "seen": 119,
     "posted": 3,
     "good": 2
    },
@@ -13364,7 +13411,7 @@
     "seen": 8
    },
    "Al Jazeera": {
-    "seen": 36,
+    "seen": 38,
     "good": 2
    },
    "ABC Australia": {
@@ -13376,7 +13423,7 @@
     "good": 2
    },
    "Спортс.ру": {
-    "seen": 85,
+    "seen": 89,
     "posted": 3,
     "good": 5
    },
@@ -13385,7 +13432,7 @@
    },
    "Phys.org": {
     "posted": 1,
-    "seen": 2
+    "seen": 3
    },
    "Naked Science": {
     "seen": 6,
@@ -13396,7 +13443,8 @@
     "seen": 1
    },
    "Medical Xpress": {
-    "posted": 1
+    "posted": 1,
+    "seen": 1
    },
    "BBC Наука": {
     "seen": 3,
@@ -13421,6 +13469,9 @@
    },
    "Good News Network": {
     "seen": 1
+   },
+   "The Verge": {
+    "seen": 2
    }
   }
  },
