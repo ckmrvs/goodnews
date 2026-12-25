@@ -6077,7 +6077,38 @@
   "https://lenta.ru/news/2026/12/25/populyarnaya-pevitsa-priznalas-v-toske-po-lyubovniku-iz-opg/",
   "https://www.aljazeera.com/?t=1798177721",
   "https://www.sports.ru/hockey/1117499285-pashkov-o-razine-v-ska-povtoryaetsya-istoriya-v-metallurge-kogda-on-pr.html",
-  "https://tass.ru/proisshestviya/28452671"
+  "https://tass.ru/proisshestviya/28452671",
+  "https://tass.ru/proisshestviya/28453067",
+  "https://tass.ru/proisshestviya/28452991",
+  "https://tass.ru/proisshestviya/28453001",
+  "https://lenta.ru/news/2026/12/25/zakamuflirovannaya-bomba-iz-mashiny-rossiyskogo-voennogo-popala-na-video/",
+  "https://lenta.ru/news/2026/12/25/violence/",
+  "https://www.japantimes.co.jp/article/650758/",
+  "https://www.sports.ru/skiing/1117499425-svishhev-o-stepanovoj-na-kubke-mlkb-poluchilas-pristoriya-marketingovy.html",
+  "e5fdf15da1a2ee01049ecd3de8c6890a",
+  "https://www.abc.net.au/news/2026-12-25/nsw-wild-christmas-day-weather-power-outages-flood-rescues/107536796",
+  "https://tass.ru/obschestvo/28453055",
+  "https://lenta.ru/news/2026/12/25/dlya-obucheniya-operatorov-bpla-rossii-primenili-nebo-22/",
+  "https://timesofindia.indiatimes.com/world/pakistan/operation-sindoor-still-ongoing-bilawal-bhutto-warns-pakistan-against-divisions/articleshow/137034779.cms",
+  "https://www.japantimes.co.jp/article/650759/",
+  "https://naked-science.ru/?p=1237046",
+  "https://www.aljazeera.com/?t=1798179827",
+  "http://www.africanews.com/2026/12/25/cape-town-archbishop-visits-fire-victims-in-langa-ahead-of-christmas/",
+  "https://www.sports.ru/tennis/1117499451-chzhichzhen-chzhan-propustit-australian-open-ego-agent-zabyl-podat-zay.html",
+  "1a28cde264e2886e28de518544643569",
+  "https://tass.ru/obschestvo/28453011",
+  "https://lenta.ru/news/2026/12/25/utki-pomogli-voditelyu-inomarki-znachitelno-snizit-razmer-shtrafa/",
+  "https://timesofindia.indiatimes.com/india/true-friend-points-out-your-shortcomings-akhilesh-yadavs-veiled-message-to-rahul-gandhi-amid-traitor-row/articleshow/137034915.cms",
+  "https://www.japantimes.co.jp/article/650760/",
+  "https://naked-science.ru/?p=1237031",
+  "https://www.sports.ru/football/1117499461-bezuglov-o-prichinax-infarkta-vysokij-uroven-xolesterina-privel-k-obra.html",
+  "f923a560d25a295441578dc9dc92af89",
+  "https://tass.ru/ekonomika/28453063",
+  "https://lenta.ru/news/2026/12/25/v-rossii-predlozhili-rasshirit-vozmozhnost-polucheniya-nalogovogo-vycheta/",
+  "https://timesofindia.indiatimes.com/defence/news/j-10ce-gains-ground-in-export-market-as-bangladesh-signs-deal-with-china/articleshow/137034781.cms",
+  "https://www.japantimes.co.jp/article/650761/",
+  "https://www.sports.ru/boxing/1117499443-dumbe-pro-bitvu-vzglyadov-dzhejka-pola-i-ksi-dumayu-emu-stoilo-poskore.html",
+  "d4de9dde97c6a6073f0b6fbfd0514cf3"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -6459,7 +6490,8 @@
   "e347239ed186ec88",
   "b5a3cf4aea5bb08d",
   "11b86a7ee67dd644",
-  "c0eceb25c5f21c9d"
+  "c0eceb25c5f21c9d",
+  "9dc825d0fcd0c796"
  ],
  "published": [
   {
@@ -9309,6 +9341,15 @@
    "score": 8.0,
    "category": "животные",
    "at": "2026-12-25T07:16:16+00:00"
+  },
+  {
+   "title": "Tesla передала первый беспилотный Cybercab частному клиенту",
+   "post": "Первый полностью беспилотный Cybercab от Tesla передан частному владельцу в Остине. Автомобиль, у которого конструктивно отсутствует руль, стал важной вехой в развитии автономного транспорта для обычных пользователей.",
+   "link": "https://hi-tech.mail.ru/news/164498-tesla-peredala-pervyj-cybercab-chastnomu-klientu-v-ssha/",
+   "source": "Hi-Tech Mail",
+   "score": 8.0,
+   "category": "технологии",
+   "at": "2026-12-25T07:46:48+00:00"
   }
  ],
  "published_roots": [
@@ -12415,9 +12456,17 @@
    "дико",
    "заме",
    "лама"
+  ],
+  [
+   "cybe",
+   "tesl",
+   "бесп",
+   "клие",
+   "пере",
+   "част"
   ]
  ],
- "last_category": "животные",
+ "last_category": "технологии",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-24T20:16:20+00:00",
@@ -12427,29 +12476,29 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T07:16:12+00:00",
-  "Лента.ру": "2026-12-25T07:16:12+00:00",
-  "Hi-Tech Mail": "2026-12-25T06:46:16+00:00",
-  "Спортс.ру": "2026-12-25T07:16:12+00:00",
+  "ТАСС": "2026-12-25T07:46:42+00:00",
+  "Лента.ру": "2026-12-25T07:46:42+00:00",
+  "Hi-Tech Mail": "2026-12-25T07:46:42+00:00",
+  "Спортс.ру": "2026-12-25T07:46:42+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-25T07:16:12+00:00",
-  "Times of India": "2026-12-25T07:16:12+00:00",
+  "Times of India": "2026-12-25T07:46:42+00:00",
   "Phys.org": "2026-12-24T20:46:28+00:00",
   "Medical Xpress": "2026-12-24T20:46:28+00:00",
-  "Naked Science": "2026-12-25T07:16:12+00:00",
+  "Naked Science": "2026-12-25T07:46:42+00:00",
   "Good News Network": "2026-12-24T20:16:20+00:00",
   "BBC": "2026-12-25T04:16:30+00:00",
   "BBC Наука": "2026-12-25T05:46:08+00:00",
-  "Al Jazeera": "2026-12-25T07:16:12+00:00",
+  "Al Jazeera": "2026-12-25T07:46:42+00:00",
   "Deutsche Welle": "2026-12-25T07:16:12+00:00",
   "BBC Sport": "2026-12-25T00:16:21+00:00",
   "N+1": "2026-12-24T19:16:31+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
-  "ABC Australia": "2026-12-25T06:46:16+00:00",
-  "The Japan Times": "2026-12-25T07:16:12+00:00",
-  "Africanews": "2026-12-25T07:16:12+00:00",
+  "ABC Australia": "2026-12-25T07:46:42+00:00",
+  "The Japan Times": "2026-12-25T07:46:42+00:00",
+  "Africanews": "2026-12-25T07:46:42+00:00",
   "Science Daily": "2026-12-24T18:16:13+00:00",
   "NASA": "2026-12-25T06:16:11+00:00",
   "Space.com": "2026-12-24T19:16:31+00:00",
@@ -12904,23 +12953,23 @@
     "seen": 4
    },
    "Hi-Tech Mail": {
-    "seen": 14,
-    "good": 6,
-    "posted": 3
+    "seen": 18,
+    "good": 7,
+    "posted": 4
    },
    "Times of India": {
-    "seen": 67,
+    "seen": 70,
     "good": 12
    },
    "ТАСС": {
-    "seen": 92,
+    "seen": 95,
     "posted": 1,
     "good": 16
    },
    "Лента.ру": {
-    "seen": 83,
+    "seen": 86,
     "posted": 3,
-    "good": 1
+    "good": 2
    },
    "France 24": {
     "posted": 1,
@@ -12931,11 +12980,11 @@
     "seen": 5
    },
    "Al Jazeera": {
-    "seen": 22,
+    "seen": 23,
     "good": 1
    },
    "ABC Australia": {
-    "seen": 9
+    "seen": 10
    },
    "Mongabay": {
     "posted": 3,
@@ -12943,18 +12992,18 @@
     "good": 2
    },
    "Спортс.ру": {
-    "seen": 45,
+    "seen": 49,
     "posted": 1
    },
    "The Japan Times": {
-    "seen": 21
+    "seen": 24
    },
    "Phys.org": {
     "posted": 1
    },
    "Naked Science": {
-    "seen": 3,
-    "good": 2
+    "seen": 5,
+    "good": 4
    },
    "BBC": {
     "seen": 1
@@ -12972,7 +13021,8 @@
     "posted": 1
    },
    "Africanews": {
-    "seen": 1
+    "seen": 2,
+    "good": 1
    }
   }
  },
