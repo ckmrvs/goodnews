@@ -200,31 +200,6 @@
   "joy": 9
  },
  {
-  "id": "fd8b2225a2338dc5e73be7789caa3bbe",
-  "title": "Раскрыта многолетняя тайна сонной болезни",
-  "title_ru": "Раскрыта тайна маскировки возбудителя сонной болезни",
-  "post": "Биологи раскрыли механизм, с помощью которого возбудитель сонной болезни скрывается от иммунной системы человека. Это открытие дает ученым ключ к созданию новых методов лечения трипаносомоза.",
-  "summary": "Исследователи выяснили, как возбудитель сонной болезни маскируется от иммунитета. Открытие может привести к новым методам лечения трипаносомоза. Ученые смогли разгадать одну из давних загадок биологии и медицины — механизм, позволяющий возбудителю сонной болезни ускользать от иммунной системы человека. Результаты исследования опубликованы в журнале Nature Microbiology. Как паразит «прячется» в организме Речь идет об африканской трипаносоме (Trypanosoma brucei) — паразитическом простейшем, вызывающем сонную болезнь. Попадая в кровь человека через укус мухи цеце (лат. Glossina), он покрывается своеобразным «плащом» из белков, известных как вариантные поверхностные гликопротеины. Этот «плащ» постоянно меняется, благодаря чему иммунная система не успевает распознать и уничтожить инфекцию. Исследователи выяснили, какой именно белок управляет этой точной настройкой маскировки опасного «иноагента». По сути, паразит действует как мастер маскировки: когда организм начинает распознавать один вариант оболочки, он быстро переключается на другой. Значение открытия Сонная болезнь остается серьезной угрозой для жителей стран Африки к югу от Сахары. Без лечения паразит проникает в центральную нервную систему, вызывая острый или хронический менингоэнцефалит. Симптомами служат сонливость, спутанность сознания, лихорадка, отеки рук ног и лица, увеличение лимфоузлов. Ежегодно сонная болезнь уносит 50 000 жизней. Родственный южноамериканский трипаносомоз (передаваемая поцелуйными клопами болезнь Шагаса) забирает до 13 000 человеческих жизней в год.",
-  "image": "https://resizer.mail.ru/p/5ea9dd25-29a5-5cab-8921-c6e06948959a/AQAKmGt73r-PYw9TbpJ676jpHAKXpC2smhqd2hWqeqPjB1Lj_ltEQcWoLSqw99f9AViJ5AdDh_rLq0wxD5OD7-H1Zd4.jpg",
-  "link": "https://hi-tech.mail.ru/news/145226-raskryta-mnogoletnyaya-tajna-sonnoj-bolezni-parazit-menyaet-plashi/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "a2444ef51a5a21e7",
-  "roots": [
-   "боле",
-   "возб",
-   "маск",
-   "раск",
-   "сонн",
-   "тайн"
-  ],
-  "queued_at": "2026-12-22T18:18:26+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "1cb5389303c3857d9df59ad313d13756",
   "title": "Claude придумала бургер, который не разваливается",
   "title_ru": "ИИ нашел способ сделать идеальный бургер",
@@ -2412,29 +2387,6 @@
   "joy": 7
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=245314",
-  "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
-  "title_ru": "Бутан официально победил малярию",
-  "post": "Всемирная организация здравоохранения подтвердила этот статус после 60 лет борьбы с инфекцией. Несмотря на высокогорный ландшафт, заболевание долгое время оставалось серьезной проблемой для системы здравоохранения страны.",
-  "summary": "The World Health Organization (WHO) has certified the Himalayan state of Bhutan as malaria-free, marking a culmination of six decades of constant work. One might not imagine the country with the highest-average elevation on Earth to be at much of a risk for malaria, but it was once a major public health problem in Bhutan, […] The post Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "медицина",
-  "score": 10.0,
-  "fingerprint": "39a77f81f8b2bcc7",
-  "roots": [
-   "бута",
-   "маля",
-   "офиц",
-   "побе"
-  ],
-  "queued_at": "2026-12-25T17:02:02+00:00",
-  "checked": true,
-  "joy": 10
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/us/meet-aadya-goel-17-year-old-who-received-a-stuffed-toy-from-a-stranger-during-a-hospital-stay-at-8-her-nonprofit-has-now-sent-over-15000-cards-and-5000-care-packages-to-children-across-five-countries/articleshow/137043026.cms",
   "title": "US teen got a toy in hospital at 8; her charity has sent 5,000 care packages",
   "title_ru": "Бывшая пациентка основала фонд помощи детям в больницах",
@@ -2606,5 +2558,54 @@
   "queued_at": "2026-12-25T18:01:50+00:00",
   "checked": true,
   "joy": 9
+ },
+ {
+  "id": "https://mymodernmet.com/?p=863824",
+  "title": "Hero Saves Unconscious Man From Oncoming Train in an Amazing Split-Second Rescue",
+  "title_ru": "Герой спас человека, потерявшего сознание на путях перед поездом",
+  "post": "Мужчина потерял сознание прямо на железнодорожных путях, когда к нему приближался поезд. Прохожий успел среагировать за секунду до столкновения и оттащил пострадавшего в безопасное место, предотвратив трагедию.",
+  "summary": "Hero Saves Unconscious Man From Oncoming Train in an Amazing Split-Second Rescue A heroic rescue that seems out of a movie took place in Da Nang, Vietnam. A 62-year-old man named Nguyen Dinh Dinh was riding his motorcycle when a railway crossing barrier struck him in the neck, knocking him unconscious. While his motorcycle flew off, he landed exactly on the tracks as a 12-car-train approached at […]",
+  "image": "",
+  "link": "https://mymodernmet.com/vietnam-train-track-rescue/",
+  "source": "My Modern Met",
+  "lang": "en",
+  "category": "общество",
+  "score": 10.0,
+  "fingerprint": "0e50f56928d70b21",
+  "roots": [
+   "геро",
+   "пере",
+   "поез",
+   "поте",
+   "путя",
+   "созн",
+   "чело"
+  ],
+  "queued_at": "2026-12-25T18:46:14+00:00",
+  "checked": true,
+  "joy": 10
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/25/v-rossiyskom-regione-nashli-treh-propavshih-podrostkov/",
+  "title": "В российском регионе нашли трех пропавших подростков",
+  "title_ru": "В российском регионе нашли трех пропавших подростков",
+  "post": "Поисковая операция завершилась успешно: всех троих подростков, которые ранее считались пропавшими, удалось найти. Сейчас их жизни и здоровью ничего не угрожает.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/25/21/20261225213431639/pic_4a217a1e2178649413c6c9b8fcdd7200.jpg",
+  "link": "https://lenta.ru/news/2026/12/25/v-rossiyskom-regione-nashli-treh-propavshih-podrostkov/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "дети",
+  "score": 10.0,
+  "fingerprint": "65446736f2d4d32c",
+  "roots": [
+   "нашл",
+   "подр",
+   "проп",
+   "реги"
+  ],
+  "queued_at": "2026-12-25T18:46:14+00:00",
+  "checked": true,
+  "joy": 10
  }
 ]
