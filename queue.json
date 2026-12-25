@@ -842,32 +842,6 @@
   "joy": 8
  },
  {
-  "id": "news717151164",
-  "title": "Laughing mountain parrots find their place in the sun",
-  "title_ru": "Ученые обнаружили общие признаки радости у разных видов животных",
-  "post": "Международное исследование выявило схожие сигналы положительных эмоций у западных шимпанзе, афалин и редких новозеландских попугаев кеа.",
-  "summary": "The international research explores signals of positive emotion in three very different animals: western chimpanzees, bottlenose dolphins and New Zealand's endangered mountain kea.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/laughing-mountain-parr.jpg",
-  "link": "https://phys.org/news/2026-12-mountain-parrots-sun.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "животные",
-  "score": 8.0,
-  "fingerprint": "511fe1be90f104f4",
-  "roots": [
-   "видо",
-   "живо",
-   "обна",
-   "общи",
-   "приз",
-   "радо",
-   "разн"
-  ],
-  "queued_at": "2026-12-22T15:31:48+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "news717244854",
   "title": "Manufactured sponge traps microplastics and uses sunlight to clean them for recycling",
   "title_ru": "Создана губка, очищающая воду от микропластика",
@@ -1873,31 +1847,6 @@
   "joy": 7
  },
  {
-  "id": "https://www.sports.ru/hockey/1117499771-tomsk-podpisal-soglashenie-s-krasnoj-mashinoj-rotenberga-v-gorode-plan.html",
-  "title": "Томск подписал соглашение с «Красной Машиной» Ротенберга. В городе планируют обустроить 5 открытых площадок",
-  "title_ru": "В Томске построят пять бесплатных хоккейных площадок для детей",
-  "post": "В Томске построят пять открытых хоккейных площадок, где дети смогут бесплатно тренироваться под присмотром профессиональных наставников. Соглашение о создании условий для занятий спортом уже подписано с профильной академией.",
-  "summary": "В Томске планируют обустроить пять открытых хоккейных площадок, где дети смогут бесплатно заниматься под руководством тренеров. Об этом сообщил мэр города Дмитрий Махиня по итогам подписания соглашения о сотрудничестве с основателем академии «Красная Машина» Романом Ротенбергом . Сотрудничество начнется с реализации проекта «Красная Машина ДВОР». К проведению мастер-классов планируют привлекать ведущих российских хоккеистов. «В перспективе наша цель – включить Томск в федеральную программу подготовки хоккеистов. Хотим, чтобы у ребят от 5 до 16 лет была возможность заниматься по современным методикам «Красной Машины», а у самых талантливых и целеустремленных – пройти путь от дворовой коробки до профессиональных лиг и сборных страны», – сказал Дмитрий Махиня. Представители «Красной Машины» уже приезжали в Томск и проводили тренировки для детей во время «Ночи хоккея». Следующий визит команды запланирован на февраль. Ожидается, что вместе с ней город посетит и Ротенберг.",
-  "image": "",
-  "link": "https://www.sports.ru/hockey/1117499771-tomsk-podpisal-soglashenie-s-krasnoj-mashinoj-rotenberga-v-gorode-plan.html",
-  "source": "Спортс.ру",
-  "lang": "ru",
-  "category": "дети",
-  "score": 9.0,
-  "fingerprint": "9c4c076d8353770d",
-  "roots": [
-   "бесп",
-   "дете",
-   "площ",
-   "пост",
-   "томс",
-   "хокк"
-  ],
-  "queued_at": "2026-12-25T08:47:08+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "0b0b089d84350c852a2b2760f1874fad",
   "title": "В ранней Вселенной найдены еще две массивные галактики с замершим звездообразованием",
   "title_ru": "Найдены древние галактики, прекратившие звездообразование",
@@ -2508,6 +2457,54 @@
    "редк"
   ],
   "queued_at": "2026-12-25T15:16:23+00:00",
+  "checked": true,
+  "joy": 7
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+  "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
+  "title_ru": "Упражнения помогают при мерцательной аритмии",
+  "post": "Регулярные физические нагрузки помогают значительно снизить частоту приступов мерцательной аритмии. Участники исследования, которые занимались спортом в течение года, проводили на 45% меньше времени с нарушениями сердечного ритма по сравнению с теми, кто получал стандартное лечение.",
+  "summary": "Regular, structured exercise could dramatically reduce the burden of atrial fibrillation, according to a new clinical trial published in The BMJ. Patients who participated in a year-long exercise program spent 45% less time experiencing the abnormal heart rhythm than those receiving standard care alone. They also experienced improved cardiovascular fitness, fewer hospital admissions, and a reduced need for heart rhythm procedures.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+  "source": "Science Daily Здоровье",
+  "lang": "en",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "c615e4f51eb33e02",
+  "roots": [
+   "арит",
+   "мерц",
+   "помо",
+   "упра"
+  ],
+  "queued_at": "2026-12-25T15:46:34+00:00",
+  "checked": true,
+  "joy": 7
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
+  "title": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
+  "title_ru": "Hubble нашел галактику с вращающимся боком центром",
+  "post": "Телескоп Hubble обнаружил необычную спиральную галактику, внутренние звезды и газ которой вращаются перпендикулярно остальной части диска. Астрономы полагают, что такая странная конфигурация могла возникнуть в результате столкновения двух галактик в далеком прошлом.",
+  "summary": "A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy. Scientists suspect that an ancient galactic merger may be responsible for this bizarre cosmic arrangement.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
+  "source": "Science Daily",
+  "lang": "en",
+  "category": "космос",
+  "score": 7.0,
+  "fingerprint": "8eab59cb4e386d0a",
+  "roots": [
+   "hubb",
+   "боко",
+   "вращ",
+   "гала",
+   "наше",
+   "цент"
+  ],
+  "queued_at": "2026-12-25T15:46:34+00:00",
   "checked": true,
   "joy": 7
  }

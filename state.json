@@ -6556,7 +6556,34 @@
   "https://news.mongabay.com/?post_type=short-article&p=340548",
   "https://www.sports.ru/football/1117501893-tottenxem-bornmut-vo-skolko-i-gde-smotret-translyacziyu-matcha-premer-.html",
   "https://tass.ru/sport/28454889",
-  "https://lenta.ru/news/2026/12/25/tokaev-ozadachil-pravitelstvo-odnim-voprosom/"
+  "https://lenta.ru/news/2026/12/25/tokaev-ozadachil-pravitelstvo-odnim-voprosom/",
+  "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo#0",
+  "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo#1",
+  "https://www.sports.ru/basketball/1117476220-nyu-jork-san-antonio-smotret-onlajn-pryamuyu-translyacziyu-matcha-25-d.html",
+  "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+  "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+  "https://www.bbc.co.uk/news/articles/c6vggln8l99do#3",
+  "3742b5f6-0072-11f2-99c5-dba97af86529",
+  "https://timesofindia.indiatimes.com/sports/cricket/news/rcb-batter-scripts-history-smashes-list-a-world-record-with-five-sixes-in-five-balls/articleshow/137043768.cms",
+  "https://tass.ru/obschestvo/28454937",
+  "https://nplus1.ru/news/2026/12/25/neurodegenerative-biomarkers-covid",
+  "https://lenta.ru/news/2026/12/25/v-rossii-otreagirovali-na-zayavlenie-stubba-o-rossiyskoy-rakete-h-101/",
+  "https://www.aljazeera.com/?t=1798179732",
+  "https://www.sports.ru/football/1117501963-dzyuba-o-legionerax-rpl-tolko-danni-sopostavim-s-xalkom-po-urovnyu-vag.html",
+  "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
+  "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
+  "4c7a47bc-004b-11f2-867f-6134ab13106b",
+  "https://timesofindia.indiatimes.com/life-style/people/a-maharashtra-boy-watched-milkha-singhs-biopic-at-seven-and-dreamed-of-running-his-mother-left-teaching-and-moved-with-him-to-nashik-and-he-has-now-won-110m-hurdles-gold-in-a-khelo-india-record-of-13-29-seconds/articleshow/137007837.cms",
+  "https://tass.ru/armiya-i-opk/28454777",
+  "https://nplus1.ru/news/2026/12/25/inside-snowflakes",
+  "https://lenta.ru/news/2026/12/25/hope/",
+  "https://www.aljazeera.com/?t=1798205656",
+  "https://www.sports.ru/automoto/1117502009-gyunter-shtajner-o-motorax-2030-goda-umerte-ozhidaniya-eto-ne-v8-iz-st.html",
+  "https://www.sciencedaily.com/releases/2026/12/261214215235.htm",
+  "https://timesofindia.indiatimes.com/science/wildlife/australias-mornington-peninsula-recorded-white-footed-dunnarts-at-just-1-of-survey-sites-in-2019-rangers-removed-22-feral-cats-and-many-foxes-and-the-tiny-native-mammals-are-now-found-at-most-surveyed-camera-sites/articleshow/137033956.cms",
+  "https://tass.ru/kultura/28453749",
+  "https://lenta.ru/news/2026/12/25/ikony-suvorova-zahoteli-otpravit-na-svo/",
+  "https://www.aljazeera.com/?t=1798208142"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -6954,7 +6981,8 @@
   "72dc5799129dd952",
   "e42f03a7cbe70a6a",
   "ed0ff4e85f5c791b",
-  "21ad82c3a0b21949"
+  "21ad82c3a0b21949",
+  "9c4c076d8353770d"
  ],
  "published": [
   {
@@ -9948,6 +9976,15 @@
    "score": 8.0,
    "category": "космос",
    "at": "2026-12-25T15:16:55+00:00"
+  },
+  {
+   "title": "В Томске построят пять бесплатных хоккейных площадок для детей",
+   "post": "В Томске построят пять открытых хоккейных площадок, где дети смогут бесплатно тренироваться под присмотром профессиональных наставников. Соглашение о создании условий для занятий спортом уже подписано с профильной академией.",
+   "link": "https://www.sports.ru/hockey/1117499771-tomsk-podpisal-soglashenie-s-krasnoj-mashinoj-rotenberga-v-gorode-plan.html",
+   "source": "Спортс.ру",
+   "score": 9.0,
+   "category": "дети",
+   "at": "2026-12-25T15:46:41+00:00"
   }
  ],
  "published_roots": [
@@ -13181,9 +13218,17 @@
    "земл",
    "ново",
    "сияю"
+  ],
+  [
+   "бесп",
+   "дете",
+   "площ",
+   "пост",
+   "томс",
+   "хокк"
   ]
  ],
- "last_category": "космос",
+ "last_category": "дети",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T11:16:18+00:00",
@@ -13193,34 +13238,34 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T15:16:23+00:00",
-  "Лента.ру": "2026-12-25T15:16:23+00:00",
+  "ТАСС": "2026-12-25T15:46:34+00:00",
+  "Лента.ру": "2026-12-25T15:46:34+00:00",
   "Hi-Tech Mail": "2026-12-25T13:46:57+00:00",
-  "Спортс.ру": "2026-12-25T15:16:23+00:00",
+  "Спортс.ру": "2026-12-25T15:46:34+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
-  "France 24": "2026-12-25T14:46:16+00:00",
-  "Times of India": "2026-12-25T15:16:23+00:00",
+  "France 24": "2026-12-25T15:46:34+00:00",
+  "Times of India": "2026-12-25T15:46:34+00:00",
   "Phys.org": "2026-12-25T14:46:16+00:00",
   "Medical Xpress": "2026-12-25T15:16:23+00:00",
   "Naked Science": "2026-12-25T15:16:23+00:00",
   "Good News Network": "2026-12-25T14:16:36+00:00",
-  "BBC": "2026-12-25T14:16:36+00:00",
+  "BBC": "2026-12-25T15:46:34+00:00",
   "BBC Наука": "2026-12-25T13:46:57+00:00",
-  "Al Jazeera": "2026-12-25T15:16:23+00:00",
+  "Al Jazeera": "2026-12-25T15:46:34+00:00",
   "Deutsche Welle": "2026-12-25T15:16:23+00:00",
   "BBC Sport": "2026-12-25T15:16:23+00:00",
-  "N+1": "2026-12-25T15:16:23+00:00",
+  "N+1": "2026-12-25T15:46:34+00:00",
   "CBC": "2026-12-25T15:16:23+00:00",
   "ABC Australia": "2026-12-25T15:16:23+00:00",
   "The Japan Times": "2026-12-25T09:16:57+00:00",
   "Africanews": "2026-12-25T15:16:23+00:00",
-  "Science Daily": "2026-12-24T18:16:13+00:00",
+  "Science Daily": "2026-12-25T15:46:34+00:00",
   "NASA": "2026-12-25T06:16:11+00:00",
   "Space.com": "2026-12-25T13:16:28+00:00",
   "The Verge": "2026-12-25T13:16:28+00:00",
-  "Science Daily Здоровье": "2026-12-24T17:46:13+00:00",
+  "Science Daily Здоровье": "2026-12-25T15:46:34+00:00",
   "Такие дела": "2026-12-24T21:16:13+00:00"
  },
  "stats": {
@@ -13677,30 +13722,30 @@
     "posted": 5
    },
    "Times of India": {
-    "seen": 127,
-    "good": 22,
+    "seen": 130,
+    "good": 25,
     "posted": 2
    },
    "ТАСС": {
-    "seen": 157,
+    "seen": 160,
     "posted": 4,
     "good": 25
    },
    "Лента.ру": {
-    "seen": 142,
+    "seen": 145,
     "posted": 3,
     "good": 4
    },
    "France 24": {
     "posted": 2,
-    "seen": 11,
+    "seen": 13,
     "good": 2
    },
    "Deutsche Welle": {
     "seen": 13
    },
    "Al Jazeera": {
-    "seen": 44,
+    "seen": 47,
     "good": 3,
     "posted": 1
    },
@@ -13713,8 +13758,8 @@
     "good": 5
    },
    "Спортс.ру": {
-    "seen": 114,
-    "posted": 3,
+    "seen": 117,
+    "posted": 4,
     "good": 7
    },
    "The Japan Times": {
@@ -13730,7 +13775,7 @@
     "posted": 1
    },
    "BBC": {
-    "seen": 4
+    "seen": 5
    },
    "Medical Xpress": {
     "posted": 2,
@@ -13753,7 +13798,7 @@
     "good": 1
    },
    "N+1": {
-    "seen": 4,
+    "seen": 6,
     "good": 1
    },
    "Open Culture": {
@@ -13772,6 +13817,14 @@
    },
    "CBC": {
     "seen": 1
+   },
+   "Science Daily Здоровье": {
+    "seen": 3,
+    "good": 1
+   },
+   "Science Daily": {
+    "seen": 2,
+    "good": 2
    }
   }
  },
