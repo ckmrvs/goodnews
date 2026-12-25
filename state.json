@@ -6047,7 +6047,37 @@
   "https://tass.ru/spb-news/28452617",
   "https://timesofindia.indiatimes.com/world/us/an-indian-origin-woman-moved-to-new-york-in-1973-worked-in-banking-and-raised-three-daughters-purnima-desai-started-a-cultural-school-at-her-queens-home-in-1988-and-it-has-now-completed-38-years/articleshow/136994682.cms",
   "https://lenta.ru/news/2026/12/25/rossiyanam-nazvali-stoimost-arendy-zhilya-na-prazdniki-v-populyarnyh-malyh-gorodah/",
-  "https://www.sports.ru/basketball/1117499098-noa-penda-osudil-nevezhestvennyx-i-zhalkix-neudachnikov-za-shutki-nad-.html"
+  "https://www.sports.ru/basketball/1117499098-noa-penda-osudil-nevezhestvennyx-i-zhalkix-neudachnikov-za-shutki-nad-.html",
+  "https://tass.ru/politika/28452961",
+  "https://tass.ru/obschestvo/28452921",
+  "https://tass.ru/proisshestviya/28452843",
+  "https://tass.ru/proisshestviya/28452907",
+  "https://www.aljazeera.com/?t=1798178580",
+  "https://www.sports.ru/boxing/1117499353-dzhejk-pol-proigryval-po-sudejskim-kartochkam-na-moment-ostanovki-boya.html",
+  "http://www.africanews.com/2026/12/25/lagos-is-buzzing-with-excitement-as-detty-december-kicks-off/",
+  "https://naked-science.ru/?p=1237044",
+  "https://news.mongabay.com/?p=339632",
+  "https://www.japantimes.co.jp/article/650756/",
+  "https://tass.ru/obschestvo/28452855",
+  "https://timesofindia.indiatimes.com/defence/news/bangladeshs-j-10-jet-deal-with-china-puts-indias-eastern-flank-in-focus-how-prepared-is-the-iaf/articleshow/137034489.cms",
+  "de8bb160-0012-11f2-84fa-0b6ad35f4121",
+  "https://lenta.ru/news/2026/12/25/rossiyanin-pohitil-devochku-i-raspravilsya-s-ney-v-mashine/",
+  "https://www.aljazeera.com/?t=1798103332",
+  "https://www.dw.com/en/germany-news-christmas-marked-around-the-country/live-80290454?maca=en-rss-en-all-1573-rdf",
+  "https://www.sports.ru/basketball/1117499284-aleks-karuzo-gotov-sygrat-protiv-minnesoty.html",
+  "https://naked-science.ru/?p=1237124",
+  "https://news.mongabay.com/?p=339686",
+  "https://tass.ru/ekonomika/28452883",
+  "https://timesofindia.indiatimes.com/world/us/indian-national-gets-additional-54-month-sentence-for-running-fraud-scheme-from-jail-targeting-elderly/articleshow/137034132.cms",
+  "https://lenta.ru/news/2026/12/25/flssr-ob-yavila-sostav-sbornoy-rossii-na-tur-de-ski/",
+  "https://www.aljazeera.com/?t=1798179896",
+  "https://www.sports.ru/figure-skating/1117499323-mariya-zaxarova-ne-lyubitel-prygat-v-temnote-chetvernye-na-pokazatelny.html",
+  "https://tass.ru/kultura/28452751",
+  "https://timesofindia.indiatimes.com/world/us/a-virginia-couple-signed-an-18-page-ivf-agreement-in-2016-to-donate-unused-embryos-if-they-ever-divorced-the-husband-later-wanted-the-nine-left-destroyed-but-judges-have-held-him-to-the-deal/articleshow/137004654.cms",
+  "https://lenta.ru/news/2026/12/25/populyarnaya-pevitsa-priznalas-v-toske-po-lyubovniku-iz-opg/",
+  "https://www.aljazeera.com/?t=1798177721",
+  "https://www.sports.ru/hockey/1117499285-pashkov-o-razine-v-ska-povtoryaetsya-istoriya-v-metallurge-kogda-on-pr.html",
+  "https://tass.ru/proisshestviya/28452671"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -6428,7 +6458,8 @@
   "53b1e8a1eb1069e4",
   "e347239ed186ec88",
   "b5a3cf4aea5bb08d",
-  "11b86a7ee67dd644"
+  "11b86a7ee67dd644",
+  "c0eceb25c5f21c9d"
  ],
  "published": [
   {
@@ -9269,6 +9300,15 @@
    "score": 8.0,
    "category": "общество",
    "at": "2026-12-25T06:46:21+00:00"
+  },
+  {
+   "title": "В Гваделупе впервые за 100 лет заметили дикого ламантина",
+   "post": "Животное с трекером обнаружили 3 июля в рыболовецкой гавани Ле-Муль. Экологи призывают страны Карибского бассейна объединить усилия для защиты этого редкого вида.",
+   "link": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
+   "source": "Mongabay",
+   "score": 8.0,
+   "category": "животные",
+   "at": "2026-12-25T07:16:16+00:00"
   }
  ],
  "published_roots": [
@@ -12368,41 +12408,48 @@
    "публ",
    "свое",
    "снег"
+  ],
+  [
+   "впер",
+   "гвад",
+   "дико",
+   "заме",
+   "лама"
   ]
  ],
- "last_category": "общество",
+ "last_category": "животные",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-24T20:16:20+00:00",
   "The Art Newspaper": "2026-12-24T20:46:28+00:00",
-  "Mongabay": "2026-12-25T04:46:40+00:00",
+  "Mongabay": "2026-12-25T07:16:12+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T06:46:16+00:00",
-  "Лента.ру": "2026-12-25T06:46:16+00:00",
+  "ТАСС": "2026-12-25T07:16:12+00:00",
+  "Лента.ру": "2026-12-25T07:16:12+00:00",
   "Hi-Tech Mail": "2026-12-25T06:46:16+00:00",
-  "Спортс.ру": "2026-12-25T06:46:16+00:00",
+  "Спортс.ру": "2026-12-25T07:16:12+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
-  "France 24": "2026-12-25T06:46:16+00:00",
-  "Times of India": "2026-12-25T06:46:16+00:00",
+  "France 24": "2026-12-25T07:16:12+00:00",
+  "Times of India": "2026-12-25T07:16:12+00:00",
   "Phys.org": "2026-12-24T20:46:28+00:00",
   "Medical Xpress": "2026-12-24T20:46:28+00:00",
-  "Naked Science": "2026-12-25T03:46:16+00:00",
+  "Naked Science": "2026-12-25T07:16:12+00:00",
   "Good News Network": "2026-12-24T20:16:20+00:00",
   "BBC": "2026-12-25T04:16:30+00:00",
   "BBC Наука": "2026-12-25T05:46:08+00:00",
-  "Al Jazeera": "2026-12-25T06:46:16+00:00",
-  "Deutsche Welle": "2026-12-25T06:46:16+00:00",
+  "Al Jazeera": "2026-12-25T07:16:12+00:00",
+  "Deutsche Welle": "2026-12-25T07:16:12+00:00",
   "BBC Sport": "2026-12-25T00:16:21+00:00",
   "N+1": "2026-12-24T19:16:31+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
   "ABC Australia": "2026-12-25T06:46:16+00:00",
-  "The Japan Times": "2026-12-25T06:16:11+00:00",
-  "Africanews": "2026-12-24T18:16:13+00:00",
+  "The Japan Times": "2026-12-25T07:16:12+00:00",
+  "Africanews": "2026-12-25T07:16:12+00:00",
   "Science Daily": "2026-12-24T18:16:13+00:00",
   "NASA": "2026-12-25T06:16:11+00:00",
   "Space.com": "2026-12-24T19:16:31+00:00",
@@ -12862,51 +12909,52 @@
     "posted": 3
    },
    "Times of India": {
-    "seen": 64,
+    "seen": 67,
     "good": 12
    },
    "ТАСС": {
-    "seen": 88,
+    "seen": 92,
     "posted": 1,
     "good": 16
    },
    "Лента.ру": {
-    "seen": 80,
+    "seen": 83,
     "posted": 3,
     "good": 1
    },
    "France 24": {
     "posted": 1,
-    "seen": 2,
+    "seen": 3,
     "good": 1
    },
    "Deutsche Welle": {
-    "seen": 4
+    "seen": 5
    },
    "Al Jazeera": {
-    "seen": 19,
+    "seen": 22,
     "good": 1
    },
    "ABC Australia": {
     "seen": 9
    },
    "Mongabay": {
-    "posted": 2,
-    "seen": 1,
-    "good": 1
+    "posted": 3,
+    "seen": 3,
+    "good": 2
    },
    "Спортс.ру": {
-    "seen": 41,
+    "seen": 45,
     "posted": 1
    },
    "The Japan Times": {
-    "seen": 20
+    "seen": 21
    },
    "Phys.org": {
     "posted": 1
    },
    "Naked Science": {
-    "seen": 1
+    "seen": 3,
+    "good": 2
    },
    "BBC": {
     "seen": 1
@@ -12922,6 +12970,9 @@
    },
    "My Modern Met": {
     "posted": 1
+   },
+   "Africanews": {
+    "seen": 1
    }
   }
  },
