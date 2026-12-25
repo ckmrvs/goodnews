@@ -2168,29 +2168,6 @@
   "joy": 8
  },
  {
-  "id": "https://news.mongabay.com/?post_type=short-article&p=340522",
-  "title": "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
-  "title_ru": "Австралийский штат запретит вырубку лесов к 2030 году",
-  "post": "Власти штата Новый Южный Уэльс решили полностью отказаться от вырубки местных лесов к 2030 году. Древесину для нужд промышленности будут получать из специально высаженных плантаций, что поможет сохранить экосистемы и остановить многолетние финансовые потери отрасли.",
-  "summary": "The state government of New South Wales in Australia has announced it will end logging in its public native hardwood forests by July 2030, and shift its timber production to softwood plantations. This transition is aimed at capping years of financial losses and mounting international scrutiny of Australia’s supply chains. In a statement released Dec. […]",
-  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24165706/CumberlandForestEntry-768x512.jpg",
-  "link": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/",
-  "source": "Mongabay",
-  "lang": "en",
-  "category": "природа",
-  "score": 9.0,
-  "fingerprint": "b63ed35df316b1fe",
-  "roots": [
-   "авст",
-   "выру",
-   "запр",
-   "лесо"
-  ],
-  "queued_at": "2026-12-25T15:16:23+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "news716659038",
   "title": "Disrupted TDP-43 protein interactions trigger ALS-like changes in mice",
   "title_ru": "Ученые нашли механизм развития бокового амиотрофического склероза",
@@ -2362,29 +2339,6 @@
   "queued_at": "2026-12-25T16:31:35+00:00",
   "checked": true,
   "joy": 8
- },
- {
-  "id": "https://tass.ru/sport/28454995",
-  "title": "Самый возрастной боец ММА России одержал победу на турнире ACA",
-  "title_ru": "Венер Галиев победил на турнире ACA",
-  "post": "48-летний российский боец оказался сильнее бразильца Дави Рамоса. Этот успех закрепил за ним статус самого возрастного атлета в отечественных смешанных единоборствах.",
-  "summary": "Венер Галиев одержал победу над Дави Рамосом",
-  "image": "",
-  "link": "https://tass.ru/sport/28454995",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "972e1aaa6e78bc78",
-  "roots": [
-   "вене",
-   "гали",
-   "побе",
-   "турн"
-  ],
-  "queued_at": "2026-12-25T16:31:35+00:00",
-  "checked": true,
-  "joy": 7
  },
  {
   "id": "https://timesofindia.indiatimes.com/world/us/meet-aadya-goel-17-year-old-who-received-a-stuffed-toy-from-a-stranger-during-a-hospital-stay-at-8-her-nonprofit-has-now-sent-over-15000-cards-and-5000-care-packages-to-children-across-five-countries/articleshow/137043026.cms",
@@ -2607,5 +2561,55 @@
   "queued_at": "2026-12-25T18:46:14+00:00",
   "checked": true,
   "joy": 10
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28455251",
+  "title": "Юный астраханец сыграл с оркестром театра благодаря \"Елке желаний\"",
+  "title_ru": "Юный астраханец выступил с оркестром благодаря Елке желаний",
+  "post": "Школьник из Астрахани исполнил свою мечту — выступить на одной сцене с профессиональным оркестром. Возможность сыграть с музыкантами театра мальчику подарили в рамках акции Елка желаний.",
+  "summary": "Мечту школьника исполнил губернатор региона Игорь Бабушкин",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28455251",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "дети",
+  "score": 10.0,
+  "fingerprint": "79c446e352192761",
+  "roots": [
+   "астр",
+   "благ",
+   "выст",
+   "жела",
+   "орке"
+  ],
+  "queued_at": "2026-12-25T19:16:12+00:00",
+  "checked": true,
+  "joy": 10
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245306",
+  "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
+  "title_ru": "Из старой машины скорой помощи сделали сани для развозки подарков",
+  "post": "Компания превратила списанную машину скорой помощи в сани Санта-Клауса. На этом необычном транспорте сотрудники собрали и развезли рождественские подарки для семей, оказавшихся в трудной жизненной ситуации.",
+  "summary": "A tech company recently bought a beat-up 1990 Ford F-350 ambulance, and after the fashion of Top Gear, turned it into Santa’s sleigh then used it to collect and deliver Christmas gifts for families in need. Lease End helps drivers make the big decisions at the end of their car lease, but as Christmas rolled around they […] The post Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH) appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "ed8268541fdc3116",
+  "roots": [
+   "маши",
+   "пода",
+   "помо",
+   "разв",
+   "сдел",
+   "скор",
+   "стар"
+  ],
+  "queued_at": "2026-12-25T19:16:12+00:00",
+  "checked": true,
+  "joy": 9
  }
 ]
