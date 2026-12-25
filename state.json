@@ -5880,7 +5880,37 @@
   "https://tass.ru/obschestvo/28452465",
   "https://lenta.ru/news/2026/12/24/ministr-voyny-ssha-rasskazal-o-planah-v-otnoshenii-kuby/",
   "https://tass.ru/obschestvo/28452473",
-  "https://lenta.ru/news/2026/12/24/poyavilis-kadry-masshtabnogo-transportnogo-kollapsa-v-kieve/"
+  "https://lenta.ru/news/2026/12/24/poyavilis-kadry-masshtabnogo-transportnogo-kollapsa-v-kieve/",
+  "https://tass.ru/politika/28452509",
+  "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo#1",
+  "https://www.aljazeera.com/?t=1798170259",
+  "https://timesofindia.indiatimes.com/city/coimbatore/birthday-cake-cctv-footage-and-headless-body-mystery-shrouds-murder-of-coimbatore-techie-swathi/articleshow/137031645.cms",
+  "https://www.sports.ru/football/1117494646-utrennij-dajdzhest.html",
+  "https://www.sports.ru/football/1117498534-artem-dzyuba-oshhushhal-predvzyatost-sudej-v-evrope-podsuzhivali-razgo.html",
+  "https://www.bbc.co.uk/news/articles/c6eww2r589vzo#0",
+  "https://tass.ru/nauka/28452501",
+  "https://timesofindia.indiatimes.com/business/india-business/bank-holiday-from-december-25-27-check-state-wise-if-branches-are-open-or-shut-for-christmas-and-weekend/articleshow/137031743.cms",
+  "https://www.japantimes.co.jp/article/650750/",
+  "https://lenta.ru/news/2026/12/25/rossiyanin-raschlenil-i-szheg-znakomogo-v-pechi/",
+  "https://www.aljazeera.com/?t=1798159527",
+  "https://www.sports.ru/hockey/1117498504-sergej-fedotov-o-liderax-kxl-i-autsajderax-nxl-dazhe-u-nyneshnego-vank.html",
+  "https://tass.ru/mezhdunarodnaya-panorama/28452505",
+  "https://timesofindia.indiatimes.com/india/merry-christmas-pm-modi-celebrates-christs-teachings-greets-nation/articleshow/137031803.cms",
+  "https://lenta.ru/news/2026/12/25/rossiyanam-perechislili-priznaki-opasnoy-i-nekachestvennoy-pirotehniki/",
+  "https://www.sports.ru/football/1117498455-radimov-o-berdyeve-v-loko-trener-kachestvennyj-est-psixologiya-pobedit.html",
+  "https://tass.ru/obschestvo/28452487",
+  "https://timesofindia.indiatimes.com/defence/international/nasa-digs-into-museum-inventories-for-parts-to-revive-legendary-sr-71-blackbird/articleshow/137031792.cms",
+  "https://lenta.ru/news/2026/12/25/plakavshiy-v-sotssetyah-o-svoey-mobilizatsii-ukrainskiy-pevets-vnezapno-okazalsya-v-venetsiii/",
+  "https://www.sports.ru/hockey/1117498443-pashkov-o-shanxae-xartli-silnyj-trener-on-vryad-li-zasluzhil-kritiku-k.html",
+  "https://tass.ru/kultura/28452491",
+  "https://timesofindia.indiatimes.com/science/wildlife/a-mysterious-black-disease-was-found-on-catfish-in-a-lake-bordering-vermont-and-quebec-scientists-have-now-discovered-it-is-a-cancer-that-can-spread-from-one-fish-to-another/articleshow/137010715.cms",
+  "https://lenta.ru/news/2026/12/25/shorty-skims-s-vyrezom-na-promezhnosti-ozadachili-pokupateley/",
+  "https://tass.ru/proisshestviya/28452537",
+  "https://timesofindia.indiatimes.com/life-style/parenting/moments/meet-mumbais-myra-aakash-who-was-still-four-when-she-solved-15-twisty-puzzles-while-identifying-the-flags-of-65-countries-and-naming-their-capitals-in-just-17-minutes-and-19-seconds/articleshow/137016183.cms",
+  "https://lenta.ru/news/2026/12/25/shkolnaya-medsestra-vlyubilas-v-uchenika-i-shest-mesyatsev-zanimalas-s-nim-seksom/",
+  "https://tass.ru/ekonomika/28452529",
+  "https://lenta.ru/news/2026/12/25/sssr4/",
+  "https://tass.ru/ekonomika/28452519"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -6255,7 +6285,8 @@
   "59e3d1480a967555",
   "f13a6528e2112397",
   "068f58cdc829a6ae",
-  "52c38f1dda3116ee"
+  "52c38f1dda3116ee",
+  "9275ab09ad990e23"
  ],
  "published": [
   {
@@ -9042,6 +9073,15 @@
    "score": 8.0,
    "category": "технологии",
    "at": "2026-12-25T03:46:23+00:00"
+  },
+  {
+   "title": "Первые успехи в лечении болезни Гентингтона",
+   "post": "Впервые протестированная на людях терапия показала обнадеживающие результаты в борьбе с болезнью Гентингтона. Это важный шаг к созданию эффективного лечения для пациентов с этим тяжелым диагнозом.",
+   "link": "https://medicalxpress.com/news/2026-12-iv-huntington-therapy-early-benefit.html",
+   "source": "Medical Xpress",
+   "score": 9.0,
+   "category": "медицина",
+   "at": "2026-12-25T04:16:33+00:00"
   }
  ],
  "published_roots": [
@@ -12096,9 +12136,15 @@
    "разр",
    "робо",
    "чувс"
+  ],
+  [
+   "боле",
+   "гент",
+   "лече",
+   "успе"
   ]
  ],
- "last_category": "технологии",
+ "last_category": "медицина",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-24T20:16:20+00:00",
@@ -12108,28 +12154,28 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T03:46:16+00:00",
-  "Лента.ру": "2026-12-25T03:46:16+00:00",
+  "ТАСС": "2026-12-25T04:16:30+00:00",
+  "Лента.ру": "2026-12-25T04:16:30+00:00",
   "Hi-Tech Mail": "2026-12-25T00:16:21+00:00",
-  "Спортс.ру": "2026-12-25T03:46:16+00:00",
+  "Спортс.ру": "2026-12-25T04:16:30+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-24T22:16:06+00:00",
-  "Times of India": "2026-12-25T03:46:16+00:00",
+  "Times of India": "2026-12-25T04:16:30+00:00",
   "Phys.org": "2026-12-24T20:46:28+00:00",
   "Medical Xpress": "2026-12-24T20:46:28+00:00",
   "Naked Science": "2026-12-25T03:46:16+00:00",
   "Good News Network": "2026-12-24T20:16:20+00:00",
-  "BBC": "2026-12-24T22:16:06+00:00",
+  "BBC": "2026-12-25T04:16:30+00:00",
   "BBC Наука": "2026-12-24T22:46:47+00:00",
-  "Al Jazeera": "2026-12-25T03:46:16+00:00",
+  "Al Jazeera": "2026-12-25T04:16:30+00:00",
   "Deutsche Welle": "2026-12-25T00:46:18+00:00",
   "BBC Sport": "2026-12-25T00:16:21+00:00",
   "N+1": "2026-12-24T19:16:31+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
   "ABC Australia": "2026-12-25T03:16:11+00:00",
-  "The Japan Times": "2026-12-25T03:46:16+00:00",
+  "The Japan Times": "2026-12-25T04:16:30+00:00",
   "Africanews": "2026-12-24T18:16:13+00:00",
   "Science Daily": "2026-12-24T18:16:13+00:00",
   "NASA": "2026-12-24T11:16:13+00:00",
@@ -12590,16 +12636,16 @@
     "posted": 2
    },
    "Times of India": {
-    "seen": 41,
-    "good": 7
-   },
-   "ТАСС": {
-    "seen": 54,
-    "posted": 1,
+    "seen": 46,
     "good": 8
    },
+   "ТАСС": {
+    "seen": 61,
+    "posted": 1,
+    "good": 9
+   },
    "Лента.ру": {
-    "seen": 51,
+    "seen": 57,
     "posted": 1,
     "good": 1
    },
@@ -12610,7 +12656,7 @@
     "seen": 1
    },
    "Al Jazeera": {
-    "seen": 9,
+    "seen": 10,
     "good": 1
    },
    "ABC Australia": {
@@ -12620,17 +12666,23 @@
     "posted": 1
    },
    "Спортс.ру": {
-    "seen": 13,
+    "seen": 17,
     "posted": 1
    },
    "The Japan Times": {
-    "seen": 14
+    "seen": 15
    },
    "Phys.org": {
     "posted": 1
    },
    "Naked Science": {
     "seen": 1
+   },
+   "BBC": {
+    "seen": 1
+   },
+   "Medical Xpress": {
+    "posted": 1
    }
   }
  },

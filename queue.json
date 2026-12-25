@@ -26,28 +26,6 @@
   "checked": true
  },
  {
-  "id": "news717246302",
-  "title": "IV Huntington's therapy shows early signs of benefit in first human trial",
-  "title_ru": "Первые успехи в лечении болезни Гентингтона",
-  "post": "Впервые протестированная на людях терапия показала обнадеживающие результаты в борьбе с болезнью Гентингтона. Это важный шаг к созданию эффективного лечения для пациентов с этим тяжелым диагнозом.",
-  "summary": "First-in-human results for ER2001, an intravenously administered siRNA therapy for Huntington's disease, have been published in NEJM Evidence.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/intravenous.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-iv-huntington-therapy-early-benefit.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 9.0,
-  "fingerprint": "9275ab09ad990e23",
-  "roots": [
-   "боле",
-   "гент",
-   "лече",
-   "успе"
-  ],
-  "queued_at": "2026-12-23T16:46:16+00:00",
-  "checked": true
- },
- {
   "id": "https://nplus1.ru/news/2026/12/23/anito-cel-go",
   "title": "FDA одобрило CAR-T-терапию нового поколения при множественной миеломе",
   "title_ru": "Одобрена новая CAR-T-терапия для лечения множественной миеломы",
