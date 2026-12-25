@@ -905,30 +905,6 @@
   "checked": true
  },
  {
-  "id": "https://www.smithsonianmag.com/smart-news/these-two-very-good-dogs-are-sniffing-out-pests-in-museum-collections-they-screened-more-than-25000-items-so-far-180990096/",
-  "title": "These Two Very Good Dogs Are Sniffing Out Pests in Museum Collections. They've Screened More Than 25,000 Items So Far",
-  "title_ru": "Собаки-ищейки помогают спасать музейные экспонаты от вредителей",
-  "post": "В музеях Смитсоновского института работают необычные сотрудники — собаки Тарли и Стэн. Они натренированы находить вредителей, которые портят исторические ткани, шерсть и мех, и уже проверили более 25 тысяч предметов коллекции.",
-  "summary": "Tarlie and Stan have been trained to detect pheromones emitted by the larvae of carpet beetles and webbing clothes moths, which feed on protein-rich materials like wool, fur, feathers, silk, leather and taxidermy animals",
-  "image": "https://th-thumbnailer.cdn-si-edu.com/2D0ZLYzjiE75IKnCFMdmhnvWgrQ=/420x240/filters:focal(2848x1899:2849x1900)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/df/f5/dff5cf3e-238b-404f-9442-85d25ff6fa5d/261106_detectordog-14.jpg",
-  "link": "https://www.smithsonianmag.com/smart-news/these-two-very-good-dogs-are-sniffing-out-pests-in-museum-collections-they-screened-more-than-25000-items-so-far-180990096/",
-  "source": "Smithsonian",
-  "lang": "en",
-  "category": "животные",
-  "score": 8.0,
-  "fingerprint": "c17205cfe6308678",
-  "roots": [
-   "вред",
-   "ищей",
-   "музе",
-   "помо",
-   "соба",
-   "спас"
-  ],
-  "queued_at": "2026-12-22T13:31:22+00:00",
-  "checked": true
- },
- {
   "id": "news717244854",
   "title": "Manufactured sponge traps microplastics and uses sunlight to clean them for recycling",
   "title_ru": "Создана губка, очищающая воду от микропластика",
@@ -1753,31 +1729,6 @@
   "checked": true
  },
  {
-  "id": "https://tass.ru/armiya-i-opk/28452349",
-  "title": "Военнослужащие подарили машину на радиоуправлении мальчику, который не верил в Деда Мороза",
-  "title_ru": "Военные подарили игрушку мальчику, переставшему верить в Деда Мороза",
-  "post": "Военнослужащие решили поддержать ребенка, который перестал верить в чудо. Они подарили мальчику радиоуправляемую машину, чтобы подарить ему праздничное настроение и веру в сказку.",
-  "summary": "",
-  "image": "",
-  "link": "https://tass.ru/armiya-i-opk/28452349",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "9259bd1d0b8a1520",
-  "roots": [
-   "вери",
-   "воен",
-   "игру",
-   "маль",
-   "моро",
-   "пере",
-   "пода"
-  ],
-  "queued_at": "2026-12-25T02:16:36+00:00",
-  "checked": true
- },
- {
   "id": "https://tass.ru/nauka/28452365",
   "title": "Биологи с помощью биоугля повысили урожайность томатов на 25%",
   "title_ru": "Биологи повысили урожайность томатов на 25% с помощью биоугля",
@@ -2410,31 +2361,6 @@
   "checked": true
  },
  {
-  "id": "news717249243",
-  "title": "CRISPR gene editing delivers years of relief from severe sickle cell crises",
-  "title_ru": "Генная терапия помогла победить тяжелую болезнь крови",
-  "post": "Новый метод генной терапии CRISPR показал высокую эффективность в лечении серповидноклеточной анемии. Пациенты, прошедшие процедуру, сообщают о многолетнем отсутствии болезненных кризов, которые раньше были неотъемлемой частью их жизни.",
-  "summary": "Days spent in extreme pain become a part of life for many living with sickle cell disease. The genetic blood disorder involves an abnormal form of hemoglobin that causes red blood cells to deform into a sickle or crescent shape. These misshapen cells, which are often rigid, can block blood flow, causing recurrent, severe pain attacks, anemia and, in the long run, even progressive organ damage.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/crispr-gene-editing-de.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-crispr-gene-years-relief-severe.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 10.0,
-  "fingerprint": "72dc5799129dd952",
-  "roots": [
-   "боле",
-   "генн",
-   "кров",
-   "побе",
-   "помо",
-   "тера",
-   "тяже"
-  ],
-  "queued_at": "2026-12-25T13:16:28+00:00",
-  "checked": true
- },
- {
   "id": "https://www.goodnewsnetwork.org/?p=244926",
   "title": "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
   "title_ru": "Вирусное видео помогло 81-летнему мужчине выйти на пенсию",
@@ -2528,6 +2454,76 @@
    "пляж"
   ],
   "queued_at": "2026-12-25T13:16:28+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.sports.ru/tennis/1117501384-zigemund-zhdet-rebenka.html",
+  "title": "Зигемунд и ее тренер ждут ребенка",
+  "title_ru": "Теннисистка Лаура Зигемунд ждет ребенка",
+  "post": "Трехкратная чемпионка турниров Большого шлема Лаура Зигемунд и ее тренер Антонио Дзукка поделились радостной новостью. Пара ждет ребенка, который должен появиться на свет в следующем году.",
+  "summary": "Трехкратная чемпиона «Больших шлемов» в паре и миксте Лаура Зигемунд и ее тренер Антонио Дзукка объявили о том, что они ждут ребенка. «В это Рождество мы хотим поделиться самым прекрасным подарком… 🎁❤️ Нас ждет наше маленькое чудо, и в следующее Рождество нас уже будет трое. 👶🏼✨», – подписала фото 38-летняя немка.",
+  "image": "",
+  "link": "https://www.sports.ru/tennis/1117501384-zigemund-zhdet-rebenka.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "f6f73fa3f2348905",
+  "roots": [
+   "зиге",
+   "лаур",
+   "ребе",
+   "тенн"
+  ],
+  "queued_at": "2026-12-25T13:46:57+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28454615",
+  "title": "Балицкий помог многодетной семье, обратившейся к нему во время прямой линии",
+  "title_ru": "Глава региона помог многодетной семье после обращения на прямой линии",
+  "post": "Анна Шабанова обратилась к главе региона во время прямой линии. Семья получила необходимую помощь для детей и генератор для дома.",
+  "summary": "Анна Шабанова попросила у главы региона все необходимое для детей и генератор",
+  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20260216/8819501.jpg",
+  "link": "https://tass.ru/obschestvo/28454615",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "56bf7b02b69cc810",
+  "roots": [
+   "глав",
+   "лини",
+   "мног",
+   "обра",
+   "помо",
+   "посл",
+   "прям",
+   "реги",
+   "семь"
+  ],
+  "queued_at": "2026-12-25T13:46:57+00:00",
+  "checked": true
+ },
+ {
+  "id": "433f90ae9cf081597af73e486940eabd",
+  "title": "В США испытали плавучий дрон для борьбы с цветением воды",
+  "title_ru": "В США испытали дрон для очистки воды ультрафиолетом",
+  "post": "Американский стартап разработал автономный дрон, который очищает воду от цветения с помощью ультрафиолета. Использование устройства позволило сократить применение химикатов в водоемах на 80%.",
+  "summary": "Аппарат обрабатывает ультрафиолетом около 6800 литров воды в час. На участках пруда в Кливленде, где работал дрон, расход химикатов для очистки воды сократился на 80%. Американский стартап Caddis Technologies разработал автономный плавучий дрон, который с помощью ультрафиолета борется с цветением воды, пишет The Guardian . Летом аппарат испытали на общественном пруду в Кливленде. По данным городской службы парков Cleveland MetroParks, на участках, где работал дрон, расход химических средств для очистки воды сократился на 80%. Дрон забирает воду из пруда, пропускает ее через ультрафиолетовый реактор и сразу возвращает в водоем. За час аппарат обрабатывает около 6800 литров воды. По словам одного из разработчиков Кендалла Берда, для такой очистки не нужны химикаты, а отходов, которые пришлось бы утилизировать, не остается. В Кливленде для испытаний выбрали пруд площадью около 0,8 га, который обустроили для обучения новичков гребле на каяках, катанию на сапбордах и рыбной ловле. Раньше сотрудники парка сдерживали рост водорослей с помощью медного купороса. Его вносили только с берега, а работать приходилось в средствах индивидуальной защиты. В больших дозах медный купорос может быть токсичен для рыб и других обитателей водоемов. На обработку пруда и уборку водорослей вручную у сотрудников уходило около 20 часов в неделю. Дрон заодно измеряет прозрачность и температуру воды, а также содержание в ней растворенных веществ. Данные из разных точек пруда помогают определить, где именно возникла проблема. В 2027 году служба парков планирует снова использовать как минимум один такой аппарат.",
+  "image": "https://resizer.mail.ru/p/d2e7f721-f29d-5f37-8d6f-9fe8d5198a35/AQAKKv16E7-drJPm_XetNqgbqnSgXAm7dTk--A5q2IqRoh0j0z9j6IrQvMnyL93xafKO0XB6qdx3LMoZp_MJ3GAESPM.jpg",
+  "link": "https://hi-tech.mail.ru/news/164692-v-ssha-ispytali-plavuchii-dron-dlya-borby-s-tsveteniem-vody/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "876c5882e4aa1e4b",
+  "roots": [
+   "испы",
+   "очис",
+   "ульт"
+  ],
+  "queued_at": "2026-12-25T13:46:57+00:00",
   "checked": true
  }
 ]
