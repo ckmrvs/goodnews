@@ -6916,7 +6916,32 @@
   "https://lenta.ru/news/2026/12/25/neozhidanno/",
   "5281193dc3ed9c410e904be6945c35a2",
   "https://timesofindia.indiatimes.com/world/uk/indian-origin-entrepreneur-paavan-popat-helped-create-britains-first-purpose-built-asian-vegetarian-care-home-in-harrow-complete-with-a-temple-king-charles-iii-has-now-presented-him-with-an-obe/articleshow/137033319.cms",
-  "https://tass.ru/obschestvo/28455317"
+  "https://tass.ru/obschestvo/28455317",
+  "https://www.aljazeera.com/?t=1798217635",
+  "7a205719c6272e37afd4fe9bcda0bb77",
+  "https://lenta.ru/news/2026/12/26/stala-izvestnaya-srednyaya-pensiya-nerabotayuschih-rossiyan/",
+  "https://timesofindia.indiatimes.com/world/us/a-texas-woman-took-her-four-children-to-india-in-2021-to-be-with-her-sick-mother-and-her-husband-filed-for-divorce-he-was-awarded-the-house-and-custody-but-judges-have-now-ruled-the-decree-void/articleshow/137005483.cms",
+  "https://www.aljazeera.com/?t=1798235779",
+  "f44e32f80068669de2658580f94022ef",
+  "https://lenta.ru/news/2026/12/26/v-moskve-zaderzhali-gruzinskogo-kriminalnogo-avtoriteta/",
+  "2557deeabe2605d75fa786b9512783c9",
+  "https://lenta.ru/news/2026/12/26/v-kieve-chastichno-propalo-elektrichestvo-posle-vzryvov/",
+  "d890c42cf9bc0d993ab23df2153dd967",
+  "https://lenta.ru/news/2026/12/26/akrobat-upal-s-trehmetrovoy-vysoty-vo-vremya-ledovogo-shou-v-moskve/",
+  "d9bd463acb54e8a48c76b493b9f4ae4a",
+  "https://lenta.ru/news/2026/12/26/stalo-izvestno-ob-ostroy-nehvatke-sredstv-nato-na-severnom-flange/",
+  "4f4bde613f00b3406fbe989608ef37c4",
+  "https://lenta.ru/news/2026/12/26/ugrozy-kaliningradu-priravnyali-k-ugrozam-suschestvovaniyu-rossii/",
+  "0d86e2c5259c5c97d89fcdd2ede04f46",
+  "https://lenta.ru/news/2026/12/25/zhiteli-dudinki-rasskazali-ob-obstanovke-posle-masshtabnoy-kommunalnoy-avarii/",
+  "dc8ca7a60de2319c308f981b0c3412dc",
+  "https://lenta.ru/news/2026/12/25/drug-usoltsevyh-sdelal-novoe-zayavlenie-o-bessledno-ischeznuvshey-semie/",
+  "c0c46f3659ed7dbc22a02a77d1e0d9f6",
+  "https://lenta.ru/news/2026/12/25/nazvany-samoe-vygodnoe-vremya-dlya-pokupki-kvartiry-v-moskve-v-2027-godu/",
+  "ce703c4f10f591a97e0a9c0801ea2a00",
+  "https://lenta.ru/news/2026/12/25/kayli-dzhenner-otprazdnovala-rozhdestvo-v-krasnom-platie-s-dekolte-do-pupka/",
+  "2c38a7dcabda53205665038e5645e730",
+  "https://lenta.ru/news/2026/12/25/rossiyskiy-multik-pro-medvedey-pokazhut-za-granitsey/"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -7327,7 +7352,8 @@
   "9243f9c533cf9df9",
   "0e50f56928d70b21",
   "a9dd290f8b897ff6",
-  "e0f05246515af48a"
+  "e0f05246515af48a",
+  "ee96cf1febbf7fd2"
  ],
  "published": [
   {
@@ -10438,6 +10464,15 @@
    "score": 9.0,
    "category": "медицина",
    "at": "2026-12-25T22:16:26+00:00"
+  },
+  {
+   "title": "Австралиец полвека восстанавливал редкий тропический лес",
+   "post": "Бывший юрист Киран Тапселл посвятил 54 года своей жизни восстановлению редкого тропического леса в Австралии. Благодаря его терпению и регулярной прополке сорняков, исчезающий участок природы удалось сохранить.",
+   "link": "https://www.abc.net.au/news/2026-12-26/rare-littoral-rainforest-restored-at-stanwell-park/106812742",
+   "source": "ABC Australia",
+   "score": 9.0,
+   "category": "природа",
+   "at": "2026-12-25T22:46:59+00:00"
   }
  ],
  "published_roots": [
@@ -13764,9 +13799,16 @@
    "инди",
    "спас",
    "фарм"
+  ],
+  [
+   "авст",
+   "восс",
+   "полв",
+   "редк",
+   "троп"
   ]
  ],
- "last_category": "медицина",
+ "last_category": "природа",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T20:16:20+00:00",
@@ -13777,21 +13819,21 @@
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
   "ТАСС": "2026-12-25T22:16:21+00:00",
-  "Лента.ру": "2026-12-25T22:16:21+00:00",
-  "Hi-Tech Mail": "2026-12-25T22:16:21+00:00",
+  "Лента.ру": "2026-12-25T22:46:54+00:00",
+  "Hi-Tech Mail": "2026-12-25T22:46:54+00:00",
   "Спортс.ру": "2026-12-25T22:16:21+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-25T22:16:21+00:00",
-  "Times of India": "2026-12-25T22:16:21+00:00",
+  "Times of India": "2026-12-25T22:46:54+00:00",
   "Phys.org": "2026-12-25T20:46:19+00:00",
   "Medical Xpress": "2026-12-25T18:46:14+00:00",
   "Naked Science": "2026-12-25T15:16:23+00:00",
   "Good News Network": "2026-12-25T19:16:12+00:00",
   "BBC": "2026-12-25T21:46:11+00:00",
   "BBC Наука": "2026-12-25T13:46:57+00:00",
-  "Al Jazeera": "2026-12-25T21:16:15+00:00",
+  "Al Jazeera": "2026-12-25T22:46:54+00:00",
   "Deutsche Welle": "2026-12-25T22:16:21+00:00",
   "BBC Sport": "2026-12-25T15:16:23+00:00",
   "N+1": "2026-12-25T17:31:33+00:00",
@@ -14255,12 +14297,12 @@
     "posted": 1
    },
    "Hi-Tech Mail": {
-    "seen": 48,
-    "good": 14,
+    "seen": 59,
+    "good": 17,
     "posted": 5
    },
    "Times of India": {
-    "seen": 171,
+    "seen": 172,
     "good": 34,
     "posted": 2
    },
@@ -14270,7 +14312,7 @@
     "good": 36
    },
    "Лента.ру": {
-    "seen": 202,
+    "seen": 213,
     "posted": 3,
     "good": 5
    },
@@ -14283,13 +14325,14 @@
     "seen": 19
    },
    "Al Jazeera": {
-    "seen": 60,
+    "seen": 62,
     "good": 4,
     "posted": 1
    },
    "ABC Australia": {
     "seen": 30,
-    "good": 1
+    "good": 1,
+    "posted": 1
    },
    "Mongabay": {
     "posted": 5,
