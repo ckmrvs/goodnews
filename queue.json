@@ -2148,31 +2148,6 @@
   "checked": true
  },
  {
-  "id": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do#5",
-  "title": "Norwich name Tomasson head coach in Clement's absence",
-  "title_ru": "Норвич назначил тренера на время лечения Филиппа Клемана от рака",
-  "post": "Норвич Сити временно назначил Йона Даль Томассона главным тренером. Его предшественник Филипп Клеман вынужден оставить пост, чтобы пройти курс лечения от онкологического заболевания.",
-  "summary": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2844/live/9df73ed0-ff7c-11f1-8061-f1fe7bbd3e63.jpg",
-  "link": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Sport",
-  "lang": "en",
-  "category": "спорт",
-  "score": 8.0,
-  "fingerprint": "ed0ff4e85f5c791b",
-  "roots": [
-   "врем",
-   "клем",
-   "лече",
-   "назн",
-   "норв",
-   "трен",
-   "фили"
-  ],
-  "queued_at": "2026-12-25T10:16:11+00:00",
-  "checked": true
- },
- {
   "id": "https://www.sports.ru/bobsleigh/1117500182-rossijskix-sanochnikov-poluchili-priglasili-na-kubok-mira-po-naturbanu.html",
   "title": "Российских саночников пригласили на Кубок мира по натурбану в Италии",
   "title_ru": "Российских саночников пригласили на этап Кубка мира в Италию",
@@ -2385,30 +2360,6 @@
   "checked": true
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/a-california-man-walking-his-dog-watched-a-sea-turtle-crawl-ashore-and-lay-eggs-the-first-confirmed-nest-in-san-diego-county-a-king-tide-has-already-washed-away-some-of-the-sand-but-officials-wont-move-it/articleshow/137026909.cms",
-  "title": "San Diego man walking dog spots county's first confirmed sea turtle nest",
-  "title_ru": "На пляже в Сан-Диего впервые нашли гнездо оливковой черепахи",
-  "post": "Местный житель заметил кладку яиц во время прогулки с собакой на Мишн-Бич. Специалисты уже огородили участок и ведут наблюдение за процессом инкубации.",
-  "summary": "An olive ridley laid eggs on Mission Beach, creating San Diego County’s first recorded sea turtle nest. Officials identified the species, fenced the site, and are monitoring natural incubation. King tides could erode the beach, though no egg relocation plan has been announced. Experts connect northern nesting to changing oceans, while hatchlings may struggle in cold Pacific waters. Visitors should avoid lights, clear belongings, leash dogs, and report sightings.",
-  "image": "https://static.toiimg.com/photo/msid-137026927,imgsize-460296.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/a-california-man-walking-his-dog-watched-a-sea-turtle-crawl-ashore-and-lay-eggs-the-first-confirmed-nest-in-san-diego-county-a-king-tide-has-already-washed-away-some-of-the-sand-but-officials-wont-move-it/articleshow/137026909.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "животные",
-  "score": 8.0,
-  "fingerprint": "9e95352ad6dad41a",
-  "roots": [
-   "впер",
-   "гнез",
-   "диег",
-   "нашл",
-   "олив",
-   "пляж"
-  ],
-  "queued_at": "2026-12-25T13:16:28+00:00",
-  "checked": true
- },
- {
   "id": "https://www.sports.ru/tennis/1117501384-zigemund-zhdet-rebenka.html",
   "title": "Зигемунд и ее тренер ждут ребенка",
   "title_ru": "Теннисистка Лаура Зигемунд ждет ребенка",
@@ -2522,6 +2473,105 @@
    "спис"
   ],
   "queued_at": "2026-12-25T14:16:36+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.sports.ru/hockey/1117501693-kejn-posetil-czentr-detskoj-onkogematologii-evander-navestil-malenkix-.html",
+  "title": "Кэйн посетил Центр детской онкогематологии: «Эвандер навестил маленьких пациентов, чтобы подарить им немного праздничного настроения»",
+  "title_ru": "Хоккеист Эвандер Кэйн навестил детей в онкогематологическом центре Новосибирска",
+  "post": "Нападающий «Сибири» пообщался с маленькими пациентами и ответил на их вопросы в преддверии Нового года. Ранее спортсмен пропустил две игры чемпионата КХЛ из-за дисквалификации.",
+  "summary": "Канадский нападающий «Сибири» Эвандер Кэйн посетил Центр детской онкогематологии в Новосибирске. «В преддверии Нового года Эвандер Кэйн навестил маленьких пациентов Центра детской онкогематологии, чтобы подарить им немного праздничного настроения, пообщаться и ответить на их вопросы», – сообщили в клубе. Форвард ранее пропустил два матча « Сибири » против «Адмирала» (5:2 и 2:1 ОТ) из-за дисквалификации за удар коленом. В активе Кэйна 2 (0+2) очка в 4 играх чемпионата КХЛ .",
+  "image": "",
+  "link": "https://www.sports.ru/hockey/1117501693-kejn-posetil-czentr-detskoj-onkogematologii-evander-navestil-malenkix-.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "6f1682c14fd24bbd",
+  "roots": [
+   "дете",
+   "наве",
+   "ново",
+   "онко",
+   "хокк",
+   "цент",
+   "эван"
+  ],
+  "queued_at": "2026-12-25T14:46:16+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://tass.ru/nauka/28454637",
+  "title": "В Казахстане впервые собрали эталонный геном каспийского тюленя",
+  "title_ru": "В Казахстане впервые собрали эталонный геном каспийского тюленя",
+  "post": "Работа выполнена специалистами при поддержке Министерства науки и высшего образования. Полученные данные позволят ученым разработать эффективные меры для защиты редкого вида в естественной среде.",
+  "summary": "Это поможет сохранить вид млекопитающего, сообщили в Министерстве науки и высшего образования республики",
+  "image": "",
+  "link": "https://tass.ru/nauka/28454637",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "7f6c5d5c3ba34ec7",
+  "roots": [
+   "впер",
+   "гено",
+   "каза",
+   "касп",
+   "собр",
+   "тюле",
+   "этал"
+  ],
+  "queued_at": "2026-12-25T14:46:16+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/city/gurgaon/a-gurgaon-couple-waited-20-years-for-a-flat-the-consumer-commission-has-ordered-ardee-infrastructure-to-refund-the-rs-26-96-lakh-paid-in-2004-with-18-interest-ruling-that-possession-without-clear-title-or-necessary-approvals-offers-no-real-relief/articleshow/137037701.cms",
+  "title": "Waited 20 years for Gurgaon flat, couple gets Rs 26.96 lakh refund",
+  "title_ru": "Пара добилась возврата денег за квартиру спустя 20 лет ожидания",
+  "post": "Супружеская пара спустя 20 лет ожидания квартиры добилась возврата средств через суд. Инстанция обязала застройщика вернуть полную стоимость жилья с процентами, так как обещанная недвижимость так и не была передана владельцам.",
+  "summary": "NCDRC ordered ARDEE Infrastructure to refund Rs 26.96 lakh with 18% interest to two buyers. Priajit and Karan Sandhu signed an agreement in 2004 and paid almost all of the price upfront. Possession was promised within 30 months, but the couple received no flat despite demands and notices. Delhi State Commission ordered a refund, compensation and costs in 2015 after finding service deficiencies.",
+  "image": "https://static.toiimg.com/photo/msid-137038683,imgsize-219266.cms",
+  "link": "https://timesofindia.indiatimes.com/city/gurgaon/a-gurgaon-couple-waited-20-years-for-a-flat-the-consumer-commission-has-ordered-ardee-infrastructure-to-refund-the-rs-26-96-lakh-paid-in-2004-with-18-interest-ruling-that-possession-without-clear-title-or-necessary-approvals-offers-no-real-relief/articleshow/137037701.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "84211c24767a8d4d",
+  "roots": [
+   "возв",
+   "дене",
+   "доби",
+   "квар",
+   "ожид",
+   "спус"
+  ],
+  "queued_at": "2026-12-25T14:46:16+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.aljazeera.com/?t=1798207007",
+  "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
+  "title_ru": "Как случайный звонок создал традицию слежения за Санта-Клаусом",
+  "post": "В 1955 году ребенок случайно набрал номер горячей линии, предназначенной для военных, но вместо них ответил полковник. С тех пор в США ежегодно отслеживают путь Санта-Клауса, превратив ошибку в добрую рождественскую традицию.",
+  "summary": "A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.",
+  "image": "",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
+  "source": "Al Jazeera",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "b2e2b1f159cfeee6",
+  "roots": [
+   "звон",
+   "клау",
+   "сант",
+   "слеж",
+   "случ",
+   "созд",
+   "трад"
+  ],
+  "queued_at": "2026-12-25T14:46:16+00:00",
   "checked": true
  }
 ]
