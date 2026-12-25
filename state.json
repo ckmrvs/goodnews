@@ -5910,7 +5910,33 @@
   "https://lenta.ru/news/2026/12/25/shkolnaya-medsestra-vlyubilas-v-uchenika-i-shest-mesyatsev-zanimalas-s-nim-seksom/",
   "https://tass.ru/ekonomika/28452529",
   "https://lenta.ru/news/2026/12/25/sssr4/",
-  "https://tass.ru/ekonomika/28452519"
+  "https://tass.ru/ekonomika/28452519",
+  "https://tass.ru/nauka/28452533",
+  "https://www.sports.ru/hockey/1117498695-boumen-o-toronto-oni-igrayut-nepravilno-i-nikto-ne-znaet-pochemu-obmen.html",
+  "https://news.mongabay.com/?p=340397",
+  "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
+  "https://tass.ru/kultura/28452539",
+  "https://www.aljazeera.com/?t=1798172523",
+  "https://www.japantimes.co.jp/article/650208/",
+  "https://timesofindia.indiatimes.com/world/europe/who-pays-you-musk-calls-us-congressman-jimmy-panetta-traitor-over-ukraine-row/articleshow/137032124.cms",
+  "https://lenta.ru/news/2026/12/25/v-ssha-zayavili-o-posledstviyah-dlya-evropy-iz-za-otkaza-ot-rossiyskoy-energii/",
+  "https://www.sports.ru/football/1117498612-mixail-kerzhakov-o-safonove-v-pszh-obrel-uverennost-pribavil-v-igre-no.html",
+  "https://tass.ru/obschestvo/28452561",
+  "https://www.aljazeera.com/?t=1798168156",
+  "https://www.japantimes.co.jp/article/650751/",
+  "https://timesofindia.indiatimes.com/legal/news/man-loses-rs-59000-in-four-unauthorised-bank-transactions-consumer-court-orders-tripura-gramin-bank-to-refund-money-with-9-interest-pay-rs-30000-compensation/articleshow/137032229.cms",
+  "https://lenta.ru/news/2026/12/25/v-kanun-rozhdestva-ford-predupredil-vladeltsev-mashin-o-kriticheskoy-ugroze/",
+  "https://www.sports.ru/basketball/1117498585-karl-entoni-tauns-prodlil-kontrakt-s-nyu-jorkom-na-4-goda-i-220-mln-do.html",
+  "https://tass.ru/obschestvo/28452543",
+  "https://www.aljazeera.com/?t=1798169933",
+  "https://timesofindia.indiatimes.com/city/bhopal/a-madhya-pradesh-man-whose-truck-was-stolen-in-2014-wins-rs-9-92-lakh-insurance-claim-consumer-commission-directs-new-india-assurance-to-pay-sbi-instead-of-him-citing-banks-first-right-as-vehicle-financier/articleshow/137031232.cms",
+  "https://lenta.ru/news/2026/12/25/refridge/",
+  "https://www.sports.ru/hockey/1117498604-proxorov-pro-novyj-god-v-amerike-my-nikak-ego-ne-otmechali-na-valaame-.html",
+  "https://tass.ru/obschestvo/28452585",
+  "https://lenta.ru/news/2026/12/25/v-germanii-otreagirovali-na-antirossiyskuyu-propagandu/",
+  "https://tass.ru/proisshestviya/28452589",
+  "https://lenta.ru/news/2026/12/25/na-ukraine-reshili-otpravit-na-front-tysyachi-uchiteley/",
+  "https://tass.ru/ekonomika/28452579"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -6286,7 +6312,8 @@
   "f13a6528e2112397",
   "068f58cdc829a6ae",
   "52c38f1dda3116ee",
-  "9275ab09ad990e23"
+  "9275ab09ad990e23",
+  "11809d88fe9cf209"
  ],
  "published": [
   {
@@ -9082,6 +9109,15 @@
    "score": 9.0,
    "category": "медицина",
    "at": "2026-12-25T04:16:33+00:00"
+  },
+  {
+   "title": "Инуиты помогают ученым спасать северных оленей от болезней",
+   "post": "Охотники из общины Куглуктук забили тревогу, заметив признаки болезни у северных оленей, которые являются их основным источником пищи. Теперь местные жители помогают ученым отслеживать состояние популяции, чтобы понять, как изменение климата влияет на здоровье животных.",
+   "link": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/",
+   "source": "Mongabay",
+   "score": 8.0,
+   "category": "природа",
+   "at": "2026-12-25T04:46:44+00:00"
   }
  ],
  "published_roots": [
@@ -12142,40 +12178,48 @@
    "гент",
    "лече",
    "успе"
+  ],
+  [
+   "боле",
+   "инуи",
+   "олен",
+   "помо",
+   "севе",
+   "спас"
   ]
  ],
- "last_category": "медицина",
+ "last_category": "природа",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-24T20:16:20+00:00",
   "The Art Newspaper": "2026-12-24T20:46:28+00:00",
-  "Mongabay": "2026-12-24T23:17:13+00:00",
+  "Mongabay": "2026-12-25T04:46:40+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T04:16:30+00:00",
-  "Лента.ру": "2026-12-25T04:16:30+00:00",
+  "ТАСС": "2026-12-25T04:46:40+00:00",
+  "Лента.ру": "2026-12-25T04:46:40+00:00",
   "Hi-Tech Mail": "2026-12-25T00:16:21+00:00",
-  "Спортс.ру": "2026-12-25T04:16:30+00:00",
+  "Спортс.ру": "2026-12-25T04:46:40+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-24T22:16:06+00:00",
-  "Times of India": "2026-12-25T04:16:30+00:00",
+  "Times of India": "2026-12-25T04:46:40+00:00",
   "Phys.org": "2026-12-24T20:46:28+00:00",
   "Medical Xpress": "2026-12-24T20:46:28+00:00",
   "Naked Science": "2026-12-25T03:46:16+00:00",
   "Good News Network": "2026-12-24T20:16:20+00:00",
   "BBC": "2026-12-25T04:16:30+00:00",
   "BBC Наука": "2026-12-24T22:46:47+00:00",
-  "Al Jazeera": "2026-12-25T04:16:30+00:00",
-  "Deutsche Welle": "2026-12-25T00:46:18+00:00",
+  "Al Jazeera": "2026-12-25T04:46:40+00:00",
+  "Deutsche Welle": "2026-12-25T04:46:40+00:00",
   "BBC Sport": "2026-12-25T00:16:21+00:00",
   "N+1": "2026-12-24T19:16:31+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
   "ABC Australia": "2026-12-25T03:16:11+00:00",
-  "The Japan Times": "2026-12-25T04:16:30+00:00",
+  "The Japan Times": "2026-12-25T04:46:40+00:00",
   "Africanews": "2026-12-24T18:16:13+00:00",
   "Science Daily": "2026-12-24T18:16:13+00:00",
   "NASA": "2026-12-24T11:16:13+00:00",
@@ -12636,16 +12680,16 @@
     "posted": 2
    },
    "Times of India": {
-    "seen": 46,
+    "seen": 49,
     "good": 8
    },
    "ТАСС": {
-    "seen": 61,
+    "seen": 67,
     "posted": 1,
-    "good": 9
+    "good": 10
    },
    "Лента.ру": {
-    "seen": 57,
+    "seen": 62,
     "posted": 1,
     "good": 1
    },
@@ -12653,24 +12697,26 @@
     "posted": 1
    },
    "Deutsche Welle": {
-    "seen": 1
+    "seen": 2
    },
    "Al Jazeera": {
-    "seen": 10,
+    "seen": 13,
     "good": 1
    },
    "ABC Australia": {
     "seen": 6
    },
    "Mongabay": {
-    "posted": 1
+    "posted": 2,
+    "seen": 1,
+    "good": 1
    },
    "Спортс.ру": {
-    "seen": 17,
+    "seen": 21,
     "posted": 1
    },
    "The Japan Times": {
-    "seen": 15
+    "seen": 17
    },
    "Phys.org": {
     "posted": 1
