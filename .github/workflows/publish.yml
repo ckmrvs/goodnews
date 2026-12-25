@@ -45,7 +45,7 @@ jobs:
         run: |
           if [ "$DRY_RUN" = "true" ]; then
             python main.py --dry-run
-            cat dry_run.md
+            python calib.py
           else
             python main.py
           fi
