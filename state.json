@@ -5800,7 +5800,33 @@
   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/he-assessed-the-wicket-shreyas-iyer-explains-how-ishan-kishan-turned-the-game-around-against-sri-lanka/articleshow/137030509.cms",
   "https://lenta.ru/news/2026/12/25/eks-direktor-mossada-raskryl-detali-operatsii-s-peydzherami/",
   "https://tass.ru/obschestvo/28452363",
-  "https://timesofindia.indiatimes.com/business/india-business/boi-csb-latest-to-report-cyber-incidents/articleshow/137020234.cms"
+  "https://timesofindia.indiatimes.com/business/india-business/boi-csb-latest-to-report-cyber-incidents/articleshow/137020234.cms",
+  "https://www.japantimes.co.jp/article/650743/",
+  "https://www.sports.ru/hockey/1117498087-deniel-sprong-nadeyus-podpishu-novyj-kontrakt-s-avtomobilistom-do-dedl.html",
+  "https://www.aljazeera.com/?t=1798165760",
+  "https://tass.ru/obschestvo/28452389",
+  "https://timesofindia.indiatimes.com/life-style/people/a-polish-traveller-spent-months-in-india-but-back-home-he-found-three-ordinary-parts-of-life-felt-different-quiet-morning-walks-fewer-chats-with-strangers-and-drinking-a-cup-of-chai-without-company/articleshow/137011780.cms",
+  "https://lenta.ru/news/2026/12/25/rossiyanin-pobyval-na-safari-v-kenii-i-raskryl-realnye-traty-na-poezdku/",
+  "https://www.japantimes.co.jp/article/650745/",
+  "https://www.abc.net.au/news/2026-12-25/man-arrested-after-allegedly-ramming-two-police-vehicles-video/107536618",
+  "https://www.sports.ru/football/1117498014-mixail-kerzhakov-o-luneve-odin-iz-luchshix-vratarej-rpl-v-kazhdom-matc.html",
+  "https://www.aljazeera.com/?t=1798124617",
+  "https://tass.ru/proisshestviya/28452391",
+  "https://timesofindia.indiatimes.com/world/uk/a-belfast-man-and-his-father-spent-almost-20-years-searching-for-his-brothers-unmarked-grave-a-chance-encounter-on-a-walk-inspired-him-to-try-again-and-cemetery-staff-found-it-within-24-hours/articleshow/137010408.cms",
+  "https://lenta.ru/news/2026/12/25/v-ssha-otsenili-sostoyanie-vsu/",
+  "https://www.japantimes.co.jp/article/650744/",
+  "https://www.sports.ru/football/1117496994-25-dekabrya-projdet-poslednee-zasedanie-ispolkoma-rfs-v-2026-m-v-poves.html",
+  "https://tass.ru/nauka/28452365",
+  "https://timesofindia.indiatimes.com/world/us/an-alabama-homeowner-sued-his-homeowners-association-over-stormwater-flowing-onto-his-property-and-won-200000-but-the-hoa-went-bankrupt-its-dues-moved-to-a-new-group-and-years-later-he-is-still-trying-to-collect/articleshow/136986838.cms",
+  "https://lenta.ru/news/2026/12/25/stala-izvestna-prichina-novogo-skachka-tsen-na-gaz-v-evrope/",
+  "https://www.japantimes.co.jp/article/650742/",
+  "https://tass.ru/nauka/28452369",
+  "https://lenta.ru/news/2026/12/25/nazvano-uslovie-dlya-zaklyucheniya-mira-s-ukrainoy/",
+  "https://tass.ru/obschestvo/28452377",
+  "https://lenta.ru/news/2026/12/24/nabravshaya-ves-posle-rezkogo-pohudeniya-repersha-lizzo-oblysela/",
+  "https://tass.ru/obschestvo/28452393",
+  "https://lenta.ru/news/2026/12/24/turistka-ne-vyzhila-iz-za-vrezavshegosya-v-nee-v-indonezii-katera-i-popala-na-video/",
+  "https://tass.ru/obschestvo/28452381"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -6172,7 +6198,8 @@
   "2dd3d8ee311820f0",
   "d563a6cb2c9c6aaa",
   "ac8fc920b18626b0",
-  "59e3d1480a967555"
+  "59e3d1480a967555",
+  "f13a6528e2112397"
  ],
  "published": [
   {
@@ -8932,6 +8959,15 @@
    "score": 8.0,
    "category": "наука",
    "at": "2026-12-25T02:16:43+00:00"
+  },
+  {
+   "title": "Неймар пожертвовал 700 тысяч долларов пострадавшим от наводнений",
+   "post": "Футболист направил 700 тысяч долларов на помощь жителям Бразилии, чьи дома пострадали от масштабных наводнений. Средства пойдут на закупку предметов первой необходимости и восстановление инфраструктуры.",
+   "link": "https://lenta.ru/news/2026/12/24/neymar-pozhertvoval-700-tysyach-dollarov-postradavshim-ot-navodneniy-v-brazilii/",
+   "source": "Лента.ру",
+   "score": 8.0,
+   "category": "общество",
+   "at": "2026-12-25T02:46:25+00:00"
   }
  ],
  "published_roots": [
@@ -11964,9 +12000,17 @@
    "восс",
    "обще",
    "помо"
+  ],
+  [
+   "долл",
+   "наво",
+   "нейм",
+   "поже",
+   "пост",
+   "тыся"
   ]
  ],
- "last_category": "наука",
+ "last_category": "общество",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-24T20:16:20+00:00",
@@ -11976,28 +12020,28 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T02:16:36+00:00",
-  "Лента.ру": "2026-12-25T02:16:36+00:00",
+  "ТАСС": "2026-12-25T02:46:17+00:00",
+  "Лента.ру": "2026-12-25T02:46:17+00:00",
   "Hi-Tech Mail": "2026-12-25T00:16:21+00:00",
-  "Спортс.ру": "2026-12-25T02:16:36+00:00",
+  "Спортс.ру": "2026-12-25T02:46:17+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-24T22:16:06+00:00",
-  "Times of India": "2026-12-25T02:16:36+00:00",
+  "Times of India": "2026-12-25T02:46:17+00:00",
   "Phys.org": "2026-12-24T20:46:28+00:00",
   "Medical Xpress": "2026-12-24T20:46:28+00:00",
   "Naked Science": "2026-12-24T15:17:05+00:00",
   "Good News Network": "2026-12-24T20:16:20+00:00",
   "BBC": "2026-12-24T22:16:06+00:00",
   "BBC Наука": "2026-12-24T22:46:47+00:00",
-  "Al Jazeera": "2026-12-25T01:46:11+00:00",
+  "Al Jazeera": "2026-12-25T02:46:17+00:00",
   "Deutsche Welle": "2026-12-25T00:46:18+00:00",
   "BBC Sport": "2026-12-25T00:16:21+00:00",
   "N+1": "2026-12-24T19:16:31+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
-  "ABC Australia": "2026-12-25T02:16:36+00:00",
-  "The Japan Times": "2026-12-25T02:16:36+00:00",
+  "ABC Australia": "2026-12-25T02:46:17+00:00",
+  "The Japan Times": "2026-12-25T02:46:17+00:00",
   "Africanews": "2026-12-24T18:16:13+00:00",
   "Science Daily": "2026-12-24T18:16:13+00:00",
   "NASA": "2026-12-24T11:16:13+00:00",
@@ -12458,16 +12502,17 @@
     "posted": 1
    },
    "Times of India": {
-    "seen": 28,
+    "seen": 31,
     "good": 7
    },
    "ТАСС": {
-    "seen": 33,
+    "seen": 40,
     "posted": 1,
-    "good": 1
+    "good": 3
    },
    "Лента.ру": {
-    "seen": 32
+    "seen": 38,
+    "posted": 1
    },
    "France 24": {
     "posted": 1
@@ -12476,21 +12521,21 @@
     "seen": 1
    },
    "Al Jazeera": {
-    "seen": 5,
+    "seen": 7,
     "good": 1
    },
    "ABC Australia": {
-    "seen": 4
+    "seen": 5
    },
    "Mongabay": {
     "posted": 1
    },
    "Спортс.ру": {
-    "seen": 5,
+    "seen": 8,
     "posted": 1
    },
    "The Japan Times": {
-    "seen": 7
+    "seen": 10
    }
   }
  },
