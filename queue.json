@@ -998,31 +998,6 @@
   "checked": true
  },
  {
-  "id": "https://lenta.ru/news/2026/12/22/rossiyanka-v-odinochku-snyala-film-na-vershine-everesta-i-popala-v-knigu-rekordov/",
-  "title": "Россиянка в одиночку сняла фильм на вершине Эвереста и попала в Книгу рекордов",
-  "title_ru": "Россиянка сняла фильм на вершине Эвереста и попала в Книгу рекордов",
-  "post": "Альпинистка выполнила съемку в одиночку на высоте 8848 метров. Достижение официально зафиксировано в международном реестре.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/22/13/20261222130943697/pic_2cda60241af15b89d3839611c90f46eb.jpg",
-  "link": "https://lenta.ru/news/2026/12/22/rossiyanka-v-odinochku-snyala-film-na-vershine-everesta-i-popala-v-knigu-rekordov/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "d7400f62c341248b",
-  "roots": [
-   "верш",
-   "книг",
-   "попа",
-   "реко",
-   "снял",
-   "филь",
-   "эвер"
-  ],
-  "queued_at": "2026-12-22T11:01:44+00:00",
-  "checked": true
- },
- {
   "id": "news717244854",
   "title": "Manufactured sponge traps microplastics and uses sunlight to clean them for recycling",
   "title_ru": "Создана губка, очищающая воду от микропластика",
@@ -2180,30 +2155,6 @@
   "checked": true
  },
  {
-  "id": "https://naked-science.ru/?p=1237124",
-  "title": "Скрытые минералы знаменитого метеорита: ученые из России обнаружили в Сихотэ-Алине редкие соединения железа и азота",
-  "title_ru": "Российские ученые нашли редкие минералы в метеорите Сихотэ-Алинь",
-  "post": "Минералоги из Санкт-Петербургского университета изучили коллекцию метеоритов и обнаружили в образцах Сихотэ-Алинь редкие соединения железа и азота. Это открытие помогает лучше понять процессы, происходящие в космосе.",
-  "summary": "Минералоги и кристаллографы Санкт-Петербургского университета изучили коллекцию метеоритов кафедры минералогии СПбГУ и обнаружили в образцах Сихотэ-Алинь нитриды железа и хрома.",
-  "image": "https://naked-science.ru/wp-content/uploads/2026/12/Kaluga_Wikiexpedition_-2016-06-11-_0359.jpg",
-  "link": "https://naked-science.ru/article/column/skrytye-mineraly-meteorita",
-  "source": "Naked Science",
-  "lang": "ru",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "1e84c71878fe1632",
-  "roots": [
-   "алин",
-   "мете",
-   "мине",
-   "нашл",
-   "редк",
-   "сихо"
-  ],
-  "queued_at": "2026-12-25T07:16:12+00:00",
-  "checked": true
- },
- {
   "id": "https://naked-science.ru/?p=1237044",
   "title": "Самки собак дольше удерживали игрушки, которые нравились человеку",
   "title_ru": "Самки собак проявляют эмпатию к предпочтениям людей",
@@ -2550,6 +2501,51 @@
    "откр"
   ],
   "queued_at": "2026-12-25T10:48:10+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/uk/meet-anusha-salhan-the-indian-origin-cambridge-student-who-will-end-a-run-of-five-male-presidencies-at-the-cambridge-union-she-is-its-youngest-president-elect-in-over-a-decade-and-takes-office-in-2027/articleshow/137034080.cms",
+  "title": "Indian-origin Cambridge Union president-elect is youngest in over a decade",
+  "title_ru": "Студентка Ануша Салхан возглавит Кембриджский союз в 2027 году",
+  "post": "Будущий президент стала самой молодой главой организации за десятилетие и первой женщиной на этом посту за пять лет. Студентка планирует расширить доступ к стипендиям и укрепить связи между Индией и Великобританией.",
+  "summary": "British Indian student Anusha Salhan will become president of the Cambridge Union in Easter 2027. The History undergraduate at Newnham College will end five consecutive male presidencies and become the youngest person to hold the post in over a decade. She plans to improve student participation, expand access to scholarships and highlight India-UK relations during her term.",
+  "image": "https://static.toiimg.com/photo/msid-137034326,imgsize-107304.cms",
+  "link": "https://timesofindia.indiatimes.com/world/uk/meet-anusha-salhan-the-indian-origin-cambridge-student-who-will-end-a-run-of-five-male-presidencies-at-the-cambridge-union-she-is-its-youngest-president-elect-in-over-a-decade-and-takes-office-in-2027/articleshow/137034080.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "дети",
+  "score": 8.0,
+  "fingerprint": "11981718e75dc55b",
+  "roots": [
+   "ануш",
+   "возг",
+   "кемб",
+   "салх",
+   "студ"
+  ],
+  "queued_at": "2026-12-25T11:16:18+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.sports.ru/hockey/1117500588-forvard-shanxaya-odell-o-tom-dumal-li-o-zavershenii-karery-byla-serezn.html",
+  "title": "Форвард «Шанхая» ОДелл о том, думал ли о завершении карьеры: «Была серьезная травма, но восстановление шло хорошо. Еще не настало время прекращать играть»",
+  "title_ru": "Эрик О’Делл вернулся на лед после полутора лет восстановления",
+  "post": "Нападающий «Шанхая» провел первый матч после операции в игре против «Динамо». Хоккеист отметил, что благодаря длительной реабилитации сейчас чувствует себя отлично и готов помогать команде побеждать.",
+  "summary": "Нападающий « Шанхая » Эрик О′Делл высказался после первого матча за команду против «Динамо» (3:4 Б). – Вы провели первый матч после долгого перерыва. Насколько сложным он был для вас? Была ли нервозность? – Да, немного нервничал, но в целом было не так уж плохо. Я играю уже целую вечность, поэтому знал, что будет тяжело. У нас хорошая, быстрая команда, все было хорошо. Просто играл смену за сменой. Мои партнеры по звену облегчили мне задачу. Они были великолепны. – Как проходило ваше восстановление? Что вы делали в этот период времени? – Это были долгие полтора года. Я много занимался реабилитацией, много тренировался и готовился быть в наилучшей форме, насколько это возможно. Хотел помочь команде, но я также хотел чувствовать себя хорошо. Так что сейчас благодаря своему труду я чувствую себя отлично. Надеюсь, смогу продолжать помогать этим ребятам побеждать. – Из‑за длительного восстановления после операции, возможно, вы когда‑нибудь думали о том, что ваша карьера может быть закончена? – Конечно, да. Это была серьезная травма. Да, мы с женой говорили об этом, но, честно говоря, мое восстановление шло хорошо и становилось все лучше и лучше. Как видите, я хорошо чувствую себя на льду. Еще не настало время прекращать играть, – сказал Эрик О′Делл.",
+  "image": "",
+  "link": "https://www.sports.ru/hockey/1117500588-forvard-shanxaya-odell-o-tom-dumal-li-o-zavershenii-karery-byla-serezn.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 7.0,
+  "fingerprint": "b8e91af543343826",
+  "roots": [
+   "верн",
+   "восс",
+   "полу",
+   "посл"
+  ],
+  "queued_at": "2026-12-25T11:16:18+00:00",
   "checked": true
  }
 ]
