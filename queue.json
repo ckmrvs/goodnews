@@ -929,52 +929,6 @@
   "checked": true
  },
  {
-  "id": "993f4f7c4ee79799433b5bc5c14bfa59",
-  "title": "Инженеры предложили построить на Луне жилую пирамиду из реголита",
-  "title_ru": "Инженеры предложили строить жилье на Луне из реголита",
-  "post": "Инженеры разработали проект жилой пирамиды из 361 блока лунного реголита. Особая форма элементов позволяет собирать конструкцию без клея и крепежа, сохраняя устойчивость даже при потере одного из блоков.",
-  "summary": "Для сборки понадобится 361 блок. Благодаря особой форме блоки сцепляются друг с другом без цемента, клея и металлического крепежа. По расчетам инженеров, пирамида сохранит устойчивость даже при потере одного блока. В препринте на arXiv инженеры описали конструкцию жилой пирамиды из 361 блока лунного грунта и привели результаты компьютерного моделирования. Стройматериалы предлагают изготавливать прямо на Луне, чтобы сократить расходы на доставку грузов с Земли. Мелкий лунный грунт — реголит — можно спекать с помощью солнечной энергии . По свойствам полученный материал напоминает пористую керамику. Чтобы обойтись без дефицитных воды и клея, блокам придали форму морской звезды. Выступы входят в выемки соседних элементов и удерживают конструкцию от смещения. Нижний ряд дополнительно закрепят в грунте. Пирамидальную форму выбрали из-за давления воздуха внутри модуля: на наклонные стены оно действует снизу вверх, а вес блоков частично компенсирует нагрузку. Проект предусматривает высоту 6,1 м, основание шириной 8,6 м и жилую площадь около 29 м². Инженеры проверили конструкцию компьютерным моделированием при лунной гравитации и внутреннем давлении 0,8 атмосферы. Даже при удалении одного блока соседние элементы сохраняли сцепление. Снаружи пирамиду предлагают покрыть рыхлым реголитом для дополнительной устойчивости и защиты от радиации. Однако проект пока остается теоретическим. Расчеты основаны на свойствах земных имитаторов лунного грунта, которые могут отличаться от настоящего реголита. Кроме того, конструкцию потребуется герметизировать внутренней мембраной, а шлюз для выхода на поверхность в проекте пока не предусмотрен.",
-  "image": "https://resizer.mail.ru/p/d1d96053-fa37-5752-b3ab-d4c512b94b1a/AQAK0kjdwPo4lWpugqgl_IbFsZ1WmeAGHee41ddmAWQ1oW7OqugTHw9-0BX3btMjVX7xqi2HGFg2akl1lUXwG5K-lps.jpg",
-  "link": "https://hi-tech.mail.ru/news/164254-inzhenery-predlozhili-postroit-na-lune-zhiluyu-piramidu-iz/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "космос",
-  "score": 8.0,
-  "fingerprint": "ad1ea529dc5d99ea",
-  "roots": [
-   "жиль",
-   "инже",
-   "пред",
-   "рего",
-   "стро"
-  ],
-  "queued_at": "2026-12-22T13:01:45+00:00",
-  "checked": true
- },
- {
-  "id": "https://lenta.ru/news/2026/12/22/zhitelnitsa-yakutii-pomogla-zamerzshemu-koreyskomu-blogeru-i-proslavilas/",
-  "title": "Жительница Якутии помогла замерзшему корейскому блогеру и прославилась",
-  "title_ru": "Жительница Якутии спасла замерзшего блогера",
-  "post": "Жительница Якутии помогла иностранному блогеру, который замерзал на трассе в сильный мороз. Ее поступок вызвал волну благодарности в сети, а сама женщина стала примером доброты для многих.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/22/11/20261222115500772/pic_eaff7aa06238be877f6be72e3de7242a.jpg",
-  "link": "https://lenta.ru/news/2026/12/22/zhitelnitsa-yakutii-pomogla-zamerzshemu-koreyskomu-blogeru-i-proslavilas/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "379aee19f909de5d",
-  "roots": [
-   "блог",
-   "жите",
-   "заме",
-   "спас",
-   "якут"
-  ],
-  "queued_at": "2026-12-22T13:01:45+00:00",
-  "checked": true
- },
- {
   "id": "news717244854",
   "title": "Manufactured sponge traps microplastics and uses sunlight to clean them for recycling",
   "title_ru": "Создана губка, очищающая воду от микропластика",
@@ -1727,31 +1681,6 @@
   "checked": true
  },
  {
-  "id": "https://tass.ru/obschestvo/28452219",
-  "title": "Снявших собак со льдины камчатских спасателей номинировали на международную премию",
-  "title_ru": "Спасателей, вызволивших собак из ледового плена, номинировали на премию",
-  "post": "Камчатские спасатели, которые вызволили собак из ледового плена, получили признание на международном уровне. Их поступок номинировали на престижную премию, подчеркнув важность гуманного отношения к животным.",
-  "summary": "",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28452219",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "41d8cade1990dd1d",
-  "roots": [
-   "вызв",
-   "ледо",
-   "номи",
-   "плен",
-   "прем",
-   "соба",
-   "спас"
-  ],
-  "queued_at": "2026-12-24T23:17:13+00:00",
-  "checked": true
- },
- {
   "id": "https://lenta.ru/news/2026/12/25/curiosity-ustanovil-rekord-prodolzhitelnosti-missii-na-marse/",
   "title": "Curiosity установил рекорд продолжительности миссии на Марсе",
   "title_ru": "Марсоход Curiosity установил рекорд продолжительности работы на Марсе",
@@ -2341,29 +2270,6 @@
   "checked": true
  },
  {
-  "id": "https://www.aljazeera.com/?t=1797849914",
-  "title": "The language of Jesus, on the lips of Syria’s children",
-  "title_ru": "Дети в Сирии сохраняют язык, на котором говорил Иисус",
-  "post": "В сирийских горах местные жители, несмотря на различия в вероисповедании, объединяются, чтобы сберечь арамейский язык. Именно на нем, как считается, говорил Иисус Христос, и сегодня его продолжают изучать дети в местных общинах.",
-  "summary": "In Syria's mountains, Christians and Muslims are striving to keep their shared language alive.",
-  "image": "",
-  "link": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
-  "source": "Al Jazeera",
-  "lang": "en",
-  "category": "культура",
-  "score": 7.0,
-  "fingerprint": "885741b88424252a",
-  "roots": [
-   "гово",
-   "иису",
-   "кото",
-   "сири",
-   "сохр"
-  ],
-  "queued_at": "2026-12-25T10:16:11+00:00",
-  "checked": true
- },
- {
   "id": "https://www.sports.ru/bobsleigh/1117500182-rossijskix-sanochnikov-poluchili-priglasili-na-kubok-mira-po-naturbanu.html",
   "title": "Российских саночников пригласили на Кубок мира по натурбану в Италии",
   "title_ru": "Российских саночников пригласили на этап Кубка мира в Италию",
@@ -2383,29 +2289,6 @@
    "сано"
   ],
   "queued_at": "2026-12-25T10:16:11+00:00",
-  "checked": true
- },
- {
-  "id": "https://timesofindia.indiatimes.com/world/uk/meet-anusha-salhan-the-indian-origin-cambridge-student-who-will-end-a-run-of-five-male-presidencies-at-the-cambridge-union-she-is-its-youngest-president-elect-in-over-a-decade-and-takes-office-in-2027/articleshow/137034080.cms",
-  "title": "Indian-origin Cambridge Union president-elect is youngest in over a decade",
-  "title_ru": "Студентка Ануша Салхан возглавит Кембриджский союз в 2027 году",
-  "post": "Будущий президент стала самой молодой главой организации за десятилетие и первой женщиной на этом посту за пять лет. Студентка планирует расширить доступ к стипендиям и укрепить связи между Индией и Великобританией.",
-  "summary": "British Indian student Anusha Salhan will become president of the Cambridge Union in Easter 2027. The History undergraduate at Newnham College will end five consecutive male presidencies and become the youngest person to hold the post in over a decade. She plans to improve student participation, expand access to scholarships and highlight India-UK relations during her term.",
-  "image": "https://static.toiimg.com/photo/msid-137034326,imgsize-107304.cms",
-  "link": "https://timesofindia.indiatimes.com/world/uk/meet-anusha-salhan-the-indian-origin-cambridge-student-who-will-end-a-run-of-five-male-presidencies-at-the-cambridge-union-she-is-its-youngest-president-elect-in-over-a-decade-and-takes-office-in-2027/articleshow/137034080.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "дети",
-  "score": 8.0,
-  "fingerprint": "11981718e75dc55b",
-  "roots": [
-   "ануш",
-   "возг",
-   "кемб",
-   "салх",
-   "студ"
-  ],
-  "queued_at": "2026-12-25T11:16:18+00:00",
   "checked": true
  },
  {
@@ -2524,6 +2407,127 @@
    "уров"
   ],
   "queued_at": "2026-12-25T12:46:21+00:00",
+  "checked": true
+ },
+ {
+  "id": "news717249243",
+  "title": "CRISPR gene editing delivers years of relief from severe sickle cell crises",
+  "title_ru": "Генная терапия помогла победить тяжелую болезнь крови",
+  "post": "Новый метод генной терапии CRISPR показал высокую эффективность в лечении серповидноклеточной анемии. Пациенты, прошедшие процедуру, сообщают о многолетнем отсутствии болезненных кризов, которые раньше были неотъемлемой частью их жизни.",
+  "summary": "Days spent in extreme pain become a part of life for many living with sickle cell disease. The genetic blood disorder involves an abnormal form of hemoglobin that causes red blood cells to deform into a sickle or crescent shape. These misshapen cells, which are often rigid, can block blood flow, causing recurrent, severe pain attacks, anemia and, in the long run, even progressive organ damage.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/crispr-gene-editing-de.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-crispr-gene-years-relief-severe.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 10.0,
+  "fingerprint": "72dc5799129dd952",
+  "roots": [
+   "боле",
+   "генн",
+   "кров",
+   "побе",
+   "помо",
+   "тера",
+   "тяже"
+  ],
+  "queued_at": "2026-12-25T13:16:28+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=244926",
+  "title": "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
+  "title_ru": "Вирусное видео помогло 81-летнему мужчине выйти на пенсию",
+  "post": "81-летний Пол Маккарти, который был вынужден работать без выходных, чтобы оплачивать лечение жены, наконец вышел на пенсию. Это стало возможным благодаря поддержке неравнодушных людей, узнавших о его истории из соцсетей.",
+  "summary": "For the first time, 81-year-old Paul McCarthy is spending Christmas as a retiree. McCarthy had been mowing lawns for money, seven days a week. That’s how he was supporting himself and his wife, who has not been able to work since suffering a heart attack in 2002. Melbourne content creator Samuel Weidenhofer, known online as […] The post ‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "15b01b38ec895ea9",
+  "roots": [
+   "виде",
+   "виру",
+   "выйт",
+   "летн",
+   "мужч",
+   "пенс",
+   "помо"
+  ],
+  "queued_at": "2026-12-25T13:16:28+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://tass.ru/nauka/28454409",
+  "title": "Открытие российских ученых поможет создать новый класс антидепрессантов",
+  "title_ru": "Ученые нашли способ создания новых антидепрессантов",
+  "post": "Российские биологи нашли способ борьбы с депрессией через управление работой белков в нейронах. Это открытие может стать основой для создания нового поколения антидепрессантов с более точечным воздействием на организм.",
+  "summary": "Молекулярные биологи обнаружили, что с депрессией можно бороться, управляя работой двух мембранных белков нейронов",
+  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261225/9680899.jpg",
+  "link": "https://tass.ru/nauka/28454409",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "71a47eb0720f68ea",
+  "roots": [
+   "анти",
+   "нашл",
+   "созд",
+   "спос"
+  ],
+  "queued_at": "2026-12-25T13:16:28+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/a-tennessee-thrift-shopper-paid-8-for-a-crumbling-peter-pan-book-with-a-3-year-old-girls-name-written-inside-at-christmas-1931-two-months-of-searching-later-she-handed-it-to-that-girls-68-year-old-son/articleshow/137034244.cms",
+  "title": "Tennessee shopper finds girl's name in $8 Peter Pan book, tracks down her son",
+  "title_ru": "Книга с дарственной надписью вернулась в семью спустя десятилетия",
+  "post": "Жительница Теннесси нашла в букинистическом магазине книгу 1931 года с дарственной надписью для маленькой девочки. Она разыскала сына владелицы книги, и спустя десятилетия издание вернулось в семью, став для них настоящим рождественским подарком.",
+  "summary": "At a Nashville neighborhood thrift store, Amy Paige discovered a 1931 edition of Peter Pan inscribed as a Christmas gift for three-year-old Mary Rose Ritayik. Curious about its history, Paige traced Mary’s family and contacted her son, Bert Gilchrist, online. They met in December, allowing Gilchrist to reclaim a keepsake from his mother’s childhood. He may pass it to his sister, while appreciating the shop’s community programs.",
+  "image": "https://static.toiimg.com/photo/msid-137034277,imgsize-1233453.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/a-tennessee-thrift-shopper-paid-8-for-a-crumbling-peter-pan-book-with-a-3-year-old-girls-name-written-inside-at-christmas-1931-two-months-of-searching-later-she-handed-it-to-that-girls-68-year-old-son/articleshow/137034244.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "60eb340aac9c21d9",
+  "roots": [
+   "верн",
+   "дарс",
+   "деся",
+   "книг",
+   "надп",
+   "семь",
+   "спус"
+  ],
+  "queued_at": "2026-12-25T13:16:28+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/a-california-man-walking-his-dog-watched-a-sea-turtle-crawl-ashore-and-lay-eggs-the-first-confirmed-nest-in-san-diego-county-a-king-tide-has-already-washed-away-some-of-the-sand-but-officials-wont-move-it/articleshow/137026909.cms",
+  "title": "San Diego man walking dog spots county's first confirmed sea turtle nest",
+  "title_ru": "На пляже в Сан-Диего впервые нашли гнездо оливковой черепахи",
+  "post": "Местный житель заметил кладку яиц во время прогулки с собакой на Мишн-Бич. Специалисты уже огородили участок и ведут наблюдение за процессом инкубации.",
+  "summary": "An olive ridley laid eggs on Mission Beach, creating San Diego County’s first recorded sea turtle nest. Officials identified the species, fenced the site, and are monitoring natural incubation. King tides could erode the beach, though no egg relocation plan has been announced. Experts connect northern nesting to changing oceans, while hatchlings may struggle in cold Pacific waters. Visitors should avoid lights, clear belongings, leash dogs, and report sightings.",
+  "image": "https://static.toiimg.com/photo/msid-137026927,imgsize-460296.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/a-california-man-walking-his-dog-watched-a-sea-turtle-crawl-ashore-and-lay-eggs-the-first-confirmed-nest-in-san-diego-county-a-king-tide-has-already-washed-away-some-of-the-sand-but-officials-wont-move-it/articleshow/137026909.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "9e95352ad6dad41a",
+  "roots": [
+   "впер",
+   "гнез",
+   "диег",
+   "нашл",
+   "олив",
+   "пляж"
+  ],
+  "queued_at": "2026-12-25T13:16:28+00:00",
   "checked": true
  }
 ]
