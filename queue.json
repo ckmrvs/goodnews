@@ -1216,30 +1216,6 @@
   "checked": true
  },
  {
-  "id": "https://lenta.ru/news/2026/12/24/70-letniy-muzhchina-poymal-redkuyu-rybu-i-ustanovil-rekord/",
-  "title": "70-летний мужчина поймал редкую рыбу и установил новый рекорд",
-  "title_ru": "70-летний рыбак поймал редкую рыбу и установил новый рекорд",
-  "post": "Мужчина выловил экземпляр, который позволил ему официально обновить достижение в рыболовном спорте.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/23/15/20261223151344752/pic_06916b0ba051ede32e9698854f15b86f.jpg",
-  "link": "https://lenta.ru/news/2026/12/24/70-letniy-muzhchina-poymal-redkuyu-rybu-i-ustanovil-rekord/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "53b1e8a1eb1069e4",
-  "roots": [
-   "летн",
-   "пойм",
-   "редк",
-   "реко",
-   "рыба",
-   "уста"
-  ],
-  "queued_at": "2026-12-24T12:16:30+00:00",
-  "checked": true
- },
- {
   "id": "news717244854",
   "title": "Manufactured sponge traps microplastics and uses sunlight to clean them for recycling",
   "title_ru": "Создана губка, очищающая воду от микропластика",
