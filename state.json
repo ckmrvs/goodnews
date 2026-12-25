@@ -6941,7 +6941,32 @@
   "ce703c4f10f591a97e0a9c0801ea2a00",
   "https://lenta.ru/news/2026/12/25/kayli-dzhenner-otprazdnovala-rozhdestvo-v-krasnom-platie-s-dekolte-do-pupka/",
   "2c38a7dcabda53205665038e5645e730",
-  "https://lenta.ru/news/2026/12/25/rossiyskiy-multik-pro-medvedey-pokazhut-za-granitsey/"
+  "https://lenta.ru/news/2026/12/25/rossiyskiy-multik-pro-medvedey-pokazhut-za-granitsey/",
+  "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo#3",
+  "https://www.sports.ru/basketball/1117480399-bruklin-novyj-orlean-vo-skolko-i-gde-smotret-translyacziyu-matcha-nba-.html",
+  "https://www.japantimes.co.jp/article/650648/",
+  "https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-yacht-race-cancelled/107537642",
+  "https://tass.ru/obschestvo/28455345",
+  "https://lenta.ru/news/2026/12/26/nazvana-vozmozhnaya-data-prekrascheniya-finansirovaniya-ukrainy-evropoy/",
+  "https://timesofindia.indiatimes.com/world/south-asia/sheikh-hasina-set-to-return-on-dec-28-bangladesh-on-high-alert/articleshow/137050817.cms",
+  "https://www.bbc.co.uk/sport/football/articles/c674480gm220o#6",
+  "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586",
+  "https://tass.ru/ekonomika/28455361",
+  "https://lenta.ru/news/2026/12/26/nazvan-razryv-mezhdu-srednimi-pensiyami-v-regionah/",
+  "https://timesofindia.indiatimes.com/world/rest-of-world/5-5-magnitude-earthquake-strikes-indonesias-sulawesi-island/articleshow/137050863.cms",
+  "https://tass.ru/obschestvo/28455367",
+  "https://lenta.ru/news/2026/12/26/long-putin-pozdravil-trampa-s-rozhdestvom-v-predyduschem-razgovore-lidery-soglasovali-prazdnichnye-peremiriya-na-ukraine/",
+  "https://timesofindia.indiatimes.com/world/uk/a-dorset-homeowner-called-in-builders-to-extend-his-farmhouse-and-they-unearthed-a-pot-containing-213-historical-coins-22-years-later-as-he-prepared-to-move-house-200-of-them-sold-for-61735/articleshow/137039332.cms",
+  "https://tass.ru/obschestvo/28455363",
+  "https://lenta.ru/news/2026/12/26/sinoptiki-poobeschali-rossiyanam-yantarnoe-leto/",
+  "https://timesofindia.indiatimes.com/life-style/people/before-modern-heating-families-in-indias-himalayan-regions-relied-on-clever-home-design-from-two-foot-thick-stone-and-timber-walls-in-himachal-to-sun-facing-rooms-in-ladakh-their-homes-helped-retain-warmth/articleshow/137008721.cms",
+  "https://tass.ru/obschestvo/28455365",
+  "https://lenta.ru/news/2026/12/25/spalivshih-25-domov-ukraintsev-tusovschikov-zaderzhali-v-ssha/",
+  "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-set-reminders-for-even-small-everyday-tasks-may-be-using-their-phones-as-an-external-memory-system-rather-than-relying-on-their-brains/articleshow/137034248.cms",
+  "https://tass.ru/obschestvo/28455359",
+  "https://lenta.ru/news/2026/12/25/rodnina-prizvala-valievu-vernut-medali/",
+  "https://tass.ru/kultura/28455357",
+  "https://lenta.ru/news/2026/12/25/geely-ispytala-kuzov-vnedorozhnika-galaxy-battleship-700-na-prochnost/"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -7353,7 +7378,8 @@
   "0e50f56928d70b21",
   "a9dd290f8b897ff6",
   "e0f05246515af48a",
-  "ee96cf1febbf7fd2"
+  "ee96cf1febbf7fd2",
+  "5b21334454139864"
  ],
  "published": [
   {
@@ -10473,6 +10499,15 @@
    "score": 9.0,
    "category": "природа",
    "at": "2026-12-25T22:46:59+00:00"
+  },
+  {
+   "title": "Китайский астронавт установил рекорд по длительности пребывания на орбите",
+   "post": "Китайский астронавт Чжу Янчжу провел на орбите 215 дней подряд, установив новый национальный рекорд. Это достижение стало частью программы по подготовке к длительным полетам, в ходе которой отрабатываются технологии для годового пребывания человека в космосе.",
+   "link": "http://www.africanews.com/2026/12/25/chinese-astronaut-sets-new-record-for-number-of-consecutive-days-in-orbit/",
+   "source": "Africanews",
+   "score": 7.0,
+   "category": "космос",
+   "at": "2026-12-25T23:16:26+00:00"
   }
  ],
  "published_roots": [
@@ -13806,9 +13841,18 @@
    "полв",
    "редк",
    "троп"
+  ],
+  [
+   "астр",
+   "длит",
+   "кита",
+   "орби",
+   "преб",
+   "реко",
+   "уста"
   ]
  ],
- "last_category": "природа",
+ "last_category": "космос",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T20:16:20+00:00",
@@ -13818,15 +13862,15 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T22:16:21+00:00",
-  "Лента.ру": "2026-12-25T22:46:54+00:00",
+  "ТАСС": "2026-12-25T23:16:22+00:00",
+  "Лента.ру": "2026-12-25T23:16:22+00:00",
   "Hi-Tech Mail": "2026-12-25T22:46:54+00:00",
-  "Спортс.ру": "2026-12-25T22:16:21+00:00",
+  "Спортс.ру": "2026-12-25T23:16:22+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-25T22:16:21+00:00",
-  "Times of India": "2026-12-25T22:46:54+00:00",
+  "Times of India": "2026-12-25T23:16:22+00:00",
   "Phys.org": "2026-12-25T20:46:19+00:00",
   "Medical Xpress": "2026-12-25T18:46:14+00:00",
   "Naked Science": "2026-12-25T15:16:23+00:00",
@@ -13835,11 +13879,11 @@
   "BBC Наука": "2026-12-25T13:46:57+00:00",
   "Al Jazeera": "2026-12-25T22:46:54+00:00",
   "Deutsche Welle": "2026-12-25T22:16:21+00:00",
-  "BBC Sport": "2026-12-25T15:16:23+00:00",
+  "BBC Sport": "2026-12-25T23:16:22+00:00",
   "N+1": "2026-12-25T17:31:33+00:00",
   "CBC": "2026-12-25T15:16:23+00:00",
-  "ABC Australia": "2026-12-25T21:46:11+00:00",
-  "The Japan Times": "2026-12-25T09:16:57+00:00",
+  "ABC Australia": "2026-12-25T23:16:22+00:00",
+  "The Japan Times": "2026-12-25T23:16:22+00:00",
   "Africanews": "2026-12-25T20:46:19+00:00",
   "Science Daily": "2026-12-25T15:46:34+00:00",
   "NASA": "2026-12-25T06:16:11+00:00",
@@ -14292,7 +14336,7 @@
   },
   "2026-12-25": {
    "BBC Sport": {
-    "seen": 37,
+    "seen": 39,
     "good": 1,
     "posted": 1
    },
@@ -14302,17 +14346,17 @@
     "posted": 5
    },
    "Times of India": {
-    "seen": 172,
-    "good": 34,
+    "seen": 177,
+    "good": 35,
     "posted": 2
    },
    "ТАСС": {
-    "seen": 221,
+    "seen": 228,
     "posted": 5,
-    "good": 36
+    "good": 37
    },
    "Лента.ру": {
-    "seen": 213,
+    "seen": 220,
     "posted": 3,
     "good": 5
    },
@@ -14330,7 +14374,7 @@
     "posted": 1
    },
    "ABC Australia": {
-    "seen": 30,
+    "seen": 32,
     "good": 1,
     "posted": 1
    },
@@ -14340,12 +14384,12 @@
     "good": 5
    },
    "Спортс.ру": {
-    "seen": 180,
+    "seen": 181,
     "posted": 5,
     "good": 9
    },
    "The Japan Times": {
-    "seen": 28
+    "seen": 29
    },
    "Phys.org": {
     "posted": 1,
@@ -14380,7 +14424,8 @@
    },
    "Africanews": {
     "seen": 14,
-    "good": 2
+    "good": 2,
+    "posted": 1
    },
    "N+1": {
     "seen": 8,
