@@ -5852,7 +5852,35 @@
   "https://tass.ru/kosmos/28452417",
   "https://lenta.ru/news/2026/12/25/postpred-rossii-pri-oon-prizval-podklyuchit-k-peregovoram-po-yadernomu-oruzhiyu-dve-strany/",
   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/i-had-to-put-treatment-on-hold-how-ishan-kishan-battled-back-spasm-to-power-india-to-victory/articleshow/137031221.cms",
-  "https://tass.ru/ekonomika/28452407"
+  "https://tass.ru/ekonomika/28452407",
+  "https://tass.ru/proisshestviya/28452479",
+  "https://timesofindia.indiatimes.com/city/gurgaon/15-year-old-girl-raped-by-mothers-live-in-partner-in-gurgaon-accused-arrested/articleshow/137031514.cms",
+  "https://timesofindia.indiatimes.com/world/pakistan/suicide-bombing-kills-27-in-pakistans-khyber-pakhtunkhwa/articleshow/137030728.cms",
+  "https://www.sports.ru/football/1117498371-agent-eremin-o-perexode-v-aziyu-eto-slabaya-pozicziya-politicheski-bud.html",
+  "https://naked-science.ru/?p=1237055",
+  "https://tass.ru/armiya-i-opk/28452455",
+  "https://www.japantimes.co.jp/article/650749/",
+  "https://timesofindia.indiatimes.com/world/uk/a-woman-divorced-in-germany-in-2019-moved-to-london-in-2023-and-pursued-more-financial-support-from-her-former-husband-her-legal-costs-reached-1-448-million-but-appeal-judges-capped-his-contribution-at-750000/articleshow/136988830.cms",
+  "https://lenta.ru/news/2026/12/25/shef-povar-nazval-tri-varianta-olivie-dlya-novogodnego-stola/",
+  "https://www.aljazeera.com/?t=1798163038",
+  "https://www.sports.ru/basketball/1117476168-golden-stejt-denver-vo-skolko-i-gde-smotret-translyacziyu-matcha-nba-2.html",
+  "https://tass.ru/obschestvo/28452451",
+  "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ill-start-by-being-honest-mitchell-marsh-breaks-silence-on-ditching-ipl-for-record-breaking-psl-deal/articleshow/137031573.cms",
+  "https://lenta.ru/news/2026/12/25/raskryt-zarabotok-dedov-morozov-i-snegurochek-v-novogodnie-prazdniki/",
+  "https://www.sports.ru/football/1117498310-rafinya-o-czelyax-na-sezon-vyigrat-la-ligu-kubok-i-superkubok-ispanii-.html",
+  "https://tass.ru/nauka/28452441",
+  "https://timesofindia.indiatimes.com/business/india-business/stock-market-today-check-if-nse-bse-are-open-or-shut-for-christmas-december-25/articleshow/137031123.cms",
+  "https://lenta.ru/news/2026/12/25/nasa-poluchilo-dannye-ot-pokinuvshego-geliosferu-voyager-1/",
+  "https://www.sports.ru/hockey/1117498300-fonbet-chempionat-kxl-amur-primet-admiral-ak-bars-v-gostyax-u-neftexim.html",
+  "https://tass.ru/kosmos/28452415",
+  "https://timesofindia.indiatimes.com/technology/tech-news/south-koreas-divorce-of-the-century-tech-billionaire-who-left-wife-after-a-three-page-newspaper-confession-for-younger-lover-ordered-to-pay-ex-wife-707m-or-face-/articleshow/137030999.cms",
+  "https://lenta.ru/news/2026/12/25/long-hvatayte-oruzhie-evropeyskiy-politik-prizval-zhurnalista-i-ego-detey-poehat-v-donbass-oni-posporili-ob-usloviyah-mira-na-ukraine/",
+  "https://tass.ru/politika/28452469",
+  "https://lenta.ru/news/2026/12/25/uchenye-zafiksirovali-seriyu-slabyh-zemletryaseniy-vnutri-vulkana-na-kamchatke/",
+  "https://tass.ru/obschestvo/28452465",
+  "https://lenta.ru/news/2026/12/24/ministr-voyny-ssha-rasskazal-o-planah-v-otnoshenii-kuby/",
+  "https://tass.ru/obschestvo/28452473",
+  "https://lenta.ru/news/2026/12/24/poyavilis-kadry-masshtabnogo-transportnogo-kollapsa-v-kieve/"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -6226,7 +6254,8 @@
   "ac8fc920b18626b0",
   "59e3d1480a967555",
   "f13a6528e2112397",
-  "068f58cdc829a6ae"
+  "068f58cdc829a6ae",
+  "52c38f1dda3116ee"
  ],
  "published": [
   {
@@ -9004,6 +9033,15 @@
    "score": 8.0,
    "category": "животные",
    "at": "2026-12-25T03:16:14+00:00"
+  },
+  {
+   "title": "Инженеры разработали чувствительную кожу MoiréSkin для роботов",
+   "post": "Разработка Мичиганского университета на основе силиконовой мембраны распознает вес бумажного стикера. Технология позволяет манипулировать хрупкими объектами, например, поднимать клубнику без повреждений.",
+   "link": "https://hi-tech.mail.ru/news/164555-dlya-robotov-sozdali-iskusstvennuyu-kozhu-sposobnuyu-ulovit-ves/",
+   "source": "Hi-Tech Mail",
+   "score": 8.0,
+   "category": "технологии",
+   "at": "2026-12-25T03:46:23+00:00"
   }
  ],
  "published_roots": [
@@ -12052,9 +12090,15 @@
    "посл",
    "редк",
    "спас"
+  ],
+  [
+   "инже",
+   "разр",
+   "робо",
+   "чувс"
   ]
  ],
- "last_category": "животные",
+ "last_category": "технологии",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-24T20:16:20+00:00",
@@ -12064,28 +12108,28 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T03:16:11+00:00",
-  "Лента.ру": "2026-12-25T03:16:11+00:00",
+  "ТАСС": "2026-12-25T03:46:16+00:00",
+  "Лента.ру": "2026-12-25T03:46:16+00:00",
   "Hi-Tech Mail": "2026-12-25T00:16:21+00:00",
-  "Спортс.ру": "2026-12-25T03:16:11+00:00",
+  "Спортс.ру": "2026-12-25T03:46:16+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-24T22:16:06+00:00",
-  "Times of India": "2026-12-25T03:16:11+00:00",
+  "Times of India": "2026-12-25T03:46:16+00:00",
   "Phys.org": "2026-12-24T20:46:28+00:00",
   "Medical Xpress": "2026-12-24T20:46:28+00:00",
-  "Naked Science": "2026-12-24T15:17:05+00:00",
+  "Naked Science": "2026-12-25T03:46:16+00:00",
   "Good News Network": "2026-12-24T20:16:20+00:00",
   "BBC": "2026-12-24T22:16:06+00:00",
   "BBC Наука": "2026-12-24T22:46:47+00:00",
-  "Al Jazeera": "2026-12-25T03:16:11+00:00",
+  "Al Jazeera": "2026-12-25T03:46:16+00:00",
   "Deutsche Welle": "2026-12-25T00:46:18+00:00",
   "BBC Sport": "2026-12-25T00:16:21+00:00",
   "N+1": "2026-12-24T19:16:31+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
   "ABC Australia": "2026-12-25T03:16:11+00:00",
-  "The Japan Times": "2026-12-25T03:16:11+00:00",
+  "The Japan Times": "2026-12-25T03:46:16+00:00",
   "Africanews": "2026-12-24T18:16:13+00:00",
   "Science Daily": "2026-12-24T18:16:13+00:00",
   "NASA": "2026-12-24T11:16:13+00:00",
@@ -12543,20 +12587,21 @@
    "Hi-Tech Mail": {
     "seen": 6,
     "good": 2,
-    "posted": 1
+    "posted": 2
    },
    "Times of India": {
-    "seen": 37,
+    "seen": 41,
     "good": 7
    },
    "ТАСС": {
-    "seen": 47,
+    "seen": 54,
     "posted": 1,
-    "good": 5
+    "good": 8
    },
    "Лента.ру": {
-    "seen": 44,
-    "posted": 1
+    "seen": 51,
+    "posted": 1,
+    "good": 1
    },
    "France 24": {
     "posted": 1
@@ -12565,7 +12610,7 @@
     "seen": 1
    },
    "Al Jazeera": {
-    "seen": 8,
+    "seen": 9,
     "good": 1
    },
    "ABC Australia": {
@@ -12575,14 +12620,17 @@
     "posted": 1
    },
    "Спортс.ру": {
-    "seen": 9,
+    "seen": 13,
     "posted": 1
    },
    "The Japan Times": {
-    "seen": 13
+    "seen": 14
    },
    "Phys.org": {
     "posted": 1
+   },
+   "Naked Science": {
+    "seen": 1
    }
   }
  },
