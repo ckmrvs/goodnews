@@ -6671,7 +6671,36 @@
   "https://www.sports.ru/figure-skating/1117502312-trusova-o-travme-kolena-bylo-normalno-do-momenta-poka-ya-ne-nachala-vk.html",
   "https://tass.ru/sport/28455145",
   "https://lenta.ru/news/2026/12/25/sudba-13-go-rebenka-ilona-maska-reshena/",
-  "https://timesofindia.indiatimes.com/sports/cricket/news/after-30-wickets-in-three-odis-india-coach-has-a-new-demand-from-bowlers/articleshow/137040346.cms"
+  "https://timesofindia.indiatimes.com/sports/cricket/news/after-30-wickets-in-three-odis-india-coach-has-a-new-demand-from-bowlers/articleshow/137040346.cms",
+  "https://tass.ru/proisshestviya/28455173",
+  "https://tass.ru/obschestvo/28455167",
+  "https://tass.ru/politika/28455153",
+  "https://www.sports.ru/biathlon/1117502625-vrach-sbornoj-rossii-po-biatlonu-olesya-pavlova-skonchalas-v-46-let.html",
+  "https://mymodernmet.com/?p=861531",
+  "https://www.sports.ru/basketball/1117502679-naggets-ne-vystavlyali-dzhamala-myurreya-na-rynok-obmenov-i-ne-provodi.html",
+  "https://www.dw.com/en/sudan-army-says-it-repelled-alleged-rsf-attacks-from-ethiopia/a-80296295?maca=en-rss-en-all-1573-rdf",
+  "https://www.abc.net.au/news/2026-12-26/books-to-read-this-summer-dee-salmin-lisa-millar/107511860",
+  "https://lenta.ru/news/2026/12/25/v-sochi-zafiksirovali-rekord/",
+  "https://tass.ru/obschestvo/28455169",
+  "https://timesofindia.indiatimes.com/defence/news/its-official-bharat-forge-led-consortium-confirms-it-has-won-rs-15k-cr-amca-project-will-form-new-co/articleshow/137046888.cms",
+  "https://www.sports.ru/skiing/1117502676-legkov-o-tur-de-ski-terenteva-sposobna-bitsya-za-pobedu-korostelev-moz.html",
+  "https://www.abc.net.au/news/2026-12-26/abc-5050-quiz/107475982",
+  "https://lenta.ru/news/2026/12/25/putin-podderzhal-kamchatskih-rybakov/",
+  "https://tass.ru/sport/28455137",
+  "https://timesofindia.indiatimes.com/world/us/bing-crosbys-family-collection-sold-at-sothebys-for-6-7-million-led-by-a-1-2-million-hunting-painting-while-the-coat-his-wife-kathryn-wore-on-his-1966-christmas-tv-show-went-for-nearly-double-its-estimate/articleshow/137010464.cms",
+  "https://www.sports.ru/football/1117502689-kilmarnok-rejndzhers-vo-skolko-i-gde-smotret-translyacziyu-matcha-vyss.html",
+  "https://lenta.ru/news/2026/12/25/v-rossiyskom-gorode-poyavilsya-marshrut-po-ischeznuvshim-istoricheskim-mestam/",
+  "https://tass.ru/obschestvo/28455111",
+  "https://timesofindia.indiatimes.com/world/us/woman-blinded-another-assaulted-at-new-york-subway-after-bleach-powder-attack-video/articleshow/137043914.cms",
+  "https://www.sports.ru/boxing/1117502677-aleksandr-povetkin-i-aleksandr-emelyanenko-provedut-vystavochnyj-poedi.html",
+  "https://lenta.ru/news/2026/12/25/dzhennifer-lopes-v-byustgaltere-voshitila-fanatov-figuroy-na-stsene/",
+  "https://tass.ru/obschestvo/28455115",
+  "https://timesofindia.indiatimes.com/city/shimla/white-christmas-in-manali-as-rain-and-snowfall-shut-172-roads-across-himachal-orange-alert-warns-of-more-snow/articleshow/137035623.cms",
+  "https://www.sports.ru/hockey/1117502648-gordon-propustil-press-konferencziyu-posle-pobedy-traktora-nad-barysom.html",
+  "https://lenta.ru/news/2026/12/25/zaharova-rasskazala-o-shantazhe-zapada-kievom/",
+  "https://tass.ru/obschestvo/28454923",
+  "https://timesofindia.indiatimes.com/city/varanasi/3-weddings-3-husbands-proposed-fourth-marriage-up-womans-marriage-fraud-rocks-bhadohi/articleshow/137033937.cms",
+  "https://www.sports.ru/football/1117502640-sud-otkazal-zenitu-v-areste-deneg-organizatorov-konczerta-kane-uesta-k.html"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -7073,7 +7102,8 @@
   "9c4c076d8353770d",
   "098c4ad599c2a5a0",
   "ad4de32e184a99f9",
-  "953592ddb9719983"
+  "953592ddb9719983",
+  "e2679490ad3ebef5"
  ],
  "published": [
   {
@@ -10103,6 +10133,15 @@
    "score": 9.0,
    "category": "животные",
    "at": "2026-12-25T17:31:39+00:00"
+  },
+  {
+   "title": "Создан зонд для исследования недр по мотивам Дюны",
+   "post": "Инженеры создали самозаглубляющийся зонд, принцип движения которого подсмотрели у песчаных червей из «Дюны». Такая технология поможет в исследовании недр Земли и морского дна, позволяя технике эффективно перемещаться под поверхностью.",
+   "link": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
+   "source": "Space.com",
+   "score": 8.0,
+   "category": "технологии",
+   "at": "2026-12-25T18:01:57+00:00"
   }
  ],
  "published_roots": [
@@ -13366,27 +13405,31 @@
    "подс",
    "смол",
    "спас"
+  ],
+  [
+   "моти",
+   "созд"
   ]
  ],
- "last_category": "животные",
+ "last_category": "технологии",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
-  "My Modern Met": "2026-12-25T11:16:18+00:00",
+  "My Modern Met": "2026-12-25T18:01:50+00:00",
   "The Art Newspaper": "2026-12-24T20:46:28+00:00",
   "Mongabay": "2026-12-25T15:16:23+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T17:31:33+00:00",
-  "Лента.ру": "2026-12-25T17:31:33+00:00",
+  "ТАСС": "2026-12-25T18:01:50+00:00",
+  "Лента.ру": "2026-12-25T18:01:50+00:00",
   "Hi-Tech Mail": "2026-12-25T17:02:02+00:00",
-  "Спортс.ру": "2026-12-25T17:31:33+00:00",
+  "Спортс.ру": "2026-12-25T18:01:50+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-25T17:31:33+00:00",
-  "Times of India": "2026-12-25T17:31:33+00:00",
+  "Times of India": "2026-12-25T18:01:50+00:00",
   "Phys.org": "2026-12-25T17:31:33+00:00",
   "Medical Xpress": "2026-12-25T15:16:23+00:00",
   "Naked Science": "2026-12-25T15:16:23+00:00",
@@ -13394,11 +13437,11 @@
   "BBC": "2026-12-25T16:31:35+00:00",
   "BBC Наука": "2026-12-25T13:46:57+00:00",
   "Al Jazeera": "2026-12-25T16:31:35+00:00",
-  "Deutsche Welle": "2026-12-25T15:16:23+00:00",
+  "Deutsche Welle": "2026-12-25T18:01:50+00:00",
   "BBC Sport": "2026-12-25T15:16:23+00:00",
   "N+1": "2026-12-25T17:31:33+00:00",
   "CBC": "2026-12-25T15:16:23+00:00",
-  "ABC Australia": "2026-12-25T15:16:23+00:00",
+  "ABC Australia": "2026-12-25T18:01:50+00:00",
   "The Japan Times": "2026-12-25T09:16:57+00:00",
   "Africanews": "2026-12-25T17:02:02+00:00",
   "Science Daily": "2026-12-25T15:46:34+00:00",
@@ -13862,17 +13905,17 @@
     "posted": 5
    },
    "Times of India": {
-    "seen": 142,
+    "seen": 147,
     "good": 28,
     "posted": 2
    },
    "ТАСС": {
-    "seen": 173,
+    "seen": 178,
     "posted": 5,
-    "good": 29
+    "good": 31
    },
    "Лента.ру": {
-    "seen": 158,
+    "seen": 163,
     "posted": 3,
     "good": 4
    },
@@ -13882,7 +13925,7 @@
     "good": 2
    },
    "Deutsche Welle": {
-    "seen": 13
+    "seen": 14
    },
    "Al Jazeera": {
     "seen": 48,
@@ -13890,7 +13933,7 @@
     "posted": 1
    },
    "ABC Australia": {
-    "seen": 14
+    "seen": 16
    },
    "Mongabay": {
     "posted": 4,
@@ -13898,7 +13941,7 @@
     "good": 5
    },
    "Спортс.ру": {
-    "seen": 131,
+    "seen": 137,
     "posted": 4,
     "good": 8
    },
@@ -13932,7 +13975,8 @@
    },
    "My Modern Met": {
     "posted": 1,
-    "seen": 1
+    "seen": 2,
+    "good": 1
    },
    "Africanews": {
     "seen": 12,
@@ -13955,7 +13999,7 @@
    },
    "Space.com": {
     "seen": 6,
-    "posted": 1,
+    "posted": 2,
     "good": 2
    },
    "CBC": {

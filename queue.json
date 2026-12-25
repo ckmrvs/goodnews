@@ -793,30 +793,6 @@
   "joy": 7
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=245208",
-  "title": "Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 in PA",
-  "title_ru": "Анонимы жертвуют золотые монеты на благотворительность",
-  "post": "Неизвестные благотворители продолжают традицию анонимных пожертвований в пользу Армии спасения. В этом году в рождественские корзины для сбора средств в США опустили золотые монеты стоимостью в тысячи долларов.",
-  "summary": "With the price of gold up 50% since 2024, this year’s tradition of anonymously dropping gold coins into Salvation Army kettles is particularly inspiring. Volunteers with the Army at a kettle outside a Hobby Lobby in Cranberry Township, Pennsylvania, noticed that someone dropped a gold Liberty coin inside. Worth $10 when it was minted, its […] The post Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 in PA appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "38dc7faa9bf0c295",
-  "roots": [
-   "анон",
-   "благ",
-   "жерт",
-   "золо",
-   "моне"
-  ],
-  "queued_at": "2026-12-22T17:47:34+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "news717244854",
   "title": "Manufactured sponge traps microplastics and uses sunlight to clean them for recycling",
   "title_ru": "Создана губка, очищающая воду от микропластика",
@@ -2557,27 +2533,6 @@
   "joy": 7
  },
  {
-  "id": "d2ePbDaL5FVJCJA7vrwAQB",
-  "title": "Scientists make Dune sandworms a reality for underground and undersea exploration",
-  "title_ru": "Создан зонд для исследования недр по мотивам Дюны",
-  "post": "Инженеры создали самозаглубляющийся зонд, принцип движения которого подсмотрели у песчаных червей из «Дюны». Такая технология поможет в исследовании недр Земли и морского дна, позволяя технике эффективно перемещаться под поверхностью.",
-  "summary": "A self-burrowing probe inspired by the movement of sandworms from “Dune” could offer a new way to investigate what lies beneath Earth's surface.",
-  "image": "https://cdn.mos.cms.futurecdn.net/eynSQX5LdHNqZaiahkmfhL-1920-80.jpg",
-  "link": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
-  "source": "Space.com",
-  "lang": "en",
-  "category": "технологии",
-  "score": 8.0,
-  "fingerprint": "e2679490ad3ebef5",
-  "roots": [
-   "моти",
-   "созд"
-  ],
-  "queued_at": "2026-12-25T17:31:33+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://nplus1.ru/news/2026/12/25/mole-ascending-and-descending-downpipes",
   "title": "Крот преодолел шесть метров по вертикальным водосточным трубам",
   "title_ru": "Крот совершил необычное восхождение по трубам",
@@ -2599,5 +2554,57 @@
   "queued_at": "2026-12-25T17:31:33+00:00",
   "checked": true,
   "joy": 8
+ },
+ {
+  "id": "https://mymodernmet.com/?p=861531",
+  "title": "Elephant Rescue Center in Thailand Provides a Caring Home To Injured and Senior Animals",
+  "title_ru": "Центр спасения слонов в Таиланде стал домом для пожилых и раненых животных",
+  "post": "В Таиланде работает центр реабилитации, где дают приют пожилым и пострадавшим слонам. Его основательница с детства была связана с этими животными и посвятила жизнь созданию безопасного места для тех, кто нуждается в помощи и заботе после тяжелой судьбы.",
+  "summary": "Elephant Rescue Center in Thailand Provides a Caring Home To Injured and Senior Animals When Saengduean “Lek” Chailert was a child, her grandfather, a traditional healer, was gifted an elephant. Named Thong Kham, she grew to love and care for the animal deeply. This bond made her realize not all elephants had the same luck in her native Thailand, particularly those in the tourism industry, which are often exploited […]",
+  "image": "",
+  "link": "https://mymodernmet.com/elephant-nature-park/",
+  "source": "My Modern Met",
+  "lang": "en",
+  "category": "животные",
+  "score": 9.0,
+  "fingerprint": "a9dd290f8b897ff6",
+  "roots": [
+   "домо",
+   "живо",
+   "пожи",
+   "ране",
+   "слон",
+   "спас",
+   "таил",
+   "цент"
+  ],
+  "queued_at": "2026-12-25T18:01:50+00:00",
+  "checked": true,
+  "joy": 9
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28454923",
+  "title": "Норильчане за восемь часов собрали 1,5 млн рублей на помощь жителям Дудинки",
+  "title_ru": "Норильчане собрали 1,5 млн рублей для пострадавших от аварии в Дудинке",
+  "post": "Жители Норильска всего за восемь часов собрали 1,5 миллиона рублей для помощи соседям из Дудинки, пострадавшим от коммунальной аварии в сильные морозы. Собранные средства направят на поддержку семей, оставшихся без тепла и света.",
+  "summary": "Коммунальная авария произошла в Дудинке в ночь на 22 декабря в морозы до 24 градусов, были отключены теплоснабжение и электричество",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28454923",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "71791b451e13f6c8",
+  "roots": [
+   "авар",
+   "дуди",
+   "нори",
+   "пост",
+   "рубл",
+   "собр"
+  ],
+  "queued_at": "2026-12-25T18:01:50+00:00",
+  "checked": true,
+  "joy": 9
  }
 ]
