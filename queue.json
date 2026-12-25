@@ -125,30 +125,6 @@
   "joy": 7
  },
  {
-  "id": "news717171302",
-  "title": "Blood markers point to a new way to assess pulmonary hypertension risk",
-  "title_ru": "Новый метод ранней диагностики легочной гипертензии",
-  "post": "Бразильские исследователи обнаружили десять белков в крови, которые могут указывать на риск развития легочной гипертензии еще до появления симптомов. Это открытие позволит создать более простой и доступный тест для раннего выявления болезни.",
-  "summary": "A set of 10 proteins present in the blood could help identify people at greater risk of developing pulmonary hypertension even before the disease manifests itself. The discovery, led by Brazilian researchers, paves the way for the development of a less invasive test focused on early detection, in addition to revealing biological mechanisms that could lead to new treatments.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/blood-markers-point-to.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-blood-markers-pulmonary-hypertension.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "2214f9b16c96793c",
-  "roots": [
-   "гипе",
-   "диаг",
-   "лего",
-   "мето",
-   "ранн"
-  ],
-  "queued_at": "2026-12-22T21:02:00+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "1cb5389303c3857d9df59ad313d13756",
   "title": "Claude придумала бургер, который не разваливается",
   "title_ru": "ИИ нашел способ сделать идеальный бургер",
@@ -637,56 +613,6 @@
    "спас"
   ],
   "queued_at": "2026-12-22T21:31:52+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
-  "id": "https://www.abc.net.au/news/2026-12-23/grassroots-men-support-group-health-drug-alcohol-rehab-kakadu/107521274",
-  "title": "Remote NT support group helps locals 'learn to become better men'",
-  "title_ru": "Группа поддержки помогает мужчинам справляться с жизненными трудностями",
-  "post": "В национальном парке Какаду работает группа поддержки для мужчин, где они могут открыто обсуждать личные проблемы. Проект помогает бороться с домашним насилием и зависимостями, создавая безопасное пространство для общения.",
-  "summary": "A men's support group in Kakadu National Park is helping tackle issues like domestic violence and substance abuse by offering blokes a safe space to connect.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/883e7c43d3af2515fb53ff5f0caa7593?impolicy=wcms_crop_resize&cropH=2592&cropW=4608&xPos=0&yPos=477&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2026-12-23/grassroots-men-support-group-health-drug-alcohol-rehab-kakadu/107521274",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "28c09b69c2583498",
-  "roots": [
-   "груп",
-   "жизн",
-   "мужч",
-   "подд",
-   "помо",
-   "спра",
-   "труд"
-  ],
-  "queued_at": "2026-12-22T21:02:00+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
-  "id": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf",
-  "title": "Christmas comes early for Spain's El Gordo lottery winners",
-  "title_ru": "Испания отпраздновала итоги рождественской лотереи",
-  "post": "В Испании подвели итоги традиционной рождественской лотереи, распределив почти 2,9 миллиарда евро между победителями. Празднование стало одним из самых ярких событий года, объединившим тысячи людей по всей стране.",
-  "summary": "Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in prizes, with extravagant celebrations marking one of the country’s most cherished festive traditions.",
-  "image": "",
-  "link": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf",
-  "source": "Deutsche Welle",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "fbb2881e6d78c346",
-  "roots": [
-   "испа",
-   "итог",
-   "лоте",
-   "отпр",
-   "рожд"
-  ],
-  "queued_at": "2026-12-22T21:02:00+00:00",
   "checked": true,
   "joy": 8
  },
@@ -2165,31 +2091,6 @@
   "joy": 7
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/meet-aadya-goel-17-year-old-who-received-a-stuffed-toy-from-a-stranger-during-a-hospital-stay-at-8-her-nonprofit-has-now-sent-over-15000-cards-and-5000-care-packages-to-children-across-five-countries/articleshow/137043026.cms",
-  "title": "US teen got a toy in hospital at 8; her charity has sent 5,000 care packages",
-  "title_ru": "Бывшая пациентка основала фонд помощи детям в больницах",
-  "post": "Девушка, получившая игрушку в больнице в 8 лет, основала благотворительный фонд. С тех пор организация отправила уже 5000 наборов поддержки детям, проходящим лечение в стационарах.",
-  "summary": "",
-  "image": "https://static.toiimg.com/photo/msid-137043140,imgsize-925593.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/meet-aadya-goel-17-year-old-who-received-a-stuffed-toy-from-a-stranger-during-a-hospital-stay-at-8-her-nonprofit-has-now-sent-over-15000-cards-and-5000-care-packages-to-children-across-five-countries/articleshow/137043026.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "5e40a8170ea6be15",
-  "roots": [
-   "боль",
-   "бывш",
-   "детя",
-   "осно",
-   "паци",
-   "помо"
-  ],
-  "queued_at": "2026-12-25T17:02:02+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://www.sports.ru/betting/industry/1117500241-v-luzhnikax-startoval-blagotvoritelnyj-proekt-privodi-mechty-v-dvizhen.html",
   "title": "В Лужниках стартовал благотворительный проект «Приводи мечты в движение»",
   "title_ru": "В Лужниках стартовал благотворительный проект",
@@ -2286,32 +2187,6 @@
   "queued_at": "2026-12-25T18:01:50+00:00",
   "checked": true,
   "joy": 9
- },
- {
-  "id": "https://mymodernmet.com/?p=863824",
-  "title": "Hero Saves Unconscious Man From Oncoming Train in an Amazing Split-Second Rescue",
-  "title_ru": "Герой спас человека, потерявшего сознание на путях перед поездом",
-  "post": "Мужчина потерял сознание прямо на железнодорожных путях, когда к нему приближался поезд. Прохожий успел среагировать за секунду до столкновения и оттащил пострадавшего в безопасное место, предотвратив трагедию.",
-  "summary": "Hero Saves Unconscious Man From Oncoming Train in an Amazing Split-Second Rescue A heroic rescue that seems out of a movie took place in Da Nang, Vietnam. A 62-year-old man named Nguyen Dinh Dinh was riding his motorcycle when a railway crossing barrier struck him in the neck, knocking him unconscious. While his motorcycle flew off, he landed exactly on the tracks as a 12-car-train approached at […]",
-  "image": "",
-  "link": "https://mymodernmet.com/vietnam-train-track-rescue/",
-  "source": "My Modern Met",
-  "lang": "en",
-  "category": "общество",
-  "score": 10.0,
-  "fingerprint": "0e50f56928d70b21",
-  "roots": [
-   "геро",
-   "пере",
-   "поез",
-   "поте",
-   "путя",
-   "созн",
-   "чело"
-  ],
-  "queued_at": "2026-12-25T18:46:14+00:00",
-  "checked": true,
-  "joy": 10
  },
  {
   "id": "https://lenta.ru/news/2026/12/25/v-rossiyskom-regione-nashli-treh-propavshih-podrostkov/",
@@ -2506,6 +2381,51 @@
    "созд"
   ],
   "queued_at": "2026-12-25T20:46:19+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/science/wildlife/baby-loggerhead-turtle-found-covered-in-algae-far-from-its-natural-habitat-a-volunteer-drove-1400-kilometres-to-give-it-a-second-chance/articleshow/137033261.cms",
+  "title": "Volunteer drives 1,400km to help save a stranded baby loggerhead turtle",
+  "title_ru": "Волонтер проехал 1400 км ради спасения черепахи",
+  "post": "Волонтер проехал 1400 километров, чтобы спасти детеныша логгерхеда, застрявшего на берегу. Сейчас черепахе оказывают необходимую помощь.",
+  "summary": "",
+  "image": "https://static.toiimg.com/photo/msid-137033346,imgsize-1561723.cms",
+  "link": "https://timesofindia.indiatimes.com/science/wildlife/baby-loggerhead-turtle-found-covered-in-algae-far-from-its-natural-habitat-a-volunteer-drove-1400-kilometres-to-give-it-a-second-chance/articleshow/137033261.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "животные",
+  "score": 9.0,
+  "fingerprint": "6ef4755f891f07c8",
+  "roots": [
+   "воло",
+   "прое",
+   "спас"
+  ],
+  "queued_at": "2026-12-25T21:16:15+00:00",
+  "checked": true,
+  "joy": 9
+ },
+ {
+  "id": "https://www.sports.ru/basketball/1117503509-vse-rabotniki-cryptocom-arena-poluchili-otkrytku-i-podarochnuyu-kartu-.html",
+  "title": "«Очень ценю вашу работу». Все сотрудники Cryptocom Arena получили открытки и подарочные карты на 100 долларов от Луки Дончича",
+  "title_ru": "Лука Дончич подарил сотрудникам арены по 100 долларов",
+  "post": "Баскетболист Лука Дончич поздравил всех сотрудников арены Cryptocom с праздниками. Каждый работник получил открытку и подарочную карту на 100 долларов в знак признательности за их труд.",
+  "summary": "Разыгрывающий «Лейкерс» Лука Дончич не смог принять участие в праздничном матче, но поздравил с Рождеством всех сотрудников Cryptocom Arena. Каждый получил открытку и подарочную карту на 100 долларов. «Спасибо, что делаете нашу домашнюю арену особенной. На Рождество и в каждый другой день. Знаю, что вы сейчас здесь, вместо того, чтобы проводить время с семьей. Хочу, чтобы вы знали, что я это очень ценю. Надеюсь, вы проведете праздник с удовольствием рядом со своими близкими, а 2027 год окажется замечательным», – написал Дончич.",
+  "image": "",
+  "link": "https://www.sports.ru/basketball/1117503509-vse-rabotniki-cryptocom-arena-poluchili-otkrytku-i-podarochnuyu-kartu-.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "5de68751dd1380d1",
+  "roots": [
+   "арен",
+   "долл",
+   "донч",
+   "пода"
+  ],
+  "queued_at": "2026-12-25T21:16:15+00:00",
   "checked": true,
   "joy": 8
  }

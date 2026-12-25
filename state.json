@@ -6837,7 +6837,34 @@
   "https://www.sports.ru/basketball/1117503413-viktor-vembanyama-stal-5-m-igrokom-v-istorii-nba-nabravshim-40-i-bolee.html",
   "fbb5da87a85dec52e176e3a49681479e",
   "https://tass.ru/politika/28455211",
-  "https://timesofindia.indiatimes.com/etimes/trending/russian-humanoid-robot-drops-shovel-and-walks-away-from-snow-clearing-job-as-freezing-temperatures-take-a-toll-netizens-ask-its-hard-out-being-human-aint-it-johnny/articleshow/137011584.cms"
+  "https://timesofindia.indiatimes.com/etimes/trending/russian-humanoid-robot-drops-shovel-and-walks-away-from-snow-clearing-job-as-freezing-temperatures-take-a-toll-netizens-ask-its-hard-out-being-human-aint-it-johnny/articleshow/137011584.cms",
+  "https://lenta.ru/news/2026/12/25/stalo-izvestno-o-massovom-domogatelstve-do-zhenschin-v-vsu/",
+  "61b2b0e0-0093-11f2-9e56-210df3103040",
+  "https://www.sports.ru/boxing/1117449545-aca-211-shlemenko-emeev-vartanyan-shurkevich-reznikov-gadzhiev-i-drugi.html",
+  "https://www.abc.net.au/news/2026-12-26/brisbane-story-bridge-closure-alternatives-tolls/107523736",
+  "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf",
+  "https://timesofindia.indiatimes.com/science/wildlife/baby-loggerhead-turtle-found-covered-in-algae-far-from-its-natural-habitat-a-volunteer-drove-1400-kilometres-to-give-it-a-second-chance/articleshow/137033261.cms",
+  "https://tass.ru/obschestvo/28455307",
+  "https://lenta.ru/news/2026/12/26/26-dekabrya-kakoy-prazdnik-otmechayut-v-rossii-i-mire/",
+  "https://www.aljazeera.com/?t=1798230811",
+  "https://www.sports.ru/boxing/1117503518-eduard-vartanyan-pobedil-alberta-tumenova-i-stal-chempionom-asa-v-polu.html",
+  "https://www.abc.net.au/news/2026-12-26/nbl-advertising-stickers-gaining-unwanted-attention/107537584",
+  "https://timesofindia.indiatimes.com/india/neet-pg-merit-based-entry-on-table-amid-20k-vacancies/articleshow/137048911.cms",
+  "https://tass.ru/sport/28455305",
+  "https://lenta.ru/news/2026/12/25/na-ukraine-zahoteli-mobilizovat-uchiteley/",
+  "https://www.aljazeera.com/?t=1798231757",
+  "https://www.sports.ru/chess/1117503472-chempionat-mira-po-rapidu-2026-nepomnyashhij-karlsen-nimann-dubov-murz.html",
+  "https://www.abc.net.au/news/2026-12-26/sa-mali-eoy-analysis/107535128",
+  "https://tass.ru/armiya-i-opk/28455301",
+  "https://lenta.ru/news/2026/12/25/nevrolog-rasskazal-o-posledstviyah-pri-sboe-rezhima-sna-v-prazdniki/",
+  "https://www.sports.ru/football/1117503619-aleksandr-dyukov-v-afk-govorili-chto-budut-rady-nas-videt-v-2022-m-vop.html",
+  "https://tass.ru/armiya-i-opk/28455299",
+  "https://lenta.ru/news/2026/12/25/sobchak-zadala-gostie-intervyu-vopros-ob-intimnyh-fotografiyah-i-smutilas-iz-za-otveta/",
+  "https://www.sports.ru/basketball/1117503509-vse-rabotniki-cryptocom-arena-poluchili-otkrytku-i-podarochnuyu-kartu-.html",
+  "https://tass.ru/armiya-i-opk/28452837",
+  "https://lenta.ru/news/2026/12/25/neyroset-rasshifrovala-shifr-1870-h-i-ukazala-koordinaty-poterya/",
+  "https://www.sports.ru/chess/1117503574-chempionat-mira-po-rapidu-2026-zhen.html",
+  "https://tass.ru/politika/28455209"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -7245,7 +7272,8 @@
   "b63ed35df316b1fe",
   "b8e91af543343826",
   "d1778101c8f70f0f",
-  "9243f9c533cf9df9"
+  "9243f9c533cf9df9",
+  "0e50f56928d70b21"
  ],
  "published": [
   {
@@ -10329,6 +10357,15 @@
    "score": 7.0,
    "category": "наука",
    "at": "2026-12-25T20:46:25+00:00"
+  },
+  {
+   "title": "Герой спас человека, потерявшего сознание на путях перед поездом",
+   "post": "Мужчина потерял сознание прямо на железнодорожных путях, когда к нему приближался поезд. Прохожий успел среагировать за секунду до столкновения и оттащил пострадавшего в безопасное место, предотвратив трагедию.",
+   "link": "https://mymodernmet.com/vietnam-train-track-rescue/",
+   "source": "My Modern Met",
+   "score": 10.0,
+   "category": "общество",
+   "at": "2026-12-25T21:17:20+00:00"
   }
  ],
  "published_roots": [
@@ -13629,9 +13666,18 @@
    "зрач",
    "кошк",
    "объя"
+  ],
+  [
+   "геро",
+   "пере",
+   "поез",
+   "поте",
+   "путя",
+   "созн",
+   "чело"
   ]
  ],
- "last_category": "наука",
+ "last_category": "общество",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T20:16:20+00:00",
@@ -13641,27 +13687,27 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T20:46:19+00:00",
-  "Лента.ру": "2026-12-25T20:46:19+00:00",
+  "ТАСС": "2026-12-25T21:16:15+00:00",
+  "Лента.ру": "2026-12-25T21:16:15+00:00",
   "Hi-Tech Mail": "2026-12-25T20:46:19+00:00",
-  "Спортс.ру": "2026-12-25T20:46:19+00:00",
+  "Спортс.ру": "2026-12-25T21:16:15+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-25T20:46:19+00:00",
-  "Times of India": "2026-12-25T20:46:19+00:00",
+  "Times of India": "2026-12-25T21:16:15+00:00",
   "Phys.org": "2026-12-25T20:46:19+00:00",
   "Medical Xpress": "2026-12-25T18:46:14+00:00",
   "Naked Science": "2026-12-25T15:16:23+00:00",
   "Good News Network": "2026-12-25T19:16:12+00:00",
   "BBC": "2026-12-25T20:46:19+00:00",
   "BBC Наука": "2026-12-25T13:46:57+00:00",
-  "Al Jazeera": "2026-12-25T20:46:19+00:00",
-  "Deutsche Welle": "2026-12-25T20:16:20+00:00",
+  "Al Jazeera": "2026-12-25T21:16:15+00:00",
+  "Deutsche Welle": "2026-12-25T21:16:15+00:00",
   "BBC Sport": "2026-12-25T15:16:23+00:00",
   "N+1": "2026-12-25T17:31:33+00:00",
   "CBC": "2026-12-25T15:16:23+00:00",
-  "ABC Australia": "2026-12-25T20:16:20+00:00",
+  "ABC Australia": "2026-12-25T21:16:15+00:00",
   "The Japan Times": "2026-12-25T09:16:57+00:00",
   "Africanews": "2026-12-25T20:46:19+00:00",
   "Science Daily": "2026-12-25T15:46:34+00:00",
@@ -14125,17 +14171,17 @@
     "posted": 5
    },
    "Times of India": {
-    "seen": 162,
-    "good": 32,
+    "seen": 164,
+    "good": 33,
     "posted": 2
    },
    "ТАСС": {
-    "seen": 204,
+    "seen": 210,
     "posted": 5,
     "good": 36
    },
    "Лента.ру": {
-    "seen": 186,
+    "seen": 191,
     "posted": 3,
     "good": 5
    },
@@ -14145,15 +14191,15 @@
     "good": 2
    },
    "Deutsche Welle": {
-    "seen": 17
+    "seen": 18
    },
    "Al Jazeera": {
-    "seen": 58,
-    "good": 3,
+    "seen": 60,
+    "good": 4,
     "posted": 1
    },
    "ABC Australia": {
-    "seen": 25,
+    "seen": 28,
     "good": 1
    },
    "Mongabay": {
@@ -14162,9 +14208,9 @@
     "good": 5
    },
    "Спортс.ру": {
-    "seen": 163,
+    "seen": 169,
     "posted": 5,
-    "good": 8
+    "good": 9
    },
    "The Japan Times": {
     "seen": 28
@@ -14195,7 +14241,7 @@
     "seen": 1
    },
    "My Modern Met": {
-    "posted": 1,
+    "posted": 2,
     "seen": 4,
     "good": 2
    },
