@@ -149,57 +149,6 @@
   "joy": 7
  },
  {
-  "id": "news717167461",
-  "title": "Liquid biopsy predicts cancer progression months before imaging tests",
-  "title_ru": "Анализ крови научились предсказывать развитие рака за месяцы до появления симптомов",
-  "post": "Новый метод анализа крови позволяет выявить признаки прогрессирования рака легких и груди за несколько месяцев до того, как изменения станут видны на снимках. Это дает врачам ценное время для корректировки терапии.",
-  "summary": "A blood test known as a liquid biopsy can identify signs of resistance to treatment for metastatic lung and breast cancer months before disease progression appears on imaging tests. In patients with lung cancer, this early warning came about five months in advance. In breast cancer cases, detection occurred up to nine months in advance. The results come from a study conducted at Hospital Sírio-Libanês in São Paulo, Brazil, and published in Cancer Medicine.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/liquid-biopsy-predicts.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-liquid-biopsy-cancer-months-imaging.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "f43612a2ba7817c3",
-  "roots": [
-   "анал",
-   "кров",
-   "меся",
-   "науч",
-   "появ",
-   "пред",
-   "разв",
-   "симп"
-  ],
-  "queued_at": "2026-12-22T20:01:45+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
-  "id": "news717167281",
-  "title": "Targeted treatment of 'unsuitable' donor livers: Active substance improves organ function prior to transplantation",
-  "title_ru": "Ученые научились восстанавливать донорские органы перед пересадкой",
-  "post": "Ученые из Вены разработали метод восстановления донорских печени, которые ранее считались непригодными для пересадки. Специальная терапия улучшает функции органа, что дает шанс пациентам, ожидающим трансплантацию.",
-  "summary": "The demand for donor organs is high; around 1 in 5 patients dies while waiting for a liver transplant. The results of a study by a research team at MedUni Vienna now open up new prospects: Donor livers that are initially classified as unsuitable for transplantation following an examination outside the body could have their function improved through targeted treatment with the active substance norucholic acid. The research is published in the journal eBioMedicine.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/targeted-treatment-of-1.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-treatment-unsuitable-donor-livers-substance.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 9.0,
-  "fingerprint": "55d85119995144b8",
-  "roots": [
-   "восс",
-   "доно",
-   "науч",
-   "орга",
-   "пере"
-  ],
-  "queued_at": "2026-12-22T20:01:45+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "1cb5389303c3857d9df59ad313d13756",
   "title": "Claude придумала бургер, который не разваливается",
   "title_ru": "ИИ нашел способ сделать идеальный бургер",
@@ -2267,30 +2216,6 @@
   "joy": 7
  },
  {
-  "id": "BpNZLCBEFBFYkMEaKxNc56",
-  "title": "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video)",
-  "title_ru": "Астронавты МКС поздравили землян с Рождеством с орбиты",
-  "post": "Экипаж МКС записал видеообращение, поздравив жителей Земли с Рождеством. Несмотря на то, что астронавты проводят праздники вдали от своих семей и планеты, они постарались создать атмосферу уюта и передать теплые пожелания всем людям.",
-  "summary": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
-  "image": "https://cdn.mos.cms.futurecdn.net/wYqcmDDXyy2ZHiPtCaN7EW-1920-80.png",
-  "link": "https://www.space.com/space-exploration/international-space-station/astronauts-beam-christmas-cheer-to-the-people-of-earth-ive-spent-christmas-away-a-lot-before-but-never-away-from-the-planet-video",
-  "source": "Space.com",
-  "lang": "en",
-  "category": "космос",
-  "score": 8.0,
-  "fingerprint": "d1778101c8f70f0f",
-  "roots": [
-   "астр",
-   "земл",
-   "орби",
-   "позд",
-   "рожд"
-  ],
-  "queued_at": "2026-12-25T16:31:35+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/us/meet-aadya-goel-17-year-old-who-received-a-stuffed-toy-from-a-stranger-during-a-hospital-stay-at-8-her-nonprofit-has-now-sent-over-15000-cards-and-5000-care-packages-to-children-across-five-countries/articleshow/137043026.cms",
   "title": "US teen got a toy in hospital at 8; her charity has sent 5,000 care packages",
   "title_ru": "Бывшая пациентка основала фонд помощи детям в больницах",
@@ -2586,27 +2511,28 @@
   "joy": 9
  },
  {
-  "id": "https://tass.ru/kultura/28455235",
-  "title": "Во Владимире открылась выставка с картиной Сандро Боттичелли",
-  "title_ru": "Во Владимире выставили картину Сандро Боттичелли",
-  "post": "Полотно великого мастера представили в музейном центре «Палаты». Посетители могут увидеть работу художника вживую.",
-  "summary": "Церемония состоялась в музейном центре \"Палаты\"",
+  "id": "https://tass.ru/obschestvo/28455273",
+  "title": "В Северной Осетии построили коттеджный поселок для семей сотрудников агропредприятия",
+  "title_ru": "В Северной Осетии построили поселок для семей сотрудников агропредприятия",
+  "post": "На территории комплекса возвели 31 индивидуальный жилой дом. Проект реализовали для обеспечения работников комфортными условиями проживания.",
+  "summary": "На его территории возведен 31 индивидуальный жилой дом",
   "image": "",
-  "link": "https://tass.ru/kultura/28455235",
+  "link": "https://tass.ru/obschestvo/28455273",
   "source": "ТАСС",
   "lang": "ru",
-  "category": "культура",
-  "score": 7.0,
-  "fingerprint": "283d95c1fbe33d38",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "9fdf4b05c0127f8e",
   "roots": [
-   "ботт",
-   "влад",
-   "выст",
-   "карт",
-   "санд"
+   "агро",
+   "осет",
+   "посе",
+   "пост",
+   "севе",
+   "семе"
   ],
-  "queued_at": "2026-12-25T19:46:11+00:00",
+  "queued_at": "2026-12-25T20:16:20+00:00",
   "checked": true,
-  "joy": 7
+  "joy": 8
  }
 ]

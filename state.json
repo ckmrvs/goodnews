@@ -6778,7 +6778,34 @@
   "https://tass.ru/ekonomika/28455267",
   "https://lenta.ru/news/2026/12/26/putin-pozdravil-trampa-s-rozhdestvom/",
   "https://www.sports.ru/basketball/1117499868-chempionat-turczii-baxcheshexir-sygraet-protiv-trabzonspora.html",
-  "https://tass.ru/ekonomika/28455271"
+  "https://tass.ru/ekonomika/28455271",
+  "https://www.abc.net.au/news/2026-12-26/clarence-munyai-sprinter-dies-aged-28/107537544",
+  "https://www.sports.ru/football/1117503171-rasskazov-pro-svoi-slova-posle-34-s-lesterom-v-2021-m-stoilo-molcha-uj.html",
+  "https://mymodernmet.com/?p=863125",
+  "https://www.sports.ru/basketball/1117503291-orlando-mozhet-obmenyat-bankero-vagnera-ili-bleka-sredi-veroyatnyx-cze.html",
+  "https://www.dw.com/en/sudan-s-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf",
+  "https://tass.ru/obschestvo/28455273",
+  "https://www.abc.net.au/news/2026-12-26/aubrey-wodonga-drag-queen-germany-circus-aubrey-wodonga/107511378",
+  "https://lenta.ru/news/2026/12/26/pentagon-prinyal-novuyu-kiberstrategiyu/",
+  "https://www.aljazeera.com/?t=1798227669",
+  "https://timesofindia.indiatimes.com/india/nta-introduces-lifetime-registration-for-its-exams/articleshow/137048881.cms",
+  "https://www.sports.ru/football/1117503296-nyukasl-manchester-siti-vo-skolko-i-gde-smotret-translyacziyu-matcha-p.html",
+  "https://tass.ru/obschestvo/28455201",
+  "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548",
+  "https://lenta.ru/news/2026/12/25/trampu-sdelali-preduprezhdenie-naschet-zelenskogo/",
+  "https://timesofindia.indiatimes.com/india/jee-m-aspirants-who-opt-out-by-dec-28-will-get-80-fee-refund/articleshow/137048873.cms",
+  "https://www.sports.ru/football/1117503252-ferran-dovolen-polozheniem-v-pszh-u-nego-slozhilis-doveritelnye-otnosh.html",
+  "https://tass.ru/mezhdunarodnaya-panorama/28455261",
+  "https://lenta.ru/news/2026/12/25/v-kitae-soobschili-o-kriticheskoy-nehvatke-zapadnyh-istrebiteley-f-16-na-ukraine/",
+  "https://www.sports.ru/hockey/1117503207-grishin-o-26-ak-bars-v-realizaczii-momentov-pokazal-uroven-masterstva-.html",
+  "https://tass.ru/proisshestviya/28455245",
+  "https://lenta.ru/news/2026/12/25/nepredskazuemyy-kaban-na-ulitse-rossiyskogo-goroda-rassmeshil-polzovateley-seti/",
+  "https://www.sports.ru/tennis/1117503192-stefanos-cziczipas-ya-nikogda-ne-igral-radi-deneg.html",
+  "https://tass.ru/kultura/28455229",
+  "https://lenta.ru/news/2026/12/25/v-gosdume-nazvali-glavnuyu-zadachu-briks/",
+  "https://www.sports.ru/basketball/1117503222-dzhordan-klarkson-vernulsya-v-sostav-niks-v-matche-so-spers.html",
+  "https://tass.ru/armiya-i-opk/28455233",
+  "https://lenta.ru/news/2026/12/25/vneshnost-rossiyskogo-blogera-pokorila-zriteley/"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -7184,7 +7211,8 @@
   "e2679490ad3ebef5",
   "39a77f81f8b2bcc7",
   "b63ed35df316b1fe",
-  "b8e91af543343826"
+  "b8e91af543343826",
+  "d1778101c8f70f0f"
  ],
  "published": [
   {
@@ -10250,6 +10278,15 @@
    "score": 9.0,
    "category": "спорт",
    "at": "2026-12-25T19:46:19+00:00"
+  },
+  {
+   "title": "Астронавты МКС поздравили землян с Рождеством с орбиты",
+   "post": "Экипаж МКС записал видеообращение, поздравив жителей Земли с Рождеством. Несмотря на то, что астронавты проводят праздники вдали от своих семей и планеты, они постарались создать атмосферу уюта и передать теплые пожелания всем людям.",
+   "link": "https://www.space.com/space-exploration/international-space-station/astronauts-beam-christmas-cheer-to-the-people-of-earth-ive-spent-christmas-away-a-lot-before-but-never-away-from-the-planet-video",
+   "source": "Space.com",
+   "score": 8.0,
+   "category": "космос",
+   "at": "2026-12-25T20:16:25+00:00"
   }
  ],
  "published_roots": [
@@ -13535,39 +13572,46 @@
    "восс",
    "полу",
    "посл"
+  ],
+  [
+   "астр",
+   "земл",
+   "орби",
+   "позд",
+   "рожд"
   ]
  ],
- "last_category": "спорт",
+ "last_category": "космос",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
-  "My Modern Met": "2026-12-25T18:46:14+00:00",
+  "My Modern Met": "2026-12-25T20:16:20+00:00",
   "The Art Newspaper": "2026-12-24T20:46:28+00:00",
   "Mongabay": "2026-12-25T15:16:23+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T19:46:11+00:00",
-  "Лента.ру": "2026-12-25T19:46:11+00:00",
+  "ТАСС": "2026-12-25T20:16:20+00:00",
+  "Лента.ру": "2026-12-25T20:16:20+00:00",
   "Hi-Tech Mail": "2026-12-25T17:02:02+00:00",
-  "Спортс.ру": "2026-12-25T19:46:11+00:00",
+  "Спортс.ру": "2026-12-25T20:16:20+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-25T17:31:33+00:00",
-  "Times of India": "2026-12-25T19:46:11+00:00",
+  "Times of India": "2026-12-25T20:16:20+00:00",
   "Phys.org": "2026-12-25T17:31:33+00:00",
   "Medical Xpress": "2026-12-25T18:46:14+00:00",
   "Naked Science": "2026-12-25T15:16:23+00:00",
   "Good News Network": "2026-12-25T19:16:12+00:00",
   "BBC": "2026-12-25T16:31:35+00:00",
   "BBC Наука": "2026-12-25T13:46:57+00:00",
-  "Al Jazeera": "2026-12-25T19:46:11+00:00",
-  "Deutsche Welle": "2026-12-25T18:46:14+00:00",
+  "Al Jazeera": "2026-12-25T20:16:20+00:00",
+  "Deutsche Welle": "2026-12-25T20:16:20+00:00",
   "BBC Sport": "2026-12-25T15:16:23+00:00",
   "N+1": "2026-12-25T17:31:33+00:00",
   "CBC": "2026-12-25T15:16:23+00:00",
-  "ABC Australia": "2026-12-25T19:46:11+00:00",
+  "ABC Australia": "2026-12-25T20:16:20+00:00",
   "The Japan Times": "2026-12-25T09:16:57+00:00",
   "Africanews": "2026-12-25T19:16:12+00:00",
   "Science Daily": "2026-12-25T15:46:34+00:00",
@@ -14031,17 +14075,17 @@
     "posted": 5
    },
    "Times of India": {
-    "seen": 156,
+    "seen": 158,
     "good": 31,
     "posted": 2
    },
    "ТАСС": {
-    "seen": 194,
+    "seen": 200,
     "posted": 5,
-    "good": 35
+    "good": 36
    },
    "Лента.ру": {
-    "seen": 177,
+    "seen": 183,
     "posted": 3,
     "good": 5
    },
@@ -14051,15 +14095,15 @@
     "good": 2
    },
    "Deutsche Welle": {
-    "seen": 16
+    "seen": 17
    },
    "Al Jazeera": {
-    "seen": 55,
+    "seen": 56,
     "good": 3,
     "posted": 1
    },
    "ABC Australia": {
-    "seen": 23,
+    "seen": 25,
     "good": 1
    },
    "Mongabay": {
@@ -14068,7 +14112,7 @@
     "good": 5
    },
    "Спортс.ру": {
-    "seen": 153,
+    "seen": 159,
     "posted": 5,
     "good": 8
    },
@@ -14102,7 +14146,7 @@
    },
    "My Modern Met": {
     "posted": 1,
-    "seen": 3,
+    "seen": 4,
     "good": 2
    },
    "Africanews": {
@@ -14126,7 +14170,7 @@
    },
    "Space.com": {
     "seen": 6,
-    "posted": 2,
+    "posted": 3,
     "good": 2
    },
    "CBC": {
