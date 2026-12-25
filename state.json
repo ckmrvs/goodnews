@@ -5826,7 +5826,33 @@
   "https://lenta.ru/news/2026/12/24/nabravshaya-ves-posle-rezkogo-pohudeniya-repersha-lizzo-oblysela/",
   "https://tass.ru/obschestvo/28452393",
   "https://lenta.ru/news/2026/12/24/turistka-ne-vyzhila-iz-za-vrezavshegosya-v-nee-v-indonezii-katera-i-popala-na-video/",
-  "https://tass.ru/obschestvo/28452381"
+  "https://tass.ru/obschestvo/28452381",
+  "https://timesofindia.indiatimes.com/technology/tech-news/larry-ellison-is-ending-the-year-2026-as-the-biggest-loser-among-tech-billionaires-and-reason-is-oracles-over-reliance-on-ai-industrys-poster-boy-sam-altman/articleshow/137030970.cms",
+  "https://www.sports.ru/football/1117498174-pogrebnyak-o-gonke-v-rpl-glavnye-pretendenty-zenit-dinamo-i-krasnodar-.html",
+  "https://tass.ru/ekonomika/28452405",
+  "https://lenta.ru/news/2026/12/25/obnazhennaya-studentka-sela-i-na-krovat-i-obzavelas-kraterom-v-zadnitse/",
+  "https://www.japantimes.co.jp/article/650748/",
+  "https://timesofindia.indiatimes.com/india/takle-pe-traitor-youth-congress-defaces-anupam-khers-acting-school-office-walls-over-rahul-remark-actor-reacts/articleshow/137031148.cms",
+  "https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620",
+  "https://www.aljazeera.com/?t=1798166142",
+  "https://tass.ru/ekonomika/28452431",
+  "https://lenta.ru/news/2026/12/25/husnullin-rasskazal-ob-otkrytii-avtodorogi-na-krymskom-mostu/",
+  "https://www.japantimes.co.jp/article/650746/",
+  "https://timesofindia.indiatimes.com/world/rest-of-world/turkey-set-to-transfer-russian-s-400-missile-systems-to-indonesia-report/articleshow/137031389.cms",
+  "https://tass.ru/kosmos/28452427",
+  "https://lenta.ru/news/2026/12/25/rossiyanam-rasskazali-ob-oplate-raboty-v-novogodnyuyu-noch/",
+  "https://www.japantimes.co.jp/article/650747/",
+  "https://timesofindia.indiatimes.com/city/bhopal/a-gwalior-man-orders-orange-hero-vida-electric-scooter-on-flipkart-asked-twice-by-dealer-to-accept-white-one-platform-cancels-booking-and-refunds-rs-1-14-lakh-consumer-panel-holds-flipkart-and-dealer-liable-for-deficiency-in-service-orders-rs-10000-compensation/articleshow/137031222.cms",
+  "https://tass.ru/ekonomika/28452385",
+  "https://lenta.ru/news/2026/12/25/dve-ogromnye-ryby-predvestniki-bedstviy-popalis-rybakam-za-schitannye-nedeli/",
+  "https://timesofindia.indiatimes.com/world/us/christmas-cheer-global-threats-trump-tracks-santa-plugs-his-watch-and-warns-iran/articleshow/137031295.cms",
+  "https://tass.ru/obschestvo/28452275",
+  "https://lenta.ru/news/2026/12/25/sssr3/",
+  "https://timesofindia.indiatimes.com/india/took-democracy-to-new-heights-pm-modi-pays-tribute-to-atal-bihari-vajpayee-on-birth-anniversary/articleshow/137031279.cms",
+  "https://tass.ru/kosmos/28452417",
+  "https://lenta.ru/news/2026/12/25/postpred-rossii-pri-oon-prizval-podklyuchit-k-peregovoram-po-yadernomu-oruzhiyu-dve-strany/",
+  "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/i-had-to-put-treatment-on-hold-how-ishan-kishan-battled-back-spasm-to-power-india-to-victory/articleshow/137031221.cms",
+  "https://tass.ru/ekonomika/28452407"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -6199,7 +6225,8 @@
   "d563a6cb2c9c6aaa",
   "ac8fc920b18626b0",
   "59e3d1480a967555",
-  "f13a6528e2112397"
+  "f13a6528e2112397",
+  "068f58cdc829a6ae"
  ],
  "published": [
   {
@@ -8968,6 +8995,15 @@
    "score": 8.0,
    "category": "общество",
    "at": "2026-12-25T02:46:25+00:00"
+  },
+  {
+   "title": "Биологи спасли редкий вид рыб после лесных пожаров",
+   "post": "Биологи провели операцию по спасению крошечных бычков, обитающих в лагуне, которая пострадала от лесных пожаров. Специалисты переселили рыбок в безопасное место, чтобы защитить их от последствий стихии и зимних штормов.",
+   "link": "https://phys.org/news/2026-12-fish-biologists-tiny-endangered-species.html",
+   "source": "Phys.org",
+   "score": 8.0,
+   "category": "животные",
+   "at": "2026-12-25T03:16:14+00:00"
   }
  ],
  "published_roots": [
@@ -12008,9 +12044,17 @@
    "поже",
    "пост",
    "тыся"
+  ],
+  [
+   "биол",
+   "лесн",
+   "пожа",
+   "посл",
+   "редк",
+   "спас"
   ]
  ],
- "last_category": "общество",
+ "last_category": "животные",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-24T20:16:20+00:00",
@@ -12020,28 +12064,28 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T02:46:17+00:00",
-  "Лента.ру": "2026-12-25T02:46:17+00:00",
+  "ТАСС": "2026-12-25T03:16:11+00:00",
+  "Лента.ру": "2026-12-25T03:16:11+00:00",
   "Hi-Tech Mail": "2026-12-25T00:16:21+00:00",
-  "Спортс.ру": "2026-12-25T02:46:17+00:00",
+  "Спортс.ру": "2026-12-25T03:16:11+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-24T22:16:06+00:00",
-  "Times of India": "2026-12-25T02:46:17+00:00",
+  "Times of India": "2026-12-25T03:16:11+00:00",
   "Phys.org": "2026-12-24T20:46:28+00:00",
   "Medical Xpress": "2026-12-24T20:46:28+00:00",
   "Naked Science": "2026-12-24T15:17:05+00:00",
   "Good News Network": "2026-12-24T20:16:20+00:00",
   "BBC": "2026-12-24T22:16:06+00:00",
   "BBC Наука": "2026-12-24T22:46:47+00:00",
-  "Al Jazeera": "2026-12-25T02:46:17+00:00",
+  "Al Jazeera": "2026-12-25T03:16:11+00:00",
   "Deutsche Welle": "2026-12-25T00:46:18+00:00",
   "BBC Sport": "2026-12-25T00:16:21+00:00",
   "N+1": "2026-12-24T19:16:31+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
-  "ABC Australia": "2026-12-25T02:46:17+00:00",
-  "The Japan Times": "2026-12-25T02:46:17+00:00",
+  "ABC Australia": "2026-12-25T03:16:11+00:00",
+  "The Japan Times": "2026-12-25T03:16:11+00:00",
   "Africanews": "2026-12-24T18:16:13+00:00",
   "Science Daily": "2026-12-24T18:16:13+00:00",
   "NASA": "2026-12-24T11:16:13+00:00",
@@ -12502,16 +12546,16 @@
     "posted": 1
    },
    "Times of India": {
-    "seen": 31,
+    "seen": 37,
     "good": 7
    },
    "ТАСС": {
-    "seen": 40,
+    "seen": 47,
     "posted": 1,
-    "good": 3
+    "good": 5
    },
    "Лента.ру": {
-    "seen": 38,
+    "seen": 44,
     "posted": 1
    },
    "France 24": {
@@ -12521,21 +12565,24 @@
     "seen": 1
    },
    "Al Jazeera": {
-    "seen": 7,
+    "seen": 8,
     "good": 1
    },
    "ABC Australia": {
-    "seen": 5
+    "seen": 6
    },
    "Mongabay": {
     "posted": 1
    },
    "Спортс.ру": {
-    "seen": 8,
+    "seen": 9,
     "posted": 1
    },
    "The Japan Times": {
-    "seen": 10
+    "seen": 13
+   },
+   "Phys.org": {
+    "posted": 1
    }
   }
  },

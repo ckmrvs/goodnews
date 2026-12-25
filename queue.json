@@ -619,28 +619,6 @@
   "checked": true
  },
  {
-  "id": "https://tass.ru/obschestvo/28448313",
-  "title": "Студентку из Таганрога наградили медалью омбудсмена за помощь после атаки ВСУ",
-  "title_ru": "Студентку наградили за помощь пострадавшим",
-  "post": "Мария Грицаенко получила медаль от омбудсмена за проявленное мужество. Студентка из Таганрога не осталась в стороне и оказывала первую помощь пострадавшим после атаки, проявив самоотверженность в сложной ситуации.",
-  "summary": "Мария Грицаенко помогала пострадавшим",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28448313",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "c56d250b6e58d97c",
-  "roots": [
-   "нагр",
-   "помо",
-   "пост",
-   "студ"
-  ],
-  "queued_at": "2026-12-23T18:31:34+00:00",
-  "checked": true
- },
- {
   "id": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
   "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
   "title_ru": "Средиземноморская диета снижает риск диабета на 31%",
@@ -731,30 +709,6 @@
    "прав"
   ],
   "queued_at": "2026-12-23T14:31:34+00:00",
-  "checked": true
- },
- {
-  "id": "news717210771",
-  "title": "Fish responders: How biologists saved a tiny endangered species after the Palisades Fire",
-  "title_ru": "Биологи спасли редкий вид рыб после лесных пожаров",
-  "post": "Биологи провели операцию по спасению крошечных бычков, обитающих в лагуне, которая пострадала от лесных пожаров. Специалисты переселили рыбок в безопасное место, чтобы защитить их от последствий стихии и зимних штормов.",
-  "summary": "Renters and homeowners weren't the only residents seeking resettlement after the 2025 wildfires. The endangered northern tidewater goby's modest Topanga home was also badly damaged during the Palisades Fire, and forthcoming winter storms further threatened to clog their lagoon with mud and debris from the newly barren hills.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/fish-responders-how-bi.jpg",
-  "link": "https://phys.org/news/2026-12-fish-biologists-tiny-endangered-species.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "животные",
-  "score": 8.0,
-  "fingerprint": "068f58cdc829a6ae",
-  "roots": [
-   "биол",
-   "лесн",
-   "пожа",
-   "посл",
-   "редк",
-   "спас"
-  ],
-  "queued_at": "2026-12-23T12:01:45+00:00",
   "checked": true
  },
  {
@@ -2509,6 +2463,29 @@
    "урож"
   ],
   "queued_at": "2026-12-25T02:46:17+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://tass.ru/ekonomika/28452431",
+  "title": "Минздрав зарегистрировал отечественные препараты от транстиретинового амилоидоза",
+  "title_ru": "В России зарегистрировали новые препараты для лечения редкого заболевания",
+  "post": "Препараты предназначены для терапии транстиретинового амилоидоза. Регистрация отечественных аналогов делает лечение более доступным для пациентов с этим диагнозом.",
+  "summary": "Речь идет о средствах с МНН тафамидис под названиями \"Тафамил меглюмин\" и \"Тафамил про\"",
+  "image": "",
+  "link": "https://tass.ru/ekonomika/28452431",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "122f1851f0c403bf",
+  "roots": [
+   "забо",
+   "заре",
+   "лече",
+   "преп",
+   "редк"
+  ],
+  "queued_at": "2026-12-25T03:16:11+00:00",
   "checked": true
  }
 ]
