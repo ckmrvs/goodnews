@@ -817,31 +817,6 @@
   "joy": 9
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261212075355.htm",
-  "title": "Scientists discover a hidden weakness in one of the deadliest forms of breast cancer",
-  "title_ru": "Найден способ борьбы с агрессивным видом рака груди",
-  "post": "Исследователи нашли способ предотвратить превращение спящих раковых клеток в опасные вторичные опухоли. Оказалось, что препарат, уже применяемый в терапии других видов рака, может быть эффективен и против этой формы заболевания.",
-  "summary": "Researchers have uncovered a hidden vulnerability in triple-negative breast cancer that could help prevent dormant cancer cells from developing into deadly secondary tumors. Remarkably, a drug already used to treat other forms of breast cancer showed promising results against this vulnerability in laboratory models.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261212075355.htm",
-  "source": "Science Daily Здоровье",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "f827c5428796fff6",
-  "roots": [
-   "агре",
-   "борь",
-   "видо",
-   "груд",
-   "найд",
-   "спос"
-  ],
-  "queued_at": "2026-12-22T16:01:48+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "news717244854",
   "title": "Manufactured sponge traps microplastics and uses sunlight to clean them for recycling",
   "title_ru": "Создана губка, очищающая воду от микропластика",
@@ -1728,31 +1703,6 @@
   "joy": 7
  },
  {
-  "id": "https://naked-science.ru/?p=1237044",
-  "title": "Самки собак дольше удерживали игрушки, которые нравились человеку",
-  "title_ru": "Самки собак проявляют эмпатию к предпочтениям людей",
-  "post": "В ходе эксперимента японские ученые выяснили, что самки собак дольше удерживают игрушки, которые, как они видели, приносили радость человеку. У самцов подобной реакции на предпочтения людей не наблюдалось.",
-  "summary": "В эксперименте японских ученых собакам предлагали обменять одну из игрушек на любимую. Самки медлили с обменом, если перед этим видели, как незнакомая женщина радовалась игрушке, которую им предстояло отдать. У самцов такой перемены не заметили.",
-  "image": "https://naked-science.ru/wp-content/uploads/2026/12/beagle-toy-exchange.jpg",
-  "link": "https://naked-science.ru/article/biology/dogs-toy-exchange",
-  "source": "Naked Science",
-  "lang": "ru",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "098c4ad599c2a5a0",
-  "roots": [
-   "люде",
-   "пред",
-   "проя",
-   "самк",
-   "соба",
-   "эмпа"
-  ],
-  "queued_at": "2026-12-25T07:16:12+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://naked-science.ru/?p=1237046",
   "title": "Физики описали кротовую нору с четырьмя горловинами",
   "title_ru": "Физики описали кротовую нору с четырьмя горловинами",
@@ -2505,6 +2455,79 @@
    "цент"
   ],
   "queued_at": "2026-12-25T15:46:34+00:00",
+  "checked": true,
+  "joy": 7
+ },
+ {
+  "id": "http://www.africanews.com/2026/12/25/chinese-astronaut-sets-new-record-for-number-of-consecutive-days-in-orbit/",
+  "title": "Chinese astronaut sets new record for number of consecutive days in orbit",
+  "title_ru": "Китайский астронавт установил рекорд по длительности пребывания на орбите",
+  "post": "Китайский астронавт Чжу Янчжу провел на орбите 215 дней подряд, установив новый национальный рекорд. Это достижение стало частью программы по подготовке к длительным полетам, в ходе которой отрабатываются технологии для годового пребывания человека в космосе.",
+  "summary": "Chinese astronaut Zhu Yangzhu has spent 215 consecutive days in orbit as of Friday, breaking the previous 210-day record held by the Shenzhou-21 crew and pressing ahead with China's first year-long in-orbit stay experiment.",
+  "image": "http://images.euronews.com/articles/stories/10/04/83/32/640x360_cmsv2_347f1d7a-5036-5c35-9d87-76e211bfff5e-10048332.jpg?1798201017",
+  "link": "http://www.africanews.com/2026/12/25/chinese-astronaut-sets-new-record-for-number-of-consecutive-days-in-orbit/",
+  "source": "Africanews",
+  "lang": "en",
+  "category": "космос",
+  "score": 7.0,
+  "fingerprint": "5b21334454139864",
+  "roots": [
+   "астр",
+   "длит",
+   "кита",
+   "орби",
+   "преб",
+   "реко",
+   "уста"
+  ],
+  "queued_at": "2026-12-25T16:31:35+00:00",
+  "checked": true,
+  "joy": 7
+ },
+ {
+  "id": "BpNZLCBEFBFYkMEaKxNc56",
+  "title": "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video)",
+  "title_ru": "Астронавты МКС поздравили землян с Рождеством с орбиты",
+  "post": "Экипаж МКС записал видеообращение, поздравив жителей Земли с Рождеством. Несмотря на то, что астронавты проводят праздники вдали от своих семей и планеты, они постарались создать атмосферу уюта и передать теплые пожелания всем людям.",
+  "summary": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
+  "image": "https://cdn.mos.cms.futurecdn.net/wYqcmDDXyy2ZHiPtCaN7EW-1920-80.png",
+  "link": "https://www.space.com/space-exploration/international-space-station/astronauts-beam-christmas-cheer-to-the-people-of-earth-ive-spent-christmas-away-a-lot-before-but-never-away-from-the-planet-video",
+  "source": "Space.com",
+  "lang": "en",
+  "category": "космос",
+  "score": 8.0,
+  "fingerprint": "d1778101c8f70f0f",
+  "roots": [
+   "астр",
+   "земл",
+   "орби",
+   "позд",
+   "рожд"
+  ],
+  "queued_at": "2026-12-25T16:31:35+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://tass.ru/sport/28454995",
+  "title": "Самый возрастной боец ММА России одержал победу на турнире ACA",
+  "title_ru": "Венер Галиев победил на турнире ACA",
+  "post": "48-летний российский боец оказался сильнее бразильца Дави Рамоса. Этот успех закрепил за ним статус самого возрастного атлета в отечественных смешанных единоборствах.",
+  "summary": "Венер Галиев одержал победу над Дави Рамосом",
+  "image": "",
+  "link": "https://tass.ru/sport/28454995",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 7.0,
+  "fingerprint": "972e1aaa6e78bc78",
+  "roots": [
+   "вене",
+   "гали",
+   "побе",
+   "турн"
+  ],
+  "queued_at": "2026-12-25T16:31:35+00:00",
   "checked": true,
   "joy": 7
  }

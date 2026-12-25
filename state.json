@@ -6583,7 +6583,37 @@
   "https://timesofindia.indiatimes.com/science/wildlife/australias-mornington-peninsula-recorded-white-footed-dunnarts-at-just-1-of-survey-sites-in-2019-rangers-removed-22-feral-cats-and-many-foxes-and-the-tiny-native-mammals-are-now-found-at-most-surveyed-camera-sites/articleshow/137033956.cms",
   "https://tass.ru/kultura/28453749",
   "https://lenta.ru/news/2026/12/25/ikony-suvorova-zahoteli-otpravit-na-svo/",
-  "https://www.aljazeera.com/?t=1798208142"
+  "https://www.aljazeera.com/?t=1798208142",
+  "https://tass.ru/kultura/28455021",
+  "https://tass.ru/proisshestviya/28454989",
+  "https://tass.ru/sport/28454981",
+  "https://lenta.ru/news/2026/12/25/rossiyskuyu-massazhistku-nakazali-za-smert-dvuh-malenkih-detey/",
+  "https://www.sports.ru/football/1117502027-sud-po-delu-maradony-postavnovil-chto-nadlezhashhaya-medpomoshh-mogla-.html",
+  "https://www.sports.ru/hockey/1117502173-metallurg-proigral-4-j-match-podryad-segodnya-avangardu.html",
+  "SUpiVA9sKj6fSUGuEYW9FM",
+  "e1e03bd6ed79f0eaf18e8ac80393d371",
+  "news717258500",
+  "http://www.africanews.com/2026/12/25/tunisia-court-cuts-ex-anti-graft-chiefs-jail-term-to-6-years/",
+  "https://tass.ru/obschestvo/28454959",
+  "https://lenta.ru/news/2026/12/25/hokkeist-tsska-rasskazal-o-vyrosshem-na-krasnoy-i-chernoy-ikre-rebenke/",
+  "https://timesofindia.indiatimes.com/india/punjab-polls-congress-releases-first-list-of-51-candidates/articleshow/137044408.cms",
+  "https://www.bbc.co.uk/news/articles/crp331wp7gnlo#0",
+  "https://www.aljazeera.com/?t=1798207285",
+  "https://www.sports.ru/aquatics/1117502168-dmitrij-mazepin-ya-prikladyvayu-vse-usiliya-dlya-togo-chtoby-vernut-ch.html",
+  "7geZy6ALAXvf6LcKhxGBZ3",
+  "http://www.africanews.com/2026/12/25/chinese-astronaut-sets-new-record-for-number-of-consecutive-days-in-orbit/",
+  "https://tass.ru/obschestvo/28455007",
+  "https://lenta.ru/news/2026/12/25/kanonizirovannyy-posle-gossoveta-s-putinym-suvorov-pomog-uchastnikam-svo/",
+  "https://timesofindia.indiatimes.com/world/us/an-illinois-woman-was-promised-16300-a-month-after-a-nearly-38-year-marriage-but-a-judge-cut-it-to-1909-and-told-her-to-repay-86343-appeals-judges-have-now-ordered-the-sums-to-be-reworked/articleshow/137006886.cms",
+  "https://www.bbc.co.uk/news/articles/c65yyrjn18vno#1",
+  "https://www.sports.ru/football/1117502199-dzyuba-xalk-v-milliard-raz-silnee-vinisiusa-on-pyanyj-obygraet-vsyu-rp.html",
+  "BpNZLCBEFBFYkMEaKxNc56",
+  "https://tass.ru/sport/28454995",
+  "https://lenta.ru/news/2026/12/25/olimpiyskaya-chempionka-reshilas-na-bezumnyy-shag-radi-veschi-za-milliony-rubley/",
+  "https://timesofindia.indiatimes.com/world/us/a-new-york-woman-wanted-her-land-kept-wild-so-26-acres-were-given-to-a-conservation-group-with-strict-limits-after-she-died-a-man-bought-the-plot-for-150000-and-judges-have-now-ruled-that-he-must-keep-to-them/articleshow/137042430.cms",
+  "https://www.sports.ru/health/1117502213-kazanskij-triatlon.html",
+  "https://tass.ru/ekonomika/28454817",
+  "https://lenta.ru/news/2026/12/25/morgenshterna-i-oksimirona-vnesli-v-novyy-reestr/"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -6982,7 +7012,8 @@
   "e42f03a7cbe70a6a",
   "ed0ff4e85f5c791b",
   "21ad82c3a0b21949",
-  "9c4c076d8353770d"
+  "9c4c076d8353770d",
+  "098c4ad599c2a5a0"
  ],
  "published": [
   {
@@ -9985,6 +10016,15 @@
    "score": 9.0,
    "category": "дети",
    "at": "2026-12-25T15:46:41+00:00"
+  },
+  {
+   "title": "Самки собак проявляют эмпатию к предпочтениям людей",
+   "post": "В ходе эксперимента японские ученые выяснили, что самки собак дольше удерживают игрушки, которые, как они видели, приносили радость человеку. У самцов подобной реакции на предпочтения людей не наблюдалось.",
+   "link": "https://naked-science.ru/article/biology/dogs-toy-exchange",
+   "source": "Naked Science",
+   "score": 8.0,
+   "category": "наука",
+   "at": "2026-12-25T16:31:53+00:00"
   }
  ],
  "published_roots": [
@@ -13226,9 +13266,17 @@
    "пост",
    "томс",
    "хокк"
+  ],
+  [
+   "люде",
+   "пред",
+   "проя",
+   "самк",
+   "соба",
+   "эмпа"
   ]
  ],
- "last_category": "дети",
+ "last_category": "наука",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T11:16:18+00:00",
@@ -13238,32 +13286,32 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T15:46:34+00:00",
-  "Лента.ру": "2026-12-25T15:46:34+00:00",
-  "Hi-Tech Mail": "2026-12-25T13:46:57+00:00",
-  "Спортс.ру": "2026-12-25T15:46:34+00:00",
+  "ТАСС": "2026-12-25T16:31:35+00:00",
+  "Лента.ру": "2026-12-25T16:31:35+00:00",
+  "Hi-Tech Mail": "2026-12-25T16:31:35+00:00",
+  "Спортс.ру": "2026-12-25T16:31:35+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-25T15:46:34+00:00",
-  "Times of India": "2026-12-25T15:46:34+00:00",
-  "Phys.org": "2026-12-25T14:46:16+00:00",
+  "Times of India": "2026-12-25T16:31:35+00:00",
+  "Phys.org": "2026-12-25T16:31:35+00:00",
   "Medical Xpress": "2026-12-25T15:16:23+00:00",
   "Naked Science": "2026-12-25T15:16:23+00:00",
   "Good News Network": "2026-12-25T14:16:36+00:00",
-  "BBC": "2026-12-25T15:46:34+00:00",
+  "BBC": "2026-12-25T16:31:35+00:00",
   "BBC Наука": "2026-12-25T13:46:57+00:00",
-  "Al Jazeera": "2026-12-25T15:46:34+00:00",
+  "Al Jazeera": "2026-12-25T16:31:35+00:00",
   "Deutsche Welle": "2026-12-25T15:16:23+00:00",
   "BBC Sport": "2026-12-25T15:16:23+00:00",
   "N+1": "2026-12-25T15:46:34+00:00",
   "CBC": "2026-12-25T15:16:23+00:00",
   "ABC Australia": "2026-12-25T15:16:23+00:00",
   "The Japan Times": "2026-12-25T09:16:57+00:00",
-  "Africanews": "2026-12-25T15:16:23+00:00",
+  "Africanews": "2026-12-25T16:31:35+00:00",
   "Science Daily": "2026-12-25T15:46:34+00:00",
   "NASA": "2026-12-25T06:16:11+00:00",
-  "Space.com": "2026-12-25T13:16:28+00:00",
+  "Space.com": "2026-12-25T16:31:35+00:00",
   "The Verge": "2026-12-25T13:16:28+00:00",
   "Science Daily Здоровье": "2026-12-25T15:46:34+00:00",
   "Такие дела": "2026-12-24T21:16:13+00:00"
@@ -13717,22 +13765,22 @@
     "posted": 1
    },
    "Hi-Tech Mail": {
-    "seen": 33,
+    "seen": 34,
     "good": 10,
     "posted": 5
    },
    "Times of India": {
-    "seen": 130,
+    "seen": 133,
     "good": 25,
     "posted": 2
    },
    "ТАСС": {
-    "seen": 160,
+    "seen": 164,
     "posted": 4,
-    "good": 25
+    "good": 28
    },
    "Лента.ру": {
-    "seen": 145,
+    "seen": 149,
     "posted": 3,
     "good": 4
    },
@@ -13745,7 +13793,7 @@
     "seen": 13
    },
    "Al Jazeera": {
-    "seen": 47,
+    "seen": 48,
     "good": 3,
     "posted": 1
    },
@@ -13758,7 +13806,7 @@
     "good": 5
    },
    "Спортс.ру": {
-    "seen": 117,
+    "seen": 121,
     "posted": 4,
     "good": 7
    },
@@ -13767,15 +13815,16 @@
    },
    "Phys.org": {
     "posted": 1,
-    "seen": 4
+    "seen": 5,
+    "good": 1
    },
    "Naked Science": {
     "seen": 8,
     "good": 6,
-    "posted": 1
+    "posted": 2
    },
    "BBC": {
-    "seen": 5
+    "seen": 7
    },
    "Medical Xpress": {
     "posted": 2,
@@ -13794,8 +13843,8 @@
     "seen": 1
    },
    "Africanews": {
-    "seen": 9,
-    "good": 1
+    "seen": 11,
+    "good": 2
    },
    "N+1": {
     "seen": 6,
@@ -13812,8 +13861,9 @@
     "seen": 3
    },
    "Space.com": {
-    "seen": 1,
-    "posted": 1
+    "seen": 4,
+    "posted": 1,
+    "good": 1
    },
    "CBC": {
     "seen": 1
