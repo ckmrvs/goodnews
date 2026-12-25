@@ -1,30 +1,5 @@
 [
  {
-  "id": "https://timesofindia.indiatimes.com/sports/chess/watch-12-year-old-chess-prodigy-vyom-malhotra-holds-world-no-2-hikaru-nakamura-to-a-draw-calls-mother-immediately/articleshow/137004716.cms",
-  "title": "Watch: 12-yo prodigy Vyom holds World No. 2 Hikaru, calls mother immediately",
-  "title_ru": "12-летний шахматист Вьом Малхотра сыграл вничью со второй ракеткой мира",
-  "post": "На турнире Czech Open 2026 юный спортсмен из Харьяны выполнил вторую норму международного мастера и преодолел отметку в 2400 пунктов Эло. Несмотря на технические неполадки с ноутбуком, он добился ничьей с Хикару Накамурой и сразу после партии поделился новостью с мамой.",
-  "summary": "Twelve-year-old Haryana chess prodigy Vyom Malhotra impressed after holding World No. 2 Hikaru Nakamura to a draw, immediately calling his mother to share the achievement. Vyom also secured his second IM norm at the Czech Open 2026, crossing 2400 Elo despite laptop troubles. With strong performances and continued support from his coaches, he is moving closer to his Grandmaster dream.",
-  "image": "https://static.toiimg.com/photo/msid-137005719,imgsize-77144.cms",
-  "link": "https://timesofindia.indiatimes.com/sports/chess/watch-12-year-old-chess-prodigy-vyom-malhotra-holds-world-no-2-hikaru-nakamura-to-a-draw-calls-mother-immediately/articleshow/137004716.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "дети",
-  "score": 9.0,
-  "fingerprint": "d7f5eb0b41805e83",
-  "roots": [
-   "внич",
-   "втор",
-   "летн",
-   "малх",
-   "раке",
-   "сыгр",
-   "шахм"
-  ],
-  "queued_at": "2026-12-24T09:16:18+00:00",
-  "checked": true
- },
- {
   "id": "https://tass.ru/obschestvo/28448749",
   "title": "В Приамурье для выпуска в дикую природу вырастили девять редких журавлей",
   "title_ru": "В Приамурье подготовили к жизни в дикой природе девять редких журавлей",
@@ -1779,28 +1754,6 @@
   "checked": true
  },
  {
-  "id": "50df713a8ae8aef268738fe293384da0",
-  "title": "Ученые выяснили, что общение с близкими повышает энергию и снижает усталость",
-  "title_ru": "Общение с близкими помогает восстановить силы",
-  "post": "Исследователи выяснили, что время, проведенное с близкими, не отнимает силы, а наоборот — возвращает их. Эффект прилива энергии после общения с друзьями и родными сохраняется до следующего дня.",
-  "summary": "Если проводить с друзьями и родными больше времени, чем обычно, появляется прилив сил и уходит усталость — причем эффект сохраняется до следующего дня. Привычное представление о «социальной батарейке», которая якобы разряжается от общения, неверно: время с близкими силы возвращает. К такому выводу пришли исследователи Университета Канзаса. О работе, опубликованной в журнале Emotion, сообщила пресс-служба вуза. Исследование с участием 235 студентов показало, что общение с близкими помогает восстановить силы. В течение 21 дня участники записывали, с кем и как общались, а вечером оценивали уровень энергии, усталость и ощущение связи с окружающими. В дни, когда люди проводили с семьей и близкими больше времени, чем обычно, они чувствовали себя бодрее и меньше уставали. Эффект сохранялся и на следующий день. Общение со знакомыми давало похожий, но менее выраженный результат. Переписки и контакты в соцсетях, напротив, были связаны с меньшим запасом энергии. По словам ведущего автора исследования, профессора Университета Канзаса Джеффри Холла, результат не зависел от того, насколько человек общителен в обычной жизни. Важнее было проводить с близкими больше времени, чем обычно. Ученые объясняют эффект тем, что общение удовлетворяет потребность человека в принадлежности к группе, тогда как одиночество может усиливать усталость. При этом авторы не призывают постоянно встречаться с друзьями и признают, что иногда отдых важнее общения. У исследования есть ограничения: участники сами оценивали свое состояние, а ученые не учитывали сон и другие факторы. Кроме того, выборка состояла преимущественно из студенток-первокурсниц, поэтому результаты нельзя автоматически распространять на всех людей.",
-  "image": "https://resizer.mail.ru/p/21db0d42-340e-5e2f-bc81-9cdd9da8c62d/AQAKt2cxczLtjraD8IDrZ9iec2keUYv_Yr2uQxNvFQral4yrj9eIyDvvmRbY5l8b8XmB8Ksy0hyBD_7IAsVd7kcfSxA.jpg",
-  "link": "https://hi-tech.mail.ru/news/164589-uchenye-vyyasnili-chto-obshchenie-s-blizkimi-povyshaet-energiyu/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "59e3d1480a967555",
-  "roots": [
-   "близ",
-   "восс",
-   "обще",
-   "помо"
-  ],
-  "queued_at": "2026-12-24T15:17:05+00:00",
-  "checked": true
- },
- {
   "id": "https://naked-science.ru/?p=1236855",
   "title": "NASA завершило проектирование ракетных лунопрыгов «Мунфолл»",
   "title_ru": "NASA разработало лунные аппараты-прыгуны",
@@ -2531,6 +2484,54 @@
    "посл"
   ],
   "queued_at": "2026-12-25T01:46:11+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/uk/a-cat-went-missing-from-his-home-in-stoke-on-trent-after-a-scary-vet-visit-and-5-months-later-he-was-found-35-miles-away-living-in-a-field-with-a-horse-named-fin-where-a-microchip-scan-finally-got-him-home/articleshow/137007824.cms",
+  "title": "Missing cat found 35 miles away after five months living in a field with a horse",
+  "title_ru": "Пропавший кот нашелся спустя пять месяцев жизни в поле",
+  "post": "Кот по кличке Стиви пропал пять месяцев назад после визита к ветеринару. Все это время он жил в поле вместе с лошадьми, где его и нашли. Благодаря микрочипу питомца удалось вернуть владельцам.",
+  "summary": "Stevie disappeared in May after a visit to the vet and was eventually found 35 miles from home, in a Telford field where Lindop kept horses. During the months he was away, he stayed near the animals and grew close to Fin. Lindop’s family arranged a microchip scan, leading to his owners, Natasha Scotchmer and Stefano Possente. Scotchmer called his return a Christmas miracle.",
+  "image": "https://static.toiimg.com/photo/msid-137007933,imgsize-268936.cms",
+  "link": "https://timesofindia.indiatimes.com/world/uk/a-cat-went-missing-from-his-home-in-stoke-on-trent-after-a-scary-vet-visit-and-5-months-later-he-was-found-35-miles-away-living-in-a-field-with-a-horse-named-fin-where-a-microchip-scan-finally-got-him-home/articleshow/137007824.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "животные",
+  "score": 9.0,
+  "fingerprint": "55fd92af0ed1337f",
+  "roots": [
+   "жизн",
+   "меся",
+   "наше",
+   "проп",
+   "спус"
+  ],
+  "queued_at": "2026-12-25T02:16:36+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://tass.ru/armiya-i-opk/28452349",
+  "title": "Военнослужащие подарили машину на радиоуправлении мальчику, который не верил в Деда Мороза",
+  "title_ru": "Военные подарили игрушку мальчику, переставшему верить в Деда Мороза",
+  "post": "Военнослужащие решили поддержать ребенка, который перестал верить в чудо. Они подарили мальчику радиоуправляемую машину, чтобы подарить ему праздничное настроение и веру в сказку.",
+  "summary": "",
+  "image": "",
+  "link": "https://tass.ru/armiya-i-opk/28452349",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "9259bd1d0b8a1520",
+  "roots": [
+   "вери",
+   "воен",
+   "игру",
+   "маль",
+   "моро",
+   "пере",
+   "пода"
+  ],
+  "queued_at": "2026-12-25T02:16:36+00:00",
   "checked": true
  }
 ]
