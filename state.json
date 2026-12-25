@@ -6890,7 +6890,33 @@
   "https://lenta.ru/news/2026/12/25/prezident-postsovetskoy-strany-naznachil-novogo-posla-v-rossii/",
   "https://tass.ru/sport/28455195",
   "https://www.sports.ru/basketball/1117476153-atlanta-sharlott-vo-skolko-i-gde-smotret-translyacziyu-matcha-nba-2026.html",
-  "https://lenta.ru/news/2026/12/25/v-rossii-reshili-izmenit-pravila-oformleniya-bolnichnogo/"
+  "https://lenta.ru/news/2026/12/25/v-rossii-reshili-izmenit-pravila-oformleniya-bolnichnogo/",
+  "ab03c6395bfd7a31e2a3beb75d420ade",
+  "https://www.sports.ru/basketball/1117480431-yuta-indiana-vo-skolko-i-gde-smotret-translyacziyu-matcha-nba-2026-202.html",
+  "8ddeecf2ac64169dbc8c46ff911d9f63",
+  "a450f3b4-00af-11f2-8b8a-2521b35285d7",
+  "https://www.dw.com/en/ukraine-48-hour-christmas-ceasefire-with-russia-comes-to-an-end/live-80289926?maca=en-rss-en-all-1573-rdf",
+  "https://timesofindia.indiatimes.com/india/jk-influencer-held-for-fake-blasphemy-clip/articleshow/137050752.cms",
+  "https://tass.ru/sport/28455329",
+  "https://lenta.ru/news/2026/12/26/nazvany-sroki-zapuska-rossiyskogo-analoga-starlink-po-vsemu-miru/",
+  "https://www.sports.ru/hockey/1117503835-brosso-o-salavate-zharovskij-i-vyazovoj-talanty-trudyagi-i-klyuchevye-.html",
+  "0c8b337a603b0fe7d2173b1b0247bfb1",
+  "https://timesofindia.indiatimes.com/india/congress-under-pressure-from-own-managers-to-snap-ncp-sp-ties/articleshow/137049310.cms",
+  "https://tass.ru/kultura/28455337",
+  "https://lenta.ru/news/2026/12/25/naryazhennym-v-dedov-morozov-rossiyanam-razreshat-letat-na-samoletah-za-rubl/",
+  "https://www.sports.ru/football/1117503836-naznachenie-berdyeva-eto-ochen-krutoj-i-pravilnyj-shag-rukovodstva-lok.html",
+  "9c7095fb8c6374a364edef28ef8ba2ec",
+  "https://timesofindia.indiatimes.com/world/pakistan/pakistan-shuts-al-jazeera-office-over-coverage-of-reko-diq-mine-attack-in-balochistan/articleshow/137049008.cms",
+  "https://tass.ru/obschestvo/28455335",
+  "https://lenta.ru/news/2026/12/25/v-mid-vyskazalis-o-sderzhivayuschem-potentsiale-sarmata/",
+  "https://www.sports.ru/football/1117503792-barsa-favorit-ligi-chempionov-po-versii-opta-real-2-j-pszh-3-j-arsenal.html",
+  "56585e2343b2c1d9b2d67e0a99a4043a",
+  "https://timesofindia.indiatimes.com/world/us/an-ohio-woman-spent-about-15-years-in-prison-following-a-1994-conviction-and-was-exonerated-in-2022-more-than-three-decades-after-her-case-began-a-city-council-has-approved-its-share-of-a-4-3-million-settlement/articleshow/137002383.cms",
+  "https://tass.ru/kultura/28455331",
+  "https://lenta.ru/news/2026/12/25/neozhidanno/",
+  "5281193dc3ed9c410e904be6945c35a2",
+  "https://timesofindia.indiatimes.com/world/uk/indian-origin-entrepreneur-paavan-popat-helped-create-britains-first-purpose-built-asian-vegetarian-care-home-in-harrow-complete-with-a-temple-king-charles-iii-has-now-presented-him-with-an-obe/articleshow/137033319.cms",
+  "https://tass.ru/obschestvo/28455317"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -7300,7 +7326,8 @@
   "d1778101c8f70f0f",
   "9243f9c533cf9df9",
   "0e50f56928d70b21",
-  "a9dd290f8b897ff6"
+  "a9dd290f8b897ff6",
+  "e0f05246515af48a"
  ],
  "published": [
   {
@@ -10402,6 +10429,15 @@
    "score": 9.0,
    "category": "животные",
    "at": "2026-12-25T21:46:13+00:00"
+  },
+  {
+   "title": "Индийский врач борется с фармгигантами ради спасения детей",
+   "post": "Индийский педиатр стал известным общественным деятелем, вступив в противостояние с крупными фармацевтическими компаниями. Врач добивается снижения цен на жизненно важные препараты, чтобы сделать лечение доступным для детей из малообеспеченных семей.",
+   "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "score": 9.0,
+   "category": "медицина",
+   "at": "2026-12-25T22:16:26+00:00"
   }
  ],
  "published_roots": [
@@ -13721,9 +13757,16 @@
    "спас",
    "таил",
    "цент"
+  ],
+  [
+   "боре",
+   "дете",
+   "инди",
+   "спас",
+   "фарм"
   ]
  ],
- "last_category": "животные",
+ "last_category": "медицина",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T20:16:20+00:00",
@@ -13733,15 +13776,15 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T21:46:11+00:00",
-  "Лента.ру": "2026-12-25T21:46:11+00:00",
-  "Hi-Tech Mail": "2026-12-25T20:46:19+00:00",
-  "Спортс.ру": "2026-12-25T21:46:11+00:00",
+  "ТАСС": "2026-12-25T22:16:21+00:00",
+  "Лента.ру": "2026-12-25T22:16:21+00:00",
+  "Hi-Tech Mail": "2026-12-25T22:16:21+00:00",
+  "Спортс.ру": "2026-12-25T22:16:21+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
-  "France 24": "2026-12-25T20:46:19+00:00",
-  "Times of India": "2026-12-25T21:46:11+00:00",
+  "France 24": "2026-12-25T22:16:21+00:00",
+  "Times of India": "2026-12-25T22:16:21+00:00",
   "Phys.org": "2026-12-25T20:46:19+00:00",
   "Medical Xpress": "2026-12-25T18:46:14+00:00",
   "Naked Science": "2026-12-25T15:16:23+00:00",
@@ -13749,7 +13792,7 @@
   "BBC": "2026-12-25T21:46:11+00:00",
   "BBC Наука": "2026-12-25T13:46:57+00:00",
   "Al Jazeera": "2026-12-25T21:16:15+00:00",
-  "Deutsche Welle": "2026-12-25T21:16:15+00:00",
+  "Deutsche Welle": "2026-12-25T22:16:21+00:00",
   "BBC Sport": "2026-12-25T15:16:23+00:00",
   "N+1": "2026-12-25T17:31:33+00:00",
   "CBC": "2026-12-25T15:16:23+00:00",
@@ -14212,32 +14255,32 @@
     "posted": 1
    },
    "Hi-Tech Mail": {
-    "seen": 43,
-    "good": 12,
+    "seen": 48,
+    "good": 14,
     "posted": 5
    },
    "Times of India": {
-    "seen": 166,
-    "good": 33,
+    "seen": 171,
+    "good": 34,
     "posted": 2
    },
    "ТАСС": {
-    "seen": 216,
+    "seen": 221,
     "posted": 5,
     "good": 36
    },
    "Лента.ру": {
-    "seen": 198,
+    "seen": 202,
     "posted": 3,
     "good": 5
    },
    "France 24": {
     "posted": 2,
-    "seen": 15,
+    "seen": 16,
     "good": 2
    },
    "Deutsche Welle": {
-    "seen": 18
+    "seen": 19
    },
    "Al Jazeera": {
     "seen": 60,
@@ -14254,7 +14297,7 @@
     "good": 5
    },
    "Спортс.ру": {
-    "seen": 176,
+    "seen": 180,
     "posted": 5,
     "good": 9
    },
@@ -14272,7 +14315,8 @@
     "posted": 3
    },
    "BBC": {
-    "seen": 9
+    "seen": 9,
+    "posted": 1
    },
    "Medical Xpress": {
     "posted": 2,
