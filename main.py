@@ -610,6 +610,9 @@ def write_report(collected: int, to_publish: list, sent: int, queue: list,
     lines.append(f"- модель: {REPORT['model']}")
     if REPORT.get("rewritten"):
         lines.append(f"- переписано неудачных текстов: {REPORT['rewritten']}")
+    if REPORT.get("gloomy"):
+        lines.append(f"- не прошло проверку настроения: {len(REPORT['gloomy'])}")
+        lines += [f"  - {t} ({j}) — {w}" for t, j, w in REPORT["gloomy"]]
     if REPORT.get("repeats"):
         lines.append(f"- убрано повторов: {len(REPORT['repeats'])}")
         lines += [f"  - {t} = {o}" for t, o in REPORT["repeats"]]
@@ -702,6 +705,10 @@ def main() -> int:
     for item in queue:
         queue_store.fix_category(item)
     queue, repeats = queue_store.drop_repeats(queue, state.get("published", []), llm.find_repeats)
+    queue, gloomy = queue_store.drop_gloomy(queue, llm.read_mood)
+    for title, joy, why in gloomy:
+        print(f"  — не радует ({joy}): {title[:70]} · {why[:80]}")
+    REPORT["gloomy"] = gloomy
     queue, extra = queue_store.drop_excess(queue)
     if extra:
         print(f"  — лишнее от одного источника: {extra}")

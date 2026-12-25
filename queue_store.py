@@ -21,8 +21,16 @@ SPACE_RE = re.compile(
     r"|\bна (?:луне|марсе|титане|венере|юпитере|сатурне)\b", re.I)
 
 
+# спектакль или фильм про Луну — это культура, а не космос
+ART_RE = re.compile(r"\b(?:спектакл|театр|фильм|кино|мультф|сериал|выставк|опер[аыу]\b|балет|роман\b)", re.I)
+
+
 def fix_category(item: dict) -> None:
-    if SPACE_RE.search(item.get("title_ru") or item.get("title", "")):
+    title = item.get("title_ru") or item.get("title", "")
+    if ART_RE.search(title):
+        if item.get("category") == "космос":
+            item["category"] = "культура"
+    elif SPACE_RE.search(title):
         item["category"] = "космос"
 
 
@@ -65,6 +73,34 @@ def drop_excess(items: list) -> tuple:
             kept.add(item["id"])
     left = [i for i in items if i["id"] in kept]
     return left, len(items) - len(left)
+
+
+def drop_gloomy(items: list, read) -> tuple:
+    """Убирает из запаса посты, от которых не станет веселее.
+
+    read — llm.read_mood. Оценка читателя заменяет первую оценку модели, поэтому
+    вперёд выходят самые радостные. Возвращает (запас, [(что убрали, балл, почему)]).
+    """
+    removed = []
+    for _ in range(config.REPEATS_BATCHES):
+        new = [i for i in items if "joy" not in i][:config.REPEATS_BATCH]
+        if not new:
+            break
+        moods = read(new)
+        if not moods:
+            break
+        gone = set()
+        for n, item in enumerate(new):
+            if n not in moods:
+                continue            # модель пропустила — спросим в следующий раз
+            joy, good, sad = moods[n]
+            item["joy"] = joy
+            item["score"] = float(joy)
+            if joy < config.MIN_JOY:
+                removed.append((item.get("title_ru") or item["title"], joy, sad or good or "нечему радоваться"))
+                gone.add(item["id"])
+        items = [i for i in items if i["id"] not in gone]
+    return items, removed
 
 
 def drop_repeats(items: list, published: list, find) -> tuple:
@@ -187,9 +223,9 @@ def take(items: list, last_category: str, published: list = ()) -> tuple:
     if not items:
         return None, items, "очередь пуста"
 
-    # непроверенные на повтор — только если проверенных не осталось
+    # непроверенные на повтор и настроение — только если проверенных не осталось
     everything = items
-    items = [i for i in everything if i.get("checked")] or everything
+    items = [i for i in everything if i.get("checked") and "joy" in i] or everything
     # лимиты источников и тем; если под них попало всё, канал важнее лимитов
     items = within_limits(items, published) or items
 
