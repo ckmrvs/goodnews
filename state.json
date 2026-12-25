@@ -6966,7 +6966,32 @@
   "https://tass.ru/obschestvo/28455359",
   "https://lenta.ru/news/2026/12/25/rodnina-prizvala-valievu-vernut-medali/",
   "https://tass.ru/kultura/28455357",
-  "https://lenta.ru/news/2026/12/25/geely-ispytala-kuzov-vnedorozhnika-galaxy-battleship-700-na-prochnost/"
+  "https://lenta.ru/news/2026/12/25/geely-ispytala-kuzov-vnedorozhnika-galaxy-battleship-700-na-prochnost/",
+  "https://www.sports.ru/basketball/1117476264-minnesota-oklaxoma-siti-smotret-onlajn-pryamuyu-translyacziyu-matcha-2.html",
+  "987f126f39102bb31c94e1c82c82fbb7",
+  "https://www.aljazeera.com/?t=1798233262",
+  "https://tass.ru/armiya-i-opk/28455377",
+  "https://lenta.ru/news/2026/12/26/rossiyanam-dali-sovet-naschet-novogodnego-zastolya/",
+  "https://www.abc.net.au/news/2026-12-26/nt-groote-eylandt-cane-toad-detection-dogs-protect-biosecurity/107497172",
+  "703cfe244b6e1916ecfbc82c147694e0",
+  "https://tass.ru/armiya-i-opk/28455373",
+  "https://lenta.ru/news/2026/12/25/ukrainskiy-deputat-soobschil-o-trebovaniyah-mvf-podnyat-tarify-za-kommunalnye-uslugi/",
+  "799cf285f2e3119938cd616fab229b8e",
+  "https://tass.ru/obschestvo/28455369",
+  "https://lenta.ru/news/2026/12/25/avtor-metro-2033-i-teksta-popal-pod-novye-ogranichitelnye-mery/",
+  "4ed3fb1b2638d11f0e5c8968c1b335a3",
+  "https://tass.ru/kultura/28455355",
+  "https://lenta.ru/news/2026/12/25/kobra-obvilas-vokrug-nogi-spyaschey-zhenschiny/",
+  "0df6e862caa5354fe912209347e460c4",
+  "https://tass.ru/armiya-i-opk/28455351",
+  "https://lenta.ru/news/2026/12/25/domogavshiysya-zhenschiny-v-samolete-passazhiry-ob-yasnilsya-frazoy-ona-sama-podavala-znaki/",
+  "722b8725c46efa270cfda9ffefa02061",
+  "https://tass.ru/kultura/28455349",
+  "https://lenta.ru/news/2026/12/25/so-schetami-esche-odnogo-populyarnogo-u-rossiyan-serbskogo-banka-voznikli-serieznye-problemy/",
+  "3219f09a927188da5c162f4bd575a585",
+  "https://tass.ru/mezhdunarodnaya-panorama/28455347",
+  "https://lenta.ru/news/2026/12/25/evropeyskaya-stantsiya-uletit-k-asteroidu-benguella/",
+  "7b83fc9450f8f17406e8a33bec88ff29"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -7379,7 +7404,8 @@
   "a9dd290f8b897ff6",
   "e0f05246515af48a",
   "ee96cf1febbf7fd2",
-  "5b21334454139864"
+  "5b21334454139864",
+  "65446736f2d4d32c"
  ],
  "published": [
   {
@@ -10508,6 +10534,15 @@
    "score": 7.0,
    "category": "космос",
    "at": "2026-12-25T23:16:26+00:00"
+  },
+  {
+   "title": "В российском регионе нашли трех пропавших подростков",
+   "post": "Поисковая операция завершилась успешно: всех троих подростков, которые ранее считались пропавшими, удалось найти. Сейчас их жизни и здоровью ничего не угрожает.",
+   "link": "https://lenta.ru/news/2026/12/25/v-rossiyskom-regione-nashli-treh-propavshih-podrostkov/",
+   "source": "Лента.ру",
+   "score": 10.0,
+   "category": "дети",
+   "at": "2026-12-25T23:46:22+00:00"
   }
  ],
  "published_roots": [
@@ -13850,9 +13885,15 @@
    "преб",
    "реко",
    "уста"
+  ],
+  [
+   "нашл",
+   "подр",
+   "проп",
+   "реги"
   ]
  ],
- "last_category": "космос",
+ "last_category": "дети",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T20:16:20+00:00",
@@ -13862,10 +13903,10 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T23:16:22+00:00",
-  "Лента.ру": "2026-12-25T23:16:22+00:00",
-  "Hi-Tech Mail": "2026-12-25T22:46:54+00:00",
-  "Спортс.ру": "2026-12-25T23:16:22+00:00",
+  "ТАСС": "2026-12-25T23:46:13+00:00",
+  "Лента.ру": "2026-12-25T23:46:13+00:00",
+  "Hi-Tech Mail": "2026-12-25T23:46:13+00:00",
+  "Спортс.ру": "2026-12-25T23:46:13+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
@@ -13877,12 +13918,12 @@
   "Good News Network": "2026-12-25T19:16:12+00:00",
   "BBC": "2026-12-25T21:46:11+00:00",
   "BBC Наука": "2026-12-25T13:46:57+00:00",
-  "Al Jazeera": "2026-12-25T22:46:54+00:00",
+  "Al Jazeera": "2026-12-25T23:46:13+00:00",
   "Deutsche Welle": "2026-12-25T22:16:21+00:00",
   "BBC Sport": "2026-12-25T23:16:22+00:00",
   "N+1": "2026-12-25T17:31:33+00:00",
   "CBC": "2026-12-25T15:16:23+00:00",
-  "ABC Australia": "2026-12-25T23:16:22+00:00",
+  "ABC Australia": "2026-12-25T23:46:13+00:00",
   "The Japan Times": "2026-12-25T23:16:22+00:00",
   "Africanews": "2026-12-25T20:46:19+00:00",
   "Science Daily": "2026-12-25T15:46:34+00:00",
@@ -14341,7 +14382,7 @@
     "posted": 1
    },
    "Hi-Tech Mail": {
-    "seen": 59,
+    "seen": 67,
     "good": 17,
     "posted": 5
    },
@@ -14351,13 +14392,13 @@
     "posted": 2
    },
    "ТАСС": {
-    "seen": 228,
+    "seen": 235,
     "posted": 5,
     "good": 37
    },
    "Лента.ру": {
-    "seen": 220,
-    "posted": 3,
+    "seen": 227,
+    "posted": 4,
     "good": 5
    },
    "France 24": {
@@ -14369,13 +14410,13 @@
     "seen": 19
    },
    "Al Jazeera": {
-    "seen": 62,
+    "seen": 63,
     "good": 4,
     "posted": 1
    },
    "ABC Australia": {
-    "seen": 32,
-    "good": 1,
+    "seen": 33,
+    "good": 2,
     "posted": 1
    },
    "Mongabay": {
@@ -14384,7 +14425,7 @@
     "good": 5
    },
    "Спортс.ру": {
-    "seen": 181,
+    "seen": 182,
     "posted": 5,
     "good": 9
    },

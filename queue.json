@@ -1940,29 +1940,6 @@
   "joy": 9
  },
  {
-  "id": "https://lenta.ru/news/2026/12/25/v-rossiyskom-regione-nashli-treh-propavshih-podrostkov/",
-  "title": "В российском регионе нашли трех пропавших подростков",
-  "title_ru": "В российском регионе нашли трех пропавших подростков",
-  "post": "Поисковая операция завершилась успешно: всех троих подростков, которые ранее считались пропавшими, удалось найти. Сейчас их жизни и здоровью ничего не угрожает.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/25/21/20261225213431639/pic_4a217a1e2178649413c6c9b8fcdd7200.jpg",
-  "link": "https://lenta.ru/news/2026/12/25/v-rossiyskom-regione-nashli-treh-propavshih-podrostkov/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "дети",
-  "score": 10.0,
-  "fingerprint": "65446736f2d4d32c",
-  "roots": [
-   "нашл",
-   "подр",
-   "проп",
-   "реги"
-  ],
-  "queued_at": "2026-12-25T18:46:14+00:00",
-  "checked": true,
-  "joy": 10
- },
- {
   "id": "https://tass.ru/obschestvo/28455251",
   "title": "Юный астраханец сыграл с оркестром театра благодаря \"Елке желаний\"",
   "title_ru": "Юный астраханец выступил с оркестром благодаря Елке желаний",
@@ -2270,6 +2247,31 @@
    "прев"
   ],
   "queued_at": "2026-12-25T22:46:54+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-26/nt-groote-eylandt-cane-toad-detection-dogs-protect-biosecurity/107497172",
+  "title": "'They've got one target': Dogs sniffing out toxic toads in tropical north",
+  "title_ru": "Собаки-ищейки помогают находить ядовитых жаб в Австралии",
+  "post": "В тропических районах Австралии начали использовать специально обученных собак для поиска ядовитых жаб. Эти животные представляют угрозу для местной фауны, и четвероногие помощники помогают находить их быстрее, чем люди, предотвращая распространение опасного вида.",
+  "summary": "They aren't sniffing out drugs or weapons, but the target of these detection dogs in the NT's tropical north is potentially even more destructive.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/ba5d8206770f02eb9ff7b975e56ee82a?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=88&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-26/nt-groote-eylandt-cane-toad-detection-dogs-protect-biosecurity/107497172",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "86a5b894e7681abd",
+  "roots": [
+   "авст",
+   "ищей",
+   "нахо",
+   "помо",
+   "соба",
+   "ядов"
+  ],
+  "queued_at": "2026-12-25T23:46:13+00:00",
   "checked": true,
   "joy": 8
  }
