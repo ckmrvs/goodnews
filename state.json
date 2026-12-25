@@ -6613,7 +6613,34 @@
   "https://timesofindia.indiatimes.com/world/us/a-new-york-woman-wanted-her-land-kept-wild-so-26-acres-were-given-to-a-conservation-group-with-strict-limits-after-she-died-a-man-bought-the-plot-for-150000-and-judges-have-now-ruled-that-he-must-keep-to-them/articleshow/137042430.cms",
   "https://www.sports.ru/health/1117502213-kazanskij-triatlon.html",
   "https://tass.ru/ekonomika/28454817",
-  "https://lenta.ru/news/2026/12/25/morgenshterna-i-oksimirona-vnesli-v-novyy-reestr/"
+  "https://lenta.ru/news/2026/12/25/morgenshterna-i-oksimirona-vnesli-v-novyy-reestr/",
+  "https://tass.ru/proisshestviya/28455071",
+  "https://timesofindia.indiatimes.com/city/ranchi/jharkhand-horror-man-5-others-held-for-killing-20-year-olds-father-dumping-body-in-forest/articleshow/137044683.cms",
+  "https://www.sports.ru/football/1117502325-czska-trebuet-35-mln-evro-za-kislyaka-galatasaraj-ne-zaplatit-bolshe-c.html",
+  "https://www.goodnewsnetwork.org/?p=245314",
+  "https://nplus1.ru/blog/2026/12/25/hot-cold-gold",
+  "e2c957b1c9c5b69ea7cf8847e39a89f7",
+  "https://tass.ru/business-officials/28454929",
+  "https://timesofindia.indiatimes.com/world/us/christmas-storm-disrupts-us-celebrations-2-lakh-without-power-700-flights-cancelled/articleshow/137045933.cms",
+  "https://lenta.ru/news/2026/12/25/v-tsentre-kieva-proizoshel-vzryv/",
+  "http://www.africanews.com/2026/12/25/congolese-breakdancers-struggle-to-gain-global-recognition/",
+  "https://www.sports.ru/betting/industry/1117500241-v-luzhnikax-startoval-blagotvoritelnyj-proekt-privodi-mechty-v-dvizhen.html",
+  "cfa3f876cb10a1827c73e574a8747a39",
+  "https://tass.ru/obschestvo/28455019",
+  "https://timesofindia.indiatimes.com/world/canada/a-vancouver-judge-found-facebook-posts-accusing-a-78-year-old-retired-engineer-and-his-charity-of-corruption-were-defamatory-awarded-each-c40000-and-ordered-the-posts-removed-from-facebook-within-30-days/articleshow/137040865.cms",
+  "https://lenta.ru/news/2026/12/25/samolet-inostrannoy-aviakompanii-podal-signal-bedstviya-nad-evropoy/",
+  "https://www.sports.ru/automoto/1117502383-vladimir-bashmakov-o-tom-chto-xemilton-vyigral-by-8-j-titul-bez-perexo.html",
+  "ae2e784747a196e02b9adebaaefa4dda",
+  "https://tass.ru/mezhdunarodnaya-panorama/28455013",
+  "https://timesofindia.indiatimes.com/world/rest-of-world/merry-christmas-from-universe-nasa-shares-image-of-star-cluster-2500-light-years-from-earth/articleshow/137045581.cms",
+  "https://lenta.ru/news/2026/12/25/stareyshiy-parizhskiy-univermag-zakrylsya-iz-za-nehvatki-deneg/",
+  "https://www.sports.ru/basketball/1117501154-kemeron-buzer-ob-otlichii-nba-i-ncaa-kazhdyj-igrok-zdes-byl-luchshim-v.html",
+  "c157b3007000affcb294c6edb0341e86",
+  "https://tass.ru/kultura/28455059",
+  "https://timesofindia.indiatimes.com/world/us/meet-aadya-goel-17-year-old-who-received-a-stuffed-toy-from-a-stranger-during-a-hospital-stay-at-8-her-nonprofit-has-now-sent-over-15000-cards-and-5000-care-packages-to-children-across-five-countries/articleshow/137043026.cms",
+  "https://lenta.ru/news/2026/12/25/samoy-krasivoy-devushke-planety-prihodilos-sovmeschat-dve-raboty-i-uchebu/",
+  "https://www.sports.ru/hockey/1117502337-rybin-o-dinamo-minsk-budut-borotsya-putevku-v-plej-off-s-shanxaem.html",
+  "eacd1e97d9f760dbfbc0fd34b6f26410"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -7013,7 +7040,8 @@
   "ed0ff4e85f5c791b",
   "21ad82c3a0b21949",
   "9c4c076d8353770d",
-  "098c4ad599c2a5a0"
+  "098c4ad599c2a5a0",
+  "ad4de32e184a99f9"
  ],
  "published": [
   {
@@ -10025,6 +10053,15 @@
    "score": 8.0,
    "category": "наука",
    "at": "2026-12-25T16:31:53+00:00"
+  },
+  {
+   "title": "Подросток собрал 20 тысяч теплых вещей для нуждающихся",
+   "post": "Айден Сильвертон начал собирать теплые вещи для бездомных еще ребенком, когда заметил человека в рваных носках. За десять лет он организовал масштабный сбор, передав нуждающимся более 20 тысяч предметов зимней одежды.",
+   "link": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+   "source": "Good News Network",
+   "score": 10.0,
+   "category": "общество",
+   "at": "2026-12-25T17:02:09+00:00"
   }
  ],
  "published_roots": [
@@ -13274,9 +13311,17 @@
    "самк",
    "соба",
    "эмпа"
+  ],
+  [
+   "веще",
+   "нужд",
+   "подр",
+   "собр",
+   "тепл",
+   "тыся"
   ]
  ],
- "last_category": "наука",
+ "last_category": "общество",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T11:16:18+00:00",
@@ -13286,29 +13331,29 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T16:31:35+00:00",
-  "Лента.ру": "2026-12-25T16:31:35+00:00",
-  "Hi-Tech Mail": "2026-12-25T16:31:35+00:00",
-  "Спортс.ру": "2026-12-25T16:31:35+00:00",
+  "ТАСС": "2026-12-25T17:02:02+00:00",
+  "Лента.ру": "2026-12-25T17:02:02+00:00",
+  "Hi-Tech Mail": "2026-12-25T17:02:02+00:00",
+  "Спортс.ру": "2026-12-25T17:02:02+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-25T15:46:34+00:00",
-  "Times of India": "2026-12-25T16:31:35+00:00",
+  "Times of India": "2026-12-25T17:02:02+00:00",
   "Phys.org": "2026-12-25T16:31:35+00:00",
   "Medical Xpress": "2026-12-25T15:16:23+00:00",
   "Naked Science": "2026-12-25T15:16:23+00:00",
-  "Good News Network": "2026-12-25T14:16:36+00:00",
+  "Good News Network": "2026-12-25T17:02:02+00:00",
   "BBC": "2026-12-25T16:31:35+00:00",
   "BBC Наука": "2026-12-25T13:46:57+00:00",
   "Al Jazeera": "2026-12-25T16:31:35+00:00",
   "Deutsche Welle": "2026-12-25T15:16:23+00:00",
   "BBC Sport": "2026-12-25T15:16:23+00:00",
-  "N+1": "2026-12-25T15:46:34+00:00",
+  "N+1": "2026-12-25T17:02:02+00:00",
   "CBC": "2026-12-25T15:16:23+00:00",
   "ABC Australia": "2026-12-25T15:16:23+00:00",
   "The Japan Times": "2026-12-25T09:16:57+00:00",
-  "Africanews": "2026-12-25T16:31:35+00:00",
+  "Africanews": "2026-12-25T17:02:02+00:00",
   "Science Daily": "2026-12-25T15:46:34+00:00",
   "NASA": "2026-12-25T06:16:11+00:00",
   "Space.com": "2026-12-25T16:31:35+00:00",
@@ -13765,22 +13810,22 @@
     "posted": 1
    },
    "Hi-Tech Mail": {
-    "seen": 34,
-    "good": 10,
+    "seen": 39,
+    "good": 11,
     "posted": 5
    },
    "Times of India": {
-    "seen": 133,
-    "good": 25,
+    "seen": 137,
+    "good": 27,
     "posted": 2
    },
    "ТАСС": {
-    "seen": 164,
+    "seen": 168,
     "posted": 4,
-    "good": 28
+    "good": 29
    },
    "Лента.ру": {
-    "seen": 149,
+    "seen": 153,
     "posted": 3,
     "good": 4
    },
@@ -13806,9 +13851,9 @@
     "good": 5
    },
    "Спортс.ру": {
-    "seen": 121,
+    "seen": 126,
     "posted": 4,
-    "good": 7
+    "good": 8
    },
    "The Japan Times": {
     "seen": 28
@@ -13843,19 +13888,20 @@
     "seen": 1
    },
    "Africanews": {
-    "seen": 11,
+    "seen": 12,
     "good": 2
    },
    "N+1": {
-    "seen": 6,
+    "seen": 7,
     "good": 1
    },
    "Open Culture": {
     "seen": 1
    },
    "Good News Network": {
-    "seen": 3,
-    "good": 2
+    "seen": 4,
+    "good": 3,
+    "posted": 1
    },
    "The Verge": {
     "seen": 3
