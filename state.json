@@ -6864,7 +6864,33 @@
   "https://tass.ru/armiya-i-opk/28452837",
   "https://lenta.ru/news/2026/12/25/neyroset-rasshifrovala-shifr-1870-h-i-ukazala-koordinaty-poterya/",
   "https://www.sports.ru/chess/1117503574-chempionat-mira-po-rapidu-2026-zhen.html",
-  "https://tass.ru/politika/28455209"
+  "https://tass.ru/politika/28455209",
+  "https://lenta.ru/news/2026/12/26/v-afrikanskoy-strane-bolee-30-chelovek-umerli-ot-neizvestnoy-bolezni/",
+  "https://www.sports.ru/hockey/1117503741-chistyakov-blizok-k-vozvrashheniyu-v-sostav-zashhitnik-avangarda-propu.html",
+  "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo#0",
+  "https://lenta.ru/news/2026/12/25/shlemenko-stal-chempionom-aca/",
+  "https://tass.ru/sport/28455323",
+  "https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-1700-ses-calls/107537548",
+  "https://timesofindia.indiatimes.com/india/rahul-arrogance-destroying-india-bloc-says-bjp/articleshow/137049073.cms",
+  "https://www.sports.ru/football/1117503740-mitrofanov-ob-eks-sovladelcze-torpedo-soboleve-u-nas-net-informaczii-c.html",
+  "https://lenta.ru/news/2026/12/26/stalo-izvestno-o-panike-evrosoyuza-iz-za-plana-trampa-po-ukraine/",
+  "https://tass.ru/mezhdunarodnaya-panorama/28455325",
+  "https://www.abc.net.au/news/2026-12-26/act-most-popular-baby-names-in-2026/107524756",
+  "https://timesofindia.indiatimes.com/india/akhilesh-pitches-for-ahir-pm-day-after-rahuls-i-dont-care-remark/articleshow/137049048.cms",
+  "https://www.sports.ru/football/1117503691-uefa-nachal-rassledovanie-iz-za-propalestinskix-bannerov-fanatov-galat.html",
+  "https://lenta.ru/news/2026/12/26/rezhim-prekrascheniya-ognya-mezhdu-rossiey-i-ukrainoy-zavershilsya/",
+  "https://tass.ru/ekonomika/28455321",
+  "https://www.sports.ru/hockey/1117503612-buczaev-o-traktore-smog-vyjti-na-uroven-kotorogo-ozhidali-bolelshhiki.html",
+  "https://lenta.ru/news/2026/12/26/v-ssha-ochen-nizko-otsenili-shansy-zelenskogo-na-vyzhivanie/",
+  "https://tass.ru/obschestvo/28455319",
+  "https://www.sports.ru/football/1117503541-al-nasr-o-ronaldu-posle-pobedy-v-superkubke-v-futbole-est-tysyachi-ist.html",
+  "https://lenta.ru/news/2026/12/25/glava-rfs-sdelal-predpolozhenie-o-vozvraschenii-fifa-sbornoy-rossii-v-sluchae-uhoda-v-aziyu/",
+  "https://tass.ru/obschestvo/28455315",
+  "https://www.sports.ru/hockey/1117503497-shumi-babaev-nadeyus-iixf-obyazhet-perenesti-chempionat-mira-iz-german.html",
+  "https://lenta.ru/news/2026/12/25/prezident-postsovetskoy-strany-naznachil-novogo-posla-v-rossii/",
+  "https://tass.ru/sport/28455195",
+  "https://www.sports.ru/basketball/1117476153-atlanta-sharlott-vo-skolko-i-gde-smotret-translyacziyu-matcha-nba-2026.html",
+  "https://lenta.ru/news/2026/12/25/v-rossii-reshili-izmenit-pravila-oformleniya-bolnichnogo/"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -7273,7 +7299,8 @@
   "b8e91af543343826",
   "d1778101c8f70f0f",
   "9243f9c533cf9df9",
-  "0e50f56928d70b21"
+  "0e50f56928d70b21",
+  "a9dd290f8b897ff6"
  ],
  "published": [
   {
@@ -10366,6 +10393,15 @@
    "score": 10.0,
    "category": "общество",
    "at": "2026-12-25T21:17:20+00:00"
+  },
+  {
+   "title": "Центр спасения слонов в Таиланде стал домом для пожилых и раненых животных",
+   "post": "В Таиланде работает центр реабилитации, где дают приют пожилым и пострадавшим слонам. Его основательница с детства была связана с этими животными и посвятила жизнь созданию безопасного места для тех, кто нуждается в помощи и заботе после тяжелой судьбы.",
+   "link": "https://mymodernmet.com/elephant-nature-park/",
+   "source": "My Modern Met",
+   "score": 9.0,
+   "category": "животные",
+   "at": "2026-12-25T21:46:13+00:00"
   }
  ],
  "published_roots": [
@@ -13675,9 +13711,19 @@
    "путя",
    "созн",
    "чело"
+  ],
+  [
+   "домо",
+   "живо",
+   "пожи",
+   "ране",
+   "слон",
+   "спас",
+   "таил",
+   "цент"
   ]
  ],
- "last_category": "общество",
+ "last_category": "животные",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T20:16:20+00:00",
@@ -13687,27 +13733,27 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T21:16:15+00:00",
-  "Лента.ру": "2026-12-25T21:16:15+00:00",
+  "ТАСС": "2026-12-25T21:46:11+00:00",
+  "Лента.ру": "2026-12-25T21:46:11+00:00",
   "Hi-Tech Mail": "2026-12-25T20:46:19+00:00",
-  "Спортс.ру": "2026-12-25T21:16:15+00:00",
+  "Спортс.ру": "2026-12-25T21:46:11+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-25T20:46:19+00:00",
-  "Times of India": "2026-12-25T21:16:15+00:00",
+  "Times of India": "2026-12-25T21:46:11+00:00",
   "Phys.org": "2026-12-25T20:46:19+00:00",
   "Medical Xpress": "2026-12-25T18:46:14+00:00",
   "Naked Science": "2026-12-25T15:16:23+00:00",
   "Good News Network": "2026-12-25T19:16:12+00:00",
-  "BBC": "2026-12-25T20:46:19+00:00",
+  "BBC": "2026-12-25T21:46:11+00:00",
   "BBC Наука": "2026-12-25T13:46:57+00:00",
   "Al Jazeera": "2026-12-25T21:16:15+00:00",
   "Deutsche Welle": "2026-12-25T21:16:15+00:00",
   "BBC Sport": "2026-12-25T15:16:23+00:00",
   "N+1": "2026-12-25T17:31:33+00:00",
   "CBC": "2026-12-25T15:16:23+00:00",
-  "ABC Australia": "2026-12-25T21:16:15+00:00",
+  "ABC Australia": "2026-12-25T21:46:11+00:00",
   "The Japan Times": "2026-12-25T09:16:57+00:00",
   "Africanews": "2026-12-25T20:46:19+00:00",
   "Science Daily": "2026-12-25T15:46:34+00:00",
@@ -14171,17 +14217,17 @@
     "posted": 5
    },
    "Times of India": {
-    "seen": 164,
+    "seen": 166,
     "good": 33,
     "posted": 2
    },
    "ТАСС": {
-    "seen": 210,
+    "seen": 216,
     "posted": 5,
     "good": 36
    },
    "Лента.ру": {
-    "seen": 191,
+    "seen": 198,
     "posted": 3,
     "good": 5
    },
@@ -14199,7 +14245,7 @@
     "posted": 1
    },
    "ABC Australia": {
-    "seen": 28,
+    "seen": 30,
     "good": 1
    },
    "Mongabay": {
@@ -14208,7 +14254,7 @@
     "good": 5
    },
    "Спортс.ру": {
-    "seen": 169,
+    "seen": 176,
     "posted": 5,
     "good": 9
    },
@@ -14226,7 +14272,7 @@
     "posted": 3
    },
    "BBC": {
-    "seen": 8
+    "seen": 9
    },
    "Medical Xpress": {
     "posted": 2,
@@ -14241,7 +14287,7 @@
     "seen": 1
    },
    "My Modern Met": {
-    "posted": 2,
+    "posted": 3,
     "seen": 4,
     "good": 2
    },
