@@ -6316,7 +6316,39 @@
   "https://lenta.ru/news/2026/12/25/vysokie-tseny-na-krasnuyu-ikru-ob-yasnili/",
   "https://www.sports.ru/hockey/1117500588-forvard-shanxaya-odell-o-tom-dumal-li-o-zavershenii-karery-byla-serezn.html",
   "https://tass.ru/obschestvo/28453791",
-  "https://timesofindia.indiatimes.com/world/uk/meet-anusha-salhan-the-indian-origin-cambridge-student-who-will-end-a-run-of-five-male-presidencies-at-the-cambridge-union-she-is-its-youngest-president-elect-in-over-a-decade-and-takes-office-in-2027/articleshow/137034080.cms"
+  "https://timesofindia.indiatimes.com/world/uk/meet-anusha-salhan-the-indian-origin-cambridge-student-who-will-end-a-run-of-five-male-presidencies-at-the-cambridge-union-she-is-its-youngest-president-elect-in-over-a-decade-and-takes-office-in-2027/articleshow/137034080.cms",
+  "https://tass.ru/kultura/28454087",
+  "https://tass.ru/obschestvo/28454063",
+  "https://tass.ru/kultura/28454035",
+  "https://lenta.ru/news/2026/12/25/dvoe-rossiyan-iznasilovali-shkolnitsu-na-beregu-morya/",
+  "https://www.aljazeera.com/?t=1798178309",
+  "https://timesofindia.indiatimes.com/india/testament-to-peace-amit-shah-says-no-crpf-jawan-killed-in-2026-first-in-nearly-40-years/articleshow/137038817.cms",
+  "news717402048",
+  "https://news.mongabay.com/?p=340292",
+  "news717401998",
+  "ae4621b63aacdc5483465ef199942cd5",
+  "7e69c648-0056-11f2-b575-8f97a9cbccb8",
+  "https://lenta.ru/news/2026/12/25/boytsam-ahmata-vruchili-medali-za-vossoedinenie-harkovskoy-oblasti-s-rossiey/",
+  "https://www.sports.ru/basketball/1117500822-markus-xovard-vera-glavnyj-fundament-u-menya-dazhe-est-stepeni-bakalav.html",
+  "https://tass.ru/nauka/28453949",
+  "https://timesofindia.indiatimes.com/india/by-2047-india-should-be-reservation-free-says-up-bjp-leader-udaybhan-karwariya-congress-hits-out/articleshow/137039464.cms",
+  "https://www.aljazeera.com/?t=1798195100",
+  "news717401954",
+  "df84f34d662259da0d79c584e81e11ba",
+  "06944abc-0056-11f2-a328-4126fffaea2d",
+  "https://lenta.ru/news/2026/12/25/vlasti-vypustili-zayavlenie-posle-obrusheniya-shkoly-v-rossiyskom-gorode/",
+  "https://www.sports.ru/cycle-racing/1117500790-mezhdunarodnyj-soyuz-velosipedistov-razreshil-registracziyu-rossijskix.html",
+  "https://tass.ru/kosmos/28454089",
+  "https://timesofindia.indiatimes.com/world/us/us-judge-orders-ice-to-reveal-locations-of-thousands-of-detained-immigrants/articleshow/137039463.cms",
+  "065bcdb48a18af0957ad8cfeb739117c",
+  "https://lenta.ru/news/2026/12/25/ischeznuvshie-iz-seyfa-rossiyskoy-kompanii-yuvelirnye-ukrasheniya-na-milliony-popali-na-video/",
+  "https://www.sports.ru/hockey/1117500758-stepashin-o-tom-stoit-li-ovechkinu-sygrat-za-dinamo-mozhet-2-3-matcha-.html",
+  "https://tass.ru/proisshestviya/28454111",
+  "https://timesofindia.indiatimes.com/world/europe/object-downed-by-finland-likely-a-russian-cruise-missile-president/articleshow/137039024.cms",
+  "0f7ccb45d2b873b8354a654a75eec871",
+  "https://lenta.ru/news/2026/12/25/rossiyanam-dali-sovet-o-privivkah-v-puteshestviyah/",
+  "https://www.sports.ru/basketball/1117500800-anton-sushhik-avtodor-vybyl-na-3-4-nedeli-posle-appendektomii.html",
+  "https://tass.ru/obschestvo/28454119"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -6706,7 +6738,8 @@
   "83a31c7ad5c9f58a",
   "e5f66ff5453ce786",
   "c87ad7e8da6baf63",
-  "1e84c71878fe1632"
+  "1e84c71878fe1632",
+  "361e9235409cf808"
  ],
  "published": [
   {
@@ -9628,6 +9661,15 @@
    "score": 8.0,
    "category": "наука",
    "at": "2026-12-25T11:16:29+00:00"
+  },
+  {
+   "title": "Фанаты футбольного клуба установили елку в городе вопреки решению мэрии",
+   "post": "Власти Ростока решили сэкономить и заменить живую елку на видеопроекцию, но фанаты местного футбольного клуба не согласились с таким решением. Они самостоятельно привезли дерево и установили его в центре города, украсив верхушку клубной символикой.",
+   "link": "https://www.sports.ru/football/1117499839-fanaty-ganzy-sami-prinesli-i-zilil-betonom-rozhdestvennskuyu-elku-posl.html",
+   "source": "Спортс.ру",
+   "score": 8.0,
+   "category": "общество",
+   "at": "2026-12-25T11:46:18+00:00"
   }
  ],
  "published_roots": [
@@ -12794,34 +12836,44 @@
    "нашл",
    "редк",
    "сихо"
+  ],
+  [
+   "вопр",
+   "горо",
+   "клуб",
+   "мэри",
+   "реше",
+   "уста",
+   "фана",
+   "футб"
   ]
  ],
- "last_category": "наука",
+ "last_category": "общество",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T11:16:18+00:00",
   "The Art Newspaper": "2026-12-24T20:46:28+00:00",
-  "Mongabay": "2026-12-25T07:16:12+00:00",
+  "Mongabay": "2026-12-25T11:46:13+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T11:16:18+00:00",
-  "Лента.ру": "2026-12-25T11:16:18+00:00",
-  "Hi-Tech Mail": "2026-12-25T09:16:57+00:00",
-  "Спортс.ру": "2026-12-25T11:16:18+00:00",
+  "ТАСС": "2026-12-25T11:46:13+00:00",
+  "Лента.ру": "2026-12-25T11:46:13+00:00",
+  "Hi-Tech Mail": "2026-12-25T11:46:13+00:00",
+  "Спортс.ру": "2026-12-25T11:46:13+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
-  "France 24": "2026-12-25T10:48:10+00:00",
-  "Times of India": "2026-12-25T11:16:18+00:00",
-  "Phys.org": "2026-12-24T20:46:28+00:00",
+  "France 24": "2026-12-25T11:46:13+00:00",
+  "Times of India": "2026-12-25T11:46:13+00:00",
+  "Phys.org": "2026-12-25T11:46:13+00:00",
   "Medical Xpress": "2026-12-24T20:46:28+00:00",
   "Naked Science": "2026-12-25T08:47:08+00:00",
   "Good News Network": "2026-12-25T10:16:11+00:00",
   "BBC": "2026-12-25T04:16:30+00:00",
   "BBC Наука": "2026-12-25T09:46:19+00:00",
-  "Al Jazeera": "2026-12-25T11:16:18+00:00",
+  "Al Jazeera": "2026-12-25T11:46:13+00:00",
   "Deutsche Welle": "2026-12-25T11:16:18+00:00",
   "BBC Sport": "2026-12-25T10:48:10+00:00",
   "N+1": "2026-12-25T10:16:11+00:00",
@@ -13284,35 +13336,35 @@
     "good": 1
    },
    "Hi-Tech Mail": {
-    "seen": 25,
+    "seen": 29,
     "good": 9,
     "posted": 4
    },
    "Times of India": {
-    "seen": 98,
+    "seen": 101,
     "good": 18,
     "posted": 1
    },
    "ТАСС": {
-    "seen": 125,
+    "seen": 129,
     "posted": 3,
-    "good": 17
+    "good": 19
    },
    "Лента.ру": {
-    "seen": 112,
+    "seen": 116,
     "posted": 3,
     "good": 2
    },
    "France 24": {
     "posted": 2,
-    "seen": 6,
-    "good": 1
+    "seen": 8,
+    "good": 2
    },
    "Deutsche Welle": {
     "seen": 8
    },
    "Al Jazeera": {
-    "seen": 35,
+    "seen": 36,
     "good": 2
    },
    "ABC Australia": {
@@ -13320,19 +13372,20 @@
    },
    "Mongabay": {
     "posted": 4,
-    "seen": 3,
+    "seen": 4,
     "good": 2
    },
    "Спортс.ру": {
-    "seen": 81,
-    "posted": 2,
+    "seen": 85,
+    "posted": 3,
     "good": 5
    },
    "The Japan Times": {
     "seen": 28
    },
    "Phys.org": {
-    "posted": 1
+    "posted": 1,
+    "seen": 2
    },
    "Naked Science": {
     "seen": 6,
