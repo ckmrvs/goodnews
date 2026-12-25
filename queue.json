@@ -23,7 +23,8 @@
    "редк"
   ],
   "queued_at": "2026-12-24T02:02:03+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9
  },
  {
   "id": "https://nplus1.ru/news/2026/12/23/anito-cel-go",
@@ -36,7 +37,7 @@
   "source": "N+1",
   "lang": "ru",
   "category": "медицина",
-  "score": 9.0,
+  "score": 8.0,
   "fingerprint": "97cbc0c85c58fd80",
   "roots": [
    "лече",
@@ -47,7 +48,8 @@
    "тера"
   ],
   "queued_at": "2026-12-23T06:01:42+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "https://tass.ru/nauka/28445053",
@@ -60,7 +62,7 @@
   "source": "ТАСС",
   "lang": "ru",
   "category": "медицина",
-  "score": 9.0,
+  "score": 8.0,
   "fingerprint": "846280acb72e4af4",
   "roots": [
    "боле",
@@ -70,7 +72,8 @@
    "редк"
   ],
   "queued_at": "2026-12-23T05:31:39+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "news717166381",
@@ -83,7 +86,7 @@
   "source": "Medical Xpress",
   "lang": "en",
   "category": "медицина",
-  "score": 9.0,
+  "score": 7.0,
   "fingerprint": "916c71a1a8c9b724",
   "roots": [
    "желе",
@@ -94,7 +97,8 @@
    "спос"
   ],
   "queued_at": "2026-12-22T23:59:16+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "news717177739",
@@ -107,7 +111,7 @@
   "source": "Medical Xpress",
   "lang": "en",
   "category": "медицина",
-  "score": 9.0,
+  "score": 7.0,
   "fingerprint": "390b864e54ec96ac",
   "roots": [
    "apoe",
@@ -117,7 +121,8 @@
    "защи"
   ],
   "queued_at": "2026-12-22T22:31:36+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "news717171302",
@@ -130,7 +135,7 @@
   "source": "Medical Xpress",
   "lang": "en",
   "category": "медицина",
-  "score": 9.0,
+  "score": 7.0,
   "fingerprint": "2214f9b16c96793c",
   "roots": [
    "гипе",
@@ -140,7 +145,8 @@
    "ранн"
   ],
   "queued_at": "2026-12-22T21:02:00+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "news717167461",
@@ -153,7 +159,7 @@
   "source": "Medical Xpress",
   "lang": "en",
   "category": "медицина",
-  "score": 9.0,
+  "score": 8.0,
   "fingerprint": "f43612a2ba7817c3",
   "roots": [
    "анал",
@@ -166,7 +172,8 @@
    "симп"
   ],
   "queued_at": "2026-12-22T20:01:45+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "news717167281",
@@ -189,7 +196,8 @@
    "пере"
   ],
   "queued_at": "2026-12-22T20:01:45+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9
  },
  {
   "id": "fd8b2225a2338dc5e73be7789caa3bbe",
@@ -202,7 +210,7 @@
   "source": "Hi-Tech Mail",
   "lang": "ru",
   "category": "медицина",
-  "score": 9.0,
+  "score": 7.0,
   "fingerprint": "a2444ef51a5a21e7",
   "roots": [
    "боле",
@@ -213,7 +221,8 @@
    "тайн"
   ],
   "queued_at": "2026-12-22T18:18:26+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "1cb5389303c3857d9df59ad313d13756",
@@ -236,7 +245,8 @@
    "спос"
   ],
   "queued_at": "2026-12-24T12:16:30+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "4f9bb4b8b4e04aa6c6a2aa14648cec8f",
@@ -259,7 +269,8 @@
    "прош"
   ],
   "queued_at": "2026-12-24T09:46:17+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "3a6057790a9cccfb9bde8620b41f7b10",
@@ -280,7 +291,8 @@
    "спро"
   ],
   "queued_at": "2026-12-24T06:16:13+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo#3",
@@ -293,7 +305,7 @@
   "source": "BBC",
   "lang": "en",
   "category": "медицина",
-  "score": 8.0,
+  "score": 9.0,
   "fingerprint": "e0f05246515af48a",
   "roots": [
    "боре",
@@ -303,7 +315,8 @@
    "фарм"
   ],
   "queued_at": "2026-12-23T23:31:34+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9
  },
  {
   "id": "news717246661",
@@ -316,7 +329,7 @@
   "source": "Medical Xpress",
   "lang": "en",
   "category": "медицина",
-  "score": 8.0,
+  "score": 9.0,
   "fingerprint": "0e451f0b8ca27e3e",
   "roots": [
    "восс",
@@ -327,7 +340,8 @@
    "спос"
   ],
   "queued_at": "2026-12-23T23:31:34+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9
  },
  {
   "id": "news717262501",
@@ -340,7 +354,7 @@
   "source": "Medical Xpress",
   "lang": "en",
   "category": "медицина",
-  "score": 8.0,
+  "score": 7.0,
   "fingerprint": "d924e568dad58696",
   "roots": [
    "борь",
@@ -351,7 +365,8 @@
    "созд"
   ],
   "queued_at": "2026-12-23T22:01:40+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "news717259441",
@@ -377,7 +392,8 @@
    "прил"
   ],
   "queued_at": "2026-12-23T21:31:27+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "news717171368",
@@ -402,7 +418,8 @@
    "фабр"
   ],
   "queued_at": "2026-12-23T20:31:45+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "news717172741",
@@ -427,7 +444,8 @@
    "суще"
   ],
   "queued_at": "2026-12-23T19:01:48+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
@@ -440,7 +458,7 @@
   "source": "Science Daily Здоровье",
   "lang": "en",
   "category": "медицина",
-  "score": 8.0,
+  "score": 7.0,
   "fingerprint": "5f73b649ec90822e",
   "roots": [
    "диаб",
@@ -449,7 +467,8 @@
    "сред"
   ],
   "queued_at": "2026-12-23T18:01:51+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "news717246723",
@@ -462,7 +481,7 @@
   "source": "Medical Xpress",
   "lang": "en",
   "category": "медицина",
-  "score": 8.0,
+  "score": 7.0,
   "fingerprint": "2d1f884be4842322",
   "roots": [
    "боле",
@@ -474,7 +493,8 @@
    "спос"
   ],
   "queued_at": "2026-12-23T17:16:46+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "cf258bcace43b572b143fe932ef483fe",
@@ -487,7 +507,7 @@
   "source": "Hi-Tech Mail",
   "lang": "ru",
   "category": "медицина",
-  "score": 8.0,
+  "score": 9.0,
   "fingerprint": "ea1e7f7bd338a659",
   "roots": [
    "врач",
@@ -498,7 +518,8 @@
    "стра"
   ],
   "queued_at": "2026-12-23T15:02:02+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9
  },
  {
   "id": "https://www.goodnewsnetwork.org/?p=245181",
@@ -511,7 +532,7 @@
   "source": "Good News Network",
   "lang": "en",
   "category": "общество",
-  "score": 8.0,
+  "score": 10.0,
   "fingerprint": "ed6c5fc7e21c1c27",
   "roots": [
    "игру",
@@ -520,7 +541,8 @@
    "прав"
   ],
   "queued_at": "2026-12-23T14:31:34+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 10
  },
  {
   "id": "21d7350437c5e4b1582472a9bc1f05d5",
@@ -533,7 +555,7 @@
   "source": "Hi-Tech Mail",
   "lang": "ru",
   "category": "медицина",
-  "score": 8.0,
+  "score": 9.0,
   "fingerprint": "0f027e4bb3ef08be",
   "roots": [
    "neur",
@@ -545,31 +567,8 @@
    "людя"
   ],
   "queued_at": "2026-12-23T07:31:52+00:00",
-  "checked": true
- },
- {
-  "id": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
-  "title": "Kenya: Ebola outbreak over, says Health Ministry",
-  "title_ru": "В Кении официально завершилась вспышка лихорадки Эбола",
-  "post": "Последнего пациента выписали из больницы 11 ноября, после чего начался отсчет периода безопасности. При этом в Демократической Республике Конго эпидемия продолжается.",
-  "summary": "The countdown to Ebola-free status began when the last patient was discharged from the hospital on November 11. But the outbreak continues in DR Congo.",
-  "image": "",
-  "link": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
-  "source": "Deutsche Welle",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "b5be56b9742cf689",
-  "roots": [
-   "вспы",
-   "заве",
-   "кени",
-   "лихо",
-   "офиц",
-   "эбол"
-  ],
-  "queued_at": "2026-12-23T07:01:51+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9
  },
  {
   "id": "https://www.japantimes.co.jp/article/650660/",
@@ -582,7 +581,7 @@
   "source": "The Japan Times",
   "lang": "en",
   "category": "общество",
-  "score": 8.0,
+  "score": 7.0,
   "fingerprint": "6e362d7224cbb7aa",
   "roots": [
    "рожд",
@@ -592,7 +591,8 @@
    "япон"
   ],
   "queued_at": "2026-12-23T07:01:51+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "https://news.mongabay.com/?p=340218",
@@ -605,7 +605,7 @@
   "source": "Mongabay",
   "lang": "en",
   "category": "животные",
-  "score": 8.0,
+  "score": 9.0,
   "fingerprint": "ec1f63e1d594ec83",
   "roots": [
    "бывш",
@@ -614,32 +614,8 @@
    "охот"
   ],
   "queued_at": "2026-12-23T03:32:23+00:00",
-  "checked": true
- },
- {
-  "id": "https://lenta.ru/news/2026/12/23/trizhdy-spasennogo-ot-kazni-muzhchinu-vypustili-na-volyu-posle-29-let-v-tyurme/",
-  "title": "Трижды спасенного от казни мужчину выпустили на волю после 29 лет в тюрьме",
-  "title_ru": "Трижды приговоренного к казни мужчину освободили после 29 лет в тюрьме",
-  "post": "Мужчина провел в заключении почти три десятилетия, прежде чем его вина была окончательно опровергнута. Его трижды приговаривали к высшей мере наказания, но каждый раз приговоры отменялись из-за новых обстоятельств дела.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/18/16/20261218161136702/pic_30e68872690b90554a09c4ff3fa8038f.jpg",
-  "link": "https://lenta.ru/news/2026/12/23/trizhdy-spasennogo-ot-kazni-muzhchinu-vypustili-na-volyu-posle-29-let-v-tyurme/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "d5583cb6b7208fc1",
-  "roots": [
-   "казн",
-   "мужч",
-   "осво",
-   "посл",
-   "приг",
-   "триж",
-   "тюрь"
-  ],
-  "queued_at": "2026-12-23T01:01:57+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9
  },
  {
   "id": "news717162841",
@@ -663,7 +639,8 @@
    "рако"
   ],
   "queued_at": "2026-12-23T01:01:57+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "https://www.abc.net.au/news/2026-12-23/meet-the-givers-who-love-helping-others/107526816",
@@ -686,7 +663,8 @@
    "счас"
   ],
   "queued_at": "2026-12-22T23:59:16+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "news717178141",
@@ -699,7 +677,7 @@
   "source": "Medical Xpress",
   "lang": "en",
   "category": "медицина",
-  "score": 8.0,
+  "score": 7.0,
   "fingerprint": "2a61cae6fd326114",
   "roots": [
    "забо",
@@ -711,7 +689,8 @@
    "сосу"
   ],
   "queued_at": "2026-12-22T22:01:46+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "https://www.abc.net.au/news/2026-12-23/detection-dogs-to-help-slow-spread-of-shot-hole-borer/107497610",
@@ -734,7 +713,8 @@
    "спас"
   ],
   "queued_at": "2026-12-22T21:31:52+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "https://www.abc.net.au/news/2026-12-23/grassroots-men-support-group-health-drug-alcohol-rehab-kakadu/107521274",
@@ -759,7 +739,8 @@
    "труд"
   ],
   "queued_at": "2026-12-22T21:02:00+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf",
@@ -782,7 +763,8 @@
    "рожд"
   ],
   "queued_at": "2026-12-22T21:02:00+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "news717174541",
@@ -795,7 +777,7 @@
   "source": "Phys.org",
   "lang": "en",
   "category": "медицина",
-  "score": 8.0,
+  "score": 7.0,
   "fingerprint": "81f99234b585b1f8",
   "roots": [
    "белк",
@@ -807,7 +789,8 @@
    "токс"
   ],
   "queued_at": "2026-12-22T20:31:27+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "https://www.goodnewsnetwork.org/?p=245208",
@@ -820,7 +803,7 @@
   "source": "Good News Network",
   "lang": "en",
   "category": "общество",
-  "score": 8.0,
+  "score": 9.0,
   "fingerprint": "38dc7faa9bf0c295",
   "roots": [
    "анон",
@@ -830,30 +813,8 @@
    "моне"
   ],
   "queued_at": "2026-12-22T17:47:34+00:00",
-  "checked": true
- },
- {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm",
-  "title": "Supermassive black holes may be hurtling through galaxies at millions of miles an hour",
-  "title_ru": "Сверхмассивные черные дыры могут покидать свои галактики",
-  "post": "Астрономы нашли доказательства того, что сверхмассивные черные дыры могут выбрасываться из центров своих галактик после столкновений. Это происходит из-за мощных гравитационных волн, которые буквально выталкивают объект в открытый космос.",
-  "summary": "Astronomers analyzing nearly 100,000 quasars have uncovered compelling evidence that supermassive black holes can be violently kicked out of the centers of their galaxies following powerful cosmic collisions. When two black holes merge, unevenly emitted gravitational waves can propel the resulting black hole at speeds of several million kilometers per hour, potentially sending it swinging through its galaxy like a giant cosmic pendulum.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "космос",
-  "score": 8.0,
-  "fingerprint": "095fffdeff185c7c",
-  "roots": [
-   "гала",
-   "могу",
-   "поки",
-   "свер",
-   "черн"
-  ],
-  "queued_at": "2026-12-22T16:31:40+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9
  },
  {
   "id": "https://www.sciencedaily.com/releases/2026/12/261212075355.htm",
@@ -877,7 +838,8 @@
    "спос"
   ],
   "queued_at": "2026-12-22T16:01:48+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "news717151164",
@@ -902,7 +864,8 @@
    "разн"
   ],
   "queued_at": "2026-12-22T15:31:48+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "news717244854",
@@ -915,7 +878,7 @@
   "source": "Phys.org",
   "lang": "en",
   "category": "природа",
-  "score": 7.0,
+  "score": 8.0,
   "fingerprint": "04a427b73329532d",
   "roots": [
    "губк",
@@ -924,7 +887,8 @@
    "созд"
   ],
   "queued_at": "2026-12-24T11:16:13+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "https://naked-science.ru/?p=1236878",
@@ -947,30 +911,8 @@
    "фото"
   ],
   "queued_at": "2026-12-24T08:16:34+00:00",
-  "checked": true
- },
- {
-  "id": "https://naked-science.ru/?p=1236760",
-  "title": "Физики объяснили мозаичное строение вихрей в сверхпроводнике",
-  "title_ru": "Физики объяснили, как устроены вихри в сверхпроводниках",
-  "post": "Физики из ВШЭ и их коллеги раскрыли секрет мозаичного строения вихрей в сверхпроводящих пленках ниобия. Компьютерное моделирование показало, как именно меняются свойства электронов внутри этих структур.",
-  "summary": "Ученые МИЭМ ВШЭ вместе с коллегами из России и Франции исследовали, как устроены сверхпроводящие вихри в тонких пленках ниобия — металла, который используют в сверхпроводящей электронике. С помощью компьютерного моделирования они обнаружили, что электронные свойства внутри вихрей меняются скачкообразно, образуя рисунок, похожий на мозаику. Открытие помогает понять поведение вихрей, от которого зависят потери энергии в сверхпроводящих устройствах.",
-  "image": "https://naked-science.ru/wp-content/uploads/2026/12/image-5edeeb34.jpg",
-  "link": "https://naked-science.ru/article/column/mozaichnoe-stroenie-vihrej",
-  "source": "Naked Science",
-  "lang": "ru",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "6b7e3747970ebf79",
-  "roots": [
-   "вихр",
-   "объя",
-   "свер",
-   "устр",
-   "физи"
-  ],
-  "queued_at": "2026-12-24T08:16:34+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "https://www.abc.net.au/news/2026-12-24/rfds-plane-makes-rare-eyre-highway-landing-eucla-sa-wa/107535088",
@@ -993,7 +935,8 @@
    "экст"
   ],
   "queued_at": "2026-12-24T07:46:15+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "https://www.abc.net.au/news/2026-12-24/michelin-arrival-brings-booking-spike-extra-jobs-tourism/107534748",
@@ -1006,7 +949,7 @@
   "source": "ABC Australia",
   "lang": "en",
   "category": "общество",
-  "score": 7.0,
+  "score": 8.0,
   "fingerprint": "44ef24a5b4b17077",
   "roots": [
    "mich",
@@ -1017,31 +960,8 @@
    "рест"
   ],
   "queued_at": "2026-12-24T04:31:41+00:00",
-  "checked": true
- },
- {
-  "id": "https://www.aljazeera.com/?t=1798072703",
-  "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
-  "title_ru": "Кэтрин Поллард впервые возглавила ООН на временной основе",
-  "post": "Уроженка Гайаны назначена исполняющей обязанности генерального секретаря организации.",
-  "summary": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
-  "image": "",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
-  "source": "Al Jazeera",
-  "lang": "en",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "cbd17399c35ed95d",
-  "roots": [
-   "возг",
-   "впер",
-   "врем",
-   "кэтр",
-   "осно",
-   "полл"
-  ],
-  "queued_at": "2026-12-24T01:01:39+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "https://naked-science.ru/?p=1236932",
@@ -1065,7 +985,8 @@
    "пуст"
   ],
   "queued_at": "2026-12-24T13:16:19+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "https://nplus1.ru/news/2026/12/24/nautilus-pearl",
@@ -1087,30 +1008,8 @@
    "наут"
   ],
   "queued_at": "2026-12-24T13:16:19+00:00",
-  "checked": true
- },
- {
-  "id": "news717314659",
-  "title": "Gallium oxide detector achieves improved energy resolution",
-  "title_ru": "Ученые улучшили разрешение детектора альфа-частиц",
-  "post": "Новое исследование позволило улучшить разрешение прибора на основе оксида галлия, что повысило точность измерений.",
-  "summary": "A new study has improved the energy resolution of a gallium oxide (Ga2O3)-based alpha-particle detector from 4.3% to 3.05%, further enhancing its spectroscopic performance.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/gallium-oxide-detector.jpg",
-  "link": "https://phys.org/news/2026-12-gallium-oxide-detector-energy-resolution.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "b692f2df42b18622",
-  "roots": [
-   "альф",
-   "дете",
-   "разр",
-   "улуч",
-   "част"
-  ],
-  "queued_at": "2026-12-24T13:16:19+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "yZTTFRrKgRirxAeusqyxEN",
@@ -1133,7 +1032,8 @@
    "явле"
   ],
   "queued_at": "2026-12-24T13:16:19+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "042c95c2195d334dd3e4144af457d402",
@@ -1158,7 +1058,8 @@
    "снаб"
   ],
   "queued_at": "2026-12-24T13:46:12+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "news717315569",
@@ -1182,7 +1083,8 @@
    "слюн"
   ],
   "queued_at": "2026-12-24T14:16:16+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "news717324831",
@@ -1206,7 +1108,8 @@
    "расш"
   ],
   "queued_at": "2026-12-24T14:16:16+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "https://naked-science.ru/?p=1236855",
@@ -1228,7 +1131,8 @@
    "разр"
   ],
   "queued_at": "2026-12-24T15:17:05+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "https://news.mongabay.com/?post_type=short-article&p=340521",
@@ -1251,31 +1155,8 @@
    "таил"
   ],
   "queued_at": "2026-12-24T15:17:05+00:00",
-  "checked": true
- },
- {
-  "id": "8Sn4L48k5g39PKUiaBzFU5",
-  "title": "Earth glows like Christmas lights | Space photo of the day for Dec. 24, 2026",
-  "title_ru": "Астронавт NASA запечатлел Землю, сияющую как новогодняя гирлянда",
-  "post": "Астронавт НАСА сделал потрясающий снимок Юго-Восточной Азии с борту МКС. На фотографии ночные огни городов и рыбацких судов сияют на поверхности планеты словно рождественская гирлянда.",
-  "summary": "NASA astronaut Luke Delaney on the International Space Station captured this long exposure shot of the colorful lights from fishing boats and cities across Southeast Asia on Nov. 28, 2026.",
-  "image": "https://cdn.mos.cms.futurecdn.net/yugRDabbw3goczbUF2rHsX-1920-80.jpg",
-  "link": "https://www.space.com/astronomy/earth/earth-glows-like-christmas-lights-space-photo-of-the-day-for-dec-24-2026",
-  "source": "Space.com",
-  "lang": "en",
-  "category": "космос",
-  "score": 8.0,
-  "fingerprint": "21ad82c3a0b21949",
-  "roots": [
-   "астр",
-   "гирл",
-   "запе",
-   "земл",
-   "ново",
-   "сияю"
-  ],
-  "queued_at": "2026-12-24T15:46:11+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "http://www.africanews.com/2026/12/24/christmas-traditions-bring-bethlehems-manger-square-to-life/",
@@ -1288,7 +1169,7 @@
   "source": "Africanews",
   "lang": "en",
   "category": "общество",
-  "score": 7.0,
+  "score": 8.0,
   "fingerprint": "014709bf90155e9a",
   "roots": [
    "благ",
@@ -1299,7 +1180,8 @@
    "трад"
   ],
   "queued_at": "2026-12-24T15:46:11+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "news717165841",
@@ -1322,7 +1204,8 @@
    "помо"
   ],
   "queued_at": "2026-12-24T16:16:22+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
@@ -1346,7 +1229,8 @@
    "связ"
   ],
   "queued_at": "2026-12-24T17:46:13+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "b7ecb4b626f5717217faf07c0e48c0a6",
@@ -1369,7 +1253,8 @@
    "южно"
   ],
   "queued_at": "2026-12-24T17:46:13+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "https://mymodernmet.com/?p=863783",
@@ -1382,7 +1267,7 @@
   "source": "My Modern Met",
   "lang": "en",
   "category": "животные",
-  "score": 7.0,
+  "score": 9.0,
   "fingerprint": "01aa47a99d8432e0",
   "roots": [
    "впер",
@@ -1395,7 +1280,8 @@
    "снег"
   ],
   "queued_at": "2026-12-24T17:46:13+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9
  },
  {
   "id": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
@@ -1419,7 +1305,8 @@
    "успе"
   ],
   "queued_at": "2026-12-24T17:46:13+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "https://timesofindia.indiatimes.com/science/archaeology/texas-man-buys-193-acre-ranch-to-renovate-and-sell-discovers-98-million-year-old-dinosaur-footprints-turning-the-property-into-a-fossil-site-now-listed-for-2-99-million/articleshow/137008367.cms",
@@ -1432,7 +1319,7 @@
   "source": "Times of India",
   "lang": "en",
   "category": "наука",
-  "score": 9.0,
+  "score": 8.0,
   "fingerprint": "9e0f7b6ef0a5b0b8",
   "roots": [
    "возр",
@@ -1443,7 +1330,8 @@
    "теха"
   ],
   "queued_at": "2026-12-24T18:16:13+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "https://tass.ru/obschestvo/28451963",
@@ -1465,7 +1353,8 @@
    "спас"
   ],
   "queued_at": "2026-12-24T18:47:03+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9
  },
  {
   "id": "https://tass.ru/nauka/28452005",
@@ -1488,7 +1377,8 @@
    "созд"
   ],
   "queued_at": "2026-12-24T19:16:31+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9
  },
  {
   "id": "news717258479",
@@ -1512,7 +1402,8 @@
    "упра"
   ],
   "queued_at": "2026-12-24T19:16:31+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "news717326104",
@@ -1535,7 +1426,8 @@
    "ферм"
   ],
   "queued_at": "2026-12-24T19:16:31+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "https://timesofindia.indiatimes.com/life-style/people/he-turned-earnings-from-his-homestay-into-school-supplies-for-children-living-inside-a-tiger-reserve-karnatakas-rahul-bavaji-has-supported-nearly-300-tribal-students-every-year/articleshow/136986144.cms",
@@ -1561,7 +1453,8 @@
    "сотн"
   ],
   "queued_at": "2026-12-24T19:46:24+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9
  },
  {
   "id": "https://timesofindia.indiatimes.com/world/uk/a-welsh-father-of-two-was-diagnosed-with-stage-3-cancer-in-december-2025-less-than-a-year-later-he-set-off-across-the-atlantic-alone-sailed-2800-nautical-miles-in-20-days-and-is-now-home-for-christmas/articleshow/136980716.cms",
@@ -1574,7 +1467,7 @@
   "source": "Times of India",
   "lang": "en",
   "category": "медицина",
-  "score": 9.0,
+  "score": 10.0,
   "fingerprint": "30b892b3cfe5b7f1",
   "roots": [
    "атла",
@@ -1584,7 +1477,8 @@
    "побе"
   ],
   "queued_at": "2026-12-24T20:16:20+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 10
  },
  {
   "id": "https://takiedela.live/?p=354494",
@@ -1597,7 +1491,7 @@
   "source": "Такие дела",
   "lang": "ru",
   "category": "общество",
-  "score": 7.0,
+  "score": 9.0,
   "fingerprint": "d132eaafe686185e",
   "roots": [
    "гото",
@@ -1607,7 +1501,8 @@
    "пожи"
   ],
   "queued_at": "2026-12-24T21:16:13+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9
  },
  {
   "id": "https://www.abc.net.au/news/2026-12-25/tasmania-working-on-christmas-day/107535872",
@@ -1620,7 +1515,7 @@
   "source": "ABC Australia",
   "lang": "en",
   "category": "общество",
-  "score": 7.0,
+  "score": 9.0,
   "fingerprint": "72053b091758e65b",
   "roots": [
    "благ",
@@ -1631,7 +1526,8 @@
    "устр"
   ],
   "queued_at": "2026-12-24T21:46:17+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9
  },
  {
   "id": "1ef9a9d1418ea7eb652ef6dee302647c",
@@ -1644,7 +1540,7 @@
   "source": "Hi-Tech Mail",
   "lang": "ru",
   "category": "медицина",
-  "score": 8.0,
+  "score": 7.0,
   "fingerprint": "20299ccdffdc651b",
   "roots": [
    "боро",
@@ -1654,7 +1550,8 @@
    "помо"
   ],
   "queued_at": "2026-12-24T22:46:47+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "https://lenta.ru/news/2026/12/25/curiosity-ustanovil-rekord-prodolzhitelnosti-missii-na-marse/",
@@ -1678,7 +1575,8 @@
    "уста"
   ],
   "queued_at": "2026-12-24T23:46:10+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "https://timesofindia.indiatimes.com/life-style/people/a-man-separated-from-his-family-was-spotted-near-a-school-in-mangaluru-by-an-auto-driver-in-april-with-help-from-two-charities-he-returned-to-his-andhra-pradesh-village-and-reunited-with-relatives-after-nearly-17-years/articleshow/137007510.cms",
@@ -1703,30 +1601,8 @@
    "спус"
   ],
   "queued_at": "2026-12-25T00:16:21+00:00",
-  "checked": true
- },
- {
-  "id": "https://www.aljazeera.com/?t=1798156192",
-  "title": "Libya reopens Tripoli International Airport after 12 years of closure",
-  "title_ru": "В Ливии после 12 лет перерыва открылся международный аэропорт",
-  "post": "Международный аэропорт Триполи вновь открыл свои двери для пассажиров после 12 лет простоя. Власти Ливии уже запустили работу первого терминала и планируют строительство второго, чтобы полностью восстановить авиасообщение.",
-  "summary": "Prime Minister Dbeibah says Terminal 1 is ready for passengers, with construction to begin on a second terminal.",
-  "image": "",
-  "link": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
-  "source": "Al Jazeera",
-  "lang": "en",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "161d5f940fd9a46f",
-  "roots": [
-   "аэро",
-   "ливи",
-   "откр",
-   "пере",
-   "посл"
-  ],
-  "queued_at": "2026-12-25T01:46:11+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 10
  },
  {
   "id": "https://tass.ru/obschestvo/28452451",
@@ -1749,7 +1625,8 @@
    "числ"
   ],
   "queued_at": "2026-12-25T03:46:16+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "https://tass.ru/obschestvo/28452561",
@@ -1762,7 +1639,7 @@
   "source": "ТАСС",
   "lang": "ru",
   "category": "общество",
-  "score": 8.0,
+  "score": 9.0,
   "fingerprint": "8518d246a118f9ef",
   "roots": [
    "благ",
@@ -1772,51 +1649,8 @@
    "чело"
   ],
   "queued_at": "2026-12-25T04:46:40+00:00",
-  "checked": true
- },
- {
-  "id": "https://tass.ru/obschestvo/28452681",
-  "title": "В Дудинке восстановили теплоснабжение в 87 домах",
-  "title_ru": "В Дудинке восстановили теплоснабжение в 87 домах",
-  "post": "В Дудинке завершили ремонтные работы на теплосетях. Отопление вернулось в 87 жилых домов, где ранее произошел сбой.",
-  "summary": "",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28452681",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "85d24bc6bb8e48b6",
-  "roots": [
-   "восс",
-   "дома",
-   "дуди",
-   "тепл"
-  ],
-  "queued_at": "2026-12-25T05:46:08+00:00",
-  "checked": true
- },
- {
-  "id": "https://tass.ru/obschestvo/28452679",
-  "title": "В большую часть зданий больницы Дудинки запустили тепло",
-  "title_ru": "В больницы Дудинки вернули отопление",
-  "post": "Теплоснабжение в медицинских учреждениях Дудинки восстановлено после аварийного отключения.",
-  "summary": "",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28452679",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "05d6f5a274a2eecc",
-  "roots": [
-   "боль",
-   "верн",
-   "дуди",
-   "отоп"
-  ],
-  "queued_at": "2026-12-25T05:46:08+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9
  },
  {
   "id": "0cd2d9ae-ff19-11f1-8772-935a8f9edc59",
@@ -1829,7 +1663,7 @@
   "source": "France 24",
   "lang": "en",
   "category": "общество",
-  "score": 7.0,
+  "score": 8.0,
   "fingerprint": "d908501a4ceebc4c",
   "roots": [
    "всем",
@@ -1841,7 +1675,8 @@
    "удив"
   ],
   "queued_at": "2026-12-25T05:46:08+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "https://tass.ru/spb-news/28452617",
@@ -1866,7 +1701,8 @@
    "учас"
   ],
   "queued_at": "2026-12-25T06:46:16+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9
  },
  {
   "id": "3aa423fac317b12636f57043eaee8c5b",
@@ -1879,7 +1715,7 @@
   "source": "Hi-Tech Mail",
   "lang": "ru",
   "category": "наука",
-  "score": 8.0,
+  "score": 7.0,
   "fingerprint": "c4bab8a4a9e46f81",
   "roots": [
    "врем",
@@ -1889,7 +1725,8 @@
    "спос"
   ],
   "queued_at": "2026-12-25T06:46:16+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "4b555e3815f9444ee1f285c3bd98abbe",
@@ -1913,7 +1750,8 @@
    "текс"
   ],
   "queued_at": "2026-12-25T06:46:16+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "https://naked-science.ru/?p=1237044",
@@ -1926,7 +1764,7 @@
   "source": "Naked Science",
   "lang": "ru",
   "category": "наука",
-  "score": 7.0,
+  "score": 8.0,
   "fingerprint": "098c4ad599c2a5a0",
   "roots": [
    "люде",
@@ -1937,31 +1775,8 @@
    "эмпа"
   ],
   "queued_at": "2026-12-25T07:16:12+00:00",
-  "checked": true
- },
- {
-  "id": "http://www.africanews.com/2026/12/25/cape-town-archbishop-visits-fire-victims-in-langa-ahead-of-christmas/",
-  "title": "Cape Town archbishop visits fire victims in Langa ahead of Christmas",
-  "title_ru": "Архиепископ Кейптауна навестил пострадавших от пожара в Ланге",
-  "post": "Организация Gift of the Givers в течение пяти дней будет оказывать семьям гуманитарную помощь. Для детей подготовлена специальная рождественская программа.",
-  "summary": "Gift of the Givers spokesperson and project manager Ali Sablay said the organisation would provide essential humanitarian assistance over five days, alongside a special Christmas programme for affected families, particularly children.",
-  "image": "http://images.euronews.com/articles/stories/10/04/77/75/640x360_cmsv2_d92b8dc8-ebbc-5486-8c6f-c25dc09d8c91-10047775.jpg?1798128632",
-  "link": "http://www.africanews.com/2026/12/25/cape-town-archbishop-visits-fire-victims-in-langa-ahead-of-christmas/",
-  "source": "Africanews",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "7933c480f89aa29a",
-  "roots": [
-   "архи",
-   "кейп",
-   "ланг",
-   "наве",
-   "пожа",
-   "пост"
-  ],
-  "queued_at": "2026-12-25T07:46:42+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "https://naked-science.ru/?p=1237046",
@@ -1984,30 +1799,8 @@
    "четы"
   ],
   "queued_at": "2026-12-25T07:46:42+00:00",
-  "checked": true
- },
- {
-  "id": "https://lenta.ru/news/2026/12/25/utki-pomogli-voditelyu-inomarki-znachitelno-snizit-razmer-shtrafa/",
-  "title": "Утки помогли водителю иномарки значительно снизить размер штрафа",
-  "title_ru": "Утки помогли водителю снизить размер штрафа",
-  "post": "Водитель смог добиться снижения штрафа благодаря тому, что на дороге появились утки. Обстоятельства, вынудившие автомобилиста нарушить правила, были признаны смягчающими, что позволило пересмотреть размер взыскания.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/25/10/20261225101701710/pic_9b0583625963c9841d8b57d57a9bd914.jpg",
-  "link": "https://lenta.ru/news/2026/12/25/utki-pomogli-voditelyu-inomarki-znachitelno-snizit-razmer-shtrafa/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "e8cdfd14d7a11179",
-  "roots": [
-   "води",
-   "помо",
-   "разм",
-   "сниз",
-   "штра"
-  ],
-  "queued_at": "2026-12-25T07:46:42+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "https://naked-science.ru/?p=1237031",
@@ -2031,7 +1824,8 @@
    "пред"
   ],
   "queued_at": "2026-12-25T07:46:42+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo#1",
@@ -2044,7 +1838,7 @@
   "source": "BBC Наука",
   "lang": "en",
   "category": "животные",
-  "score": 7.0,
+  "score": 8.0,
   "fingerprint": "4db7d578d52aca32",
   "roots": [
    "зооп",
@@ -2052,7 +1846,8 @@
    "пока"
   ],
   "queued_at": "2026-12-25T08:47:08+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "https://naked-science.ru/?p=1237140",
@@ -2074,7 +1869,8 @@
    "факт"
   ],
   "queued_at": "2026-12-25T08:47:08+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "https://www.sports.ru/hockey/1117499771-tomsk-podpisal-soglashenie-s-krasnoj-mashinoj-rotenberga-v-gorode-plan.html",
@@ -2087,7 +1883,7 @@
   "source": "Спортс.ру",
   "lang": "ru",
   "category": "дети",
-  "score": 7.0,
+  "score": 9.0,
   "fingerprint": "9c4c076d8353770d",
   "roots": [
    "бесп",
@@ -2098,7 +1894,8 @@
    "хокк"
   ],
   "queued_at": "2026-12-25T08:47:08+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9
  },
  {
   "id": "0b0b089d84350c852a2b2760f1874fad",
@@ -2121,7 +1918,8 @@
    "прек"
   ],
   "queued_at": "2026-12-25T09:16:57+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "8d0399881d63550557177ad2ad1a5864",
@@ -2145,29 +1943,8 @@
    "сохр"
   ],
   "queued_at": "2026-12-25T09:16:57+00:00",
-  "checked": true
- },
- {
-  "id": "https://www.sports.ru/bobsleigh/1117500182-rossijskix-sanochnikov-poluchili-priglasili-na-kubok-mira-po-naturbanu.html",
-  "title": "Российских саночников пригласили на Кубок мира по натурбану в Италии",
-  "title_ru": "Российских саночников пригласили на этап Кубка мира в Италию",
-  "post": "Соревнования по натурбану пройдут в Лачесе с 15 по 16 января. Приглашения в нейтральном статусе получили Александр Егоров, Александр Зырянов и Екатерина Лаврентьева.",
-  "summary": "Российские саночники получили приглашения на этап Кубка мира по натурбану в Италии. Об этом сообщил главный тренер сборной России Андрей Кныр. «Мы получили официальное приглашение от итальянской провинции Южный Тироль, у нас давние хорошие отношения. Они нас поддержали, помогли нам, прислав приглашение. Рассчитываем, что нам удастся принять участие в этапе Кубка мира, который пройдет с 15 по 16 января (в Лачесе)», – сказал Кныр. Нейтральный статус получили Александр Егоров, Александр Зырянов и Европы Екатерина Лаврентьева.",
-  "image": "",
-  "link": "https://www.sports.ru/bobsleigh/1117500182-rossijskix-sanochnikov-poluchili-priglasili-na-kubok-mira-po-naturbanu.html",
-  "source": "Спортс.ру",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "ccb42e568fb47f08",
-  "roots": [
-   "итал",
-   "кубк",
-   "приг",
-   "сано"
-  ],
-  "queued_at": "2026-12-25T10:16:11+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7
  },
  {
   "id": "https://www.sports.ru/hockey/1117500588-forvard-shanxaya-odell-o-tom-dumal-li-o-zavershenii-karery-byla-serezn.html",
@@ -2180,7 +1957,7 @@
   "source": "Спортс.ру",
   "lang": "ru",
   "category": "спорт",
-  "score": 7.0,
+  "score": 9.0,
   "fingerprint": "b8e91af543343826",
   "roots": [
    "верн",
@@ -2189,7 +1966,8 @@
    "посл"
   ],
   "queued_at": "2026-12-25T11:16:18+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9
  },
  {
   "id": "https://tass.ru/nauka/28453949",
@@ -2212,7 +1990,8 @@
    "техн"
   ],
   "queued_at": "2026-12-25T11:46:13+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "https://tass.ru/nauka/28454147",
@@ -2235,7 +2014,8 @@
    "щадя"
   ],
   "queued_at": "2026-12-25T12:16:16+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9
  },
  {
   "id": "https://news.mongabay.com/?post_type=short-article&p=340552",
@@ -2260,7 +2040,8 @@
    "спас"
   ],
   "queued_at": "2026-12-25T12:46:21+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 10
  },
  {
   "id": "https://nplus1.ru/news/2026/12/25/semaglutide-cerebrospinal-fluid",
@@ -2273,7 +2054,7 @@
   "source": "N+1",
   "lang": "ru",
   "category": "медицина",
-  "score": 7.0,
+  "score": 8.0,
   "fingerprint": "b1d18e3845c0dd5e",
   "roots": [
    "белк",
@@ -2285,7 +2066,8 @@
    "уров"
   ],
   "queued_at": "2026-12-25T12:46:21+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "https://www.goodnewsnetwork.org/?p=244926",
@@ -2298,7 +2080,7 @@
   "source": "Good News Network",
   "lang": "en",
   "category": "общество",
-  "score": 9.0,
+  "score": 10.0,
   "fingerprint": "15b01b38ec895ea9",
   "roots": [
    "виде",
@@ -2310,7 +2092,8 @@
    "помо"
   ],
   "queued_at": "2026-12-25T13:16:28+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 10
  },
  {
   "id": "https://tass.ru/nauka/28454409",
@@ -2323,7 +2106,7 @@
   "source": "ТАСС",
   "lang": "ru",
   "category": "медицина",
-  "score": 9.0,
+  "score": 8.0,
   "fingerprint": "71a47eb0720f68ea",
   "roots": [
    "анти",
@@ -2332,7 +2115,8 @@
    "спос"
   ],
   "queued_at": "2026-12-25T13:16:28+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "https://timesofindia.indiatimes.com/world/us/a-tennessee-thrift-shopper-paid-8-for-a-crumbling-peter-pan-book-with-a-3-year-old-girls-name-written-inside-at-christmas-1931-two-months-of-searching-later-she-handed-it-to-that-girls-68-year-old-son/articleshow/137034244.cms",
@@ -2345,7 +2129,7 @@
   "source": "Times of India",
   "lang": "en",
   "category": "общество",
-  "score": 9.0,
+  "score": 10.0,
   "fingerprint": "60eb340aac9c21d9",
   "roots": [
    "верн",
@@ -2357,7 +2141,8 @@
    "спус"
   ],
   "queued_at": "2026-12-25T13:16:28+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 10
  },
  {
   "id": "https://www.sports.ru/tennis/1117501384-zigemund-zhdet-rebenka.html",
@@ -2379,7 +2164,8 @@
    "тенн"
   ],
   "queued_at": "2026-12-25T13:46:57+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9
  },
  {
   "id": "https://tass.ru/obschestvo/28454615",
@@ -2392,7 +2178,7 @@
   "source": "ТАСС",
   "lang": "ru",
   "category": "общество",
-  "score": 8.0,
+  "score": 9.0,
   "fingerprint": "56bf7b02b69cc810",
   "roots": [
    "глав",
@@ -2406,7 +2192,8 @@
    "семь"
   ],
   "queued_at": "2026-12-25T13:46:57+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9
  },
  {
   "id": "433f90ae9cf081597af73e486940eabd",
@@ -2427,7 +2214,8 @@
    "ульт"
   ],
   "queued_at": "2026-12-25T13:46:57+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "https://www.goodnewsnetwork.org/?p=245215",
@@ -2440,7 +2228,7 @@
   "source": "Good News Network",
   "lang": "en",
   "category": "общество",
-  "score": 9.0,
+  "score": 10.0,
   "fingerprint": "ad4de32e184a99f9",
   "roots": [
    "веще",
@@ -2451,7 +2239,8 @@
    "тыся"
   ],
   "queued_at": "2026-12-25T14:16:36+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 10
  },
  {
   "id": "https://tass.ru/obschestvo/28454663",
@@ -2464,7 +2253,7 @@
   "source": "ТАСС",
   "lang": "ru",
   "category": "медицина",
-  "score": 8.0,
+  "score": 9.0,
   "fingerprint": "fe7759fe5ba4f2c8",
   "roots": [
    "забо",
@@ -2473,7 +2262,8 @@
    "спис"
   ],
   "queued_at": "2026-12-25T14:16:36+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9
  },
  {
   "id": "https://www.sports.ru/hockey/1117501693-kejn-posetil-czentr-detskoj-onkogematologii-evander-navestil-malenkix-.html",
@@ -2498,7 +2288,8 @@
    "эван"
   ],
   "queued_at": "2026-12-25T14:46:16+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9
  },
  {
   "id": "https://tass.ru/nauka/28454637",
@@ -2523,31 +2314,8 @@
    "этал"
   ],
   "queued_at": "2026-12-25T14:46:16+00:00",
-  "checked": true
- },
- {
-  "id": "https://timesofindia.indiatimes.com/city/gurgaon/a-gurgaon-couple-waited-20-years-for-a-flat-the-consumer-commission-has-ordered-ardee-infrastructure-to-refund-the-rs-26-96-lakh-paid-in-2004-with-18-interest-ruling-that-possession-without-clear-title-or-necessary-approvals-offers-no-real-relief/articleshow/137037701.cms",
-  "title": "Waited 20 years for Gurgaon flat, couple gets Rs 26.96 lakh refund",
-  "title_ru": "Пара добилась возврата денег за квартиру спустя 20 лет ожидания",
-  "post": "Супружеская пара спустя 20 лет ожидания квартиры добилась возврата средств через суд. Инстанция обязала застройщика вернуть полную стоимость жилья с процентами, так как обещанная недвижимость так и не была передана владельцам.",
-  "summary": "NCDRC ordered ARDEE Infrastructure to refund Rs 26.96 lakh with 18% interest to two buyers. Priajit and Karan Sandhu signed an agreement in 2004 and paid almost all of the price upfront. Possession was promised within 30 months, but the couple received no flat despite demands and notices. Delhi State Commission ordered a refund, compensation and costs in 2015 after finding service deficiencies.",
-  "image": "https://static.toiimg.com/photo/msid-137038683,imgsize-219266.cms",
-  "link": "https://timesofindia.indiatimes.com/city/gurgaon/a-gurgaon-couple-waited-20-years-for-a-flat-the-consumer-commission-has-ordered-ardee-infrastructure-to-refund-the-rs-26-96-lakh-paid-in-2004-with-18-interest-ruling-that-possession-without-clear-title-or-necessary-approvals-offers-no-real-relief/articleshow/137037701.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "84211c24767a8d4d",
-  "roots": [
-   "возв",
-   "дене",
-   "доби",
-   "квар",
-   "ожид",
-   "спус"
-  ],
-  "queued_at": "2026-12-25T14:46:16+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "https://www.aljazeera.com/?t=1798207007",
@@ -2560,7 +2328,7 @@
   "source": "Al Jazeera",
   "lang": "en",
   "category": "общество",
-  "score": 7.0,
+  "score": 8.0,
   "fingerprint": "b2e2b1f159cfeee6",
   "roots": [
    "звон",
@@ -2572,6 +2340,175 @@
    "трад"
   ],
   "queued_at": "2026-12-25T14:46:16+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/25/semiletnyaya-rossiyanka-ustanovila-rekord-v-plavanii-na-spine/",
+  "title": "Семилетняя россиянка установила рекорд в плавании на спине",
+  "title_ru": "Семилетняя россиянка установила рекорд в плавании на спине",
+  "post": "Юная спортсменка преодолела дистанцию быстрее всех в своей возрастной категории на региональных соревнованиях.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/25/17/20261225174959677/pic_35fb00f7ba500e95574a3e03df3e4b6e.jpg",
+  "link": "https://lenta.ru/news/2026/12/25/semiletnyaya-rossiyanka-ustanovila-rekord-v-plavanii-na-spine/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "дети",
+  "score": 8.0,
+  "fingerprint": "41dd74c5f938f8bb",
+  "roots": [
+   "плав",
+   "реко",
+   "семи",
+   "спин",
+   "уста"
+  ],
+  "queued_at": "2026-12-25T15:16:23+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://news.mongabay.com/?post_type=short-article&p=340548",
+  "title": "Giant dung beetles help chimpanzees regenerate rainforests",
+  "title_ru": "Навозные жуки помогают шимпанзе восстанавливать леса",
+  "post": "В национальном парке Кот-д’Ивуара обнаружили, что навозные жуки играют ключевую роль в восстановлении тропических лесов. Они помогают прорастать семенам деревьев, которые шимпанзе распространяют вместе с экскрементами, обеспечивая естественное обновление флоры.",
+  "summary": "In Taï National Park, southwestern Côte d’Ivoire, chimpanzees eat the fruits of numerous dominant trees, then excrete the seeds on the forest floor. However, to germinate, those seeds need a helping hand from tiny crawlers: tunnelling dung beetles known as paracoprids, a recent study reveals. Paracoprids, including the giant dung beetle (Heliocopris dianae), carry dung, […]",
+  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24041805/Chimps-in-Tai-National-Park-768x512.jpg",
+  "link": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/",
+  "source": "Mongabay",
+  "lang": "en",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "6d1599523d3077df",
+  "roots": [
+   "восс",
+   "наво",
+   "помо",
+   "шимп"
+  ],
+  "queued_at": "2026-12-25T15:16:23+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://news.mongabay.com/?post_type=short-article&p=340522",
+  "title": "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
+  "title_ru": "Австралийский штат запретит вырубку лесов к 2030 году",
+  "post": "Власти штата Новый Южный Уэльс решили полностью отказаться от вырубки местных лесов к 2030 году. Древесину для нужд промышленности будут получать из специально высаженных плантаций, что поможет сохранить экосистемы и остановить многолетние финансовые потери отрасли.",
+  "summary": "The state government of New South Wales in Australia has announced it will end logging in its public native hardwood forests by July 2030, and shift its timber production to softwood plantations. This transition is aimed at capping years of financial losses and mounting international scrutiny of Australia’s supply chains. In a statement released Dec. […]",
+  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24165706/CumberlandForestEntry-768x512.jpg",
+  "link": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/",
+  "source": "Mongabay",
+  "lang": "en",
+  "category": "природа",
+  "score": 9.0,
+  "fingerprint": "b63ed35df316b1fe",
+  "roots": [
+   "авст",
+   "выру",
+   "запр",
+   "лесо"
+  ],
+  "queued_at": "2026-12-25T15:16:23+00:00",
+  "checked": true,
+  "joy": 9
+ },
+ {
+  "id": "news716659038",
+  "title": "Disrupted TDP-43 protein interactions trigger ALS-like changes in mice",
+  "title_ru": "Ученые нашли механизм развития бокового амиотрофического склероза",
+  "post": "Исследователи обнаружили, что нарушения взаимодействия белка TDP-43 провоцируют изменения, характерные для бокового амиотрофического склероза. Это открытие помогает лучше понять механизмы развития болезни и открывает новые пути для поиска методов лечения.",
+  "summary": "Neurodegenerative conditions, disorders that cause the progressive deterioration and loss of nerve cells in the central nervous system (CNS), affect millions of people worldwide. Some of these conditions, including amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD), have been linked with abnormalities affecting a protein called TDP-43.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/disrupted-tdp-43-prote.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-disrupted-tdp-protein-interactions-trigger.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "cc33945d3b7a452a",
+  "roots": [
+   "амио",
+   "боко",
+   "меха",
+   "нашл",
+   "разв",
+   "скле"
+  ],
+  "queued_at": "2026-12-25T15:16:23+00:00",
+  "checked": true,
+  "joy": 7
+ },
+ {
+  "id": "https://naked-science.ru/?p=1237216",
+  "title": "Зоологи выяснили, зачем кошкам вертикальные зрачки",
+  "title_ru": "Зоологи объяснили, зачем кошкам вертикальные зрачки",
+  "post": "Зоологи выяснили, что вертикальные зрачки у кошек нужны не для охоты, а для защиты глаз от яркого света и лучшей ориентации в пространстве. Исследование охватило 700 видов млекопитающих и опровергло старую теорию о связи формы зрачка с успехом в нападении на жертву.",
+  "summary": "Ранее ученые полагали, что вертикальные зрачки позволяют засадным хищникам точнее определять расстояние до жертвы — то есть пора ли уже на нее прыгать или стоит подождать. Но изучение 700 видов млекопитающих показало, что такой зрачок в целом не связан с успехом охоты. Реальное объяснение, похоже, совсем иное.",
+  "image": "https://naked-science.ru/wp-content/uploads/2026/12/photo_2026-12-25_17-43-28.jpg",
+  "link": "https://naked-science.ru/article/biology/zoologi-vyyasnili-zachem-koshkam",
+  "source": "Naked Science",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "9243f9c533cf9df9",
+  "roots": [
+   "верт",
+   "заче",
+   "зоол",
+   "зрач",
+   "кошк",
+   "объя"
+  ],
+  "queued_at": "2026-12-25T15:16:23+00:00",
+  "checked": true,
+  "joy": 7
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/25/seledka/",
+  "title": "Россия добыла рекордно много селедки",
+  "title_ru": "Российские рыбаки обновили исторический рекорд по вылову сельди",
+  "post": "Объем добычи превысил показатели прошлых лет благодаря эффективной работе флота в ключевых промысловых районах страны.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/25/17/20261225173220851/pic_e21695406a9d02ecab21e01af23cc9f3.jpg",
+  "link": "https://lenta.ru/news/2026/12/25/seledka/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "f033171a452a4e04",
+  "roots": [
+   "выло",
+   "исто",
+   "обно",
+   "реко",
+   "рыба",
+   "сель"
+  ],
+  "queued_at": "2026-12-25T15:16:23+00:00",
+  "checked": true,
+  "joy": 7
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/science/wildlife/a-louisiana-scientist-began-tracking-a-swallow-tailed-kite-in-2023-three-years-later-the-birds-journey-between-the-us-and-brazil-is-revealing-the-migration-routes-conservationists-need-to-protect/articleshow/137008067.cms",
+  "title": "Tracking a swallow-tailed kite for 3 years reveals US-Brazil migration routes",
+  "title_ru": "Ученые отследили путь миграции редкого коршуна",
+  "post": "Ученые три года отслеживали путь ласточкохвостого коршуна, который пролетел тысячи километров от Луизианы до Бразилии. Наблюдения помогли составить подробную карту миграции этого вида через Кубу, Перу и Боливию, подтвердив важность сохранения лесных массивов для гнездования.",
+  "summary": "After nesting in St. Tammany Parish this year, Abita Flatwoods migrated from Louisiana to Brazil. Tracking traced her journey through Florida, Cuba, Central America, Peru, Bolivia, and Mato Grosso. Over three years, her 118-square-mile breeding range was mostly forest. Her 2026 nest failed, possibly when strong winds displaced eggs. Researchers call for protection of private forests and communal roosts across the United States and Brazil.",
+  "image": "https://static.toiimg.com/photo/msid-137008754,imgsize-55555.cms",
+  "link": "https://timesofindia.indiatimes.com/science/wildlife/a-louisiana-scientist-began-tracking-a-swallow-tailed-kite-in-2023-three-years-later-the-birds-journey-between-the-us-and-brazil-is-revealing-the-migration-routes-conservationists-need-to-protect/articleshow/137008067.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "животные",
+  "score": 7.0,
+  "fingerprint": "0da863df82b028c4",
+  "roots": [
+   "корш",
+   "мигр",
+   "отсл",
+   "редк"
+  ],
+  "queued_at": "2026-12-25T15:16:23+00:00",
+  "checked": true,
+  "joy": 7
  }
 ]
