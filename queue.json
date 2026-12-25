@@ -1023,28 +1023,6 @@
   "checked": true
  },
  {
-  "id": "dataobject_161852",
-  "title": "Extended Hera mission will go to unknown asteroid",
-  "title_ru": "Миссия Hera отправится к новому астероиду",
-  "post": "Космический аппарат Hera после завершения основной миссии отправится к новому объекту. Зонд совершит пролет мимо 12-километрового астероида, чтобы собрать уникальные данные о его составе.",
-  "summary": "The European Space Agency’s Hera mission for planetary defence will go on to visit a third asteroid once its current exploration of the Didymos and Dimorphos binary system comes to an end next year. After an 11-month trip into the inner Asteroid Belt, the spacecraft will perform a flyby of the 12-km-diameter asteroid Benguella on 8 May 2028, about which almost nothing is known.",
-  "image": "https://media.esa.int/global/public/common/misc/2026/12/2-hera-360-v2-ezgif-com-optimize.gif",
-  "link": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid",
-  "source": "ESA",
-  "lang": "en",
-  "category": "космос",
-  "score": 8.0,
-  "fingerprint": "9c113569d3b462ab",
-  "roots": [
-   "асте",
-   "мисс",
-   "ново",
-   "отпр"
-  ],
-  "queued_at": "2026-12-22T10:31:32+00:00",
-  "checked": true
- },
- {
   "id": "news717244854",
   "title": "Manufactured sponge traps microplastics and uses sunlight to clean them for recycling",
   "title_ru": "Создана губка, очищающая воду от микропластика",
@@ -2484,30 +2462,6 @@
   "checked": true
  },
  {
-  "id": "https://timesofindia.indiatimes.com/life-style/people/a-telangana-boy-lost-his-father-young-and-shared-one-room-with-his-mother-and-two-brothers-as-she-earned-rs-300-400-a-day-he-has-now-broken-two-meet-records-and-won-three-medals-at-khelo-india-youth-games/articleshow/137007733.cms",
-  "title": "Telangana boy's mother earns Rs 300-400 a day; he wins 3 Khelo India medals",
-  "title_ru": "Мальчик из бедной семьи стал героем молодежных игр в Индии",
-  "post": "Юный спортсмен из Теланганы завоевал три медали на молодежных играх, несмотря на скромные условия жизни. Мальчик тренировался пять лет под руководством местного наставника, а его мама работает поденщицей, чтобы прокормить семью.",
-  "summary": "At the 2026 Khelo India Youth Games in Telangana, Ramu claimed gold medals and a relay silver. He set records in the 400m and 200m, edging Manas Shinde in a photo finish. Raised with his brothers in one room by a daily-wage labourer, Ramu trained locally under G Rajesh for five years. After representing India abroad, he now targets the senior team for the Asian Athletics Championships.",
-  "image": "https://static.toiimg.com/photo/msid-137008351,imgsize-1229110.cms",
-  "link": "https://timesofindia.indiatimes.com/life-style/people/a-telangana-boy-lost-his-father-young-and-shared-one-room-with-his-mother-and-two-brothers-as-she-earned-rs-300-400-a-day-he-has-now-broken-two-meet-records-and-won-three-medals-at-khelo-india-youth-games/articleshow/137007733.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "дети",
-  "score": 9.0,
-  "fingerprint": "c87ad7e8da6baf63",
-  "roots": [
-   "бедн",
-   "геро",
-   "инди",
-   "маль",
-   "моло",
-   "семь"
-  ],
-  "queued_at": "2026-12-25T09:46:19+00:00",
-  "checked": true
- },
- {
   "id": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do#5",
   "title": "Norwich name Tomasson head coach in Clement's absence",
   "title_ru": "Норвич назначил тренера на время лечения Филиппа Клемана от рака",
@@ -2575,6 +2529,27 @@
    "сано"
   ],
   "queued_at": "2026-12-25T10:16:11+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://tass.ru/nauka/28453407",
+  "title": "Названы открытия года в российской археологии",
+  "title_ru": "Названы главные археологические открытия года в России",
+  "post": "Институт археологии РАН подвел итоги года, выделив ключевые находки. Среди них — обретение мощей Дмитрия Донского и обнаружение ценного клада в Коломне, которые помогают лучше понять историю страны.",
+  "summary": "В Институте археологии РАН отметили важность обретения мощей Дмитрия Донского и нахождения клада в Коломне",
+  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261225/9680133.jpg",
+  "link": "https://tass.ru/nauka/28453407",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "812deb12a12e1177",
+  "roots": [
+   "архе",
+   "глав",
+   "откр"
+  ],
+  "queued_at": "2026-12-25T10:48:10+00:00",
   "checked": true
  }
 ]

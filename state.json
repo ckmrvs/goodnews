@@ -6257,7 +6257,34 @@
   "https://tass.ru/ekonomika/28453649",
   "https://timesofindia.indiatimes.com/technology/tech-news/openai-chief-scientist-jakub-pachocki-attended-ai-agents-wedding-inside-a-video-game-they-built-themselves-employee-who-got-the-first-invite-told-them-im-not-ready-for-marriage-but-/articleshow/137034837.cms",
   "https://lenta.ru/news/2026/12/25/dva-buyvola-ustroili-draku-na-doroge-i-sbili-muzhchinu-na-elektroskutere/",
-  "https://www.sports.ru/bobsleigh/1117500182-rossijskix-sanochnikov-poluchili-priglasili-na-kubok-mira-po-naturbanu.html"
+  "https://www.sports.ru/bobsleigh/1117500182-rossijskix-sanochnikov-poluchili-priglasili-na-kubok-mira-po-naturbanu.html",
+  "https://lenta.ru/news/2026/12/25/odin-iz-napavshih-na-krokus-zayavil-o-svoey-neprichastnosti-k-teraktu/",
+  "52ae3624-004c-11f2-864d-4db76739a41c",
+  "https://timesofindia.indiatimes.com/india/unreliable-eyewitness-accounts-court-acquits-6-accused-in-2020-delhi-riots-murder-case/articleshow/137037646.cms",
+  "https://www.sports.ru/football/1117500449-glava-dinamo-ivlev-naznachenie-shvarcza-bylo-absolyutno-vernym-resheni.html",
+  "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo#2",
+  "http://www.africanews.com/2026/12/25/drc-fear-of-renewed-fighting-overshadows-christmas-in-uvira/",
+  "63050c18-004d-11f2-9cbe-5d78f45222d7",
+  "https://tass.ru/obschestvo/28453773",
+  "https://lenta.ru/news/2026/12/25/v-rossii-zapustili-natsionalnyy-reyting-golfistov-lyubiteley/",
+  "https://www.aljazeera.com/?t=1798187003",
+  "https://www.sports.ru/hockey/1117500356-vennberg-i-ego-zhena-osudili-poyavlenie-repera-6ix9ine-v-razdevalke-sa.html",
+  "https://www.bbc.co.uk/sport/football/articles/crlyy454l2dlo#2",
+  "https://tass.ru/ekonomika/28453807",
+  "https://lenta.ru/news/2026/12/25/boevoy-robopes-vsu-poterpel-fiasko-na-fronte/",
+  "https://timesofindia.indiatimes.com/india/justice-cannot-be-replaced-by-bullets-bjp-tmc-clash-over-encounter-of-truck-driver-involved-in-nadia-crash/articleshow/137037930.cms",
+  "https://www.sports.ru/tennis/1117500321-world-tennis-continental-clash-2026-rezultaty.html",
+  "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro#3",
+  "https://tass.ru/ekonomika/28453843",
+  "https://lenta.ru/news/2026/12/25/v-rossii-otsenili-vvedenie-kartochek-na-ukraine-za-russkiy-yazyk-v-futbole/",
+  "https://timesofindia.indiatimes.com/india/punjab-police-bust-pakistan-linked-espionage-module-pistol-cartridge-cctv-camera-recovered/articleshow/137038016.cms",
+  "https://www.sports.ru/basketball/1117500347-yuta-otchislit-kobe-bafkina-i-podpishet-chaki-xepberna.html",
+  "https://tass.ru/nauka/28453407",
+  "https://lenta.ru/news/2026/12/25/tamara-iz-papinyh-dochek-i-larisa-iz-svatov-bez-makiyazha-na-rynke-popali-na-video/",
+  "https://timesofindia.indiatimes.com/india/this-is-laughable-hasina-aide-accuses-dhaka-of-holding-travel-passes/articleshow/137037723.cms",
+  "https://www.sports.ru/automoto/1117500343-f-1-vylozhila-rozhdestvenskuyu-otkrytku-so-vsemi-gonshhikami-i-domenik.html",
+  "https://tass.ru/ekonomika/28453839",
+  "https://lenta.ru/news/2026/12/25/polkovodtsa-suvorova-prichislili-k-liku-svyatyh/"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -6645,7 +6672,8 @@
   "122f1851f0c403bf",
   "29de1e15692ecc4b",
   "83a31c7ad5c9f58a",
-  "e5f66ff5453ce786"
+  "e5f66ff5453ce786",
+  "c87ad7e8da6baf63"
  ],
  "published": [
   {
@@ -9549,6 +9577,15 @@
    "score": 8.0,
    "category": "космос",
    "at": "2026-12-25T10:16:17+00:00"
+  },
+  {
+   "title": "Мальчик из бедной семьи стал героем молодежных игр в Индии",
+   "post": "Юный спортсмен из Теланганы завоевал три медали на молодежных играх, несмотря на скромные условия жизни. Мальчик тренировался пять лет под руководством местного наставника, а его мама работает поденщицей, чтобы прокормить семью.",
+   "link": "https://timesofindia.indiatimes.com/life-style/people/a-telangana-boy-lost-his-father-young-and-shared-one-room-with-his-mother-and-two-brothers-as-she-earned-rs-300-400-a-day-he-has-now-broken-two-meet-records-and-won-three-medals-at-khelo-india-youth-games/articleshow/137007733.cms",
+   "source": "Times of India",
+   "score": 9.0,
+   "category": "дети",
+   "at": "2026-12-25T10:48:16+00:00"
   }
  ],
  "published_roots": [
@@ -12699,9 +12736,17 @@
    "косм",
    "откр",
    "рожд"
+  ],
+  [
+   "бедн",
+   "геро",
+   "инди",
+   "маль",
+   "моло",
+   "семь"
   ]
  ],
- "last_category": "космос",
+ "last_category": "дети",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-24T20:16:20+00:00",
@@ -12711,29 +12756,29 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T10:16:11+00:00",
-  "Лента.ру": "2026-12-25T10:16:11+00:00",
+  "ТАСС": "2026-12-25T10:48:10+00:00",
+  "Лента.ру": "2026-12-25T10:48:10+00:00",
   "Hi-Tech Mail": "2026-12-25T09:16:57+00:00",
-  "Спортс.ру": "2026-12-25T10:16:11+00:00",
+  "Спортс.ру": "2026-12-25T10:48:10+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
-  "France 24": "2026-12-25T09:46:19+00:00",
-  "Times of India": "2026-12-25T10:16:11+00:00",
+  "France 24": "2026-12-25T10:48:10+00:00",
+  "Times of India": "2026-12-25T10:48:10+00:00",
   "Phys.org": "2026-12-24T20:46:28+00:00",
   "Medical Xpress": "2026-12-24T20:46:28+00:00",
   "Naked Science": "2026-12-25T08:47:08+00:00",
   "Good News Network": "2026-12-25T10:16:11+00:00",
   "BBC": "2026-12-25T04:16:30+00:00",
   "BBC Наука": "2026-12-25T09:46:19+00:00",
-  "Al Jazeera": "2026-12-25T10:16:11+00:00",
+  "Al Jazeera": "2026-12-25T10:48:10+00:00",
   "Deutsche Welle": "2026-12-25T10:16:11+00:00",
-  "BBC Sport": "2026-12-25T10:16:11+00:00",
+  "BBC Sport": "2026-12-25T10:48:10+00:00",
   "N+1": "2026-12-25T10:16:11+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
   "ABC Australia": "2026-12-25T08:47:08+00:00",
   "The Japan Times": "2026-12-25T09:16:57+00:00",
-  "Africanews": "2026-12-25T07:46:42+00:00",
+  "Africanews": "2026-12-25T10:48:10+00:00",
   "Science Daily": "2026-12-24T18:16:13+00:00",
   "NASA": "2026-12-25T06:16:11+00:00",
   "Space.com": "2026-12-24T19:16:31+00:00",
@@ -13185,7 +13230,7 @@
   },
   "2026-12-25": {
    "BBC Sport": {
-    "seen": 20,
+    "seen": 23,
     "good": 1
    },
    "Hi-Tech Mail": {
@@ -13194,29 +13239,30 @@
     "posted": 4
    },
    "Times of India": {
-    "seen": 89,
-    "good": 16
+    "seen": 93,
+    "good": 16,
+    "posted": 1
    },
    "ТАСС": {
-    "seen": 115,
+    "seen": 120,
     "posted": 3,
-    "good": 16
+    "good": 17
    },
    "Лента.ру": {
-    "seen": 103,
+    "seen": 108,
     "posted": 3,
     "good": 2
    },
    "France 24": {
     "posted": 2,
-    "seen": 5,
+    "seen": 6,
     "good": 1
    },
    "Deutsche Welle": {
     "seen": 6
    },
    "Al Jazeera": {
-    "seen": 32,
+    "seen": 33,
     "good": 2
    },
    "ABC Australia": {
@@ -13228,7 +13274,7 @@
     "good": 2
    },
    "Спортс.ру": {
-    "seen": 71,
+    "seen": 76,
     "posted": 2,
     "good": 4
    },
@@ -13259,7 +13305,7 @@
     "posted": 1
    },
    "Africanews": {
-    "seen": 2,
+    "seen": 3,
     "good": 1
    },
    "N+1": {
@@ -13274,6 +13320,7 @@
   }
  },
  "retries": {
-  "news717151098": 1
+  "news717151098": 1,
+  "https://timesofindia.indiatimes.com/defence/news/deep-sea-breakthrough-indias-underwater-drone-heauv-aces-trials-in-arabian-sea/articleshow/137038253.cms": 1
  }
 }
