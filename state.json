@@ -5697,7 +5697,33 @@
   "https://timesofindia.indiatimes.com/world/us/a-damaged-teapot-estimated-at-60-to-100-sold-for-18200-after-its-rare-no-stamp-act-slogan-was-discovered-making-it-one-of-the-biggest-auction-surprises-of-2026/articleshow/136991953.cms",
   "https://tass.ru/obschestvo/28452183",
   "https://lenta.ru/news/2026/12/24/v-sk-sdelali-zayavlenie-posle-obrusheniya-shkoly-v-tulskoy-oblasti/",
-  "af0ee3a29e5ff8341cb0a57683ae5752"
+  "af0ee3a29e5ff8341cb0a57683ae5752",
+  "https://timesofindia.indiatimes.com/world/uk/uk-judge-denies-kiran-kaur-permission-to-appeal-against-deportation-to-india-saying-she-failed-to-integrate-in-britain/articleshow/137030156.cms",
+  "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf",
+  "https://www.aljazeera.com/?t=1798158843",
+  "https://www.abc.net.au/news/2026-12-25/jake-paul-cedric-doumbe/107536616",
+  "https://tass.ru/mezhdunarodnaya-panorama/28452285",
+  "https://lenta.ru/news/2026/12/25/trevel-blogersha-raskryla-traty-zhivuschih-v-germanii-rossiyan/",
+  "https://timesofindia.indiatimes.com/world/us/us-defence-chief-picks-aide-with-racist-anti-muslim-past-for-key-pentagon-role/articleshow/137030133.cms",
+  "https://www.aljazeera.com/?t=1798154687",
+  "https://tass.ru/obschestvo/28452283",
+  "https://lenta.ru/news/2026/12/25/dmitriev-hlestko-osadil-zaluzhnogo/",
+  "https://timesofindia.indiatimes.com/india/government-moots-age-checks-algorithm-curbs-for-safer-net/articleshow/137030019.cms",
+  "https://www.aljazeera.com/?t=1798149871",
+  "https://tass.ru/obschestvo/28452277",
+  "https://lenta.ru/news/2026/12/25/chast-zhiteley-zaporozhya-reshila-ekstrenno-evakuirovatsya-iz-za-ugrozy-vtorogo-mariupolya/",
+  "https://timesofindia.indiatimes.com/world/middle-east/hormuz-tensions-escalate-as-three-vessels-hit-iran-claims-us-drones-downed/articleshow/137030016.cms",
+  "https://tass.ru/mezhdunarodnaya-panorama/28452281",
+  "https://lenta.ru/news/2026/12/24/glava-novomoskovska-sdelal-zayavlenie-posle-obrusheniya-shkoly/",
+  "https://timesofindia.indiatimes.com/science/archaeology/a-45000-year-old-neanderthal-womans-genome-reveals-no-signs-of-inbreeding-ancient-communities-may-have-been-more-connected-than-previously-thought/articleshow/137008343.cms",
+  "https://tass.ru/obschestvo/28452279",
+  "https://lenta.ru/news/2026/12/24/proizoshel-silneyshiy-v-istorii-udar-po-energetike-kieva/",
+  "https://tass.ru/obschestvo/28452269",
+  "https://lenta.ru/news/2026/12/24/polzovateley-seti-rassmeshilo-video-s-novogodnim-tantsem-inoagentov/",
+  "https://tass.ru/mezhdunarodnaya-panorama/28452195",
+  "https://lenta.ru/news/2026/12/24/spetsposlannik-papy-rimskogo-otsenil-rabotu-po-gumanitarnym-voprosam-na-ukraine/",
+  "https://tass.ru/ekonomika/28452177",
+  "https://lenta.ru/news/2026/12/24/glava-tuvy-poobeschal-pokazat-putinu-zhivuschih-v-regione-verblyudov/"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -6065,7 +6091,8 @@
   "8fe2ff4c7a483661",
   "5a924cc2b34b215c",
   "a2fa54d69d264a83",
-  "307d1e040b8dfbc2"
+  "307d1e040b8dfbc2",
+  "2dd3d8ee311820f0"
  ],
  "published": [
   {
@@ -8789,6 +8816,15 @@
    "score": 9.0,
    "category": "медицина",
    "at": "2026-12-25T00:16:26+00:00"
+  },
+  {
+   "title": "В горах Танзании нашли новый вид орхидеи с пурпурными цветами",
+   "post": "Растение с одним широким листом обитает в зоне брызг водопадов в двух долинах гор Удзунгва. Ученые насчитали около тысячи экземпляров этого редкого вида.",
+   "link": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
+   "source": "Mongabay",
+   "score": 8.0,
+   "category": "природа",
+   "at": "2026-12-25T00:46:22+00:00"
   }
  ],
  "published_roots": [
@@ -11792,9 +11828,17 @@
    "подж",
    "уско",
    "фран"
+  ],
+  [
+   "гора",
+   "нашл",
+   "орхи",
+   "пурп",
+   "танз",
+   "цвет"
   ]
  ],
- "last_category": "медицина",
+ "last_category": "природа",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-24T20:16:20+00:00",
@@ -11804,27 +11848,27 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T00:16:21+00:00",
-  "Лента.ру": "2026-12-25T00:16:21+00:00",
+  "ТАСС": "2026-12-25T00:46:18+00:00",
+  "Лента.ру": "2026-12-25T00:46:18+00:00",
   "Hi-Tech Mail": "2026-12-25T00:16:21+00:00",
   "Спортс.ру": "2026-12-24T23:17:13+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-24T22:16:06+00:00",
-  "Times of India": "2026-12-25T00:16:21+00:00",
+  "Times of India": "2026-12-25T00:46:18+00:00",
   "Phys.org": "2026-12-24T20:46:28+00:00",
   "Medical Xpress": "2026-12-24T20:46:28+00:00",
   "Naked Science": "2026-12-24T15:17:05+00:00",
   "Good News Network": "2026-12-24T20:16:20+00:00",
   "BBC": "2026-12-24T22:16:06+00:00",
   "BBC Наука": "2026-12-24T22:46:47+00:00",
-  "Al Jazeera": "2026-12-24T23:46:10+00:00",
-  "Deutsche Welle": "2026-12-24T21:46:17+00:00",
+  "Al Jazeera": "2026-12-25T00:46:18+00:00",
+  "Deutsche Welle": "2026-12-25T00:46:18+00:00",
   "BBC Sport": "2026-12-25T00:16:21+00:00",
   "N+1": "2026-12-24T19:16:31+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
-  "ABC Australia": "2026-12-24T23:46:10+00:00",
+  "ABC Australia": "2026-12-25T00:46:18+00:00",
   "The Japan Times": "2026-12-24T23:17:13+00:00",
   "Africanews": "2026-12-24T18:16:13+00:00",
   "Science Daily": "2026-12-24T18:16:13+00:00",
@@ -12285,16 +12329,28 @@
     "good": 2
    },
    "Times of India": {
-    "seen": 5,
-    "good": 2
+    "seen": 9,
+    "good": 3
    },
    "ТАСС": {
-    "seen": 5
+    "seen": 13
    },
    "Лента.ру": {
-    "seen": 5
+    "seen": 13
    },
    "France 24": {
+    "posted": 1
+   },
+   "Deutsche Welle": {
+    "seen": 1
+   },
+   "Al Jazeera": {
+    "seen": 3
+   },
+   "ABC Australia": {
+    "seen": 1
+   },
+   "Mongabay": {
     "posted": 1
    }
   }

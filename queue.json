@@ -2342,30 +2342,6 @@
   "checked": true
  },
  {
-  "id": "https://news.mongabay.com/?p=340544",
-  "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
-  "title_ru": "В горах Танзании нашли новый вид орхидеи с пурпурными цветами",
-  "post": "Растение с одним широким листом обитает в зоне брызг водопадов в двух долинах гор Удзунгва. Ученые насчитали около тысячи экземпляров этого редкого вида.",
-  "summary": "Botanists have discovered a new species of orchid in Tanzania, with magenta flowers and a single broad leaf, growing within the spray zone of rushing water in just two valleys in the south of the Udzungwa Mountains. No other populations of the orchids, estimated to total around 1,000 individual plants growing in a few isolated […]",
-  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24202749/image004-scaled-1-768x512.jpg",
-  "link": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
-  "source": "Mongabay",
-  "lang": "en",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "2dd3d8ee311820f0",
-  "roots": [
-   "гора",
-   "нашл",
-   "орхи",
-   "пурп",
-   "танз",
-   "цвет"
-  ],
-  "queued_at": "2026-12-24T21:46:17+00:00",
-  "checked": true
- },
- {
   "id": "f9a71c4185c1d09eeb416507b3154ade",
   "title": "Для роботов создали искусственную кожу, способную уловить вес стикера",
   "title_ru": "Инженеры разработали чувствительную кожу MoiréSkin для роботов",
