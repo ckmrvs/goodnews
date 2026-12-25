@@ -6020,7 +6020,34 @@
   "https://timesofindia.indiatimes.com/world/middle-east/ex-mossad-chief-reveals-secrets-behind-hamas-chief-killing-hezbollah-pager-operation/articleshow/137033541.cms",
   "https://www.sports.ru/basketball/1117498899-kevin-dyurent-richardu-dzheffersonu-kazhdyj-raz-kogda-my-ostavalis-v-i.html",
   "9e5a839cbd7bdc9778d7e42f712a13aa",
-  "https://tass.ru/interviews/28445805"
+  "https://tass.ru/interviews/28445805",
+  "https://tass.ru/proisshestviya/28452869",
+  "https://lenta.ru/news/2026/12/25/v-moskve-zaderzhali-agentov-sbu-za-podgotovku-terakta-protiv-rossiyskogo-voennogo/",
+  "https://www.sports.ru/football/1117499181-glava-dinamo-o-tyukavine-budet-predlozhenie-poluchit-vozmozhnost-prodo.html",
+  "fcefb4f4-002a-11f2-8b68-29841e8abed3",
+  "40a6e0657150b504a6b291a563797772",
+  "https://tass.ru/obschestvo/28452849",
+  "https://timesofindia.indiatimes.com/legal/news/in-2012-a-woman-agreed-to-buy-a-kolkata-flat-and-garage-for-rs-23-lakh-14-years-later-with-no-possession-the-national-consumer-court-has-upheld-her-rs-12-lakh-refund-along-with-rs-60000-compensation/articleshow/137034254.cms",
+  "https://lenta.ru/news/2026/12/25/moskvichey-prizvali-peresest-na-metro/",
+  "https://www.aljazeera.com/?t=1798179279",
+  "https://www.dw.com/en/india-news-indian-sailors-missing-after-attack-off-oman/live-80290669?maca=en-rss-en-all-1573-rdf",
+  "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006",
+  "https://www.sports.ru/skiing/1117495472-raspisanie-translyaczij-turne-chetyrex-tramplinov.html",
+  "4b555e3815f9444ee1f285c3bd98abbe",
+  "https://tass.ru/nauka/28452831",
+  "https://timesofindia.indiatimes.com/world/middle-east/do-you-even-have-a-treasury-iran-mocks-us-over-41tn-debt-questions-superpower-status/articleshow/137034351.cms",
+  "https://lenta.ru/news/2026/12/25/roskosmos-oboznachil-prioritety-na-gody/",
+  "https://www.sports.ru/futsal/1117490121-chempionat-rossii-po-futzalu-11-j-tur-gazprom-yugra-proigrala-iraero-t.html",
+  "3b479169e71e49f4c7800103ed3ad2ec",
+  "https://tass.ru/interviews/28447299",
+  "https://timesofindia.indiatimes.com/life-style/parenting/psychology-says-children-who-are-repeatedly-told-to-stop-crying-stop-being-sensitive-or-stop-making-a-fuss-may-grow-up-finding-it-difficult-to-express-what-they-really-feel/articleshow/137014982.cms",
+  "https://lenta.ru/news/2026/12/25/rossiyane-rasskazali-o-puteshestviyah-mechty/",
+  "https://www.sports.ru/hockey/1117499145-elisej-ryabykin-pro-1-j-gol-v-kxl-byla-mechta-sygrat-protiv-otcza-eshh.html",
+  "3aa423fac317b12636f57043eaee8c5b",
+  "https://tass.ru/spb-news/28452617",
+  "https://timesofindia.indiatimes.com/world/us/an-indian-origin-woman-moved-to-new-york-in-1973-worked-in-banking-and-raised-three-daughters-purnima-desai-started-a-cultural-school-at-her-queens-home-in-1988-and-it-has-now-completed-38-years/articleshow/136994682.cms",
+  "https://lenta.ru/news/2026/12/25/rossiyanam-nazvali-stoimost-arendy-zhilya-na-prazdniki-v-populyarnyh-malyh-gorodah/",
+  "https://www.sports.ru/basketball/1117499098-noa-penda-osudil-nevezhestvennyx-i-zhalkix-neudachnikov-za-shutki-nad-.html"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -6400,7 +6427,8 @@
   "11809d88fe9cf209",
   "53b1e8a1eb1069e4",
   "e347239ed186ec88",
-  "b5a3cf4aea5bb08d"
+  "b5a3cf4aea5bb08d",
+  "11b86a7ee67dd644"
  ],
  "published": [
   {
@@ -9232,6 +9260,15 @@
    "score": 7.0,
    "category": "наука",
    "at": "2026-12-25T06:16:15+00:00"
+  },
+  {
+   "title": "Житель США открыл публичную выставку в память о коллекции снеговиков своей жены",
+   "post": "Роберт Данкан выставил на всеобщее обозрение фигурки, которые его супруга Кэти собирала на протяжении 50 лет, начиная с 1974 года.",
+   "link": "https://mymodernmet.com/kathy-allen-duncan-snow-people-village/",
+   "source": "My Modern Met",
+   "score": 8.0,
+   "category": "общество",
+   "at": "2026-12-25T06:46:21+00:00"
   }
  ],
  "published_roots": [
@@ -12321,9 +12358,19 @@
    "секр",
    "слож",
    "эвол"
+  ],
+  [
+   "выст",
+   "жите",
+   "колл",
+   "откр",
+   "памя",
+   "публ",
+   "свое",
+   "снег"
   ]
  ],
- "last_category": "наука",
+ "last_category": "общество",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-24T20:16:20+00:00",
@@ -12333,27 +12380,27 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T06:16:11+00:00",
-  "Лента.ру": "2026-12-25T06:16:11+00:00",
-  "Hi-Tech Mail": "2026-12-25T06:16:11+00:00",
-  "Спортс.ру": "2026-12-25T06:16:11+00:00",
+  "ТАСС": "2026-12-25T06:46:16+00:00",
+  "Лента.ру": "2026-12-25T06:46:16+00:00",
+  "Hi-Tech Mail": "2026-12-25T06:46:16+00:00",
+  "Спортс.ру": "2026-12-25T06:46:16+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
-  "France 24": "2026-12-25T05:46:08+00:00",
-  "Times of India": "2026-12-25T06:16:11+00:00",
+  "France 24": "2026-12-25T06:46:16+00:00",
+  "Times of India": "2026-12-25T06:46:16+00:00",
   "Phys.org": "2026-12-24T20:46:28+00:00",
   "Medical Xpress": "2026-12-24T20:46:28+00:00",
   "Naked Science": "2026-12-25T03:46:16+00:00",
   "Good News Network": "2026-12-24T20:16:20+00:00",
   "BBC": "2026-12-25T04:16:30+00:00",
   "BBC Наука": "2026-12-25T05:46:08+00:00",
-  "Al Jazeera": "2026-12-25T06:16:11+00:00",
-  "Deutsche Welle": "2026-12-25T06:16:11+00:00",
+  "Al Jazeera": "2026-12-25T06:46:16+00:00",
+  "Deutsche Welle": "2026-12-25T06:46:16+00:00",
   "BBC Sport": "2026-12-25T00:16:21+00:00",
   "N+1": "2026-12-24T19:16:31+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
-  "ABC Australia": "2026-12-25T06:16:11+00:00",
+  "ABC Australia": "2026-12-25T06:46:16+00:00",
   "The Japan Times": "2026-12-25T06:16:11+00:00",
   "Africanews": "2026-12-24T18:16:13+00:00",
   "Science Daily": "2026-12-24T18:16:13+00:00",
@@ -12810,38 +12857,38 @@
     "seen": 4
    },
    "Hi-Tech Mail": {
-    "seen": 10,
-    "good": 3,
+    "seen": 14,
+    "good": 6,
     "posted": 3
    },
    "Times of India": {
-    "seen": 60,
-    "good": 11
+    "seen": 64,
+    "good": 12
    },
    "ТАСС": {
-    "seen": 84,
+    "seen": 88,
     "posted": 1,
-    "good": 14
+    "good": 16
    },
    "Лента.ру": {
-    "seen": 76,
+    "seen": 80,
     "posted": 3,
     "good": 1
    },
    "France 24": {
     "posted": 1,
-    "seen": 1,
+    "seen": 2,
     "good": 1
    },
    "Deutsche Welle": {
-    "seen": 3
+    "seen": 4
    },
    "Al Jazeera": {
-    "seen": 18,
+    "seen": 19,
     "good": 1
    },
    "ABC Australia": {
-    "seen": 8
+    "seen": 9
    },
    "Mongabay": {
     "posted": 2,
@@ -12849,7 +12896,7 @@
     "good": 1
    },
    "Спортс.ру": {
-    "seen": 36,
+    "seen": 41,
     "posted": 1
    },
    "The Japan Times": {
@@ -12872,6 +12919,9 @@
    },
    "NASA": {
     "seen": 1
+   },
+   "My Modern Met": {
+    "posted": 1
    }
   }
  },
