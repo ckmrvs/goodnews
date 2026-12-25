@@ -6230,7 +6230,34 @@
   "https://www.bbc.co.uk/sport/football/articles/c6y00r7e4pkdo#2",
   "https://www.aljazeera.com/?t=1798187542",
   "https://tass.ru/kultura/28452935",
-  "https://lenta.ru/news/2026/12/25/v-vsu-zayavili-ob-udare-po-ukraine-ukrainskimi-raketami/"
+  "https://lenta.ru/news/2026/12/25/v-vsu-zayavili-ob-udare-po-ukraine-ukrainskimi-raketami/",
+  "https://tass.ru/nauka/28453659",
+  "https://www.aljazeera.com/?t=1798187074",
+  "https://www.sports.ru/betting/1117500267-okko-fonbet-i-winline-zaklyuchili-mnogoletnee-soglashenie-o-translyacz.html",
+  "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo#14",
+  "https://www.goodnewsnetwork.org/events061225/",
+  "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf",
+  "https://nplus1.ru/news/2026/12/25/quantum-programs-ai",
+  "https://tass.ru/novosti-regionov/28453681",
+  "https://timesofindia.indiatimes.com/india/read-marx-but-also-study-maharshi-aurobindo-rajnath-singhs-appeal-to-abvp-members/articleshow/137037101.cms",
+  "https://lenta.ru/news/2026/12/25/glava-tsru-prigrozil-unichtozhit-glavu-zhilupravleniya-za-slova-trampu/",
+  "https://www.aljazeera.com/?t=1797849914",
+  "https://www.sports.ru/hockey/1117500256-ovechkina-razmestili-na-oblozhke-zhurnala-voice-forvard-vashingtona-po.html",
+  "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo#9",
+  "https://tass.ru/ekonomika/28453491",
+  "https://timesofindia.indiatimes.com/city/vijayawada/an-andhra-man-bought-whirlpool-refrigerator-for-rs-40614-reported-loud-noises-within-two-weeks-and-complained-of-faulty-defrosting-consumer-commission-holds-reliance-digital-and-whirlpool-liable-orders-free-repairs-and-rs-10000-in-compensation/articleshow/137036521.cms",
+  "https://lenta.ru/news/2026/12/25/gubernator-vyskazalsya-o-zamene-trub-posle-prizyva-k-zhitelyam-dudinki-samim-ih-menyat/",
+  "https://www.sports.ru/basketball/1117500222-ergin-ataman-otklonil-predlozhenie-xapoelya-tel-aviv-tak-kak-ne-poluch.html",
+  "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do#5",
+  "https://tass.ru/mezhdunarodnaya-panorama/28453693",
+  "https://timesofindia.indiatimes.com/technology/tech-news/hugging-face-ceo-on-how-he-found-out-chatgpt-maker-openais-ai-agents-were-behind-a-cyberattack-on-his-company-it-was-a-friday-and-then-on-monday-/articleshow/137034818.cms",
+  "https://lenta.ru/news/2026/12/25/modern-warfare-4/",
+  "https://www.sports.ru/football/1117500278-semin-ob-afk-pochemu-my-dolzhny-perexodit-iz-odnoj-neprostoj-situaczii.html",
+  "https://www.bbc.co.uk/sport/articles/cmgre828ggk4o#2",
+  "https://tass.ru/ekonomika/28453649",
+  "https://timesofindia.indiatimes.com/technology/tech-news/openai-chief-scientist-jakub-pachocki-attended-ai-agents-wedding-inside-a-video-game-they-built-themselves-employee-who-got-the-first-invite-told-them-im-not-ready-for-marriage-but-/articleshow/137034837.cms",
+  "https://lenta.ru/news/2026/12/25/dva-buyvola-ustroili-draku-na-doroge-i-sbili-muzhchinu-na-elektroskutere/",
+  "https://www.sports.ru/bobsleigh/1117500182-rossijskix-sanochnikov-poluchili-priglasili-na-kubok-mira-po-naturbanu.html"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -6617,7 +6644,8 @@
   "fde8490884280dca",
   "122f1851f0c403bf",
   "29de1e15692ecc4b",
-  "83a31c7ad5c9f58a"
+  "83a31c7ad5c9f58a",
+  "e5f66ff5453ce786"
  ],
  "published": [
   {
@@ -9512,6 +9540,15 @@
    "score": 9.0,
    "category": "спорт",
    "at": "2026-12-25T09:46:25+00:00"
+  },
+  {
+   "title": "Астронавты МКС вышли в открытый космос в канун Рождества",
+   "post": "Канадец Джошуа Кутрик и американец Анил Менон приступили к замене неисправного внешнего насоса системы охлаждения станции. В субботу запланирован второй выход для завершения работ.",
+   "link": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump",
+   "source": "France 24",
+   "score": 8.0,
+   "category": "космос",
+   "at": "2026-12-25T10:16:17+00:00"
   }
  ],
  "published_roots": [
@@ -12654,9 +12691,17 @@
    "реко",
    "ташк",
    "уста"
+  ],
+  [
+   "астр",
+   "вышл",
+   "кану",
+   "косм",
+   "откр",
+   "рожд"
   ]
  ],
- "last_category": "спорт",
+ "last_category": "космос",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-24T20:16:20+00:00",
@@ -12666,25 +12711,25 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T09:46:19+00:00",
-  "Лента.ру": "2026-12-25T09:46:19+00:00",
+  "ТАСС": "2026-12-25T10:16:11+00:00",
+  "Лента.ру": "2026-12-25T10:16:11+00:00",
   "Hi-Tech Mail": "2026-12-25T09:16:57+00:00",
-  "Спортс.ру": "2026-12-25T09:46:19+00:00",
+  "Спортс.ру": "2026-12-25T10:16:11+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-25T09:46:19+00:00",
-  "Times of India": "2026-12-25T09:46:19+00:00",
+  "Times of India": "2026-12-25T10:16:11+00:00",
   "Phys.org": "2026-12-24T20:46:28+00:00",
   "Medical Xpress": "2026-12-24T20:46:28+00:00",
   "Naked Science": "2026-12-25T08:47:08+00:00",
-  "Good News Network": "2026-12-24T20:16:20+00:00",
+  "Good News Network": "2026-12-25T10:16:11+00:00",
   "BBC": "2026-12-25T04:16:30+00:00",
   "BBC Наука": "2026-12-25T09:46:19+00:00",
-  "Al Jazeera": "2026-12-25T09:46:19+00:00",
-  "Deutsche Welle": "2026-12-25T07:16:12+00:00",
-  "BBC Sport": "2026-12-25T09:46:19+00:00",
-  "N+1": "2026-12-25T08:16:20+00:00",
+  "Al Jazeera": "2026-12-25T10:16:11+00:00",
+  "Deutsche Welle": "2026-12-25T10:16:11+00:00",
+  "BBC Sport": "2026-12-25T10:16:11+00:00",
+  "N+1": "2026-12-25T10:16:11+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
   "ABC Australia": "2026-12-25T08:47:08+00:00",
   "The Japan Times": "2026-12-25T09:16:57+00:00",
@@ -13140,7 +13185,8 @@
   },
   "2026-12-25": {
    "BBC Sport": {
-    "seen": 16
+    "seen": 20,
+    "good": 1
    },
    "Hi-Tech Mail": {
     "seen": 25,
@@ -13148,30 +13194,30 @@
     "posted": 4
    },
    "Times of India": {
-    "seen": 85,
+    "seen": 89,
     "good": 16
    },
    "ТАСС": {
-    "seen": 111,
+    "seen": 115,
     "posted": 3,
     "good": 16
    },
    "Лента.ру": {
-    "seen": 99,
+    "seen": 103,
     "posted": 3,
     "good": 2
    },
    "France 24": {
-    "posted": 1,
+    "posted": 2,
     "seen": 5,
     "good": 1
    },
    "Deutsche Welle": {
-    "seen": 5
+    "seen": 6
    },
    "Al Jazeera": {
-    "seen": 31,
-    "good": 1
+    "seen": 32,
+    "good": 2
    },
    "ABC Australia": {
     "seen": 11
@@ -13182,9 +13228,9 @@
     "good": 2
    },
    "Спортс.ру": {
-    "seen": 66,
+    "seen": 71,
     "posted": 2,
-    "good": 3
+    "good": 4
    },
    "The Japan Times": {
     "seen": 28
@@ -13217,9 +13263,12 @@
     "good": 1
    },
    "N+1": {
-    "seen": 1
+    "seen": 2
    },
    "Open Culture": {
+    "seen": 1
+   },
+   "Good News Network": {
     "seen": 1
    }
   }

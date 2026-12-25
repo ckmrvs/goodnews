@@ -1489,30 +1489,6 @@
   "checked": true
  },
  {
-  "id": "d54b61e0-ffae-11f1-8ac2-c13ecfbb3894",
-  "title": "ISS astronauts make Christmas Eve spacewalk to replace failed pump",
-  "title_ru": "Астронавты МКС вышли в открытый космос в канун Рождества",
-  "post": "Канадец Джошуа Кутрик и американец Анил Менон приступили к замене неисправного внешнего насоса системы охлаждения станции. В субботу запланирован второй выход для завершения работ.",
-  "summary": "Canadian astronaut Joshua Kutryk and NASA’s Anil Menon started a Christmas Eve spacewalk outside the International Space Station on Thursday to replace a failed external cooling pump. A follow-up spacewalk is scheduled for Saturday.",
-  "image": "https://s.france24.com/media/display/3a7f9c0e-ffbc-11f1-ac81-93f4f5b28d02/w:1024/p:16x9/AFP-20261224-E3DB9KE-v2-HighRes-TopshotUsSpaceIss.jpg",
-  "link": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump",
-  "source": "France 24",
-  "lang": "en",
-  "category": "космос",
-  "score": 8.0,
-  "fingerprint": "e5f66ff5453ce786",
-  "roots": [
-   "астр",
-   "вышл",
-   "кану",
-   "косм",
-   "откр",
-   "рожд"
-  ],
-  "queued_at": "2026-12-24T17:46:13+00:00",
-  "checked": true
- },
- {
   "id": "b7ecb4b626f5717217faf07c0e48c0a6",
   "title": "Мозаика из гидрофильных и гидрофобных поверхностей соберет воду из тумана",
   "title_ru": "Южнокорейские ученые создали эффективный сборщик воды из тумана",
@@ -2529,6 +2505,76 @@
    "семь"
   ],
   "queued_at": "2026-12-25T09:46:19+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do#5",
+  "title": "Norwich name Tomasson head coach in Clement's absence",
+  "title_ru": "Норвич назначил тренера на время лечения Филиппа Клемана от рака",
+  "post": "Норвич Сити временно назначил Йона Даль Томассона главным тренером. Его предшественник Филипп Клеман вынужден оставить пост, чтобы пройти курс лечения от онкологического заболевания.",
+  "summary": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2844/live/9df73ed0-ff7c-11f1-8061-f1fe7bbd3e63.jpg",
+  "link": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "lang": "en",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "ed0ff4e85f5c791b",
+  "roots": [
+   "врем",
+   "клем",
+   "лече",
+   "назн",
+   "норв",
+   "трен",
+   "фили"
+  ],
+  "queued_at": "2026-12-25T10:16:11+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.aljazeera.com/?t=1797849914",
+  "title": "The language of Jesus, on the lips of Syria’s children",
+  "title_ru": "Дети в Сирии сохраняют язык, на котором говорил Иисус",
+  "post": "В сирийских горах местные жители, несмотря на различия в вероисповедании, объединяются, чтобы сберечь арамейский язык. Именно на нем, как считается, говорил Иисус Христос, и сегодня его продолжают изучать дети в местных общинах.",
+  "summary": "In Syria's mountains, Christians and Muslims are striving to keep their shared language alive.",
+  "image": "",
+  "link": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
+  "source": "Al Jazeera",
+  "lang": "en",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "885741b88424252a",
+  "roots": [
+   "гово",
+   "иису",
+   "кото",
+   "сири",
+   "сохр"
+  ],
+  "queued_at": "2026-12-25T10:16:11+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.sports.ru/bobsleigh/1117500182-rossijskix-sanochnikov-poluchili-priglasili-na-kubok-mira-po-naturbanu.html",
+  "title": "Российских саночников пригласили на Кубок мира по натурбану в Италии",
+  "title_ru": "Российских саночников пригласили на этап Кубка мира в Италию",
+  "post": "Соревнования по натурбану пройдут в Лачесе с 15 по 16 января. Приглашения в нейтральном статусе получили Александр Егоров, Александр Зырянов и Екатерина Лаврентьева.",
+  "summary": "Российские саночники получили приглашения на этап Кубка мира по натурбану в Италии. Об этом сообщил главный тренер сборной России Андрей Кныр. «Мы получили официальное приглашение от итальянской провинции Южный Тироль, у нас давние хорошие отношения. Они нас поддержали, помогли нам, прислав приглашение. Рассчитываем, что нам удастся принять участие в этапе Кубка мира, который пройдет с 15 по 16 января (в Лачесе)», – сказал Кныр. Нейтральный статус получили Александр Егоров, Александр Зырянов и Европы Екатерина Лаврентьева.",
+  "image": "",
+  "link": "https://www.sports.ru/bobsleigh/1117500182-rossijskix-sanochnikov-poluchili-priglasili-na-kubok-mira-po-naturbanu.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 7.0,
+  "fingerprint": "ccb42e568fb47f08",
+  "roots": [
+   "итал",
+   "кубк",
+   "приг",
+   "сано"
+  ],
+  "queued_at": "2026-12-25T10:16:11+00:00",
   "checked": true
  }
 ]
