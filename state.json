@@ -5723,7 +5723,32 @@
   "https://tass.ru/mezhdunarodnaya-panorama/28452195",
   "https://lenta.ru/news/2026/12/24/spetsposlannik-papy-rimskogo-otsenil-rabotu-po-gumanitarnym-voprosam-na-ukraine/",
   "https://tass.ru/ekonomika/28452177",
-  "https://lenta.ru/news/2026/12/24/glava-tuvy-poobeschal-pokazat-putinu-zhivuschih-v-regione-verblyudov/"
+  "https://lenta.ru/news/2026/12/24/glava-tuvy-poobeschal-pokazat-putinu-zhivuschih-v-regione-verblyudov/",
+  "https://www.sports.ru/basketball/1117476194-minnesota-oklaxoma-siti-vo-skolko-i-gde-smotret-translyacziyu-matcha-n.html",
+  "https://www.japantimes.co.jp/article/650735/",
+  "https://timesofindia.indiatimes.com/world/europe/guns-not-silent-russia-ukraine-accuse-each-other-of-violating-trump-brokered-christmas-ceasefire/articleshow/137030445.cms",
+  "https://tass.ru/ekonomika/28452289",
+  "https://lenta.ru/news/2026/12/25/v-posolstve-rossii-otsenili-vozmozhnost-vozobnovleniya-postavok-gaza-v-es/",
+  "https://www.abc.net.au/news/2026-12-25/two-more-bodies-found-after-bicheno-boating-accident/107536568",
+  "https://timesofindia.indiatimes.com/world/canada/a-vancouver-man-owned-a-house-before-moving-in-with-his-partner-then-they-redeveloped-it-into-two-homes-and-sold-one-for-c2-million-a-divorce-court-has-cut-his-separate-property-claim-from-c1-1-million-to-c550000/articleshow/136976999.cms",
+  "https://tass.ru/obschestvo/28452305",
+  "https://lenta.ru/news/2026/12/25/45-letnyaya-supermodel-s-goloy-grudyu-pozagorala-na-yahte-dlya-reklamy-brenda/",
+  "https://timesofindia.indiatimes.com/sports/racing/top-stories/beyond-the-race-track-what-goes-into-building-a-motorsport-team-in-india/articleshow/137010677.cms",
+  "https://tass.ru/obschestvo/28452303",
+  "https://lenta.ru/news/2026/12/25/devushka-vyshla-v-sad-i-edva-ne-stala-korolevoy-belok/",
+  "https://timesofindia.indiatimes.com/sports/cricket/news/tough-on-surya-ajit-agarkar-opens-up-on-decision-to-remove-suryakumar-yadav-after-t20-world-cup-triumph/articleshow/137023007.cms",
+  "https://tass.ru/ekonomika/28452293",
+  "https://lenta.ru/news/2026/12/25/sssr1/",
+  "https://timesofindia.indiatimes.com/etimes/trending/why-do-indians-drink-water-without-touching-the-bottle-to-their-lips-persian-womans-video-on-indian-water-drinking-habit-goes-viral/articleshow/137007975.cms",
+  "https://tass.ru/obschestvo/28452297",
+  "https://lenta.ru/news/2026/12/25/otseneny-poteri-germanii-iz-za-otkaza-ot-rossiyskogo-gaza/",
+  "https://timesofindia.indiatimes.com/world/us/a-photograph-of-20-year-old-babe-ruth-sold-for-57600-in-2019-and-has-now-fetched-488000-at-auction-the-1915-portrait-shows-him-as-a-boston-red-sox-pitcher-years-before-he-became-a-baseball-icon/articleshow/137004673.cms",
+  "https://tass.ru/obschestvo/28452259",
+  "https://lenta.ru/news/2026/12/25/generala-vsu-ob-yavili-v-rozysk/",
+  "https://timesofindia.indiatimes.com/science/discovery/european-mistletoe-breaks-genome-sequencing-world-record-with-94-billion-dna-letters-the-christmas-plant-has-30-times-as-much-dna-as-humans/articleshow/137005994.cms",
+  "https://tass.ru/obschestvo/28452287",
+  "https://lenta.ru/news/2026/12/25/tramp-anonsiroval-peredachu-ukraine-raket-dlya-patriot/",
+  "https://timesofindia.indiatimes.com/city/delhi/judge-who-was-superseded-twice-hits-out-at-opacity-arbitrariness-of-collegium-system/articleshow/137025522.cms"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -6092,7 +6117,8 @@
   "5a924cc2b34b215c",
   "a2fa54d69d264a83",
   "307d1e040b8dfbc2",
-  "2dd3d8ee311820f0"
+  "2dd3d8ee311820f0",
+  "d563a6cb2c9c6aaa"
  ],
  "published": [
   {
@@ -8825,6 +8851,15 @@
    "score": 8.0,
    "category": "природа",
    "at": "2026-12-25T00:46:22+00:00"
+  },
+  {
+   "title": "Александр Могильный вошел в Зал хоккейной славы",
+   "post": "Знаменитый хоккеист после долгих лет ожидания вошел в Зал хоккейной славы. Спортсмен признался, что испытал огромное облегчение и радость от мирового признания.",
+   "link": "https://www.sports.ru/hockey/1117495186-mogilnyj-o-vklyuchenii-v-zal-slavy-v-2025-m-byl-ochen-rad-i-udivlen-ka.html",
+   "source": "Спортс.ру",
+   "score": 7.0,
+   "category": "спорт",
+   "at": "2026-12-25T01:16:24+00:00"
   }
  ],
  "published_roots": [
@@ -11836,9 +11871,16 @@
    "пурп",
    "танз",
    "цвет"
+  ],
+  [
+   "алек",
+   "воше",
+   "моги",
+   "слав",
+   "хокк"
   ]
  ],
- "last_category": "природа",
+ "last_category": "спорт",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-24T20:16:20+00:00",
@@ -11848,15 +11890,15 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T00:46:18+00:00",
-  "Лента.ру": "2026-12-25T00:46:18+00:00",
+  "ТАСС": "2026-12-25T01:16:20+00:00",
+  "Лента.ру": "2026-12-25T01:16:20+00:00",
   "Hi-Tech Mail": "2026-12-25T00:16:21+00:00",
-  "Спортс.ру": "2026-12-24T23:17:13+00:00",
+  "Спортс.ру": "2026-12-25T01:16:20+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-24T22:16:06+00:00",
-  "Times of India": "2026-12-25T00:46:18+00:00",
+  "Times of India": "2026-12-25T01:16:20+00:00",
   "Phys.org": "2026-12-24T20:46:28+00:00",
   "Medical Xpress": "2026-12-24T20:46:28+00:00",
   "Naked Science": "2026-12-24T15:17:05+00:00",
@@ -11868,8 +11910,8 @@
   "BBC Sport": "2026-12-25T00:16:21+00:00",
   "N+1": "2026-12-24T19:16:31+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
-  "ABC Australia": "2026-12-25T00:46:18+00:00",
-  "The Japan Times": "2026-12-24T23:17:13+00:00",
+  "ABC Australia": "2026-12-25T01:16:20+00:00",
+  "The Japan Times": "2026-12-25T01:16:20+00:00",
   "Africanews": "2026-12-24T18:16:13+00:00",
   "Science Daily": "2026-12-24T18:16:13+00:00",
   "NASA": "2026-12-24T11:16:13+00:00",
@@ -12329,14 +12371,14 @@
     "good": 2
    },
    "Times of India": {
-    "seen": 9,
-    "good": 3
+    "seen": 17,
+    "good": 4
    },
    "ТАСС": {
-    "seen": 13
+    "seen": 20
    },
    "Лента.ру": {
-    "seen": 13
+    "seen": 20
    },
    "France 24": {
     "posted": 1
@@ -12348,10 +12390,17 @@
     "seen": 3
    },
    "ABC Australia": {
-    "seen": 1
+    "seen": 2
    },
    "Mongabay": {
     "posted": 1
+   },
+   "Спортс.ру": {
+    "seen": 1,
+    "posted": 1
+   },
+   "The Japan Times": {
+    "seen": 1
    }
   }
  },
