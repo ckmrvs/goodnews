@@ -1258,29 +1258,6 @@
   "joy": 7
  },
  {
-  "id": "https://tass.ru/obschestvo/28451963",
-  "title": "Расстрелянного под Смоленском белого лебедя успешно прооперировали",
-  "title_ru": "Под Смоленском спасли подстреленного лебедя",
-  "post": "Птицу нашли под Смоленском с огнестрельными ранениями. Ветеринары успешно провели операцию, извлекли две пули и сейчас лебедь идет на поправку под присмотром специалистов.",
-  "summary": "У птицы извлекли две пули",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28451963",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "животные",
-  "score": 9.0,
-  "fingerprint": "953592ddb9719983",
-  "roots": [
-   "лебе",
-   "подс",
-   "смол",
-   "спас"
-  ],
-  "queued_at": "2026-12-24T18:47:03+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://tass.ru/nauka/28452005",
   "title": "Создан нейроимплантат, восстанавливающий работу органов таза у паралитиков",
   "title_ru": "Создан нейроимплантат для восстановления работы органов таза",
@@ -2578,5 +2555,49 @@
   "queued_at": "2026-12-25T17:02:02+00:00",
   "checked": true,
   "joy": 7
+ },
+ {
+  "id": "d2ePbDaL5FVJCJA7vrwAQB",
+  "title": "Scientists make Dune sandworms a reality for underground and undersea exploration",
+  "title_ru": "Создан зонд для исследования недр по мотивам Дюны",
+  "post": "Инженеры создали самозаглубляющийся зонд, принцип движения которого подсмотрели у песчаных червей из «Дюны». Такая технология поможет в исследовании недр Земли и морского дна, позволяя технике эффективно перемещаться под поверхностью.",
+  "summary": "A self-burrowing probe inspired by the movement of sandworms from “Dune” could offer a new way to investigate what lies beneath Earth's surface.",
+  "image": "https://cdn.mos.cms.futurecdn.net/eynSQX5LdHNqZaiahkmfhL-1920-80.jpg",
+  "link": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
+  "source": "Space.com",
+  "lang": "en",
+  "category": "технологии",
+  "score": 8.0,
+  "fingerprint": "e2679490ad3ebef5",
+  "roots": [
+   "моти",
+   "созд"
+  ],
+  "queued_at": "2026-12-25T17:31:33+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://nplus1.ru/news/2026/12/25/mole-ascending-and-descending-downpipes",
+  "title": "Крот преодолел шесть метров по вертикальным водосточным трубам",
+  "title_ru": "Крот совершил необычное восхождение по трубам",
+  "post": "Биологи зафиксировали удивительный случай: крот смог преодолеть шесть метров по вертикальным водосточным трубам. Это необычное поведение для животного, которое обычно обитает под землей.",
+  "summary": "Крот преодолел шесть метров по вертикальным водосточным трубам",
+  "image": "https://minio.nplus1.ru/app-images/media-revisions/1168546/27c189c3-c3e8-4122-920d-6e7731db66b4/6b2e885e2c8d2_cover-share.png",
+  "link": "https://nplus1.ru/news/2026/12/25/mole-ascending-and-descending-downpipes",
+  "source": "N+1",
+  "lang": "ru",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "45ff99bfe643c589",
+  "roots": [
+   "восх",
+   "необ",
+   "сове",
+   "труб"
+  ],
+  "queued_at": "2026-12-25T17:31:33+00:00",
+  "checked": true,
+  "joy": 8
  }
 ]
