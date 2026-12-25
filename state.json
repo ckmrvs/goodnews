@@ -5964,7 +5964,32 @@
   "https://www.sports.ru/football/1117498722-grishin-o-karraskale-topovyj-futbolist-prigoditsya-krasnodaru-usilit-l.html",
   "https://tass.ru/sport/28452609",
   "https://lenta.ru/news/2026/12/24/mat-milliardera-ilona-maska-stala-nochevat-v-garazhe/",
-  "https://tass.ru/obschestvo/28452593"
+  "https://tass.ru/obschestvo/28452593",
+  "https://www.sports.ru/football/1117498953-mor-o-batrakove-i-leau-v-galatasarae-portugalecz-vyxodit-rasslablennyj.html",
+  "0cd2d9ae-ff19-11f1-8772-935a8f9edc59",
+  "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia#5",
+  "https://www.japantimes.co.jp/article/650752/",
+  "https://tass.ru/obschestvo/28452681",
+  "https://www.aljazeera.com/?t=1798134012",
+  "https://timesofindia.indiatimes.com/world/middle-east/fires-stone-pelting-attacks-on-journalists-violent-anti-govt-protests-rock-israel-190-arrested-video/articleshow/137032944.cms",
+  "https://lenta.ru/news/2026/12/25/byvshiy-direktor-kompanii-po-obrascheniyu-s-othodami-poluchil-srok-za-aferu-s-tko/",
+  "https://www.sports.ru/hockey/1117498952-lebryun-ob-edmontone-sten-boumen-eshhe-ne-zakonchil-rabotat-nad-sostav.html",
+  "https://tass.ru/obschestvo/28452679",
+  "https://timesofindia.indiatimes.com/technology/tech-news/one-of-americas-biggest-cable-company-with-over-a-million-users-is-staring-at-bankruptcy-as-stock-value-plunged-98-in-2026-failed-acquisition-netflix-and-more-hurting-the-company/articleshow/137032950.cms",
+  "https://lenta.ru/news/2026/12/25/shock/",
+  "https://www.sports.ru/football/1117498903-real-ne-planiruet-dosrochno-vozvrashhat-mastantuono-iz-arendy-u-xavbek.html",
+  "https://tass.ru/sport/28452673",
+  "https://timesofindia.indiatimes.com/world/rest-of-world/very-difficult-48-to-72-hours-ex-diplomat-flags-border-tensions-as-sheikh-hasina-plans-dhaka-return/articleshow/137032414.cms",
+  "https://lenta.ru/news/2026/12/25/eks-ministra-oborony-ukrainy-vysmeyali-za-slova-o-fronte-vsu/",
+  "https://www.sports.ru/basketball/1117498845-niks-ne-planiruyut-obmenivat-nikogo-iz-svoego-kostyaka.html",
+  "https://tass.ru/interviews/28445597",
+  "https://timesofindia.indiatimes.com/technology/tech-news/jeff-bezos-ex-wife-mackenzie-scott-received-38-3-billion-in-amazon-shares-after-divorcing-jeff-bezos-in-2019-she-has-donated-more-than-26-billion-since-then-with-her-daily-giving-nearly-twice-the-value-of-her-divorce-settlement-per-day-of-marriage/articleshow/137032508.cms",
+  "https://lenta.ru/news/2026/12/25/samolet-ne-smog-vyletet-s-pervogo-raza-iz-mineralnyh-vod-po-neozhidannoy-prichine/",
+  "https://www.sports.ru/hockey/1117498883-yaroslav-czulygin-odna-iz-moix-zavetnyx-mecht-stat-legendoj-salavata-u.html",
+  "https://tass.ru/kultura/28452669",
+  "https://timesofindia.indiatimes.com/science/discovery/indian-origin-nasa-astronaut-anil-menon-worked-as-an-emergency-doctor-before-going-into-space-on-christmas-eve-he-stepped-outside-the-iss-on-a-seven-hour-mission-to-help-restore-its-failed-cooling-system/articleshow/137031994.cms",
+  "https://lenta.ru/news/2026/12/25/tramp-otvetil-na-vopros-o-smene-vlasti-na-kube-frazoy-posmotrim/",
+  "https://tass.ru/ekonomika/28452675"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -6342,7 +6367,8 @@
   "52c38f1dda3116ee",
   "9275ab09ad990e23",
   "11809d88fe9cf209",
-  "53b1e8a1eb1069e4"
+  "53b1e8a1eb1069e4",
+  "e347239ed186ec88"
  ],
  "published": [
   {
@@ -9156,6 +9182,15 @@
    "score": 7.0,
    "category": "спорт",
    "at": "2026-12-25T05:16:22+00:00"
+  },
+  {
+   "title": "НАСА получило новые данные от аппарата Voyager 1",
+   "post": "Легендарный космический аппарат Voyager 1, находящийся за пределами гелиосферы, вновь передал данные на Землю. Ученые НАСА получили информацию, подтверждающую работоспособность систем зонда, который продолжает свое путешествие в межзвездном пространстве.",
+   "link": "https://lenta.ru/news/2026/12/25/nasa-poluchilo-dannye-ot-pokinuvshego-geliosferu-voyager-1/",
+   "source": "Лента.ру",
+   "score": 8.0,
+   "category": "космос",
+   "at": "2026-12-25T05:46:15+00:00"
   }
  ],
  "published_roots": [
@@ -12232,9 +12267,15 @@
    "реко",
    "рыба",
    "уста"
+  ],
+  [
+   "voya",
+   "аппа",
+   "данн",
+   "полу"
   ]
  ],
- "last_category": "спорт",
+ "last_category": "космос",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-24T20:16:20+00:00",
@@ -12244,28 +12285,28 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T05:16:14+00:00",
-  "Лента.ру": "2026-12-25T05:16:14+00:00",
+  "ТАСС": "2026-12-25T05:46:08+00:00",
+  "Лента.ру": "2026-12-25T05:46:08+00:00",
   "Hi-Tech Mail": "2026-12-25T00:16:21+00:00",
-  "Спортс.ру": "2026-12-25T05:16:14+00:00",
+  "Спортс.ру": "2026-12-25T05:46:08+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
-  "France 24": "2026-12-24T22:16:06+00:00",
-  "Times of India": "2026-12-25T05:16:14+00:00",
+  "France 24": "2026-12-25T05:46:08+00:00",
+  "Times of India": "2026-12-25T05:46:08+00:00",
   "Phys.org": "2026-12-24T20:46:28+00:00",
   "Medical Xpress": "2026-12-24T20:46:28+00:00",
   "Naked Science": "2026-12-25T03:46:16+00:00",
   "Good News Network": "2026-12-24T20:16:20+00:00",
   "BBC": "2026-12-25T04:16:30+00:00",
-  "BBC Наука": "2026-12-24T22:46:47+00:00",
-  "Al Jazeera": "2026-12-25T05:16:14+00:00",
+  "BBC Наука": "2026-12-25T05:46:08+00:00",
+  "Al Jazeera": "2026-12-25T05:46:08+00:00",
   "Deutsche Welle": "2026-12-25T04:46:40+00:00",
   "BBC Sport": "2026-12-25T00:16:21+00:00",
   "N+1": "2026-12-24T19:16:31+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
   "ABC Australia": "2026-12-25T05:16:14+00:00",
-  "The Japan Times": "2026-12-25T04:46:40+00:00",
+  "The Japan Times": "2026-12-25T05:46:08+00:00",
   "Africanews": "2026-12-24T18:16:13+00:00",
   "Science Daily": "2026-12-24T18:16:13+00:00",
   "NASA": "2026-12-24T11:16:13+00:00",
@@ -12726,27 +12767,29 @@
     "posted": 2
    },
    "Times of India": {
-    "seen": 52,
-    "good": 9
+    "seen": 57,
+    "good": 11
    },
    "ТАСС": {
-    "seen": 74,
+    "seen": 80,
     "posted": 1,
-    "good": 12
+    "good": 14
    },
    "Лента.ру": {
-    "seen": 68,
-    "posted": 2,
+    "seen": 73,
+    "posted": 3,
     "good": 1
    },
    "France 24": {
-    "posted": 1
+    "posted": 1,
+    "seen": 1,
+    "good": 1
    },
    "Deutsche Welle": {
     "seen": 2
    },
    "Al Jazeera": {
-    "seen": 15,
+    "seen": 16,
     "good": 1
    },
    "ABC Australia": {
@@ -12758,11 +12801,11 @@
     "good": 1
    },
    "Спортс.ру": {
-    "seen": 27,
+    "seen": 32,
     "posted": 1
    },
    "The Japan Times": {
-    "seen": 17
+    "seen": 18
    },
    "Phys.org": {
     "posted": 1
@@ -12775,6 +12818,9 @@
    },
    "Medical Xpress": {
     "posted": 1
+   },
+   "BBC Наука": {
+    "seen": 1
    }
   }
  },

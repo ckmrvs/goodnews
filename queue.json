@@ -262,29 +262,6 @@
   "checked": true
  },
  {
-  "id": "https://tass.ru/obschestvo/28450341",
-  "title": "Мурашко рассказал о появлении новых методов терапии для пациентов с раком",
-  "title_ru": "В России начали применять новые методы лечения онкологии",
-  "post": "Министр здравоохранения Михаил Мурашко сообщил о внедрении дистанционной лучевой терапии и современных радиофармпрепаратов. Эти технологии позволяют повысить точность воздействия на опухоли.",
-  "summary": "Среди них дистанционная лучевая терапия и современные радиофармпрепараты, отметил министр здравоохранения",
-  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250529/8261871.jpg",
-  "link": "https://tass.ru/obschestvo/28450341",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "01f517f3605e4d72",
-  "roots": [
-   "лече",
-   "мето",
-   "нача",
-   "онко",
-   "прим"
-  ],
-  "queued_at": "2026-12-24T10:46:21+00:00",
-  "checked": true
- },
- {
   "id": "4f9bb4b8b4e04aa6c6a2aa14648cec8f",
   "title": "Квантовый датчик для навигации без GPS прошел летные испытания",
   "title_ru": "Квантовый датчик для навигации без GPS прошел испытания",
@@ -305,30 +282,6 @@
    "прош"
   ],
   "queued_at": "2026-12-24T09:46:17+00:00",
-  "checked": true
- },
- {
-  "id": "https://tass.ru/obschestvo/28449473",
-  "title": "Кабмин выделил допсредства на лекарства для людей с редкими заболеваниями",
-  "title_ru": "Выделены дополнительные средства на лекарства для редких заболеваний",
-  "post": "Правительство направит более 50 миллионов рублей на обеспечение пациентов с редкими диагнозами необходимыми препаратами. Это позволит расширить доступ к терапии для тех, кто нуждается в поддержке государства.",
-  "summary": "Речь идет о 50,2 млн рублей",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28449473",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "ce3728a5110c7911",
-  "roots": [
-   "выде",
-   "допо",
-   "забо",
-   "лека",
-   "редк",
-   "сред"
-  ],
-  "queued_at": "2026-12-24T07:16:20+00:00",
   "checked": true
  },
  {
@@ -2373,28 +2326,6 @@
   "checked": true
  },
  {
-  "id": "https://lenta.ru/news/2026/12/25/nasa-poluchilo-dannye-ot-pokinuvshego-geliosferu-voyager-1/",
-  "title": "НАСА получило данные от покинувшего гелиосферу Voyager 1",
-  "title_ru": "НАСА получило новые данные от аппарата Voyager 1",
-  "post": "Легендарный космический аппарат Voyager 1, находящийся за пределами гелиосферы, вновь передал данные на Землю. Ученые НАСА получили информацию, подтверждающую работоспособность систем зонда, который продолжает свое путешествие в межзвездном пространстве.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/24/13/20261224130109975/pic_fee6132e3151d3cf2184eaaa047d09e3.jpg",
-  "link": "https://lenta.ru/news/2026/12/25/nasa-poluchilo-dannye-ot-pokinuvshego-geliosferu-voyager-1/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "космос",
-  "score": 8.0,
-  "fingerprint": "e347239ed186ec88",
-  "roots": [
-   "voya",
-   "аппа",
-   "данн",
-   "полу"
-  ],
-  "queued_at": "2026-12-25T03:46:16+00:00",
-  "checked": true
- },
- {
   "id": "https://tass.ru/obschestvo/28452465",
   "title": "Основателя РМК признали \"Экологом года\" за отказ от разработки месторождения",
   "title_ru": "Основателя РМК признали Экологом года за отказ от разработки месторождения",
@@ -2439,6 +2370,75 @@
    "чело"
   ],
   "queued_at": "2026-12-25T04:46:40+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28452681",
+  "title": "В Дудинке восстановили теплоснабжение в 87 домах",
+  "title_ru": "В Дудинке восстановили теплоснабжение в 87 домах",
+  "post": "В Дудинке завершили ремонтные работы на теплосетях. Отопление вернулось в 87 жилых домов, где ранее произошел сбой.",
+  "summary": "",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28452681",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "85d24bc6bb8e48b6",
+  "roots": [
+   "восс",
+   "дома",
+   "дуди",
+   "тепл"
+  ],
+  "queued_at": "2026-12-25T05:46:08+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28452679",
+  "title": "В большую часть зданий больницы Дудинки запустили тепло",
+  "title_ru": "В больницы Дудинки вернули отопление",
+  "post": "Теплоснабжение в медицинских учреждениях Дудинки восстановлено после аварийного отключения.",
+  "summary": "",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28452679",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "05d6f5a274a2eecc",
+  "roots": [
+   "боль",
+   "верн",
+   "дуди",
+   "отоп"
+  ],
+  "queued_at": "2026-12-25T05:46:08+00:00",
+  "checked": true
+ },
+ {
+  "id": "0cd2d9ae-ff19-11f1-8772-935a8f9edc59",
+  "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
+  "title_ru": "Санта-Клаусы удивляют прохожих необычными появлениями по всему миру",
+  "post": "В преддверии праздников персонаж сменил сани на сапборд в Греции, дал залп из пушки в петербургской крепости и устроил заплыв в мексиканском океанариуме.",
+  "summary": "Santa Claus has been popping up in unexpected places around the world ahead of Christmas on Friday. He trades his sleigh for a paddleboard in Greece, fires the traditional midday cannon at a fortress in Saint Petersburg and swims in an aquarium at a zoo in Mexico. FRANCE 24 takes a look at some of his most intrepid adventures.",
+  "image": "https://s.france24.com/media/display/f92b4f64-fedf-11f1-a164-dda51d11c6f2/w:1024/p:16x9/AP26354171466003.jpg",
+  "link": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
+  "source": "France 24",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "d908501a4ceebc4c",
+  "roots": [
+   "всем",
+   "клау",
+   "необ",
+   "появ",
+   "прох",
+   "сант",
+   "удив"
+  ],
+  "queued_at": "2026-12-25T05:46:08+00:00",
   "checked": true
  }
 ]
