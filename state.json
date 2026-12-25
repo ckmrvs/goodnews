@@ -6163,7 +6163,38 @@
   "https://www.sports.ru/aquatics/1117499774-egor-kornev-na-km-v-tashkente-vystupal-s-travmoj-spiny-ubezhdal-sebya-.html",
   "6dcfbe331a42d40452bcf41ffc31462a",
   "https://tass.ru/ekonomika/28453183",
-  "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-doctor-arrested-for-sexually-exploiting-phd-scholar-on-promise-of-marriage/articleshow/137035622.cms"
+  "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-doctor-arrested-for-sexually-exploiting-phd-scholar-on-promise-of-marriage/articleshow/137035622.cms",
+  "https://tass.ru/proisshestviya/28453409",
+  "https://tass.ru/proisshestviya/28453293",
+  "https://tass.ru/proisshestviya/28453255",
+  "https://tass.ru/proisshestviya/28453263",
+  "https://tass.ru/proisshestviya/28453253",
+  "https://lenta.ru/news/2026/12/25/byvshiy-igrok-nhl-pogib-u-sebya-doma/",
+  "https://www.openculture.com/?p=1129275",
+  "https://www.sports.ru/hockey/1117499979-kak-otmetil-putin-vse-eticheskie-i-ne-tolko-normy-uzhe-podverglis-somn.html",
+  "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do#3",
+  "https://lenta.ru/news/2026/12/25/v-estonii-zahoteli-vnov-otkryt-granitsu-s-rossiey/",
+  "https://www.japantimes.co.jp/article/650762/",
+  "0b0b089d84350c852a2b2760f1874fad",
+  "https://timesofindia.indiatimes.com/world/canada/a-museum-director-bought-a-tortoise-in-florida-for-5-in-1942-and-took-him-to-nova-scotia-now-about-104-he-is-back-greeting-visitors-after-vets-removed-a-10-centimetre-bladder-stone-without-cutting-open-his-shell/articleshow/137034026.cms",
+  "https://tass.ru/proisshestviya/28453287",
+  "https://www.sports.ru/automoto/1117499657-vladimir-bashmakov-ne-zhdet-li-leklera-sudba-alezi-chto-on-budet-zakan.html",
+  "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o#3",
+  "https://lenta.ru/news/2026/12/25/fon-der-lyayen-sdelala-zayavlenie-o-peremirii-na-ukraine/",
+  "https://www.japantimes.co.jp/article/650764/",
+  "8d0399881d63550557177ad2ad1a5864",
+  "https://timesofindia.indiatimes.com/life-style/people/a-rajasthan-farmer-had-no-freshwater-for-his-familys-crops-so-naveen-poonia-built-two-shrimp-ponds-on-saline-land-in-churu-he-now-runs-seven-ponds-and-reports-rs-2-crore-turnover-from-around-55-tonnes-a-year/articleshow/137007397.cms",
+  "https://tass.ru/ekonomika/28453249",
+  "https://www.sports.ru/aquatics/1117499946-egor-kornev-byvaet-proplyvayu-13-kilometrov-za-den-a-byvaet-dva-smotry.html",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/cvx2x3x2pkyro#3",
+  "https://lenta.ru/news/2026/12/25/nazvano-chislo-sbityh-do-peremiriya-ukrainskih-raket-i-bespilotnikov/",
+  "https://www.japantimes.co.jp/article/650765/",
+  "1431a647723f59d7431d6bb7e1d44fec",
+  "https://timesofindia.indiatimes.com/technology/tech-news/sridhar-vembu-admits-that-he-does-not-do-any-coding-by-hand-now-everything-is-with-ai-tools-but-tells-engineers-these-are-the-things-that-ai-cannot-do-and-you-only-will-have-to/articleshow/137035760.cms",
+  "https://tass.ru/ekonomika/28453241",
+  "https://www.sports.ru/football/1117499960-bezuglov-o-slovax-karpina-pro-doktorov-esli-v-ego-mire-vrachi-ne-imeyu.html",
+  "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo#3",
+  "https://lenta.ru/news/2026/12/25/tramp-oboznachil-sroki-prinyatiya-resheniya-po-kube/"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -6548,7 +6579,8 @@
   "c0eceb25c5f21c9d",
   "9dc825d0fcd0c796",
   "fde8490884280dca",
-  "122f1851f0c403bf"
+  "122f1851f0c403bf",
+  "29de1e15692ecc4b"
  ],
  "published": [
   {
@@ -9425,6 +9457,15 @@
    "score": 9.0,
    "category": "медицина",
    "at": "2026-12-25T08:47:12+00:00"
+  },
+  {
+   "title": "В Китае открыли новый вид деревьев",
+   "post": "Ботаники обнаружили в тропических лесах провинции Юньнань новый вид деревьев. Растение высотой до пяти метров отличается кожистыми листьями и необычными цветами, его уже описали в научной работе.",
+   "link": "https://news.mongabay.com/short-article/2026/12/botanists-discover-a-new-tree-species-and-reclassify-another-in-china/",
+   "source": "Mongabay",
+   "score": 7.0,
+   "category": "природа",
+   "at": "2026-12-25T09:17:21+00:00"
   }
  ],
  "published_roots": [
@@ -12554,9 +12595,14 @@
    "лече",
    "преп",
    "редк"
+  ],
+  [
+   "дере",
+   "кита",
+   "откр"
   ]
  ],
- "last_category": "медицина",
+ "last_category": "природа",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-24T20:16:20+00:00",
@@ -12564,17 +12610,17 @@
   "Mongabay": "2026-12-25T07:16:12+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
-  "Open Culture": "2026-12-24T09:16:18+00:00",
+  "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T08:47:08+00:00",
-  "Лента.ру": "2026-12-25T08:16:20+00:00",
-  "Hi-Tech Mail": "2026-12-25T08:47:08+00:00",
-  "Спортс.ру": "2026-12-25T08:47:08+00:00",
+  "ТАСС": "2026-12-25T09:16:57+00:00",
+  "Лента.ру": "2026-12-25T09:16:57+00:00",
+  "Hi-Tech Mail": "2026-12-25T09:16:57+00:00",
+  "Спортс.ру": "2026-12-25T09:16:57+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-25T08:47:08+00:00",
-  "Times of India": "2026-12-25T08:47:08+00:00",
+  "Times of India": "2026-12-25T09:16:57+00:00",
   "Phys.org": "2026-12-24T20:46:28+00:00",
   "Medical Xpress": "2026-12-24T20:46:28+00:00",
   "Naked Science": "2026-12-25T08:47:08+00:00",
@@ -12583,11 +12629,11 @@
   "BBC Наука": "2026-12-25T08:47:08+00:00",
   "Al Jazeera": "2026-12-25T08:47:08+00:00",
   "Deutsche Welle": "2026-12-25T07:16:12+00:00",
-  "BBC Sport": "2026-12-25T08:47:08+00:00",
+  "BBC Sport": "2026-12-25T09:16:57+00:00",
   "N+1": "2026-12-25T08:16:20+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
   "ABC Australia": "2026-12-25T08:47:08+00:00",
-  "The Japan Times": "2026-12-25T08:16:20+00:00",
+  "The Japan Times": "2026-12-25T09:16:57+00:00",
   "Africanews": "2026-12-25T07:46:42+00:00",
   "Science Daily": "2026-12-24T18:16:13+00:00",
   "NASA": "2026-12-25T06:16:11+00:00",
@@ -13040,24 +13086,24 @@
   },
   "2026-12-25": {
    "BBC Sport": {
-    "seen": 8
+    "seen": 12
    },
    "Hi-Tech Mail": {
-    "seen": 22,
-    "good": 7,
+    "seen": 25,
+    "good": 9,
     "posted": 4
    },
    "Times of India": {
-    "seen": 79,
-    "good": 13
+    "seen": 82,
+    "good": 15
    },
    "ТАСС": {
-    "seen": 104,
+    "seen": 107,
     "posted": 3,
     "good": 16
    },
    "Лента.ру": {
-    "seen": 91,
+    "seen": 95,
     "posted": 3,
     "good": 2
    },
@@ -13077,17 +13123,17 @@
     "seen": 11
    },
    "Mongabay": {
-    "posted": 3,
+    "posted": 4,
     "seen": 3,
     "good": 2
    },
    "Спортс.ру": {
-    "seen": 58,
+    "seen": 62,
     "posted": 1,
     "good": 3
    },
    "The Japan Times": {
-    "seen": 25
+    "seen": 28
    },
    "Phys.org": {
     "posted": 1
@@ -13117,6 +13163,9 @@
     "good": 1
    },
    "N+1": {
+    "seen": 1
+   },
+   "Open Culture": {
     "seen": 1
    }
   }
