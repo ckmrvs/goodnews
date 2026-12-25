@@ -5672,7 +5672,32 @@
   "https://tass.ru/obschestvo/28452235",
   "https://lenta.ru/news/2026/12/24/stilist-iz-rossii-udivila-polzovateley-seti-shodstvom-s-sharliz-teron/",
   "https://tass.ru/obschestvo/28452227",
-  "https://lenta.ru/news/2026/12/24/putin-vyskazalsya-o-vyvode-voysk-s-ukrainy/"
+  "https://lenta.ru/news/2026/12/24/putin-vyskazalsya-o-vyvode-voysk-s-ukrainy/",
+  "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo#0",
+  "287c8c722d96288ee61e2f33ece8fe4e",
+  "https://timesofindia.indiatimes.com/india/amid-us-crackdown-gujaratis-hit-reverse-donkey-route/articleshow/137029974.cms",
+  "https://tass.ru/mezhdunarodnaya-panorama/28452267",
+  "https://lenta.ru/news/2026/12/25/sestry-bliznetsy-rasskazali-o-seksualnoy-zhizni-s-odnim-muzhchinoy/",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/cm2kkdg145w3o#9",
+  "08541e460bdca1d2fb3335d0ef124daa",
+  "https://timesofindia.indiatimes.com/india/number-of-cuet-pg-papers-cut-31-to-109-llb-gets-separate-test/articleshow/137029834.cms",
+  "https://tass.ru/mezhdunarodnaya-panorama/28452257",
+  "https://lenta.ru/news/2026/12/25/tramp-zayavil-o-vzyatii-grenlandii-pod-polnyy-kontrol-na-postoyannoy-osnove/",
+  "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo#2",
+  "65b6073a3775b8db2526dd29547e21f8",
+  "https://timesofindia.indiatimes.com/world/canada/a-canadian-woman-hired-lawyers-in-2022-to-protect-her-share-of-her-late-fathers-estate-but-they-billed-her-before-she-received-her-inheritance-a-court-has-now-reduced-their-fees-from-c14508-to-c2864/articleshow/136977264.cms",
+  "https://tass.ru/obschestvo/28452263",
+  "https://lenta.ru/news/2026/12/25/chinovnik-iz-es-s-slovami-ne-hotel-by-seyat-paniku-prizval-zapastis-benzinom-i-nalichnymi/",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o#5",
+  "76ce7d887935d8797fe18351963cda98",
+  "https://timesofindia.indiatimes.com/life-style/people/a-man-separated-from-his-family-was-spotted-near-a-school-in-mangaluru-by-an-auto-driver-in-april-with-help-from-two-charities-he-returned-to-his-andhra-pradesh-village-and-reunited-with-relatives-after-nearly-17-years/articleshow/137007510.cms",
+  "https://tass.ru/obschestvo/28452253",
+  "https://lenta.ru/news/2026/12/25/tramp-vyrazil-nadezhdu-v-soblyudenii-peremiriya-rossii-i-ukrainy/",
+  "7449f923057d150fcc5418dce0d2558a",
+  "https://timesofindia.indiatimes.com/world/us/a-damaged-teapot-estimated-at-60-to-100-sold-for-18200-after-its-rare-no-stamp-act-slogan-was-discovered-making-it-one-of-the-biggest-auction-surprises-of-2026/articleshow/136991953.cms",
+  "https://tass.ru/obschestvo/28452183",
+  "https://lenta.ru/news/2026/12/24/v-sk-sdelali-zayavlenie-posle-obrusheniya-shkoly-v-tulskoy-oblasti/",
+  "af0ee3a29e5ff8341cb0a57683ae5752"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -6039,7 +6064,8 @@
   "1cc6195f06c6ac7d",
   "8fe2ff4c7a483661",
   "5a924cc2b34b215c",
-  "a2fa54d69d264a83"
+  "a2fa54d69d264a83",
+  "307d1e040b8dfbc2"
  ],
  "published": [
   {
@@ -8754,6 +8780,15 @@
    "score": 7.0,
    "category": "культура",
    "at": "2026-12-24T23:46:12+00:00"
+  },
+  {
+   "title": "Во Франции ускорят доступ к новому лекарству от рака поджелудочной железы",
+   "post": "Препарат Rasonque стал первым значимым достижением в терапии рака поджелудочной железы за последние десятилетия. Благодаря договоренностям властей, французские пациенты получат ускоренный доступ к этому лекарству уже в ближайшее время.",
+   "link": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque",
+   "source": "France 24",
+   "score": 9.0,
+   "category": "медицина",
+   "at": "2026-12-25T00:16:26+00:00"
   }
  ],
  "published_roots": [
@@ -11748,9 +11783,18 @@
    "рожд",
    "теге",
    "трад"
+  ],
+  [
+   "дост",
+   "желе",
+   "лека",
+   "ново",
+   "подж",
+   "уско",
+   "фран"
   ]
  ],
- "last_category": "культура",
+ "last_category": "медицина",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-24T20:16:20+00:00",
@@ -11760,15 +11804,15 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-24T09:16:18+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-24T23:46:10+00:00",
-  "Лента.ру": "2026-12-24T23:46:10+00:00",
-  "Hi-Tech Mail": "2026-12-24T22:46:47+00:00",
+  "ТАСС": "2026-12-25T00:16:21+00:00",
+  "Лента.ру": "2026-12-25T00:16:21+00:00",
+  "Hi-Tech Mail": "2026-12-25T00:16:21+00:00",
   "Спортс.ру": "2026-12-24T23:17:13+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-24T22:16:06+00:00",
-  "Times of India": "2026-12-24T23:46:10+00:00",
+  "Times of India": "2026-12-25T00:16:21+00:00",
   "Phys.org": "2026-12-24T20:46:28+00:00",
   "Medical Xpress": "2026-12-24T20:46:28+00:00",
   "Naked Science": "2026-12-24T15:17:05+00:00",
@@ -11777,7 +11821,7 @@
   "BBC Наука": "2026-12-24T22:46:47+00:00",
   "Al Jazeera": "2026-12-24T23:46:10+00:00",
   "Deutsche Welle": "2026-12-24T21:46:17+00:00",
-  "BBC Sport": "2026-12-24T23:17:13+00:00",
+  "BBC Sport": "2026-12-25T00:16:21+00:00",
   "N+1": "2026-12-24T19:16:31+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
   "ABC Australia": "2026-12-24T23:46:10+00:00",
@@ -12230,6 +12274,28 @@
    "Такие дела": {
     "seen": 1,
     "good": 1
+   }
+  },
+  "2026-12-25": {
+   "BBC Sport": {
+    "seen": 4
+   },
+   "Hi-Tech Mail": {
+    "seen": 6,
+    "good": 2
+   },
+   "Times of India": {
+    "seen": 5,
+    "good": 2
+   },
+   "ТАСС": {
+    "seen": 5
+   },
+   "Лента.ру": {
+    "seen": 5
+   },
+   "France 24": {
+    "posted": 1
    }
   }
  },
