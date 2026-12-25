@@ -216,29 +216,6 @@
   "checked": true
  },
  {
-  "id": "https://naked-science.ru/?p=1236326",
-  "title": "Сорвать яблоко в виртуальном саду: российские ученые разработали программу реабилитации после инсульта",
-  "title_ru": "Российские ученые создали VR-программу для реабилитации после инсульта",
-  "post": "Программа виртуальной реальности помогает пациентам восстанавливать двигательные функции рук и ног. Разработка уже получила патент и может стать важным инструментом в процессе реабилитации после перенесенного инсульта.",
-  "summary": "Тюменский медицинский университет запатентовал программу виртуальной реальности «ВИАРР – Лимбс 2». Она предназначена для восстановления двигательных функций пациентов, у которых после инсульта сохраняются сочетанные нарушения двигательных функций ног и рук.",
-  "image": "https://naked-science.ru/wp-content/uploads/2026/12/IMG_20261222_144508_806.jpg",
-  "link": "https://naked-science.ru/article/column/prog-reabilitatsii-posle-insulta",
-  "source": "Naked Science",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 9.0,
-  "fingerprint": "bbebb88331a6a106",
-  "roots": [
-   "инсу",
-   "посл",
-   "прог",
-   "реаб",
-   "созд"
-  ],
-  "queued_at": "2026-12-22T12:31:32+00:00",
-  "checked": true
- },
- {
   "id": "1cb5389303c3857d9df59ad313d13756",
   "title": "Claude придумала бургер, который не разваливается",
   "title_ru": "ИИ нашел способ сделать идеальный бургер",
@@ -1657,31 +1634,6 @@
   "checked": true
  },
  {
-  "id": "21b01b400d5ec7b52e5c0effa2db7261",
-  "title": "Vessev представила электрический паром на подводных крыльях",
-  "title_ru": "В Новой Зеландии представили электрический паром на подводных крыльях",
-  "post": "Новозеландский паром VS-12 поднимается над водой на подводных крыльях, что снижает энергопотребление на 80% по сравнению с обычными судами. Электрическое судно вмещает 42 пассажира и развивает скорость до 25 узлов, работая практически бесшумно.",
-  "summary": "Скорость 25 узлов, запас хода 74 км, зарядка менее часа. Новозеландская компания Vessev показала электрический паром VS-12, рассчитанный на 42 пассажира, который поднимается целиком над водой, летя над волнами. Длина судна — 12 метров, а расход энергии на 80% меньше, чем у обычных судов на ископаемом топливе. Идея «летающего» парома пришла из парусных гонок America's Cup. Обычный корпус при движении создает огромное сопротивление. Из-за этого другим электрическим паромам приходится ставить тяжелые батареи, чтобы просто пересечь гавань. Vessev решает проблему иначе: ставит судно на подводные крылья. Они создают подъемную силу по мере разгона и поднимают корпус над поверхностью — вместе с трением. У Vessev есть бортовая компьютерная система для баланса. Датчики движения, GPS и высоты передают данные в реальном времени центральному контроллеру. Тот корректирует маленькие закрылки крыльев до 100 раз в секунду. Эта постоянная подстройка работает как активная подвеска в люксовом автомобиле. Ход остается ровным, и морская болезнь не грозит даже на волнах высотой в 1 метр. Под водой стоят фирменные электрические подруливающие моторы прямого привода. Они толкают паром вперед без шумных редукторов. И сзади, вместо волны, размывающей берег, остается лишь легкая рябь. Характеристики явно рассчитаны на частые пригородные маршруты, а не на неторопливые туристические круизы. Крейсерская скорость — 5 узлов, 46 км/ч. На одной зарядке паром проходит больше 4 км. Зарядка с 10 до 90% занимает меньше часа.",
-  "image": "https://resizer.mail.ru/p/9d4f1674-9ebb-5ae7-b063-d77ff32e6d94/AQAKVxD_j-PyZXiwjLdbXB3dO4ngIXzV3YUN3qAPqoBUaVcfSLsLND82YTNZc_EzwQVkB7JyZjHTzmgnNRvfLsVT4f8.jpg",
-  "link": "https://hi-tech.mail.ru/news/164573-vessev-predstavila-elektricheskij-parom-na-podvodnyh-krylyah/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 8.0,
-  "fingerprint": "d7340fa771b9f83d",
-  "roots": [
-   "зела",
-   "крыл",
-   "ново",
-   "паро",
-   "подв",
-   "пред",
-   "элек"
-  ],
-  "queued_at": "2026-12-24T19:46:24+00:00",
-  "checked": true
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/uk/a-welsh-father-of-two-was-diagnosed-with-stage-3-cancer-in-december-2025-less-than-a-year-later-he-set-off-across-the-atlantic-alone-sailed-2800-nautical-miles-in-20-days-and-is-now-home-for-christmas/articleshow/136980716.cms",
   "title": "Welsh dad diagnosed with cancer sails solo across Atlantic, home for Christmas",
   "title_ru": "Победивший рак мужчина в одиночку пересек Атлантику",
@@ -2522,6 +2474,56 @@
    "щадя"
   ],
   "queued_at": "2026-12-25T12:16:16+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://news.mongabay.com/?post_type=short-article&p=340552",
+  "title": "Congo’s endangered gorillas get a ray of hope",
+  "title_ru": "Редкая горилла вернулась в дикую природу после спасения",
+  "post": "Маленькая горилла по имени Лулингу, которую в детстве разлучили с семьей, вернулась в дикую природу. После долгого периода реабилитации её успешно приняли в группу сородичей в национальном парке Вирунга в ДР Конго.",
+  "summary": "Lulingu was just 18 months old when she was taken from her family and sold into the illegal wildlife trade. After being rescued and rehabilitated, she was finally released into a small population of Grauer’s gorillas in Virunga National Park in Democratic Republic of Congo. Now successfully integrated into the group, Lulingu has given birth […]",
+  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/25092114/Mongabay_Thumbnail_Gorilas_Featured-338x512.jpg",
+  "link": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
+  "source": "Mongabay",
+  "lang": "en",
+  "category": "животные",
+  "score": 10.0,
+  "fingerprint": "4701896c6568f0d4",
+  "roots": [
+   "верн",
+   "гори",
+   "дику",
+   "посл",
+   "прир",
+   "редк",
+   "спас"
+  ],
+  "queued_at": "2026-12-25T12:46:21+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://nplus1.ru/news/2026/12/25/semaglutide-cerebrospinal-fluid",
+  "title": "Семаглутид снизил уровень тау-белка в спинномозговой жидкости",
+  "title_ru": "Семаглутид помогает снижать уровень опасного белка в организме",
+  "post": "Препарат семаглутид показал способность снижать уровень тау-белка в спинномозговой жидкости. Это вещество считается одним из ключевых маркеров развития болезней, связанных с поражением нервной системы.",
+  "summary": "Семаглутид снизил уровень тау-белка в спинномозговой жидкости",
+  "image": "https://minio.nplus1.ru/app-images/media-revisions/1168440/d85c6b9f-29c5-491e-b09d-82f676a28dbe/6b2e57e866699_cover-share.png",
+  "link": "https://nplus1.ru/news/2026/12/25/semaglutide-cerebrospinal-fluid",
+  "source": "N+1",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "b1d18e3845c0dd5e",
+  "roots": [
+   "белк",
+   "опас",
+   "орга",
+   "помо",
+   "сема",
+   "сниж",
+   "уров"
+  ],
+  "queued_at": "2026-12-25T12:46:21+00:00",
   "checked": true
  }
 ]

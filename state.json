@@ -6378,7 +6378,35 @@
   "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo#3",
   "https://tass.ru/sport/28454185",
   "https://timesofindia.indiatimes.com/city/noida/hotel-staffs-are-you-a-sex-worker-question-to-russian-woman-ends-in-court-ordered-fir/articleshow/137026361.cms",
-  "https://www.sports.ru/football/1117500955-dinamo-vedet-peregovory-s-oserom-po-danua-22-letnij-xavbek-mozhet-pere.html"
+  "https://www.sports.ru/football/1117500955-dinamo-vedet-peregovory-s-oserom-po-danua-22-letnij-xavbek-mozhet-pere.html",
+  "https://tass.ru/proisshestviya/28454337",
+  "https://tass.ru/obschestvo/28454315",
+  "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo#5",
+  "https://news.mongabay.com/?post_type=short-article&p=340552",
+  "https://nplus1.ru/news/2026/12/25/semaglutide-cerebrospinal-fluid",
+  "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-warning-of-ai-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf",
+  "0f730c48-005d-11f2-b9e2-a9b008b90ed1",
+  "https://www.sports.ru/football/1117501112-mostovoj-zhelaet-mbappe-vyigrat-zolotoj-myach-v-2027-m-on-uzhe-pyat-le.html",
+  "https://tass.ru/obschestvo/28454115",
+  "https://lenta.ru/news/2026/12/25/dolya-rossiyskih-marok-v-prodazhe-novyh-mashin-rezko-vyrosla/",
+  "https://timesofindia.indiatimes.com/world/us/china-urges-us-to-stop-military-threats-against-cuba-lift-sanctions/articleshow/137040612.cms",
+  "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero#6",
+  "https://www.aljazeera.com/?t=1798201128",
+  "https://www.sports.ru/hockey/1117501098-vyacheslav-fetisov-boumen-ne-vidit-smysla-v-nedopuske-rossii-govorit-o.html",
+  "https://tass.ru/ekonomika/28454261",
+  "https://lenta.ru/news/2026/12/25/v-estonii-vyskazalis-o-srokah-otkrytiya-granitsy-s-rossiey/",
+  "https://timesofindia.indiatimes.com/technology/tech-news/iphone-users-microsoft-has-a-hacking-warning-for-you-heres-how-to-protect-your-phone/articleshow/137040134.cms",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/cqvggxk33k30o#6",
+  "https://www.sports.ru/football/1117501050-aleksandr-dyukov-futbol-samyj-populyarnyj-sport-v-rf-im-interesuyutsya.html",
+  "https://tass.ru/obschestvo/28454259",
+  "https://lenta.ru/news/2026/12/25/zhitelyam-dudinki-prishlos-rasschityvat-na-pomosch-neznakomyh-lyudey-radi-vyzhivaniya/",
+  "https://timesofindia.indiatimes.com/technology/tech-news/canadian-billionaire-kevin-oleary-does-not-agree-with-us-banning-chips-export-to-china-suggests-which-chips-companies-should-be-allowed-to-sell-says-america-needs-to-focus-its-attention-on-/articleshow/137039053.cms",
+  "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do#6",
+  "https://www.sports.ru/football/1117501075-bryugge-sharlerua-vo-skolko-i-gde-smotret-translyacziyu-matcha-vysshay.html",
+  "https://tass.ru/obschestvo/28454197",
+  "https://lenta.ru/news/2026/12/25/nazvan-vygodopoluchatel-ot-peremiriya-rossii-i-ukrainy/",
+  "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/has-been-in-and-out-for-a-long-time-mohammed-siraj-should-get-a-chance-in-last-t20i-against-sri-lanka-says-ajit-agarkar/articleshow/137037740.cms",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o#6"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -6770,7 +6798,8 @@
   "c87ad7e8da6baf63",
   "1e84c71878fe1632",
   "361e9235409cf808",
-  "55fd92af0ed1337f"
+  "55fd92af0ed1337f",
+  "d7340fa771b9f83d"
  ],
  "published": [
   {
@@ -9710,6 +9739,15 @@
    "score": 9.0,
    "category": "животные",
    "at": "2026-12-25T12:16:20+00:00"
+  },
+  {
+   "title": "В Новой Зеландии представили электрический паром на подводных крыльях",
+   "post": "Новозеландский паром VS-12 поднимается над водой на подводных крыльях, что снижает энергопотребление на 80% по сравнению с обычными судами. Электрическое судно вмещает 42 пассажира и развивает скорость до 25 узлов, работая практически бесшумно.",
+   "link": "https://hi-tech.mail.ru/news/164573-vessev-predstavila-elektricheskij-parom-na-podvodnyh-krylyah/",
+   "source": "Hi-Tech Mail",
+   "score": 8.0,
+   "category": "технологии",
+   "at": "2026-12-25T12:46:42+00:00"
   }
  ],
  "published_roots": [
@@ -12893,37 +12931,46 @@
    "наше",
    "проп",
    "спус"
+  ],
+  [
+   "зела",
+   "крыл",
+   "ново",
+   "паро",
+   "подв",
+   "пред",
+   "элек"
   ]
  ],
- "last_category": "животные",
+ "last_category": "технологии",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T11:16:18+00:00",
   "The Art Newspaper": "2026-12-24T20:46:28+00:00",
-  "Mongabay": "2026-12-25T11:46:13+00:00",
+  "Mongabay": "2026-12-25T12:46:21+00:00",
   "Good News Network Земля": "2026-12-22T08:31:25+00:00",
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T12:16:16+00:00",
-  "Лента.ру": "2026-12-25T12:16:16+00:00",
+  "ТАСС": "2026-12-25T12:46:21+00:00",
+  "Лента.ру": "2026-12-25T12:46:21+00:00",
   "Hi-Tech Mail": "2026-12-25T11:46:13+00:00",
-  "Спортс.ру": "2026-12-25T12:16:16+00:00",
+  "Спортс.ру": "2026-12-25T12:46:21+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
-  "France 24": "2026-12-25T11:46:13+00:00",
-  "Times of India": "2026-12-25T12:16:16+00:00",
+  "France 24": "2026-12-25T12:46:21+00:00",
+  "Times of India": "2026-12-25T12:46:21+00:00",
   "Phys.org": "2026-12-25T12:16:16+00:00",
   "Medical Xpress": "2026-12-25T12:16:16+00:00",
   "Naked Science": "2026-12-25T08:47:08+00:00",
   "Good News Network": "2026-12-25T10:16:11+00:00",
   "BBC": "2026-12-25T04:16:30+00:00",
   "BBC Наука": "2026-12-25T09:46:19+00:00",
-  "Al Jazeera": "2026-12-25T12:16:16+00:00",
-  "Deutsche Welle": "2026-12-25T11:16:18+00:00",
-  "BBC Sport": "2026-12-25T12:16:16+00:00",
-  "N+1": "2026-12-25T10:16:11+00:00",
+  "Al Jazeera": "2026-12-25T12:46:21+00:00",
+  "Deutsche Welle": "2026-12-25T12:46:21+00:00",
+  "BBC Sport": "2026-12-25T12:46:21+00:00",
+  "N+1": "2026-12-25T12:46:21+00:00",
   "CBC": "2026-12-24T11:16:13+00:00",
   "ABC Australia": "2026-12-25T08:47:08+00:00",
   "The Japan Times": "2026-12-25T09:16:57+00:00",
@@ -13379,39 +13426,39 @@
   },
   "2026-12-25": {
    "BBC Sport": {
-    "seen": 27,
+    "seen": 31,
     "good": 1
    },
    "Hi-Tech Mail": {
     "seen": 29,
     "good": 9,
-    "posted": 4
+    "posted": 5
    },
    "Times of India": {
-    "seen": 105,
+    "seen": 109,
     "good": 18,
     "posted": 2
    },
    "ТАСС": {
-    "seen": 133,
+    "seen": 137,
     "posted": 3,
     "good": 21
    },
    "Лента.ру": {
-    "seen": 119,
+    "seen": 123,
     "posted": 3,
     "good": 2
    },
    "France 24": {
     "posted": 2,
-    "seen": 8,
+    "seen": 9,
     "good": 2
    },
    "Deutsche Welle": {
-    "seen": 8
+    "seen": 9
    },
    "Al Jazeera": {
-    "seen": 38,
+    "seen": 39,
     "good": 2
    },
    "ABC Australia": {
@@ -13419,11 +13466,11 @@
    },
    "Mongabay": {
     "posted": 4,
-    "seen": 4,
-    "good": 2
+    "seen": 5,
+    "good": 3
    },
    "Спортс.ру": {
-    "seen": 89,
+    "seen": 93,
     "posted": 3,
     "good": 5
    },
@@ -13462,7 +13509,8 @@
     "good": 1
    },
    "N+1": {
-    "seen": 2
+    "seen": 3,
+    "good": 1
    },
    "Open Culture": {
     "seen": 1
