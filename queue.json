@@ -1797,30 +1797,6 @@
   "joy": 9
  },
  {
-  "id": "https://timesofindia.indiatimes.com/science/nature/a-wisconsin-eye-doctor-turned-old-farmland-into-habitat-for-endangered-butterflies-planting-the-wild-lupine-their-larvae-need-a-year-after-his-death-a-land-trust-reportedly-bought-230-acres-for-a-public-preserve/articleshow/137014127.cms",
-  "title": "Wisconsin eye doctor's butterfly habitat to become a 230-acre public preserve",
-  "title_ru": "Врач превратил свои земли в заповедник для редких бабочек",
-  "post": "Офтальмолог из Висконсина превратил свои бывшие сельскохозяйственные угодья в общественный заповедник площадью 230 акров. Он высадил растения, необходимые для выживания редких бабочек, восстановив их естественную среду обитания.",
-  "summary": "After retiring, Wisconsin ophthalmologist John Shillinglaw devoted himself to restoring Mecan Prairie, former farmland in central Wisconsin. He planted wild lupine, the only food source for endangered Karner blue caterpillars, helping rebuild their habitat. By 2017, management had helped an estimated 12,000-plus butterflies thrive across the 160-acre preserve. Guided by Aldo Leopold’s ethic, Shillinglaw also backed prairie, savannah, trout-stream and algific-talus-slope restoration in Iowa, earning a 2013 award.",
-  "image": "https://static.toiimg.com/photo/msid-137014390,imgsize-715982.cms",
-  "link": "https://timesofindia.indiatimes.com/science/nature/a-wisconsin-eye-doctor-turned-old-farmland-into-habitat-for-endangered-butterflies-planting-the-wild-lupine-their-larvae-need-a-year-after-his-death-a-land-trust-reportedly-bought-230-acres-for-a-public-preserve/articleshow/137014127.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "природа",
-  "score": 9.0,
-  "fingerprint": "bf00acfc2763ef69",
-  "roots": [
-   "бабо",
-   "запо",
-   "земл",
-   "прев",
-   "редк"
-  ],
-  "queued_at": "2026-12-25T19:46:11+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://tass.ru/obschestvo/28455273",
   "title": "В Северной Осетии построили коттеджный поселок для семей сотрудников агропредприятия",
   "title_ru": "В Северной Осетии построили поселок для семей сотрудников агропредприятия",
@@ -2082,31 +2058,6 @@
   "joy": 7
  },
  {
-  "id": "https://www.abc.net.au/news/2026-12-26/lebron-james-faces-son-on-christmas-day-in-nba-first/107537802",
-  "title": "LeBron James faces son on Christmas Day in NBA first",
-  "title_ru": "Леброн Джеймс впервые встретился с сыном на паркете НБА",
-  "post": "Исторический матч прошел в Лос-Анджелесе в Рождество при полных трибунах болельщиков.",
-  "summary": "LeBron James is welcomed back to LA by Lakers fans, before facing his son Bronny for the first time in an NBA game.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/fc48679a40ba0bf4cdd03f246ffca3c1?impolicy=wcms_crop_resize&cropH=1557&cropW=2768&xPos=0&yPos=569&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2026-12-26/lebron-james-faces-son-on-christmas-day-in-nba-first/107537802",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "спорт",
-  "score": 9.0,
-  "fingerprint": "e765413ac1af2952",
-  "roots": [
-   "впер",
-   "встр",
-   "джей",
-   "лебр",
-   "парк",
-   "сыно"
-  ],
-  "queued_at": "2026-12-26T02:01:43+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://www.abc.net.au/news/2026-12-26/firefighters-praised-for-saving-ongerup-from-bushfire/107537690",
   "title": "Firefighters praised for saving town on Christmas Day",
   "title_ru": "Пожарные спасли город в Западной Австралии от лесного пожара",
@@ -2130,5 +2081,28 @@
   "queued_at": "2026-12-26T02:31:41+00:00",
   "checked": true,
   "joy": 9
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/a-north-carolina-couple-bought-two-bear-cubs-to-keep-them-from-being-separated-then-took-them-home-when-another-zoo-threatened-to-send-them-to-auction-the-brothers-are-now-23-and-live-together-in-california/articleshow/137010606.cms",
+  "title": "North Carolina couple saves bear brothers from auction; they are now 23 in California",
+  "title_ru": "Пара из США спасла двух медведей от продажи на аукционе",
+  "post": "Медведи Тедди и Балу родились в неволе и могли быть разлучены в раннем возрасте. Пара из Северной Каролины выкупила их на аукционе, чтобы спасти от перепродажи, и с тех пор заботится о братьях, которые сейчас живут в Калифорнии.",
+  "summary": "Born in North Carolina in 2003, brothers Teddy and Baloo were nearly separated at just two months old. A couple bought them at auction and placed them in a nearby zoo. When the zoo considered auctioning them again, the couple adopted the bears and took them home. In 2014, they moved with two other bears to Lions Tigers & Bears sanctuary. The brothers remain together at a California sanctuary.",
+  "image": "https://static.toiimg.com/photo/msid-137011608,imgsize-152558.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/a-north-carolina-couple-bought-two-bear-cubs-to-keep-them-from-being-separated-then-took-them-home-when-another-zoo-threatened-to-send-them-to-auction-the-brothers-are-now-23-and-live-together-in-california/articleshow/137010606.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "животные",
+  "score": 10.0,
+  "fingerprint": "df175735331b63ea",
+  "roots": [
+   "аукц",
+   "медв",
+   "прод",
+   "спас"
+  ],
+  "queued_at": "2026-12-26T03:01:41+00:00",
+  "checked": true,
+  "joy": 10
  }
 ]
