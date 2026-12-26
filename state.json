@@ -7376,7 +7376,35 @@
   "https://timesofindia.indiatimes.com/sports/cricket/news/i-cant-accept-anyway-jofra-archer-reveals-why-psl-teams-cant-sign-him/articleshow/137053989.cms",
   "https://tass.ru/politika/28455783",
   "https://www.sports.ru/football/1117506592-liverpul-sygraet-v-gostyax-s-xallom-v-17-m-ture-apl-nachalo-matcha-v-2.html",
-  "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo#1"
+  "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo#1",
+  "https://tass.ru/proisshestviya/28455851",
+  "https://www.aljazeera.com/?t=1798268132",
+  "2796ba08-00f9-11f2-8e25-33eaecf1ca11",
+  "https://www.sports.ru/football/1117506848-manchester-siti-sygraet-v-gostyax-s-nyukaslom-v-17-m-ture-apl-nachalo-.html",
+  "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo#2",
+  "https://lenta.ru/news/2026/12/26/dzheyms-ustanovil-rekord-nba-po-peredacham-v-rozhdestvenskih-matchah/",
+  "https://tass.ru/obschestvo/28455839",
+  "https://naked-science.ru/?p=1237286",
+  "https://www.aljazeera.com/?t=1798269566",
+  "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
+  "https://timesofindia.indiatimes.com/india/government-is-running-away-tmc-demands-coal-minister-answer-over-mine-tragedies/articleshow/137056384.cms",
+  "https://www.sports.ru/basketball/1117506759-dzhejlen-branson-o-porazhenii-ot-spers-s-uchetom-nashej-igry-v-posledn.html",
+  "https://lenta.ru/news/2026/12/26/boston-razgromil-mayami-v-matche-regulyarnogo-chempionata-nba/",
+  "https://tass.ru/proisshestviya/28455841",
+  "https://www.aljazeera.com/?t=1798103248",
+  "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf",
+  "https://timesofindia.indiatimes.com/city/kanpur/class-8-student-goes-out-to-buy-snacks-held-captive-for-36-hours-and-sexually-assaulted-in-kanpur-3-arrested/articleshow/137056177.cms",
+  "https://www.sports.ru/figure-skating/1117506796-muxortova-o-dopuske-k-mezhdunarodnym-startam-eto-daet-kakoeto-okryleni.html",
+  "https://lenta.ru/news/2026/12/26/vartanyan-pobedil-tumenova-i-popal-v-bolnitsu/",
+  "https://tass.ru/ekonomika/28455853",
+  "https://www.aljazeera.com/?t=1798263149",
+  "https://timesofindia.indiatimes.com/world/south-asia/christmas-ban-order-rattled-by-global-backlash-maldives-govt-claims-circular-bypassed-approval-process/articleshow/137055884.cms",
+  "https://www.sports.ru/football/1117506803-krasnodaru-interesen-kasserra-eks-forvard-zenita-xochet-pokinut-atleti.html",
+  "https://lenta.ru/news/2026/12/26/v-germanii-prishli-v-yarost-iz-za-prodolzhayuscheysya-pomoschi-ukraine/",
+  "https://tass.ru/obschestvo/28455845",
+  "https://timesofindia.indiatimes.com/defence/international/russian-missile-incident-puts-finland-and-nato-on-alert/articleshow/137056165.cms",
+  "https://www.sports.ru/volleyball/1117503957-enisej-korabelka-smotret-onlajn-pryamuyu-translyacziyu-matcha-26-12202.html",
+  "https://lenta.ru/news/2026/12/26/fedor-konyuhov-proplyvet-na-plotu-tri-okeana/"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -7804,7 +7832,8 @@
   "01aa47a99d8432e0",
   "0e451f0b8ca27e3e",
   "04a427b73329532d",
-  "840b893f2bfc6ba1"
+  "840b893f2bfc6ba1",
+  "008af441239902d9"
  ],
  "published": [
   {
@@ -11068,6 +11097,15 @@
    "score": 9.0,
    "category": "спорт",
    "at": "2026-12-26T07:16:11+00:00"
+  },
+  {
+   "title": "Астрономы нашли вторую по близости к Земле черную дыру",
+   "post": "Астрономы обнаружили черную дыру в 545 световых годах от Земли — это второй по близости объект такого типа к нашей планете. Ее удалось заметить благодаря необычному движению соседнего белого карлика.",
+   "link": "https://naked-science.ru/article/astronomy/gaia-bh44",
+   "source": "Naked Science",
+   "score": 7.0,
+   "category": "космос",
+   "at": "2026-12-26T07:47:02+00:00"
   }
  ],
  "published_roots": [
@@ -14520,9 +14558,17 @@
    "посл",
    "трав",
    "тяже"
+  ],
+  [
+   "астр",
+   "близ",
+   "втор",
+   "земл",
+   "нашл",
+   "черн"
   ]
  ],
- "last_category": "спорт",
+ "last_category": "космос",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T20:16:20+00:00",
@@ -14532,24 +14578,24 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-26T07:16:07+00:00",
-  "Лента.ру": "2026-12-26T07:16:07+00:00",
+  "ТАСС": "2026-12-26T07:46:54+00:00",
+  "Лента.ру": "2026-12-26T07:46:54+00:00",
   "Hi-Tech Mail": "2026-12-26T01:16:13+00:00",
-  "Спортс.ру": "2026-12-26T07:16:07+00:00",
+  "Спортс.ру": "2026-12-26T07:46:54+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-26T06:16:14+00:00",
-  "Times of India": "2026-12-26T07:16:07+00:00",
+  "Times of India": "2026-12-26T07:46:54+00:00",
   "Phys.org": "2026-12-25T20:46:19+00:00",
   "Medical Xpress": "2026-12-25T18:46:14+00:00",
-  "Naked Science": "2026-12-26T07:16:07+00:00",
+  "Naked Science": "2026-12-26T07:46:54+00:00",
   "Good News Network": "2026-12-25T19:16:12+00:00",
   "BBC": "2026-12-26T07:16:07+00:00",
   "BBC Наука": "2026-12-25T13:46:57+00:00",
-  "Al Jazeera": "2026-12-26T07:16:07+00:00",
-  "Deutsche Welle": "2026-12-26T07:16:07+00:00",
-  "BBC Sport": "2026-12-26T07:16:07+00:00",
+  "Al Jazeera": "2026-12-26T07:46:54+00:00",
+  "Deutsche Welle": "2026-12-26T07:46:54+00:00",
+  "BBC Sport": "2026-12-26T07:46:54+00:00",
   "N+1": "2026-12-25T17:31:33+00:00",
   "CBC": "2026-12-26T00:46:15+00:00",
   "ABC Australia": "2026-12-26T07:16:07+00:00",
@@ -15131,24 +15177,24 @@
   },
   "2026-12-26": {
    "Спортс.ру": {
-    "seen": 42,
+    "seen": 47,
     "good": 1,
     "posted": 1
    },
    "Times of India": {
-    "seen": 61,
+    "seen": 65,
     "good": 13
    },
    "ТАСС": {
-    "seen": 87,
-    "good": 4,
+    "seen": 91,
+    "good": 5,
     "posted": 1
    },
    "Al Jazeera": {
-    "seen": 22
+    "seen": 25
    },
    "Лента.ру": {
-    "seen": 80,
+    "seen": 85,
     "posted": 1
    },
    "ABC Australia": {
@@ -15157,8 +15203,9 @@
     "posted": 1
    },
    "Naked Science": {
-    "posted": 1,
-    "seen": 1
+    "posted": 2,
+    "seen": 2,
+    "good": 1
    },
    "CBC": {
     "seen": 1
@@ -15182,7 +15229,7 @@
     "seen": 3
    },
    "Deutsche Welle": {
-    "seen": 2
+    "seen": 4
    },
    "Science Daily": {
     "posted": 1
@@ -15194,7 +15241,7 @@
     "posted": 1
    },
    "BBC Sport": {
-    "seen": 9
+    "seen": 10
    },
    "France 24": {
     "seen": 1
