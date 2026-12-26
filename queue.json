@@ -422,29 +422,6 @@
   "joy": 7
  },
  {
-  "id": "https://news.mongabay.com/?p=340218",
-  "title": "Former shark hunters turn frontline guardians in eastern Indonesia: Interview with Rafid Shidqi",
-  "title_ru": "Бывшие охотники на акул в Индонезии стали их защитниками",
-  "post": "В Индонезии бывшие охотники на акул переквалифицировались в защитников морской фауны. Теперь они помогают ученым отслеживать редкие виды и охранять их от браконьеров, помогая восстанавливать популяцию хищников в регионе.",
-  "summary": "COLOMBO – In the deep, current-swept straits of eastern Indonesia, protecting an elusive ocean predator begins on the shoreline. For marine conservationist Rafid Shidqi, co-founder and project leader of Thresher Shark Indonesia (TSI), safeguarding the endangered pelagic shark means rewriting the traditional conservation playbook — replacing top-down restrictions with trust, partnership, and shared stewardship. Working […]",
-  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22061041/Banner-DSC09373-768x512.jpg",
-  "link": "https://news.mongabay.com/2026/12/former-shark-hunters-turn-frontline-guardians-in-eastern-indonesia-interview-with-rafid-shidqi/",
-  "source": "Mongabay",
-  "lang": "en",
-  "category": "животные",
-  "score": 9.0,
-  "fingerprint": "ec1f63e1d594ec83",
-  "roots": [
-   "бывш",
-   "защи",
-   "индо",
-   "охот"
-  ],
-  "queued_at": "2026-12-23T03:32:23+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "news717244854",
   "title": "Manufactured sponge traps microplastics and uses sunlight to clean them for recycling",
   "title_ru": "Создана губка, очищающая воду от микропластика",
@@ -1502,30 +1479,6 @@
    "трад"
   ],
   "queued_at": "2026-12-25T14:46:16+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
-  "id": "https://lenta.ru/news/2026/12/25/semiletnyaya-rossiyanka-ustanovila-rekord-v-plavanii-na-spine/",
-  "title": "Семилетняя россиянка установила рекорд в плавании на спине",
-  "title_ru": "Семилетняя россиянка установила рекорд в плавании на спине",
-  "post": "Юная спортсменка преодолела дистанцию быстрее всех в своей возрастной категории на региональных соревнованиях.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/25/17/20261225174959677/pic_35fb00f7ba500e95574a3e03df3e4b6e.jpg",
-  "link": "https://lenta.ru/news/2026/12/25/semiletnyaya-rossiyanka-ustanovila-rekord-v-plavanii-na-spine/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "дети",
-  "score": 8.0,
-  "fingerprint": "41dd74c5f938f8bb",
-  "roots": [
-   "плав",
-   "реко",
-   "семи",
-   "спин",
-   "уста"
-  ],
-  "queued_at": "2026-12-25T15:16:23+00:00",
   "checked": true,
   "joy": 8
  },

@@ -7177,7 +7177,39 @@
   "https://lenta.ru/news/2026/12/25/legkov-otsenil-shansy-rossiyan-na-tur-de-ski/",
   "https://tass.ru/politika/28455531",
   "https://lenta.ru/news/2026/12/25/zhurnalista-krasilschika-priznali-inoagentom/",
-  "https://tass.ru/obschestvo/28455533"
+  "https://tass.ru/obschestvo/28455533",
+  "https://tass.ru/obschestvo/28455579",
+  "https://tass.ru/proisshestviya/28455571",
+  "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo#2",
+  "https://www.aljazeera.com/?t=1798256298",
+  "https://www.aljazeera.com/?t=1798244730",
+  "https://timesofindia.indiatimes.com/world/rest-of-world/at-least-13-dead-in-fire-at-retirement-home-in-southern-brazil/articleshow/137052520.cms",
+  "https://www.sports.ru/football/1117501626-utrennij-dajdzhest.html",
+  "https://www.sports.ru/hockey/1117505774-zashhitnik-ak-barsa-miller-priyatno-vyigrat-chetyre-matcha-podryad-my-.html",
+  "https://www.abc.net.au/news/2026-12-26/pet-sitters-for-dogs-with-special-needs-in-demand/107479290",
+  "https://www.aljazeera.com/?t=1798114790",
+  "https://tass.ru/proisshestviya/28455589",
+  "https://timesofindia.indiatimes.com/india/heavy-snowfall-disrupts-srinagar-airport-ops-for-2nd-day-40-flights-cancelled/articleshow/137052719.cms",
+  "https://lenta.ru/news/2026/12/25/stali-izvestny-zarplaty-fitnes-trenerov-v-rossii/",
+  "https://www.sports.ru/hockey/1117505723-griczyuk-o-kontrakte-s-nyudzhersi-nalogi-v-ssha-ochen-bolshie-zhizn-po.html",
+  "https://www.aljazeera.com/?t=1798255709",
+  "https://tass.ru/armiya-i-opk/28455601",
+  "https://timesofindia.indiatimes.com/world/canada/a-canadian-man-sought-nearly-c2-million-over-two-road-accidents-and-turned-down-a-c230000-settlement-offer-he-won-just-c71121-in-damages-and-a-judge-has-now-awarded-legal-costs-against-him/articleshow/137013847.cms",
+  "https://lenta.ru/news/2026/12/26/psiholog-ob-yasnila-prichiny-vozniknoveniya-sindroma-kontsa-goda/",
+  "https://www.sports.ru/basketball/1117480412-klippers-memfis-vo-skolko-i-gde-smotret-translyacziyu-matcha-nba-2026-.html",
+  "https://www.aljazeera.com/?t=1798255528",
+  "https://tass.ru/obschestvo/28455613",
+  "https://timesofindia.indiatimes.com/life-style/people/assams-binita-chetry-was-nine-when-she-finished-third-on-britains-got-talent-at-10-the-daughter-of-a-poultry-farmer-returned-to-the-international-stage-with-two-golden-buzzers-and-a-french-finale/articleshow/137037384.cms",
+  "https://lenta.ru/news/2026/12/26/kandidat-v-premiery-serbii-vyskazalsya-o-vstuplenii-v-es/",
+  "https://www.sports.ru/tennis/1117503899-elena-rybakina-arina-sobolenko-smotret-onlajn-pryamuyu-translyacziyu-m.html",
+  "https://tass.ru/obschestvo/28455603",
+  "https://timesofindia.indiatimes.com/business/international-business/cd-sales-jump-16-in-us-how-taylor-swift-bts-and-others-are-reviving-the-charm-of-compact-discs/articleshow/137052440.cms",
+  "https://lenta.ru/news/2026/12/26/stalo-izvestno-o-massovom-dezertirstve-soldat-vsu/",
+  "https://tass.ru/kultura/28455605",
+  "https://timesofindia.indiatimes.com/sports/more-sports/others/indian-sports-2026-lesson-sporting-legends-but-little-power-in-federation-politics/articleshow/137052244.cms",
+  "https://lenta.ru/news/2026/12/26/posle-zaversheniya-peremiriya-nad-rossiyskim-regionom-sbili-desyatki-dronov/",
+  "https://tass.ru/proisshestviya/28455609",
+  "https://timesofindia.indiatimes.com/city/ahmedabad/thrown-out-of-canada-home-at-1am-ahmedabad-woman-accuses-husband-in-laws-of-dowry-harassment/articleshow/137048214.cms"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -7598,7 +7630,8 @@
   "fe7759fe5ba4f2c8",
   "876c5882e4aa1e4b",
   "e765413ac1af2952",
-  "8eab59cb4e386d0a"
+  "8eab59cb4e386d0a",
+  "41dd74c5f938f8bb"
  ],
  "published": [
   {
@@ -10799,6 +10832,15 @@
    "score": 7.0,
    "category": "космос",
    "at": "2026-12-26T03:31:32+00:00"
+  },
+  {
+   "title": "Семилетняя россиянка установила рекорд в плавании на спине",
+   "post": "Юная спортсменка преодолела дистанцию быстрее всех в своей возрастной категории на региональных соревнованиях.",
+   "link": "https://lenta.ru/news/2026/12/25/semiletnyaya-rossiyanka-ustanovila-rekord-v-plavanii-na-spine/",
+   "source": "Лента.ру",
+   "score": 8.0,
+   "category": "дети",
+   "at": "2026-12-26T04:17:03+00:00"
   }
  ],
  "published_roots": [
@@ -14198,9 +14240,16 @@
    "гала",
    "наше",
    "цент"
+  ],
+  [
+   "плав",
+   "реко",
+   "семи",
+   "спин",
+   "уста"
   ]
  ],
- "last_category": "космос",
+ "last_category": "дети",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T20:16:20+00:00",
@@ -14210,27 +14259,27 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-26T03:31:30+00:00",
-  "Лента.ру": "2026-12-26T03:31:30+00:00",
+  "ТАСС": "2026-12-26T04:16:57+00:00",
+  "Лента.ру": "2026-12-26T04:16:57+00:00",
   "Hi-Tech Mail": "2026-12-26T01:16:13+00:00",
-  "Спортс.ру": "2026-12-26T03:31:30+00:00",
+  "Спортс.ру": "2026-12-26T04:16:57+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-25T22:16:21+00:00",
-  "Times of India": "2026-12-26T03:31:30+00:00",
+  "Times of India": "2026-12-26T04:16:57+00:00",
   "Phys.org": "2026-12-25T20:46:19+00:00",
   "Medical Xpress": "2026-12-25T18:46:14+00:00",
   "Naked Science": "2026-12-25T15:16:23+00:00",
   "Good News Network": "2026-12-25T19:16:12+00:00",
   "BBC": "2026-12-26T03:01:41+00:00",
   "BBC Наука": "2026-12-25T13:46:57+00:00",
-  "Al Jazeera": "2026-12-26T03:01:41+00:00",
+  "Al Jazeera": "2026-12-26T04:16:57+00:00",
   "Deutsche Welle": "2026-12-26T03:31:30+00:00",
   "BBC Sport": "2026-12-25T23:16:22+00:00",
   "N+1": "2026-12-25T17:31:33+00:00",
   "CBC": "2026-12-26T00:46:15+00:00",
-  "ABC Australia": "2026-12-26T02:31:41+00:00",
+  "ABC Australia": "2026-12-26T04:16:57+00:00",
   "The Japan Times": "2026-12-26T02:31:41+00:00",
   "Africanews": "2026-12-25T20:46:19+00:00",
   "Science Daily": "2026-12-25T15:46:34+00:00",
@@ -14809,25 +14858,26 @@
   },
   "2026-12-26": {
    "Спортс.ру": {
-    "seen": 14
+    "seen": 18
    },
    "Times of India": {
-    "seen": 26,
-    "good": 8
+    "seen": 32,
+    "good": 10
    },
    "ТАСС": {
-    "seen": 50,
+    "seen": 56,
     "good": 4,
     "posted": 1
    },
    "Al Jazeera": {
-    "seen": 9
+    "seen": 12
    },
    "Лента.ру": {
-    "seen": 47
+    "seen": 52,
+    "posted": 1
    },
    "ABC Australia": {
-    "seen": 8,
+    "seen": 9,
     "good": 2,
     "posted": 1
    },
