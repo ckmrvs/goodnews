@@ -1,20 +1,20 @@
-# Последний запуск — 27.12.2026 02:02 МСК
+# Последний запуск — 27.12.2026 02:34 МСК
 
-- собрано свежих новостей: 690
-- отсеяно: уже видели — 558, стоп-слово — 1, дубль — 16
-- дошло до оценки: 115
+- собрано свежих новостей: 484
+- отсеяно: уже видели — 392, стоп-слово — 3, дубль — 15
+- дошло до оценки: 74
 - модель: gemini-3.1-flash-lite, оценено 25
-- добавлено в очередь: 2
-- опубликовано: 1, осталось в запасе: 68
+- добавлено в очередь: 0
+- опубликовано: 1, осталось в запасе: 67
 
 ## Что опубликовано
 
-- **Фермер создала бизнес из переработанных материалов** (ABC Australia, природа) — категория «природа» по очереди
+- **Футболистка Мэри Фаулер и регбист Натан Клири объявили о помолвке** (ABC Australia, спорт) — категория «спорт» по очереди
 - картинка: 862×485
 
 ## Запас по категориям
 
-общество — 24, медицина — 12, животные — 7, спорт — 7, наука — 6, технологии — 5, космос — 5, культура — 1, природа — 1
+общество — 24, медицина — 12, животные — 7, наука — 6, спорт — 6, технологии — 5, космос — 5, культура — 1, природа — 1
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -67,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 9 | Indian-origin teen uses Subway wages for free workshops, reaches 425 children | Times of India | Вдохновляющая история о помощи детям. |
-| 9 | Maharashtra student saved traditional seeds, has conserved 350 native varieties | Times of India | Вдохновляющая история о сохранении природы и традиций. |
-| 3 | Doku spares Donnarumma's blushes as Man City beat Newcastle | BBC Sport | Рядовой спортивный матч. |
-| 3 | Лыжи. Кубок России. Степанова, Баранова, Бекишева, Крамаренко, Шибекина выступят в кв | Спортс.ру | Рядовое спортивное событие. |
-| 3 | Who are Manchester United’s top five January transfer window targets? | Al Jazeera | Трансферные слухи, не является свершившимся событием. |
-| 3 | Руководители Минцифры получили доступ к закрытым данным ФНС об IT и СМИ | ТАСС | Корпоративная новость, бюрократия. |
-| 3 | Contentious Hull equaliser earns draw with Liverpool | BBC Sport | Рядовой спортивный матч. |
-| 3 | Орландо – Торонто: смотреть онлайн прямую трансляцию матча, 27 декабря 2026 | Спортс.ру | Рядовой спортивный матч. |
-| 3 | Стало известно о «коротком замыкании» в природе | Лента.ру | Кликбейт, отсутствие конкретики. |
-| 3 | Live: Aussies looking to steady ship on day two at MCG | ABC Australia | Рядовое спортивное событие. |
-| 3 | Костюк: цифровизация и ИИ должны служить сохранению исторической памяти | ТАСС | Чиновничье заявление, отсутствие события. |
-| 3 | Early Maddison strike gives Spurs narrow win over Bournemouth | BBC Sport | Рядовой спортивный матч. |
-| 3 | Ipswich end four-match losing streak with goalless draw against Brentford | BBC Sport | Рядовой спортивный матч. |
-| 3 | В ГД призвали установить предельные тарифы по ж/д- и авиамаршрутам | ТАСС | Предложение, не является свершившимся событием. |
-| 3 | Hinshelwood stars as Brighton dominate struggling Fulham | BBC Sport | Рядовой спортивный матч. |
-| 3 | Нежелание мужчин эвакуироваться из одного города в ДНР объяснили | Лента.ру | Социальная проблема, отсутствие позитива. |
-| 2 | Ливан потребовал от "Хезболлах" открыть проезд по шоссе в аэропорт Бейрута | ТАСС | Политический конфликт. |
-| 2 | RJD trio backed delimitation Bill, Azad ‘stayed neutral’ & Pappu reversed vote | Times of India | Политическая новость. |
-| 2 | Польша сообщила о вторжении российского беспилотника | Лента.ру | Военная тема. |
-| 2 | Boxing Day break-ins leave two Canberra schools extensively damaged | ABC Australia | Криминальная хроника. |
-| 2 | Захарова поставила диагноз иностранным журналистам | Лента.ру | Политическая риторика. |
-| 2 | Полянский: норвежцы намерены уходить от украинизации повестки ОБСЕ | ТАСС | Политическая новость. |
-| 2 | UK woman lost £575k home after parking row; High Court rules sale lawful | Times of India | Судебная тяжба, негатив. |
-| 2 | Китай обратился к США по поводу Кубы | Лента.ру | Политическая новость. |
-| 2 | Офицер Легион заявил о неспособности ВСУ полноценно воевать в Славянске | ТАСС | Военная тема. |
+| 6 | Texas widower faced $299,711 repayment to wife's estate; court cuts it to $4k | Times of India | Судебное решение в пользу человека, которому несправедливо предъявили огромный д |
+| 5 | Watch: Korean food is disappearing across the country - the BBC cooks some to find ou | BBC | Познавательный материал о культуре питания. |
+| 5 | Miami seabirds adapted to rooftop nesting; redevelopment threatens them again | Times of India | Экологическая проблема, но без конкретного решения или спасения. |
+| 4 | 2026 was marked by new adventures for Tokyo’s top chefs | The Japan Times | Корпоративный обзор ресторанной индустрии, не является новостью о событии. |
+| 4 | "Контур.Фокус" назвал регионы, где за год выросло количество юрлиц | ТАСС | Статистический отчет, не является радостным событием. |
+| 4 | How Europe’s security organisation narrowly avoided a breakdown | Al Jazeera | Дипломатические процессы, узкоспециальная тема. |
+| 3 | 'You have to think to change something' - Maresca on Donnarumma error | BBC Sport | Спортивная аналитика и обсуждение ошибок игрока. |
+| 3 | Суперкубок России по волейболу. Финал. Казанский «Зенит» сыграет с московским «Динамо | Спортс.ру | Анонс спортивного матча. |
+| 3 | What sparkling wines to buy for the year-end party | The Japan Times | Советы по выбору напитков, не является новостью. |
+| 3 | Sunderland win at Everton as pressure mounts on Moyes | BBC Sport | Рядовой результат футбольного матча. |
+| 3 | Кливленд – Вашингтон – во сколько и где смотреть трансляцию матча, НБА 2026/2027, 28  | Спортс.ру | Анонс спортивной трансляции. |
+| 3 | My fiancé's plane vanished when I was pregnant. I never stopped loving him | ABC Australia | Личная драма, не является новостью. |
+| 3 | Gruev howler condemns Leeds to defeat at Villa | BBC Sport | Рядовой результат футбольного матча. |
+| 3 | Лыжи. Кубок России. Большунов, Ардашев, Горбунов, Тиунов, Митрошин, Мальцев выступят  | Спортс.ру | Анонс спортивного соревнования. |
+| 3 | Strike gold with Japanese sweet potatoes this New Year’s | The Japan Times | Совет по кулинарии, не является новостью. |
+| 3 | В южных районах Камчатки штормовой ветер повалил деревья | ТАСС | Последствия непогоды, негативное событие. |
+| 2 | Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured | BBC | Политический конфликт и столкновения с полицией. |
+| 2 | Hezbollah blocks roads to Beirut airport, flights canceled | Deutsche Welle | Политический конфликт, протесты и блокировка инфраструктуры. |
+| 2 | Марочко: ВС РФ создали три плацдарма для наступления у Краматорска | ТАСС | Военная сводка. |
+| 2 | Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyi | The Japan Times | Политическая и военная угроза. |
+| 2 | В трех регионах России объявляли ракетную опасность | ТАСС | Тревожное сообщение о безопасности. |
+| 0 | Keeper clanger, horror own goal and Liverpool fury in EPL Boxing Day games | ABC Australia | дубль другой новости |
+| 0 | Korean food is having a global moment - but is struggling at home | BBC | дубль другой новости |
+| 0 | Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings | BBC Sport | дубль другой новости |
+| -3 | Lebanon on edge as Hezbollah intensifies protests, army threatens military interventi | Times of India | дубль другой новости |
 
 </details>
 
@@ -99,21 +99,21 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Times of India | 46 | 660 | 117 | 20 |
-| ТАСС | 100 | 800 | 113 | 22 |
+| Times of India | 46 | 663 | 117 | 20 |
+| ТАСС | 100 | 804 | 113 | 22 |
 | Hi-Tech Mail | 0 | 316 | 81 | 23 |
-| Phys.org | 15 | 156 | 50 | 10 |
+| Phys.org | 13 | 156 | 50 | 10 |
 | Medical Xpress | 7 | 124 | 43 | 7 |
-| ABC Australia | 25 | 232 | 23 | 11 |
+| ABC Australia | 25 | 234 | 23 | 12 |
 | Good News Network | 9 | 31 | 22 | 17 |
-| Naked Science | 11 | 50 | 21 | 10 |
+| Naked Science | — | 50 | 21 | 10 |
 | Science Daily | 8 | 24 | 20 | 13 |
 | Mongabay | 19 | 46 | 20 | 11 |
-| Лента.ру | 200 | 722 | 19 | 11 |
-| Спортс.ру | 20 | 669 | 19 | 12 |
+| Лента.ру | — | 722 | 19 | 11 |
+| Спортс.ру | 20 | 672 | 19 | 12 |
 | BBC Наука | 1 | 41 | 17 | 5 |
-| BBC Sport | 35 | 362 | 12 | 5 |
-| Al Jazeera | 25 | 288 | 11 | 3 |
+| BBC Sport | 35 | 366 | 12 | 5 |
+| Al Jazeera | 25 | 289 | 11 | 3 |
 | Africanews | 18 | 81 | 10 | 5 |
 | My Modern Met | 9 | 28 | 10 | 8 |
 | France 24 | 24 | 102 | 9 | 3 |
@@ -121,13 +121,13 @@
 | N+1 | 6 | 38 | 8 | 2 |
 | NASA | 1 | 19 | 7 | 2 |
 | Science Daily Здоровье | 4 | 9 | 7 | 1 |
-| BBC | 22 | 109 | 5 | 2 |
+| BBC | 25 | 112 | 5 | 2 |
 | Smithsonian | 0 | 22 | 5 | 2 |
 | CBC | 7 | 29 | 4 | 0 |
 | Good News Network Животные | 1 | 4 | 3 | 3 |
 | Reasons to be Cheerful | 2 | 5 | 2 | 0 |
-| Deutsche Welle | 21 | 98 | 2 | 0 |
-| The Japan Times | 17 | 150 | 2 | 0 |
+| Deutsche Welle | 21 | 99 | 2 | 0 |
+| The Japan Times | 21 | 154 | 2 | 0 |
 | ESA | 5 | 10 | 2 | 0 |
 | Good News Network Дети | 5 | 2 | 2 | 1 |
 | Такие дела | 0 | 1 | 1 | 0 |
@@ -138,3 +138,10 @@
 | Open Culture | 2 | 5 | 0 | 0 |
 
 </details>
+
+## Ленты, которые не ответили
+
+Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.
+
+- Naked Science (ConnectTimeout)
+- Лента.ру (ConnectTimeout)
