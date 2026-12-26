@@ -1450,29 +1450,6 @@
   "joy": 8
  },
  {
-  "id": "https://tass.ru/obschestvo/28454663",
-  "title": "В России расширили перечень редких заболеваний",
-  "title_ru": "В России расширили список редких заболеваний",
-  "post": "В официальный список редких заболеваний включили системный склероз и хороидеремию. Это позволит пациентам с данными диагнозами получать необходимую государственную поддержку и специализированную медицинскую помощь.",
-  "summary": "В список внесли системный склероз и хороидеремию",
-  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261225/9681145.jpg",
-  "link": "https://tass.ru/obschestvo/28454663",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 9.0,
-  "fingerprint": "fe7759fe5ba4f2c8",
-  "roots": [
-   "забо",
-   "расш",
-   "редк",
-   "спис"
-  ],
-  "queued_at": "2026-12-25T14:16:36+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://www.sports.ru/hockey/1117501693-kejn-posetil-czentr-detskoj-onkogematologii-evander-navestil-malenkix-.html",
   "title": "Кэйн посетил Центр детской онкогематологии: «Эвандер навестил маленьких пациентов, чтобы подарить им немного праздничного настроения»",
   "title_ru": "Хоккеист Эвандер Кэйн навестил детей в онкогематологическом центре Новосибирска",
@@ -2125,5 +2102,30 @@
   "queued_at": "2026-12-26T00:46:15+00:00",
   "checked": true,
   "joy": 7
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-26/lebron-james-faces-son-on-christmas-day-in-nba-first/107537802",
+  "title": "LeBron James faces son on Christmas Day in NBA first",
+  "title_ru": "Леброн Джеймс впервые встретился с сыном на паркете НБА",
+  "post": "Исторический матч прошел в Лос-Анджелесе в Рождество при полных трибунах болельщиков.",
+  "summary": "LeBron James is welcomed back to LA by Lakers fans, before facing his son Bronny for the first time in an NBA game.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/fc48679a40ba0bf4cdd03f246ffca3c1?impolicy=wcms_crop_resize&cropH=1557&cropW=2768&xPos=0&yPos=569&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-26/lebron-james-faces-son-on-christmas-day-in-nba-first/107537802",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "спорт",
+  "score": 9.0,
+  "fingerprint": "e765413ac1af2952",
+  "roots": [
+   "впер",
+   "встр",
+   "джей",
+   "лебр",
+   "парк",
+   "сыно"
+  ],
+  "queued_at": "2026-12-26T02:01:43+00:00",
+  "checked": true,
+  "joy": 9
  }
 ]

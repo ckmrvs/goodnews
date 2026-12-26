@@ -7070,7 +7070,33 @@
   "https://tass.ru/obschestvo/28455183",
   "https://lenta.ru/news/2026/12/25/zhitelnitsa-dudinki-slovami-molyu-boga-chtoby-zabrat-detey-opisala-situatsiyu-v-gorode/",
   "https://timesofindia.indiatimes.com/world/us/a-michigan-entrepreneur-who-had-barely-ridden-a-motorbike-bought-a-50cc-honda-moped-in-seattle-and-travelled-10209-miles-across-the-americas-setting-a-guinness-world-records-mark/articleshow/137035210.cms",
-  "https://tass.ru/ekonomika/28455187"
+  "https://tass.ru/ekonomika/28455187",
+  "https://tass.ru/proisshestviya/28455435",
+  "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/ted-grossman-passes-away-at-95-jaws-actor-and-roy-scheiders-stunt-double-also-appeared-in-star-wars-indiana-jones-and-more/articleshow/137051355.cms",
+  "https://www.sports.ru/football/1117505089-dyukov-o-vozvrashhenii-yunosheskix-komand-zadachu-uefa-ne-reshili-iz-z.html",
+  "https://www.japantimes.co.jp/article/650774/",
+  "https://tass.ru/kultura/28455457",
+  "https://timesofindia.indiatimes.com/world/us/us-warship-spotted-off-cuba-aerial-tanker-movements-detected-report/articleshow/137051511.cms",
+  "https://www.abc.net.au/news/2026-12-26/lebron-james-faces-son-on-christmas-day-in-nba-first/107537802",
+  "https://lenta.ru/news/2026/12/26/raskryta-tsel-zameny-zelenskogo-na-zaluzhnogo/",
+  "https://www.aljazeera.com/?t=1798241048",
+  "https://www.sports.ru/football/1117505015-gendirektor-axmata-o-novom-zaprete-na-transfery-nikto-nichego-ne-ponim.html",
+  "https://www.japantimes.co.jp/article/650228/",
+  "https://tass.ru/obschestvo/28455445",
+  "https://timesofindia.indiatimes.com/sports/cricket/news/8-wickets-maharashtras-shraddha-pokharkar-scripts-cricket-history-with-record-breaking-spell/articleshow/137051200.cms",
+  "https://lenta.ru/news/2026/12/26/akademik-otsenil-neobhodimost-myt-mandariny-pered-edoy/",
+  "https://www.aljazeera.com/?t=1798247246",
+  "https://www.sports.ru/football/1117504927-srdzhan-blagoevich-czeny-v-rossijskix-magazinax-znachitelno-nizhe-chem.html",
+  "https://www.japantimes.co.jp/article/650220/",
+  "https://tass.ru/obschestvo/28455441",
+  "https://timesofindia.indiatimes.com/defence/news/china-pitches-ops-sindoor-narrative-to-sell-j-10c-fighters-lands-bangladesh-deal/articleshow/137047381.cms",
+  "https://lenta.ru/news/2026/12/26/long-udar-po-kurskoy-oblasti-i-bolee-3-tysyach-narusheniy-v-zone-provedeniya-svo-zavershilos-peremirie-po-sluchayu-katolicheskogo-rozhdestva/",
+  "https://www.sports.ru/basketball/1117480423-chikago-detrojt-vo-skolko-i-gde-smotret-translyacziyu-matcha-nba-2026-.html",
+  "https://www.japantimes.co.jp/article/650773/",
+  "https://tass.ru/obschestvo/28455455",
+  "https://lenta.ru/news/2026/12/25/postsovetskaya-strana-dopustila-vstuplenie-v-es-bez-prava-veto/",
+  "https://www.japantimes.co.jp/article/650775/",
+  "https://tass.ru/ekonomika/28455451"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -7487,7 +7513,8 @@
   "65446736f2d4d32c",
   "7b3f44a71a9f5eda",
   "15b01b38ec895ea9",
-  "4701896c6568f0d4"
+  "4701896c6568f0d4",
+  "fe7759fe5ba4f2c8"
  ],
  "published": [
   {
@@ -10652,6 +10679,15 @@
    "score": 10.0,
    "category": "животные",
    "at": "2026-12-26T01:16:16+00:00"
+  },
+  {
+   "title": "В России расширили список редких заболеваний",
+   "post": "В официальный список редких заболеваний включили системный склероз и хороидеремию. Это позволит пациентам с данными диагнозами получать необходимую государственную поддержку и специализированную медицинскую помощь.",
+   "link": "https://tass.ru/obschestvo/28454663",
+   "source": "ТАСС",
+   "score": 9.0,
+   "category": "медицина",
+   "at": "2026-12-26T02:01:48+00:00"
   }
  ],
  "published_roots": [
@@ -14024,9 +14060,15 @@
    "прир",
    "редк",
    "спас"
+  ],
+  [
+   "забо",
+   "расш",
+   "редк",
+   "спис"
   ]
  ],
- "last_category": "животные",
+ "last_category": "медицина",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T20:16:20+00:00",
@@ -14036,28 +14078,28 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-26T01:16:13+00:00",
-  "Лента.ру": "2026-12-26T01:16:13+00:00",
+  "ТАСС": "2026-12-26T02:01:43+00:00",
+  "Лента.ру": "2026-12-26T02:01:43+00:00",
   "Hi-Tech Mail": "2026-12-26T01:16:13+00:00",
-  "Спортс.ру": "2026-12-26T01:16:13+00:00",
+  "Спортс.ру": "2026-12-26T02:01:43+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-25T22:16:21+00:00",
-  "Times of India": "2026-12-26T01:16:13+00:00",
+  "Times of India": "2026-12-26T02:01:43+00:00",
   "Phys.org": "2026-12-25T20:46:19+00:00",
   "Medical Xpress": "2026-12-25T18:46:14+00:00",
   "Naked Science": "2026-12-25T15:16:23+00:00",
   "Good News Network": "2026-12-25T19:16:12+00:00",
   "BBC": "2026-12-25T21:46:11+00:00",
   "BBC Наука": "2026-12-25T13:46:57+00:00",
-  "Al Jazeera": "2026-12-26T01:16:13+00:00",
+  "Al Jazeera": "2026-12-26T02:01:43+00:00",
   "Deutsche Welle": "2026-12-25T22:16:21+00:00",
   "BBC Sport": "2026-12-25T23:16:22+00:00",
   "N+1": "2026-12-25T17:31:33+00:00",
   "CBC": "2026-12-26T00:46:15+00:00",
-  "ABC Australia": "2026-12-26T01:16:13+00:00",
-  "The Japan Times": "2026-12-26T00:46:15+00:00",
+  "ABC Australia": "2026-12-26T02:01:43+00:00",
+  "The Japan Times": "2026-12-26T02:01:43+00:00",
   "Africanews": "2026-12-25T20:46:19+00:00",
   "Science Daily": "2026-12-25T15:46:34+00:00",
   "NASA": "2026-12-25T06:16:11+00:00",
@@ -14635,24 +14677,26 @@
   },
   "2026-12-26": {
    "Спортс.ру": {
-    "seen": 3
+    "seen": 7
    },
    "Times of India": {
-    "seen": 10,
-    "good": 3
+    "seen": 13,
+    "good": 4
    },
    "ТАСС": {
-    "seen": 21,
-    "good": 2
+    "seen": 26,
+    "good": 4,
+    "posted": 1
    },
    "Al Jazeera": {
-    "seen": 6
+    "seen": 8
    },
    "Лента.ру": {
-    "seen": 20
+    "seen": 25
    },
    "ABC Australia": {
-    "seen": 5
+    "seen": 6,
+    "good": 1
    },
    "Naked Science": {
     "posted": 1
@@ -14661,7 +14705,7 @@
     "seen": 1
    },
    "The Japan Times": {
-    "seen": 1
+    "seen": 6
    },
    "Hi-Tech Mail": {
     "seen": 8,
@@ -14676,6 +14720,7 @@
   }
  },
  "retries": {
-  "news717151098": 1
+  "news717151098": 1,
+  "https://lenta.ru/news/2026/12/25/nasa-otpravit-na-lunu-drony/": 1
  }
 }
