@@ -1644,31 +1644,6 @@
   "joy": 8
  },
  {
-  "id": "https://www.abc.net.au/news/2026-12-26/nt-groote-eylandt-cane-toad-detection-dogs-protect-biosecurity/107497172",
-  "title": "'They've got one target': Dogs sniffing out toxic toads in tropical north",
-  "title_ru": "Собаки-ищейки помогают находить ядовитых жаб в Австралии",
-  "post": "В тропических районах Австралии начали использовать специально обученных собак для поиска ядовитых жаб. Эти животные представляют угрозу для местной фауны, и четвероногие помощники помогают находить их быстрее, чем люди, предотвращая распространение опасного вида.",
-  "summary": "They aren't sniffing out drugs or weapons, but the target of these detection dogs in the NT's tropical north is potentially even more destructive.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/ba5d8206770f02eb9ff7b975e56ee82a?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=88&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2026-12-26/nt-groote-eylandt-cane-toad-detection-dogs-protect-biosecurity/107497172",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "животные",
-  "score": 8.0,
-  "fingerprint": "86a5b894e7681abd",
-  "roots": [
-   "авст",
-   "ищей",
-   "нахо",
-   "помо",
-   "соба",
-   "ядов"
-  ],
-  "queued_at": "2026-12-25T23:46:13+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://www.abc.net.au/news/2026-12-26/firefighters-praised-for-saving-ongerup-from-bushfire/107537690",
   "title": "Firefighters praised for saving town on Christmas Day",
   "title_ru": "Пожарные спасли город в Западной Австралии от лесного пожара",
@@ -1816,6 +1791,34 @@
    "почт"
   ],
   "queued_at": "2026-12-26T09:17:46+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://www.sports.ru/figure-skating/1117507250-nelyubova-sdelala-trojnoj-aksel-na-katke-torgovogo-czentra-v-dubae.html",
+  "title": "Нелюбова сделала тройной аксель на катке торгового центра в Дубае",
+  "title_ru": "Фигуристка Камилла Нелюбова исполнила тройной аксель в торговом центре Дубая",
+  "post": "Спортсменка прилетела в ОАЭ на отдых после чемпионата России в Челябинске, где заняла четвертое место. Свой прыжок она выполнила на катке местного торгового центра.",
+  "summary": "Российская фигуристка Камилла Нелюбова исполнила тройной аксель на катке торгового центра в Дубае. Спортсменка прилетела на отдых в ОАЭ после чемпионата России в Челябинске, где она заняла четвертое место.",
+  "image": "",
+  "link": "https://www.sports.ru/figure-skating/1117507250-nelyubova-sdelala-trojnoj-aksel-na-katke-torgovogo-czentra-v-dubae.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "83fae2debb8c9447",
+  "roots": [
+   "аксе",
+   "дуба",
+   "испо",
+   "ками",
+   "нелю",
+   "торг",
+   "трой",
+   "фигу",
+   "цент"
+  ],
+  "queued_at": "2026-12-26T09:46:54+00:00",
   "checked": true,
   "joy": 8
  }

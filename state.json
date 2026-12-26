@@ -7486,7 +7486,37 @@
   "https://tass.ru/obschestvo/28455987",
   "https://www.sports.ru/hockey/1117507219-rotenbergu-predlagali-vernutsya-na-post-genmenedzhera-ska-zayavil-shev.html",
   "https://tass.ru/mezhdunarodnaya-panorama/28455975",
-  "https://www.sports.ru/basketball/1117507174-winline-basket-cup-lokomotiv-kuban-sygraet-s-uralmashem.html"
+  "https://www.sports.ru/basketball/1117507174-winline-basket-cup-lokomotiv-kuban-sygraet-s-uralmashem.html",
+  "https://tass.ru/proisshestviya/28456057",
+  "https://lenta.ru/news/2026/12/26/rekordsmen-v-bege-umer-v-28-let/",
+  "https://www.aljazeera.com/?t=1798267956",
+  "05710026-010f-11f2-b6a0-615dccca6963",
+  "cb48cf00-010e-11f2-869f-297355f89e35",
+  "https://www.sports.ru/basketball/1117507394-chempionat-italii-virtus-primet-dertonu-verona-vstretitsya-s-venecziej.html",
+  "5e46ed56-010e-11f2-9898-cdf71f9e2fbc",
+  "https://naked-science.ru/?p=1237288",
+  "https://lenta.ru/news/2026/12/26/22-rossiyskie-vebkamschitsy-otdali-gosudarstvu-okolo-100-millionov-rubley-iz-za-porno/",
+  "https://tass.ru/armiya-i-opk/28456035",
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-shah-rukh-khans-film-to-remove-controversial-durga-puja-scene-after-legal-row-amita-sachdeva-had-served-notice/articleshow/137058249.cms",
+  "https://www.aljazeera.com/?t=1798269559",
+  "https://www.sports.ru/hockey/1117507401-20-letnij-forvard-sibiri-lyuzenkov-vybyl-do-koncza-sezona-iz-za-travmy.html",
+  "14a1d152-010e-11f2-bd46-01cef9b7b719",
+  "https://lenta.ru/news/2026/12/26/slon-zatoptal-70-letnego-pastuha/",
+  "https://tass.ru/politika/28456021",
+  "https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-has-an-ai-warning-for-everyone-shares-video-that-warns-the-year-2027-is-when-humans-will-lose-control-of-/articleshow/137056163.cms",
+  "https://www.sports.ru/football/1117507441-igor-shalimov-ne-soglasen-s-tezisom-chto-u-zenita-supersostav-dlya-rpl.html",
+  "https://lenta.ru/news/2026/12/26/nazvany-tormozyaschie-mirnyy-protsess-na-ukraine-sily-v-evrope/",
+  "https://tass.ru/obschestvo/28456029",
+  "https://timesofindia.indiatimes.com/sports/cricket/news/kyle-jamieson-matches-45-year-old-richard-hadlee-record-in-boxing-day-test/articleshow/137053180.cms",
+  "https://www.sports.ru/football/1117507333-ivanov-o-sokrashhenii-rasxodov-regionov-na-sport-eto-ne-ochen-xorosho-.html",
+  "https://lenta.ru/news/2026/12/26/podstavivshego-guzeevu-blogera-zastavili-zaplatit-za-aferu-s-villami/",
+  "https://tass.ru/mezhdunarodnaya-panorama/28456001",
+  "https://www.sports.ru/basketball/1117507133-edinaya-liga-vtb-dinamo-vladivostok-vstretitsya-s-eniseem.html",
+  "https://lenta.ru/news/2026/12/26/v-mid-vystupili-s-mrachnoy-otsenkoy-otnosheniy-s-odnoy-iz-stran-zapada/",
+  "https://tass.ru/politika/28455993",
+  "https://www.sports.ru/figure-skating/1117507250-nelyubova-sdelala-trojnoj-aksel-na-katke-torgovogo-czentra-v-dubae.html",
+  "https://lenta.ru/news/2026/12/26/syn-bari-alibasova-rasskazal-o-sostoyanii-ego-zdorovya/",
+  "https://tass.ru/politika/28456061"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -7918,7 +7948,8 @@
   "008af441239902d9",
   "79c446e352192761",
   "45d5019afb8b2c52",
-  "fe65687d0d8eee92"
+  "fe65687d0d8eee92",
+  "86a5b894e7681abd"
  ],
  "published": [
   {
@@ -11218,6 +11249,15 @@
    "score": 9.0,
    "category": "общество",
    "at": "2026-12-26T09:17:49+00:00"
+  },
+  {
+   "title": "Собаки-ищейки помогают находить ядовитых жаб в Австралии",
+   "post": "В тропических районах Австралии начали использовать специально обученных собак для поиска ядовитых жаб. Эти животные представляют угрозу для местной фауны, и четвероногие помощники помогают находить их быстрее, чем люди, предотвращая распространение опасного вида.",
+   "link": "https://www.abc.net.au/news/2026-12-26/nt-groote-eylandt-cane-toad-detection-dogs-protect-biosecurity/107497172",
+   "source": "ABC Australia",
+   "score": 8.0,
+   "category": "животные",
+   "at": "2026-12-26T09:46:58+00:00"
   }
  ],
  "published_roots": [
@@ -14698,9 +14738,17 @@
    "ново",
    "пода",
    "херс"
+  ],
+  [
+   "авст",
+   "ищей",
+   "нахо",
+   "помо",
+   "соба",
+   "ядов"
   ]
  ],
- "last_category": "общество",
+ "last_category": "животные",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T20:16:20+00:00",
@@ -14710,22 +14758,22 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-26T09:17:46+00:00",
-  "Лента.ру": "2026-12-26T08:47:00+00:00",
+  "ТАСС": "2026-12-26T09:46:54+00:00",
+  "Лента.ру": "2026-12-26T09:46:54+00:00",
   "Hi-Tech Mail": "2026-12-26T01:16:13+00:00",
-  "Спортс.ру": "2026-12-26T09:17:46+00:00",
+  "Спортс.ру": "2026-12-26T09:46:54+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
-  "France 24": "2026-12-26T06:16:14+00:00",
-  "Times of India": "2026-12-26T09:17:46+00:00",
+  "France 24": "2026-12-26T09:46:54+00:00",
+  "Times of India": "2026-12-26T09:46:54+00:00",
   "Phys.org": "2026-12-25T20:46:19+00:00",
   "Medical Xpress": "2026-12-25T18:46:14+00:00",
-  "Naked Science": "2026-12-26T08:47:00+00:00",
+  "Naked Science": "2026-12-26T09:46:54+00:00",
   "Good News Network": "2026-12-25T19:16:12+00:00",
   "BBC": "2026-12-26T08:47:00+00:00",
   "BBC Наука": "2026-12-25T13:46:57+00:00",
-  "Al Jazeera": "2026-12-26T09:17:46+00:00",
+  "Al Jazeera": "2026-12-26T09:46:54+00:00",
   "Deutsche Welle": "2026-12-26T07:46:54+00:00",
   "BBC Sport": "2026-12-26T09:17:46+00:00",
   "N+1": "2026-12-25T17:31:33+00:00",
@@ -15309,34 +15357,34 @@
   },
   "2026-12-26": {
    "Спортс.ру": {
-    "seen": 64,
-    "good": 1,
+    "seen": 70,
+    "good": 2,
     "posted": 1
    },
    "Times of India": {
-    "seen": 78,
+    "seen": 81,
     "good": 17
    },
    "ТАСС": {
-    "seen": 107,
+    "seen": 113,
     "good": 8,
     "posted": 3
    },
    "Al Jazeera": {
-    "seen": 27
+    "seen": 28
    },
    "Лента.ру": {
-    "seen": 93,
+    "seen": 99,
     "posted": 1
    },
    "ABC Australia": {
     "seen": 21,
     "good": 2,
-    "posted": 1
+    "posted": 2
    },
    "Naked Science": {
     "posted": 2,
-    "seen": 4,
+    "seen": 5,
     "good": 2
    },
    "CBC": {
@@ -15377,7 +15425,7 @@
     "good": 1
    },
    "France 24": {
-    "seen": 1
+    "seen": 3
    },
    "Medical Xpress": {
     "posted": 1
