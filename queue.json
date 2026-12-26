@@ -1496,29 +1496,6 @@
   "joy": 7
  },
  {
-  "id": "d890c42cf9bc0d993ab23df2153dd967",
-  "title": "Шмель за четыре дня 30 раз пересек реку: как об этом узнали",
-  "title_ru": "Ученые выяснили, зачем шмель 30 раз перелетал реку",
-  "post": "Биологи использовали трекеры весом меньше рисового зерна, чтобы проследить за маршрутами шмеля. Оказалось, что насекомое совершило 30 перелетов через реку всего за четыре дня, вероятно, разделяя гнездо и места сбора пыльцы на разных берегах.",
-  "summary": "Биологи проследили за перелетами шмеля с помощью трекера, который весит меньше рисового зерна. Ученые предположили, что на одном берегу реки у шмеля гнездо, а на другом он собирает корм. Американские биологи с помощью миниатюрных трекеров BluMorpho выяснили, что один шмель за четыре дня 30 раз пересек реку Миссисипи. Другой за сутки преодолел около 22,5 км, пишет MIT Technology Review. За шмелями в окрестностях недавно восстановленной прерии в штате Иллинойс наблюдают специалисты Службы охраны рыбных ресурсов и диких животных США. Частые перелеты первого шмеля через Миссисипи навели биологов на мысль, что на одном берегу реки у него гнездо, а на другом он собирает корм. Радиоошейники и GPS-метки уже несколько десятилетий помогают ученым следить за миграциями млекопитающих и птиц. Для насекомых такие устройства оказались слишком большими и тяжелыми. Передатчик BluMorpho весит меньше рисового зерна. Его оснастили крошечной солнечной батареей и антенной длиной около 5 см. В Университете Флориды такие метки испытывают на бабочках-монархах. Энтомолог Джарет Дэниелс смог проследить в приложении на смартфоне, как одна из бабочек, прилетевших из Мексики, продвигалась на север. Первые отметки на карте появились вблизи Гейнсвилла в центральной части Флориды, следующие — в районе Атланты и на востоке штата Теннесси. Последний раз сигнал зафиксировали на юго-востоке Огайо.",
-  "image": "https://resizer.mail.ru/p/9d5ab072-8ead-5063-8853-3f5c03fcb7cc/AQAKCZOxmZjjhG_M7AuUQ_WGFeha2FYpqMo0ZwHXTpkxvfPXXx3PuJ17QeAFArd0lAOcECh44QL3E6xUDofvSTP1dp0.jpg",
-  "link": "https://hi-tech.mail.ru/news/164685-shmel-za-chetyre-dnya-30-raz-peresek-reku-kak-ob-etom-uznali/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "животные",
-  "score": 8.0,
-  "fingerprint": "79d19527db363f23",
-  "roots": [
-   "выяс",
-   "заче",
-   "пере",
-   "шмел"
-  ],
-  "queued_at": "2026-12-25T22:46:54+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://www.abc.net.au/news/2026-12-26/firefighters-praised-for-saving-ongerup-from-bushfire/107537690",
   "title": "Firefighters praised for saving town on Christmas Day",
   "title_ru": "Пожарные спасли город в Западной Австралии от лесного пожара",
@@ -1744,5 +1721,29 @@
   "queued_at": "2026-12-26T12:16:48+00:00",
   "checked": true,
   "joy": 9
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/in-1955-a-kentucky-man-photographed-wyomings-jackson-hole-while-working-on-its-roads-and-later-became-a-doctor-decades-later-his-granddaughter-found-the-slides-in-storage-and-they-are-now-in-a-museum/articleshow/137054449.cms",
+  "title": "Kentucky man's 1955 Jackson Hole photos found by granddaughter, now in museum",
+  "title_ru": "Найденные внучкой архивные фото 1955 года передали в музей",
+  "post": "Внучка нашла старые слайды своего дедушки, сделанные в 1955 году в Джексон-Хоул. На снимках запечатлена повседневная жизнь города, который тогда только начинал развиваться как туристический центр. Теперь эти кадры стали частью экспозиции местного исторического музея.",
+  "summary": "A local history museum is bringing 1955 Jackson Hole into view through photographs by Orson Arvin. His granddaughter, Emma, uncovered the slides in Kentucky while exploring her family’s Wyoming roots. The images capture streets, homes, skiing, fishing, and everyday life as tourism grew. After roadwork in Wyoming, Orson returned to Kentucky, studied medicine, and became a doctor. His son restored the slides; the exhibition runs through February 2027.",
+  "image": "https://static.toiimg.com/photo/msid-137054605,imgsize-164034.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/in-1955-a-kentucky-man-photographed-wyomings-jackson-hole-while-working-on-its-roads-and-later-became-a-doctor-decades-later-his-granddaughter-found-the-slides-in-storage-and-they-are-now-in-a-museum/articleshow/137054449.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "культура",
+  "score": 8.0,
+  "fingerprint": "2571a26bb7e8b5da",
+  "roots": [
+   "архи",
+   "внуч",
+   "музе",
+   "найд",
+   "пере"
+  ],
+  "queued_at": "2026-12-26T14:02:21+00:00",
+  "checked": true,
+  "joy": 8
  }
 ]
