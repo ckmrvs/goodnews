@@ -301,30 +301,6 @@
   "joy": 9
  },
  {
-  "id": "https://www.japantimes.co.jp/article/650660/",
-  "title": "For Filipinos in Japan, Christmas celebrations help them feel closer to home",
-  "title_ru": "Как филиппинцы в Японии сохраняют свои традиции на Рождество",
-  "post": "Для филиппинцев, живущих в Японии, рождественские праздники стали способом почувствовать связь с родиной. В отличие от японских коммерческих традиций, их торжества длятся несколько месяцев.",
-  "summary": "In Japan, Christmas is a strictly commercial affair with cake and fried chicken. But for the large Filipino community, the party lasts for months.",
-  "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/23/580249.jpg",
-  "link": "https://www.japantimes.co.jp/community/2026/12/23/our-lives/filipino-christmas-celebrations-japan/",
-  "source": "The Japan Times",
-  "lang": "en",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "6e362d7224cbb7aa",
-  "roots": [
-   "рожд",
-   "сохр",
-   "трад",
-   "фили",
-   "япон"
-  ],
-  "queued_at": "2026-12-23T07:01:51+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "https://naked-science.ru/?p=1236878",
   "title": "Фотосинтез по всему миру ускорился на четверть",
   "title_ru": "Ученые выяснили, что фотосинтез на Земле ускорился на 25 процентов",
@@ -1835,31 +1811,6 @@
   "queued_at": "2026-12-26T03:01:41+00:00",
   "checked": true,
   "joy": 10
- },
- {
-  "id": "https://www.sports.ru/basketball/1117506134-donte-divinchenczo-vernulsya-na-parket-rovno-cherez-8-mesyaczev-posle-.html",
-  "title": "Донте Дивинченцо вернулся на паркет ровно через 8 месяцев после разрыва ахилла, трибуны аплодировали ему стоя",
-  "title_ru": "Донте Дивинченцо вернулся в игру после тяжелой травмы",
-  "post": "Баскетболист вернулся на площадку спустя восемь месяцев после разрыва ахилла. Болельщики встретили игрока стоячими овациями во время рождественского матча, где он провел на паркете 24 минуты.",
-  "summary": "Спустя ровно 8 месяцев после разрыва ахилла защитник «Миннесоты» Донте Дивинченцо вернулся на паркет. Болельщики приветствовали баскетболиста на домашней рождественской игре против «Оклахомы», аплодируя стоя. Дивинченцо отыграл 24 минуты и набрал 13 очков и 3 передачи при 4 из 10 с игры, 4 из 9 из-за дуги и 1 из 2 с линии. «Вулвс» уступили «Тандер» со счетом 107:114.",
-  "image": "",
-  "link": "https://www.sports.ru/basketball/1117506134-donte-divinchenczo-vernulsya-na-parket-rovno-cherez-8-mesyaczev-posle-.html",
-  "source": "Спортс.ру",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 9.0,
-  "fingerprint": "840b893f2bfc6ba1",
-  "roots": [
-   "верн",
-   "диви",
-   "донт",
-   "посл",
-   "трав",
-   "тяже"
-  ],
-  "queued_at": "2026-12-26T05:46:14+00:00",
-  "checked": true,
-  "joy": 9
  },
  {
   "id": "https://timesofindia.indiatimes.com/world/australia/a-64-year-old-australian-farmer-who-admits-he-is-not-a-strong-swimmer-has-become-the-first-person-to-swim-the-full-1650-km-of-the-darling-river-after-111-days-in-the-water-raising-a240000-for-two-sick-friends/articleshow/136994803.cms",
