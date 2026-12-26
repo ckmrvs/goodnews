@@ -7904,7 +7904,34 @@
   "https://www.sports.ru/football/1117510010-tottenxem-vyigral-vpervye-za-5-matchej-komanda-de-dzerbi-na-11-m-meste.html",
   "https://tass.ru/proisshestviya/28456485",
   "https://lenta.ru/news/2026/12/26/v-moskve-prigotovili-olivie-vesom-bolee-500-kilogrammov/",
-  "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo#8"
+  "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo#8",
+  "https://lenta.ru/news/2026/12/26/voditel-nivy-pogib-pri-stolknovenii-s-lastochkoy-v-samarskoy-oblasti/",
+  "https://timesofindia.indiatimes.com/sports/more-sports/snooker/billiards/sourav-kothari-scripts-history-becomes-only-second-indian-after-pankaj-advani-to-complete-billiards-grand-slam/articleshow/137067650.cms",
+  "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+  "https://www.sciencedaily.com/releases/2026/12/261213035452.htm",
+  "https://www.sports.ru/tennis/1117510260-eala-zarabotaet-semiznachnuyu-summu-po-kontraktu-s-coca-cola.html",
+  "https://tass.ru/ekonomika/28456491",
+  "https://timesofindia.indiatimes.com/world/us/a-family-gave-250000-to-the-pennsylvania-rehab-hospital-that-treated-their-relative-after-a-trauma-47-nurses-and-therapists-will-now-get-up-to-about-5000-each-to-pay-down-their-student-loans-around-christmas/articleshow/137048532.cms",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/cwzr5d5gy838o#1",
+  "https://lenta.ru/news/2026/12/26/obstanovku-v-zamerzayuschey-dudinke-sravnili-so-srednevekovoy-evropoy/",
+  "https://www.aljazeera.com/?t=1798305264",
+  "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+  "https://www.sports.ru/football/1117510222-lechche-vozglavil-eks-trener-padovy-kalabro-ranee-klubu-otkazali-bonuc.html",
+  "https://tass.ru/obschestvo/28456503",
+  "https://timesofindia.indiatimes.com/science/discovery/scientists-taught-rats-to-drive-tiny-cars-for-an-unusual-experiment-the-results-revealed-how-their-surroundings-shape-their-brains-and-could-offer-clues-to-improving-human-mental-health/articleshow/136986170.cms",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/c5744x712kw4o#2",
+  "https://lenta.ru/news/2026/12/26/vagenkneht/",
+  "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
+  "https://www.sports.ru/hockey/1117510195-neuchev-o-karoline-zdes-ne-lyubyat-russkix.html",
+  "https://tass.ru/mezhdunarodnaya-panorama/28456499",
+  "https://timesofindia.indiatimes.com/city/shimla/watch-shimla-in-celebration-mode-as-winter-carnival-turns-mall-road-the-ridge-into-festive-hotspots-ahead-of-new-year/articleshow/137066106.cms",
+  "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno#3",
+  "https://lenta.ru/news/2026/12/26/opozdavshaya-na-reys-passazhirka-ustroila-zabeg-po-letnomu-polyu/",
+  "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+  "https://www.sports.ru/football/1117510192-dmitrij-bulykin-ne-pristalno-slezhu-za-czenami-no-znayu-chto-vse-podor.html",
+  "https://tass.ru/mezhdunarodnaya-panorama/28456497",
+  "https://timesofindia.indiatimes.com/world/south-asia/cannot-remain-apart-from-you-sheikh-hasinas-message-ahead-of-planned-return/articleshow/137059426.cms",
+  "https://www.bbc.co.uk/sport/athletics/articles/cq988lg4rx1lo#3"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -8351,7 +8378,8 @@
   "a9c3db8538665216",
   "546165e4475aaf52",
   "b370f164403c7822",
-  "0cbf97f5f3aa1c19"
+  "0cbf97f5f3aa1c19",
+  "fa0022c72c198bc6"
  ],
  "published": [
   {
@@ -11786,6 +11814,15 @@
    "score": 9.0,
    "category": "животные",
    "at": "2026-12-26T17:32:26+00:00"
+  },
+  {
+   "title": "Беженец из Южного Судана стал Поэтом года в Кении",
+   "post": "Поэт из Южного Судана, живущий в лагере для беженцев в Кении, получил звание Поэта года. Его творчество признали лучшим, несмотря на тяжелые жизненные обстоятельства.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
+   "source": "Al Jazeera",
+   "score": 9.0,
+   "category": "культура",
+   "at": "2026-12-26T18:02:29+00:00"
   }
  ],
  "published_roots": [
@@ -15389,9 +15426,16 @@
    "приа",
    "прир",
    "редк"
+  ],
+  [
+   "беже",
+   "кени",
+   "поэт",
+   "суда",
+   "южно"
   ]
  ],
- "last_category": "животные",
+ "last_category": "культура",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T20:16:20+00:00",
@@ -15401,34 +15445,34 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-26T17:32:16+00:00",
-  "Лента.ру": "2026-12-26T17:32:16+00:00",
+  "ТАСС": "2026-12-26T18:02:19+00:00",
+  "Лента.ру": "2026-12-26T18:02:19+00:00",
   "Hi-Tech Mail": "2026-12-26T14:32:15+00:00",
-  "Спортс.ру": "2026-12-26T17:32:16+00:00",
+  "Спортс.ру": "2026-12-26T18:02:19+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-26T13:32:12+00:00",
-  "Times of India": "2026-12-26T17:32:16+00:00",
+  "Times of India": "2026-12-26T18:02:19+00:00",
   "Phys.org": "2026-12-26T17:02:54+00:00",
   "Medical Xpress": "2026-12-26T13:32:12+00:00",
   "Naked Science": "2026-12-26T13:32:12+00:00",
   "Good News Network": "2026-12-26T16:32:43+00:00",
   "BBC": "2026-12-26T16:32:43+00:00",
   "BBC Наука": "2026-12-25T13:46:57+00:00",
-  "Al Jazeera": "2026-12-26T17:32:16+00:00",
+  "Al Jazeera": "2026-12-26T18:02:19+00:00",
   "Deutsche Welle": "2026-12-26T17:32:16+00:00",
-  "BBC Sport": "2026-12-26T17:32:16+00:00",
+  "BBC Sport": "2026-12-26T18:02:19+00:00",
   "N+1": "2026-12-25T17:31:33+00:00",
   "CBC": "2026-12-26T16:02:27+00:00",
   "ABC Australia": "2026-12-26T17:32:16+00:00",
   "The Japan Times": "2026-12-26T06:46:14+00:00",
   "Africanews": "2026-12-26T16:32:43+00:00",
-  "Science Daily": "2026-12-25T15:46:34+00:00",
+  "Science Daily": "2026-12-26T18:02:19+00:00",
   "NASA": "2026-12-26T05:46:14+00:00",
   "Space.com": "2026-12-26T16:32:43+00:00",
   "The Verge": "2026-12-26T13:32:12+00:00",
-  "Science Daily Здоровье": "2026-12-25T15:46:34+00:00",
+  "Science Daily Здоровье": "2026-12-26T18:02:19+00:00",
   "Такие дела": "2026-12-24T21:16:13+00:00"
  },
  "stats": {
@@ -16000,26 +16044,27 @@
   },
   "2026-12-26": {
    "Спортс.ру": {
-    "seen": 127,
+    "seen": 131,
     "good": 4,
     "posted": 2
    },
    "Times of India": {
-    "seen": 137,
-    "good": 21,
+    "seen": 141,
+    "good": 23,
     "posted": 2
    },
    "ТАСС": {
-    "seen": 170,
+    "seen": 174,
     "good": 17,
     "posted": 5
    },
    "Al Jazeera": {
-    "seen": 46,
-    "good": 1
+    "seen": 47,
+    "good": 1,
+    "posted": 1
    },
    "Лента.ру": {
-    "seen": 150,
+    "seen": 153,
     "posted": 2,
     "good": 1
    },
@@ -16060,7 +16105,9 @@
     "seen": 14
    },
    "Science Daily": {
-    "posted": 1
+    "posted": 1,
+    "seen": 4,
+    "good": 3
    },
    "NASA": {
     "seen": 1
@@ -16069,7 +16116,7 @@
     "posted": 1
    },
    "BBC Sport": {
-    "seen": 59,
+    "seen": 63,
     "good": 4,
     "posted": 1
    },
@@ -16096,6 +16143,10 @@
    },
    "N+1": {
     "posted": 1
+   },
+   "Science Daily Здоровье": {
+    "seen": 1,
+    "good": 1
    }
   }
  },
