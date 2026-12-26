@@ -7404,7 +7404,34 @@
   "https://tass.ru/obschestvo/28455845",
   "https://timesofindia.indiatimes.com/defence/international/russian-missile-incident-puts-finland-and-nato-on-alert/articleshow/137056165.cms",
   "https://www.sports.ru/volleyball/1117503957-enisej-korabelka-smotret-onlajn-pryamuyu-translyacziyu-matcha-26-12202.html",
-  "https://lenta.ru/news/2026/12/26/fedor-konyuhov-proplyvet-na-plotu-tri-okeana/"
+  "https://lenta.ru/news/2026/12/26/fedor-konyuhov-proplyvet-na-plotu-tri-okeana/",
+  "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf",
+  "https://timesofindia.indiatimes.com/city/mumbai/mumbai-man-kills-wife-at-pathology-lab-flees-across-2-states-before-being-caught-at-relatives-pune-house/articleshow/137056374.cms",
+  "https://www.sports.ru/basketball/1117506958-nikola-jokich-vtorym-posle-oskara-robertsona-oformil-tripl-dably-v-dvu.html",
+  "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo#0",
+  "https://www.abc.net.au/news/2026-12-26/pope-leo-warns-world-wake-up-global-wars-ai-christmas-message/107538106",
+  "https://tass.ru/sport/28455871",
+  "https://lenta.ru/news/2026/12/26/ukrainskiy-olimpiyskiy-chempion-pereehal-v-moskvu/",
+  "https://naked-science.ru/?p=1237252",
+  "https://timesofindia.indiatimes.com/india/president-murmu-confers-pradhan-mantri-rashtriya-bal-puraskar-on-22-children/articleshow/137056013.cms",
+  "https://www.sports.ru/basketball/1117506953-dejgnolt-o-vosstanovlenii-xolmgrena-on-otlichno-spravlyaetsya-dvizhets.html",
+  "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo#1",
+  "https://tass.ru/obschestvo/28455857",
+  "https://lenta.ru/news/2026/12/26/reakt/",
+  "https://timesofindia.indiatimes.com/technology/tech-news/amazon-ceo-andy-jassy-told-mgm-studios-head-mike-hopkins-to-drop-the-film-he-was-making-on-sam-altman-since-over-a-year-and-hopkins-agreed-telling-everyone-that-it-is-not-a-bad-call/articleshow/137056133.cms",
+  "https://www.sports.ru/skiing/1117506547-lyzhi-kubok-rossii-bolshunov-ardashev-gorbunov-i-mitroshin-probegut-kv.html",
+  "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo#2",
+  "https://tass.ru/obschestvo/28455879",
+  "https://lenta.ru/news/2026/12/26/raskryty-mrachnye-podrobnosti-deystviy-vsu-v-konstantinovke/",
+  "https://timesofindia.indiatimes.com/sports/cricket/news/warnie-chants-floppy-hats-and-gold-chains-mcg-turns-into-shane-warne-tribute-watch/articleshow/137055274.cms",
+  "https://www.sports.ru/basketball/1117476312-dinamo-vladivostok-enisej-smotret-onlajn-pryamuyu-translyacziyu-matcha.html",
+  "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo#2",
+  "https://tass.ru/armiya-i-opk/28455881",
+  "https://lenta.ru/news/2026/12/26/mid-rossii-obratilsya-k-niderlandam-iz-za-popytki-ataki-na-krymskiy-most/",
+  "https://timesofindia.indiatimes.com/city/chandigarh/chandigarh-municipal-corporation-results-today-bjp-aap-and-congress-in-contest-across-35-wards/articleshow/137051601.cms",
+  "https://www.sports.ru/football/1117506917-dyukov-o-limite-pravilnee-dozhdatsya-zaversheniya-chempionata-i-proana.html",
+  "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo#4",
+  "https://tass.ru/armiya-i-opk/28455875"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -7833,7 +7860,8 @@
   "0e451f0b8ca27e3e",
   "04a427b73329532d",
   "840b893f2bfc6ba1",
-  "008af441239902d9"
+  "008af441239902d9",
+  "79c446e352192761"
  ],
  "published": [
   {
@@ -11106,6 +11134,15 @@
    "score": 7.0,
    "category": "космос",
    "at": "2026-12-26T07:47:02+00:00"
+  },
+  {
+   "title": "Юный астраханец выступил с оркестром благодаря Елке желаний",
+   "post": "Школьник из Астрахани исполнил свою мечту — выступить на одной сцене с профессиональным оркестром. Возможность сыграть с музыкантами театра мальчику подарили в рамках акции Елка желаний.",
+   "link": "https://tass.ru/obschestvo/28455251",
+   "source": "ТАСС",
+   "score": 10.0,
+   "category": "дети",
+   "at": "2026-12-26T08:18:07+00:00"
   }
  ],
  "published_roots": [
@@ -14566,9 +14603,16 @@
    "земл",
    "нашл",
    "черн"
+  ],
+  [
+   "астр",
+   "благ",
+   "выст",
+   "жела",
+   "орке"
   ]
  ],
- "last_category": "космос",
+ "last_category": "дети",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T20:16:20+00:00",
@@ -14578,27 +14622,27 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-26T07:46:54+00:00",
-  "Лента.ру": "2026-12-26T07:46:54+00:00",
+  "ТАСС": "2026-12-26T08:17:02+00:00",
+  "Лента.ру": "2026-12-26T08:17:02+00:00",
   "Hi-Tech Mail": "2026-12-26T01:16:13+00:00",
-  "Спортс.ру": "2026-12-26T07:46:54+00:00",
+  "Спортс.ру": "2026-12-26T08:17:02+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-26T06:16:14+00:00",
-  "Times of India": "2026-12-26T07:46:54+00:00",
+  "Times of India": "2026-12-26T08:17:02+00:00",
   "Phys.org": "2026-12-25T20:46:19+00:00",
   "Medical Xpress": "2026-12-25T18:46:14+00:00",
-  "Naked Science": "2026-12-26T07:46:54+00:00",
+  "Naked Science": "2026-12-26T08:17:02+00:00",
   "Good News Network": "2026-12-25T19:16:12+00:00",
   "BBC": "2026-12-26T07:16:07+00:00",
   "BBC Наука": "2026-12-25T13:46:57+00:00",
   "Al Jazeera": "2026-12-26T07:46:54+00:00",
   "Deutsche Welle": "2026-12-26T07:46:54+00:00",
-  "BBC Sport": "2026-12-26T07:46:54+00:00",
+  "BBC Sport": "2026-12-26T08:17:02+00:00",
   "N+1": "2026-12-25T17:31:33+00:00",
   "CBC": "2026-12-26T00:46:15+00:00",
-  "ABC Australia": "2026-12-26T07:16:07+00:00",
+  "ABC Australia": "2026-12-26T08:17:02+00:00",
   "The Japan Times": "2026-12-26T06:46:14+00:00",
   "Africanews": "2026-12-25T20:46:19+00:00",
   "Science Daily": "2026-12-25T15:46:34+00:00",
@@ -15177,34 +15221,34 @@
   },
   "2026-12-26": {
    "Спортс.ру": {
-    "seen": 47,
+    "seen": 52,
     "good": 1,
     "posted": 1
    },
    "Times of India": {
-    "seen": 65,
-    "good": 13
+    "seen": 69,
+    "good": 15
    },
    "ТАСС": {
-    "seen": 91,
-    "good": 5,
-    "posted": 1
+    "seen": 96,
+    "good": 6,
+    "posted": 2
    },
    "Al Jazeera": {
     "seen": 25
    },
    "Лента.ру": {
-    "seen": 85,
+    "seen": 89,
     "posted": 1
    },
    "ABC Australia": {
-    "seen": 18,
+    "seen": 19,
     "good": 2,
     "posted": 1
    },
    "Naked Science": {
     "posted": 2,
-    "seen": 2,
+    "seen": 3,
     "good": 1
    },
    "CBC": {
@@ -15241,7 +15285,8 @@
     "posted": 1
    },
    "BBC Sport": {
-    "seen": 10
+    "seen": 15,
+    "good": 1
    },
    "France 24": {
     "seen": 1

@@ -1453,30 +1453,6 @@
   "joy": 9
  },
  {
-  "id": "https://tass.ru/obschestvo/28455251",
-  "title": "Юный астраханец сыграл с оркестром театра благодаря \"Елке желаний\"",
-  "title_ru": "Юный астраханец выступил с оркестром благодаря Елке желаний",
-  "post": "Школьник из Астрахани исполнил свою мечту — выступить на одной сцене с профессиональным оркестром. Возможность сыграть с музыкантами театра мальчику подарили в рамках акции Елка желаний.",
-  "summary": "Мечту школьника исполнил губернатор региона Игорь Бабушкин",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28455251",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "дети",
-  "score": 10.0,
-  "fingerprint": "79c446e352192761",
-  "roots": [
-   "астр",
-   "благ",
-   "выст",
-   "жела",
-   "орке"
-  ],
-  "queued_at": "2026-12-25T19:16:12+00:00",
-  "checked": true,
-  "joy": 10
- },
- {
   "id": "https://www.goodnewsnetwork.org/?p=245306",
   "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
   "title_ru": "Из старой машины скорой помощи сделали сани для развозки подарков",
@@ -1808,5 +1784,31 @@
   "queued_at": "2026-12-26T06:16:14+00:00",
   "checked": true,
   "joy": 9
+ },
+ {
+  "id": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo#4",
+  "title": "Briton Cameron outpoints Mayer in enthralling title rematch",
+  "title_ru": "Шантель Кэмерон защитила титул чемпионки мира в бою с Микаэлой Майер",
+  "post": "Британка Шантель Кэмерон успешно защитила свои чемпионские титулы в напряженном матче-реванше против американки Микаэлы Майер. Поединок в Дубае завершился победой Кэмерон по очкам.",
+  "summary": "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c4a/live/bc297d80-ffe7-11f1-bbfa-9bd082d2a0da.jpg",
+  "link": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "lang": "en",
+  "category": "спорт",
+  "score": 7.0,
+  "fingerprint": "fcbde23f83cce6f7",
+  "roots": [
+   "защи",
+   "кэме",
+   "майе",
+   "мика",
+   "титу",
+   "чемп",
+   "шант"
+  ],
+  "queued_at": "2026-12-26T08:17:02+00:00",
+  "checked": true,
+  "joy": 7
  }
 ]
