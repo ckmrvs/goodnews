@@ -7608,7 +7608,38 @@
   "https://lenta.ru/news/2026/12/26/safonov-nazval-priznaki-oschuscheniya-sebya-frantsuzom/",
   "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo#4",
   "https://tass.ru/sport/28456161",
-  "https://timesofindia.indiatimes.com/india/up-poll-discussions-moving-in-right-direction-congress-sp-seat-sharing-clarity-expected-next-week/articleshow/137059642.cms"
+  "https://timesofindia.indiatimes.com/india/up-poll-discussions-moving-in-right-direction-congress-sp-seat-sharing-clarity-expected-next-week/articleshow/137059642.cms",
+  "https://tass.ru/obschestvo/28456201",
+  "https://lenta.ru/news/2026/12/26/zhiteli-dudinki-pozhalovalis-na-prodolzhenie-kommunalnoy-katastrofy/",
+  "https://www.aljazeera.com/?t=1798281351",
+  "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
+  "https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296",
+  "https://timesofindia.indiatimes.com/world/us/he-lived-inside-a-sterile-plastic-bubble-for-12-years-and-his-mother-kissed-him-for-the-first-time-just-before-he-died-the-heartbreaking-story-of-david-vetter-americas-bubble-boy-whose-life-became-a-medical-mystery/articleshow/137012283.cms",
+  "https://www.theverge.com/?p=1061145",
+  "https://www.goodnewsnetwork.org/events061226/",
+  "https://www.aljazeera.com/?t=1798283358",
+  "https://www.sports.ru/hockey/1117508378-sergej-gomolyako-komande-kotoraya-popadet-na-amur-v-plej-off-budet-nel.html",
+  "https://tass.ru/sport/28456203",
+  "02b1da2c-0119-11f2-b7ee-556ec8dbf553",
+  "https://timesofindia.indiatimes.com/sports/cricket/news/unfair-to-demand-the-same-valuations-psl-franchise-owner-says-pakistan-players-cannot-expect-overseas-level-pay/articleshow/137061192.cms",
+  "https://lenta.ru/news/2026/12/26/na-ukraine-ispugalis-prihoda-adg-k-vlasti-v-germanii/",
+  "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo#1",
+  "https://www.aljazeera.com/?t=1798200202",
+  "https://www.sports.ru/football/1117508326-xarts-xibernian-vo-skolko-i-gde-smotret-translyacziyu-matcha-vysshaya-.html",
+  "https://tass.ru/nedvizhimost/28456187",
+  "https://timesofindia.indiatimes.com/world/us/a-queens-homeowner-took-out-a-393000-mortgage-in-2006-foreclosure-papers-were-left-at-his-door-while-he-was-in-guyana-following-deportation-and-judges-have-now-upheld-the-dismissal-of-the-case-against-him/articleshow/137016091.cms",
+  "https://lenta.ru/news/2026/12/26/ukrainskiy-futbolist-rasskazal-o-kosmicheskom-predlozhenii-ot-zenita/",
+  "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o#2",
+  "https://www.sports.ru/football/1117508286-deputat-zhurova-putin-videl-zarplaty-futbolistov-oni-tochno-ne-srednie.html",
+  "https://tass.ru/armiya-i-opk/28456153",
+  "https://timesofindia.indiatimes.com/science/wildlife/a-2-year-old-colorado-wolf-keeps-escaping-to-new-mexico-and-after-he-was-blamed-for-killing-a-heifer-there-officers-darted-him-and-released-him-170-miles-away-the-second-time-he-has-been-caught-and-sent-back/articleshow/137020867.cms",
+  "https://lenta.ru/news/2026/12/26/nazvana-opasnost-shrederov-v-rossiyskih-vedomstvah/",
+  "https://www.sports.ru/figure-skating/1117508289-malinin-planiruet-vystupit-na-chempionate-chetyrex-kontinentov-v-kazax.html",
+  "https://tass.ru/ekonomika/28456131",
+  "https://timesofindia.indiatimes.com/life-style/parenting/moments/i-am-still-contemplating-tanishaa-mukerji-48-on-freezing-her-eggs-at-38-and-why-the-support-of-a-family-matters-as-she-considers-single-motherhood/articleshow/137014808.cms",
+  "https://lenta.ru/news/2026/12/26/kuba-zakupila-bespilotniki-u-dvuh-stran-na-fone-obostreniya-s-ssha/",
+  "https://www.sports.ru/hockey/1117503439-lokomotiv-spartak-smotret-onlajn-pryamuyu-translyacziyu-matcha-26-deka.html",
+  "https://tass.ru/proisshestviya/28456211"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -8044,7 +8075,8 @@
   "86a5b894e7681abd",
   "8e4d0165c584c03e",
   "30b892b3cfe5b7f1",
-  "83fae2debb8c9447"
+  "83fae2debb8c9447",
+  "5b7f3d78486feba0"
  ],
  "published": [
   {
@@ -11380,6 +11412,15 @@
    "score": 8.0,
    "category": "спорт",
    "at": "2026-12-26T11:47:13+00:00"
+  },
+  {
+   "title": "Астрономы предложили новый метод поиска блуждающих планет",
+   "post": "Ученые разработали способ отличать сигналы свободных планет от звездных вспышек. Это поможет точнее подсчитать количество таких объектов в Галактике, которые ранее часто принимали за вспышки на звездах.",
+   "link": "https://naked-science.ru/article/astronomy/zvezdnye-vspyshki-zamaskirovalis",
+   "source": "Naked Science",
+   "score": 7.0,
+   "category": "космос",
+   "at": "2026-12-26T12:16:54+00:00"
   }
  ],
  "published_roots": [
@@ -14894,9 +14935,17 @@
    "трой",
    "фигу",
    "цент"
+  ],
+  [
+   "астр",
+   "блуж",
+   "мето",
+   "план",
+   "поис",
+   "пред"
   ]
  ],
- "last_category": "спорт",
+ "last_category": "космос",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T20:16:20+00:00",
@@ -14906,24 +14955,24 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-26T11:47:02+00:00",
-  "Лента.ру": "2026-12-26T11:47:02+00:00",
+  "ТАСС": "2026-12-26T12:16:48+00:00",
+  "Лента.ру": "2026-12-26T12:16:48+00:00",
   "Hi-Tech Mail": "2026-12-26T01:16:13+00:00",
-  "Спортс.ру": "2026-12-26T11:47:02+00:00",
+  "Спортс.ру": "2026-12-26T12:16:48+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
-  "France 24": "2026-12-26T11:47:02+00:00",
-  "Times of India": "2026-12-26T11:47:02+00:00",
+  "France 24": "2026-12-26T12:16:48+00:00",
+  "Times of India": "2026-12-26T12:16:48+00:00",
   "Phys.org": "2026-12-25T20:46:19+00:00",
   "Medical Xpress": "2026-12-25T18:46:14+00:00",
   "Naked Science": "2026-12-26T11:47:02+00:00",
-  "Good News Network": "2026-12-26T11:02:31+00:00",
+  "Good News Network": "2026-12-26T12:16:48+00:00",
   "BBC": "2026-12-26T10:32:33+00:00",
   "BBC Наука": "2026-12-25T13:46:57+00:00",
-  "Al Jazeera": "2026-12-26T11:02:31+00:00",
+  "Al Jazeera": "2026-12-26T12:16:48+00:00",
   "Deutsche Welle": "2026-12-26T11:47:02+00:00",
-  "BBC Sport": "2026-12-26T11:47:02+00:00",
+  "BBC Sport": "2026-12-26T12:16:48+00:00",
   "N+1": "2026-12-25T17:31:33+00:00",
   "CBC": "2026-12-26T09:17:46+00:00",
   "ABC Australia": "2026-12-26T11:47:02+00:00",
@@ -14932,7 +14981,7 @@
   "Science Daily": "2026-12-25T15:46:34+00:00",
   "NASA": "2026-12-26T05:46:14+00:00",
   "Space.com": "2026-12-26T11:47:02+00:00",
-  "The Verge": "2026-12-25T13:16:28+00:00",
+  "The Verge": "2026-12-26T12:16:48+00:00",
   "Science Daily Здоровье": "2026-12-25T15:46:34+00:00",
   "Такие дела": "2026-12-24T21:16:13+00:00"
  },
@@ -15505,25 +15554,25 @@
   },
   "2026-12-26": {
    "Спортс.ру": {
-    "seen": 82,
+    "seen": 87,
     "good": 2,
     "posted": 2
    },
    "Times of India": {
-    "seen": 94,
+    "seen": 98,
     "good": 18,
     "posted": 1
    },
    "ТАСС": {
-    "seen": 126,
+    "seen": 131,
     "good": 11,
     "posted": 3
    },
    "Al Jazeera": {
-    "seen": 32
+    "seen": 34
    },
    "Лента.ру": {
-    "seen": 111,
+    "seen": 115,
     "posted": 1
    },
    "ABC Australia": {
@@ -15532,7 +15581,7 @@
     "posted": 2
    },
    "Naked Science": {
-    "posted": 2,
+    "posted": 3,
     "seen": 8,
     "good": 3
    },
@@ -15550,7 +15599,7 @@
    },
    "Good News Network": {
     "posted": 2,
-    "seen": 1
+    "seen": 2
    },
    "Mongabay": {
     "posted": 1
@@ -15571,11 +15620,11 @@
     "posted": 1
    },
    "BBC Sport": {
-    "seen": 26,
-    "good": 1
+    "seen": 28,
+    "good": 2
    },
    "France 24": {
-    "seen": 4
+    "seen": 5
    },
    "Medical Xpress": {
     "posted": 1
@@ -15589,6 +15638,9 @@
    "Space.com": {
     "seen": 1,
     "good": 1
+   },
+   "The Verge": {
+    "seen": 1
    }
   }
  },

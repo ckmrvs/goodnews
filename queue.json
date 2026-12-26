@@ -963,31 +963,6 @@
   "joy": 7
  },
  {
-  "id": "https://naked-science.ru/?p=1237031",
-  "title": "Звездные вспышки замаскировались под блуждающие планеты",
-  "title_ru": "Астрономы предложили новый метод поиска блуждающих планет",
-  "post": "Ученые разработали способ отличать сигналы свободных планет от звездных вспышек. Это поможет точнее подсчитать количество таких объектов в Галактике, которые ранее часто принимали за вспышки на звездах.",
-  "summary": "По мнению астрономов, бродячих планет в нашей Галактике может быть много больше, чем звезд. Но вот отличить их наблюдения от вспышек на звездах сложно. Авторы новой научной работы считают, что решили эту проблему, причем очень точно.",
-  "image": "https://naked-science.ru/wp-content/uploads/2026/12/ffp-orbits-2000.jpg",
-  "link": "https://naked-science.ru/article/astronomy/zvezdnye-vspyshki-zamaskirovalis",
-  "source": "Naked Science",
-  "lang": "ru",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "5b7f3d78486feba0",
-  "roots": [
-   "астр",
-   "блуж",
-   "мето",
-   "план",
-   "поис",
-   "пред"
-  ],
-  "queued_at": "2026-12-25T07:46:42+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo#1",
   "title": "How the West's new animal arrivals are settling in",
   "title_ru": "В зоопарке показали новых обитателей",
@@ -1797,5 +1772,28 @@
   "queued_at": "2026-12-26T11:47:02+00:00",
   "checked": true,
   "joy": 7
+ },
+ {
+  "id": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo#1",
+  "title": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
+  "title_ru": "Путь Алиши Палмоски к успеху в F1 Academy",
+  "post": "Алиша Палмоски, выигравшая титул F1 Academy, готовится к выступлению на престижной «Гонке чемпионов». В детстве она была лишь зрителем этого события, а теперь выйдет на трассу вместе с профессиональными пилотами.",
+  "summary": "After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b46d/live/98565230-fde8-11f1-aeca-836e7cd560a6.jpg",
+  "link": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "lang": "en",
+  "category": "спорт",
+  "score": 9.0,
+  "fingerprint": "4e986419d87474d5",
+  "roots": [
+   "acad",
+   "алиш",
+   "палм",
+   "успе"
+  ],
+  "queued_at": "2026-12-26T12:16:48+00:00",
+  "checked": true,
+  "joy": 9
  }
 ]
