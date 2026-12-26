@@ -148,32 +148,6 @@
   "joy": 8
  },
  {
-  "id": "news717172741",
-  "title": "Molecular switch helps explain how lung arteries narrow in a form of pulmonary hypertension",
-  "title_ru": "Найден способ лечения легочной гипертензии существующим лекарством",
-  "post": "Исследователи из Лондона нашли механизм, из-за которого сужаются артерии при легочной гипертензии. Открытие позволяет использовать уже существующий препарат для лечения этого опасного состояния.",
-  "summary": "A team of researchers led by Queen Mary University of London has published its findings on a new disease mechanism behind pulmonary hypertension in Science Translational Medicine and opened up the prospect of a treatment with an existing drug.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-discovered.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-molecular-lung-arteries-narrow-pulmonary.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "a65a7c2219c19916",
-  "roots": [
-   "гипе",
-   "лего",
-   "лека",
-   "лече",
-   "найд",
-   "спос",
-   "суще"
-  ],
-  "queued_at": "2026-12-23T19:01:48+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://naked-science.ru/?p=1236878",
   "title": "Фотосинтез по всему миру ускорился на четверть",
   "title_ru": "Ученые выяснили, что фотосинтез на Земле ускорился на 25 процентов",
@@ -1740,32 +1714,6 @@
   "joy": 7
  },
  {
-  "id": "https://timesofindia.indiatimes.com/city/shimla/watch-shimla-in-celebration-mode-as-winter-carnival-turns-mall-road-the-ridge-into-festive-hotspots-ahead-of-new-year/articleshow/137066106.cms",
-  "title": "Watch: Shimla in celebration mode as Mall Road turns into festive hotspots ahead of NY",
-  "title_ru": "Новогодний карнавал в индийской Шимле собрал тысячи туристов",
-  "post": "На улицах Mall Road и The Ridge проходят выступления местных артистов. Мэр Сурендер Чаухан отметил, что мероприятие помогает сохранить культурное наследие штата Химачал-Прадеш.",
-  "summary": "Shimla’s Mall Road and The Ridge drew visitors as festivities and New Year celebrations continued. Mayor Surender Chauhan said the carnival showcased Himachal Pradesh’s heritage and enabled exchanges between performers. Singer Madan Jhalta urged organisers to preserve traditions and provide platforms for artists from Himachal Pradesh.",
-  "image": "https://static.toiimg.com/photo/msid-137067006,imgsize-11548702.cms",
-  "link": "https://timesofindia.indiatimes.com/city/shimla/watch-shimla-in-celebration-mode-as-winter-carnival-turns-mall-road-the-ridge-into-festive-hotspots-ahead-of-new-year/articleshow/137066106.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "культура",
-  "score": 8.0,
-  "fingerprint": "2d0abe36e99f6fad",
-  "roots": [
-   "инди",
-   "карн",
-   "ново",
-   "собр",
-   "тури",
-   "тыся",
-   "шимл"
-  ],
-  "queued_at": "2026-12-26T18:02:19+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
   "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
   "title_ru": "В камне нашли 100-миллионный цветок",
@@ -1787,29 +1735,6 @@
   "queued_at": "2026-12-26T18:31:35+00:00",
   "checked": true,
   "joy": 8
- },
- {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
-  "title": "Arctic sea ice is hiding far more life than scientists expected",
-  "title_ru": "Арктический лед оказался полон жизни",
-  "post": "Исследователи выяснили, что арктический лед служит домом для множества мелких морских организмов. Оказалось, что даже в условиях полярной ночи и нехватки пищи ледяной покров является важным убежищем и местом для размножения обитателей океана.",
-  "summary": "The seemingly lifeless Arctic sea ice conceals a bustling ecosystem of tiny marine animals that survive months of darkness and near-starvation. Scientists discovered that the ice provides a vital winter refuge, feeding ground, and nursery, revealing its previously underestimated importance to ocean life.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "природа",
-  "score": 7.0,
-  "fingerprint": "f81610487da16bde",
-  "roots": [
-   "аркт",
-   "жизн",
-   "оказ",
-   "поло"
-  ],
-  "queued_at": "2026-12-26T18:31:35+00:00",
-  "checked": true,
-  "joy": 7
  },
  {
   "id": "https://mymodernmet.com/?p=862823",
@@ -1835,5 +1760,29 @@
   "queued_at": "2026-12-26T18:31:35+00:00",
   "checked": true,
   "joy": 8
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/he-arrived-in-the-us-as-a-refugee-from-iran-at-age-two-by-18-he-owned-a-pizza-franchise-and-years-later-he-co-founded-an-ai-startup-that-raised-8-5-million/articleshow/136980332.cms",
+  "title": "Iranian refugee owned pizza franchise at 18; his AI startup raised $8.5m",
+  "title_ru": "История успеха беженца в сфере технологий",
+  "post": "Иранский беженец, приехавший в страну в двухлетнем возрасте, прошел путь от управляющего пиццериями до основателя успешного ИИ-стартапа. Его компания привлекла 8,5 млн долларов инвестиций, доказав, что целеустремленность помогает достичь высот в любой сфере.",
+  "summary": "Sameti came from Iran as a two-year-old refugee and built a career across restaurants and technology. At 18, he managed three pizza outlets, bought a franchise, and later worked in Seattle restaurant operations. A meeting with Concur co-founder Rajeev Singh led him to Accolade, where he addressed contact-center gaps. In 2026, they launched Scala in Bellevue with $8.5 million in seed funding from Madrona and FUSE.",
+  "image": "https://static.toiimg.com/photo/msid-136980645,imgsize-66248.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/he-arrived-in-the-us-as-a-refugee-from-iran-at-age-two-by-18-he-owned-a-pizza-franchise-and-years-later-he-co-founded-an-ai-startup-that-raised-8-5-million/articleshow/136980332.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "технологии",
+  "score": 9.0,
+  "fingerprint": "3480f2eda50d6d36",
+  "roots": [
+   "беже",
+   "исто",
+   "сфер",
+   "техн",
+   "успе"
+  ],
+  "queued_at": "2026-12-26T19:01:58+00:00",
+  "checked": true,
+  "joy": 9
  }
 ]
