@@ -738,31 +738,6 @@
   "joy": 9
  },
  {
-  "id": "https://lenta.ru/news/2026/12/25/curiosity-ustanovil-rekord-prodolzhitelnosti-missii-na-marse/",
-  "title": "Curiosity установил рекорд продолжительности миссии на Марсе",
-  "title_ru": "Марсоход Curiosity установил рекорд продолжительности работы на Марсе",
-  "post": "Марсоход Curiosity продолжает свою работу на Красной планете, установив новый рекорд по длительности миссии. Аппарат успешно исследует поверхность Марса уже более 4000 марсианских суток, передавая ценные данные для изучения геологии и климата планеты.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/24/12/20261224123607492/pic_789488736468bd4fc931e9912a39a055.jpg",
-  "link": "https://lenta.ru/news/2026/12/25/curiosity-ustanovil-rekord-prodolzhitelnosti-missii-na-marse/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "a9c3db8538665216",
-  "roots": [
-   "curi",
-   "марс",
-   "прод",
-   "рабо",
-   "реко",
-   "уста"
-  ],
-  "queued_at": "2026-12-24T23:46:10+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "https://timesofindia.indiatimes.com/life-style/people/a-man-separated-from-his-family-was-spotted-near-a-school-in-mangaluru-by-an-auto-driver-in-april-with-help-from-two-charities-he-returned-to-his-andhra-pradesh-village-and-reunited-with-relatives-after-nearly-17-years/articleshow/137007510.cms",
   "title": "Mangaluru auto driver helps man reunite with family in Andhra after 17 years",
   "title_ru": "Водитель рикши помог мужчине воссоединиться с семьей спустя 17 лет",
@@ -1743,5 +1718,30 @@
   "queued_at": "2026-12-26T15:32:18+00:00",
   "checked": true,
   "joy": 9
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/a-louisiana-woman-was-given-a-house-in-2015-but-lost-it-over-unpaid-tax-a-clerk-quoted-her-530-17-to-get-it-back-and-she-never-paid-the-towns-bill-yet-judges-have-now-given-her-another-chance-in-court/articleshow/137065650.cms",
+  "title": "Louisiana woman lost home over unpaid tax; court gives her another chance",
+  "title_ru": "Суд помог женщине вернуть дом, отобранный из-за налоговой ошибки",
+  "post": "Жительница Луизианы лишилась жилья из-за налогового спора, возникшего по ошибке уведомлений. Суд встал на сторону женщины, признав процедуру изъятия недействительной и предоставив ей возможность вернуть право собственности.",
+  "summary": "After receiving the property in 2015, Hubert lost it in tax proceedings tied to unpaid property taxes. She argued the sale was invalid because she never received the notices required before ownership changed. Although she obtained redemption details and paid parish taxes in 2021, Rayville’s town taxes remained unpaid. The judges found she had standing, overturned the case’s dismissal, and returned it for her to specify allegations and remedies.",
+  "image": "https://static.toiimg.com/photo/msid-137065705,imgsize-350846.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/a-louisiana-woman-was-given-a-house-in-2015-but-lost-it-over-unpaid-tax-a-clerk-quoted-her-530-17-to-get-it-back-and-she-never-paid-the-towns-bill-yet-judges-have-now-given-her-another-chance-in-court/articleshow/137065650.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "7276ae3c82348675",
+  "roots": [
+   "верн",
+   "женщ",
+   "нало",
+   "отоб",
+   "ошиб",
+   "помо"
+  ],
+  "queued_at": "2026-12-26T16:02:27+00:00",
+  "checked": true,
+  "joy": 8
  }
 ]

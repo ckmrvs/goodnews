@@ -7788,7 +7788,37 @@
   "https://www.sports.ru/hockey/1117509386-gendirektor-fxr-pro-rossiyu-na-kubke-mira-vse-budet-reshat-nxl.html",
   "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo#4",
   "https://tass.ru/proisshestviya/28456381",
-  "https://timesofindia.indiatimes.com/world/us/youre-next-after-jacky-liang-killing-california-train-video-of-racial-abuse-on-another-asian-goes-viral/articleshow/137060479.cms"
+  "https://timesofindia.indiatimes.com/world/us/youre-next-after-jacky-liang-killing-california-train-video-of-racial-abuse-on-another-asian-goes-viral/articleshow/137060479.cms",
+  "https://www.aljazeera.com/?t=1798296512",
+  "https://www.aljazeera.com/?t=1797628928",
+  "9.7475012",
+  "https://timesofindia.indiatimes.com/india/avalanches-boulder-strike-kill-nine-across-jk-ladakh-25-rescued-several-missing/articleshow/137060780.cms",
+  "https://www.sports.ru/football/1117509528-smertin-o-skorosti-bejla-dognat-nevozmozhno-kogda-on-takoe-provernul-s.html",
+  "9.7475004",
+  "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-all-1573-rdf",
+  "https://www.sports.ru/basketball/1117509568-anton-yudin-o-porazhenii-v-krasnodare-to-zhe-samoe-slishkom-mnogo-pote.html",
+  "https://timesofindia.indiatimes.com/india/meghalaya-mine-blast-many-still-trapped-after-nine-bodies-recovered/articleshow/137065225.cms",
+  "https://tass.ru/kultura/28456419",
+  "https://lenta.ru/news/2026/12/26/byvshiy-razvedchik-ssha-zayavil-o-nahozhdenii-ukrainy-na-grani-ischeznoveniya/",
+  "https://www.aljazeera.com/?t=1798299801",
+  "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo#4",
+  "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf",
+  "https://www.sports.ru/football/1117509575-pochettino-pered-igroj-s-nottingemom-plan-myu-dominirovat-na-chuzhoj-p.html",
+  "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-on-edge-ahead-of-hasinas-dec-28-return-fresh-clashes-erupt-security-tightened-along-border/articleshow/137065537.cms",
+  "https://tass.ru/sport/28456407",
+  "https://lenta.ru/news/2026/12/26/zelenskiy-raskryl-posledstviya-rossiyskih-udarov/",
+  "https://www.aljazeera.com/?t=1798299125",
+  "https://www.sports.ru/football/1117509569-leven-vesterlo-smotret-onlajn-pryamuyu-translyacziyu-matcha-26-dekabry.html",
+  "https://timesofindia.indiatimes.com/world/us/a-louisiana-woman-was-given-a-house-in-2015-but-lost-it-over-unpaid-tax-a-clerk-quoted-her-530-17-to-get-it-back-and-she-never-paid-the-towns-bill-yet-judges-have-now-given-her-another-chance-in-court/articleshow/137065650.cms",
+  "https://tass.ru/mezhdunarodnaya-panorama/28456417",
+  "https://lenta.ru/news/2026/12/26/v-zaporozhie-nachali-stroit-perepravy-cherez-dnepr-posle-udarov-vs-rossii/",
+  "https://www.aljazeera.com/?t=1798297743",
+  "https://www.sports.ru/hockey/1117509505-kozlov-posle-32-s-avtomobilistom-kak-mozhno-ne-byt-dovolnym-igroj-vyaz.html",
+  "https://timesofindia.indiatimes.com/technology/tech-news/google-ceo-sundar-pichai-on-advice-he-takes-from-gemini-before-he-meets-other-ceos-that-he-says-makes-for-a-more-human-connection/articleshow/137065055.cms",
+  "https://tass.ru/mezhdunarodnaya-panorama/28456415",
+  "https://lenta.ru/news/2026/12/26/na-zapade-raskryli-mrachnuyu-pravdu-o-trebovanii-evropy-prodlit-peremirie/",
+  "https://www.sports.ru/basketball/1117509515-tomislav-tomovich-o-pobednoj-igre-v-wbc-byli-epizody-kogda-igroki-pred.html",
+  "https://timesofindia.indiatimes.com/world/us/epstein-files-saga-so-far-big-promises-botched-disclosures-shock-veto-a-revolt/articleshow/137064407.cms"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -8231,7 +8261,8 @@
   "79d19527db363f23",
   "a233902ed1c85752",
   "b1d18e3845c0dd5e",
-  "4e986419d87474d5"
+  "4e986419d87474d5",
+  "a9c3db8538665216"
  ],
  "published": [
   {
@@ -11630,6 +11661,15 @@
    "score": 9.0,
    "category": "спорт",
    "at": "2026-12-26T15:32:24+00:00"
+  },
+  {
+   "title": "Марсоход Curiosity установил рекорд продолжительности работы на Марсе",
+   "post": "Марсоход Curiosity продолжает свою работу на Красной планете, установив новый рекорд по длительности миссии. Аппарат успешно исследует поверхность Марса уже более 4000 марсианских суток, передавая ценные данные для изучения геологии и климата планеты.",
+   "link": "https://lenta.ru/news/2026/12/25/curiosity-ustanovil-rekord-prodolzhitelnosti-missii-na-marse/",
+   "source": "Лента.ру",
+   "score": 7.0,
+   "category": "космос",
+   "at": "2026-12-26T16:02:41+00:00"
   }
  ],
  "published_roots": [
@@ -15198,9 +15238,17 @@
    "алиш",
    "палм",
    "успе"
+  ],
+  [
+   "curi",
+   "марс",
+   "прод",
+   "рабо",
+   "реко",
+   "уста"
   ]
  ],
- "last_category": "спорт",
+ "last_category": "космос",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T20:16:20+00:00",
@@ -15210,26 +15258,26 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-26T15:32:18+00:00",
-  "Лента.ру": "2026-12-26T15:32:18+00:00",
+  "ТАСС": "2026-12-26T16:02:27+00:00",
+  "Лента.ру": "2026-12-26T16:02:27+00:00",
   "Hi-Tech Mail": "2026-12-26T14:32:15+00:00",
-  "Спортс.ру": "2026-12-26T15:32:18+00:00",
+  "Спортс.ру": "2026-12-26T16:02:27+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-26T13:32:12+00:00",
-  "Times of India": "2026-12-26T15:32:18+00:00",
+  "Times of India": "2026-12-26T16:02:27+00:00",
   "Phys.org": "2026-12-26T15:02:20+00:00",
   "Medical Xpress": "2026-12-26T13:32:12+00:00",
   "Naked Science": "2026-12-26T13:32:12+00:00",
   "Good News Network": "2026-12-26T15:02:20+00:00",
   "BBC": "2026-12-26T14:32:15+00:00",
   "BBC Наука": "2026-12-25T13:46:57+00:00",
-  "Al Jazeera": "2026-12-26T15:32:18+00:00",
-  "Deutsche Welle": "2026-12-26T14:02:21+00:00",
-  "BBC Sport": "2026-12-26T15:32:18+00:00",
+  "Al Jazeera": "2026-12-26T16:02:27+00:00",
+  "Deutsche Welle": "2026-12-26T16:02:27+00:00",
+  "BBC Sport": "2026-12-26T16:02:27+00:00",
   "N+1": "2026-12-25T17:31:33+00:00",
-  "CBC": "2026-12-26T09:17:46+00:00",
+  "CBC": "2026-12-26T16:02:27+00:00",
   "ABC Australia": "2026-12-26T11:47:02+00:00",
   "The Japan Times": "2026-12-26T06:46:14+00:00",
   "Africanews": "2026-12-26T15:32:18+00:00",
@@ -15809,27 +15857,27 @@
   },
   "2026-12-26": {
    "Спортс.ру": {
-    "seen": 109,
+    "seen": 114,
     "good": 4,
     "posted": 2
    },
    "Times of India": {
-    "seen": 121,
-    "good": 19,
+    "seen": 126,
+    "good": 20,
     "posted": 2
    },
    "ТАСС": {
-    "seen": 153,
-    "good": 12,
+    "seen": 157,
+    "good": 13,
     "posted": 4
    },
    "Al Jazeera": {
-    "seen": 40,
+    "seen": 43,
     "good": 1
    },
    "Лента.ру": {
-    "seen": 134,
-    "posted": 1
+    "seen": 138,
+    "posted": 2
    },
    "ABC Australia": {
     "seen": 22,
@@ -15842,7 +15890,7 @@
     "good": 3
    },
    "CBC": {
-    "seen": 2
+    "seen": 3
    },
    "The Japan Times": {
     "seen": 14,
@@ -15865,7 +15913,7 @@
     "seen": 10
    },
    "Deutsche Welle": {
-    "seen": 10
+    "seen": 12
    },
    "Science Daily": {
     "posted": 1
@@ -15877,7 +15925,7 @@
     "posted": 1
    },
    "BBC Sport": {
-    "seen": 46,
+    "seen": 47,
     "good": 3,
     "posted": 1
    },
