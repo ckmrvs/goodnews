@@ -1667,30 +1667,6 @@
   "joy": 7
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
-  "title": "James Webb spots a monster black hole from the dawn of time",
-  "title_ru": "Джеймс Уэбб обнаружил древнейшую сверхмассивную черную дыру",
-  "post": "Телескоп Джеймс Уэбб зафиксировал квазар, возникший всего через 630 миллионов лет после Большого взрыва. В его центре находится сверхмассивная черная дыра, чьи размеры ставят перед учеными новые вопросы о ранней эволюции космоса.",
-  "summary": "Astronomers have discovered the most distant quasar ever seen, shining just 630 million years after the Big Bang. Confirmed by the James Webb Space Telescope, it contains a supermassive black hole hundreds of millions of times heavier than the Sun. Its enormous size suggests that early black holes may have grown at astonishing speeds or started life much larger than expected.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "fd34e51456dee95b",
-  "roots": [
-   "джей",
-   "древ",
-   "обна",
-   "свер",
-   "черн"
-  ],
-  "queued_at": "2026-12-26T18:02:19+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
   "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
   "title_ru": "В камне нашли 100-миллионный цветок",
