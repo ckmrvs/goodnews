@@ -1489,29 +1489,6 @@
   "joy": 10
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-  "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
-  "title_ru": "Новый тест по анализу стула может заменить колоноскопию",
-  "post": "Ученые создали тест, который выявляет рак кишечника по анализу микрофлоры с точностью 90%. Это может избавить многих людей от необходимости проходить неприятную процедуру колоноскопии.",
-  "summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "f9942f56a4826dda",
-  "roots": [
-   "анал",
-   "заме",
-   "коло",
-   "стул"
-  ],
-  "queued_at": "2026-12-26T18:02:19+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
   "title": "Scientists discover a surprising reason why your heart can’t heal itself",
   "title_ru": "Ученые нашли причину, по которой сердце не способно к регенерации",
@@ -1660,5 +1637,56 @@
   "queued_at": "2026-12-26T21:01:19+00:00",
   "checked": true,
   "joy": 9
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-27/tas-daniel-j-townsend-creativity-disability-idpwd/107516020",
+  "title": "A poetry workshop changed a lifetime of self-perception for Daniel J Townsend",
+  "title_ru": "Поэтический кружок помог музыканту обрести уверенность в себе",
+  "post": "Дэниел Таунсенд всю жизнь занимался музыкой, но именно участие в поэтическом кружке помогло ему по-новому взглянуть на свои способности. Теперь он стремится помогать людям с любыми возможностями находить свое призвание и чувствовать себя частью общества.",
+  "summary": "Music has been a constant in his life, but the way Townsend understands his place within it has changed. Now, he wants to help people of all abilities find belonging.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/22035dfb3921aea2e7c3b8cff7d54c8f?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=367&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-27/tas-daniel-j-townsend-creativity-disability-idpwd/107516020",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "56a7f8fed12b5e7a",
+  "roots": [
+   "круж",
+   "музы",
+   "обре",
+   "помо",
+   "поэт",
+   "увер"
+  ],
+  "queued_at": "2026-12-26T22:31:29+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-27/mary-fowler-and-nathan-cleary-announce-engagement/107538716",
+  "title": "Sports power couple Mary Fowler and Nathan Cleary announce engagement",
+  "title_ru": "Футболистка Мэри Фаулер и регбист Натан Клири объявили о помолвке",
+  "post": "Спортсменка поделилась радостной новостью в своем Instagram, опубликовав серию совместных фотографий с подписью о женихе.",
+  "summary": "Fowler has posted a series of photos to her Instagram, with text that says: \"Hi, this is my fiancé.\"",
+  "image": "https://live-production.wcms.abc-cdn.net.au/a03a64dcf70965b3a28d3c7115bd402d?impolicy=wcms_crop_resize&cropH=810&cropW=1440&xPos=0&yPos=640&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-27/mary-fowler-and-nathan-cleary-announce-engagement/107538716",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "bff7ee3bdc0708e3",
+  "roots": [
+   "клир",
+   "ната",
+   "объя",
+   "помо",
+   "регб",
+   "фаул",
+   "футб"
+  ],
+  "queued_at": "2026-12-26T22:31:29+00:00",
+  "checked": true,
+  "joy": 8
  }
 ]
