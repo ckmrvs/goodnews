@@ -1643,32 +1643,6 @@
   "joy": 8
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261213035452.htm",
-  "title": "Scientists develop $60 blood test that detects lung cancer with remarkable accuracy",
-  "title_ru": "Разработан доступный анализ крови для точного выявления рака легких",
-  "post": "Новый метод позволяет выявить онкологию по химическим следам в крови. Это значительно дешевле и проще стандартных процедур, что поможет врачам быстрее начинать лечение и следить за его эффективностью.",
-  "summary": "A simple $60 blood test can identify lung cancer with remarkable accuracy by detecting the chemical fingerprints that tumors leave in the bloodstream. The technology eliminates the need for costly DNA sequencing and could also help doctors monitor treatment effectiveness.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261213035452.htm",
-  "source": "Science Daily Здоровье",
-  "lang": "en",
-  "category": "медицина",
-  "score": 9.0,
-  "fingerprint": "5a2b916fc463d118",
-  "roots": [
-   "анал",
-   "выяв",
-   "дост",
-   "кров",
-   "легк",
-   "разр",
-   "точн"
-  ],
-  "queued_at": "2026-12-26T18:02:19+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/us/a-family-gave-250000-to-the-pennsylvania-rehab-hospital-that-treated-their-relative-after-a-trauma-47-nurses-and-therapists-will-now-get-up-to-about-5000-each-to-pay-down-their-student-loans-around-christmas/articleshow/137048532.cms",
   "title": "Pennsylvania family gives $250k to help 47 hospital staff repay student loans",
   "title_ru": "Семья пожертвовала деньги на погашение кредитов для врачей",
@@ -1788,6 +1762,77 @@
    "шимл"
   ],
   "queued_at": "2026-12-26T18:02:19+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+  "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+  "title_ru": "В камне нашли 100-миллионный цветок",
+  "post": "Цветок, росший в эпоху динозавров, случайно обнаружили внутри музейного образца породы, собранного более 130 лет назад. Увидеть древнее растение удалось благодаря современному рентгеновскому сканированию, которое показало идеальную сохранность окаменелости.",
+  "summary": "A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally uncovered the remarkably preserved 100-million-year-old fossil, officially named Tomlinsoniella pedicellata.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+  "source": "Science Daily",
+  "lang": "en",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "77e19059b813f5af",
+  "roots": [
+   "камн",
+   "милл",
+   "нашл",
+   "цвет"
+  ],
+  "queued_at": "2026-12-26T18:31:35+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+  "title": "Arctic sea ice is hiding far more life than scientists expected",
+  "title_ru": "Арктический лед оказался полон жизни",
+  "post": "Исследователи выяснили, что арктический лед служит домом для множества мелких морских организмов. Оказалось, что даже в условиях полярной ночи и нехватки пищи ледяной покров является важным убежищем и местом для размножения обитателей океана.",
+  "summary": "The seemingly lifeless Arctic sea ice conceals a bustling ecosystem of tiny marine animals that survive months of darkness and near-starvation. Scientists discovered that the ice provides a vital winter refuge, feeding ground, and nursery, revealing its previously underestimated importance to ocean life.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+  "source": "Science Daily",
+  "lang": "en",
+  "category": "природа",
+  "score": 7.0,
+  "fingerprint": "f81610487da16bde",
+  "roots": [
+   "аркт",
+   "жизн",
+   "оказ",
+   "поло"
+  ],
+  "queued_at": "2026-12-26T18:31:35+00:00",
+  "checked": true,
+  "joy": 7
+ },
+ {
+  "id": "https://mymodernmet.com/?p=862823",
+  "title": "Artist Uses 24-Karat Gold Leaf To Transform Imperfections Into Gilded Works of Beauty",
+  "title_ru": "Художница превращает изъяны в искусство с помощью золота",
+  "post": "Художница Рамона Руссу использует технику кинцуги, дополняя свои картины из угля вставками из 24-каратного золота. Так она превращает визуальные изъяны в акцентные детали, подчеркивая уникальность и человечность своих работ.",
+  "summary": "Artist Uses 24-Karat Gold Leaf To Transform Imperfections Into Gilded Works of Beauty Romanian-born artist Ramona Russu finds beauty in the imperfections that make us human. Her mixed-media paintings pair charcoal-darkened surfaces with delicate applications of 24-karat gold leaf, creating luminous compositions that explore femininity, identity, and emotional resilience. She approaches vulnerability not as a weakness to overcome, but as an essential part of being human. Russu’s artistic […]",
+  "image": "",
+  "link": "https://mymodernmet.com/ramona-russu-gold-leaf-portrait-paintings/",
+  "source": "My Modern Met",
+  "lang": "en",
+  "category": "культура",
+  "score": 8.0,
+  "fingerprint": "addcff1dede0c284",
+  "roots": [
+   "золо",
+   "изъя",
+   "иску",
+   "помо",
+   "прев",
+   "худо"
+  ],
+  "queued_at": "2026-12-26T18:31:35+00:00",
   "checked": true,
   "joy": 8
  }
