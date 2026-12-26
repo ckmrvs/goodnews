@@ -1624,29 +1624,6 @@
   "joy": 7
  },
  {
-  "id": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo#1",
-  "title": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
-  "title_ru": "Путь Алиши Палмоски к успеху в F1 Academy",
-  "post": "Алиша Палмоски, выигравшая титул F1 Academy, готовится к выступлению на престижной «Гонке чемпионов». В детстве она была лишь зрителем этого события, а теперь выйдет на трассу вместе с профессиональными пилотами.",
-  "summary": "After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b46d/live/98565230-fde8-11f1-aeca-836e7cd560a6.jpg",
-  "link": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Sport",
-  "lang": "en",
-  "category": "спорт",
-  "score": 9.0,
-  "fingerprint": "4e986419d87474d5",
-  "roots": [
-   "acad",
-   "алиш",
-   "палм",
-   "успе"
-  ],
-  "queued_at": "2026-12-26T12:16:48+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/us/in-1955-a-kentucky-man-photographed-wyomings-jackson-hole-while-working-on-its-roads-and-later-became-a-doctor-decades-later-his-granddaughter-found-the-slides-in-storage-and-they-are-now-in-a-museum/articleshow/137054449.cms",
   "title": "Kentucky man's 1955 Jackson Hole photos found by granddaughter, now in museum",
   "title_ru": "Найденные внучкой архивные фото 1955 года передали в музей",
@@ -1742,5 +1719,29 @@
   "queued_at": "2026-12-26T15:02:20+00:00",
   "checked": true,
   "joy": 7
+ },
+ {
+  "id": "https://www.aljazeera.com/?t=1798296579",
+  "title": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
+  "title_ru": "Беженец из Южного Судана стал Поэтом года в Кении",
+  "post": "Поэт из Южного Судана, живущий в лагере для беженцев в Кении, получил звание Поэта года. Его творчество признали лучшим, несмотря на тяжелые жизненные обстоятельства.",
+  "summary": "A South Sudanese poet living in one of the world’s largest refugee camps has been recognised as ‘Poet of the Year'.",
+  "image": "",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
+  "source": "Al Jazeera",
+  "lang": "en",
+  "category": "культура",
+  "score": 9.0,
+  "fingerprint": "fa0022c72c198bc6",
+  "roots": [
+   "беже",
+   "кени",
+   "поэт",
+   "суда",
+   "южно"
+  ],
+  "queued_at": "2026-12-26T15:32:18+00:00",
+  "checked": true,
+  "joy": 9
  }
 ]
