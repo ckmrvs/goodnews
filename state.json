@@ -7209,7 +7209,32 @@
   "https://timesofindia.indiatimes.com/sports/more-sports/others/indian-sports-2026-lesson-sporting-legends-but-little-power-in-federation-politics/articleshow/137052244.cms",
   "https://lenta.ru/news/2026/12/26/posle-zaversheniya-peremiriya-nad-rossiyskim-regionom-sbili-desyatki-dronov/",
   "https://tass.ru/proisshestviya/28455609",
-  "https://timesofindia.indiatimes.com/city/ahmedabad/thrown-out-of-canada-home-at-1am-ahmedabad-woman-accuses-husband-in-laws-of-dowry-harassment/articleshow/137048214.cms"
+  "https://timesofindia.indiatimes.com/city/ahmedabad/thrown-out-of-canada-home-at-1am-ahmedabad-woman-accuses-husband-in-laws-of-dowry-harassment/articleshow/137048214.cms",
+  "https://tass.ru/proisshestviya/28455637",
+  "https://www.sports.ru/basketball/1117505926-geri-trent-mladshij-prisoedinitsya-k-portlendu-posle-otchisleniya-iz-m.html",
+  "https://timesofindia.indiatimes.com/india/the-dictionary-of-2026-from-slopaganda-to-mogging-the-words-that-defined-our-year/articleshow/137042521.cms",
+  "https://tass.ru/sport/28455627",
+  "https://lenta.ru/news/2026/12/26/v-sovfede-ob-yasnili-rost-rusofobii-na-zapade/",
+  "https://www.abc.net.au/news/2026-12-26/summer-travel-fuel-prices-domestic-international-travel/107523146",
+  "https://www.aljazeera.com/?t=1798255588",
+  "https://www.sports.ru/football/1117505988-nikolaj-rasskazov-klub-serii-a-predlozhil-zarplatu-bolshe-chem-spartak.html",
+  "https://timesofindia.indiatimes.com/business/india-business/india-becomes-worlds-third-largest-renewable-energy-producer-as-capacity-crosses-309-gw/articleshow/137053416.cms",
+  "https://tass.ru/ekonomika/28455643",
+  "https://lenta.ru/news/2026/12/26/dolg-byvshego-muzha-lerchek-sokratilsya-na-130-millionov-rubley/",
+  "https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940",
+  "https://www.sports.ru/football/1117505894-dyukov-o-perexode-rfs-v-afk-bolshinstvo-stran-isxodit-iz-togo-chto-eto.html",
+  "https://timesofindia.indiatimes.com/india/want-to-win-votes-in-up-raj-thackeray-claims-delhi-planning-to-trigger-mns-north-indian-clashes/articleshow/137053426.cms",
+  "https://tass.ru/obschestvo/28455625",
+  "https://lenta.ru/news/2026/12/26/v-germanii-detey-zabrosali-yaytsami-vo-vremya-rozhdestvenskogo-spektaklya/",
+  "https://www.abc.net.au/news/2026-12-26/tributes-flow-for-victims-of-tasmania-boating-tragedy/107537790",
+  "https://timesofindia.indiatimes.com/city/chandigarh/a-punjab-cardiac-surgeon-invests-rs-90-57-lakh-in-750-sq-ft-commercial-unit-at-sushma-pristine-project-in-zirakpur-gets-neither-promised-monthly-returns-of-rs-70650-nor-possession-consumer-commission-orders-developer-and-six-others-to-refund-entire-amount-with-12-annual-interest/articleshow/137053155.cms",
+  "https://tass.ru/ekonomika/28455645",
+  "https://lenta.ru/news/2026/12/26/v-rossii-otvetili-na-vopros-o-vozmozhnosti-peredat-pensionnye-bally-rodstvennikam/",
+  "https://timesofindia.indiatimes.com/world/rest-of-world/watch-kim-jong-uns-daughter-skis-at-new-resort-near-china-border/articleshow/137053020.cms",
+  "https://tass.ru/obschestvo/28455639",
+  "https://lenta.ru/news/2026/12/26/vrach-rasskazala-o-svyazi-ozhireniya-s-problemami-so-zreniem-vplot-do-slepoty/",
+  "https://timesofindia.indiatimes.com/sports/chess/faustino-oro-controversy-explained-how-messi-of-chess-award-snub-sparked-storm-in-argentina/articleshow/137052890.cms",
+  "https://tass.ru/obschestvo/28455633"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -7631,7 +7656,8 @@
   "876c5882e4aa1e4b",
   "e765413ac1af2952",
   "8eab59cb4e386d0a",
-  "41dd74c5f938f8bb"
+  "41dd74c5f938f8bb",
+  "a46ed250076b1912"
  ],
  "published": [
   {
@@ -10841,6 +10867,15 @@
    "score": 8.0,
    "category": "дети",
    "at": "2026-12-26T04:17:03+00:00"
+  },
+  {
+   "title": "Ученые создали самую маленькую в мире новогоднюю елку из одной молекулы",
+   "post": "Конструкция под названием «Кристмасцен» состоит из 39 атомов углерода и имеет высоту около нанометра. Разработку представили специалисты из Португалии и Германии, использовав квантовые состояния для имитации украшений на молекулярном уровне.",
+   "link": "https://hi-tech.mail.ru/news/164704-fiziki-sozdali-samuyu-malenkuyu-v-mire-novogodnyuyu-elku-ukrashennuyu-kvantovyimi-elementami/",
+   "source": "Hi-Tech Mail",
+   "score": 8.0,
+   "category": "наука",
+   "at": "2026-12-26T04:47:39+00:00"
   }
  ],
  "published_roots": [
@@ -14247,9 +14282,17 @@
    "семи",
    "спин",
    "уста"
+  ],
+  [
+   "мале",
+   "моле",
+   "ново",
+   "одно",
+   "саму",
+   "созд"
   ]
  ],
- "last_category": "дети",
+ "last_category": "наука",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T20:16:20+00:00",
@@ -14259,27 +14302,27 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-26T04:16:57+00:00",
-  "Лента.ру": "2026-12-26T04:16:57+00:00",
+  "ТАСС": "2026-12-26T04:47:10+00:00",
+  "Лента.ру": "2026-12-26T04:47:10+00:00",
   "Hi-Tech Mail": "2026-12-26T01:16:13+00:00",
-  "Спортс.ру": "2026-12-26T04:16:57+00:00",
+  "Спортс.ру": "2026-12-26T04:47:10+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-25T22:16:21+00:00",
-  "Times of India": "2026-12-26T04:16:57+00:00",
+  "Times of India": "2026-12-26T04:47:10+00:00",
   "Phys.org": "2026-12-25T20:46:19+00:00",
   "Medical Xpress": "2026-12-25T18:46:14+00:00",
   "Naked Science": "2026-12-25T15:16:23+00:00",
   "Good News Network": "2026-12-25T19:16:12+00:00",
   "BBC": "2026-12-26T03:01:41+00:00",
   "BBC Наука": "2026-12-25T13:46:57+00:00",
-  "Al Jazeera": "2026-12-26T04:16:57+00:00",
+  "Al Jazeera": "2026-12-26T04:47:10+00:00",
   "Deutsche Welle": "2026-12-26T03:31:30+00:00",
   "BBC Sport": "2026-12-25T23:16:22+00:00",
   "N+1": "2026-12-25T17:31:33+00:00",
   "CBC": "2026-12-26T00:46:15+00:00",
-  "ABC Australia": "2026-12-26T04:16:57+00:00",
+  "ABC Australia": "2026-12-26T04:47:10+00:00",
   "The Japan Times": "2026-12-26T02:31:41+00:00",
   "Africanews": "2026-12-25T20:46:19+00:00",
   "Science Daily": "2026-12-25T15:46:34+00:00",
@@ -14858,26 +14901,26 @@
   },
   "2026-12-26": {
    "Спортс.ру": {
-    "seen": 18
+    "seen": 21
    },
    "Times of India": {
-    "seen": 32,
-    "good": 10
+    "seen": 38,
+    "good": 11
    },
    "ТАСС": {
-    "seen": 56,
+    "seen": 62,
     "good": 4,
     "posted": 1
    },
    "Al Jazeera": {
-    "seen": 12
+    "seen": 13
    },
    "Лента.ру": {
-    "seen": 52,
+    "seen": 58,
     "posted": 1
    },
    "ABC Australia": {
-    "seen": 9,
+    "seen": 12,
     "good": 2,
     "posted": 1
    },
@@ -14893,7 +14936,7 @@
    "Hi-Tech Mail": {
     "seen": 8,
     "good": 1,
-    "posted": 1
+    "posted": 2
    },
    "Good News Network": {
     "posted": 1
@@ -14914,6 +14957,7 @@
  },
  "retries": {
   "news717151098": 1,
-  "https://lenta.ru/news/2026/12/25/nasa-otpravit-na-lunu-drony/": 2
+  "https://lenta.ru/news/2026/12/25/nasa-otpravit-na-lunu-drony/": 2,
+  "https://lenta.ru/news/2026/12/25/rossiya-i-armeniya-zapustyat-sputnik-v-2027-godu/": 1
  }
 }
