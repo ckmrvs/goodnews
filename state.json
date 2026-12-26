@@ -7148,7 +7148,36 @@
   "https://lenta.ru/news/2026/12/25/ustanovlen-vinovnyy-v-ischeznovenii-rossiyskih-desantnikov-v-goryaschem-lesu/",
   "https://tass.ru/kultura/28455505",
   "https://lenta.ru/news/2026/12/25/chzhan-chzhichzhen-propustit-kvalifikatsiyu-australian-open/",
-  "https://tass.ru/obschestvo/28455503"
+  "https://tass.ru/obschestvo/28455503",
+  "https://tass.ru/obschestvo/28455535",
+  "https://www.aljazeera.com/?t=1798253217",
+  "https://timesofindia.indiatimes.com/world/south-asia/bnp-activist-killed-in-fresh-bangladesh-violence-after-awami-league-announces-sheikh-hasinas-december-28-return/articleshow/137052120.cms",
+  "https://timesofindia.indiatimes.com/city/lucknow/woman-raped-by-conductor-on-moving-delhi-hardoi-bus-accused-arrested/articleshow/137052074.cms",
+  "https://www.sports.ru/hockey/1117505589-forvard-avtomobilista-denezhkin-govorim-chto-idem-za-kubkom-gagarina-v.html",
+  "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf",
+  "https://lenta.ru/news/2026/12/25/byvshiy-amerikanskiy-razvedchik-sprognoziroval-prekraschenie-zapadnoy-pomoschi-ukraine/",
+  "https://tass.ru/obschestvo/28455551",
+  "https://timesofindia.indiatimes.com/sports/cricket/news/we-dont-have-better-option-than-rohit-sharma-right-now-former-india-pacer-on-2027-odi-word-cup-plans/articleshow/137052335.cms",
+  "https://www.sports.ru/football/1117505457-gorlukovich-posporil-s-vrachom-loko-na-300-rublej-chto-sbornaya-sssr-p.html",
+  "https://lenta.ru/news/2026/12/26/rossiyskiy-diplomat-nazval-ukrainu-ubytochnym-dlya-velikobritanii-proektom/",
+  "https://tass.ru/ekonomika/28455549",
+  "https://timesofindia.indiatimes.com/world/europe/putin-orders-second-largest-russian-military-draft-in-a-decade-targets-286000-men-for-2027/articleshow/137052360.cms",
+  "https://lenta.ru/news/2026/12/26/kiev-chastichno-ostalsya-bez-vodosnabzheniya/",
+  "https://tass.ru/armiya-i-opk/28455539",
+  "https://timesofindia.indiatimes.com/technology/tech-news/twitter-founder-jack-dorsey-doesnt-want-five-american-labs-and-two-significant-governments-controlling-ai-says-what-they-should-fund-instead-/articleshow/137052301.cms",
+  "https://lenta.ru/news/2026/12/26/v-tailande-zaderzhali-rossiyanina-za-neobychnoe-vremyapreprovozhdenie-s-synom/",
+  "https://tass.ru/obschestvo/28455561",
+  "https://timesofindia.indiatimes.com/technology/tech-news/almost-a-year-after-nvidia-lost-250-billion-in-one-day-to-a-google-deal-jensen-huangs-companys-fears-may-have-turned-out-to-be-true-despite-publicly-declaring-we-are-/articleshow/137052271.cms",
+  "https://lenta.ru/news/2026/12/26/stalo-izvestno-o-provale-masshtabnoy-operatsii-ukrainy-i-es-protiv-rossii/",
+  "https://tass.ru/ekonomika/28455555",
+  "https://lenta.ru/news/2026/12/26/rossiyanam-nazvali-finansovo-vygodnye-mesyatsy-dlya-vyhoda-v-otpusk-v-2027-godu/",
+  "https://tass.ru/ekonomika/28455553",
+  "https://lenta.ru/news/2026/12/26/raskryt-razmer-gosdolga-ukrainy-na-konets-goda/",
+  "https://tass.ru/nauka/28455537",
+  "https://lenta.ru/news/2026/12/25/legkov-otsenil-shansy-rossiyan-na-tur-de-ski/",
+  "https://tass.ru/politika/28455531",
+  "https://lenta.ru/news/2026/12/25/zhurnalista-krasilschika-priznali-inoagentom/",
+  "https://tass.ru/obschestvo/28455533"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -7568,7 +7597,8 @@
   "4701896c6568f0d4",
   "fe7759fe5ba4f2c8",
   "876c5882e4aa1e4b",
-  "e765413ac1af2952"
+  "e765413ac1af2952",
+  "8eab59cb4e386d0a"
  ],
  "published": [
   {
@@ -10760,6 +10790,15 @@
    "score": 9.0,
    "category": "спорт",
    "at": "2026-12-26T03:01:50+00:00"
+  },
+  {
+   "title": "Hubble нашел галактику с вращающимся боком центром",
+   "post": "Телескоп Hubble обнаружил необычную спиральную галактику, внутренние звезды и газ которой вращаются перпендикулярно остальной части диска. Астрономы полагают, что такая странная конфигурация могла возникнуть в результате столкновения двух галактик в далеком прошлом.",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
+   "source": "Science Daily",
+   "score": 7.0,
+   "category": "космос",
+   "at": "2026-12-26T03:31:32+00:00"
   }
  ],
  "published_roots": [
@@ -14151,9 +14190,17 @@
    "лебр",
    "парк",
    "сыно"
+  ],
+  [
+   "hubb",
+   "боко",
+   "вращ",
+   "гала",
+   "наше",
+   "цент"
   ]
  ],
- "last_category": "спорт",
+ "last_category": "космос",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T20:16:20+00:00",
@@ -14163,15 +14210,15 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-26T03:01:41+00:00",
-  "Лента.ру": "2026-12-26T03:01:41+00:00",
+  "ТАСС": "2026-12-26T03:31:30+00:00",
+  "Лента.ру": "2026-12-26T03:31:30+00:00",
   "Hi-Tech Mail": "2026-12-26T01:16:13+00:00",
-  "Спортс.ру": "2026-12-26T03:01:41+00:00",
+  "Спортс.ру": "2026-12-26T03:31:30+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-25T22:16:21+00:00",
-  "Times of India": "2026-12-26T03:01:41+00:00",
+  "Times of India": "2026-12-26T03:31:30+00:00",
   "Phys.org": "2026-12-25T20:46:19+00:00",
   "Medical Xpress": "2026-12-25T18:46:14+00:00",
   "Naked Science": "2026-12-25T15:16:23+00:00",
@@ -14179,7 +14226,7 @@
   "BBC": "2026-12-26T03:01:41+00:00",
   "BBC Наука": "2026-12-25T13:46:57+00:00",
   "Al Jazeera": "2026-12-26T03:01:41+00:00",
-  "Deutsche Welle": "2026-12-25T22:16:21+00:00",
+  "Deutsche Welle": "2026-12-26T03:31:30+00:00",
   "BBC Sport": "2026-12-25T23:16:22+00:00",
   "N+1": "2026-12-25T17:31:33+00:00",
   "CBC": "2026-12-26T00:46:15+00:00",
@@ -14762,14 +14809,14 @@
   },
   "2026-12-26": {
    "Спортс.ру": {
-    "seen": 12
+    "seen": 14
    },
    "Times of India": {
-    "seen": 22,
+    "seen": 26,
     "good": 8
    },
    "ТАСС": {
-    "seen": 41,
+    "seen": 50,
     "good": 4,
     "posted": 1
    },
@@ -14777,7 +14824,7 @@
     "seen": 9
    },
    "Лента.ру": {
-    "seen": 38
+    "seen": 47
    },
    "ABC Australia": {
     "seen": 8,
@@ -14806,6 +14853,12 @@
    },
    "BBC": {
     "seen": 1
+   },
+   "Deutsche Welle": {
+    "seen": 1
+   },
+   "Science Daily": {
+    "posted": 1
    }
   }
  },

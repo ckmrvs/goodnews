@@ -1626,31 +1626,6 @@
   "joy": 7
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
-  "title": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
-  "title_ru": "Hubble нашел галактику с вращающимся боком центром",
-  "post": "Телескоп Hubble обнаружил необычную спиральную галактику, внутренние звезды и газ которой вращаются перпендикулярно остальной части диска. Астрономы полагают, что такая странная конфигурация могла возникнуть в результате столкновения двух галактик в далеком прошлом.",
-  "summary": "A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy. Scientists suspect that an ancient galactic merger may be responsible for this bizarre cosmic arrangement.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "8eab59cb4e386d0a",
-  "roots": [
-   "hubb",
-   "боко",
-   "вращ",
-   "гала",
-   "наше",
-   "цент"
-  ],
-  "queued_at": "2026-12-25T15:46:34+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "https://www.sports.ru/betting/industry/1117500241-v-luzhnikax-startoval-blagotvoritelnyj-proekt-privodi-mechty-v-dvizhen.html",
   "title": "В Лужниках стартовал благотворительный проект «Приводи мечты в движение»",
   "title_ru": "В Лужниках стартовал благотворительный проект",
