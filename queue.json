@@ -690,31 +690,6 @@
   "joy": 9
  },
  {
-  "id": "news717258479",
-  "title": "Custom protein scaffolds guide crystal growth with atomic precision",
-  "title_ru": "Ученые научились управлять ростом кристаллов с помощью белков",
-  "post": "Исследователи научились программировать сборку неорганических материалов, создав белки, которые направляют рост минералов с атомной точностью. Это открывает новые возможности в создании высокотехнологичных материалов.",
-  "summary": "Researchers at the UW Medicine Institute for Protein Design have taken a major step toward programming the assembly of inorganic materials: They've created proteins that can guide the growth of minerals and do so with atomic-level precision.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/protein-scaffolds-hera.jpg",
-  "link": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "e9be327a4029d064",
-  "roots": [
-   "белк",
-   "крис",
-   "науч",
-   "помо",
-   "рост",
-   "упра"
-  ],
-  "queued_at": "2026-12-24T19:16:31+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "news717326104",
   "title": "X-rays capture first atomic snapshot of key methane-making enzyme in its active state",
   "title_ru": "Ученые впервые сфотографировали фермент, производящий метан",

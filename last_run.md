@@ -1,20 +1,20 @@
-# Последний запуск — 26.12.2026 15:16 МСК
+# Последний запуск — 26.12.2026 16:02 МСК
 
-- собрано свежих новостей: 709
-- отсеяно: уже видели — 548, стоп-слово — 6, дубль — 14
-- дошло до оценки: 141
-- модель: gemini-3.1-flash-lite, оценено 25
-- добавлено в очередь: 1
-- опубликовано: 1, осталось в запасе: 73
+- собрано свежих новостей: 663
+- отсеяно: уже видели — 498, стоп-слово — 2, дубль — 12
+- дошло до оценки: 151
+- модель: НЕ РАБОТАЕТ (gemini-3.1-flash-lite → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.5-flash-lite → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.8-flash → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-2.5-flash-lite → HTTP 404: This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the lates; gemini-2.5-flash → HTTP 404: This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fea. Доступны ключу: gemini-2.5-flash-preview-tts, gemini-flash-latest, gemini-flash-lite-latest, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-flash-lite-preview) — работал словарь
+- добавлено в очередь: 0
+- опубликовано: 1, осталось в запасе: 72
 
 ## Что опубликовано
 
-- **Астрономы предложили новый метод поиска блуждающих планет** (Naked Science, космос) — категория «космос» по очереди
-- картинка: 2000×1500
+- **Ученые научились управлять ростом кристаллов с помощью белков** (Phys.org, наука) — категория «наука» — в предыдущих новостей не было
+- картинка: 800×530
 
 ## Запас по категориям
 
-общество — 22, медицина — 18, животные — 9, наука — 8, космос — 6, технологии — 5, спорт — 4, культура — 1
+общество — 22, медицина — 18, животные — 9, наука — 7, космос — 6, технологии — 5, спорт — 4, культура — 1
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -67,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 7 | From caravans to Las Vegas - Palmowski's road to F1 Academy glory | BBC Sport | История успеха молодой спортсменки, преодоление пути к цели. |
-| 5 | Europe finally builds world-class EVs — but will Americans pay the price? | The Verge | Нейтральная новость о выходе новой модели электрокара, нет повода для радости ил |
-| 5 | Более 19 тыс. москвичей получили квартиры по реновации в четвертом квартале | ТАСС | Обычная работа городских служб, нейтральная информация. |
-| 5 | Colorado wolf keeps wandering into New Mexico; captured and sent back twice | Times of India | История о животном, но носит скорее административный характер. |
-| 5 | Tanishaa Mukerji froze her eggs at 38; at 48, she considers single motherhood | Times of India | Личная история, не является общественно значимым событием. |
-| 4 | Good News in History, December 26 | Good News Network | Историческая справка о ралли, не является актуальной новостью. |
-| 4 | Queens homeowner deported to Guyana; court upholds dismissal of foreclosure | Times of India | Судебная хроника, частный случай. |
-| 4 | Малинин планирует выступить на чемпионате четырех континентов в Казахстане | Спортс.ру | Планы спортсмена на участие в турнире, не является свершившимся событием. |
-| 4 | Гонконг ужесточает ввоз табачных изделий, вейпов и некоторых лекарств | ТАСС | Административные ограничения, нейтральная новость. |
-| 3 | PSL’s overseas spending spree driven by market reality, says Sultans owner | Al Jazeera | Корпоративные финансовые вопросы, узкоспециальная тема. |
-| 3 | Сергей Гомоляко: «Команде, которая попадет на «Амур» в плей-офф, будет нелегко. Хабар | Спортс.ру | Мнение эксперта о спортивной команде, не является событием. |
-| 3 | Лыжница Баранова прервала серию Степановой из восьми побед в Кубке России | ТАСС | Рядовой спортивный результат, не является выдающимся достижением. |
-| 3 | 'Unfair to demand': PSL team owner says Pak players cannot expect overseas-level pay | Times of India | Корпоративные финансовые вопросы, узкоспециальная тема. |
-| 3 | Хартс – Хиберниан – во сколько и где смотреть трансляцию матча, Высшая лига Шотландия | Спортс.ру | Анонс спортивной трансляции, не является новостью. |
-| 3 | Украинский футболист рассказал о «космическом» предложении от «Зенита» | Лента.ру | Слухи и цитаты о трансферах, не является событием. |
-| 3 | Who am I? Plus today's other quizzes | BBC Sport | Развлекательный контент, не является новостью. |
-| 3 | Депутат Журова: «Путин видел зарплаты футболистов – они точно не средние по региону.  | Спортс.ру | Политические высказывания о спорте, не является событием. |
-| 3 | Названа опасность шредеров в российских ведомствах | Лента.ру | Предупреждение об опасности, не является новостью. |
-| 3 | Локомотив – Спартак: смотреть онлайн прямую трансляцию матча, 26 декабря 2026 | Спортс.ру | Анонс спортивной трансляции, не является новостью. |
-| 2 | US warship spotted off Cuban coast | France 24 | Военная тематика, потенциально конфликтная ситуация. |
-| 2 | На Украине испугались прихода АдГ к власти в Германии | Лента.ру | Политика, конфликтная тема. |
-| 2 | India’s women Gen Z protesters fighting for change | Al Jazeera | Политические протесты, конфликтная тема. |
-| 2 | ВС РФ применяют строенные танковые пулеметы для защиты трасс ДНР от дронов ВСУ | ТАСС | Военная тематика, конфликтная тема. |
-| 2 | Куба закупила беспилотники у двух стран на фоне обострения с США | Лента.ру | Политика, конфликтная тема. |
-| 2 | В Пермском крае сбили 48 БПЛА | ТАСС | Военная тематика, конфликтная тема. |
+| 2 | В Ковылкино открыли транспортную развязку с путепроводом через ж/д пути | ТАСС | плюсы: открыл |
+| 2 | Премьер Канады описал ситуацию с военной помощью Украине одним словом | Лента.ру | плюсы: помощ |
+| 2 | Китай запустил шесть спутников группы Yaogan-56 | ТАСС | плюсы: запустил |
+| 2 | Вероника Степанова: «Сегодня разыгрывалась награда «Кто опередит Веронику Степанову?» | Спортс.ру | плюсы: наград; скучное: в сезоне |
+| 1 | How long parents sleep predicts how long their children later sleep, study finds | Medical Xpress | нейтрально |
+| 1 | ‘Thank you, Chandigarh’: PM Modi reacts to BJP-SAD alliance's civic poll win | Times of India | нейтрально |
+| 1 | Лыжница Баранова призналась, что не обращала внимания на серию Степановой | ТАСС | нейтрально |
+| 1 | US dad gave boy a Christmas gift after losing son; they reunite 10 years later | Times of India | нейтрально |
+| 0 | As the US threatens Cuba, what are the possible scenarios? | Al Jazeera | плюсы: cub; минусы: threat |
+| 0 | Honeybees maintain cooling behavior even when some workers are impaired | Phys.org | нейтрально |
+| 0 | Два цитрусовых запаха стали приятнее с ростом их интенсивности | Naked Science | нейтрально |
+| 0 | India news: Coal mine blast in Meghalaya kills 8 | Deutsche Welle | нейтрально |
+| 0 | Planning New Year in Maldives? Island nation takes U-turn on Christmas, NY celebratio | Times of India | нейтрально |
+| 0 | Олег Иванов об удалении Глушенкова с «Балтикой»: «Максим никак не повзрослеет, к сожа | Спортс.ру | нейтрально |
+| 0 | One company says Congress just gave it a green light for deep-sea mining | The Verge | нейтрально |
+| 0 | Alexander-Arnold linked with Bayern move - Saturday's gossip | BBC Sport | нейтрально |
+| 0 | В Петербурге ответили на вопрос о новогодних фейерверках в этом году | Лента.ру | нейтрально |
+| 0 | Churchill's half-smoked cigar found in shoebox in Twickenham sells for £1,450 | Times of India | нейтрально |
+| 0 | В Германии пришли в ужас от планов Мерца по Украине | Лента.ру | нейтрально |
+| 0 | Захарова сравнила выступление Путина на G20 с окроплением святой водой | ТАСС | нейтрально |
+| 0 | Опоздавшая на рейс пассажирка устроила забег по летному полю | Лента.ру | нейтрально |
+| 0 | Цунода сфотографировался в костюме рождественской елки | Спортс.ру | нейтрально |
+| -2 | Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy | Al Jazeera | минусы: warn |
+| -2 | Thousands protest in Bangladesh as ousted PM Hasina set to return from exile | France 24 | минусы: protest |
+| -2 | Лукаку может покинуть «Фенербахче» спустя полгода после перехода. Форвардом интересую | Спортс.ру | скучное: трансфер |
 
 </details>
 
@@ -101,10 +101,10 @@
 |---|---:|---:|---:|---:|
 | Times of India | 46 | 595 | 106 | 19 |
 | ТАСС | 100 | 704 | 105 | 20 |
-| Hi-Tech Mail | 50 | 315 | 81 | 22 |
-| Phys.org | 8 | 150 | 50 | 9 |
-| Medical Xpress | 4 | 122 | 43 | 7 |
-| Naked Science | 16 | 49 | 21 | 9 |
+| Hi-Tech Mail | 0 | 315 | 81 | 22 |
+| Phys.org | 9 | 150 | 50 | 10 |
+| Medical Xpress | 5 | 122 | 43 | 7 |
+| Naked Science | 17 | 49 | 21 | 9 |
 | ABC Australia | 25 | 207 | 20 | 9 |
 | Mongabay | 24 | 46 | 20 | 11 |
 | Good News Network | 7 | 28 | 19 | 15 |
@@ -116,12 +116,12 @@
 | Africanews | 19 | 79 | 10 | 5 |
 | France 24 | 24 | 99 | 9 | 3 |
 | Space.com | 7 | 41 | 9 | 5 |
-| BBC Sport | 14 | 291 | 9 | 4 |
+| BBC Sport | 15 | 291 | 9 | 4 |
 | My Modern Met | — | 27 | 9 | 8 |
 | N+1 | 8 | 38 | 8 | 1 |
 | NASA | 2 | 19 | 7 | 2 |
 | Science Daily Здоровье | 3 | 8 | 6 | 0 |
-| BBC | 15 | 98 | 5 | 2 |
+| BBC | 14 | 98 | 5 | 2 |
 | Smithsonian | 0 | 22 | 5 | 2 |
 | CBC | 4 | 28 | 4 | 0 |
 | Good News Network Животные | 1 | 4 | 3 | 3 |
@@ -132,7 +132,7 @@
 | Good News Network Дети | 5 | 2 | 2 | 1 |
 | Такие дела | 0 | 1 | 1 | 0 |
 | Good News Network Земля | 0 | 2 | 1 | 1 |
-| The Verge | 4 | 42 | 1 | 1 |
+| The Verge | 5 | 42 | 1 | 1 |
 | The Art Newspaper | 4 | 14 | 1 | 1 |
 | Colossal | 8 | 15 | 1 | 0 |
 | Open Culture | 2 | 5 | 0 | 0 |

@@ -7639,7 +7639,9 @@
   "https://timesofindia.indiatimes.com/life-style/parenting/moments/i-am-still-contemplating-tanishaa-mukerji-48-on-freezing-her-eggs-at-38-and-why-the-support-of-a-family-matters-as-she-considers-single-motherhood/articleshow/137014808.cms",
   "https://lenta.ru/news/2026/12/26/kuba-zakupila-bespilotniki-u-dvuh-stran-na-fone-obostreniya-s-ssha/",
   "https://www.sports.ru/hockey/1117503439-lokomotiv-spartak-smotret-onlajn-pryamuyu-translyacziyu-matcha-26-deka.html",
-  "https://tass.ru/proisshestviya/28456211"
+  "https://tass.ru/proisshestviya/28456211",
+  "https://lenta.ru/news/2026/12/26/tri-cheloveka-pogibli-v-dtp-s-furoy-v-podmoskovie/",
+  "https://timesofindia.indiatimes.com/city/coimbatore/coimbatore-police-recover-missing-head-of-woman-techie-murdered-by-her-boyfriend/articleshow/137060665.cms"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -8076,7 +8078,8 @@
   "8e4d0165c584c03e",
   "30b892b3cfe5b7f1",
   "83fae2debb8c9447",
-  "5b7f3d78486feba0"
+  "5b7f3d78486feba0",
+  "e9be327a4029d064"
  ],
  "published": [
   {
@@ -11421,6 +11424,15 @@
    "score": 7.0,
    "category": "космос",
    "at": "2026-12-26T12:16:54+00:00"
+  },
+  {
+   "title": "Ученые научились управлять ростом кристаллов с помощью белков",
+   "post": "Исследователи научились программировать сборку неорганических материалов, создав белки, которые направляют рост минералов с атомной точностью. Это открывает новые возможности в создании высокотехнологичных материалов.",
+   "link": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
+   "source": "Phys.org",
+   "score": 7.0,
+   "category": "наука",
+   "at": "2026-12-26T13:02:35+00:00"
   }
  ],
  "published_roots": [
@@ -14943,9 +14955,17 @@
    "план",
    "поис",
    "пред"
+  ],
+  [
+   "белк",
+   "крис",
+   "науч",
+   "помо",
+   "рост",
+   "упра"
   ]
  ],
- "last_category": "космос",
+ "last_category": "наука",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T20:16:20+00:00",
@@ -15630,7 +15650,7 @@
     "posted": 1
    },
    "Phys.org": {
-    "posted": 1
+    "posted": 2
    },
    "Africanews": {
     "seen": 3
