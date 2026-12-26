@@ -1667,29 +1667,6 @@
   "joy": 7
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
-  "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
-  "title_ru": "В камне нашли 100-миллионный цветок",
-  "post": "Цветок, росший в эпоху динозавров, случайно обнаружили внутри музейного образца породы, собранного более 130 лет назад. Увидеть древнее растение удалось благодаря современному рентгеновскому сканированию, которое показало идеальную сохранность окаменелости.",
-  "summary": "A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally uncovered the remarkably preserved 100-million-year-old fossil, officially named Tomlinsoniella pedicellata.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "77e19059b813f5af",
-  "roots": [
-   "камн",
-   "милл",
-   "нашл",
-   "цвет"
-  ],
-  "queued_at": "2026-12-26T18:31:35+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://mymodernmet.com/?p=862823",
   "title": "Artist Uses 24-Karat Gold Leaf To Transform Imperfections Into Gilded Works of Beauty",
   "title_ru": "Художница превращает изъяны в искусство с помощью золота",
@@ -1737,5 +1714,83 @@
   "queued_at": "2026-12-26T19:01:58+00:00",
   "checked": true,
   "joy": 9
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245377",
+  "title": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
+  "title_ru": "Университет в Висконсине отменил плату за обучение для студентов из семей со средним доходом",
+  "post": "Программа Bucky’s Tuition Promise теперь охватывает студентов, чьи семьи зарабатывают до 100 тысяч долларов в год. С момента запуска инициатива уже помогла оплатить обучение более чем 8 тысячам учащихся университета в Мэдисоне.",
+  "summary": "The University of Wisconsin announced an expansion of its financial aid program to serve any students whose families earn $100,000 or less per year. Named after the university’s badger mascot, Bucky’s Tuition Promise has already covered tuition and fees for 8,462 Wisconsin students since it was founded in 2018 and is expanding to serve even […] The post Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "185cb3f1d4034655",
+  "roots": [
+   "виск",
+   "дохо",
+   "обуч",
+   "отме",
+   "плат",
+   "семе",
+   "сред",
+   "студ",
+   "унив"
+  ],
+  "queued_at": "2026-12-26T20:31:38+00:00",
+  "checked": true,
+  "joy": 9
+ },
+ {
+  "id": "https://www.sports.ru/football/1117511007-kordoba-razdal-podarki-detyam-v-rodnom-gorode-samoe-priyatnoe-videt-ix.html",
+  "title": "Кордоба раздал подарки детям в родном городе в Колумбии: «Самое приятное – видеть улыбки и понимать, что даже небольшой подарок скрасит им Рождество»",
+  "title_ru": "Футболист Джон Кордоба подарил велосипеды детям в родном городе",
+  "post": "Футболист Джон Кордоба приехал в родной колумбийский город Истмина, чтобы устроить праздник для местных ребят. Спортсмен подарил детям велосипеды, отметив, что искренняя радость на их лицах — самая важная награда.",
+  "summary": "Форвард « Краснодара » Джон Кордоба приехал в родной город в Колумбии, чтобы раздать детям подарки на рождество. Среди подарков жителям Истмины были преимущественно велосипеды. «Самое прекрасное – видеть радость на лицах детей и понимать, что даже небольшой подарок может скрасить им день и, возможно, все Рождество», – приводит слова Кордобы пресс-служба клуба.",
+  "image": "",
+  "link": "https://www.sports.ru/football/1117511007-kordoba-razdal-podarki-detyam-v-rodnom-gorode-samoe-priyatnoe-videt-ix.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "9256b6566d9b0c00",
+  "roots": [
+   "вело",
+   "горо",
+   "детя",
+   "корд",
+   "пода",
+   "родн",
+   "футб"
+  ],
+  "queued_at": "2026-12-26T20:31:38+00:00",
+  "checked": true,
+  "joy": 9
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-27/tree-change-flower-farm-mirboo-south-gippsland/107488308",
+  "title": "Upcycling to slow down at tree changer's South Gippsland farm",
+  "title_ru": "Фермер создала бизнес из переработанных материалов",
+  "post": "Наташа Вуд превратила свою ферму в Южном Гиппсленде в уникальное пространство, используя почти исключительно переработанные материалы. На участке она развивает цветочный бизнес, проводит мероприятия и принимает гостей.",
+  "summary": "Living her best, low-cost, luscious life, tree changer Natasha Wood is creating an organic flower farm, events and accommodation business almost entirely from recycled, upcycled and repurposed materials.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/2ce68ff9ac098d25193fd09650a3e80d?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=78&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-27/tree-change-flower-farm-mirboo-south-gippsland/107488308",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "bb23c6017ec7c718",
+  "roots": [
+   "бизн",
+   "мате",
+   "пере",
+   "созд",
+   "ферм"
+  ],
+  "queued_at": "2026-12-26T20:31:38+00:00",
+  "checked": true,
+  "joy": 8
  }
 ]
