@@ -445,31 +445,6 @@
   "joy": 9
  },
  {
-  "id": "news717162841",
-  "title": "Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach",
-  "title_ru": "Новый метод борьбы с раком через наночастицы внутри опухоли",
-  "post": "Ученые разработали метод, позволяющий создавать наночастицы прямо внутри опухолевых клеток. Это запускает процесс их самоуничтожения и активирует иммунную систему для борьбы с болезнью.",
-  "summary": "Scientists have recently developed a strategy to build functional nanoparticles directly inside tumor cell mitochondria, triggering pyroptosis and activating long-lasting antitumor immunity. The research, carried out by Professor Han Wei's team from the Hefei Institutes of Physical Science of the Chinese Academy of Sciences, in collaboration with Professor Yuan Yue from the University of Science and Technology of China, was published in Nature Nanotechnology on Dec. 2.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nanoparticles-trigger.jpg",
-  "link": "https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "db85b93166bcd33b",
-  "roots": [
-   "борь",
-   "внут",
-   "мето",
-   "нано",
-   "опух",
-   "рако"
-  ],
-  "queued_at": "2026-12-23T01:01:57+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "news717244854",
   "title": "Manufactured sponge traps microplastics and uses sunlight to clean them for recycling",
   "title_ru": "Создана губка, очищающая воду от микропластика",
@@ -1325,32 +1300,6 @@
   "queued_at": "2026-12-25T12:16:16+00:00",
   "checked": true,
   "joy": 9
- },
- {
-  "id": "https://news.mongabay.com/?post_type=short-article&p=340552",
-  "title": "Congo’s endangered gorillas get a ray of hope",
-  "title_ru": "Редкая горилла вернулась в дикую природу после спасения",
-  "post": "Маленькая горилла по имени Лулингу, которую в детстве разлучили с семьей, вернулась в дикую природу. После долгого периода реабилитации её успешно приняли в группу сородичей в национальном парке Вирунга в ДР Конго.",
-  "summary": "Lulingu was just 18 months old when she was taken from her family and sold into the illegal wildlife trade. After being rescued and rehabilitated, she was finally released into a small population of Grauer’s gorillas in Virunga National Park in Democratic Republic of Congo. Now successfully integrated into the group, Lulingu has given birth […]",
-  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/25092114/Mongabay_Thumbnail_Gorilas_Featured-338x512.jpg",
-  "link": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
-  "source": "Mongabay",
-  "lang": "en",
-  "category": "животные",
-  "score": 10.0,
-  "fingerprint": "4701896c6568f0d4",
-  "roots": [
-   "верн",
-   "гори",
-   "дику",
-   "посл",
-   "прир",
-   "редк",
-   "спас"
-  ],
-  "queued_at": "2026-12-25T12:46:21+00:00",
-  "checked": true,
-  "joy": 10
  },
  {
   "id": "https://nplus1.ru/news/2026/12/25/semaglutide-cerebrospinal-fluid",
