@@ -27,31 +27,6 @@
   "joy": 9
  },
  {
-  "id": "https://nplus1.ru/news/2026/12/23/anito-cel-go",
-  "title": "FDA одобрило CAR-T-терапию нового поколения при множественной миеломе",
-  "title_ru": "Одобрена новая CAR-T-терапия для лечения множественной миеломы",
-  "post": "Новый метод CAR-T-терапии прошел одобрение регулятора для борьбы с множественной миеломой. Это достижение открывает дополнительные возможности для лечения пациентов с этим сложным онкологическим диагнозом.",
-  "summary": "FDA одобрило CAR-T-терапию нового поколения при множественной миеломе",
-  "image": "https://minio.nplus1.ru/app-images/media-revisions/1167624/8a1b4313-8c03-4140-abc8-58d200d8f1cf/6b2ad005c4921_cover-share.png",
-  "link": "https://nplus1.ru/news/2026/12/23/anito-cel-go",
-  "source": "N+1",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "97cbc0c85c58fd80",
-  "roots": [
-   "лече",
-   "миел",
-   "множ",
-   "нова",
-   "одоб",
-   "тера"
-  ],
-  "queued_at": "2026-12-23T06:01:42+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "1cb5389303c3857d9df59ad313d13756",
   "title": "Claude придумала бургер, который не разваливается",
   "title_ru": "ИИ нашел способ сделать идеальный бургер",
@@ -120,31 +95,6 @@
   "queued_at": "2026-12-24T06:16:13+00:00",
   "checked": true,
   "joy": 8
- },
- {
-  "id": "news717246661",
-  "title": "Enabling heart repair with self-amplifying RNA",
-  "title_ru": "Ученые нашли способ восстанавливать сердце после инфаркта",
-  "post": "Новый метод с использованием самоамплифицирующейся РНК помогает восстанавливать поврежденные ткани сердца после инфаркта. Технология направлена на предотвращение сердечной недостаточности, позволяя сердцу регенерировать вместо образования рубцов.",
-  "summary": "Heart attacks remain a leading cause of heart failure worldwide. Although treatments can restore blood flow during the acute phase of a myocardial infarction, many patients experience progressive loss of heart function as damaged tissue is replaced by scar tissue. New regenerative approaches are therefore needed to preserve heart muscle and support recovery.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/enabling-heart-repair.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-enabling-heart-amplifying-rna.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 9.0,
-  "fingerprint": "0e451f0b8ca27e3e",
-  "roots": [
-   "восс",
-   "инфа",
-   "нашл",
-   "посл",
-   "серд",
-   "спос"
-  ],
-  "queued_at": "2026-12-23T23:31:34+00:00",
-  "checked": true,
-  "joy": 9
  },
  {
   "id": "news717262501",
@@ -1626,31 +1576,6 @@
   "joy": 9
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/meet-matteo-paz-california-teenager-who-used-ai-to-sift-through-200-billion-entries-of-nasa-data-and-flagged-1-5-million-potential-new-space-objects-his-discovery-won-him-a-250000-science-prize-and-took-him-to-mit/articleshow/137008536.cms",
-  "title": "California teen used AI to flag 1.5m possible new space objects, wins $250k",
-  "title_ru": "Подросток из Калифорнии нашел 1,5 млн космических объектов с помощью ИИ",
-  "post": "Калифорнийский школьник использовал искусственный интеллект для анализа данных и обнаружил 1,5 миллиона потенциальных космических объектов. За свое открытие подросток получил награду в 250 тысяч долларов.",
-  "summary": "",
-  "image": "https://static.toiimg.com/photo/msid-137008628,imgsize-597522.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/meet-matteo-paz-california-teenager-who-used-ai-to-sift-through-200-billion-entries-of-nasa-data-and-flagged-1-5-million-potential-new-space-objects-his-discovery-won-him-a-250000-science-prize-and-took-him-to-mit/articleshow/137008536.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "космос",
-  "score": 9.0,
-  "fingerprint": "cc336b1e7b2ed2ec",
-  "roots": [
-   "кали",
-   "косм",
-   "наше",
-   "объе",
-   "подр",
-   "помо"
-  ],
-  "queued_at": "2026-12-25T19:46:11+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://tass.ru/obschestvo/28455273",
   "title": "В Северной Осетии построили коттеджный поселок для семей сотрудников агропредприятия",
   "title_ru": "В Северной Осетии построили поселок для семей сотрудников агропредприятия",
@@ -1956,6 +1881,29 @@
    "тяже"
   ],
   "queued_at": "2026-12-26T05:46:14+00:00",
+  "checked": true,
+  "joy": 9
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/australia/a-64-year-old-australian-farmer-who-admits-he-is-not-a-strong-swimmer-has-become-the-first-person-to-swim-the-full-1650-km-of-the-darling-river-after-111-days-in-the-water-raising-a240000-for-two-sick-friends/articleshow/136994803.cms",
+  "title": "Australian farmer, 64, becomes first to swim 1,650km Darling River in 111 days",
+  "title_ru": "Австралиец проплыл 1650 км по реке ради поддержки друзей",
+  "post": "64-летний фермер Скотт Глэдман в одиночку проплыл 1650 километров по реке Дарлинг, чтобы поддержать друзей с тяжелыми диагнозами. На путь у него ушло 111 дней, а помогала ему команда единомышленников.",
+  "summary": "Scott Gladman swam the Darling River for 1,650 kilometres over 111 days to support friends Russ Wardle and Pat Russell. Wardle was diagnosed with Parkinson’s, while Russell had motor neurone disease. Though he said he was no expert swimmer, Gladman completed the expedition with help from his team. Finishing at Wentworth, he helped raise more than A$240,000 for their families and build awareness of both illnesses.",
+  "image": "https://static.toiimg.com/photo/msid-136995347,imgsize-80522.cms",
+  "link": "https://timesofindia.indiatimes.com/world/australia/a-64-year-old-australian-farmer-who-admits-he-is-not-a-strong-swimmer-has-become-the-first-person-to-swim-the-full-1650-km-of-the-darling-river-after-111-days-in-the-water-raising-a240000-for-two-sick-friends/articleshow/136994803.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "спорт",
+  "score": 9.0,
+  "fingerprint": "3109bc5e1e511e20",
+  "roots": [
+   "авст",
+   "друз",
+   "подд",
+   "проп"
+  ],
+  "queued_at": "2026-12-26T06:16:14+00:00",
   "checked": true,
   "joy": 9
  }
