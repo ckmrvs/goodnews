@@ -1,32 +1,5 @@
 [
  {
-  "id": "https://tass.ru/obschestvo/28448749",
-  "title": "В Приамурье для выпуска в дикую природу вырастили девять редких журавлей",
-  "title_ru": "В Приамурье подготовили к жизни в дикой природе девять редких журавлей",
-  "post": "Шесть птенцов выросли под присмотром родителей, еще троих выходили специалисты ручным методом. Все птицы готовы к выпуску в естественную среду обитания.",
-  "summary": "Родительским методом - то есть самими птицами - выращено шесть птенцов, а полувольным ручным методом, с помощью специалистов - три",
-  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261224/9673865.jpg",
-  "link": "https://tass.ru/obschestvo/28448749",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "животные",
-  "score": 9.0,
-  "fingerprint": "0cbf97f5f3aa1c19",
-  "roots": [
-   "девя",
-   "дико",
-   "жизн",
-   "жура",
-   "подг",
-   "приа",
-   "прир",
-   "редк"
-  ],
-  "queued_at": "2026-12-24T02:02:03+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "1cb5389303c3857d9df59ad313d13756",
   "title": "Claude придумала бургер, который не разваливается",
   "title_ru": "ИИ нашел способ сделать идеальный бургер",
@@ -220,32 +193,6 @@
    "сред"
   ],
   "queued_at": "2026-12-23T18:01:51+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
-  "id": "news717246723",
-  "title": "Secreted protein biomarkers enable early, noninvasive monitoring of dopaminergic differentiation",
-  "title_ru": "Ученые нашли способ отслеживать состояние нейронов при болезни Паркинсона",
-  "post": "Исследователи выявили специфические белковые маркеры, позволяющие оценивать качество дифференцировки клеток без проведения инвазивных процедур.",
-  "summary": "Parkinson's disease is caused by the progressive loss of dopaminergic neurons in the midbrain substantia nigra, leading to motor symptoms such as tremors and slowed movement. While recent clinical trials using midbrain dopaminergic (mDA) progenitor cells derived from human embryonic stem cells (hESCs) and induced pluripotent stem cells (iPSCs) have shown encouraging cell survival and safety profiles, differentiation efficiency varies considerably across cell lines and experimental batches.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/secreted-protein-bioma.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-secreted-protein-biomarkers-enable-early.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "2d1f884be4842322",
-  "roots": [
-   "боле",
-   "нашл",
-   "нейр",
-   "отсл",
-   "парк",
-   "сост",
-   "спос"
-  ],
-  "queued_at": "2026-12-23T17:16:46+00:00",
   "checked": true,
   "joy": 7
  },
@@ -1763,6 +1710,31 @@
    "скач"
   ],
   "queued_at": "2026-12-26T16:32:43+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/26/v-moskve-prigotovili-olivie-vesom-bolee-500-kilogrammov/",
+  "title": "В Москве приготовили оливье весом более 500 килограммов",
+  "title_ru": "В Москве приготовили оливье весом более 500 килограммов",
+  "post": "Блюдо стало одним из главных угощений на столичных новогодних площадках.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/26/19/20261226195301275/pic_f6987538c319703b30927e141fa6820a.jpg",
+  "link": "https://lenta.ru/news/2026/12/26/v-moskve-prigotovili-olivie-vesom-bolee-500-kilogrammov/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "a9cd1909ab2be9b0",
+  "roots": [
+   "боле",
+   "весо",
+   "кило",
+   "моск",
+   "олив",
+   "приг"
+  ],
+  "queued_at": "2026-12-26T17:32:16+00:00",
   "checked": true,
   "joy": 8
  }
