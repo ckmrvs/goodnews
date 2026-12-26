@@ -6991,7 +6991,34 @@
   "3219f09a927188da5c162f4bd575a585",
   "https://tass.ru/mezhdunarodnaya-panorama/28455347",
   "https://lenta.ru/news/2026/12/25/evropeyskaya-stantsiya-uletit-k-asteroidu-benguella/",
-  "7b83fc9450f8f17406e8a33bec88ff29"
+  "7b83fc9450f8f17406e8a33bec88ff29",
+  "https://lenta.ru/news/2026/12/26/long-v-afrike-desyatki-chelovek-umerli-ot-neizvestnoy-bolezni-vozbuditel-ne-ustanovlen-a-tochnoe-chislo-zhertv-do-sih-por-ne-podschitano/",
+  "https://www.abc.net.au/news/2026-12-26/nfl-player-zaire-franklin-says-family-receiving-death-threat/107537694",
+  "https://www.sports.ru/basketball/1117480415-orlando-toronto-vo-skolko-i-gde-smotret-translyacziyu-matcha-nba-2026-.html",
+  "https://timesofindia.indiatimes.com/world/us/a-new-jersey-daughter-used-180000-of-her-mothers-money-to-buy-a-retirement-townhouse-but-put-the-title-in-her-own-name-judges-have-upheld-an-order-to-sell-it-for-the-benefit-of-four-granddaughters/articleshow/137009470.cms",
+  "https://tass.ru/politika/28455383",
+  "https://www.aljazeera.com/?t=1798237758",
+  "https://lenta.ru/news/2026/12/26/v-gosdume-nazvali-otvetstvennogo-za-zamenu-trub-v-domah/",
+  "https://www.abc.net.au/news/2026-12-26/manning-park-trail-runners-criticised-over-environmental-impact/107533564",
+  "https://timesofindia.indiatimes.com/world/canada/an-indian-origin-man-in-toronto-struggled-to-pay-his-familys-bills-in-india-aditya-mhatre-co-founded-an-app-that-now-has-nearly-150000-customers-and-has-taken-its-first-step-towards-becoming-a-canadian-bank/articleshow/137038364.cms",
+  "https://tass.ru/obschestvo/28455387",
+  "https://www.aljazeera.com/?t=1798241232",
+  "https://lenta.ru/news/2026/12/25/robot-pylesos-stal-prichinoy-politseyskoy-operatsii-v-germanii/",
+  "https://www.abc.net.au/news/2026-12-26/sam-isaacs-ss-georgette-wreck-margaret-river-wa/107491538",
+  "https://timesofindia.indiatimes.com/life-style/parenting/moments/parenting-coach-shares-4-habits-every-parent-of-children-aged-7-12-should-follow-for-better-academic-and-sports-performance-they-need-more-than-tuition-to-perform-better/articleshow/137013846.cms",
+  "https://tass.ru/ekonomika/28455389",
+  "https://lenta.ru/news/2026/12/25/posledyat/",
+  "https://timesofindia.indiatimes.com/science/wildlife/wildlife-photographer-took-more-than-1000-pictures-of-christmas-islands-critically-endangered-flying-foxes-a-rare-image-finally-revealed-a-mother-carrying-her-newborn-pup-mid-flight/articleshow/137035079.cms",
+  "https://tass.ru/armiya-i-opk/28455381",
+  "https://lenta.ru/news/2026/12/25/v-belorussii-opravdali-prazdnichnuyu-krovavuyu-myasorubku/",
+  "https://tass.ru/obschestvo/28455379",
+  "https://lenta.ru/news/2026/12/25/kartunkova/",
+  "https://tass.ru/kultura/28455341",
+  "https://lenta.ru/news/2026/12/25/naselenie-ukrainy-za-polgoda-sokratilos-na-milliony-chelovek/",
+  "https://tass.ru/proisshestviya/28455343",
+  "https://lenta.ru/news/2026/12/25/v-lenoblasti-zayavili-ob-usilenii-sistem-pvo-na-osnove-dannyh-o-marshrutah-ukrainskih-dronov/",
+  "https://tass.ru/proisshestviya/28455339",
+  "https://lenta.ru/news/2026/12/25/v-rossii-prishli-k-odnomu-vyvodu-posle-narusheniy-peremiriya-so-storony-ukrainy/"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -7405,7 +7432,8 @@
   "e0f05246515af48a",
   "ee96cf1febbf7fd2",
   "5b21334454139864",
-  "65446736f2d4d32c"
+  "65446736f2d4d32c",
+  "7b3f44a71a9f5eda"
  ],
  "published": [
   {
@@ -10543,6 +10571,15 @@
    "score": 10.0,
    "category": "дети",
    "at": "2026-12-25T23:46:22+00:00"
+  },
+  {
+   "title": "Российские ученые научили ИИ отличать факты от предположений",
+   "post": "Российские исследователи создали систему, которая проверяет логику нейросетей при многошаговых рассуждениях. Разработка помогает вовремя заметить, когда модель начинает выдавать домыслы за достоверные факты.",
+   "link": "https://naked-science.ru/article/column/predpolozhenie-za-fakt",
+   "source": "Naked Science",
+   "score": 7.0,
+   "category": "наука",
+   "at": "2026-12-26T00:16:19+00:00"
   }
  ],
  "published_roots": [
@@ -13891,9 +13928,15 @@
    "подр",
    "проп",
    "реги"
+  ],
+  [
+   "науч",
+   "отли",
+   "пред",
+   "факт"
   ]
  ],
- "last_category": "дети",
+ "last_category": "наука",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T20:16:20+00:00",
@@ -13903,27 +13946,27 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-25T23:46:13+00:00",
-  "Лента.ру": "2026-12-25T23:46:13+00:00",
+  "ТАСС": "2026-12-26T00:16:14+00:00",
+  "Лента.ру": "2026-12-26T00:16:14+00:00",
   "Hi-Tech Mail": "2026-12-25T23:46:13+00:00",
-  "Спортс.ру": "2026-12-25T23:46:13+00:00",
+  "Спортс.ру": "2026-12-26T00:16:14+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-25T22:16:21+00:00",
-  "Times of India": "2026-12-25T23:16:22+00:00",
+  "Times of India": "2026-12-26T00:16:14+00:00",
   "Phys.org": "2026-12-25T20:46:19+00:00",
   "Medical Xpress": "2026-12-25T18:46:14+00:00",
   "Naked Science": "2026-12-25T15:16:23+00:00",
   "Good News Network": "2026-12-25T19:16:12+00:00",
   "BBC": "2026-12-25T21:46:11+00:00",
   "BBC Наука": "2026-12-25T13:46:57+00:00",
-  "Al Jazeera": "2026-12-25T23:46:13+00:00",
+  "Al Jazeera": "2026-12-26T00:16:14+00:00",
   "Deutsche Welle": "2026-12-25T22:16:21+00:00",
   "BBC Sport": "2026-12-25T23:16:22+00:00",
   "N+1": "2026-12-25T17:31:33+00:00",
   "CBC": "2026-12-25T15:16:23+00:00",
-  "ABC Australia": "2026-12-25T23:46:13+00:00",
+  "ABC Australia": "2026-12-26T00:16:14+00:00",
   "The Japan Times": "2026-12-25T23:16:22+00:00",
   "Africanews": "2026-12-25T20:46:19+00:00",
   "Science Daily": "2026-12-25T15:46:34+00:00",
@@ -14498,6 +14541,31 @@
    "Science Daily": {
     "seen": 2,
     "good": 2
+   }
+  },
+  "2026-12-26": {
+   "Спортс.ру": {
+    "seen": 1
+   },
+   "Times of India": {
+    "seen": 4,
+    "good": 2
+   },
+   "ТАСС": {
+    "seen": 8,
+    "good": 1
+   },
+   "Al Jazeera": {
+    "seen": 2
+   },
+   "Лента.ру": {
+    "seen": 8
+   },
+   "ABC Australia": {
+    "seen": 2
+   },
+   "Naked Science": {
+    "posted": 1
    }
   }
  },

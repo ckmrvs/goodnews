@@ -76,31 +76,6 @@
   "joy": 8
  },
  {
-  "id": "news717166381",
-  "title": "Blocking amino acid breakdown in pancreatic cancer cell nuclei could help slow tumor growth",
-  "title_ru": "Ученые нашли способ замедлить рост опухолей поджелудочной железы",
-  "post": "Ученые обнаружили, как клетки рака поджелудочной железы используют питательные вещества для выживания. Блокировка этого механизма может стать ключом к созданию новых эффективных лекарств.",
-  "summary": "New research from Temple University reveals how pancreatic cancer cells repurpose nutrients to fuel their growth, opening the door to treatments that could selectively disrupt this process. Like healthy cells, cancer cells rely on nutrients to survive. But pancreatic cancer cells use some of the same machinery that healthy cells use to produce energy for a different purpose: altering gene activity to fuel their own growth.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2014/pancreaticca.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-blocking-amino-acid-breakdown-pancreatic.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "916c71a1a8c9b724",
-  "roots": [
-   "желе",
-   "заме",
-   "нашл",
-   "опух",
-   "подж",
-   "спос"
-  ],
-  "queued_at": "2026-12-22T23:59:16+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "1cb5389303c3857d9df59ad313d13756",
   "title": "Claude придумала бургер, который не разваливается",
   "title_ru": "ИИ нашел способ сделать идеальный бургер",
@@ -491,30 +466,6 @@
    "рако"
   ],
   "queued_at": "2026-12-23T01:01:57+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
-  "id": "https://www.abc.net.au/news/2026-12-23/meet-the-givers-who-love-helping-others/107526816",
-  "title": "Meet the 'givers' who share how helping others helps them",
-  "title_ru": "Как помощь другим делает людей счастливее",
-  "post": "Исследование подтвердило, что помощь другим — от заготовки дров до ухода за животными — приносит огромную пользу и самим добровольцам, улучшая их эмоциональное состояние.",
-  "summary": "Whether it's helping to chop firewood, caring for wildlife, or volunteering with a food relief charity, the benefits of helping others are wide-reaching.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/9d1c9e9ce5969e1bbe01d57f03152c72?impolicy=wcms_crop_resize&cropH=2490&cropW=4427&xPos=1049&yPos=804&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2026-12-23/meet-the-givers-who-love-helping-others/107526816",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "0c8f62ed9ab79bce",
-  "roots": [
-   "дела",
-   "друг",
-   "люде",
-   "помо",
-   "счас"
-  ],
-  "queued_at": "2026-12-22T23:59:16+00:00",
   "checked": true,
   "joy": 8
  },
@@ -1326,29 +1277,6 @@
   "queued_at": "2026-12-25T08:47:08+00:00",
   "checked": true,
   "joy": 8
- },
- {
-  "id": "https://naked-science.ru/?p=1237140",
-  "title": "Исследователи из России научились выявлять, когда нейросеть выдает предположение за факт",
-  "title_ru": "Российские ученые научили ИИ отличать факты от предположений",
-  "post": "Российские исследователи создали систему, которая проверяет логику нейросетей при многошаговых рассуждениях. Разработка помогает вовремя заметить, когда модель начинает выдавать домыслы за достоверные факты.",
-  "summary": "Ученые из лаборатории МФТИ и университета Иннополис разработали систему MetaPCR-LLM. Она проверяет, вправе ли языковая модель опереться на предыдущий вывод, когда делает следующий, при многошаговом рассуждении. Это помогает заметить, например, когда предположение в ответе нейросети превращается в установленный факт.",
-  "image": "https://naked-science.ru/wp-content/uploads/2026/12/Risunok-2-1.jpg",
-  "link": "https://naked-science.ru/article/column/predpolozhenie-za-fakt",
-  "source": "Naked Science",
-  "lang": "ru",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "7b3f44a71a9f5eda",
-  "roots": [
-   "науч",
-   "отли",
-   "пред",
-   "факт"
-  ],
-  "queued_at": "2026-12-25T08:47:08+00:00",
-  "checked": true,
-  "joy": 7
  },
  {
   "id": "0b0b089d84350c852a2b2760f1874fad",
