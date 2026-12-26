@@ -1573,32 +1573,6 @@
   "joy": 8
  },
  {
-  "id": "https://naked-science.ru/?p=1237294",
-  "title": "Биологи выяснили, чем самцы саламандр, охраняющие икру, отличаются от тех, кто ее съедает",
-  "title_ru": "Ученые нашли гормональное различие между заботливыми и агрессивными отцами-саламандрами",
-  "post": "Биологи выяснили, почему одни самцы гигантских саламандр заботятся о потомстве, а другие съедают кладку. Оказалось, что у ответственных отцов уровень определенного полового гормона в организме в полтора раза выше.",
-  "summary": "У гигантских саламандр на востоке США одни отцы охраняют икру до появления личинок, а другие съедают всю кладку. Разницу между ними биологи заметили еще в начале гнездования. У самцов, которые впоследствии уберегли потомство, уровень одного из половых гормонов был в среднем в полтора раза выше.",
-  "image": "https://naked-science.ru/wp-content/uploads/2026/12/hellbender-nest.jpg",
-  "link": "https://naked-science.ru/article/biology/hellbender-nest",
-  "source": "Naked Science",
-  "lang": "ru",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "546165e4475aaf52",
-  "roots": [
-   "агре",
-   "горм",
-   "забо",
-   "нашл",
-   "отца",
-   "разл",
-   "сала"
-  ],
-  "queued_at": "2026-12-26T11:47:02+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/us/in-1955-a-kentucky-man-photographed-wyomings-jackson-hole-while-working-on-its-roads-and-later-became-a-doctor-decades-later-his-granddaughter-found-the-slides-in-storage-and-they-are-now-in-a-museum/articleshow/137054449.cms",
   "title": "Kentucky man's 1955 Jackson Hole photos found by granddaughter, now in museum",
   "title_ru": "Найденные внучкой архивные фото 1955 года передали в музей",
@@ -1741,6 +1715,79 @@
    "помо"
   ],
   "queued_at": "2026-12-26T16:02:27+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245368",
+  "title": "He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion",
+  "title_ru": "Победитель лотереи стал чемпионом мира по бильярду",
+  "post": "Нил Джонс, бывший рабочий, когда-то выигравший в лотерею, стал чемпионом мира по блэкболу. Спустя годы после покупки бильярдного стола на призовые деньги, 62-летний спортсмен одержал победу в финале WPA в Южной Африке.",
+  "summary": "A lucky lotto winner who bought a billiard table with his winnings is celebrating again—after becoming a world champion in the sport. Neil Jones won the WPA Blackball World Finals in South Africa on October 28. The 62-year-old former tradesman had less than $20 in his pocket when he and partner won 2.4 million in […] The post He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "спорт",
+  "score": 9.0,
+  "fingerprint": "bf55b094c0348fd5",
+  "roots": [
+   "биль",
+   "лоте",
+   "побе",
+   "чемп"
+  ],
+  "queued_at": "2026-12-26T16:32:43+00:00",
+  "checked": true,
+  "joy": 9
+ },
+ {
+  "id": "https://tass.ru/sport/28456437",
+  "title": "В Калмыкии открыли круглогодичный бесплатный беговой центр",
+  "title_ru": "В Калмыкии открыли бесплатный круглогодичный беговой центр",
+  "post": "Спортсмены могут тренироваться как в помещении, так и на свежем воздухе в любое время года.",
+  "summary": "Заниматься можно будет и в помещении, и на улице",
+  "image": "",
+  "link": "https://tass.ru/sport/28456437",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "407d7f4c7798b591",
+  "roots": [
+   "бего",
+   "бесп",
+   "калм",
+   "круг",
+   "откр",
+   "цент"
+  ],
+  "queued_at": "2026-12-26T16:32:43+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo#1",
+  "title": "Lulamba becomes joint-youngest King George winner",
+  "title_ru": "Пятилетний конь стал самым молодым победителем престижной скачки",
+  "post": "Пятилетний скакун Луламба одержал победу в престижной гонке King George VI Chase. Он стал самым молодым победителем этого турнира за последние 76 лет, показав впечатляющий результат на дистанции.",
+  "summary": "Five-year-old Lulamba surges to a spectacular victory to become the youngest horse in 76 years to win the King George VI Chase.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b3/live/d87ee1d0-0142-11f2-a84a-8b8cbb0ee789.jpg",
+  "link": "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "lang": "en",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "d95e9c8658ab25c5",
+  "roots": [
+   "моло",
+   "побе",
+   "прес",
+   "пяти",
+   "самы",
+   "скач"
+  ],
+  "queued_at": "2026-12-26T16:32:43+00:00",
   "checked": true,
   "joy": 8
  }
