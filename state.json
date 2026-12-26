@@ -7459,7 +7459,34 @@
   "https://www.sports.ru/football/1117507147-efremov-posovetoval-kislyaku-rassmotret-pereezd-v-turcziyu-mozhet-zast.html",
   "https://timesofindia.indiatimes.com/world/uk/relatives-of-an-elderly-owner-asked-a-valuer-to-look-over-a-terraced-house-in-wales-in-an-ordinary-plastic-box-he-found-gold-coins-that-have-now-sold-at-auction-for-69340-money-that-will-help-pay-for-the-owners-care/articleshow/136994795.cms",
   "https://tass.ru/proisshestviya/28455909",
-  "https://lenta.ru/news/2026/12/26/kuba-nachala-podgotovku-k-vtorzheniyu-ssha/"
+  "https://lenta.ru/news/2026/12/26/kuba-nachala-podgotovku-k-vtorzheniyu-ssha/",
+  "https://tass.ru/armiya-i-opk/28455951",
+  "https://tass.ru/proisshestviya/28455931",
+  "https://www.sports.ru/figure-skating/1117507083-u-akrobata-upavshego-v-shou-navki-diagnostirovali-perelomy-i-cherepno-.html",
+  "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o#0",
+  "9.7472122",
+  "https://tass.ru/kultura/28455289",
+  "https://timesofindia.indiatimes.com/city/kolkata/she-wants-to-become-a-surrogate-for-her-younger-sister-but-is-4-years-over-the-age-limit-now-she-has-approached-calcutta-high-court/articleshow/137056803.cms",
+  "https://www.aljazeera.com/?t=1798274272",
+  "https://www.sports.ru/hockey/1117507160-kubok-shpenlera-langnau-sygraet-s-mangejmom-frelunda-vstretitsya-so-sb.html",
+  "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o#1",
+  "https://tass.ru/proisshestviya/28455967",
+  "https://timesofindia.indiatimes.com/sports/cricket/news/virat-kohli-should-be-given-the-opportunity-to-reach-100-tons-even-beyond-the-world-cup-former-india-cricketer-makes-honest-admission/articleshow/137056501.cms",
+  "https://www.sports.ru/basketball/1117507223-premer-liga-zhenshhiny-mba-primet-vladimirskix-lvicz.html",
+  "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo#2",
+  "https://tass.ru/obschestvo/28455959",
+  "https://timesofindia.indiatimes.com/world/rest-of-world/nigerian-billionaire-adebayo-ogunlesi-is-still-searching-for-the-harvard-employee-who-accepted-his-late-application-50-years-ago-he-went-on-to-build-a-billion-dollar-career-and-co-found-a-firm-bought-for-12-5-billion/articleshow/137054214.cms",
+  "https://www.sports.ru/football/1117507180-rasskazov-o-lego-sovershil-rokovuyu-oshibku-vybral-zvezdnye-vojny-mozh.html",
+  "https://tass.ru/obschestvo/28455983",
+  "https://timesofindia.indiatimes.com/city/chennai/american-national-escapes-from-police-custody-near-ulundurpet/articleshow/137056228.cms",
+  "https://www.sports.ru/football/1117507234-malijskij-forvard-torpedo-kamara-mne-ochen-nravitsya-russkaya-eda-osob.html",
+  "https://tass.ru/politika/28455995",
+  "https://timesofindia.indiatimes.com/sports/cricket/news/may-you-score-at-least-78-why-javed-akhtar-wants-smriti-mandhana-to-achieve-this-special-feat-against-south-africa/articleshow/137055872.cms",
+  "https://www.sports.ru/boxing/1117507225-belgarui-soglasilsya-na-boj-s-susurkaevym-pussikaev-tolko-ne-ubegaj-31.html",
+  "https://tass.ru/obschestvo/28455987",
+  "https://www.sports.ru/hockey/1117507219-rotenbergu-predlagali-vernutsya-na-post-genmenedzhera-ska-zayavil-shev.html",
+  "https://tass.ru/mezhdunarodnaya-panorama/28455975",
+  "https://www.sports.ru/basketball/1117507174-winline-basket-cup-lokomotiv-kuban-sygraet-s-uralmashem.html"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -7890,7 +7917,8 @@
   "840b893f2bfc6ba1",
   "008af441239902d9",
   "79c446e352192761",
-  "45d5019afb8b2c52"
+  "45d5019afb8b2c52",
+  "fe65687d0d8eee92"
  ],
  "published": [
   {
@@ -11181,6 +11209,15 @@
    "score": 7.0,
    "category": "наука",
    "at": "2026-12-26T08:47:09+00:00"
+  },
+  {
+   "title": "На Херсонщину доставили новогодние подарки из КБР",
+   "post": "Более четырех тысяч новогодних подарков отправили из Кабардино-Балкарии в Скадовский и Голопристанский округа. Наборы подготовили для местных детей, чтобы порадовать их к праздникам.",
+   "link": "https://tass.ru/obschestvo/28455983",
+   "source": "ТАСС",
+   "score": 9.0,
+   "category": "общество",
+   "at": "2026-12-26T09:17:49+00:00"
   }
  ],
  "published_roots": [
@@ -14655,9 +14692,15 @@
    "нашл",
    "пеще",
    "пуст"
+  ],
+  [
+   "дост",
+   "ново",
+   "пода",
+   "херс"
   ]
  ],
- "last_category": "наука",
+ "last_category": "общество",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T20:16:20+00:00",
@@ -14667,26 +14710,26 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-26T08:47:00+00:00",
+  "ТАСС": "2026-12-26T09:17:46+00:00",
   "Лента.ру": "2026-12-26T08:47:00+00:00",
   "Hi-Tech Mail": "2026-12-26T01:16:13+00:00",
-  "Спортс.ру": "2026-12-26T08:47:00+00:00",
+  "Спортс.ру": "2026-12-26T09:17:46+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-26T06:16:14+00:00",
-  "Times of India": "2026-12-26T08:47:00+00:00",
+  "Times of India": "2026-12-26T09:17:46+00:00",
   "Phys.org": "2026-12-25T20:46:19+00:00",
   "Medical Xpress": "2026-12-25T18:46:14+00:00",
   "Naked Science": "2026-12-26T08:47:00+00:00",
   "Good News Network": "2026-12-25T19:16:12+00:00",
   "BBC": "2026-12-26T08:47:00+00:00",
   "BBC Наука": "2026-12-25T13:46:57+00:00",
-  "Al Jazeera": "2026-12-26T08:47:00+00:00",
+  "Al Jazeera": "2026-12-26T09:17:46+00:00",
   "Deutsche Welle": "2026-12-26T07:46:54+00:00",
-  "BBC Sport": "2026-12-26T08:47:00+00:00",
+  "BBC Sport": "2026-12-26T09:17:46+00:00",
   "N+1": "2026-12-25T17:31:33+00:00",
-  "CBC": "2026-12-26T00:46:15+00:00",
+  "CBC": "2026-12-26T09:17:46+00:00",
   "ABC Australia": "2026-12-26T08:47:00+00:00",
   "The Japan Times": "2026-12-26T06:46:14+00:00",
   "Africanews": "2026-12-26T08:47:00+00:00",
@@ -15266,21 +15309,21 @@
   },
   "2026-12-26": {
    "Спортс.ру": {
-    "seen": 56,
+    "seen": 64,
     "good": 1,
     "posted": 1
    },
    "Times of India": {
-    "seen": 73,
+    "seen": 78,
     "good": 17
    },
    "ТАСС": {
-    "seen": 100,
-    "good": 6,
-    "posted": 2
+    "seen": 107,
+    "good": 8,
+    "posted": 3
    },
    "Al Jazeera": {
-    "seen": 26
+    "seen": 27
    },
    "Лента.ру": {
     "seen": 93,
@@ -15297,7 +15340,7 @@
     "good": 2
    },
    "CBC": {
-    "seen": 1
+    "seen": 2
    },
    "The Japan Times": {
     "seen": 14,
@@ -15330,7 +15373,7 @@
     "posted": 1
    },
    "BBC Sport": {
-    "seen": 17,
+    "seen": 20,
     "good": 1
    },
    "France 24": {
