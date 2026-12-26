@@ -122,32 +122,6 @@
   "joy": 8
  },
  {
-  "id": "news717171368",
-  "title": "Turning the body into its own drug factory: The rise of in vivo cell therapy",
-  "title_ru": "Новый метод превращает организм пациента в фабрику по производству лекарств",
-  "post": "Ученые разрабатывают метод терапии, при котором организм пациента сам начинает вырабатывать необходимые лекарства. Это избавляет от необходимости извлекать клетки для модификации в лаборатории, делая лечение более доступным и эффективным.",
-  "summary": "Rather than extract a patient's immune cells, re-engineer them in a special lab and infuse them back into the bloodstream, scientists are increasingly turning the human body into its own manufacturing plant.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/body-drug.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-body-drug-factory-vivo-cell.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "6ff151112129f57f",
-  "roots": [
-   "лека",
-   "мето",
-   "орга",
-   "паци",
-   "прев",
-   "прои",
-   "фабр"
-  ],
-  "queued_at": "2026-12-23T20:31:45+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://naked-science.ru/?p=1236878",
   "title": "Фотосинтез по всему миру ускорился на четверть",
   "title_ru": "Ученые выяснили, что фотосинтез на Земле ускорился на 25 процентов",
@@ -1392,33 +1366,6 @@
   "joy": 9
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/uk/relatives-of-an-elderly-owner-asked-a-valuer-to-look-over-a-terraced-house-in-wales-in-an-ordinary-plastic-box-he-found-gold-coins-that-have-now-sold-at-auction-for-69340-money-that-will-help-pay-for-the-owners-care/articleshow/136994795.cms",
-  "title": "Gold coins found in plastic box in Welsh home sell for £69,340 to fund care",
-  "title_ru": "Найденные в коробке золотые монеты помогут оплатить уход за пожилым человеком",
-  "post": "В Уэльсе в обычной пластиковой коробке нашли коллекцию золотых монет викторианской эпохи. Находка, обнаруженная при оценке дома, была продана на аукционе за 69 тысяч фунтов стерлингов, которые пойдут на оплату ухода за пожилым родственником.",
-  "summary": "A valuer assessing an elderly relative’s home in Mid Wales uncovered gold coins tucked inside an ordinary plastic box. The collection spanned Victorian-era pieces and modern Royal Mint coins, including several sovereigns. After attracting strong interest at a public auction, the coins sold for £69,340. The proceeds were expected to help the family cover care costs for the owner.",
-  "image": "https://static.toiimg.com/photo/msid-136995792,imgsize-76634.cms",
-  "link": "https://timesofindia.indiatimes.com/world/uk/relatives-of-an-elderly-owner-asked-a-valuer-to-look-over-a-terraced-house-in-wales-in-an-ordinary-plastic-box-he-found-gold-coins-that-have-now-sold-at-auction-for-69340-money-that-will-help-pay-for-the-owners-care/articleshow/136994795.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "68e70dac312d004f",
-  "roots": [
-   "золо",
-   "коро",
-   "моне",
-   "найд",
-   "опла",
-   "пожи",
-   "помо",
-   "чело"
-  ],
-  "queued_at": "2026-12-26T08:47:00+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://tass.ru/sport/28456161",
   "title": "Мирра Андреева вышла в финал выставочного турнира в Республике Корея",
   "title_ru": "Мирра Андреева вышла в финал выставочного турнира в Республике Корея",
@@ -1716,34 +1663,6 @@
   "joy": 9
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=245377",
-  "title": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
-  "title_ru": "Университет в Висконсине отменил плату за обучение для студентов из семей со средним доходом",
-  "post": "Программа Bucky’s Tuition Promise теперь охватывает студентов, чьи семьи зарабатывают до 100 тысяч долларов в год. С момента запуска инициатива уже помогла оплатить обучение более чем 8 тысячам учащихся университета в Мэдисоне.",
-  "summary": "The University of Wisconsin announced an expansion of its financial aid program to serve any students whose families earn $100,000 or less per year. Named after the university’s badger mascot, Bucky’s Tuition Promise has already covered tuition and fees for 8,462 Wisconsin students since it was founded in 2018 and is expanding to serve even […] The post Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "185cb3f1d4034655",
-  "roots": [
-   "виск",
-   "дохо",
-   "обуч",
-   "отме",
-   "плат",
-   "семе",
-   "сред",
-   "студ",
-   "унив"
-  ],
-  "queued_at": "2026-12-26T20:31:38+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://www.sports.ru/football/1117511007-kordoba-razdal-podarki-detyam-v-rodnom-gorode-samoe-priyatnoe-videt-ix.html",
   "title": "Кордоба раздал подарки детям в родном городе в Колумбии: «Самое приятное – видеть улыбки и понимать, что даже небольшой подарок скрасит им Рождество»",
   "title_ru": "Футболист Джон Кордоба подарил велосипеды детям в родном городе",
@@ -1790,6 +1709,58 @@
    "ферм"
   ],
   "queued_at": "2026-12-26T20:31:38+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/life-style/people/from-50-hour-workweeks-to-a-dream-bookstore-how-motherhood-inspired-a-woman-29-to-leave-her-corporate-job-and-invest-up-to-30000-in-a-shop-she-could-bring-her-daughter-to/articleshow/137016182.cms",
+  "title": "Motherhood inspired woman, 29, to quit corporate job and open a bookstore",
+  "title_ru": "Молодая мама оставила корпоративную карьеру ради открытия книжного магазина",
+  "post": "Лидия Дилворт решилась на открытие собственного книжного магазина после рождения дочери. На запуск проекта ушло несколько лет планирования и около 30 тысяч долларов, но теперь мечта молодой мамы стала реальностью.",
+  "summary": "Lydia Dilworth opened a bookstore in Weston, Missouri, in May 2025 after years of planning. She estimates startup costs reached $20,000 to $30,000, covering renovations, books, and initial business expenses. After her daughter’s birth, she balanced her corporate job, family care, and bookstore preparations before resigning in March 2025. The bookstore opened two months later and now exceeds monthly profit goals, although Dilworth earns less than before.",
+  "image": "https://static.toiimg.com/photo/msid-137016249,imgsize-141690.cms",
+  "link": "https://timesofindia.indiatimes.com/life-style/people/from-50-hour-workweeks-to-a-dream-bookstore-how-motherhood-inspired-a-woman-29-to-leave-her-corporate-job-and-invest-up-to-30000-in-a-shop-she-could-bring-her-daughter-to/articleshow/137016182.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "70cbf51255f9369b",
+  "roots": [
+   "карь",
+   "книж",
+   "корп",
+   "мага",
+   "моло",
+   "оста",
+   "откр"
+  ],
+  "queued_at": "2026-12-26T21:01:19+00:00",
+  "checked": true,
+  "joy": 9
+ },
+ {
+  "id": "https://www.sports.ru/hockey/1117510988-tretyak-pri-schete-55-zadal-vopros-v-chto-gde-kogda.html",
+  "title": "Третьяк при счете 5:5 задал вопрос на финале года в «Что? Где? Когда?» от телезрителей. Команда знатоков ответила правильно и выиграла – 6:5",
+  "title_ru": "Знатоки выиграли финал года в Что? Где? Когда? благодаря вопросу Третьяка",
+  "post": "В финале года телеигры Что? Где? Когда? знатоки успешно ответили на вопрос, заданный легендарным хоккеистом Владиславом Третьяком. Команда одержала победу со счетом 6:5.",
+  "summary": "Трехкратный олимпийский чемпион, президент ФХР Владислав Третьяк принял участие в финале года программы « Что? Где? Когда? » на Первом канале . Третьяк был среди телезрителей, задающих вопросы знатокам. За столом в финальной игре года играла команда Дарьи Любинской. В составе команды – Дмитрий Филиппов, Андрей Островский, Анастасия Шутова, Артемий Анцупов и Александр Мосягин и капитан Дарья Любинская. При счете 5:5 выпал вопрос Третьяка. В итоге команда знатоков ответила правильно и выиграла со счетом 6:5. Ведущий (Борис Крюк) : В хоккее после каждого периода команды меняются воротами, то есть команда играет первый и третий период на одних воротах, а второй – на других. Вы ведь играли, когда была еще одна смена ворот в третьем периоде. Напомните, как это происходило? Третьяк : Вратари ехали в одну и другую сторону. Ведущий : То есть проходило 10 минут, и они... Третьяк : Менялись. Потому что, вы знаете, раньше в хоккей играли на... Ведущий : Ту-ту-ту! Третьяк : Не буду (улыбается). Ведущий : Никто пока этого не знает. Итак, в конце 1970-х годов это правило отменили – смены ворот в третьем периоде. Хотя сейчас бывают редкие исключения. Внимание вопрос: зачем было нужно это правило и зачем его отменили? Ответ после обсуждения команды дал Андрей Островский : Мы считаем, что, поскольку раньше матчи проходили на открытом воздухе, на открытом катке, одна из команд могла каким-то образом получить несправедливое преимущество, если она больше времени играла на одной стороне катка. Чтобы обеспечить равные условия... Ведущий : А отменили почему? Андрей Островский : Потому что от матчей на открытых аренах перешли на современные площадки, которые не на открытом воздухе, а обычные стадионы, которые мы сейчас видим. Ведущий : На заре хоккея матчи проходили на открытом воздухе. Ветер, метель, солнце... Разные качества льда влияли на результат. Чтобы уравнять шансы, в середине третьего периода была дополнительная смена ворот. А в конце 1970-х матчи перенесли на крытые площадки, и правило отменили. За исключением очень редких встреч на открытом воздухе. Знатоки побеждают, счет – 6:5. Изображение: кадр из трансляции Первого канала",
+  "image": "",
+  "link": "https://www.sports.ru/hockey/1117510988-tretyak-pri-schete-55-zadal-vopros-v-chto-gde-kogda.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "культура",
+  "score": 8.0,
+  "fingerprint": "cf165f2118350ccb",
+  "roots": [
+   "благ",
+   "вопр",
+   "выиг",
+   "знат",
+   "когд",
+   "трет",
+   "фина"
+  ],
+  "queued_at": "2026-12-26T21:01:19+00:00",
   "checked": true,
   "joy": 8
  }
