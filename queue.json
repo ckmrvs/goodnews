@@ -52,30 +52,6 @@
   "joy": 8
  },
  {
-  "id": "https://tass.ru/nauka/28445053",
-  "title": "Разработан новый метод диагностики редкой болезни, грозящей бесплодием",
-  "title_ru": "Разработан новый метод диагностики редкой болезни",
-  "post": "Российские специалисты разработали высокоточный метод диагностики редкого генетического заболевания, которое может привести к бесплодию. Новый подход показал лучшие результаты, чем существующие мировые аналоги.",
-  "summary": "Подход Медико-генетического научного центра превзошел мировые аналоги, сообщили в Минобрнауки",
-  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261223/9669975.jpg",
-  "link": "https://tass.ru/nauka/28445053",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "846280acb72e4af4",
-  "roots": [
-   "боле",
-   "диаг",
-   "мето",
-   "разр",
-   "редк"
-  ],
-  "queued_at": "2026-12-23T05:31:39+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "1cb5389303c3857d9df59ad313d13756",
   "title": "Claude придумала бургер, который не разваливается",
   "title_ru": "ИИ нашел способ сделать идеальный бургер",
@@ -786,33 +762,6 @@
   "queued_at": "2026-12-24T17:46:13+00:00",
   "checked": true,
   "joy": 8
- },
- {
-  "id": "https://mymodernmet.com/?p=863783",
-  "title": "Adorable Video of Penguins Playing and Frolicking in Heavy Snowfall at a Pittsburgh Zoo",
-  "title_ru": "Пингвины из зоопарка Питтсбурга впервые за долгое время поиграли в снегу",
-  "post": "В январе 2026 года сотрудники зоопарка выпустили группу субантарктических пингвинов в свежий снег. Птицы активно бегали, скользили и преследовали друг друга, что попало на видео, ставшее вирусным.",
-  "summary": "Adorable Video of Penguins Playing and Frolicking in Heavy Snowfall at a Pittsburgh Zoo These gentoo penguins unleashed onto fresh snow can’t seem to get enough. A viral video from the Pittsburgh Zoo & Aquarium captured penguins waddling like it’s their first time seeing snow. Flapping, sliding, and chasing each other around, they’re capturing the hearts of everyone who watches. The video was first posted in January 2026 during […]",
-  "image": "",
-  "link": "https://mymodernmet.com/penguins-playing-in-the-snow/",
-  "source": "My Modern Met",
-  "lang": "en",
-  "category": "животные",
-  "score": 9.0,
-  "fingerprint": "01aa47a99d8432e0",
-  "roots": [
-   "впер",
-   "врем",
-   "долг",
-   "зооп",
-   "пинг",
-   "питт",
-   "поиг",
-   "снег"
-  ],
-  "queued_at": "2026-12-24T17:46:13+00:00",
-  "checked": true,
-  "joy": 9
  },
  {
   "id": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
@@ -1984,5 +1933,30 @@
   "queued_at": "2026-12-26T03:01:41+00:00",
   "checked": true,
   "joy": 10
+ },
+ {
+  "id": "https://www.sports.ru/basketball/1117506134-donte-divinchenczo-vernulsya-na-parket-rovno-cherez-8-mesyaczev-posle-.html",
+  "title": "Донте Дивинченцо вернулся на паркет ровно через 8 месяцев после разрыва ахилла, трибуны аплодировали ему стоя",
+  "title_ru": "Донте Дивинченцо вернулся в игру после тяжелой травмы",
+  "post": "Баскетболист вернулся на площадку спустя восемь месяцев после разрыва ахилла. Болельщики встретили игрока стоячими овациями во время рождественского матча, где он провел на паркете 24 минуты.",
+  "summary": "Спустя ровно 8 месяцев после разрыва ахилла защитник «Миннесоты» Донте Дивинченцо вернулся на паркет. Болельщики приветствовали баскетболиста на домашней рождественской игре против «Оклахомы», аплодируя стоя. Дивинченцо отыграл 24 минуты и набрал 13 очков и 3 передачи при 4 из 10 с игры, 4 из 9 из-за дуги и 1 из 2 с линии. «Вулвс» уступили «Тандер» со счетом 107:114.",
+  "image": "",
+  "link": "https://www.sports.ru/basketball/1117506134-donte-divinchenczo-vernulsya-na-parket-rovno-cherez-8-mesyaczev-posle-.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 9.0,
+  "fingerprint": "840b893f2bfc6ba1",
+  "roots": [
+   "верн",
+   "диви",
+   "донт",
+   "посл",
+   "трав",
+   "тяже"
+  ],
+  "queued_at": "2026-12-26T05:46:14+00:00",
+  "checked": true,
+  "joy": 9
  }
 ]
