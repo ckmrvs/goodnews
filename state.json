@@ -7321,7 +7321,35 @@
   "https://tass.ru/obschestvo/28455739",
   "https://timesofindia.indiatimes.com/science/wildlife/brisbane-reserve-without-a-koala-for-over-20-years-now-has-more-than-25-and-rescued-animals-and-their-baby-joeys-are-driving-the-remarkable-comeback/articleshow/137036214.cms",
   "https://lenta.ru/news/2026/12/26/v-ssha-obvinili-zelenskogo-v-ignorirovanii-interesov-svoego-naroda/",
-  "https://tass.ru/ekonomika/28455737"
+  "https://tass.ru/ekonomika/28455737",
+  "https://tass.ru/obschestvo/28455769",
+  "https://tass.ru/proisshestviya/28455759",
+  "https://www.aljazeera.com/?t=1798265565",
+  "https://www.japantimes.co.jp/article/650781/",
+  "https://www.sports.ru/hockey/1117506540-gendirektor-yugry-u-nashix-vernyx-bolelshhikov-est-bolshoe-zhelanie-ve.html",
+  "https://tass.ru/obschestvo/28455755",
+  "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o#0",
+  "https://timesofindia.indiatimes.com/india/from-the-up-playbook-west-bengal-sees-8th-police-encounter-since-july/articleshow/137055047.cms",
+  "https://lenta.ru/news/2026/12/26/nazvan-sposob-perevesti-matkapital-v-sberezheniya/",
+  "https://www.aljazeera.com/?t=1798223881",
+  "https://www.abc.net.au/news/2026-12-26/quick-hits-australia-new-zealand-boxing-day-test-day-one-no-ball/107534770",
+  "https://www.sports.ru/basketball/1117506462-lebron-dzhejms-stal-liderom-po-perexvatam-i-peredacham-v-istorii-rozhd.html",
+  "https://tass.ru/sport/28455757",
+  "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no#0",
+  "https://timesofindia.indiatimes.com/defence/international/china-makes-its-own-aerial-tankers-so-why-is-it-still-buying-russian-ones/articleshow/137054968.cms",
+  "https://lenta.ru/news/2026/12/26/sup/",
+  "https://www.aljazeera.com/?t=1798115792",
+  "https://www.abc.net.au/news/2026-12-26/gunnamatta-beach-victoria-drowning-shehbaz-singh-fundraiser/107537990",
+  "https://www.sports.ru/basketball/1117506417-lebron-dzhejms-podaril-ostinu-rivzu-podpisannuyu-majku-na-rozhdestvo.html",
+  "https://tass.ru/ekonomika/28455781",
+  "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o#1",
+  "https://timesofindia.indiatimes.com/city/delhi/delhi-content-creator-thrashed-in-connaught-place-shares-video-of-head-injuries/articleshow/137052539.cms",
+  "https://lenta.ru/news/2026/12/26/stala-izvestna-vozmozhnaya-prichina-massovogo-dtp-pod-voronezhem/",
+  "https://www.sports.ru/hockey/1117506477-o-dell-ob-otstavke-lava-iz-shanxaya-rebyatam-tyazhelo-oni-byli-s-trene.html",
+  "https://tass.ru/mezhdunarodnaya-panorama/28455779",
+  "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo#5",
+  "https://timesofindia.indiatimes.com/city/bengaluru/a-bengaluru-man-paid-eternal-transcripts-rs-87800-to-retrieve-lost-academic-certificates-but-waited-nearly-two-years-for-his-class-10-marks-memo-consumer-commission-orders-firm-to-pay-rs-20000-compensation-and-rs-10000-costs-besides-a-conditional-rs-50000-refund/articleshow/137052492.cms",
+  "https://lenta.ru/news/2026/12/26/long-moldaviya-osoznala-chto-rossiya-mozhet-otvetit-na-prisoedinenie-k-sanktsiyam-es-chto-sobiraetsya-delat-kishinev/"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -7747,7 +7775,8 @@
   "a46ed250076b1912",
   "ed6c5fc7e21c1c27",
   "01aa47a99d8432e0",
-  "0e451f0b8ca27e3e"
+  "0e451f0b8ca27e3e",
+  "04a427b73329532d"
  ],
  "published": [
   {
@@ -10993,6 +11022,15 @@
    "score": 9.0,
    "category": "медицина",
    "at": "2026-12-26T06:16:18+00:00"
+  },
+  {
+   "title": "Создана губка, очищающая воду от микропластика",
+   "post": "Ученые создали специальную губку, которая эффективно улавливает микропластик в воде. Благодаря воздействию солнечного света материал очищается от загрязнений, что позволяет использовать его повторно и упрощает переработку собранного пластика.",
+   "link": "https://phys.org/news/2026-12-sponge-microplastics-sunlight-recycling.html",
+   "source": "Phys.org",
+   "score": 8.0,
+   "category": "природа",
+   "at": "2026-12-26T06:46:16+00:00"
   }
  ],
  "published_roots": [
@@ -14431,9 +14469,15 @@
    "посл",
    "серд",
    "спос"
+  ],
+  [
+   "губк",
+   "микр",
+   "очищ",
+   "созд"
   ]
  ],
- "last_category": "медицина",
+ "last_category": "природа",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-25T20:16:20+00:00",
@@ -14443,28 +14487,28 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-26T06:16:14+00:00",
-  "Лента.ру": "2026-12-26T06:16:14+00:00",
+  "ТАСС": "2026-12-26T06:46:14+00:00",
+  "Лента.ру": "2026-12-26T06:46:14+00:00",
   "Hi-Tech Mail": "2026-12-26T01:16:13+00:00",
-  "Спортс.ру": "2026-12-26T06:16:14+00:00",
+  "Спортс.ру": "2026-12-26T06:46:14+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-26T06:16:14+00:00",
-  "Times of India": "2026-12-26T06:16:14+00:00",
+  "Times of India": "2026-12-26T06:46:14+00:00",
   "Phys.org": "2026-12-25T20:46:19+00:00",
   "Medical Xpress": "2026-12-25T18:46:14+00:00",
   "Naked Science": "2026-12-25T15:16:23+00:00",
   "Good News Network": "2026-12-25T19:16:12+00:00",
   "BBC": "2026-12-26T06:16:14+00:00",
   "BBC Наука": "2026-12-25T13:46:57+00:00",
-  "Al Jazeera": "2026-12-26T06:16:14+00:00",
+  "Al Jazeera": "2026-12-26T06:46:14+00:00",
   "Deutsche Welle": "2026-12-26T03:31:30+00:00",
-  "BBC Sport": "2026-12-26T06:16:14+00:00",
+  "BBC Sport": "2026-12-26T06:46:14+00:00",
   "N+1": "2026-12-25T17:31:33+00:00",
   "CBC": "2026-12-26T00:46:15+00:00",
-  "ABC Australia": "2026-12-26T06:16:14+00:00",
-  "The Japan Times": "2026-12-26T05:16:15+00:00",
+  "ABC Australia": "2026-12-26T06:46:14+00:00",
+  "The Japan Times": "2026-12-26T06:46:14+00:00",
   "Africanews": "2026-12-25T20:46:19+00:00",
   "Science Daily": "2026-12-25T15:46:34+00:00",
   "NASA": "2026-12-26T05:46:14+00:00",
@@ -15042,27 +15086,27 @@
   },
   "2026-12-26": {
    "Спортс.ру": {
-    "seen": 34,
+    "seen": 38,
     "good": 1
    },
    "Times of India": {
-    "seen": 53,
+    "seen": 57,
     "good": 13
    },
    "ТАСС": {
-    "seen": 79,
+    "seen": 83,
     "good": 4,
     "posted": 1
    },
    "Al Jazeera": {
-    "seen": 18
+    "seen": 20
    },
    "Лента.ру": {
-    "seen": 73,
+    "seen": 77,
     "posted": 1
    },
    "ABC Australia": {
-    "seen": 15,
+    "seen": 17,
     "good": 2,
     "posted": 1
    },
@@ -15073,7 +15117,7 @@
     "seen": 1
    },
    "The Japan Times": {
-    "seen": 13,
+    "seen": 14,
     "good": 1
    },
    "Hi-Tech Mail": {
@@ -15103,12 +15147,15 @@
     "posted": 1
    },
    "BBC Sport": {
-    "seen": 1
+    "seen": 5
    },
    "France 24": {
     "seen": 1
    },
    "Medical Xpress": {
+    "posted": 1
+   },
+   "Phys.org": {
     "posted": 1
    }
   }

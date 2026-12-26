@@ -325,29 +325,6 @@
   "joy": 7
  },
  {
-  "id": "news717244854",
-  "title": "Manufactured sponge traps microplastics and uses sunlight to clean them for recycling",
-  "title_ru": "Создана губка, очищающая воду от микропластика",
-  "post": "Ученые создали специальную губку, которая эффективно улавливает микропластик в воде. Благодаря воздействию солнечного света материал очищается от загрязнений, что позволяет использовать его повторно и упрощает переработку собранного пластика.",
-  "summary": "Microplastics can pick up dyes, drug residues and other chemicals as they move through water. The contamination makes the particles harder to recycle once they are captured.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/manufactured-sponge-tr.jpg",
-  "link": "https://phys.org/news/2026-12-sponge-microplastics-sunlight-recycling.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "04a427b73329532d",
-  "roots": [
-   "губк",
-   "микр",
-   "очищ",
-   "созд"
-  ],
-  "queued_at": "2026-12-24T11:16:13+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://naked-science.ru/?p=1236878",
   "title": "Фотосинтез по всему миру ускорился на четверть",
   "title_ru": "Ученые выяснили, что фотосинтез на Земле ускорился на 25 процентов",
