@@ -219,31 +219,6 @@
   "joy": 8
  },
  {
-  "id": "news717324831",
-  "title": "Looking to the stars, researchers use AI to decipher ancient Babylonian Astronomical Diaries",
-  "title_ru": "ИИ помог расшифровать древние вавилонские астрономические записи",
-  "post": "Исследователи применили алгоритмы искусственного интеллекта, чтобы систематизировать тысячи вавилонских дневников. Эти записи содержат не только астрономические наблюдения, но и бытовые детали: цены на товары, уровень рек и погодные условия, что помогает лучше понять жизнь древних цивилизаций.",
-  "summary": "Thousands of years ago, Babylonian astronomers carefully recorded what they saw in the night sky. They tracked the relative positions of the moon, planets and stars, noting them alongside observations of the weather, commodity prices, river levels and other major events.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/looking-to-the-stars-r.jpg",
-  "link": "https://phys.org/news/2026-12-stars-ai-decipher-ancient-babylonian.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "4b98c10d1717da08",
-  "roots": [
-   "астр",
-   "вави",
-   "древ",
-   "запи",
-   "помо",
-   "расш"
-  ],
-  "queued_at": "2026-12-24T14:16:16+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "https://news.mongabay.com/?post_type=short-article&p=340521",
   "title": "New spider species in Thailand camouflages itself with a thick coat of soil",
   "title_ru": "В Таиланде открыли новый вид пауков с грязевым камуфляжем",
@@ -1533,6 +1508,55 @@
    "пана"
   ],
   "queued_at": "2026-12-27T06:31:32+00:00",
+  "checked": true,
+  "joy": 7
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo#1",
+  "title": "Beavers and their baby create new wetland habitat",
+  "title_ru": "Семья бобров создает новую экосистему в Линкольншире",
+  "post": "Семья бобров поселилась в Линкольншире и начала строить плотины, создавая новые водно-болотные угодья. Специалисты надеются, что их деятельность поможет защитить местность от наводнений и засухи в будущем.",
+  "summary": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f98b/live/994c9840-fe18-11f1-946f-6352b676968a.jpg",
+  "link": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Наука",
+  "lang": "en",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "ebaf87fec9dce304",
+  "roots": [
+   "бобр",
+   "линк",
+   "нову",
+   "семь",
+   "созд",
+   "экос"
+  ],
+  "queued_at": "2026-12-27T07:31:31+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko#1",
+  "title": "New Manx scheme could pay landowners to help nature",
+  "title_ru": "На острове Мэн будут платить за восстановление природы",
+  "post": "Новая программа на острове Мэн позволит землевладельцам получать углеродные кредиты за восстановление экосистем. Эти сертификаты можно продавать компаниям, что станет финансовым стимулом для заботы о природе и сохранения биоразнообразия.",
+  "summary": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14ff/live/89fe4c90-faf2-11f1-80c4-a99833a66197.png",
+  "link": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Наука",
+  "lang": "en",
+  "category": "природа",
+  "score": 7.0,
+  "fingerprint": "f94a4905355b5a52",
+  "roots": [
+   "буду",
+   "восс",
+   "остр",
+   "плат",
+   "прир"
+  ],
+  "queued_at": "2026-12-27T07:31:31+00:00",
   "checked": true,
   "joy": 7
  }
