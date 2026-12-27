@@ -1,20 +1,20 @@
-# Последний запуск — 27.12.2026 21:50 МСК
+# Последний запуск — 27.12.2026 22:32 МСК
 
-- собрано свежих новостей: 482
-- отсеяно: уже видели — 392, стоп-слово — 7, дубль — 5
-- дошло до оценки: 78
+- собрано свежих новостей: 691
+- отсеяно: уже видели — 555, стоп-слово — 5, дубль — 8
+- дошло до оценки: 123
 - модель: gemini-3.1-flash-lite, оценено 25
-- добавлено в очередь: 0
-- опубликовано: 1, осталось в запасе: 54
+- добавлено в очередь: 2
+- опубликовано: 1, осталось в запасе: 55
 
 ## Что опубликовано
 
-- **В Казахстане впервые собрали эталонный геном каспийского тюленя** (ТАСС, животные) — категория «животные» по очереди
-- картинка: без картинки (картинки нет)
+- **Ученые создали огнеупорное покрытие, вдохновленное человеческой кожей** (Science Daily, технологии) — категория «технологии» по очереди
+- картинка: 1920×1080
 
 ## Запас по категориям
 
-общество — 26, спорт — 14, медицина — 8, животные — 3, природа — 2, технологии — 1
+общество — 26, спорт — 14, медицина — 9, животные — 3, природа — 3
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -67,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 6 | Illinois man built partly underground home for $15k; it sells for $60,500 | Times of India | Интересная история о необычном доме и его удачной продаже. |
-| 6 | Woman on working in Australia: 'My manager tells me to go home and have a life' | Times of India | Позитивный опыт о здоровом балансе между работой и личной жизнью. |
-| 5 | Казахстан впервые в истории примет Всемирную шахматную олимпиаду | ТАСС | Спортивное событие, но до него еще 6 лет, новость не несет сиюминутной радости. |
-| 5 | Massachusetts son got land for $1; court upholds order to sell it for $620k | Times of India | Любопытная юридическая история, но не является хорошей новостью. |
-| 5 | From Behemoth! to Primetime, our favourite soundtracks of 2026 | ABC Australia | Подборка музыки, нейтральная новость. |
-| 5 | В Приэльбрусье после аварии на сетях восстановили энергоснабжение | ТАСС | Восстановление инфраструктуры, нейтральная новость. |
-| 4 | Plastic rubbish floats from Indonesia to Victorian coastline | ABC Australia | Экологическая проблема, но без конкретного события, просто прогноз. |
-| 4 | Can you get 10/10 in our last history quiz for 2026? | ABC Australia | Развлекательный контент, викторина. |
-| 3 | «МЮ» провел первый сухой матч в чемпионате и сделал это последним среди 92 команд топ | Спортс.ру | Рядовой спортивный результат, не является выдающимся событием для широкой аудито |
-| 3 | Rashford on target in vital Man Utd win - how they rated at Old Trafford | BBC Sport | Рядовой матч, спортивная аналитика. |
-| 3 | Козлов о 2:3 «Шанхая»: «Мы стараемся залезть в восьмерку, СКА пытается нас туда не пу | Спортс.ру | Рядовой спортивный комментарий после матча. |
-| 3 | Exeter seal dramatic win over Saracens in Prem | BBC Sport | Рядовой спортивный матч. |
-| 3 | Виктор Вембаньяма пропустит матч с «Атлантой» из-за травмы голеностопа | Спортс.ру | Спортивная новость о травме игрока. |
-| 3 | Hearts find a way amid derby bedlam as Hibs' troubles laid bare | BBC Sport | Спортивная аналитика, рядовой матч. |
-| 2 | Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship | CBC | Политика и международные санкции. |
-| 2 | Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’ | Al Jazeera | Политика и военный конфликт. |
-| 2 | Hasina's Bangladesh return row: Normalisation of ties with Dhaka a priority for Delhi | Times of India | Политика и международные отношения. |
-| 2 | Body of missing kayaker found in lake in Victoria's north | ABC Australia | Трагедия, гибель человека. |
-| 2 | Ebola cases soar to 14,000 in DR Congo | Al Jazeera | Эпидемия, негативная новость. |
-| 2 | Прорыв штурмовых групп ВС РФ в Лимане обеспечили расчеты БПЛА | ТАСС | Военная тематика. |
-| 2 | Helicopter crash in Nepal kills all four on board | Al Jazeera | Трагедия, авиакатастрофа с погибшими. |
-| 2 | В Белоруссии заявили, что страна не втягивается в гонку вооружений | ТАСС | Политика и военная риторика. |
-| 2 | Wartime budget leaves Iranian workers facing runaway inflation | Al Jazeera | Экономические трудности, инфляция. |
-| 2 | Kennedy 'sore but conscious' after Leopardstown fall | BBC Sport | Спортивная травма, негатив. |
-| -1 | «МЮ» покинул последнюю строчку в АПЛ после 2:0 с «Ноттингемом» | Спортс.ру | дубль другой новости |
+| 8 | Medical scrubs give patients with communication disability a voice | ABC Australia | Полезное изобретение для медицины, помогающее людям. |
+| 7 | LA Collects 3.3Bil Gallons of Rainwater During Recent Storms–Equal to 5,000 Olympic-s | Good News Network | Позитивная новость об экологии и ресурсах города. |
+| 6 | Astronauts complete six-hour spacewalk to fix faulty pump on ISS | BBC | Техническая работа на МКС, позитивный контекст. |
+| 5 | 'Second home' for Sydney youth could soon close its doors | ABC Australia | Социальная проблема, угроза закрытия центра. |
+| 4 | Are plastic-free coffee pods better for the planet or just marketing? | Deutsche Welle | Нейтральная аналитика, не является хорошей новостью. |
+| 4 | Kirana overtakes phones in online retail purchases; quick commerce sales hit $20bn | Times of India | Бизнес-статистика, не является хорошей новостью. |
+| 3 | Козлов о работе главным тренером «Шанхая»: «Если предложат, не буду отказываться. Мен | Спортс.ру | Спортивная рутина, цитата тренера. |
+| 3 | Watch extended Sportscene highlights of Sunday's Edinburgh derby | BBC Sport | Рядовой спортивный обзор матча. |
+| 3 | Manchester United beat Nottingham Forest 2-0 to move out of relegation zone | Al Jazeera | Рядовой результат матча АПЛ. |
+| 3 | Писарев о Москве в 1992-м: «Бензина не было! У меня «Мерседес» старый, еду, все горит | Спортс.ру | Воспоминания о прошлом, не является новостью. |
+| 3 | Pochettino 'so happy' with win over Forest | BBC Sport | Цитата тренера после матча. |
+| 3 | Missing year-end chill? Wet, mild weather may persist in north | Times of India | Погодная сводка. |
+| 3 | Почеттино о 2:0 с «Ноттингемом»: «МЮ» показал очень уверенную игру, главное – сплочен | Спортс.ру | Цитата тренера после матча. |
+| 3 | Dekker stuns Doets to set up potential Littler tie | BBC Sport | Спортивный результат. |
+| 3 | PM avoids Trump blow-up while keeping China steady over 12 tumultuous months | ABC Australia | Политическая аналитика. |
+| 2 | Inside the student movement reshaping Serbia | France 24 | Политическое событие, выборы. |
+| 2 | Путин сделал заявление о восстановлении отношений с Европой | Лента.ру | Политика. |
+| 2 | Во Франции вандал повредил статую Девы Марии с младенцем Иисусом | ТАСС | Негативное событие, вандализм. |
+| 2 | Serbia: Voting wraps up as country awaits new president | Deutsche Welle | Политика, выборы. |
+| 2 | В Финляндии сравнили заявления Путина и риторику ЕС | Лента.ру | Политика. |
+| 2 | Избирательные участки закрылись на внеочередных выборах президента Сербии | ТАСС | Политика, выборы. |
+| 2 | Rival protests erupt in Bangladesh over Hasina’s return plans | Al Jazeera | Политика, протесты. |
+| 2 | Бразилия подтвердила обмен заключенными с Россией | Лента.ру | Политика, обмен заключенными. |
+| 2 | Axios: Вэнс послал Ирану письмо о необходимости переговоров | ТАСС | Политика, международные отношения. |
+| 1 | TDB president K Jayakumar dies after collapsing on Sabarimala trek | Times of India | Трагическое событие, смерть человека. |
 
 </details>
 
@@ -99,35 +99,35 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Times of India | 45 | 815 | 143 | 22 |
-| ТАСС | 100 | 994 | 127 | 27 |
-| Hi-Tech Mail | 17 | 326 | 81 | 28 |
+| Times of India | 45 | 818 | 143 | 22 |
+| ТАСС | 100 | 997 | 127 | 27 |
+| Hi-Tech Mail | 16 | 326 | 81 | 28 |
 | Phys.org | 8 | 157 | 50 | 12 |
 | Medical Xpress | 4 | 125 | 44 | 7 |
-| Спортс.ру | 20 | 837 | 28 | 15 |
-| ABC Australia | 25 | 258 | 25 | 14 |
-| BBC Sport | 41 | 477 | 24 | 7 |
-| Good News Network | 8 | 33 | 23 | 18 |
-| Science Daily | 9 | 29 | 23 | 14 |
-| Naked Science | — | 50 | 21 | 13 |
-| Лента.ру | — | 888 | 20 | 12 |
-| BBC Наука | 8 | 47 | 20 | 8 |
+| Спортс.ру | 20 | 840 | 28 | 15 |
+| ABC Australia | 25 | 261 | 26 | 14 |
+| Good News Network | 9 | 34 | 24 | 18 |
+| BBC Sport | 41 | 480 | 24 | 7 |
+| Science Daily | 9 | 29 | 23 | 15 |
+| Naked Science | 8 | 50 | 21 | 13 |
+| Лента.ру | 200 | 891 | 20 | 12 |
+| BBC Наука | 9 | 47 | 20 | 8 |
 | Mongabay | 10 | 46 | 20 | 12 |
-| Al Jazeera | 25 | 339 | 12 | 3 |
-| France 24 | 24 | 110 | 11 | 4 |
+| Al Jazeera | 25 | 341 | 12 | 3 |
+| France 24 | 24 | 111 | 11 | 4 |
 | Africanews | 12 | 84 | 11 | 5 |
 | Space.com | 6 | 46 | 11 | 6 |
 | My Modern Met | — | 28 | 10 | 9 |
 | Science Daily Здоровье | 7 | 11 | 9 | 3 |
 | N+1 | 0 | 38 | 8 | 3 |
 | NASA | 1 | 20 | 7 | 2 |
-| BBC | 22 | 120 | 5 | 2 |
+| BBC | 22 | 121 | 5 | 2 |
 | The Japan Times | 30 | 181 | 5 | 1 |
 | Smithsonian | 0 | 22 | 5 | 2 |
 | CBC | 10 | 32 | 4 | 0 |
 | Good News Network Животные | 1 | 4 | 3 | 3 |
 | Reasons to be Cheerful | 2 | 5 | 2 | 0 |
-| Deutsche Welle | 21 | 107 | 2 | 0 |
+| Deutsche Welle | 21 | 109 | 2 | 0 |
 | ESA | 5 | 10 | 2 | 0 |
 | Good News Network Дети | 5 | 2 | 2 | 1 |
 | The Verge | 4 | 45 | 2 | 1 |
@@ -143,6 +143,4 @@
 
 Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.
 
-- Naked Science (ConnectTimeout)
-- Лента.ру (ConnectTimeout)
 - My Modern Met (ReadTimeout)

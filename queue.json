@@ -1258,31 +1258,6 @@
   "joy": 9
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
-  "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
-  "title_ru": "Ученые создали огнеупорное покрытие, вдохновленное человеческой кожей",
-  "post": "Новое покрытие, созданное по принципу строения человеческой кожи, отталкивает воду и замедляет распространение огня. Разработка может найти применение в защите тканей, картона и гибкой электроники.",
-  "summary": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire protection for everything from fabrics and cardboard to flexible devices.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "технологии",
-  "score": 8.0,
-  "fingerprint": "a46612db59d77ce7",
-  "roots": [
-   "вдох",
-   "коже",
-   "огне",
-   "покр",
-   "созд",
-   "чело"
-  ],
-  "queued_at": "2026-12-27T16:48:07+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://timesofindia.indiatimes.com/city/delhi/indigo-crew-gets-surprise-christmas-gifts-from-passenger-at-30000-feet-but-captain-has-a-heartwarming-surprise-waiting-for-him-after-landing-complete-with-handwritten-notes-and-handmade-flowers/articleshow/137083113.cms",
   "title": "IndiGo crew gets Christmas gifts from passenger, but captain has a surprise waiting",
   "title_ru": "Пассажир поздравил экипаж самолета с праздником и получил ответный сюрприз",
@@ -1332,5 +1307,55 @@
   "queued_at": "2026-12-27T18:17:08+00:00",
   "checked": true,
   "joy": 7
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-28/scrubs-help-patients-communicate-symptoms-medical-needs/107511204",
+  "title": "Medical scrubs give patients with communication disability a voice",
+  "title_ru": "Медицинская форма с картинками помогает пациентам общаться с врачами",
+  "post": "Специальная медицинская одежда с наглядными символами помогает пациентам с нарушениями речи объяснять врачам свои симптомы. Использование простых картинок позволяет людям быстрее доносить информацию о своем самочувствии и получать необходимую помощь.",
+  "summary": "Images and symbols are being put on medical scrubs to help patients with communication difficulties point to what symptoms and feelings they are experiencing.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/1e5e4829c448472b96badcb8c2a60c3e?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=187&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-28/scrubs-help-patients-communicate-symptoms-medical-needs/107511204",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "489e268e31b564cd",
+  "roots": [
+   "врач",
+   "карт",
+   "меди",
+   "обща",
+   "паци",
+   "помо",
+   "форм"
+  ],
+  "queued_at": "2026-12-27T19:32:12+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245413",
+  "title": "LA Collects 3.3Bil Gallons of Rainwater During Recent Storms–Equal to 5,000 Olympic-sized Pools",
+  "title_ru": "Лос-Анджелес собрал рекордный объем дождевой воды",
+  "post": "В Лос-Анджелесе за время декабрьских ливней удалось собрать более 12 миллиардов литров дождевой воды. Этого объема хватит, чтобы заполнить пять тысяч олимпийских бассейнов, что поможет городу в обеспечении водными ресурсами.",
+  "summary": "Following powerful December storms that brought days of heavy rain, Los Angeles officials announced the city was able to capture and store 3.3 billion gallons of stormwater—enough to fill more than 5,000 Olympic-sized swimming pools. The cumulative amount captured between November 30 and December 2 was roughly enough to meet the annual water needs of […] The post LA Collects 3.3Bil Gallons of Rainwater During Recent Storms–Equal to 5,000 Olympic-sized Pools appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "fc2b5d7b04956c48",
+  "roots": [
+   "андж",
+   "дожд",
+   "объе",
+   "реко",
+   "собр"
+  ],
+  "queued_at": "2026-12-27T19:32:12+00:00",
+  "checked": true,
+  "joy": 8
  }
 ]
