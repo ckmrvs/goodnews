@@ -1,30 +1,5 @@
 {
  "seen_ids": [
-  "https://lenta.ru/news/2026/12/21/mstiteli-i-dyuna-ustanovili-rekord-na-fone-zhestkoy-kritiki/",
-  "https://lenta.ru/news/2026/12/22/na-zapade-rasskazali-o-krasnom-flage-dlya-es-v-peregovorah-s-rossiey/",
-  "https://lenta.ru/news/2026/12/20/medvedev-raskryl-vozmozhnyy-plan-zaluzhnogo-posle-vozvrascheniya-na-ukrainu/",
-  "https://www.sports.ru/basketball/1117481480-uoker-kessler-o-trex-pobedax-lejkers-na-vyezde-eto-mnogoe-govorit-o-to.html",
-  "https://tass.ru/politika/28438477",
-  "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf",
-  "https://www.sports.ru/hockey/1117482361-shefer-s-dublem-baterson-s-21-i-makkinnon-s-dublem-v-1-m-matche-posle-.html",
-  "https://lenta.ru/news/2026/12/18/v-mid-nazvali-otvetstvennogo-za-eskalatsiyu-v-chernom-more/",
-  "http://www.africanews.com/2026/12/18/heavy-rains-kill-people-in-tanzanias-largest-city-and-force-highway-closure/",
-  "2e74d5a010e881f0ff6d2a463411ef48",
-  "https://naked-science.ru/?p=1236103",
-  "https://lenta.ru/news/2026/12/21/turistka-byla-iznasilovana-v-svoy-den-rozhdeniya-v-otele-v-ssha/",
-  "https://www.sports.ru/hockey/1117483840-toronto-proigral-v-5-m-matche-podryad-03-vashingtonu-komanda-xillera-i.html",
-  "https://tass.ru/kosmos/28438073",
-  "https://www.sports.ru/football/1117481631-psv-zvolle-startovye-sostavy-komand-na-match-eredivizi-niderlandov-20-.html",
-  "https://tass.ru/armiya-i-opk/28440737",
-  "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-winner-yung-dsa-lifts-the-trophy-takes-home-rs-50-lakh-prize-money/articleshow/136903538.cms",
-  "https://timesofindia.indiatimes.com/world/us/us-conducts-military-drills-near-cuba-as-tensions-with-havana-rise/articleshow/136941826.cms",
-  "https://tass.ru/sport/28433691",
-  "https://lenta.ru/news/2026/12/20/vyruchka-rossii-ot-prodazhi-klyuchevogo-vida-myasa-v-kitay-vzletela/",
-  "https://tass.ru/armiya-i-opk/28441245",
-  "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
-  "https://tass.ru/obschestvo/28440675",
-  "https://tass.ru/nauka/28440225",
-  "http://www.africanews.com/2026/12/18/bollores-defence-calls-for-acquittal-in-togo-corruption-trial/",
   "https://tass.ru/proisshestviya/28438949",
   "https://www.sports.ru/football/1117481481-kanchelskis-ob-otstavke-igdisamova-na-kakom-to-etape-u-nego-neploxo-po.html",
   "https://tass.ru/proisshestviya/28441315",
@@ -7999,7 +7974,32 @@
   "https://www.bbc.co.uk/sport/football/articles/ckn99g435n4xo#15",
   "https://tass.ru/ekonomika/28456635",
   "https://lenta.ru/news/2026/12/26/v-tsentre-dudinki-prorvalo-kanalizatsiyu/",
-  "https://www.bbc.co.uk/sport/rugby-union/articles/cw777jm6xjjjo#3"
+  "https://www.bbc.co.uk/sport/rugby-union/articles/cw777jm6xjjjo#3",
+  "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-rehearse-conversations-before-meeting-someone-may-be-preparing-for-how-theyll-come-across-what-happens-when-practice-turns-into-worry/articleshow/137015972.cms",
+  "https://www.japantimes.co.jp/article/650786/",
+  "https://lenta.ru/news/2026/12/27/premier-britanii-zahotel-okazat-ukraine-novatorskuyu-pomosch-za-schet-rossii/",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/cw777jm6xjjjo#15",
+  "https://www.sports.ru/basketball/1117480525-san-antonio-atlanta-vo-skolko-i-gde-smotret-translyacziyu-matcha-nba-2.html",
+  "https://tass.ru/mezhdunarodnaya-panorama/28456781",
+  "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874",
+  "https://timesofindia.indiatimes.com/world/us/meet-aarush-kamat-the-indian-origin-tenth-grader-from-richmond-virginia-who-turned-a-school-coding-project-into-an-ai-tool-to-find-volunteering-opportunities-it-won-a-us-congressional-district-contest/articleshow/137037903.cms",
+  "https://www.japantimes.co.jp/article/650785/",
+  "https://lenta.ru/news/2026/12/27/long-ocenka/",
+  "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo#1",
+  "https://www.sports.ru/basketball/1117480565-chikago-detrojt-smotret-onlajn-pryamuyu-translyacziyu-matcha-27-dekabr.html",
+  "https://tass.ru/armiya-i-opk/28456779",
+  "https://timesofindia.indiatimes.com/life-style/people/a-visit-to-maharashtra-inspired-bihar-farmer-ashok-yadav-to-try-growing-strawberries-on-15-kathas-of-land-he-now-cultivates-the-fruit-on-two-acres-reports-rs-10-lakh-in-annual-income-and-employs-eight-people/articleshow/137035564.cms",
+  "https://lenta.ru/news/2026/12/27/v-odnoy-strane-zayavili-o-nachale-razrabotki-sobstvennyh-atomnyh-podlodok/",
+  "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo#3",
+  "https://tass.ru/obschestvo/28456775",
+  "https://timesofindia.indiatimes.com/world/europe/russian-drone-violates-polish-airspace-crashes-near-ukraine-border/articleshow/137073177.cms",
+  "https://lenta.ru/news/2026/12/26/rossiyanin-reshil-pomoch-drugu-sobrat-shkaf-i-lishilsya-pochti-milliona-rubley/",
+  "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo#2",
+  "https://tass.ru/info/28453043",
+  "https://lenta.ru/news/2026/12/26/sobyanin-otvetil-na-prosbu-podarit-moskvicham-sneg-na-novyy-god/",
+  "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o#4",
+  "https://tass.ru/proisshestviya/28456633",
+  "https://lenta.ru/news/2026/12/26/marketpleys-prislal-rossiyanke-tualetnuyu-bumagu-vmesto-tovara-na-133-tysyachi-rubley/"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -8460,7 +8460,8 @@
   "bb23c6017ec7c718",
   "bff7ee3bdc0708e3",
   "a9539e5d037a4c2e",
-  "89bd84ef4475fc65"
+  "89bd84ef4475fc65",
+  "9256b6566d9b0c00"
  ],
  "published": [
   {
@@ -12021,6 +12022,15 @@
    "score": 7.0,
    "category": "наука",
    "at": "2026-12-27T00:31:59+00:00"
+  },
+  {
+   "title": "Футболист Джон Кордоба подарил велосипеды детям в родном городе",
+   "post": "Футболист Джон Кордоба приехал в родной колумбийский город Истмина, чтобы устроить праздник для местных ребят. Спортсмен подарил детям велосипеды, отметив, что искренняя радость на их лицах — самая важная награда.",
+   "link": "https://www.sports.ru/football/1117511007-kordoba-razdal-podarki-detyam-v-rodnom-gorode-samoe-priyatnoe-videt-ix.html",
+   "source": "Спортс.ру",
+   "score": 9.0,
+   "category": "общество",
+   "at": "2026-12-27T00:59:27+00:00"
   }
  ],
  "published_roots": [
@@ -15728,9 +15738,18 @@
    "опис",
    "физи",
    "четы"
+  ],
+  [
+   "вело",
+   "горо",
+   "детя",
+   "корд",
+   "пода",
+   "родн",
+   "футб"
   ]
  ],
- "last_category": "наука",
+ "last_category": "общество",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-26T18:31:35+00:00",
@@ -15740,15 +15759,15 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-27T00:31:52+00:00",
-  "Лента.ру": "2026-12-27T00:31:52+00:00",
+  "ТАСС": "2026-12-27T00:59:21+00:00",
+  "Лента.ру": "2026-12-27T00:59:21+00:00",
   "Hi-Tech Mail": "2026-12-27T00:31:52+00:00",
-  "Спортс.ру": "2026-12-27T00:31:52+00:00",
+  "Спортс.ру": "2026-12-27T00:59:21+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-26T21:01:19+00:00",
-  "Times of India": "2026-12-27T00:01:49+00:00",
+  "Times of India": "2026-12-27T00:59:21+00:00",
   "Phys.org": "2026-12-26T21:31:29+00:00",
   "Medical Xpress": "2026-12-26T20:31:38+00:00",
   "Naked Science": "2026-12-26T13:32:12+00:00",
@@ -15757,11 +15776,11 @@
   "BBC Наука": "2026-12-25T13:46:57+00:00",
   "Al Jazeera": "2026-12-27T00:31:52+00:00",
   "Deutsche Welle": "2026-12-26T23:34:28+00:00",
-  "BBC Sport": "2026-12-27T00:31:52+00:00",
+  "BBC Sport": "2026-12-27T00:59:21+00:00",
   "N+1": "2026-12-25T17:31:33+00:00",
   "CBC": "2026-12-26T16:02:27+00:00",
-  "ABC Australia": "2026-12-27T00:31:52+00:00",
-  "The Japan Times": "2026-12-27T00:01:49+00:00",
+  "ABC Australia": "2026-12-27T00:59:21+00:00",
+  "The Japan Times": "2026-12-27T00:59:21+00:00",
   "Africanews": "2026-12-26T16:32:43+00:00",
   "Science Daily": "2026-12-26T18:31:35+00:00",
   "NASA": "2026-12-26T05:46:14+00:00",
@@ -16449,29 +16468,31 @@
   },
   "2026-12-27": {
    "Лента.ру": {
-    "seen": 10
+    "seen": 16
    },
    "ТАСС": {
-    "seen": 9
+    "seen": 14
    },
    "Times of India": {
-    "seen": 2
+    "seen": 6,
+    "good": 2
    },
    "BBC Sport": {
-    "seen": 10,
+    "seen": 15,
     "good": 1
    },
    "Спортс.ру": {
-    "seen": 4
+    "seen": 6,
+    "posted": 1
    },
    "The Japan Times": {
-    "seen": 1
+    "seen": 3
    },
    "Al Jazeera": {
     "seen": 6
    },
    "ABC Australia": {
-    "seen": 4,
+    "seen": 5,
     "good": 2
    },
    "Naked Science": {
