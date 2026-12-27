@@ -1233,31 +1233,6 @@
   "joy": 9
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
-  "title": "Autism’s many genetic causes may share a surprising biological connection",
-  "title_ru": "Ученые нашли общую биологическую причину разных форм аутизма",
-  "post": "Исследователи выяснили, что разные генетические мутации, связанные с аутизмом, нарушают одни и те же процессы при развитии мозга. Эти сбои часто носят временный характер, что открывает новые возможности для раннего вмешательства и помощи детям.",
-  "summary": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to be temporary developmental delays, potentially revealing new opportunities for early intervention.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
-  "source": "Science Daily Здоровье",
-  "lang": "en",
-  "category": "медицина",
-  "score": 9.0,
-  "fingerprint": "18e8ed6db89d9c29",
-  "roots": [
-   "аути",
-   "биол",
-   "нашл",
-   "общу",
-   "прич",
-   "разн"
-  ],
-  "queued_at": "2026-12-27T16:16:57+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://timesofindia.indiatimes.com/city/delhi/indigo-crew-gets-surprise-christmas-gifts-from-passenger-at-30000-feet-but-captain-has-a-heartwarming-surprise-waiting-for-him-after-landing-complete-with-handwritten-notes-and-handmade-flowers/articleshow/137083113.cms",
   "title": "IndiGo crew gets Christmas gifts from passenger, but captain has a surprise waiting",
   "title_ru": "Пассажир поздравил экипаж самолета с праздником и получил ответный сюрприз",
@@ -1355,6 +1330,31 @@
    "собр"
   ],
   "queued_at": "2026-12-27T19:32:12+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-28/gold-coast-police-officer-smashes-second-pull-up-world-record/107534518",
+  "title": "Gold Coast police officer smashes second pull-up world record",
+  "title_ru": "Полицейская из Австралии побила мировой рекорд по подтягиваниям",
+  "post": "Джейд Хендерсон уже удерживает рекорд по количеству подтягиваний за 12 часов. Сейчас спортсменка ожидает официального подтверждения своего результата в 24-часовом марафоне, который может стать её третьим мировым рекордом.",
+  "summary": "Jade Henderson has the record for the most pull-ups in 12 hours and is awaiting official confirmation of a 24-hour attempt that could be her third world record.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/e04c4653be70046d4571ff4f96cc3aab?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-28/gold-coast-police-officer-smashes-second-pull-up-world-record/107534518",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "9ff6d61f4b4e7fd4",
+  "roots": [
+   "авст",
+   "миро",
+   "поби",
+   "подт",
+   "поли",
+   "реко"
+  ],
+  "queued_at": "2026-12-27T19:58:42+00:00",
   "checked": true,
   "joy": 8
  }
