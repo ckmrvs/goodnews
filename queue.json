@@ -1128,30 +1128,6 @@
   "joy": 10
  },
  {
-  "id": "https://timesofindia.indiatimes.com/life-style/people/in-2018-a-maharashtra-student-began-saving-traditional-seeds-inspired-by-his-gurukul-education-today-pratik-more-has-conserved-350-native-vegetable-and-fruit-varieties-and-sells-seeds-across-india/articleshow/137035845.cms",
-  "title": "Maharashtra student saved traditional seeds, has conserved 350 native varieties",
-  "title_ru": "Студент спас от исчезновения 350 видов традиционных семян",
-  "post": "Студент из индийского штата Махараштра посвятил себя спасению редких сортов сельскохозяйственных культур. За время своей работы он собрал и сохранил 350 видов семян, которыми теперь делится с фермерами по всей стране.",
-  "summary": "After studying traditional farming at a gurukul, Pratik More began preserving native seeds in Pandharpur. His family first grew traditional vegetables for his grandmother, then exchanged seeds with farmers across India. Today, his collection spans hundreds of fruits and vegetables, including 130 tomato and 40 banana varieties. He sells produce and seed packets while studying agriculture, helping support his family and keep native crops in cultivation.",
-  "image": "https://static.toiimg.com/photo/msid-137035896,imgsize-1707444.cms",
-  "link": "https://timesofindia.indiatimes.com/life-style/people/in-2018-a-maharashtra-student-began-saving-traditional-seeds-inspired-by-his-gurukul-education-today-pratik-more-has-conserved-350-native-vegetable-and-fruit-varieties-and-sells-seeds-across-india/articleshow/137035845.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "природа",
-  "score": 9.0,
-  "fingerprint": "be6e4133008a4a92",
-  "roots": [
-   "видо",
-   "исче",
-   "семя",
-   "студ",
-   "трад"
-  ],
-  "queued_at": "2026-12-26T23:01:39+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://www.abc.net.au/news/2026-12-27/female-rangers-fighting-feral-pigs-kimberley-wa/107533290",
   "title": "Helicopter flights in 47C heat no stress for these new rangers",
   "title_ru": "Женщины-рейнджеры в Австралии защищают природу в экстремальную жару",
@@ -1414,31 +1390,6 @@
   "joy": 7
  },
  {
-  "id": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo#1",
-  "title": "Beavers and their baby create new wetland habitat",
-  "title_ru": "Семья бобров создает новую экосистему в Линкольншире",
-  "post": "Семья бобров поселилась в Линкольншире и начала строить плотины, создавая новые водно-болотные угодья. Специалисты надеются, что их деятельность поможет защитить местность от наводнений и засухи в будущем.",
-  "summary": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f98b/live/994c9840-fe18-11f1-946f-6352b676968a.jpg",
-  "link": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Наука",
-  "lang": "en",
-  "category": "животные",
-  "score": 8.0,
-  "fingerprint": "ebaf87fec9dce304",
-  "roots": [
-   "бобр",
-   "линк",
-   "нову",
-   "семь",
-   "созд",
-   "экос"
-  ],
-  "queued_at": "2026-12-27T07:31:31+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko#1",
   "title": "New Manx scheme could pay landowners to help nature",
   "title_ru": "На острове Мэн будут платить за восстановление природы",
@@ -1488,5 +1439,32 @@
   "queued_at": "2026-12-27T08:31:27+00:00",
   "checked": true,
   "joy": 8
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/uk/an-it-worker-in-england-applied-for-115-jobs-after-being-laid-off-then-spent-25000-of-his-redundancy-money-on-a-converted-tuk-tuk-his-mobile-coffee-business-made-23000-in-sales-in-its-best-month/articleshow/137035173.cms",
+  "title": "UK IT worker lost job, bought tuk-tuk; coffee sales hit £23k in one month",
+  "title_ru": "Айтишник после 115 отказов в работе открыл успешный кофейный бизнес",
+  "post": "Айтишник из Британии после 115 отказов в приеме на работу решил сменить сферу и купил фургон для продажи кофе. Теперь его бизнес успешно развивается, принося десятки тысяч фунтов выручки в месяц.",
+  "summary": "After applying for 115 jobs without success following redundancy, England-based IT worker Charlie Rozentals invested £25,000 in a converted tuk-tuk and launched a mobile coffee business. Roaming Roasts now operates three vans, employs seven people and recorded £23,000 in sales in its best month.",
+  "image": "https://static.toiimg.com/photo/msid-137040758,imgsize-184648.cms",
+  "link": "https://timesofindia.indiatimes.com/world/uk/an-it-worker-in-england-applied-for-115-jobs-after-being-laid-off-then-spent-25000-of-his-redundancy-money-on-a-converted-tuk-tuk-his-mobile-coffee-business-made-23000-in-sales-in-its-best-month/articleshow/137035173.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "33a9f97c24b4cfd0",
+  "roots": [
+   "айти",
+   "бизн",
+   "кофе",
+   "отка",
+   "откр",
+   "посл",
+   "рабо",
+   "успе"
+  ],
+  "queued_at": "2026-12-27T09:04:13+00:00",
+  "checked": true,
+  "joy": 9
  }
 ]
