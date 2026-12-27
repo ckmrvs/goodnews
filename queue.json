@@ -1310,30 +1310,6 @@
   "joy": 8
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=245413",
-  "title": "LA Collects 3.3Bil Gallons of Rainwater During Recent Storms–Equal to 5,000 Olympic-sized Pools",
-  "title_ru": "Лос-Анджелес собрал рекордный объем дождевой воды",
-  "post": "В Лос-Анджелесе за время декабрьских ливней удалось собрать более 12 миллиардов литров дождевой воды. Этого объема хватит, чтобы заполнить пять тысяч олимпийских бассейнов, что поможет городу в обеспечении водными ресурсами.",
-  "summary": "Following powerful December storms that brought days of heavy rain, Los Angeles officials announced the city was able to capture and store 3.3 billion gallons of stormwater—enough to fill more than 5,000 Olympic-sized swimming pools. The cumulative amount captured between November 30 and December 2 was roughly enough to meet the annual water needs of […] The post LA Collects 3.3Bil Gallons of Rainwater During Recent Storms–Equal to 5,000 Olympic-sized Pools appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "fc2b5d7b04956c48",
-  "roots": [
-   "андж",
-   "дожд",
-   "объе",
-   "реко",
-   "собр"
-  ],
-  "queued_at": "2026-12-27T19:32:12+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://www.abc.net.au/news/2026-12-28/gold-coast-police-officer-smashes-second-pull-up-world-record/107534518",
   "title": "Gold Coast police officer smashes second pull-up world record",
   "title_ru": "Полицейская из Австралии побила мировой рекорд по подтягиваниям",
@@ -1357,5 +1333,31 @@
   "queued_at": "2026-12-27T19:58:42+00:00",
   "checked": true,
   "joy": 8
+ },
+ {
+  "id": "news717080844",
+  "title": "Sex change could protect anemonefish populations against extinction risk, study finds",
+  "title_ru": "Смена пола помогает рыбам-клоунам выживать в меняющихся океанах",
+  "post": "Ученые выяснили, что способность рыб-клоунов менять пол помогает им сохранять популяцию в меняющихся условиях коралловых рифов. Такая социальная гибкость позволяет виду эффективнее адаптироваться и избегать риска вымирания.",
+  "summary": "Anemonefish, also known as clownfish, are small, brightly colored fish that inhabit coral reefs in the Indo-Pacific. These fish live in organized social hierarchies, where only the two highest-ranking individuals breed.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/changing-sex-could-pro.jpg",
+  "link": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "f3ce1bef6b9e9448",
+  "roots": [
+   "выжи",
+   "клоу",
+   "меня",
+   "океа",
+   "помо",
+   "рыба",
+   "смен"
+  ],
+  "queued_at": "2026-12-27T20:32:21+00:00",
+  "checked": true,
+  "joy": 7
  }
 ]
