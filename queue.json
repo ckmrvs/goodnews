@@ -1233,30 +1233,6 @@
   "joy": 10
  },
  {
-  "id": "d0f5e7e2-0110-11f2-b3aa-d7041ac36dfc",
-  "title": "The week in pictures: Solstice at Stonehenge, a winter supermoon and Santa comes to town",
-  "title_ru": "Фотоподборка недели: суперлуние, Стоунхендж и праздничное настроение",
-  "post": "В подборку вошли снимки зимнего суперлуния, празднование солнцестояния в Стоунхендже и предновогодние кадры с Санта-Клаусами в самых неожиданных местах.",
-  "summary": "From a winter supermoon that lit up the night sky to solstice celebrations at Stonehenge and santas cropping up in unexpected places, FRANCE 24 looks back at some of the week’s most striking images.",
-  "image": "https://s.france24.com/media/display/30f53e86-0111-11f2-b711-216aed18483f/w:1024/p:16x9/Semaine-solstice.jpg",
-  "link": "https://www.france24.com/en/americas/20261227-the-week-in-pictures-solstice-at-stonehenge-a-winter-supermoon-and-santa-comes-to-town",
-  "source": "France 24",
-  "lang": "en",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "b5b60eecaba86530",
-  "roots": [
-   "неде",
-   "праз",
-   "стоу",
-   "супе",
-   "фото"
-  ],
-  "queued_at": "2026-12-27T14:47:00+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "https://www.sports.ru/football/1117516613-u-zhoao-pedro-xet-trik-v-matche-s-koventri-forvard-vyshel-v-starte-che.html",
   "title": "Жоао Педро сделал хет-трик в матче с «Ковентри» и сказал «I’m back» в камеру. Форвард вышел в старте «Челси» впервые после травмы",
   "title_ru": "Жоао Педро вернулся в состав Челси после травмы с хет-триком",
@@ -1281,31 +1257,6 @@
   "queued_at": "2026-12-27T15:47:22+00:00",
   "checked": true,
   "joy": 9
- },
- {
-  "id": "https://timesofindia.indiatimes.com/world/us/a-centuries-old-caribbean-gardening-method-turns-kitchen-scraps-and-yard-waste-into-a-thriving-backyard-garden-using-the-taino-conuco-technique-to-grow-food-with-minimal-effort/articleshow/137084620.cms",
-  "title": "Centuries-old Caribbean method turns kitchen scraps into a thriving garden",
-  "title_ru": "Древний метод садоводства помогает выращивать еду из отходов",
-  "post": "Древний метод конуко, пришедший от коренных народов Карибских островов, позволяет превращать кухонные отходы и опавшие листья в питательную почву. Этот способ помогает выращивать овощи и фрукты, экономя на покупке удобрений и продуктов.",
-  "summary": "Originating with the Indigenous Taíno people of the Caribbean, the conuco gardening method uses decomposing kitchen scraps, fallen leaves and yard waste to nourish plants naturally. Gardener Rene Ramos continues the tradition in his backyard, growing bananas, cucumbers and squash. As grocery costs and sustainability concerns encourage home gardening, this low-maintenance approach offers an alternative to conventional cultivation.",
-  "image": "https://static.toiimg.com/photo/msid-137084719,imgsize-112327.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/a-centuries-old-caribbean-gardening-method-turns-kitchen-scraps-and-yard-waste-into-a-thriving-backyard-garden-using-the-taino-conuco-technique-to-grow-food-with-minimal-effort/articleshow/137084620.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "a97e773112e53d55",
-  "roots": [
-   "выра",
-   "древ",
-   "мето",
-   "отхо",
-   "помо",
-   "садо"
-  ],
-  "queued_at": "2026-12-27T16:16:57+00:00",
-  "checked": true,
-  "joy": 8
  },
  {
   "id": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
@@ -1406,5 +1357,32 @@
   "queued_at": "2026-12-27T17:17:09+00:00",
   "checked": true,
   "joy": 7
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/city/delhi/indigo-crew-gets-surprise-christmas-gifts-from-passenger-at-30000-feet-but-captain-has-a-heartwarming-surprise-waiting-for-him-after-landing-complete-with-handwritten-notes-and-handmade-flowers/articleshow/137083113.cms",
+  "title": "IndiGo crew gets Christmas gifts from passenger, but captain has a surprise waiting",
+  "title_ru": "Пассажир поздравил экипаж самолета с праздником и получил ответный сюрприз",
+  "post": "Пассажир рейса IndiGo решил поблагодарить бортпроводников за их работу в праздники и вручил им подарки. В ответ пилоты пригласили его в кабину, чтобы лично поблагодарить и передать рукописную записку, а стюардессы подарили цветы, сделанные из салфеток.",
+  "summary": "Ravneet Pahwa surprised IndiGo crew members with Christmas gifts during a flight, thanking holiday workers. A cabin attendant later told him the captain requested a photograph after the flight landed. Pilots gave Pahwa a handwritten note while cabin staff presented flowers made from tissue paper. Pahwa shared the exchange online, noting he had not expected the crew’s gifts and response. Social media users praised the exchange and crew response online.",
+  "image": "https://static.toiimg.com/photo/msid-137083694,imgsize-1010639.cms",
+  "link": "https://timesofindia.indiatimes.com/city/delhi/indigo-crew-gets-surprise-christmas-gifts-from-passenger-at-30000-feet-but-captain-has-a-heartwarming-surprise-waiting-for-him-after-landing-complete-with-handwritten-notes-and-handmade-flowers/articleshow/137083113.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "403647c670e29a98",
+  "roots": [
+   "отве",
+   "пасс",
+   "позд",
+   "полу",
+   "праз",
+   "само",
+   "сюрп",
+   "экип"
+  ],
+  "queued_at": "2026-12-27T17:47:46+00:00",
+  "checked": true,
+  "joy": 9
  }
 ]
