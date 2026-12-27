@@ -793,32 +793,6 @@
   "joy": 7
  },
  {
-  "id": "https://www.bbc.co.uk/sport/rugby-union/articles/c5744x712kw4o#4",
-  "title": "Dragons end 22-game losing streak against Cardiff",
-  "title_ru": "Команда Dragons прервала серию из 22 поражений в матче с Кардиффом",
-  "post": "Победу удалось вырвать в решающие минуты встречи на стадионе Родни Пэрейд в рамках чемпионата United Rugby Championship.",
-  "summary": "Dragons strike late to end nightmare 22-game losing streak against rivals Cardiff at Rodney Parade in the United Rugby Championship.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ad1/live/2eee4cc0-014f-11f2-b31d-41f86b6a9378.jpg",
-  "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c5744x712kw4o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Sport",
-  "lang": "en",
-  "category": "спорт",
-  "score": 8.0,
-  "fingerprint": "a27f359356dd3453",
-  "roots": [
-   "drag",
-   "кард",
-   "кома",
-   "матч",
-   "пора",
-   "прер",
-   "сери"
-  ],
-  "queued_at": "2026-12-27T01:31:29+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://www.japantimes.co.jp/article/650791/",
   "title": "Japanese power and city gas companies to slash rates in January",
   "title_ru": "Японские энергокомпании снизят тарифы в январе",
@@ -1382,5 +1356,55 @@
   "queued_at": "2026-12-27T16:48:07+00:00",
   "checked": true,
   "joy": 8
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/27/dzyudoist-s-bratom-spasli-lyzhnikov-iz-pod-laviny-vo-frantsii/",
+  "title": "Дзюдоист с братом спасли лыжников из-под лавины во Франции",
+  "title_ru": "Дзюдоист с братом спасли лыжников из-под лавины во Франции",
+  "post": "Спортсмен вместе с братом помог выбраться из-под снежного завала лыжникам, попавшим в лавину во французских Альпах. Братья оказались рядом в момент схода снега и оперативно организовали спасательную операцию.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png",
+  "link": "https://lenta.ru/news/2026/12/27/dzyudoist-s-bratom-spasli-lyzhnikov-iz-pod-laviny-vo-frantsii/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "b45dc309b499c0da",
+  "roots": [
+   "брат",
+   "дзюд",
+   "лави",
+   "лыжн",
+   "спас",
+   "фран"
+  ],
+  "queued_at": "2026-12-27T17:17:09+00:00",
+  "checked": true,
+  "joy": 9
+ },
+ {
+  "id": "https://tass.ru/sport/28457899",
+  "title": "Шахматистка Лагно в день рождения стала лидером чемпионата мира по рапиду",
+  "title_ru": "Екатерина Лагно возглавила чемпионат мира по рапиду в день рождения",
+  "post": "Российская шахматистка вышла на первое место в турнирной таблице на соревнованиях в Самарканде. Имя победительницы станет известно 28 декабря.",
+  "summary": "Турнир завершится 28 декабря",
+  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261227/9684663.jpg",
+  "link": "https://tass.ru/sport/28457899",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 7.0,
+  "fingerprint": "e1f99ad53b455cf8",
+  "roots": [
+   "возг",
+   "екат",
+   "лагн",
+   "рапи",
+   "рожд",
+   "чемп"
+  ],
+  "queued_at": "2026-12-27T17:17:09+00:00",
+  "checked": true,
+  "joy": 7
  }
 ]
