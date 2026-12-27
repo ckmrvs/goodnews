@@ -291,29 +291,6 @@
   "joy": 7
  },
  {
-  "id": "https://naked-science.ru/?p=1236855",
-  "title": "NASA завершило проектирование ракетных лунопрыгов «Мунфолл»",
-  "title_ru": "NASA разработало лунные аппараты-прыгуны",
-  "post": "Аппараты для исследования южного полюса Луны будут передвигаться по поверхности короткими прыжками с помощью ракетных двигателей. Сейчас инженеры тестируют систему управления полетом на обычных квадрокоптерах в Калифорнии.",
-  "summary": "Три аппарата NASA будут исследовать окрестности южного полюса Луны, перепрыгивая с места на место с помощью ракетных двигателей. Выбирать безопасные площадки для посадки им придется самостоятельно. В Калифорнии инженеры уже испытывают систему управления полетом на обычном квадрокоптере.",
-  "image": "https://naked-science.ru/wp-content/uploads/2026/12/ns24-moon.jpg",
-  "link": "https://naked-science.ru/article/cosmonautics/moonfall",
-  "source": "Naked Science",
-  "lang": "ru",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "a9539e5d037a4c2e",
-  "roots": [
-   "аппа",
-   "лунн",
-   "прыг",
-   "разр"
-  ],
-  "queued_at": "2026-12-24T15:17:05+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "https://news.mongabay.com/?post_type=short-article&p=340521",
   "title": "New spider species in Thailand camouflages itself with a thick coat of soil",
   "title_ru": "В Таиланде открыли новый вид пауков с грязевым камуфляжем",
@@ -1637,5 +1614,30 @@
   "queued_at": "2026-12-26T23:01:39+00:00",
   "checked": true,
   "joy": 9
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-27/cobb-and-co-restorer-outback-wheelwright/107458176",
+  "title": "Cobb & Co restorer finds connection, mateship and something to do in retirement",
+  "title_ru": "Бывший погонщик скота восстанавливает старинные фургоны Cobb & Co",
+  "post": "В своей мастерской на заднем дворе мастер собирает исторический транспорт из груд металлолома. Вместе с другом он осваивает навыки колесного дела, возвращая к жизни редкие экземпляры техники.",
+  "summary": "In his backyard workshop, the former drover has resurrected Cobb & Co wagons from piles of scrap and shared his wheelwrighting skills with a mate.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/d45f8342038f3e85bf4e494a4ab5c520?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-27/cobb-and-co-restorer-outback-wheelwright/107458176",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "57d84d0d556aa7a7",
+  "roots": [
+   "бывш",
+   "восс",
+   "пого",
+   "скот",
+   "стар",
+   "фург"
+  ],
+  "queued_at": "2026-12-27T00:01:49+00:00",
+  "checked": true,
+  "joy": 7
  }
 ]

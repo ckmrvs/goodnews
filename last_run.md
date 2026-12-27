@@ -1,20 +1,21 @@
-# Последний запуск — 27.12.2026 02:34 МСК
+# Последний запуск — 27.12.2026 03:02 МСК
 
-- собрано свежих новостей: 484
-- отсеяно: уже видели — 392, стоп-слово — 3, дубль — 15
-- дошло до оценки: 74
+- собрано свежих новостей: 691
+- отсеяно: уже видели — 565, стоп-слово — 1, дубль — 19
+- дошло до оценки: 106
 - модель: gemini-3.1-flash-lite, оценено 25
-- добавлено в очередь: 0
+- переписано неудачных текстов: 1 из 1
+- добавлено в очередь: 1
 - опубликовано: 1, осталось в запасе: 67
 
 ## Что опубликовано
 
-- **Футболистка Мэри Фаулер и регбист Натан Клири объявили о помолвке** (ABC Australia, спорт) — категория «спорт» по очереди
-- картинка: 862×485
+- **NASA разработало лунные аппараты-прыгуны** (Naked Science, космос) — категория «космос» по очереди
+- картинка: 1600×900
 
 ## Запас по категориям
 
-общество — 24, медицина — 12, животные — 7, наука — 6, спорт — 6, технологии — 5, космос — 5, культура — 1, природа — 1
+общество — 24, медицина — 12, животные — 7, наука — 6, спорт — 6, технологии — 5, космос — 4, культура — 2, природа — 1
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -67,31 +68,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 6 | Texas widower faced $299,711 repayment to wife's estate; court cuts it to $4k | Times of India | Судебное решение в пользу человека, которому несправедливо предъявили огромный д |
-| 5 | Watch: Korean food is disappearing across the country - the BBC cooks some to find ou | BBC | Познавательный материал о культуре питания. |
-| 5 | Miami seabirds adapted to rooftop nesting; redevelopment threatens them again | Times of India | Экологическая проблема, но без конкретного решения или спасения. |
-| 4 | 2026 was marked by new adventures for Tokyo’s top chefs | The Japan Times | Корпоративный обзор ресторанной индустрии, не является новостью о событии. |
-| 4 | "Контур.Фокус" назвал регионы, где за год выросло количество юрлиц | ТАСС | Статистический отчет, не является радостным событием. |
-| 4 | How Europe’s security organisation narrowly avoided a breakdown | Al Jazeera | Дипломатические процессы, узкоспециальная тема. |
-| 3 | 'You have to think to change something' - Maresca on Donnarumma error | BBC Sport | Спортивная аналитика и обсуждение ошибок игрока. |
-| 3 | Суперкубок России по волейболу. Финал. Казанский «Зенит» сыграет с московским «Динамо | Спортс.ру | Анонс спортивного матча. |
-| 3 | What sparkling wines to buy for the year-end party | The Japan Times | Советы по выбору напитков, не является новостью. |
-| 3 | Sunderland win at Everton as pressure mounts on Moyes | BBC Sport | Рядовой результат футбольного матча. |
-| 3 | Кливленд – Вашингтон – во сколько и где смотреть трансляцию матча, НБА 2026/2027, 28  | Спортс.ру | Анонс спортивной трансляции. |
-| 3 | My fiancé's plane vanished when I was pregnant. I never stopped loving him | ABC Australia | Личная драма, не является новостью. |
-| 3 | Gruev howler condemns Leeds to defeat at Villa | BBC Sport | Рядовой результат футбольного матча. |
-| 3 | Лыжи. Кубок России. Большунов, Ардашев, Горбунов, Тиунов, Митрошин, Мальцев выступят  | Спортс.ру | Анонс спортивного соревнования. |
-| 3 | Strike gold with Japanese sweet potatoes this New Year’s | The Japan Times | Совет по кулинарии, не является новостью. |
-| 3 | В южных районах Камчатки штормовой ветер повалил деревья | ТАСС | Последствия непогоды, негативное событие. |
-| 2 | Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured | BBC | Политический конфликт и столкновения с полицией. |
-| 2 | Hezbollah blocks roads to Beirut airport, flights canceled | Deutsche Welle | Политический конфликт, протесты и блокировка инфраструктуры. |
-| 2 | Марочко: ВС РФ создали три плацдарма для наступления у Краматорска | ТАСС | Военная сводка. |
-| 2 | Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyi | The Japan Times | Политическая и военная угроза. |
-| 2 | В трех регионах России объявляли ракетную опасность | ТАСС | Тревожное сообщение о безопасности. |
-| 0 | Keeper clanger, horror own goal and Liverpool fury in EPL Boxing Day games | ABC Australia | дубль другой новости |
-| 0 | Korean food is having a global moment - but is struggling at home | BBC | дубль другой новости |
-| 0 | Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings | BBC Sport | дубль другой новости |
-| -3 | Lebanon on edge as Hezbollah intensifies protests, army threatens military interventi | Times of India | дубль другой новости |
+| 8 | Cobb & Co restorer finds connection, mateship and something to do in retirement | ABC Australia | Трогательная история о хобби и преемственности в старости. |
+| 6 | В Дагестане вернули электроснабжение 90% потребителей | ТАСС | Хорошая новость о восстановлении инфраструктуры. |
+| 5 | На Камчатке разработали камеру для измерения выбросов метана на болотах | ТАСС | Техническая новость, нейтральная, не несет выраженного позитива. |
+| 5 | The niche publications taking back control of video game journalism | ABC Australia | Любопытная новость о медиа-индустрии, но не является радостным событием. |
+| 3 | Another 'huge mistake' - even Maresca says Donnarumma may need rest | BBC Sport | Спортивная новость о рядовой ошибке игрока. |
+| 3 | Даллас – Финикс: смотреть онлайн прямую трансляцию матча, 27 декабря 2026 | Спортс.ру | Анонс спортивного матча, не является свершившимся событием. |
+| 3 | Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal | BBC Sport | Спортивная новость о судействе. |
+| 3 | Орландо – Милуоки – во сколько и где смотреть трансляцию матча, НБА 2026/2027, 28 дек | Спортс.ру | Анонс спортивного матча. |
+| 3 | Man City beat Newcastle despite Donnarumma howler, while Brighton win again | Al Jazeera | Рядовой обзор спортивных результатов. |
+| 3 | The referee 'panicked' - Iraola critical over Hull equaliser | BBC Sport | Спортивная новость о судействе. |
+| 3 | Новую систему оплаты труда педагогов планируют ввести до 2030 года | ТАСС | Административная новость, планы на будущее. |
+| 3 | Man Utd and Barcelona eye Mateta - Sunday's gossip | BBC Sport | Спортивные слухи, трансферы. |
+| 3 | Gomez unsure why he was asked to leave pitch | BBC Sport | Спортивная новость о судействе. |
+| 2 | Появились подробности о действиях ВС России у Краматорска | Лента.ру | Военная тематика, конфликт. |
+| 2 | US turns up heat on Cuba: Warship spotted off coast as 19 tankers move to Florida | Times of India | Политика, международная напряженность. |
+| 2 | Wave of U.S. military aircraft positioning near Cuba | The Japan Times | Политика, военная тематика. |
+| 2 | Netanyahu rallies thousands against Israel’s new government in Tel Aviv | Al Jazeera | Политика, протесты, столкновения. |
+| 2 | Модель из России загадочно исчезла во Вьетнаме | Лента.ру | Криминальная хроника, негатив. |
+| 2 | ‘May your village burn’: Anti-govt protests turn violent in Israel; videos capture ch | Times of India | Политика, протесты, насилие. |
+| 2 | В США увидели в решении Германии угрозу начала войны с Россией | Лента.ру | Политика, международный конфликт. |
+| 2 | Бернэм: Лондон изучает возможность выдать Киеву заем из активов РФ | ТАСС | Политика, санкции. |
+| 2 | Описано состояние ВСУ в Славянске | Лента.ру | Военная тематика. |
+| 2 | Израиль «поспешил» с ликвидацией одного из лидеров «Хезболлы» | Лента.ру | Политика, военная тематика. |
+| 2 | ТАСС: аэропорт Жешува возобновил работу после закрытия по требованию военных | ТАСС | Военная тематика, закрытие инфраструктуры. |
+| 2 | Аэропорты Москвы закрыли на прием и выпуск самолетов | Лента.ру | Негативная новость, закрытие аэропортов. |
 
 </details>
 
@@ -99,22 +100,22 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Times of India | 46 | 663 | 117 | 20 |
-| ТАСС | 100 | 804 | 113 | 22 |
+| Times of India | 46 | 665 | 117 | 20 |
+| ТАСС | 100 | 809 | 113 | 22 |
 | Hi-Tech Mail | 0 | 316 | 81 | 23 |
-| Phys.org | 13 | 156 | 50 | 10 |
-| Medical Xpress | 7 | 124 | 43 | 7 |
-| ABC Australia | 25 | 234 | 23 | 12 |
+| Phys.org | 11 | 156 | 50 | 10 |
+| Medical Xpress | 6 | 124 | 43 | 7 |
+| ABC Australia | 25 | 236 | 24 | 12 |
 | Good News Network | 9 | 31 | 22 | 17 |
-| Naked Science | — | 50 | 21 | 10 |
+| Naked Science | 11 | 50 | 21 | 11 |
 | Science Daily | 8 | 24 | 20 | 13 |
 | Mongabay | 19 | 46 | 20 | 11 |
-| Лента.ру | — | 722 | 19 | 11 |
-| Спортс.ру | 20 | 672 | 19 | 12 |
+| Лента.ру | 200 | 728 | 19 | 11 |
+| Спортс.ру | 20 | 674 | 19 | 12 |
 | BBC Наука | 1 | 41 | 17 | 5 |
-| BBC Sport | 35 | 366 | 12 | 5 |
-| Al Jazeera | 25 | 289 | 11 | 3 |
-| Africanews | 18 | 81 | 10 | 5 |
+| BBC Sport | 36 | 371 | 12 | 5 |
+| Al Jazeera | 25 | 291 | 11 | 3 |
+| Africanews | 17 | 81 | 10 | 5 |
 | My Modern Met | 9 | 28 | 10 | 8 |
 | France 24 | 24 | 102 | 9 | 3 |
 | Space.com | 9 | 43 | 9 | 5 |
@@ -127,21 +128,14 @@
 | Good News Network Животные | 1 | 4 | 3 | 3 |
 | Reasons to be Cheerful | 2 | 5 | 2 | 0 |
 | Deutsche Welle | 21 | 99 | 2 | 0 |
-| The Japan Times | 21 | 154 | 2 | 0 |
+| The Japan Times | 22 | 155 | 2 | 0 |
 | ESA | 5 | 10 | 2 | 0 |
 | Good News Network Дети | 5 | 2 | 2 | 1 |
 | Такие дела | 0 | 1 | 1 | 0 |
 | Good News Network Земля | 0 | 2 | 1 | 1 |
-| The Verge | 5 | 43 | 1 | 1 |
+| The Verge | 3 | 43 | 1 | 1 |
 | The Art Newspaper | 3 | 14 | 1 | 1 |
 | Colossal | 8 | 15 | 1 | 0 |
 | Open Culture | 2 | 5 | 0 | 0 |
 
 </details>
-
-## Ленты, которые не ответили
-
-Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.
-
-- Naked Science (ConnectTimeout)
-- Лента.ру (ConnectTimeout)
