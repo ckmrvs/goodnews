@@ -1,30 +1,5 @@
 [
  {
-  "id": "https://www.abc.net.au/news/2026-12-25/tasmania-working-on-christmas-day/107535872",
-  "title": "Why these Tasmanians are heading to work on Christmas Day",
-  "title_ru": "Жители Тасмании устроили благотворительный обед для тех, кто работает в Рождество",
-  "post": "Жители Тасмании, работающие в Рождество, организовали праздничный обед для сотен людей. Несмотря на смену в больницах и на паромных переправах, они находят способ создать атмосферу праздника для окружающих.",
-  "summary": "From an emergency department to a ferry terminal, these Tasmanians are working on Christmas Day, with rocky road, Santa hats and a charity lunch for hundreds along the way.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/2a74221aca97f2f454f0e9f480983be3?impolicy=wcms_crop_resize&cropH=2264&cropW=4024&xPos=0&yPos=30&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2026-12-25/tasmania-working-on-christmas-day/107535872",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "72053b091758e65b",
-  "roots": [
-   "благ",
-   "жите",
-   "рабо",
-   "рожд",
-   "тасм",
-   "устр"
-  ],
-  "queued_at": "2026-12-24T21:46:17+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://timesofindia.indiatimes.com/life-style/people/a-man-separated-from-his-family-was-spotted-near-a-school-in-mangaluru-by-an-auto-driver-in-april-with-help-from-two-charities-he-returned-to-his-andhra-pradesh-village-and-reunited-with-relatives-after-nearly-17-years/articleshow/137007510.cms",
   "title": "Mangaluru auto driver helps man reunite with family in Andhra after 17 years",
   "title_ru": "Водитель рикши помог мужчине воссоединиться с семьей спустя 17 лет",
@@ -1135,29 +1110,6 @@
   "joy": 9
  },
  {
-  "id": "http://www.africanews.com/2026/12/27/goma-diocese-hosts-christmas-meal-for-those-most-vulnerable-to-eastern-drc-war/",
-  "title": "Goma diocese hosts Christmas meal for those most vulnerable to eastern DRC war",
-  "title_ru": "В Конго устроили праздничный обед для нуждающихся",
-  "post": "В Демократической Республике Конго епископ организовал праздничный обед для тех, кто больше всего пострадал от последствий войны. Гостями стали дети-сироты, пожилые люди и семьи, оставшиеся без крова, которым подарили немного тепла и заботы в праздничный день.",
-  "summary": "To celebrate Christmas, the Bishop of Goma organised a meal for homeless children, orphans, widows, and the elderly. This act of solidarity was intended to bring a little comfort to the most vulnerable, as the war in eastern DRC continues to upend thousands of lives.",
-  "image": "http://images.euronews.com/articles/stories/10/04/94/77/640x360_cmsv2_cf1c736e-da02-520b-b527-f110f05185a7-10049477.jpg?1798355259",
-  "link": "http://www.africanews.com/2026/12/27/goma-diocese-hosts-christmas-meal-for-those-most-vulnerable-to-eastern-drc-war/",
-  "source": "Africanews",
-  "lang": "en",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "8ad83336abbffd77",
-  "roots": [
-   "конг",
-   "нужд",
-   "праз",
-   "устр"
-  ],
-  "queued_at": "2026-12-27T13:02:32+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://timesofindia.indiatimes.com/city/chandigarh/a-10-minute-blinkit-delivery-turned-into-a-life-saving-mission-in-manali-rider-spots-an-injured-dog-puts-it-inside-his-delivery-bag-and-rushes-it-to-an-animal-rescue-shelter/articleshow/137082831.cms",
   "title": "Rider Rescues Injured Dog: Blinkit rider takes hurt dog to shelter; earns praise online",
   "title_ru": "Курьер спас раненую собаку во время доставки заказа",
@@ -1383,6 +1335,31 @@
    "шинд"
   ],
   "queued_at": "2026-12-27T21:32:27+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "news717161269",
+  "title": "Kea parrots and dolphins may use play calls to express joy beyond play",
+  "title_ru": "Ученые выяснили, что животные могут выражать радость звуками",
+  "post": "Исследователи выяснили, что кеа и дельфины используют особые звуки не только во время игр, но и для выражения радости в других ситуациях. Это открытие помогает лучше понять эмоциональный мир животных и их социальные связи.",
+  "summary": "Research from the \"Joyful by Nature\" project compares expressions of joy in three distantly related, socially complex species. The study, published in the Proceedings of the National Academy of Sciences, is led by researchers from the University of California, Santa Barbara; the University of South Alabama; the University of Canterbury; Indiana University Bloomington; the University of St Andrews; and Universitat Autònoma de Barcelona.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/kea-and-dolphins-may-u.jpg",
+  "link": "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "2dbbd5b0d41db6dc",
+  "roots": [
+   "выра",
+   "выяс",
+   "живо",
+   "звук",
+   "могу",
+   "радо"
+  ],
+  "queued_at": "2026-12-27T22:01:44+00:00",
   "checked": true,
   "joy": 8
  }
