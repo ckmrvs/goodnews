@@ -1419,31 +1419,6 @@
   "joy": 7
  },
  {
-  "id": "https://mymodernmet.com/?p=862823",
-  "title": "Artist Uses 24-Karat Gold Leaf To Transform Imperfections Into Gilded Works of Beauty",
-  "title_ru": "Художница превращает изъяны в искусство с помощью золота",
-  "post": "Художница Рамона Руссу использует технику кинцуги, дополняя свои картины из угля вставками из 24-каратного золота. Так она превращает визуальные изъяны в акцентные детали, подчеркивая уникальность и человечность своих работ.",
-  "summary": "Artist Uses 24-Karat Gold Leaf To Transform Imperfections Into Gilded Works of Beauty Romanian-born artist Ramona Russu finds beauty in the imperfections that make us human. Her mixed-media paintings pair charcoal-darkened surfaces with delicate applications of 24-karat gold leaf, creating luminous compositions that explore femininity, identity, and emotional resilience. She approaches vulnerability not as a weakness to overcome, but as an essential part of being human. Russu’s artistic […]",
-  "image": "",
-  "link": "https://mymodernmet.com/ramona-russu-gold-leaf-portrait-paintings/",
-  "source": "My Modern Met",
-  "lang": "en",
-  "category": "культура",
-  "score": 8.0,
-  "fingerprint": "addcff1dede0c284",
-  "roots": [
-   "золо",
-   "изъя",
-   "иску",
-   "помо",
-   "прев",
-   "худо"
-  ],
-  "queued_at": "2026-12-26T18:31:35+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://timesofindia.indiatimes.com/life-style/people/from-50-hour-workweeks-to-a-dream-bookstore-how-motherhood-inspired-a-woman-29-to-leave-her-corporate-job-and-invest-up-to-30000-in-a-shop-she-could-bring-her-daughter-to/articleshow/137016182.cms",
   "title": "Motherhood inspired woman, 29, to quit corporate job and open a bookstore",
   "title_ru": "Молодая мама оставила корпоративную карьеру ради открытия книжного магазина",
@@ -1639,6 +1614,76 @@
    "сери"
   ],
   "queued_at": "2026-12-27T01:31:29+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://www.japantimes.co.jp/article/650791/",
+  "title": "Japanese power and city gas companies to slash rates in January",
+  "title_ru": "Японские энергокомпании снизят тарифы в январе",
+  "post": "Средний чек за электричество для домохозяйств уменьшится на 713–910 иен, а за газ — на 179–236 иен по сравнению с декабрем.",
+  "summary": "Monthly electricity bills for standard households are expected to fall by ¥713 to ¥910 and gas bills by ¥179 to ¥236 from the previous month.",
+  "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/27/581276.jpg",
+  "link": "https://www.japantimes.co.jp/business/2026/12/27/companies/japan-power-gas-rates-down-january/",
+  "source": "The Japan Times",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "bb80300be8aca8fd",
+  "roots": [
+   "сниз",
+   "тари",
+   "энер",
+   "янва",
+   "япон"
+  ],
+  "queued_at": "2026-12-27T02:02:34+00:00",
+  "checked": true,
+  "joy": 7
+ },
+ {
+  "id": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo#4",
+  "title": "Bears seal play-off spot as Bills close in on AFC top seed",
+  "title_ru": "Чикаго Беарз вышли в плей-офф НФЛ",
+  "post": "Команда Чикаго Беарз обеспечила себе место в плей-офф после успешного выступления. В то же время Баффало Биллс приблизились к лидерству в своей конференции, одержав победу в рождественском матче.",
+  "summary": "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2aea/live/0b10bc10-010f-11f2-854d-b36a61839c45.jpg",
+  "link": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "lang": "en",
+  "category": "спорт",
+  "score": 7.0,
+  "fingerprint": "ab12baa74fbea7c9",
+  "roots": [
+   "беар",
+   "вышл",
+   "чика"
+  ],
+  "queued_at": "2026-12-27T02:02:34+00:00",
+  "checked": true,
+  "joy": 7
+ },
+ {
+  "id": "https://www.japantimes.co.jp/article/650788/",
+  "title": "Illinois dominates North Carolina to win Duke’s Mayo Bowl",
+  "title_ru": "Иллинойс обыграл Северную Каролину в матче Duke’s Mayo Bowl",
+  "post": "После финального свистка тренер победителей Брет Билема по традиции принял «майонезный душ» в компании супруги и двух дочерей.",
+  "summary": "Illinois coach Bret Bielema's wife and their two daughters joined him for the traditional postgame mayonnaise bath.",
+  "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/27/581275.jpg",
+  "link": "https://www.japantimes.co.jp/sports/2026/12/27/more-sports/dukes-mayo-bowl-illinois/",
+  "source": "The Japan Times",
+  "lang": "en",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "14df66c78e1ed338",
+  "roots": [
+   "илли",
+   "каро",
+   "матч",
+   "обыг",
+   "севе"
+  ],
+  "queued_at": "2026-12-27T02:02:34+00:00",
   "checked": true,
   "joy": 8
  }
