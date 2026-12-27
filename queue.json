@@ -985,32 +985,6 @@
   "joy": 8
  },
  {
-  "id": "https://www.aljazeera.com/?t=1798358125",
-  "title": "Cuba approves homegrown Alzheimer’s drug",
-  "title_ru": "На Кубе разрешили использование препарата NeuralCIM против болезни Альцгеймера",
-  "post": "Лекарство одобрили для применения в местной системе здравоохранения, несмотря на сложности с поставками топлива из-за торговой блокады США.",
-  "summary": "NeuralCIM is approved as health system struggles under US fuel blockade.",
-  "image": "",
-  "link": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
-  "source": "Al Jazeera",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "15a6705656347b90",
-  "roots": [
-   "neur",
-   "альц",
-   "боле",
-   "испо",
-   "преп",
-   "прот",
-   "разр"
-  ],
-  "queued_at": "2026-12-27T11:02:24+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://tass.ru/obschestvo/28457471",
   "title": "В Оренбуржье ветеран ВОВ Евгения Трушечкина отмечает столетие",
   "title_ru": "Ветеран войны из Оренбуржья отметила 100-летие",
@@ -1360,6 +1334,31 @@
    "радо"
   ],
   "queued_at": "2026-12-27T22:01:44+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo#2",
+  "title": "Greaves makes history with win to reach last 16",
+  "title_ru": "Бо Грейвс первой из женщин вышла в 1/8 финала чемпионата мира по дартсу",
+  "post": "Спортсменка добилась исторического результата, обыграв Джека Дрейтона со счетом 4:2 в рамках турнира PDC.",
+  "summary": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c170/live/e9dd9750-0241-11f2-857b-116d6e26972c.jpg",
+  "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "lang": "en",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "cac08707c805bb1d",
+  "roots": [
+   "вышл",
+   "грей",
+   "дарт",
+   "женщ",
+   "фина",
+   "чемп"
+  ],
+  "queued_at": "2026-12-27T22:31:41+00:00",
   "checked": true,
   "joy": 8
  }
