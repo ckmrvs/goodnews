@@ -1309,32 +1309,6 @@
   "joy": 9
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
-  "title": "Blocking just one protein supercharges the immune system against cancer",
-  "title_ru": "Блокировка одного белка усиливает борьбу иммунитета с раком",
-  "post": "Ученые обнаружили, что блокировка одного специфического белка способна перепрограммировать иммунные клетки. Это значительно усиливает их способность распознавать и уничтожать опухоли, открывая путь к созданию новых эффективных методов терапии.",
-  "summary": "Scientists have found that blocking a single protein can reprogram immune cells, dramatically enhancing their ability to recognize and destroy cancer. The discovery could lead to powerful new treatments that supercharge the body’s natural defenses against tumors.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
-  "source": "Science Daily Здоровье",
-  "lang": "en",
-  "category": "медицина",
-  "score": 9.0,
-  "fingerprint": "fb570c23f2ae2caf",
-  "roots": [
-   "белк",
-   "блок",
-   "борь",
-   "имму",
-   "одно",
-   "рако",
-   "усил"
-  ],
-  "queued_at": "2026-12-27T16:16:57+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/us/a-centuries-old-caribbean-gardening-method-turns-kitchen-scraps-and-yard-waste-into-a-thriving-backyard-garden-using-the-taino-conuco-technique-to-grow-food-with-minimal-effort/articleshow/137084620.cms",
   "title": "Centuries-old Caribbean method turns kitchen scraps into a thriving garden",
   "title_ru": "Древний метод садоводства помогает выращивать еду из отходов",
@@ -1383,5 +1357,30 @@
   "queued_at": "2026-12-27T16:16:57+00:00",
   "checked": true,
   "joy": 9
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+  "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+  "title_ru": "Ученые создали огнеупорное покрытие, вдохновленное человеческой кожей",
+  "post": "Новое покрытие, созданное по принципу строения человеческой кожи, отталкивает воду и замедляет распространение огня. Разработка может найти применение в защите тканей, картона и гибкой электроники.",
+  "summary": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire protection for everything from fabrics and cardboard to flexible devices.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+  "source": "Science Daily",
+  "lang": "en",
+  "category": "технологии",
+  "score": 8.0,
+  "fingerprint": "a46612db59d77ce7",
+  "roots": [
+   "вдох",
+   "коже",
+   "огне",
+   "покр",
+   "созд",
+   "чело"
+  ],
+  "queued_at": "2026-12-27T16:48:07+00:00",
+  "checked": true,
+  "joy": 8
  }
 ]
