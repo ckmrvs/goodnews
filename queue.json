@@ -1,52 +1,5 @@
 [
  {
-  "id": "https://nplus1.ru/news/2026/12/24/nautilus-pearl",
-  "title": "Жемчужину наутилуса впервые идентифицировали с помощью анализа ДНК",
-  "title_ru": "Жемчужину наутилуса впервые идентифицировали по ДНК",
-  "post": "Метод позволяет точно определить происхождение органического материала без повреждения самой жемчужины.",
-  "summary": "Жемчужину наутилуса впервые идентифицировали с помощью анализа ДНК",
-  "image": "https://minio.nplus1.ru/app-images/media-revisions/1168191/4441dcfd-341f-4074-b365-0f0de4c1614a/6b2d0f481f141_cover-share.png",
-  "link": "https://nplus1.ru/news/2026/12/24/nautilus-pearl",
-  "source": "N+1",
-  "lang": "ru",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "69b1a238df2651bb",
-  "roots": [
-   "впер",
-   "жемч",
-   "иден",
-   "наут"
-  ],
-  "queued_at": "2026-12-24T13:16:19+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
-  "id": "yZTTFRrKgRirxAeusqyxEN",
-  "title": "6 skywatching highlights that made 2026 unforgettable",
-  "title_ru": "Главные астрономические явления года для любителей космоса",
-  "post": "Специалисты составили список наиболее ярких и запоминающихся небесных явлений, за которыми наблюдали астрономы-любители в течение года.",
-  "summary": "Here are our six favorite skywatching memories of 2026.",
-  "image": "https://cdn.mos.cms.futurecdn.net/ccRi6WdNK9qVVphWd2nMbY-1920-80.jpg",
-  "link": "https://www.space.com/stargazing/6-skywatching-highlights-that-made-2026-unforgettable",
-  "source": "Space.com",
-  "lang": "en",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "5fb3962e9096704d",
-  "roots": [
-   "астр",
-   "глав",
-   "косм",
-   "люби",
-   "явле"
-  ],
-  "queued_at": "2026-12-24T13:16:19+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "042c95c2195d334dd3e4144af457d402",
   "title": "Антибиотик снабдили редкоземельным «фонариком», чтобы не потерять его в пациенте",
   "title_ru": "Антибиотик снабдили светящейся меткой для контроля в организме пациента",
@@ -1085,28 +1038,6 @@
   "joy": 7
  },
  {
-  "id": "https://tass.ru/obschestvo/28456913",
-  "title": "Московские профсоюзы поделились самыми трогательными моментами с елки в Кремле",
-  "title_ru": "Трогательный момент на кремлевской елке",
-  "post": "На новогодней елке в Кремле произошел милый случай: организаторы оперативно заменили ребенку поврежденную упаковку подарка. Маленький гость остался доволен, а профсоюзы поделились этой историей как одним из самых теплых моментов праздника.",
-  "summary": "Так, ребенок потерял крышу от коробки подарка, и ему вручили новый, рассказала зампредседателя Московской федерации профсоюзов, руководитель проекта Наталья Свиридова",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28456913",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "cc008cdafde3a454",
-  "roots": [
-   "крем",
-   "моме",
-   "трог"
-  ],
-  "queued_at": "2026-12-27T03:31:29+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "https://www.sports.ru/basketball/1117513286-kuper-flegg-stal-samym-molodym-igrokom-v-istorii-nba-nabravshim-40-och.html",
   "title": "Купер Флэгг стал самым молодым игроком в истории НБА, набравшим 40+ очков и 15+ передач",
   "title_ru": "Купер Флэгг установил рекорд результативности в НБА",
@@ -1428,31 +1359,6 @@
   "joy": 8
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/kentucky-erased-more-than-118-million-in-medical-debt-days-before-christmas-taking-its-relief-programmes-total-to-270-million-and-helping-112000-residents-so-far/articleshow/137053341.cms",
-  "title": "Kentucky erases over $118m in medical debt just days before Christmas",
-  "title_ru": "В Кентукки списали медицинские долги на 118 миллионов долларов",
-  "post": "Финансовое бремя сняли с тысяч местных семей за несколько дней до Рождества. Программа помогла жителям штата избавиться от счетов за полученное лечение.",
-  "summary": "",
-  "image": "https://static.toiimg.com/photo/msid-137053659,imgsize-830765.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/kentucky-erased-more-than-118-million-in-medical-debt-days-before-christmas-taking-its-relief-programmes-total-to-270-million-and-helping-112000-residents-so-far/articleshow/137053341.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "медицина",
-  "score": 10.0,
-  "fingerprint": "5e90728c3facdeaf",
-  "roots": [
-   "долг",
-   "долл",
-   "кент",
-   "меди",
-   "милл",
-   "спис"
-  ],
-  "queued_at": "2026-12-27T12:01:41+00:00",
-  "checked": true,
-  "joy": 10
- },
- {
   "id": "https://www.theverge.com/?p=1060125",
   "title": "How China’s EVs became an existential threat to the US",
   "title_ru": "Пара спасла людей, попавших в аварию на замерзшем озере",
@@ -1522,5 +1428,53 @@
   "queued_at": "2026-12-27T13:02:32+00:00",
   "checked": true,
   "joy": 7
+ },
+ {
+  "id": "https://tass.ru/proisshestviya/28457709",
+  "title": "В Будапеште снайпер помог пожарным потушить огонь на катере",
+  "title_ru": "Снайпер помог потушить горящий катер в Будапеште",
+  "post": "Специалист прицельными выстрелами пробил два газовых баллона на прогулочном судне. Это предотвратило взрыв и позволило пожарным безопасно ликвидировать возгорание.",
+  "summary": "Он обезвредил выстрелами два газовых баллона, находившихся на прогулочном судне",
+  "image": "",
+  "link": "https://tass.ru/proisshestviya/28457709",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "3254f424a17b8cc1",
+  "roots": [
+   "буда",
+   "горя",
+   "кате",
+   "помо",
+   "поту",
+   "снай"
+  ],
+  "queued_at": "2026-12-27T13:32:28+00:00",
+  "checked": true,
+  "joy": 9
+ },
+ {
+  "id": "eZKumuGnQS7p66ZgJEUdPD",
+  "title": "Our 6 favorite astrophotos of 2026, captured by you",
+  "title_ru": "Лучшие астрофотографии года по версии читателей",
+  "post": "В подборку вошли самые яркие снимки, сделанные читателями и авторами издания за год. Среди них — северное сияние над лайнером и полное солнечное затмение в Гренландии.",
+  "summary": "From northern lights dancing above a Boeing Dreamliner to totality over Greenland, we celebrate some of the most spectacular images shared by our readers and contributors this year.",
+  "image": "https://cdn.mos.cms.futurecdn.net/PsBPz36HRiCqCfZS7pH39e-1920-80.jpg",
+  "link": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
+  "source": "Space.com",
+  "lang": "en",
+  "category": "космос",
+  "score": 8.0,
+  "fingerprint": "74179f12756c3df2",
+  "roots": [
+   "астр",
+   "верс",
+   "лучш",
+   "чита"
+  ],
+  "queued_at": "2026-12-27T13:32:28+00:00",
+  "checked": true,
+  "joy": 8
  }
 ]
