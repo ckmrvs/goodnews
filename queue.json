@@ -1318,30 +1318,6 @@
   "joy": 7
  },
  {
-  "id": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko#1",
-  "title": "New Manx scheme could pay landowners to help nature",
-  "title_ru": "На острове Мэн будут платить за восстановление природы",
-  "post": "Новая программа на острове Мэн позволит землевладельцам получать углеродные кредиты за восстановление экосистем. Эти сертификаты можно продавать компаниям, что станет финансовым стимулом для заботы о природе и сохранения биоразнообразия.",
-  "summary": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14ff/live/89fe4c90-faf2-11f1-80c4-a99833a66197.png",
-  "link": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Наука",
-  "lang": "en",
-  "category": "природа",
-  "score": 7.0,
-  "fingerprint": "f94a4905355b5a52",
-  "roots": [
-   "буду",
-   "восс",
-   "остр",
-   "плат",
-   "прир"
-  ],
-  "queued_at": "2026-12-27T07:31:31+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "https://www.sports.ru/tennis/1117514356-andreeva-sobolenko-potryasayushhie-dlinnye-nogi-prekrasnoe-chuvstvo-st.html",
   "title": "Андреева – Соболенко: «Потрясающие длинные ноги, прекрасное чувство стиля. Но главное – глаза, они просто невероятные»",
   "title_ru": "Мирра Андреева красиво поздравила Соболенко после победы в финале",
@@ -1467,6 +1443,55 @@
    "фигу"
   ],
   "queued_at": "2026-12-27T10:02:25+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "0ea78f90-01da-11f2-b69b-798f8cc17373",
+  "title": "Prague: Swimmers brave chilly Czech river for a traditional race",
+  "title_ru": "В Праге прошел традиционный зимний заплыв",
+  "post": "В Праге прошла 80-я ежегодная заплыв-гонка по реке Влтаве. В ледяной воде приняли участие 311 человек, включая профессиональных оперных певцов.",
+  "summary": "Hundreds of people braved the chilly waters of Prague’s Vltava River on Saturday for an annual post-Christmas swimming race, marking its 80th edition. A total of 311 competitors, including 208 men and 103 women, took part, with some returning year after year. Among them was opera singer Richard Haan, who has been participating for more than four decades. Locksmith Matej Kozubek took first place in the 750-metre race, describing the event as a warm-up for the Ice Swimming World Championships.",
+  "image": "https://s.france24.com/media/display/0991b418-01da-11f2-8095-dda51d11c6f2/w:1024/p:16x9/EN-20261227-101237-101353-CS.jpg",
+  "link": "https://www.france24.com/en/prague-swimmers-brave-chilly-czech-river-for-a-traditional-race",
+  "source": "France 24",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "a9b27b4bae2299ce",
+  "roots": [
+   "запл",
+   "зимн",
+   "праг",
+   "прош",
+   "трад"
+  ],
+  "queued_at": "2026-12-27T10:32:18+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28457409",
+  "title": "На Херсонщине высадили 207,6 тыс. сеянцев за год для восстановления лесов",
+  "title_ru": "На Херсонщине высадили 207,6 тысячи сеянцев для восстановления лесов",
+  "post": "Работы по озеленению провели на площади 51,9 гектара.",
+  "summary": "Работы провели на площади 51,9 га",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28457409",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "ce0742ac02f8525d",
+  "roots": [
+   "восс",
+   "выса",
+   "лесо",
+   "сеян",
+   "тыся",
+   "херс"
+  ],
+  "queued_at": "2026-12-27T10:32:18+00:00",
   "checked": true,
   "joy": 8
  }
