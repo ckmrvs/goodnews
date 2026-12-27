@@ -986,30 +986,6 @@
   "joy": 8
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/meet-brijesh-murugesan-the-18-year-old-indian-origin-student-from-concord-north-carolina-who-spent-1200-of-his-subway-wages-on-free-electronics-workshops-he-has-now-reached-over-425-children-in-the-us-and-india/articleshow/137036555.cms",
-  "title": "Indian-origin teen uses Subway wages for free workshops, reaches 425 children",
-  "title_ru": "Подросток потратил зарплату на обучение 425 детей",
-  "post": "Подросток из Индии решил направить заработанные в кафе деньги на организацию бесплатных мастер-классов. Благодаря его инициативе новые знания и навыки получили уже 425 детей.",
-  "summary": "",
-  "image": "https://static.toiimg.com/photo/msid-137036597,imgsize-571488.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/meet-brijesh-murugesan-the-18-year-old-indian-origin-student-from-concord-north-carolina-who-spent-1200-of-his-subway-wages-on-free-electronics-workshops-he-has-now-reached-over-425-children-in-the-us-and-india/articleshow/137036555.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 10.0,
-  "fingerprint": "53ae9c19fe6b0bcf",
-  "roots": [
-   "дете",
-   "зарп",
-   "обуч",
-   "подр",
-   "потр"
-  ],
-  "queued_at": "2026-12-26T23:01:39+00:00",
-  "checked": true,
-  "joy": 10
- },
- {
   "id": "https://www.abc.net.au/news/2026-12-27/female-rangers-fighting-feral-pigs-kimberley-wa/107533290",
   "title": "Helicopter flights in 47C heat no stress for these new rangers",
   "title_ru": "Женщины-рейнджеры в Австралии защищают природу в экстремальную жару",
@@ -1497,5 +1473,30 @@
   "queued_at": "2026-12-27T12:01:41+00:00",
   "checked": true,
   "joy": 10
+ },
+ {
+  "id": "https://www.theverge.com/?p=1060125",
+  "title": "How China’s EVs became an existential threat to the US",
+  "title_ru": "Пара спасла людей, попавших в аварию на замерзшем озере",
+  "post": "Пара из Миннесоты во время поездки по второстепенным дорогам заметила автомобиль, вылетевший в замерзшее озеро. Благодаря их решению свернуть с основного маршрута, пострадавших удалось вовремя обнаружить и спасти.",
+  "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in […]",
+  "image": "",
+  "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+  "source": "The Verge",
+  "lang": "en",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "af0fbb9e1b9ae924",
+  "roots": [
+   "авар",
+   "заме",
+   "люде",
+   "озер",
+   "попа",
+   "спас"
+  ],
+  "queued_at": "2026-12-27T12:32:13+00:00",
+  "checked": true,
+  "joy": 9
  }
 ]
