@@ -1,29 +1,5 @@
 [
  {
-  "id": "news717165841",
-  "title": "New window into the human brain could unlock personalized treatments for depression",
-  "title_ru": "Новый метод исследования мозга поможет в лечении депрессии",
-  "post": "Новая методика исследования молекулярных процессов в мозге поможет врачам лучше понимать природу психических расстройств. Это открывает путь к созданию персонализированных методов лечения депрессии, которые будут эффективнее стандартных подходов.",
-  "summary": "An innovative new technique for investigating the molecular machinery of the human brain could transform our understanding of psychiatric and neurological conditions, paving the way for more personalized treatments.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-window-into-the-hu-2.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-window-human-brain-personalized-treatments.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "df5c87333a617a56",
-  "roots": [
-   "депр",
-   "лече",
-   "мето",
-   "мозг",
-   "помо"
-  ],
-  "queued_at": "2026-12-24T16:16:22+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://takiedela.live/?p=354494",
   "title": "Клуб неисправимых оптимистов",
   "title_ru": "Клуб неисправимых оптимистов: как пожилые люди готовятся к Новому году",
@@ -517,30 +493,6 @@
   "queued_at": "2026-12-25T21:16:15+00:00",
   "checked": true,
   "joy": 8
- },
- {
-  "id": "5281193dc3ed9c410e904be6945c35a2",
-  "title": "В браузерной версии GTA: San Andreas появился мультиплеер",
-  "title_ru": "В браузерную версию GTA: San Andreas добавили мультиплеер",
-  "post": "Популярная модификация для GTA: San Andreas теперь доступна прямо в браузере и даже внутри Telegram. Разработчики добавили кооперативный режим, позволяющий играть вдвоем, что делает классическую игру доступнее для совместного прохождения.",
-  "summary": "Запустить игру можно и прямо в Telegram. О выходе веб-версии многопользовательской модификации SA-MP для GTA: San Andreas рассказал на DTF один из авторов проекта Никита Аксенов (Carter54). Для совместного прохождения разработчики добавили отдельный кооперативный режим. В нем можно играть вдвоем, втроем или вчетвером. В обычном мультиплеере доступно более 1000 серверов. По данным Аксенова, более чем на 360 из них есть активные игроки, а общая аудитория модификации превышает 26 тыс. человек. Среди режимов есть как «песочницы», где участники сами выбирают, чем заняться в открытом мире, так и ролевые игры, в которых нужно отыгрывать своего персонажа. И кооператив, и обычный мультиплеер работают на ПК и мобильных устройствах с Android и iOS. В браузере достаточно открыть страницу samp.rgc.zone, а в Telegram — запустить бота rgcsamp_bot. Веб-версия поддерживает геймпады и сенсорное управление. Найти компанию для совместной игры или сообщить разработчикам об ошибке можно в чате проекта. Браузерная версия SA-MP вышла спустя 20 лет после релиза оригинальной модификации. По словам Аксенова, последние три недели перед выпуском он дорабатывал веб-версию вместе с Дмитрием Комаровым из DosZone Team. Ранее эта команда перенесла в браузер пошаговую стратегию «Герои Меча и Магии III».",
-  "image": "https://resizer.mail.ru/p/d9e90a73-5ef8-54d2-96c7-87b8487d4844/AQAKMklhJSlMhOejM6mljSkH-cDgXmPMZOQG5TTgP2jcomkhj_b6N0N1hzMJbzjBF_n51S1PgbroO7t5Ws00jOniyFo.jpg",
-  "link": "https://hi-tech.mail.ru/news/164698-v-brauzernoi-versii-gta-san-andreas-poyavilsya-multipleer/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "5336f54cbad746c8",
-  "roots": [
-   "andr",
-   "брау",
-   "верс",
-   "доба",
-   "муль"
-  ],
-  "queued_at": "2026-12-25T22:16:21+00:00",
-  "checked": true,
-  "joy": 7
  },
  {
   "id": "https://timesofindia.indiatimes.com/world/us/a-north-carolina-couple-bought-two-bear-cubs-to-keep-them-from-being-separated-then-took-them-home-when-another-zoo-threatened-to-send-them-to-auction-the-brothers-are-now-23-and-live-together-in-california/articleshow/137010606.cms",
@@ -1331,29 +1283,6 @@
   "joy": 7
  },
  {
-  "id": "https://timesofindia.indiatimes.com/science/nature/more-than-28000-hollow-concrete-reef-balls-were-installed-across-eight-acres-in-virginias-lynnhaven-river-basin-oyster-numbers-across-lynnhaven-bay-and-other-restored-sites-rose-from-6-million-to-60-million/articleshow/137054721.cms",
-  "title": "Virginia installs 28,000 reef balls; oyster numbers rise from 6m to 60m",
-  "title_ru": "Восстановление популяции устриц в Вирджинии",
-  "post": "В Вирджинии установили более 28 тысяч искусственных рифов в бассейне реки Линнхейвен. Благодаря этому популяция устриц выросла в десять раз — с 6 до 60 миллионов. Вместе с ними в реку вернулись крабы, рыбы и другие морские обитатели, восстанавливая природный баланс.",
-  "summary": "Virginia placed more than 28,000 reef balls across eight acres in the Lynnhaven River Basin to aid oyster recovery. Researchers estimate oyster populations rose from six million to 60 million, alongside reef life. Worms, clams, crabs and fish moved in, and black sea bass used the structures as nurseries. Scans and tracking models mapped reef growth and larval movement, informing sanctuary and harvest plans in Tangier and Pocomoke Sounds.",
-  "image": "https://static.toiimg.com/photo/msid-137055311,imgsize-149756.cms",
-  "link": "https://timesofindia.indiatimes.com/science/nature/more-than-28000-hollow-concrete-reef-balls-were-installed-across-eight-acres-in-virginias-lynnhaven-river-basin-oyster-numbers-across-lynnhaven-bay-and-other-restored-sites-rose-from-6-million-to-60-million/articleshow/137054721.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "8d00d43378686c7b",
-  "roots": [
-   "вирд",
-   "восс",
-   "попу",
-   "устр"
-  ],
-  "queued_at": "2026-12-27T15:47:22+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://www.sports.ru/football/1117516613-u-zhoao-pedro-xet-trik-v-matche-s-koventri-forvard-vyshel-v-starte-che.html",
   "title": "Жоао Педро сделал хет-трик в матче с «Ковентри» и сказал «I’m back» в камеру. Форвард вышел в старте «Челси» впервые после травмы",
   "title_ru": "Жоао Педро вернулся в состав Челси после травмы с хет-триком",
@@ -1376,6 +1305,82 @@
    "челс"
   ],
   "queued_at": "2026-12-27T15:47:22+00:00",
+  "checked": true,
+  "joy": 9
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
+  "title": "Blocking just one protein supercharges the immune system against cancer",
+  "title_ru": "Блокировка одного белка усиливает борьбу иммунитета с раком",
+  "post": "Ученые обнаружили, что блокировка одного специфического белка способна перепрограммировать иммунные клетки. Это значительно усиливает их способность распознавать и уничтожать опухоли, открывая путь к созданию новых эффективных методов терапии.",
+  "summary": "Scientists have found that blocking a single protein can reprogram immune cells, dramatically enhancing their ability to recognize and destroy cancer. The discovery could lead to powerful new treatments that supercharge the body’s natural defenses against tumors.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
+  "source": "Science Daily Здоровье",
+  "lang": "en",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "fb570c23f2ae2caf",
+  "roots": [
+   "белк",
+   "блок",
+   "борь",
+   "имму",
+   "одно",
+   "рако",
+   "усил"
+  ],
+  "queued_at": "2026-12-27T16:16:57+00:00",
+  "checked": true,
+  "joy": 9
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/a-centuries-old-caribbean-gardening-method-turns-kitchen-scraps-and-yard-waste-into-a-thriving-backyard-garden-using-the-taino-conuco-technique-to-grow-food-with-minimal-effort/articleshow/137084620.cms",
+  "title": "Centuries-old Caribbean method turns kitchen scraps into a thriving garden",
+  "title_ru": "Древний метод садоводства помогает выращивать еду из отходов",
+  "post": "Древний метод конуко, пришедший от коренных народов Карибских островов, позволяет превращать кухонные отходы и опавшие листья в питательную почву. Этот способ помогает выращивать овощи и фрукты, экономя на покупке удобрений и продуктов.",
+  "summary": "Originating with the Indigenous Taíno people of the Caribbean, the conuco gardening method uses decomposing kitchen scraps, fallen leaves and yard waste to nourish plants naturally. Gardener Rene Ramos continues the tradition in his backyard, growing bananas, cucumbers and squash. As grocery costs and sustainability concerns encourage home gardening, this low-maintenance approach offers an alternative to conventional cultivation.",
+  "image": "https://static.toiimg.com/photo/msid-137084719,imgsize-112327.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/a-centuries-old-caribbean-gardening-method-turns-kitchen-scraps-and-yard-waste-into-a-thriving-backyard-garden-using-the-taino-conuco-technique-to-grow-food-with-minimal-effort/articleshow/137084620.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "a97e773112e53d55",
+  "roots": [
+   "выра",
+   "древ",
+   "мето",
+   "отхо",
+   "помо",
+   "садо"
+  ],
+  "queued_at": "2026-12-27T16:16:57+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
+  "title": "Autism’s many genetic causes may share a surprising biological connection",
+  "title_ru": "Ученые нашли общую биологическую причину разных форм аутизма",
+  "post": "Исследователи выяснили, что разные генетические мутации, связанные с аутизмом, нарушают одни и те же процессы при развитии мозга. Эти сбои часто носят временный характер, что открывает новые возможности для раннего вмешательства и помощи детям.",
+  "summary": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to be temporary developmental delays, potentially revealing new opportunities for early intervention.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
+  "source": "Science Daily Здоровье",
+  "lang": "en",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "18e8ed6db89d9c29",
+  "roots": [
+   "аути",
+   "биол",
+   "нашл",
+   "общу",
+   "прич",
+   "разн"
+  ],
+  "queued_at": "2026-12-27T16:16:57+00:00",
   "checked": true,
   "joy": 9
  }
