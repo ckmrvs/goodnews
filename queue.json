@@ -1309,56 +1309,6 @@
   "joy": 8
  },
  {
-  "id": "https://lenta.ru/news/2026/12/27/dzyudoist-s-bratom-spasli-lyzhnikov-iz-pod-laviny-vo-frantsii/",
-  "title": "Дзюдоист с братом спасли лыжников из-под лавины во Франции",
-  "title_ru": "Дзюдоист с братом спасли лыжников из-под лавины во Франции",
-  "post": "Спортсмен вместе с братом помог выбраться из-под снежного завала лыжникам, попавшим в лавину во французских Альпах. Братья оказались рядом в момент схода снега и оперативно организовали спасательную операцию.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png",
-  "link": "https://lenta.ru/news/2026/12/27/dzyudoist-s-bratom-spasli-lyzhnikov-iz-pod-laviny-vo-frantsii/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "b45dc309b499c0da",
-  "roots": [
-   "брат",
-   "дзюд",
-   "лави",
-   "лыжн",
-   "спас",
-   "фран"
-  ],
-  "queued_at": "2026-12-27T17:17:09+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
-  "id": "https://tass.ru/sport/28457899",
-  "title": "Шахматистка Лагно в день рождения стала лидером чемпионата мира по рапиду",
-  "title_ru": "Екатерина Лагно возглавила чемпионат мира по рапиду в день рождения",
-  "post": "Российская шахматистка вышла на первое место в турнирной таблице на соревнованиях в Самарканде. Имя победительницы станет известно 28 декабря.",
-  "summary": "Турнир завершится 28 декабря",
-  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261227/9684663.jpg",
-  "link": "https://tass.ru/sport/28457899",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "e1f99ad53b455cf8",
-  "roots": [
-   "возг",
-   "екат",
-   "лагн",
-   "рапи",
-   "рожд",
-   "чемп"
-  ],
-  "queued_at": "2026-12-27T17:17:09+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "https://timesofindia.indiatimes.com/city/delhi/indigo-crew-gets-surprise-christmas-gifts-from-passenger-at-30000-feet-but-captain-has-a-heartwarming-surprise-waiting-for-him-after-landing-complete-with-handwritten-notes-and-handmade-flowers/articleshow/137083113.cms",
   "title": "IndiGo crew gets Christmas gifts from passenger, but captain has a surprise waiting",
   "title_ru": "Пассажир поздравил экипаж самолета с праздником и получил ответный сюрприз",
@@ -1384,5 +1334,29 @@
   "queued_at": "2026-12-27T17:47:46+00:00",
   "checked": true,
   "joy": 9
+ },
+ {
+  "id": "https://tass.ru/kultura/28457921",
+  "title": "В Екатеринбурге открылся зимний фестиваль \"Энергия РМК\"",
+  "title_ru": "В Екатеринбурге открылся зимний фестиваль «Энергия РМК»",
+  "post": "Для жителей и гостей города заработали несколько тематических площадок. Посетителей ждут активности на свежем воздухе.",
+  "summary": "Для жителей и гостей города открыли несколько тематических площадок",
+  "image": "",
+  "link": "https://tass.ru/kultura/28457921",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "96072665372290a8",
+  "roots": [
+   "екат",
+   "зимн",
+   "откр",
+   "фест",
+   "энер"
+  ],
+  "queued_at": "2026-12-27T18:17:08+00:00",
+  "checked": true,
+  "joy": 7
  }
 ]
