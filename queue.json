@@ -1638,29 +1638,5 @@
   "queued_at": "2026-12-27T02:02:34+00:00",
   "checked": true,
   "joy": 7
- },
- {
-  "id": "https://www.japantimes.co.jp/article/650788/",
-  "title": "Illinois dominates North Carolina to win Duke’s Mayo Bowl",
-  "title_ru": "Иллинойс обыграл Северную Каролину в матче Duke’s Mayo Bowl",
-  "post": "После финального свистка тренер победителей Брет Билема по традиции принял «майонезный душ» в компании супруги и двух дочерей.",
-  "summary": "Illinois coach Bret Bielema's wife and their two daughters joined him for the traditional postgame mayonnaise bath.",
-  "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/27/581275.jpg",
-  "link": "https://www.japantimes.co.jp/sports/2026/12/27/more-sports/dukes-mayo-bowl-illinois/",
-  "source": "The Japan Times",
-  "lang": "en",
-  "category": "спорт",
-  "score": 8.0,
-  "fingerprint": "14df66c78e1ed338",
-  "roots": [
-   "илли",
-   "каро",
-   "матч",
-   "обыг",
-   "севе"
-  ],
-  "queued_at": "2026-12-27T02:02:34+00:00",
-  "checked": true,
-  "joy": 8
  }
 ]
