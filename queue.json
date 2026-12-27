@@ -1400,5 +1400,54 @@
   "queued_at": "2026-12-27T13:32:28+00:00",
   "checked": true,
   "joy": 8
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/city/chandigarh/a-10-minute-blinkit-delivery-turned-into-a-life-saving-mission-in-manali-rider-spots-an-injured-dog-puts-it-inside-his-delivery-bag-and-rushes-it-to-an-animal-rescue-shelter/articleshow/137082831.cms",
+  "title": "Rider Rescues Injured Dog: Blinkit rider takes hurt dog to shelter; earns praise online",
+  "title_ru": "Курьер спас раненую собаку во время доставки заказа",
+  "post": "Курьер во время доставки заметил раненую собаку, не остался в стороне и отвез ее в приют в специальной сумке. Поступок стал вирусным, а организация по спасению животных поблагодарила неравнодушного мужчину за помощь.",
+  "summary": "A Blinkit rider in Manali found a dog needing treatment during delivery and arranged transport. He placed it in a company bag and took it to Manali Strays' rescue shelter. The organisation posted footage online and described the journey as more than a delivery alone. It had not identified him, but thanked him for helping the dog receive treatment promptly.",
+  "image": "https://static.toiimg.com/photo/msid-137082964,imgsize-115585.cms",
+  "link": "https://timesofindia.indiatimes.com/city/chandigarh/a-10-minute-blinkit-delivery-turned-into-a-life-saving-mission-in-manali-rider-spots-an-injured-dog-puts-it-inside-his-delivery-bag-and-rushes-it-to-an-animal-rescue-shelter/articleshow/137082831.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "животные",
+  "score": 10.0,
+  "fingerprint": "446a8c9c6f1ec6e9",
+  "roots": [
+   "врем",
+   "дост",
+   "зака",
+   "курь",
+   "ране",
+   "соба"
+  ],
+  "queued_at": "2026-12-27T14:47:00+00:00",
+  "checked": true,
+  "joy": 10
+ },
+ {
+  "id": "d0f5e7e2-0110-11f2-b3aa-d7041ac36dfc",
+  "title": "The week in pictures: Solstice at Stonehenge, a winter supermoon and Santa comes to town",
+  "title_ru": "Фотоподборка недели: суперлуние, Стоунхендж и праздничное настроение",
+  "post": "В подборку вошли снимки зимнего суперлуния, празднование солнцестояния в Стоунхендже и предновогодние кадры с Санта-Клаусами в самых неожиданных местах.",
+  "summary": "From a winter supermoon that lit up the night sky to solstice celebrations at Stonehenge and santas cropping up in unexpected places, FRANCE 24 looks back at some of the week’s most striking images.",
+  "image": "https://s.france24.com/media/display/30f53e86-0111-11f2-b711-216aed18483f/w:1024/p:16x9/Semaine-solstice.jpg",
+  "link": "https://www.france24.com/en/americas/20261227-the-week-in-pictures-solstice-at-stonehenge-a-winter-supermoon-and-santa-comes-to-town",
+  "source": "France 24",
+  "lang": "en",
+  "category": "космос",
+  "score": 7.0,
+  "fingerprint": "b5b60eecaba86530",
+  "roots": [
+   "неде",
+   "праз",
+   "стоу",
+   "супе",
+   "фото"
+  ],
+  "queued_at": "2026-12-27T14:47:00+00:00",
+  "checked": true,
+  "joy": 7
  }
 ]
