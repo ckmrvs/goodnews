@@ -462,30 +462,6 @@
   "joy": 9
  },
  {
-  "id": "news717326104",
-  "title": "X-rays capture first atomic snapshot of key methane-making enzyme in its active state",
-  "title_ru": "Ученые впервые сфотографировали фермент, производящий метан",
-  "post": "Ученые впервые получили детальный снимок фермента, который вырабатывает большую часть метана на планете. Это открытие стало результатом сорокалетних поисков и помогает лучше понять процессы, влияющие на состав атмосферы Земли.",
-  "summary": "After a search covering nearly four decades, researchers have captured the first snapshot of the active form of the microbial enzyme that makes most of the world's methane, which is a major component of natural gas, the second-most-used energy source in the U.S.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/x-rays-capture-first-a.jpg",
-  "link": "https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "9db5db98d6823e87",
-  "roots": [
-   "впер",
-   "мета",
-   "прои",
-   "сфот",
-   "ферм"
-  ],
-  "queued_at": "2026-12-24T19:16:31+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "https://takiedela.live/?p=354494",
   "title": "Клуб неисправимых оптимистов",
   "title_ru": "Клуб неисправимых оптимистов: как пожилые люди готовятся к Новому году",
@@ -1371,32 +1347,6 @@
   "joy": 7
  },
  {
-  "id": "https://timesofindia.indiatimes.com/life-style/people/from-50-hour-workweeks-to-a-dream-bookstore-how-motherhood-inspired-a-woman-29-to-leave-her-corporate-job-and-invest-up-to-30000-in-a-shop-she-could-bring-her-daughter-to/articleshow/137016182.cms",
-  "title": "Motherhood inspired woman, 29, to quit corporate job and open a bookstore",
-  "title_ru": "Молодая мама оставила корпоративную карьеру ради открытия книжного магазина",
-  "post": "Лидия Дилворт решилась на открытие собственного книжного магазина после рождения дочери. На запуск проекта ушло несколько лет планирования и около 30 тысяч долларов, но теперь мечта молодой мамы стала реальностью.",
-  "summary": "Lydia Dilworth opened a bookstore in Weston, Missouri, in May 2025 after years of planning. She estimates startup costs reached $20,000 to $30,000, covering renovations, books, and initial business expenses. After her daughter’s birth, she balanced her corporate job, family care, and bookstore preparations before resigning in March 2025. The bookstore opened two months later and now exceeds monthly profit goals, although Dilworth earns less than before.",
-  "image": "https://static.toiimg.com/photo/msid-137016249,imgsize-141690.cms",
-  "link": "https://timesofindia.indiatimes.com/life-style/people/from-50-hour-workweeks-to-a-dream-bookstore-how-motherhood-inspired-a-woman-29-to-leave-her-corporate-job-and-invest-up-to-30000-in-a-shop-she-could-bring-her-daughter-to/articleshow/137016182.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "70cbf51255f9369b",
-  "roots": [
-   "карь",
-   "книж",
-   "корп",
-   "мага",
-   "моло",
-   "оста",
-   "откр"
-  ],
-  "queued_at": "2026-12-26T21:01:19+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://www.abc.net.au/news/2026-12-27/tas-daniel-j-townsend-creativity-disability-idpwd/107516020",
   "title": "A poetry workshop changed a lifetime of self-perception for Daniel J Townsend",
   "title_ru": "Поэтический кружок помог музыканту обрести уверенность в себе",
@@ -1636,5 +1586,30 @@
   "queued_at": "2026-12-27T03:31:29+00:00",
   "checked": true,
   "joy": 7
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/a-man-left-an-ohio-prison-with-no-home-car-or-job-after-nearly-a-decade-behind-bars-just-over-a-year-later-he-rallied-55-businesses-to-provide-602-christmas-gifts-for-families-near-his-illinois-home/articleshow/137054698.cms",
+  "title": "Christmas celebrations: Nave brings 55 businesses together to deliver 602 gifts to children",
+  "title_ru": "Крис Нейв объединил 55 компаний для вручения 602 подарков детям в Иллинойсе",
+  "post": "На празднике в общественном центре Грант-Парка семьи получили бесплатные обеды и поучаствовали в развлекательной программе. Собранные подарки также передали в церковь Another Chance для благотворительной акции Operation Cover Chicago.",
+  "summary": "After leaving prison, Chris Nave returned to Illinois without a home, car or job and set out to rebuild. He organized a free Christmas celebration at Grant Park Community Center, bringing local businesses together to provide food, activities and gifts. Families enjoyed Irish music, bingo, a film, prizes and Santa, then received free meals. Donated presents were later sent to Another Chance Church for Operation Cover Chicago.",
+  "image": "https://static.toiimg.com/photo/msid-137054732,imgsize-151120.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/a-man-left-an-ohio-prison-with-no-home-car-or-job-after-nearly-a-decade-behind-bars-just-over-a-year-later-he-rallied-55-businesses-to-provide-602-christmas-gifts-for-families-near-his-illinois-home/articleshow/137054698.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "29eea64c0a187859",
+  "roots": [
+   "вруч",
+   "детя",
+   "илли",
+   "комп",
+   "объе",
+   "пода"
+  ],
+  "queued_at": "2026-12-27T04:01:57+00:00",
+  "checked": true,
+  "joy": 9
  }
 ]
