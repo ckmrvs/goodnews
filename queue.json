@@ -1,56 +1,5 @@
 [
  {
-  "id": "042c95c2195d334dd3e4144af457d402",
-  "title": "Антибиотик снабдили редкоземельным «фонариком», чтобы не потерять его в пациенте",
-  "title_ru": "Антибиотик снабдили светящейся меткой для контроля в организме пациента",
-  "post": "Ученые добавили к антибиотикам редкоземельные металлы тербий и европий. Это позволяет отслеживать перемещение лекарства внутри организма с помощью свечения, что поможет врачам точнее контролировать процесс лечения и не терять препарат из виду.",
-  "summary": "Ученые добавили к антибиотику тербий и европий. Получившиеся комплексы светятся даже в сложной биологической среде. Исследователи из университетов Гранады и Хаэна (Испания) предложили необычный способ наблюдения за антибиотиками: они объединили лекарственное вещество с комплексами редкоземельных металлов, способными излучать свет. Получившиеся соединения сохраняют способность светиться даже в среде, имитирующей условия внутри живых клеток. В перспективе технология поможет выяснять, куда именно попадает лекарство и взаимодействует ли оно с нужными биологическими мишенями. Результаты исследования опубликованы в журнале Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy. В центре экспериментов оказался левофлоксацин — антибиотик, который применяют при бактериальных инфекциях, в том числе дыхательных и мочевыводящих путей. У этого препарата есть интересная особенность: он способен поглощать свет, а затем испускать его. Ученые решили использовать это свойство, чтобы заставить светиться и другие вещества. В роли световой антенны Исследователи объединили левофлоксацин с солями двух металлов — тербия и европия. Оба относятся к редкоземельным ма и давно нашли применение в технологиях отображения информации, светодиодах и системах обнаружения веществ. В получившихся соединениях заработал так называемый антенный эффект. Молекулы антибиотика поглощают поступающую световую энергию и передают ее ионам металлов. В результате те начинают испускать более выраженный характерный световой сигнал.",
-  "image": "https://resizer.mail.ru/p/6668e080-5d6f-509f-96c4-cf5ed1db220c/AQAKzbVxtCJGho2YMA4uPqSylWIngiYiRNZsS7zYh3_h-XCyGtPAR4AQl69tqBa6xU9pwFnNluwNtJJLDs3pzKItdwI.jpg",
-  "link": "https://hi-tech.mail.ru/news/164578-antibiotik-snabdili-redkozemelnym-fonarikom-chtoby-ne-poteryat-ego-v-paciente/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "6e606ede9e8e1a3b",
-  "roots": [
-   "анти",
-   "конт",
-   "метк",
-   "орга",
-   "паци",
-   "свет",
-   "снаб"
-  ],
-  "queued_at": "2026-12-24T13:46:12+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
-  "id": "news717315569",
-  "title": "Too many Australians may be avoiding their 'poo test'—a new saliva DNA test could change that",
-  "title_ru": "Новый анализ слюны поможет в ранней диагностике рака кишечника",
-  "post": "Метод может стать альтернативой стандартному скринингу, который многие игнорируют. Своевременное обнаружение заболевания позволяет добиться выживаемости в 95% случаев.",
-  "summary": "The good news is that if bowel cancer is found early through a screening test, 95% of people survive.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2022/bowel.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-australians-poo-saliva-dna.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "e48eebaeff1ff2a3",
-  "roots": [
-   "анал",
-   "диаг",
-   "кише",
-   "помо",
-   "ранн",
-   "слюн"
-  ],
-  "queued_at": "2026-12-24T14:16:16+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://news.mongabay.com/?post_type=short-article&p=340521",
   "title": "New spider species in Thailand camouflages itself with a thick coat of soil",
   "title_ru": "В Таиланде открыли новый вид пауков с грязевым камуфляжем",
@@ -915,31 +864,6 @@
   "queued_at": "2026-12-26T22:31:29+00:00",
   "checked": true,
   "joy": 8
- },
- {
-  "id": "https://www.abc.net.au/news/2026-12-27/female-rangers-fighting-feral-pigs-kimberley-wa/107533290",
-  "title": "Helicopter flights in 47C heat no stress for these new rangers",
-  "title_ru": "Женщины-рейнджеры в Австралии защищают природу в экстремальную жару",
-  "post": "Женская группа рейнджеров из народа Ньикина-Мангала начала работу в регионе Кимберли. Несмотря на экстремальную жару, они следят за здоровьем местных экосистем, борясь с распространением инвазивных видов животных и болезней.",
-  "summary": "Just weeks after starting operations, the Strong Nyikina Mangala Women Rangers are playing a key role fighting feral animals and infectious diseases in the Kimberley.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/2510f1fce58a4ddae8e8d6bca1d9e3f0?impolicy=wcms_crop_resize&cropH=856&cropW=1522&xPos=230&yPos=138&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2026-12-27/female-rangers-fighting-feral-pigs-kimberley-wa/107533290",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "природа",
-  "score": 7.0,
-  "fingerprint": "29084d0006235995",
-  "roots": [
-   "авст",
-   "женщ",
-   "защи",
-   "прир",
-   "рейн",
-   "экст"
-  ],
-  "queued_at": "2026-12-27T00:31:52+00:00",
-  "checked": true,
-  "joy": 7
  },
  {
   "id": "https://www.bbc.co.uk/sport/rugby-union/articles/cw777jm6xjjjo#3",
