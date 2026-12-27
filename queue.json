@@ -1,54 +1,5 @@
 [
  {
-  "id": "https://news.mongabay.com/?post_type=short-article&p=340521",
-  "title": "New spider species in Thailand camouflages itself with a thick coat of soil",
-  "title_ru": "В Таиланде открыли новый вид пауков с грязевым камуфляжем",
-  "post": "Исследователи обнаружили взрослых особей и молодняк в ходе недавнего научного исследования.",
-  "summary": "Researchers have described a new species of walking mud spider in Thailand for the first time, notable for covering itself in a thick layer of soil camouflage, according to a recent study. “Presumably, they do this throughout their lives, since we found adults and juveniles at different instars [life stage between molts] that are wearing […]",
-  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24071826/Low-Res_67c22f7c-f534-4722-973c-0c1eb9da1729-700x512.jpg",
-  "link": "https://news.mongabay.com/short-article/2026/12/new-spider-species-in-thailand-camouflages-itself-with-a-thick-coat-of-soil/",
-  "source": "Mongabay",
-  "lang": "en",
-  "category": "животные",
-  "score": 7.0,
-  "fingerprint": "54e24f3beb403419",
-  "roots": [
-   "гряз",
-   "каму",
-   "откр",
-   "паук",
-   "таил"
-  ],
-  "queued_at": "2026-12-24T15:17:05+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
-  "id": "http://www.africanews.com/2026/12/24/christmas-traditions-bring-bethlehems-manger-square-to-life/",
-  "title": "Christmas traditions bring Bethlehem's Manger Square to life",
-  "title_ru": "Вифлеем ожил благодаря праздничным традициям и детским оркестрам",
-  "post": "В канун праздника на площади собрались сотни местных скаутских оркестров с волынками и барабанами. Участники шествия подарили жителям атмосферу надежды и поддержки.",
-  "summary": "On Christmas Eve, Bethlehem’s Manger Square came alive with festive decorations, families and hundreds of Palestinian Christian scout bands playing bagpipes and drums, carrying a message of peace, hope and solidarity with the Palestinian people.",
-  "image": "http://images.euronews.com/articles/stories/10/04/76/76/640x360_cmsv2_1dfdc700-d1c0-54ce-8144-28a30fc10714-10047676.jpg?1798123682",
-  "link": "http://www.africanews.com/2026/12/24/christmas-traditions-bring-bethlehems-manger-square-to-life/",
-  "source": "Africanews",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "014709bf90155e9a",
-  "roots": [
-   "благ",
-   "вифл",
-   "детс",
-   "орке",
-   "праз",
-   "трад"
-  ],
-  "queued_at": "2026-12-24T15:46:11+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "news717165841",
   "title": "New window into the human brain could unlock personalized treatments for depression",
   "title_ru": "Новый метод исследования мозга поможет в лечении депрессии",
@@ -1331,54 +1282,6 @@
   "joy": 9
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/rong-niu-first-performed-at-an-nba-game-in-1993-not-as-a-player-but-riding-a-unicycle-and-balancing-bowls-she-is-now-a-candidate-to-become-the-first-halftime-performer-in-basketballs-hall-of-fame/articleshow/137054340.cms",
-  "title": "NBA unicycle performer Rong Niu could become first halftime act in Hall of Fame",
-  "title_ru": "Артистка NBA может войти в Зал славы баскетбола",
-  "post": "Ронг Ню, известная как «Красная панда», может стать первым артистом перерыва, включенным в Зал славы баскетбола. Она покорила публику в 1993 году своим уникальным номером, балансируя на восьмифутовом моноцикле, и теперь получила шанс на официальное признание своих заслуг перед лигой.",
-  "summary": "Rong Niu, the performer known as Red Panda, is eligible for the Basketball Hall of Fame as a contributor. She captivated NBA audiences in 1993 by balancing bowls atop an eight-foot unicycle. Journalist Pablo Torre has championed her induction with a petition backed by basketball reporters. The Hall will announce its selections in April, with the enshrinement ceremony set to begin in August 2027.",
-  "image": "https://static.toiimg.com/photo/msid-137054402,imgsize-145492.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/rong-niu-first-performed-at-an-nba-game-in-1993-not-as-a-player-but-riding-a-unicycle-and-balancing-bowls-she-is-now-a-candidate-to-become-the-first-halftime-performer-in-basketballs-hall-of-fame/articleshow/137054340.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "2eec687156ddf9ab",
-  "roots": [
-   "арти",
-   "баск",
-   "войт",
-   "слав"
-  ],
-  "queued_at": "2026-12-27T13:02:32+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
-  "id": "https://tass.ru/proisshestviya/28457709",
-  "title": "В Будапеште снайпер помог пожарным потушить огонь на катере",
-  "title_ru": "Снайпер помог потушить горящий катер в Будапеште",
-  "post": "Специалист прицельными выстрелами пробил два газовых баллона на прогулочном судне. Это предотвратило взрыв и позволило пожарным безопасно ликвидировать возгорание.",
-  "summary": "Он обезвредил выстрелами два газовых баллона, находившихся на прогулочном судне",
-  "image": "",
-  "link": "https://tass.ru/proisshestviya/28457709",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "3254f424a17b8cc1",
-  "roots": [
-   "буда",
-   "горя",
-   "кате",
-   "помо",
-   "поту",
-   "снай"
-  ],
-  "queued_at": "2026-12-27T13:32:28+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://timesofindia.indiatimes.com/city/chandigarh/a-10-minute-blinkit-delivery-turned-into-a-life-saving-mission-in-manali-rider-spots-an-injured-dog-puts-it-inside-his-delivery-bag-and-rushes-it-to-an-animal-rescue-shelter/articleshow/137082831.cms",
   "title": "Rider Rescues Injured Dog: Blinkit rider takes hurt dog to shelter; earns praise online",
   "title_ru": "Курьер спас раненую собаку во время доставки заказа",
@@ -1426,5 +1329,54 @@
   "queued_at": "2026-12-27T14:47:00+00:00",
   "checked": true,
   "joy": 7
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/science/nature/more-than-28000-hollow-concrete-reef-balls-were-installed-across-eight-acres-in-virginias-lynnhaven-river-basin-oyster-numbers-across-lynnhaven-bay-and-other-restored-sites-rose-from-6-million-to-60-million/articleshow/137054721.cms",
+  "title": "Virginia installs 28,000 reef balls; oyster numbers rise from 6m to 60m",
+  "title_ru": "Восстановление популяции устриц в Вирджинии",
+  "post": "В Вирджинии установили более 28 тысяч искусственных рифов в бассейне реки Линнхейвен. Благодаря этому популяция устриц выросла в десять раз — с 6 до 60 миллионов. Вместе с ними в реку вернулись крабы, рыбы и другие морские обитатели, восстанавливая природный баланс.",
+  "summary": "Virginia placed more than 28,000 reef balls across eight acres in the Lynnhaven River Basin to aid oyster recovery. Researchers estimate oyster populations rose from six million to 60 million, alongside reef life. Worms, clams, crabs and fish moved in, and black sea bass used the structures as nurseries. Scans and tracking models mapped reef growth and larval movement, informing sanctuary and harvest plans in Tangier and Pocomoke Sounds.",
+  "image": "https://static.toiimg.com/photo/msid-137055311,imgsize-149756.cms",
+  "link": "https://timesofindia.indiatimes.com/science/nature/more-than-28000-hollow-concrete-reef-balls-were-installed-across-eight-acres-in-virginias-lynnhaven-river-basin-oyster-numbers-across-lynnhaven-bay-and-other-restored-sites-rose-from-6-million-to-60-million/articleshow/137054721.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "8d00d43378686c7b",
+  "roots": [
+   "вирд",
+   "восс",
+   "попу",
+   "устр"
+  ],
+  "queued_at": "2026-12-27T15:47:22+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://www.sports.ru/football/1117516613-u-zhoao-pedro-xet-trik-v-matche-s-koventri-forvard-vyshel-v-starte-che.html",
+  "title": "Жоао Педро сделал хет-трик в матче с «Ковентри» и сказал «I’m back» в камеру. Форвард вышел в старте «Челси» впервые после травмы",
+  "title_ru": "Жоао Педро вернулся в состав Челси после травмы с хет-триком",
+  "post": "Форвард Челси Жоао Педро впервые вышел в стартовом составе после долгого восстановления от травмы. В матче против Ковентри он оформил хет-трик, забив три мяча за игру. После третьего гола нападающий эмоционально отметил свое возвращение на поле.",
+  "summary": "Жоао Педро сделал хет-трик, выйдя в стартовом составе «Челси» впервые после травмы. Нападающий забил три мяча в ворота « Ковентри » в матче 17-го тура АПЛ – он отличился на 7-й, 56-й и 62-й минутах. После третьего гола Педро сказал в камеру: «I’m back!» («Я вернулся!» – Спортс’‘). Напомним, Педро проводит вторую игру за « Челси » после травмы, из-за которой не выходил на поле с 17 октября по 21 декабря. Сегодня он появился в стартовом составе впервые после возвращения. Всего в нынешнем сезоне бразилец провел 9 матчей во всех турнирах, забил 8 голов и отдал 3 голевых передачи. Подробную статистику 25-летнего форварда можно найти здесь .",
+  "image": "",
+  "link": "https://www.sports.ru/football/1117516613-u-zhoao-pedro-xet-trik-v-matche-s-koventri-forvard-vyshel-v-starte-che.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 9.0,
+  "fingerprint": "964694153bfab723",
+  "roots": [
+   "верн",
+   "педр",
+   "посл",
+   "сост",
+   "трав",
+   "трик",
+   "челс"
+  ],
+  "queued_at": "2026-12-27T15:47:22+00:00",
+  "checked": true,
+  "joy": 9
  }
 ]
