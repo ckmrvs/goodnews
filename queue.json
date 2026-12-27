@@ -661,30 +661,6 @@
   "joy": 9
  },
  {
-  "id": "https://naked-science.ru/?p=1237046",
-  "title": "Физики описали кротовую нору с четырьмя горловинами",
-  "title_ru": "Физики описали кротовую нору с четырьмя горловинами",
-  "post": "Японские физики построили пятимерную модель кротовой норы, у которой может быть сразу четыре горловины. В зависимости от выбранного пути через этот гипотетический объект, путешественнику придется пройти через разные типы «входов» — сферические или кольцевые.",
-  "summary": "Японские физики показали, что у кротовой норы с двумя концами могут быть сразу четыре горловины. В их пятимерной модели две горловины оказались сферическими, а две — кольцевыми. От выбранного пути через нору зависит, какую из кольцевых горловин придется пересечь первой.",
-  "image": "https://naked-science.ru/wp-content/uploads/2026/12/wormhole-throats.jpg",
-  "link": "https://naked-science.ru/article/physics/wormhole-throats",
-  "source": "Naked Science",
-  "lang": "ru",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "89bd84ef4475fc65",
-  "roots": [
-   "горл",
-   "крот",
-   "опис",
-   "физи",
-   "четы"
-  ],
-  "queued_at": "2026-12-25T07:46:42+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo#1",
   "title": "How the West's new animal arrivals are settling in",
   "title_ru": "В зоопарке показали новых обитателей",
@@ -1637,6 +1613,55 @@
    "фург"
   ],
   "queued_at": "2026-12-27T00:01:49+00:00",
+  "checked": true,
+  "joy": 7
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-27/female-rangers-fighting-feral-pigs-kimberley-wa/107533290",
+  "title": "Helicopter flights in 47C heat no stress for these new rangers",
+  "title_ru": "Женщины-рейнджеры в Австралии защищают природу в экстремальную жару",
+  "post": "Женская группа рейнджеров из народа Ньикина-Мангала начала работу в регионе Кимберли. Несмотря на экстремальную жару, они следят за здоровьем местных экосистем, борясь с распространением инвазивных видов животных и болезней.",
+  "summary": "Just weeks after starting operations, the Strong Nyikina Mangala Women Rangers are playing a key role fighting feral animals and infectious diseases in the Kimberley.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/2510f1fce58a4ddae8e8d6bca1d9e3f0?impolicy=wcms_crop_resize&cropH=856&cropW=1522&xPos=230&yPos=138&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-27/female-rangers-fighting-feral-pigs-kimberley-wa/107533290",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "природа",
+  "score": 7.0,
+  "fingerprint": "29084d0006235995",
+  "roots": [
+   "авст",
+   "женщ",
+   "защи",
+   "прир",
+   "рейн",
+   "экст"
+  ],
+  "queued_at": "2026-12-27T00:31:52+00:00",
+  "checked": true,
+  "joy": 7
+ },
+ {
+  "id": "https://www.bbc.co.uk/sport/rugby-union/articles/cw777jm6xjjjo#3",
+  "title": "Parry hat-trick inspires Ospreys win against Scarlets",
+  "title_ru": "Регбист Сэм Парри оформил хет-трик в победном матче",
+  "post": "Капитан команды Оспрейз Сэм Парри оформил хет-трик в дерби против Скарлетс. Его результативная игра помогла команде одержать уверенную победу в чемпионате по регби.",
+  "summary": "Ospreys co-captain Sam Parry scores a hat-trick of tries as his side routed Scarlets in the United Rugby Championship west Wales derby in Swansea.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40bc/live/20af1c80-015d-11f2-bc13-2bdd798e3731.jpg",
+  "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw777jm6xjjjo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "lang": "en",
+  "category": "спорт",
+  "score": 7.0,
+  "fingerprint": "d0e7e6ba91531e01",
+  "roots": [
+   "матч",
+   "офор",
+   "парр",
+   "побе",
+   "регб"
+  ],
+  "queued_at": "2026-12-27T00:31:52+00:00",
   "checked": true,
   "joy": 7
  }
