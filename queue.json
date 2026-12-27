@@ -1287,31 +1287,6 @@
   "joy": 8
  },
  {
-  "id": "news717161269",
-  "title": "Kea parrots and dolphins may use play calls to express joy beyond play",
-  "title_ru": "Ученые выяснили, что животные могут выражать радость звуками",
-  "post": "Исследователи выяснили, что кеа и дельфины используют особые звуки не только во время игр, но и для выражения радости в других ситуациях. Это открытие помогает лучше понять эмоциональный мир животных и их социальные связи.",
-  "summary": "Research from the \"Joyful by Nature\" project compares expressions of joy in three distantly related, socially complex species. The study, published in the Proceedings of the National Academy of Sciences, is led by researchers from the University of California, Santa Barbara; the University of South Alabama; the University of Canterbury; Indiana University Bloomington; the University of St Andrews; and Universitat Autònoma de Barcelona.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/kea-and-dolphins-may-u.jpg",
-  "link": "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "2dbbd5b0d41db6dc",
-  "roots": [
-   "выра",
-   "выяс",
-   "живо",
-   "звук",
-   "могу",
-   "радо"
-  ],
-  "queued_at": "2026-12-27T22:01:44+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo#2",
   "title": "Greaves makes history with win to reach last 16",
   "title_ru": "Бо Грейвс первой из женщин вышла в 1/8 финала чемпионата мира по дартсу",
@@ -1335,5 +1310,54 @@
   "queued_at": "2026-12-27T22:31:41+00:00",
   "checked": true,
   "joy": 8
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245428",
+  "title": "Real-life Scenes of Love Actually: Families Reunite in Airport, Coming Home for Christmas",
+  "title_ru": "Трогательные встречи близких в аэропортах перед Рождеством",
+  "post": "В аэропортах по всему миру люди встречают своих близких, прилетевших домой на Рождество. Эти искренние моменты радости напоминают сцены из добрых праздничных фильмов, когда долгожданная встреча становится лучшим подарком.",
+  "summary": "Heartwarming photos capture family and friends reuniting for Christmas at airports including UK’s Heathrow. Each created a scene reminiscent of the 2003 holiday classic Love Actually, in which the opening and closing scenes were shot in London’s Heathrow. SWNS News captured the tender moments this week as a quarter-million people reunited with families for the […] The post Real-life Scenes of Love Actually: Families Reunite in Airport, Coming Home for Christmas appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "18a5be2910c330ab",
+  "roots": [
+   "аэро",
+   "близ",
+   "встр",
+   "пере",
+   "рожд",
+   "трог"
+  ],
+  "queued_at": "2026-12-27T23:31:25+00:00",
+  "checked": true,
+  "joy": 9
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28458197",
+  "title": "В Крыму спасли заблудившихся в ущелье туристов",
+  "title_ru": "В Крыму спасли заблудившихся в ущелье туристов",
+  "post": "Туристы, заблудившиеся в горном ущелье, были найдены спасателями. Медицинская помощь участникам похода не потребовалась, их жизни и здоровью ничего не угрожает.",
+  "summary": "Медицинская помощь им не потребовалась",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28458197",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "4deb40cff6808ab7",
+  "roots": [
+   "забл",
+   "крым",
+   "спас",
+   "тури",
+   "ущел"
+  ],
+  "queued_at": "2026-12-27T23:31:25+00:00",
+  "checked": true,
+  "joy": 9
  }
 ]
