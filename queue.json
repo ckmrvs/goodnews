@@ -1002,29 +1002,6 @@
   "joy": 8
  },
  {
-  "id": "https://nplus1.ru/news/2026/12/25/mole-ascending-and-descending-downpipes",
-  "title": "Крот преодолел шесть метров по вертикальным водосточным трубам",
-  "title_ru": "Крот совершил необычное восхождение по трубам",
-  "post": "Биологи зафиксировали удивительный случай: крот смог преодолеть шесть метров по вертикальным водосточным трубам. Это необычное поведение для животного, которое обычно обитает под землей.",
-  "summary": "Крот преодолел шесть метров по вертикальным водосточным трубам",
-  "image": "https://minio.nplus1.ru/app-images/media-revisions/1168546/27c189c3-c3e8-4122-920d-6e7731db66b4/6b2e885e2c8d2_cover-share.png",
-  "link": "https://nplus1.ru/news/2026/12/25/mole-ascending-and-descending-downpipes",
-  "source": "N+1",
-  "lang": "ru",
-  "category": "животные",
-  "score": 8.0,
-  "fingerprint": "45ff99bfe643c589",
-  "roots": [
-   "восх",
-   "необ",
-   "сове",
-   "труб"
-  ],
-  "queued_at": "2026-12-25T17:31:33+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://tass.ru/obschestvo/28454923",
   "title": "Норильчане за восемь часов собрали 1,5 млн рублей на помощь жителям Дудинки",
   "title_ru": "Норильчане собрали 1,5 млн рублей для пострадавших от аварии в Дудинке",
@@ -1638,5 +1615,31 @@
   "queued_at": "2026-12-27T00:31:52+00:00",
   "checked": true,
   "joy": 7
+ },
+ {
+  "id": "https://www.bbc.co.uk/sport/rugby-union/articles/c5744x712kw4o#4",
+  "title": "Dragons end 22-game losing streak against Cardiff",
+  "title_ru": "Команда Dragons прервала серию из 22 поражений в матче с Кардиффом",
+  "post": "Победу удалось вырвать в решающие минуты встречи на стадионе Родни Пэрейд в рамках чемпионата United Rugby Championship.",
+  "summary": "Dragons strike late to end nightmare 22-game losing streak against rivals Cardiff at Rodney Parade in the United Rugby Championship.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ad1/live/2eee4cc0-014f-11f2-b31d-41f86b6a9378.jpg",
+  "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c5744x712kw4o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "lang": "en",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "a27f359356dd3453",
+  "roots": [
+   "drag",
+   "кард",
+   "кома",
+   "матч",
+   "пора",
+   "прер",
+   "сери"
+  ],
+  "queued_at": "2026-12-27T01:31:29+00:00",
+  "checked": true,
+  "joy": 8
  }
 ]
