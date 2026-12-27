@@ -346,28 +346,6 @@
   "joy": 9
  },
  {
-  "id": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo#1",
-  "title": "How the West's new animal arrivals are settling in",
-  "title_ru": "В зоопарке показали новых обитателей",
-  "post": "Сотрудники опубликовали свежие фотографии молодых животных, которые осваиваются на новом месте к зимним праздникам.",
-  "summary": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/329d/live/13806c70-fac9-11f1-ae35-e9a3296410f4.png",
-  "link": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Наука",
-  "lang": "en",
-  "category": "животные",
-  "score": 8.0,
-  "fingerprint": "4db7d578d52aca32",
-  "roots": [
-   "зооп",
-   "обит",
-   "пока"
-  ],
-  "queued_at": "2026-12-25T08:47:08+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://tass.ru/nauka/28453949",
   "title": "Российский биопринтер для стоматологии успешно прошел технические испытания",
   "title_ru": "Российский биопринтер для стоматологии прошел технические испытания",
@@ -1498,5 +1476,51 @@
   "queued_at": "2026-12-27T12:32:13+00:00",
   "checked": true,
   "joy": 9
+ },
+ {
+  "id": "http://www.africanews.com/2026/12/27/goma-diocese-hosts-christmas-meal-for-those-most-vulnerable-to-eastern-drc-war/",
+  "title": "Goma diocese hosts Christmas meal for those most vulnerable to eastern DRC war",
+  "title_ru": "В Конго устроили праздничный обед для нуждающихся",
+  "post": "В Демократической Республике Конго епископ организовал праздничный обед для тех, кто больше всего пострадал от последствий войны. Гостями стали дети-сироты, пожилые люди и семьи, оставшиеся без крова, которым подарили немного тепла и заботы в праздничный день.",
+  "summary": "To celebrate Christmas, the Bishop of Goma organised a meal for homeless children, orphans, widows, and the elderly. This act of solidarity was intended to bring a little comfort to the most vulnerable, as the war in eastern DRC continues to upend thousands of lives.",
+  "image": "http://images.euronews.com/articles/stories/10/04/94/77/640x360_cmsv2_cf1c736e-da02-520b-b527-f110f05185a7-10049477.jpg?1798355259",
+  "link": "http://www.africanews.com/2026/12/27/goma-diocese-hosts-christmas-meal-for-those-most-vulnerable-to-eastern-drc-war/",
+  "source": "Africanews",
+  "lang": "en",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "8ad83336abbffd77",
+  "roots": [
+   "конг",
+   "нужд",
+   "праз",
+   "устр"
+  ],
+  "queued_at": "2026-12-27T13:02:32+00:00",
+  "checked": true,
+  "joy": 9
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/rong-niu-first-performed-at-an-nba-game-in-1993-not-as-a-player-but-riding-a-unicycle-and-balancing-bowls-she-is-now-a-candidate-to-become-the-first-halftime-performer-in-basketballs-hall-of-fame/articleshow/137054340.cms",
+  "title": "NBA unicycle performer Rong Niu could become first halftime act in Hall of Fame",
+  "title_ru": "Артистка NBA может войти в Зал славы баскетбола",
+  "post": "Ронг Ню, известная как «Красная панда», может стать первым артистом перерыва, включенным в Зал славы баскетбола. Она покорила публику в 1993 году своим уникальным номером, балансируя на восьмифутовом моноцикле, и теперь получила шанс на официальное признание своих заслуг перед лигой.",
+  "summary": "Rong Niu, the performer known as Red Panda, is eligible for the Basketball Hall of Fame as a contributor. She captivated NBA audiences in 1993 by balancing bowls atop an eight-foot unicycle. Journalist Pablo Torre has championed her induction with a petition backed by basketball reporters. The Hall will announce its selections in April, with the enshrinement ceremony set to begin in August 2027.",
+  "image": "https://static.toiimg.com/photo/msid-137054402,imgsize-145492.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/rong-niu-first-performed-at-an-nba-game-in-1993-not-as-a-player-but-riding-a-unicycle-and-balancing-bowls-she-is-now-a-candidate-to-become-the-first-halftime-performer-in-basketballs-hall-of-fame/articleshow/137054340.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "спорт",
+  "score": 7.0,
+  "fingerprint": "2eec687156ddf9ab",
+  "roots": [
+   "арти",
+   "баск",
+   "войт",
+   "слав"
+  ],
+  "queued_at": "2026-12-27T13:02:32+00:00",
+  "checked": true,
+  "joy": 7
  }
 ]
