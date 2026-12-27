@@ -1,32 +1,5 @@
 {
  "seen_ids": [
-  "https://tass.ru/proisshestviya/28435557",
-  "https://tass.ru/obschestvo/28441195",
-  "f009eb69c853f4d4b3d97c4dc7d06f44",
-  "https://www.abc.net.au/news/2026-12-22/man-charged-over-alleged-axe-attack-appears-in-court/107526798",
-  "https://www.sports.ru/football/1117482770-barselona-vyigrala-apellyacziyu-po-isku-atletiko-o-popytkax-podpisat-a.html",
-  "https://www.sports.ru/football/1117479849-bajer-vozglavil-tabliczu-bundesligi-posle-14-turov-borussiya-otstaet-n.html",
-  "https://tass.ru/mezhdunarodnaya-panorama/28437581",
-  "https://www.abc.net.au/news/2026-12-22/public-captures-police-car-chase-though-canberra/107526890",
-  "https://tass.ru/obschestvo/28438309",
-  "https://timesofindia.indiatimes.com/world/us/us-court-orders-release-of-woman-detained-by-ice-in-chaotic-seattle-airport-arrest/articleshow/136936621.cms",
-  "https://www.sports.ru/football/1117481733-myu-edinstvennyj-klub-apl-bez-vyezdnyx-pobed-za-16-turov.html",
-  "https://www.sports.ru/basketball/1117484420-rajan-dann-pochti-pereprygnul-cherez-dzhonatana-kumingu-i-votknul-dank.html",
-  "news717082830",
-  "https://lenta.ru/news/2026/12/21/o-krizise-mobilizatsionnoy-armii-v-evrope/",
-  "https://www.japantimes.co.jp/article/650618/",
-  "https://tass.ru/proisshestviya/28439923",
-  "13245c8e958dfba4071e38b36c1e2afb",
-  "news716558859",
-  "https://www.sports.ru/hockey/1117483586-trener-shanxaya-lav-ne-prishel-na-press-konferencziyu-iz-za-ploxogo-sa.html",
-  "https://lenta.ru/news/2026/12/21/novyy-terminal-aeroporta-otkryli-v-krupnom-rossiyskom-gorode/",
-  "4b23eca32c0569046ace9af942b17bda",
-  "https://techcrunch.com/?p=3201327",
-  "https://tass.ru/mezhdunarodnaya-panorama/28436523",
-  "https://lenta.ru/news/2026/12/21/vsu-atakovali-promzonu-rossiyskogo-goroda/",
-  "https://lenta.ru/news/2026/12/21/eks-zamministra-oborony-ivanov-pered-prigovorom-vspomnil-frazu-iz-anny-kareninoy/",
-  "https://tass.ru/obschestvo/28440541",
-  "https://tass.ru/obschestvo/28438843",
   "https://tass.ru/mezhdunarodnaya-panorama/28429927",
   "https://www.sports.ru/football/1117482419-strelecz-o-rabote-nagucheva-na-matche-reala-staryj-nedobryj-vinisius-s.html",
   "https://www.sports.ru/hockey/1117483707-kuzneczov-o-tom-kogda-obespechil-sebya-na-vsyu-zhizn-v-29-let-mne-pozv.html",
@@ -7999,7 +7972,34 @@
   "https://timesofindia.indiatimes.com/business/india-business/customers-repay-loans-but-face-recovery-calls-wait-for-refunds-and-struggle-to-get-loan-closure-papers-rbi-study-finds-five-recurring-bank-service-failures-accounted-for-30-7-of-complaints-as-banks-fail-to-close-the-loop/articleshow/137053002.cms",
   "https://tass.ru/ekonomika/28456923",
   "https://lenta.ru/news/2026/12/26/rossiyanka-zastavila-veterinarov-poplatitsya-za-mikroyaichki-shpitsa/",
-  "https://timesofindia.indiatimes.com/city/agra/meet-vipin-kumar-mathuras-tte-who-generated-rs-1-01-crore-in-railway-revenue-through-10230-ticket-checking-cases-in-212-working-days-becoming-the-first-north-central-railway-ticket-examiner-to-cross-the-rs-1-crore-mark/articleshow/137074133.cms"
+  "https://timesofindia.indiatimes.com/city/agra/meet-vipin-kumar-mathuras-tte-who-generated-rs-1-01-crore-in-railway-revenue-through-10230-ticket-checking-cases-in-212-working-days-becoming-the-first-north-central-railway-ticket-examiner-to-cross-the-rs-1-crore-mark/articleshow/137074133.cms",
+  "https://www.bbc.co.uk/news/articles/cv5yye85lrrro#0",
+  "https://www.sports.ru/hockey/1117510247-utrennij-dajdzhest.html",
+  "https://www.bbc.co.uk/news/articles/cqrkk011ggjno#1",
+  "https://www.japantimes.co.jp/article/650799/",
+  "https://tass.ru/obschestvo/28433729",
+  "https://timesofindia.indiatimes.com/sports/cricket/news/steve-smith-creates-wtc-history-becomes-only-the-second-batter-after-joe-root-to-achieve-historic-feat/articleshow/137074678.cms",
+  "https://www.sports.ru/football/1117513226-czska-pokazal-novuyu-bazu-stroitelstvo-idet-po-grafiku.html",
+  "https://lenta.ru/news/2026/12/27/poyavilis-podrobnosti-ob-atake-vsu-na-rossiyskiy-region/",
+  "https://www.aljazeera.com/?t=1798339849",
+  "https://tass.ru/obschestvo/28456969",
+  "https://timesofindia.indiatimes.com/city/gurgaon/a-haryana-man-bought-second-hand-maruti-800-and-got-its-registration-extended-sellers-repeated-absence-at-sdms-office-stalled-ownership-transfer-consumer-commission-directs-seller-to-complete-formalities-and-pay-rs-11000-for-mental-harassment/articleshow/137074388.cms",
+  "https://www.sports.ru/hockey/1117513235-ovechkin-ne-vyxodil-na-led-kogda-kolambus-dvazhdy-snimal-vratarya-sand.html",
+  "https://lenta.ru/news/2026/12/27/v-norvegii-udivilis-kovarnoy-igre-britanii-protiv-rossii/",
+  "https://www.aljazeera.com/?t=1798342973",
+  "https://tass.ru/obschestvo/28456949",
+  "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-ai-ceo-mustafa-suleyman-sees-ai-doing-incredible-things-among-all-the-chaos-and-damage-that-ai-agents-have-been-doing-reason-is-same-as-sam-altman-says-it-can-cure-/articleshow/137074095.cms",
+  "https://www.sports.ru/football/1117513146-pochettino-o-tom-kak-otprazdnoval-rozhdestvo-ochen-skuchno-ya-ne-pil-n.html",
+  "https://lenta.ru/news/2026/12/27/geroy-rossii-raskryl-sudbu-ukrainy-posle-treh-etapov-peremiriya/",
+  "https://tass.ru/sport/28456965",
+  "https://timesofindia.indiatimes.com/technology/tech-news/new-year-phone-photography-tips-how-to-shoot-fireworks-group-and-party-photos/articleshow/137060777.cms",
+  "https://www.sports.ru/hockey/1117513139-ovechkin-nabral-1699-e-ochko-v-nxl-assist-v-matche-s-kolambusom-kapita.html",
+  "https://lenta.ru/news/2026/12/27/drony-atakovali-rossiyskiy-gorod/",
+  "https://tass.ru/obschestvo/28456967",
+  "https://lenta.ru/news/2026/12/26/v-rossii-vyskazalis-ob-itogah-pervogo-rozhdestvenskogo-peremiriya-s-ukrainoy/",
+  "https://tass.ru/obschestvo/28456961",
+  "https://lenta.ru/news/2026/12/26/rfs-ne-uvidel-osnovaniy-dlya-nakazaniya-torpedo/",
+  "https://tass.ru/kultura/28456963"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -8467,7 +8467,8 @@
   "4344fbfd7808b2f0",
   "14df66c78e1ed338",
   "5e6aced5d0967f4f",
-  "9db5db98d6823e87"
+  "9db5db98d6823e87",
+  "ed8268541fdc3116"
  ],
  "published": [
   {
@@ -12091,6 +12092,15 @@
    "score": 7.0,
    "category": "наука",
    "at": "2026-12-27T04:02:01+00:00"
+  },
+  {
+   "title": "Из старой машины скорой помощи сделали сани для развозки подарков",
+   "post": "Компания превратила списанную машину скорой помощи в сани Санта-Клауса. На этом необычном транспорте сотрудники собрали и развезли рождественские подарки для семей, оказавшихся в трудной жизненной ситуации.",
+   "link": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
+   "source": "Good News Network",
+   "score": 9.0,
+   "category": "общество",
+   "at": "2026-12-27T04:31:32+00:00"
   }
  ],
  "published_roots": [
@@ -15849,9 +15859,18 @@
    "прои",
    "сфот",
    "ферм"
+  ],
+  [
+   "маши",
+   "пода",
+   "помо",
+   "разв",
+   "сдел",
+   "скор",
+   "стар"
   ]
  ],
- "last_category": "наука",
+ "last_category": "общество",
  "served": {
   "Smithsonian": "2026-12-23T22:01:40+00:00",
   "My Modern Met": "2026-12-26T18:31:35+00:00",
@@ -15861,28 +15880,28 @@
   "Good News Network Дети": "2026-12-22T08:31:25+00:00",
   "Open Culture": "2026-12-25T09:16:57+00:00",
   "Colossal": "2026-12-23T18:01:51+00:00",
-  "ТАСС": "2026-12-27T04:01:57+00:00",
-  "Лента.ру": "2026-12-27T04:01:57+00:00",
+  "ТАСС": "2026-12-27T04:31:27+00:00",
+  "Лента.ру": "2026-12-27T04:31:27+00:00",
   "Hi-Tech Mail": "2026-12-27T03:31:29+00:00",
-  "Спортс.ру": "2026-12-27T04:01:57+00:00",
+  "Спортс.ру": "2026-12-27T04:31:27+00:00",
   "Reasons to be Cheerful": "2026-12-23T08:31:53+00:00",
   "Good News Network Животные": "2026-12-22T10:01:42+00:00",
   "ESA": "2026-12-23T14:01:53+00:00",
   "France 24": "2026-12-26T21:01:19+00:00",
-  "Times of India": "2026-12-27T04:01:57+00:00",
+  "Times of India": "2026-12-27T04:31:27+00:00",
   "Phys.org": "2026-12-26T21:31:29+00:00",
   "Medical Xpress": "2026-12-26T20:31:38+00:00",
   "Naked Science": "2026-12-26T13:32:12+00:00",
   "Good News Network": "2026-12-26T20:31:38+00:00",
-  "BBC": "2026-12-27T00:31:52+00:00",
+  "BBC": "2026-12-27T04:31:27+00:00",
   "BBC Наука": "2026-12-25T13:46:57+00:00",
-  "Al Jazeera": "2026-12-27T04:01:57+00:00",
+  "Al Jazeera": "2026-12-27T04:31:27+00:00",
   "Deutsche Welle": "2026-12-27T04:01:57+00:00",
   "BBC Sport": "2026-12-27T02:31:28+00:00",
   "N+1": "2026-12-25T17:31:33+00:00",
   "CBC": "2026-12-27T02:31:28+00:00",
   "ABC Australia": "2026-12-27T04:01:57+00:00",
-  "The Japan Times": "2026-12-27T03:31:29+00:00",
+  "The Japan Times": "2026-12-27T04:31:27+00:00",
   "Africanews": "2026-12-26T16:32:43+00:00",
   "Science Daily": "2026-12-26T18:31:35+00:00",
   "NASA": "2026-12-26T05:46:14+00:00",
@@ -16570,15 +16589,15 @@
   },
   "2026-12-27": {
    "Лента.ру": {
-    "seen": 46
+    "seen": 52
    },
    "ТАСС": {
-    "seen": 50,
+    "seen": 57,
     "good": 2,
     "posted": 1
    },
    "Times of India": {
-    "seen": 27,
+    "seen": 31,
     "good": 7
    },
    "BBC Sport": {
@@ -16586,16 +16605,16 @@
     "good": 5
    },
    "Спортс.ру": {
-    "seen": 27,
+    "seen": 31,
     "posted": 1
    },
    "The Japan Times": {
-    "seen": 17,
+    "seen": 18,
     "good": 3,
     "posted": 1
    },
    "Al Jazeera": {
-    "seen": 11
+    "seen": 13
    },
    "ABC Australia": {
     "seen": 12,
@@ -16609,7 +16628,7 @@
     "posted": 1
    },
    "BBC": {
-    "seen": 1
+    "seen": 2
    },
    "N+1": {
     "posted": 1
@@ -16624,6 +16643,9 @@
     "seen": 1
    },
    "Phys.org": {
+    "posted": 1
+   },
+   "Good News Network": {
     "posted": 1
    }
   }
