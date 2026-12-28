@@ -1061,31 +1061,6 @@
   "joy": 8
  },
  {
-  "id": "https://tass.ru/obschestvo/28458895",
-  "title": "В Москве спасли девочку с редким врожденным и нарушающим носовое дыхание пороком",
-  "title_ru": "В Москве спасли ребенка с редким врожденным пороком",
-  "post": "В Москве врачи успешно провели сложнейшую операцию девочке с редким врожденным пороком, который мешал ей нормально дышать. Методику лечения применили в России впервые.",
-  "summary": "Операцию провели впервые в России по авторской методике",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28458895",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 10.0,
-  "fingerprint": "df78844947a30c44",
-  "roots": [
-   "врож",
-   "моск",
-   "поро",
-   "ребе",
-   "редк",
-   "спас"
-  ],
-  "queued_at": "2026-12-28T06:31:21+00:00",
-  "checked": true,
-  "joy": 10
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/us/indian-origin-educator-kallol-guha-left-india-with-3-50-in-1969-and-washed-dishes-in-denmark-his-medical-school-began-with-fewer-than-10-students-and-nearly-1000-alumni-now-practise-in-the-us-and-canada/articleshow/137090765.cms",
   "title": "Indian man left with $3.50, washed dishes; his medical school has 1,000 alumni",
   "title_ru": "История врача, который основал медицинскую школу после жизни в бедности",
@@ -1162,5 +1137,28 @@
   "queued_at": "2026-12-28T09:01:56+00:00",
   "checked": true,
   "joy": 9
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/28/odin-iz-samyh-fotogenichnyh-katkov-rossii-otkrylsya-v-kazani/",
+  "title": "Один из самых фотогеничных катков России открылся в Казани",
+  "title_ru": "В Казани открылся один из самых фотогеничных катков России",
+  "post": "Ледовая площадка оформлена с особым вниманием к деталям, чтобы создать праздничную атмосферу для жителей и гостей города.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/28/12/20261228122450025/pic_997bf34662a7273af7758c47aef33899.jpg",
+  "link": "https://lenta.ru/news/2026/12/28/odin-iz-samyh-fotogenichnyh-katkov-rossii-otkrylsya-v-kazani/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "41e0fef05577a77b",
+  "roots": [
+   "каза",
+   "катк",
+   "откр",
+   "самы",
+   "фото"
+  ],
+  "queued_at": "2026-12-28T09:31:39+00:00",
+  "joy": 8
  }
 ]
