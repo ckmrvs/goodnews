@@ -810,33 +810,6 @@
   "joy": 10
  },
  {
-  "id": "https://timesofindia.indiatimes.com/city/delhi/indigo-crew-gets-surprise-christmas-gifts-from-passenger-at-30000-feet-but-captain-has-a-heartwarming-surprise-waiting-for-him-after-landing-complete-with-handwritten-notes-and-handmade-flowers/articleshow/137083113.cms",
-  "title": "IndiGo crew gets Christmas gifts from passenger, but captain has a surprise waiting",
-  "title_ru": "Пассажир поздравил экипаж самолета с праздником и получил ответный сюрприз",
-  "post": "Пассажир рейса IndiGo решил поблагодарить бортпроводников за их работу в праздники и вручил им подарки. В ответ пилоты пригласили его в кабину, чтобы лично поблагодарить и передать рукописную записку, а стюардессы подарили цветы, сделанные из салфеток.",
-  "summary": "Ravneet Pahwa surprised IndiGo crew members with Christmas gifts during a flight, thanking holiday workers. A cabin attendant later told him the captain requested a photograph after the flight landed. Pilots gave Pahwa a handwritten note while cabin staff presented flowers made from tissue paper. Pahwa shared the exchange online, noting he had not expected the crew’s gifts and response. Social media users praised the exchange and crew response online.",
-  "image": "https://static.toiimg.com/photo/msid-137083694,imgsize-1010639.cms",
-  "link": "https://timesofindia.indiatimes.com/city/delhi/indigo-crew-gets-surprise-christmas-gifts-from-passenger-at-30000-feet-but-captain-has-a-heartwarming-surprise-waiting-for-him-after-landing-complete-with-handwritten-notes-and-handmade-flowers/articleshow/137083113.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "403647c670e29a98",
-  "roots": [
-   "отве",
-   "пасс",
-   "позд",
-   "полу",
-   "праз",
-   "само",
-   "сюрп",
-   "экип"
-  ],
-  "queued_at": "2026-12-27T17:47:46+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://tass.ru/kultura/28457921",
   "title": "В Екатеринбурге открылся зимний фестиваль \"Энергия РМК\"",
   "title_ru": "В Екатеринбурге открылся зимний фестиваль «Энергия РМК»",
@@ -1089,34 +1062,6 @@
   "joy": 9
  },
  {
-  "id": "https://naked-science.ru/?p=1237430",
-  "title": "У летучих мышей нашли клетки, которые помогают заново запустить биологические часы печени",
-  "title_ru": "У летучих мышей нашли клетки, помогающие печени просыпаться после спячки",
-  "post": "Исследователи обнаружили у летучих мышей особые клетки, которые помогают печени восстанавливать суточный ритм после зимней спячки. Даже при падении температуры тела до 9 градусов Цельсия в них сохраняется активность гена, отвечающего за сигнальный белок, запускающий работу органа.",
-  "summary": "У летучих мышей нашли клетки, которые, по-видимому, помогают печени вернуться к суточному ритму при пробуждении от зимнего оцепенения. Даже когда температура тела зверьков падает до девяти градусов Цельсия, в этих клетках остается доступным для считывания ген сигнального белка. С его помощью одни клетки печени могут настраивать биологические часы других.",
-  "image": "https://naked-science.ru/wp-content/uploads/2026/12/rickett-281226.webp",
-  "link": "https://naked-science.ru/article/biology/bat-liver-clock",
-  "source": "Naked Science",
-  "lang": "ru",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "e779ad0577dfe096",
-  "roots": [
-   "клет",
-   "лету",
-   "мыше",
-   "нашл",
-   "пече",
-   "помо",
-   "посл",
-   "прос",
-   "спяч"
-  ],
-  "queued_at": "2026-12-28T04:31:34+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "https://www.sports.ru/basketball/1117520606-bratya-endryu-i-rajan-nembxard-vpervye-sygrali-drug-protiv-druga-v-mat.html",
   "title": "Братья Эндрю и Райан Нембхард впервые сыграли друг против друга в матче НБА",
   "title_ru": "Братья Нембхард впервые сыграли друг против друга в НБА",
@@ -1191,5 +1136,58 @@
   "queued_at": "2026-12-28T07:01:48+00:00",
   "checked": true,
   "joy": 8
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/indian-origin-educator-kallol-guha-left-india-with-3-50-in-1969-and-washed-dishes-in-denmark-his-medical-school-began-with-fewer-than-10-students-and-nearly-1000-alumni-now-practise-in-the-us-and-canada/articleshow/137090765.cms",
+  "title": "Indian man left with $3.50, washed dishes; his medical school has 1,000 alumni",
+  "title_ru": "История врача, который основал медицинскую школу после жизни в бедности",
+  "post": "Индийский врач, который в 1969 году уехал учиться с 3,5 долларами в кармане, основал медицинскую школу. Сегодня его учебное заведение выпустило уже тысячу специалистов, помогая студентам, которым отказали в других вузах.",
+  "summary": "Leaving India in 1969 with $3.50, Guha studied in Denmark and Finland before moving to the Caribbean. There, he entered education, helping students rejected by U.S. schools. In 1999, he and his wife founded Saint James School of Medicine to broaden access. From fewer than ten students, the school has graduated over 900 physicians; nearly 1,000 students now study in St Vincent and the Grenadines and volunteer locally.",
+  "image": "https://static.toiimg.com/photo/msid-137090800,imgsize-779079.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/indian-origin-educator-kallol-guha-left-india-with-3-50-in-1969-and-washed-dishes-in-denmark-his-medical-school-began-with-fewer-than-10-students-and-nearly-1000-alumni-now-practise-in-the-us-and-canada/articleshow/137090765.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 10.0,
+  "fingerprint": "68a054355b45c0f9",
+  "roots": [
+   "бедн",
+   "врач",
+   "жизн",
+   "исто",
+   "кото",
+   "меди",
+   "осно",
+   "посл",
+   "школ"
+  ],
+  "queued_at": "2026-12-28T08:01:44+00:00",
+  "checked": true,
+  "joy": 10
+ },
+ {
+  "id": "8d9c934be1f1f067a89b1a46adabd459",
+  "title": "Samsung объединила кондиционер, отопление и водонагреватель в одной системе",
+  "title_ru": "Samsung представила универсальную систему для отопления и кондиционирования",
+  "post": "Новая система Samsung объединяет кондиционер, отопление и водонагреватель в одном внешнем блоке. Устройство использует тепло уличного воздуха, что позволяет эффективно управлять климатом в доме с помощью одного прибора.",
+  "summary": "Samsung представила систему EHS All-in-One — единый тепловой насос, который берет тепло из уличного воздуха и обеспечивает кондиционирование, отопление и горячую воду. Новинку покажут на выставке CES 2027. В основе системы — один внешний блок, который берет тепло из уличного воздуха и одновременно закрывает три задачи: охлаждение помещений, их обогрев и нагрев воды для дома. Технология рекуперации тепла повторно использует тепло, выделяемое при охлаждении, для нагрева воды. Благодаря этому система может одновременно охлаждать помещение и производить горячую воду. По данным внутренних тестов Samsung, коэффициент производительности (COP) системы достигает 8,1—8,2 при одновременном охлаждении и нагреве воды. Этот показатель означает, что на каждый киловатт затраченного электричества приходится более восьми киловатт тепловой энергии. Внешний блок соединяется с гидравлическим модулем по водяным трубам, а не по фреоновым магистралям. Это упрощает установку в помещениях, где действуют ограничения на использование хладагента. Для управления предусмотрен внутренний блок ClimateHub с 7-дюймовым экраном. Через него можно следить за отоплением и горячей водой, а также управлять подключенной техникой через платформу SmartThings. При подключении системы к совместимой солнечной электростанции через SmartThings ClimateHub позволяет отслеживать расход солнечной энергии и направлять ее излишки на отопление и нагрев воды.",
+  "image": "https://resizer.mail.ru/p/cb8c2cd5-1550-5d0a-9614-20283e10f567/AQAKEY4q9G8FgkVcms5zFPtM5Z0IY5A-QhRtne0ZYT5hPruF7JwgkHNoe5VH63s1ko458vwENaMUPR9weBw-8EGvcUI.jpg",
+  "link": "https://hi-tech.mail.ru/news/164732-samsung-obedinila-kondicioner-otoplenie-i-vodonagrevatel/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "902a4f9d0b668811",
+  "roots": [
+   "sams",
+   "конд",
+   "отоп",
+   "пред",
+   "сист",
+   "унив"
+  ],
+  "queued_at": "2026-12-28T08:01:44+00:00",
+  "checked": true,
+  "joy": 7
  }
 ]
