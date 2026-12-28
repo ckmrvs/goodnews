@@ -691,30 +691,6 @@
   "joy": 9
  },
  {
-  "id": "https://lenta.ru/news/2026/12/28/odin-iz-samyh-fotogenichnyh-katkov-rossii-otkrylsya-v-kazani/",
-  "title": "Один из самых фотогеничных катков России открылся в Казани",
-  "title_ru": "В Казани открылся один из самых фотогеничных катков России",
-  "post": "Ледовая площадка оформлена с особым вниманием к деталям, чтобы создать праздничную атмосферу для жителей и гостей города.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/28/12/20261228122450025/pic_997bf34662a7273af7758c47aef33899.jpg",
-  "link": "https://lenta.ru/news/2026/12/28/odin-iz-samyh-fotogenichnyh-katkov-rossii-otkrylsya-v-kazani/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "41e0fef05577a77b",
-  "roots": [
-   "каза",
-   "катк",
-   "откр",
-   "самы",
-   "фото"
-  ],
-  "queued_at": "2026-12-28T09:31:39+00:00",
-  "joy": 8,
-  "checked": true
- },
- {
   "id": "2efb2300c41fa351c5de0b6c802c1547",
   "title": "Ученые превратили пластиковые отходы в протеиновые батончики",
   "title_ru": "Ученые научились делать протеиновые батончики из пластика",
@@ -1007,29 +983,6 @@
   "joy": 8
  },
  {
-  "id": "https://timesofindia.indiatimes.com/sports/chess/indias-pranav-v-dethrones-magnus-carlsen-to-become-new-world-rapid-champion/articleshow/137116875.cms",
-  "title": "Pranav V dethrones Carlsen to become 1st Indian after Anand to win World Rapid C'ship",
-  "title_ru": "Пранав Венкатеш стал чемпионом мира по рапиду",
-  "post": "В 13 турах турнира 18-летний гроссмейстер набрал 10 очков. Это первый случай с 2017 года, когда титул достается представителю Индии после Вишванатана Ананда.",
-  "summary": "Indian Grandmaster Pranav V won the World Rapid Championship with 10 points from 13 rounds, ending Magnus Carlsen’s reign as rapid champion. Carlsen’s draw in the final round opened the door for Pranav to claim the title. He becomes the first Indian since Viswanathan Anand to win the prestigious world rapid crown.",
-  "image": "https://static.toiimg.com/photo/msid-137117029,imgsize-95306.cms",
-  "link": "https://timesofindia.indiatimes.com/sports/chess/indias-pranav-v-dethrones-magnus-carlsen-to-become-new-world-rapid-champion/articleshow/137116875.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "спорт",
-  "score": 8.0,
-  "fingerprint": "e068c0af5b9b88da",
-  "roots": [
-   "венк",
-   "пран",
-   "рапи",
-   "чемп"
-  ],
-  "queued_at": "2026-12-28T17:16:35+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
   "title": "A common mineral may hold the key to shutting down gut inflammation",
   "title_ru": "Селен может помочь в лечении хронических воспалений кишечника",
@@ -1151,5 +1104,76 @@
   "queued_at": "2026-12-28T17:47:17+00:00",
   "checked": true,
   "joy": 9
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/life-style/people/at-13-divyang-innovator-viraj-shinde-from-maharashtra-who-has-50-permanent-locomotor-disability-developed-kangi-a-smart-grain-storage-device-using-uv-technology-and-heat-to-protect-foodgrains-his-innovation-has-now-earned-him-the-bal-puraskar/articleshow/137099290.cms",
+  "title": "Maharashtra boy, 13, invents smart grain storage device, wins Bal Puraskar",
+  "title_ru": "Подросток изобрел устройство для защиты зерна от вредителей",
+  "post": "Тринадцатилетний школьник из Индии разработал устройство для хранения зерна, которое защищает урожай от вредителей с помощью ультрафиолета и тепла. За это изобретение подросток получил престижную национальную награду.",
+  "summary": "Viraj Sandip Shinde, a 13-year-old from Washim, designed a grain-storage unit using ultraviolet light and heat. It targets contamination and pest infestation in stored grain, combining surface disinfection with heat-based pest control. His project, called Sang – New Age Protective Grain Care Unit, was selected among India's top 50 INSPIRE-MANAK innovations. Despite a 50 per cent permanent locomotor disability, Shinde has pursued science and reportedly presented over 100 projects.",
+  "image": "https://static.toiimg.com/photo/msid-137099540,imgsize-91584.cms",
+  "link": "https://timesofindia.indiatimes.com/life-style/people/at-13-divyang-innovator-viraj-shinde-from-maharashtra-who-has-50-permanent-locomotor-disability-developed-kangi-a-smart-grain-storage-device-using-uv-technology-and-heat-to-protect-foodgrains-his-innovation-has-now-earned-him-the-bal-puraskar/articleshow/137099290.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "дети",
+  "score": 9.0,
+  "fingerprint": "be132bb518f4e95e",
+  "roots": [
+   "вред",
+   "защи",
+   "зерн",
+   "изоб",
+   "подр",
+   "устр"
+  ],
+  "queued_at": "2026-12-28T18:46:47+00:00",
+  "checked": true,
+  "joy": 9
+ },
+ {
+  "id": "https://www.abc.net.au/news/rural/2026-12-29/irrigators-hope-artificial-intelligence-big-water-saver/107434676",
+  "title": "Farmers hope AI will be the innovation of their lifetime for saving water",
+  "title_ru": "Фермеры внедряют ИИ для экономии воды",
+  "post": "Фермеры начали использовать искусственный интеллект для автоматизации полива деревьев. Технология помогает точнее расходовать воду, что значительно повышает эффективность сельского хозяйства в засушливых регионах.",
+  "summary": "A Victorian nut grower using artificial intelligence to irrigate his trees says the technology could be the next big leap forward in farming productivity, despite a few teething issues.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/137b564b033fbb49add7c2a1dc2950d7?impolicy=wcms_crop_resize&cropH=2772&cropW=4928&xPos=0&yPos=0&width=862&height=485",
+  "link": "https://www.abc.net.au/news/rural/2026-12-29/irrigators-hope-artificial-intelligence-big-water-saver/107434676",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "940460f0fb609ed2",
+  "roots": [
+   "внед",
+   "ферм",
+   "экон"
+  ],
+  "queued_at": "2026-12-28T18:46:47+00:00",
+  "checked": true,
+  "joy": 7
+ },
+ {
+  "id": "https://tass.ru/sport/28462069",
+  "title": "Хоккеист Малкин рассказал, что восстановился от травмы",
+  "title_ru": "Евгений Малкин восстановился после травмы",
+  "post": "Российский нападающий пропустил три последних матча «Питтсбурга». Теперь спортсмен готов вернуться на лед и помочь команде в ближайших играх.",
+  "summary": "Россиянин пропустил три последних матча \"Питтсбурга\"",
+  "image": "",
+  "link": "https://tass.ru/sport/28462069",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "8cfeddcf000d9a62",
+  "roots": [
+   "восс",
+   "евге",
+   "малк",
+   "посл",
+   "трав"
+  ],
+  "queued_at": "2026-12-28T18:46:47+00:00",
+  "checked": true,
+  "joy": 8
  }
 ]
