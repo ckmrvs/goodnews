@@ -618,31 +618,6 @@
   "joy": 10
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
-  "title": "Scientists discover a surprising reason why your heart can’t heal itself",
-  "title_ru": "Ученые нашли причину, по которой сердце не способно к регенерации",
-  "post": "Механизмы, поддерживающие ритм сокращений, одновременно блокируют обновление мышечных клеток. Открытие поможет в будущем разработать способы восстановления тканей после повреждений.",
-  "summary": "Scientists have discovered that the machinery responsible for keeping the heart beating also actively prevents its muscle cells from regenerating. Unlocking this suppressed ability could eventually lead to new ways of repairing damaged hearts.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "b19ef46beab683f9",
-  "roots": [
-   "кото",
-   "нашл",
-   "прич",
-   "реге",
-   "серд",
-   "спос"
-  ],
-  "queued_at": "2026-12-26T18:02:19+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "https://www.abc.net.au/news/2026-12-27/tas-daniel-j-townsend-creativity-disability-idpwd/107516020",
   "title": "A poetry workshop changed a lifetime of self-perception for Daniel J Townsend",
   "title_ru": "Поэтический кружок помог музыканту обрести уверенность в себе",
@@ -1234,29 +1209,6 @@
   "joy": 9
  },
  {
-  "id": "https://timesofindia.indiatimes.com/etimes/trending/indian-woman-quits-her-paris-job-after-burnout-desi-mums-heartwarming-reaction-wins-hearts-find-yourself-you-only-get-one-life/articleshow/137067312.cms",
-  "title": "Indian woman quits Paris job after burnout; mother's response wins hearts",
-  "title_ru": "Мать поддержала дочь, уволившуюся с работы из-за выгорания",
-  "post": "Индианка Харшал Джейн уволилась с корпоративной работы в Париже из-за выгорания. Когда она рассказала об этом матери по видеосвязи, та не только поддержала решение, но и призналась, что давно ждала, когда дочь поставит свое благополучие на первое место.",
-  "summary": "After burnout pushed Harshal Jain to leave her corporate job in Paris, she broke the news to her mother on a video call. Her mother welcomed the decision, saying she had been waiting for Jain to walk away and urging her to prioritize her wellbeing and discover what she truly wanted. Jain called it her final corporate attempt. Her Instagram video drew over 7.6 million views and heartfelt responses.",
-  "image": "https://static.toiimg.com/photo/msid-137067413,imgsize-1731126.cms",
-  "link": "https://timesofindia.indiatimes.com/etimes/trending/indian-woman-quits-her-paris-job-after-burnout-desi-mums-heartwarming-reaction-wins-hearts-find-yourself-you-only-get-one-life/articleshow/137067312.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "446bbc415c2b4d84",
-  "roots": [
-   "выго",
-   "подд",
-   "рабо",
-   "увол"
-  ],
-  "queued_at": "2026-12-28T01:01:42+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://www.abc.net.au/news/2026-12-28/two-rescued-jetski-failed-near-the-vernon-islands-marine-rescue/107540112",
   "title": "Couple rescued by chopper after jetski damaged near remote islands",
   "title_ru": "Вертолет эвакуировал пару с неисправного гидроцикла у берегов Северной территории",
@@ -1307,5 +1259,29 @@
   "queued_at": "2026-12-28T01:31:40+00:00",
   "checked": true,
   "joy": 8
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/he-bought-320-acres-of-barren-texas-desert-for-79000-to-create-a-forest-four-years-later-dams-have-captured-over-a-million-gallons-native-trees-are-growing-and-soil-biology-is-improving/articleshow/137090426.cms",
+  "title": "Man buys 320 acres of barren Texas land for $79,000, begins building a forest",
+  "title_ru": "Мужчина превратил пустыню в лес своими силами",
+  "post": "Мужчина выкупил 320 акров бесплодной земли в Техасе и за четыре года превратил пустыню в цветущий лес. С помощью систем сбора воды и органических удобрений ему удалось восстановить почву и добиться роста деревьев там, где раньше ничего не росло.",
+  "summary": "Shaun Overton bought 320 acres of barren land in an isolated part of Texas for $79,000, hoping to turn the desert into a forest. Four years later, water-harvesting dams, horse manure and biochar have helped vegetation take root. His latest update reveals what has worked, why soil biology matters and how a large-scale restoration project will expand.",
+  "image": "https://static.toiimg.com/photo/msid-137090471,imgsize-221669.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/he-bought-320-acres-of-barren-texas-desert-for-79000-to-create-a-forest-four-years-later-dams-have-captured-over-a-million-gallons-native-trees-are-growing-and-soil-biology-is-improving/articleshow/137090426.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "природа",
+  "score": 10.0,
+  "fingerprint": "ec39132142115d91",
+  "roots": [
+   "мужч",
+   "прев",
+   "пуст",
+   "свои",
+   "сила"
+  ],
+  "queued_at": "2026-12-28T02:01:57+00:00",
+  "checked": true,
+  "joy": 10
  }
 ]
