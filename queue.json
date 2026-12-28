@@ -297,28 +297,6 @@
   "joy": 7
  },
  {
-  "id": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo#4",
-  "title": "Bears seal play-off spot as Bills close in on AFC top seed",
-  "title_ru": "Чикаго Беарз вышли в плей-офф НФЛ",
-  "post": "Команда Чикаго Беарз обеспечила себе место в плей-офф после успешного выступления. В то же время Баффало Биллс приблизились к лидерству в своей конференции, одержав победу в рождественском матче.",
-  "summary": "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2aea/live/0b10bc10-010f-11f2-854d-b36a61839c45.jpg",
-  "link": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Sport",
-  "lang": "en",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "ab12baa74fbea7c9",
-  "roots": [
-   "беар",
-   "вышл",
-   "чика"
-  ],
-  "queued_at": "2026-12-27T02:02:34+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "https://www.sports.ru/basketball/1117513286-kuper-flegg-stal-samym-molodym-igrokom-v-istorii-nba-nabravshim-40-och.html",
   "title": "Купер Флэгг стал самым молодым игроком в истории НБА, набравшим 40+ очков и 15+ передач",
   "title_ru": "Купер Флэгг установил рекорд результативности в НБА",
@@ -1123,6 +1101,54 @@
    "рако"
   ],
   "queued_at": "2026-12-28T17:16:35+00:00",
+  "checked": true,
+  "joy": 9
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/life-style/people/when-her-husbands-service-centre-closed-bihars-seema-devi-borrowed-rs-50000-to-open-a-seed-and-fertiliser-shop-she-now-helps-farmers-spray-their-fields-using-a-drone-and-charges-rs-300-to-rs-400-per-acre/articleshow/137078049.cms",
+  "title": "Bihar woman borrowed Rs 50k for shop; now helps farmers spray fields with drone",
+  "title_ru": "Женщина из индийской деревни стала оператором сельхоздронов",
+  "post": "Сима Деви из индийской деревни превратила небольшой кредит в успешный бизнес. Пройдя обучение, она стала оператором сельскохозяйственного дрона и теперь помогает фермерам обрабатывать поля, используя современные технологии.",
+  "summary": "A Rs 50,000 loan launched Seema Devi’s farm supplies business; a Jeevika self-help group then opened a path into agricultural technology. Trained in Bihta, she became Sitamarhi district’s drone operator. In June 2024, IFFCO supplied a drone and field equipment, including a vehicle and generator. Her crop-spraying service costs farmers Rs 300–400 per acre and is reported to conserve time, water and effort.",
+  "image": "https://static.toiimg.com/photo/msid-137078100,imgsize-134670.cms",
+  "link": "https://timesofindia.indiatimes.com/life-style/people/when-her-husbands-service-centre-closed-bihars-seema-devi-borrowed-rs-50000-to-open-a-seed-and-fertiliser-shop-she-now-helps-farmers-spray-their-fields-using-a-drone-and-charges-rs-300-to-rs-400-per-acre/articleshow/137078049.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "ce55960cd66c89ea",
+  "roots": [
+   "дере",
+   "женщ",
+   "инди",
+   "опер",
+   "сель"
+  ],
+  "queued_at": "2026-12-28T17:47:17+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "news717682406",
+  "title": "Scientists uncover natural safety mechanism in cancer-fighting immune cells",
+  "title_ru": "Ученые нашли способ снизить риски при иммунотерапии рака",
+  "post": "Исследователи из Калифорнийского университета выяснили, что модифицированные клетки CAR-NKT умеют распознавать и устранять макрофаги, вызывающие опасный воспалительный ответ. Результаты работы опубликованы в журнале Nature Progress Oncology.",
+  "summary": "UCLA scientists have uncovered a biological mechanism that helps explain why a promising type of cancer immunotherapy may be safer than conventional CAR T cell therapy without sacrificing its ability to fight cancer. The researchers found that genetically engineered natural killer T cells, known as CAR-NKT cells, have a natural ability to recognize and eliminate overactive immune cells called macrophages that drive cytokine release syndrome, a potentially life-threatening inflammatory response associated with cellular immunotherapy. The findings are published in Nature Progress Oncology.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/three-colorful-immune.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-scientists-uncover-natural-safety-mechanism.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "223e4d536f9a9f10",
+  "roots": [
+   "имму",
+   "нашл",
+   "риск",
+   "сниз",
+   "спос"
+  ],
+  "queued_at": "2026-12-28T17:47:17+00:00",
   "checked": true,
   "joy": 9
  }
