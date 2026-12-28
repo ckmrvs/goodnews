@@ -1,19 +1,18 @@
-# Последний запуск — 28.12.2026 20:47 МСК
+# Последний запуск — 28.12.2026 21:16 МСК
 
-- собрано свежих новостей: 773
-- отсеяно: уже видели — 374, стоп-слово — 3, дубль — 22
-- дошло до оценки: 374
+- собрано свежих новостей: 781
+- отсеяно: уже видели — 394, стоп-слово — 5, дубль — 20
+- дошло до оценки: 362
 - модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 1 из 1
 - не прошло проверку настроения: 1
-  - Орлы оказались способны охотиться на крупных бабуинов (5) — орлы охотятся на бабуинов, это природа
-- добавлено в очередь: 3
+  - Бактерии научили записывать данные в ДНК (6) — ученые создали новый метод изучения микрофлоры
+- добавлено в очередь: 2
 - опубликовано: 1, осталось в запасе: 47
 
 ## Что опубликовано
 
-- **Чикаго Беарз вышли в плей-офф НФЛ** (BBC Sport, спорт) — категория «спорт» — в предыдущих новостей не было
-- картинка: 1024×575
+- **Телескоп Уэбб нашел новые молекулы в космосе** (Phys.org, космос) — категория «космос» по очереди
+- картинка: 800×530
 
 ## Запас по категориям
 
@@ -70,31 +69,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | Bihar woman borrowed Rs 50k for shop; now helps farmers spray fields with drone | Times of India | Вдохновляющая история успеха человека, который благодаря труду и технологиям изм |
-| 7 | Researchers Unexpectedly Discover That Eagles Have Been Hunting Large Baboons | My Modern Met | Интересное наблюдение о поведении животных в дикой природе, которое ранее не был |
-| 7 | Scientists uncover natural safety mechanism in cancer-fighting immune cells | Medical Xpress | Хорошая новость о развитии более безопасных методов лечения рака. |
-| 6 | Rare 140,000-year-old bone reveals new secrets of a mysterious human relative | Science Daily | Важная палеонтологическая находка, проливающая свет на эволюцию человека. |
-| 5 | Researchers visualize for the first time how essential cellular machinery recovers af | Phys.org | Узкоспециальная научная новость, интересная в основном биологам. |
-| 5 | Wander Through Zhongwen Hu’s Meditative, Dreamlike Landscape Paintings | Colossal | Нейтральная новость о творчестве художника, не несет выраженного позитивного соб |
-| 5 | ИИ научили прогнозировать головную боль после сотрясения мозга | Hi-Tech Mail | Любопытная технология, но пока на стадии эксперимента с небольшой выборкой. |
-| 5 | Gamma-linolenic acid may help suppress excessive intestinal motility | Medical Xpress | Любопытное исследование свойств растительных масел. |
-| 5 | В Кабардино-Балкарии финансирование сферы образования выросло на 17% за год | ТАСС | Нейтральная новость о бюджетных показателях региона. |
-| 4 | Membrane-insertable peptide: A tool for manipulating plasma membrane lipid asymmetry | Phys.org | Узкоспециальная научная информация. |
-| 4 | На некоторых iPhone уже началась первая неделя 2027 года: с чем это связано | Hi-Tech Mail | Техническая особенность календаря, не является новостью. |
-| 3 | The Apple Watch Series 12 is back to its best price ahead of the new year | The Verge | Рекламная новость о скидках на гаджеты. |
-| 3 | Латышонок о Соболеве: «Количество хейта, которое было в его сторону сезон назад, это  | Спортс.ру | Спортивные цитаты и обсуждение хейта не являются хорошей новостью. |
-| 3 | Роналду впервые не признали лучшим футболистом на Ближнем Востоке | ТАСС | Рядовая спортивная новость о результатах премии. |
-| 3 | В России разработали «Пинот» вертикального взлета для перехвата дронов ВСУ | Лента.ру | Военная тематика, не подходит для канала с хорошими новостями. |
-| 3 | Man Utd transfer stance could open door to Amad exit | BBC Sport | Рядовая новость о трансферах в спорте. |
-| 3 | Райя опередил Сафонова и стал вратарем года на Globe Soccer Awards. Мбаппе признан лу | Спортс.ру | Рядовые результаты спортивной премии. |
-| 3 | Anderson through but Self's dream run ends | BBC Sport | Рядовая спортивная новость о результатах матча. |
-| 2 | Trump says Cuba had 'unbelievably sophisticated' weapons | France 24 | Политический конфликт, негативная повестка. |
-| 2 | Greek Migration Minister makes no apologies for ‘protecting its borders’ | Al Jazeera | Политический конфликт, миграционный кризис. |
-| 2 | Putin admits Russian missile entered Finland's airspace, blames technical fault in ca | Times of India | Военный инцидент, негативная повестка. |
-| 2 | Egypt: Mada Masr case highlights press freedom crackdown | Deutsche Welle | Давление на прессу, негативная повестка. |
-| 2 | Экс-тренер сборной России оценила состояние пострадавшей в пожаре чемпионки ОИ Шурочк | Лента.ру | Новость о пострадавшем человеке, негативный контекст. |
-| 2 | Displaced Darfur mothers sell children’s food paste to cover family needs | Al Jazeera | Трагическая история о бедности и голоде. |
-| 0 | Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion in | France 24 | дубль другой новости |
+| 7 | First infrared detection of class of carbon-based molecules offers new insights into  | Phys.org | Интересное научное открытие, расширяющее понимание космоса. |
+| 7 | New technology enables gut bacteria to record environmental changes in their DNA | Phys.org | Интересное технологическое решение в биологии. |
+| 6 | В России запустили аналог TikTok с научно-популярными играми | Hi-Tech Mail | Запуск образовательной платформы для молодежи. |
+| 5 | 20 лет опыта больше не нужны? Разработчик признал, что ИИ меняет правила создания игр | Hi-Tech Mail | Любопытное наблюдение о влиянии ИИ на индустрию. |
+| 4 | PM Modi holds dinner meet with women MPs; Kanim­ozhi, Supriya Sule among attendees | Times of India | Нейтральное светское событие, не несет значимой пользы. |
+| 4 | Minnesota family resort founded in 1934 to close in 2028 after 94 years | Times of India | Нейтральная новость о закрытии бизнеса через несколько лет. |
+| 3 | School phone bans help curb cyberbullying and boost mental health, principals say | Medical Xpress | Это предупреждение и обсуждение школьных правил, а не свершившийся факт помощи. |
+| 3 | Canada's Cameron Alexander takes World Cup downhill silver in Bormio, Italy | CBC | Рядовая спортивная новость, результат заезда. |
+| 3 | Климатологи: 2027 год может стать самым жарким за 120 000 лет | Hi-Tech Mail | Прогноз погоды, основанный на тревожных ожиданиях. |
+| 3 | ПСВ предложил 3+2 млн евро за де Брюйне. «Наполи» хочет 4 млн фиксированной суммой за | Спортс.ру | Трансферные слухи и финансовые споры клубов. |
+| 3 | Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo | BBC Sport | Цитата спортсмена, не является достижением. |
+| 3 | Some house paints can release airborne 'forever chemicals,' small study finds | Phys.org | Предупреждение об опасности бытовой химии. |
+| 3 | Хамзат Чимаев составил рейтинг бойцов ММА. Шара Буллет оказался ниже всех | Спортс.ру | Субъективный рейтинг бойцов, не является новостью. |
+| 3 | Энас повторил снайперский рекорд минского "Динамо" в КХЛ | ТАСС | Рядовое спортивное достижение, статистика. |
+| 3 | Sutton's predictions v superstar DJ Paul Oakenfold | BBC Sport | Прогнозы на спортивные матчи. |
+| 3 | Один из богатейших людей мира отказался делать жене подарки на Рождество | Лента.ру | Светская хроника, частная жизнь богатых людей. |
+| 3 | Яннис Адетокумбо о роли Бэма Адебайо: «Он капитан команды и должен пользоваться своим | Спортс.ру | Обсуждение взаимодействия игроков в команде. |
+| 2 | Live: Trump says US 'not finished' in Cuba as UN condemns strikes | ABC Australia | Политический конфликт, международные отношения. |
+| 2 | В Калининградской области проверят данные о недомогании студентки в общежитии | ТАСС | Бытовое происшествие, проверка инцидента. |
+| 2 | Building in Istanbul collapses onto highway during demolition | Al Jazeera | Разрушение здания, потенциально опасное происшествие. |
+| 2 | 🔴 Live: Trump says US military objective ‘has been accomplished’, warns Cuba not to r | France 24 | Политика, международный конфликт. |
+| 2 | Захарова назвала происходящее на Кубе личной трагедией | Лента.ру | Политика, комментарий официального лица. |
+| 2 | Cuba is forced to fight on two fronts | Al Jazeera | Политическая аналитика, конфликт. |
+| 2 | US-Cuba: A history of tensions between two neighbours | France 24 | Исторический контекст политических отношений. |
+| 2 | Путин подписал закон о дополнительных выплатах судьям и их помощникам | ТАСС | Административное решение, бюрократия. |
 
 </details>
 
@@ -102,23 +101,23 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Times of India | 47 | 944 | 169 | 24 |
-| ТАСС | 99 | 1168 | 145 | 31 |
-| Hi-Tech Mail | 50 | 390 | 90 | 32 |
-| Phys.org | 22 | 173 | 52 | 14 |
-| Medical Xpress | 7 | 131 | 48 | 8 |
-| Спортс.ру | 20 | 963 | 32 | 20 |
-| BBC Sport | 46 | 577 | 31 | 11 |
+| Times of India | 47 | 946 | 169 | 24 |
+| ТАСС | 99 | 1171 | 145 | 31 |
+| Hi-Tech Mail | 50 | 393 | 90 | 32 |
+| Phys.org | 24 | 176 | 54 | 15 |
+| Medical Xpress | 8 | 132 | 48 | 8 |
+| Спортс.ру | 20 | 966 | 32 | 20 |
+| BBC Sport | 46 | 579 | 31 | 11 |
 | Good News Network | 10 | 40 | 29 | 23 |
-| ABC Australia | 25 | 308 | 29 | 17 |
-| Лента.ру | 200 | 1040 | 24 | 13 |
+| ABC Australia | 25 | 309 | 29 | 17 |
+| Лента.ру | 200 | 1042 | 24 | 13 |
 | Science Daily | 8 | 32 | 24 | 17 |
 | Naked Science | 7 | 55 | 22 | 14 |
 | Mongabay | 7 | 54 | 22 | 13 |
 | BBC Наука | 10 | 49 | 20 | 9 |
-| Al Jazeera | 25 | 401 | 12 | 4 |
-| France 24 | 24 | 141 | 12 | 4 |
-| Africanews | 21 | 97 | 12 | 7 |
+| Al Jazeera | 25 | 403 | 12 | 4 |
+| France 24 | 24 | 143 | 12 | 4 |
+| Africanews | 22 | 97 | 12 | 7 |
 | Space.com | 8 | 51 | 11 | 6 |
 | My Modern Met | 7 | 32 | 11 | 9 |
 | Science Daily Здоровье | 6 | 13 | 10 | 5 |
@@ -126,7 +125,7 @@
 | NASA | 4 | 24 | 8 | 2 |
 | The Japan Times | 30 | 213 | 7 | 1 |
 | BBC | 19 | 134 | 5 | 2 |
-| CBC | 9 | 37 | 5 | 0 |
+| CBC | 10 | 38 | 5 | 0 |
 | Smithsonian | 3 | 25 | 5 | 2 |
 | Reasons to be Cheerful | 1 | 6 | 3 | 1 |
 | Good News Network Животные | 2 | 4 | 3 | 3 |
@@ -136,14 +135,8 @@
 | Good News Network Дети | 3 | 2 | 2 | 1 |
 | The Verge | 10 | 53 | 2 | 2 |
 | Good News Network Земля | 1 | 2 | 1 | 1 |
-| The Art Newspaper | — | 17 | 1 | 1 |
+| The Art Newspaper | 3 | 17 | 1 | 1 |
 | Colossal | 6 | 21 | 1 | 0 |
 | Open Culture | 1 | 6 | 0 | 0 |
 
 </details>
-
-## Ленты, которые не ответили
-
-Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.
-
-- The Art Newspaper (ConnectionError)
