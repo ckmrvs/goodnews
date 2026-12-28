@@ -1,28 +1,5 @@
 [
  {
-  "id": "https://www.sports.ru/basketball/1117503509-vse-rabotniki-cryptocom-arena-poluchili-otkrytku-i-podarochnuyu-kartu-.html",
-  "title": "«Очень ценю вашу работу». Все сотрудники Cryptocom Arena получили открытки и подарочные карты на 100 долларов от Луки Дончича",
-  "title_ru": "Лука Дончич подарил сотрудникам арены по 100 долларов",
-  "post": "Баскетболист Лука Дончич поздравил всех сотрудников арены Cryptocom с праздниками. Каждый работник получил открытку и подарочную карту на 100 долларов в знак признательности за их труд.",
-  "summary": "Разыгрывающий «Лейкерс» Лука Дончич не смог принять участие в праздничном матче, но поздравил с Рождеством всех сотрудников Cryptocom Arena. Каждый получил открытку и подарочную карту на 100 долларов. «Спасибо, что делаете нашу домашнюю арену особенной. На Рождество и в каждый другой день. Знаю, что вы сейчас здесь, вместо того, чтобы проводить время с семьей. Хочу, чтобы вы знали, что я это очень ценю. Надеюсь, вы проведете праздник с удовольствием рядом со своими близкими, а 2027 год окажется замечательным», – написал Дончич.",
-  "image": "",
-  "link": "https://www.sports.ru/basketball/1117503509-vse-rabotniki-cryptocom-arena-poluchili-otkrytku-i-podarochnuyu-kartu-.html",
-  "source": "Спортс.ру",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 8.0,
-  "fingerprint": "5de68751dd1380d1",
-  "roots": [
-   "арен",
-   "долл",
-   "донч",
-   "пода"
-  ],
-  "queued_at": "2026-12-25T21:16:15+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/us/a-north-carolina-couple-bought-two-bear-cubs-to-keep-them-from-being-separated-then-took-them-home-when-another-zoo-threatened-to-send-them-to-auction-the-brothers-are-now-23-and-live-together-in-california/articleshow/137010606.cms",
   "title": "North Carolina couple saves bear brothers from auction; they are now 23 in California",
   "title_ru": "Пара из США спасла двух медведей от продажи на аукционе",
@@ -222,30 +199,6 @@
   "queued_at": "2026-12-26T22:31:29+00:00",
   "checked": true,
   "joy": 8
- },
- {
-  "id": "https://www.bbc.co.uk/sport/rugby-union/articles/cw777jm6xjjjo#3",
-  "title": "Parry hat-trick inspires Ospreys win against Scarlets",
-  "title_ru": "Регбист Сэм Парри оформил хет-трик в победном матче",
-  "post": "Капитан команды Оспрейз Сэм Парри оформил хет-трик в дерби против Скарлетс. Его результативная игра помогла команде одержать уверенную победу в чемпионате по регби.",
-  "summary": "Ospreys co-captain Sam Parry scores a hat-trick of tries as his side routed Scarlets in the United Rugby Championship west Wales derby in Swansea.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40bc/live/20af1c80-015d-11f2-bc13-2bdd798e3731.jpg",
-  "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw777jm6xjjjo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Sport",
-  "lang": "en",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "d0e7e6ba91531e01",
-  "roots": [
-   "матч",
-   "офор",
-   "парр",
-   "побе",
-   "регб"
-  ],
-  "queued_at": "2026-12-27T00:31:52+00:00",
-  "checked": true,
-  "joy": 7
  },
  {
   "id": "https://www.japantimes.co.jp/article/650791/",
@@ -1251,5 +1204,85 @@
   "queued_at": "2026-12-28T20:46:14+00:00",
   "checked": true,
   "joy": 8
+ },
+ {
+  "id": "https://tass.ru/nauka/28462267",
+  "title": "В РФ впервые применили клеточные технологии для пластики уретры и мочеточника",
+  "title_ru": "В России впервые применили клеточные технологии для реконструкции мочевыводящих путей",
+  "post": "В России впервые провели операцию по восстановлению мочеточника с помощью клеточных технологий. Этот метод позволяет тканям пациента быстрее и качественнее восстанавливаться после хирургического вмешательства.",
+  "summary": "Это позволяет достигнуть максимальной регенерации тканей в зоне операции, сообщили в Сеченовском университете",
+  "image": "",
+  "link": "https://tass.ru/nauka/28462267",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "fbec9fc26c66b15d",
+  "roots": [
+   "впер",
+   "клет",
+   "моче",
+   "прим",
+   "путе",
+   "реко",
+   "техн"
+  ],
+  "queued_at": "2026-12-28T21:16:36+00:00",
+  "checked": true,
+  "joy": 9
+ },
+ {
+  "id": "https://www.sports.ru/football/1117524924-deulofeu-vernulsya-k-trenirovkam-s-udineze-32-letnij-ispanecz-ne-igral.html",
+  "title": "Деулофеу вернулся к тренировкам с «Удинезе». 32-летний испанец не играл с января 2023-го из-за осложнений после травмы колена",
+  "title_ru": "Жерар Деулофеу вернулся к тренировкам с «Удинезе» после двухлетнего перерыва",
+  "post": "Испанский нападающий, пропустивший матчи с января 2023 года из-за травмы колена и осложнений, приступил к занятиям в общей группе 28 декабря. Для возвращения в официальную игру футболисту потребуется от двух до четырех месяцев.",
+  "summary": "Нападающий Жерар Деулофеу вернулся к тренировкам с «Удинезе». 32-летний испанец не играл с января 2023-го года из-за травмы крестообразной связки колена, которая была осложнена инфекцией хрящевой ткани. Сообщается, что первую тренировку с клубом он провел 22 декабря, а 28 декабря тренировался в общей группе. В 2025 году Деулофеу и « Удинезе » расторгли контракт, но сохранили связь. По словам Жерара, для достижения формы, которая позволит сыграть в официальном матче, потребуется от двух до четырех месяцев.",
+  "image": "",
+  "link": "https://www.sports.ru/football/1117524924-deulofeu-vernulsya-k-trenirovkam-s-udineze-32-letnij-ispanecz-ne-igral.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "454e30772e42a507",
+  "roots": [
+   "верн",
+   "двух",
+   "деул",
+   "жера",
+   "пере",
+   "посл",
+   "трен",
+   "удин"
+  ],
+  "queued_at": "2026-12-28T21:16:36+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "news717694071",
+  "title": "Organized prostate cancer testing cuts MRI and biopsy waits by more than half in Stockholm",
+  "title_ru": "В Стокгольме вдвое сократили время ожидания МРТ и биопсии при подозрении на рак простаты",
+  "post": "Исследование Каролинского института показало, что организованная программа тестирования позволяет пациентам быстрее проходить необходимые обследования по сравнению с обычным порядком обращения.",
+  "summary": "Men in Stockholm's organized prostate cancer testing program received important follow-up examinations sooner when prostate cancer was suspected than men tested outside the program, according to a study from Karolinska Institutet.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/prostate-cancer-4.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-prostate-cancer-mri-biopsy-stockholm.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "b4c0f0a9d68177cf",
+  "roots": [
+   "биоп",
+   "вдво",
+   "врем",
+   "ожид",
+   "подо",
+   "прос",
+   "сокр",
+   "сток"
+  ],
+  "queued_at": "2026-12-28T21:16:36+00:00",
+  "checked": true,
+  "joy": 9
  }
 ]
