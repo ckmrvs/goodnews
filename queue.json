@@ -1131,28 +1131,6 @@
   "joy": 9
  },
  {
-  "id": "https://www.abc.net.au/news/rural/2026-12-29/irrigators-hope-artificial-intelligence-big-water-saver/107434676",
-  "title": "Farmers hope AI will be the innovation of their lifetime for saving water",
-  "title_ru": "Фермеры внедряют ИИ для экономии воды",
-  "post": "Фермеры начали использовать искусственный интеллект для автоматизации полива деревьев. Технология помогает точнее расходовать воду, что значительно повышает эффективность сельского хозяйства в засушливых регионах.",
-  "summary": "A Victorian nut grower using artificial intelligence to irrigate his trees says the technology could be the next big leap forward in farming productivity, despite a few teething issues.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/137b564b033fbb49add7c2a1dc2950d7?impolicy=wcms_crop_resize&cropH=2772&cropW=4928&xPos=0&yPos=0&width=862&height=485",
-  "link": "https://www.abc.net.au/news/rural/2026-12-29/irrigators-hope-artificial-intelligence-big-water-saver/107434676",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "940460f0fb609ed2",
-  "roots": [
-   "внед",
-   "ферм",
-   "экон"
-  ],
-  "queued_at": "2026-12-28T18:46:47+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "https://tass.ru/sport/28462069",
   "title": "Хоккеист Малкин рассказал, что восстановился от травмы",
   "title_ru": "Евгений Малкин восстановился после травмы",

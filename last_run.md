@@ -1,21 +1,20 @@
-# Последний запуск — 28.12.2026 21:46 МСК
+# Последний запуск — 28.12.2026 22:16 МСК
 
-- собрано свежих новостей: 783
-- отсеяно: уже видели — 404, стоп-слово — 3, дубль — 21
-- дошло до оценки: 355
+- собрано свежих новостей: 742
+- отсеяно: уже видели — 380, стоп-слово — 4, дубль — 24
+- дошло до оценки: 334
 - модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 1 из 1
-- добавлено в очередь: 3
-- опубликовано: 1, осталось в запасе: 48
+- добавлено в очередь: 0
+- опубликовано: 1, осталось в запасе: 47
 
 ## Что опубликовано
 
-- **В Казани открылся один из самых фотогеничных катков России** (Лента.ру, общество) — категория «общество» — в предыдущих новостей не было
-- картинка: 1280×960
+- **Фермеры внедряют ИИ для экономии воды** (ABC Australia, технологии) — категория «технологии» — в предыдущих новостей не было
+- картинка: 862×485
 
 ## Запас по категориям
 
-общество — 15, спорт — 12, технологии — 6, медицина — 5, животные — 3, дети — 3, космос — 2, природа — 1, культура — 1
+общество — 15, спорт — 12, технологии — 5, медицина — 5, животные — 3, дети — 3, космос — 2, природа — 1, культура — 1
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -68,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 9 | Maharashtra boy, 13, invents smart grain storage device, wins Bal Puraskar | Times of India | История успеха ребенка, изобретение с реальной пользой. |
-| 7 | Farmers hope AI will be the innovation of their lifetime for saving water | ABC Australia | Технологии на службе экологии и сельского хозяйства. |
-| 7 | Хоккеист Малкин рассказал, что восстановился от травмы | ТАСС | Хорошая новость для фанатов спорта, возвращение после травмы. |
-| 6 | Энтузиаст превратил Xbox Series S в портативную консоль и запустил GTA 6 | Hi-Tech Mail | Любопытный инженерный проект, вызывает интерес у широкой аудитории. |
-| 5 | These Surreal Tree Sculptures Are Made Entirely From Copper Tubing | My Modern Met | Интересное искусство, но не является новостью в классическом понимании, скорее о |
-| 5 | Color by numbers: A simple formula predicts how dyes absorb light | Phys.org | Научная новость, но довольно узкоспециализированная. |
-| 5 | Dental wear reveals new insights into the feeding behavior of Pleistocene primates in | Phys.org | Научное исследование, любопытно, но не является событием с прямой пользой. |
-| 5 | A complete tRNA modification atlas reveals stress responses in yeast mitochondria | Phys.org | Научное исследование, интересно, но узкоспециально. |
-| 3 | В России планируют изменить стандарт помощи при тревоге | ТАСС | Административная новость, требует контекста, не является радостным событием. |
-| 3 | Заварухин про 2:1 с «Салаватом»: «Валидольная концовка случилась. Возможно, «Металлур | Спортс.ру | Рядовой спортивный матч, не подходит под критерии хорошей новости. |
-| 3 | Power cut warning as South Australia braces for catastrophic fire day | ABC Australia | Предупреждение об опасности, не является хорошей новостью. |
-| 3 | Arizona couple's prenup ruled out alimony; court cancels $6,754 monthly order | Times of India | Судебное разбирательство, частный случай. |
-| 3 | Brilliant Bedingham leaves England needing history | BBC Sport | Рядовой спортивный обзор. |
-| 3 | Мбаппе признали лучшим футболистом года по версии Globe Soccer Awards | ТАСС | Спортивная награда, рядовое событие. |
-| 3 | Глава Microsoft усомнился, что ИИ действительно сделает жизнь людей лучше | Hi-Tech Mail | Мнение эксперта, не является свершившимся хорошим событием. |
-| 3 | Paul considering retirement after defeat by Doumbe | BBC Sport | Спортивная неудача, не является хорошей новостью. |
-| 3 | Россиянам объяснили, кого ИИ заменит в 2027 году | Hi-Tech Mail | Предупреждение, прогноз, не является хорошей новостью. |
-| 3 | Зверев о Синнере: «Мы с Алькарасом хотим, чтобы он как можно скорее вернулся» | Спортс.ру | Спортивная новость о травме, не является хорошей. |
-| 2 | Стало известно число поддерживающих переход РФС членов исполкома АФК | Лента.ру | Политическая новость, не подходит для канала. |
-| 2 | Damage and destruction at Cuban site after US strikes | Al Jazeera | Военный конфликт, разрушения. |
-| 2 | US strikes on Cuba: "Washington is trying to find someone to negotiate with" | France 24 | Политический конфликт, военные действия. |
-| 2 | Кузнецов против перехода Лукаку в ЦСКА: «Будет толстая свинья по полю бегать. Ну он т | Спортс.ру | Скандальное высказывание, негатив. |
-| 2 | Росгвардия впервые обзавелась тяжелой военной техникой | Лента.ру | Военная тематика. |
-| 2 | Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland | Al Jazeera | Военный конфликт, жертвы. |
-| 2 | US strikes on Cuba: Destroying drone programme is "a pretext" | France 24 | Политический конфликт. |
+| 7 | Телескоп «Хаббл» подсмотрел, как магнитное поле звезды «высасывает» атмосферу экзопла | Hi-Tech Mail | Интересное астрономическое открытие, понятное широкой аудитории. |
+| 5 | Physicists reveal how collective electron interactions can reverse magnetic responses | Phys.org | Научная новость, но слишком узкоспециализированная для широкой аудитории. |
+| 5 | Antarctic air bubbles reveal a 500-year lag between temperature and CO₂ peaks during  | Phys.org | Научное исследование, но не является радостным или вдохновляющим событием. |
+| 5 | Stability of liquid-helium-free superconducting magnet measured using photons from a  | Phys.org | Техническое достижение, но слишком узкоспециальное. |
+| 4 | "Новиком" впервые получил ESG-рейтинг на уровне АА | ТАСС | Корпоративная новость, не несет общественной пользы. |
+| 4 | Al Jazeera visits a cafe overlooking the battle for Hormuz | Al Jazeera | Нейтральная новость о туризме в зоне конфликта. |
+| 4 | Psychology: Why siblings may feel they do more to care for ageing parents | Times of India | Психологическая заметка, не является новостью о событии. |
+| 3 | Хоккеисты "Ак Барса" выиграли пятый матч подряд, победив "Торпедо" | ТАСС | Рядовая спортивная новость, не является выдающимся событием. |
+| 3 | «МЮ» будет открыт к продаже Диалло, если это позволит усилить состав зимой. Клуб не р | Спортс.ру | Трансферные слухи, не является хорошей новостью. |
+| 3 | Cong gets 3 CEC posts out of 5 in Ladakh councils, Muslim-majority seat among BJP’s 2 | Times of India | Узкоспециальная политическая новость. |
+| 3 | Monday Night Club | BBC Sport | Рядовая спортивная передача. |
+| 3 | McParland hat-trick helps Northampton past Quins | BBC Sport | Рядовой спортивный результат. |
+| 3 | Роналду признали величайшим футболистом по версии Globe Soccer Awards | ТАСС | Рядовая спортивная награда, не является выдающимся достижением. |
+| 3 | Музетти о победе над Алькарасом: «Теперь у меня есть стратегия, которая создает пробл | Спортс.ру | Цитата спортсмена, не является новостью о событии. |
+| 2 | Putin apologizes to Finland president for Russian missile incursion, blames technical | CBC | Политика и конфликт. |
+| 2 | Trump: Cuba was ‘a direct threat to our homeland’ | Al Jazeera | Политика и международный конфликт. |
+| 2 | The US and Cuba's fraught diplomacy stretches back more than a century | ABC Australia | Политика и история конфликта. |
+| 2 | Trump gives shifting justifications for Cuba strikes | France 24 | Политика и военные действия. |
+| 2 | Зеленский в очередной раз пожаловался на западных партнеров | Лента.ру | Политика. |
+| 2 | What's the 'Donroe Doctrine,' the policy underpinning Trump's Cuba strikes? | CBC | Политика и военные действия. |
+| 2 | Шара Буллет подрался с Гигой Чикадзе на пресс-конференции турнира Hype | Спортс.ру | Конфликт, драка, негатив. |
+| 2 | Aged care residents relocated just before Christmas despite $8m grant | ABC Australia | Негативная новость о проблемах в социальном учреждении. |
+| 2 | Miami’s Cuban diaspora rallies in support of Trump after US strikes on Cuba | France 24 | Политика и протесты. |
+| 2 | В Словакии указали на осознание ЕС последствий отказа диалога с Россией | Лента.ру | Политика. |
+| 2 | Trump defends U.S. strikes on Cuba as UN condemns attack | CBC | Политика и военные действия. |
 
 </details>
 
@@ -100,23 +99,23 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Times of India | 47 | 948 | 170 | 24 |
-| ТАСС | 99 | 1174 | 146 | 31 |
-| Hi-Tech Mail | 50 | 396 | 90 | 32 |
-| Phys.org | 28 | 179 | 54 | 15 |
+| Times of India | 47 | 950 | 170 | 24 |
+| ТАСС | 99 | 1177 | 146 | 31 |
+| Hi-Tech Mail | 4 | 397 | 91 | 32 |
+| Phys.org | 30 | 182 | 54 | 15 |
 | Medical Xpress | 8 | 132 | 48 | 8 |
-| Спортс.ру | 20 | 969 | 32 | 20 |
-| BBC Sport | 45 | 581 | 31 | 11 |
-| ABC Australia | 25 | 311 | 30 | 17 |
+| Спортс.ру | 20 | 972 | 32 | 20 |
+| BBC Sport | 46 | 583 | 31 | 11 |
+| ABC Australia | 25 | 313 | 30 | 18 |
 | Good News Network | 10 | 40 | 29 | 23 |
-| Лента.ру | 200 | 1044 | 24 | 14 |
+| Лента.ру | 200 | 1046 | 24 | 14 |
 | Science Daily | 8 | 32 | 24 | 17 |
 | Naked Science | 7 | 55 | 22 | 14 |
 | Mongabay | 7 | 54 | 22 | 13 |
-| BBC Наука | 9 | 49 | 20 | 9 |
-| Al Jazeera | 25 | 405 | 12 | 4 |
-| France 24 | 24 | 145 | 12 | 4 |
-| Africanews | 22 | 97 | 12 | 7 |
+| BBC Наука | 7 | 49 | 20 | 9 |
+| Al Jazeera | 25 | 407 | 12 | 4 |
+| France 24 | 24 | 147 | 12 | 4 |
+| Africanews | 23 | 97 | 12 | 7 |
 | Space.com | 8 | 51 | 11 | 6 |
 | My Modern Met | 7 | 33 | 11 | 9 |
 | Science Daily Здоровье | 6 | 13 | 10 | 5 |
@@ -124,7 +123,7 @@
 | NASA | 4 | 24 | 8 | 2 |
 | The Japan Times | 30 | 213 | 7 | 1 |
 | BBC | 19 | 134 | 5 | 2 |
-| CBC | 10 | 38 | 5 | 0 |
+| CBC | 13 | 41 | 5 | 0 |
 | Smithsonian | 3 | 25 | 5 | 2 |
 | Reasons to be Cheerful | 1 | 6 | 3 | 1 |
 | Good News Network Животные | 2 | 4 | 3 | 3 |
