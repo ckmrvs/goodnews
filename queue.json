@@ -1,28 +1,5 @@
 [
  {
-  "id": "https://www.sports.ru/betting/industry/1117500241-v-luzhnikax-startoval-blagotvoritelnyj-proekt-privodi-mechty-v-dvizhen.html",
-  "title": "В Лужниках стартовал благотворительный проект «Приводи мечты в движение»",
-  "title_ru": "В Лужниках стартовал благотворительный проект",
-  "post": "На катке в Лужниках запустили программу, которая помогает исполнять спортивные мечты детей и взрослых. Посетители могут поддержать инициативу, объединяющую активный отдых и добрые дела.",
-  "summary": "В рамках зимнего сезона 2026/2027 на мультимедийном Катке «Лужники» стартовал проект благотворительной программы ДоброFON «Приводи мечты в движение». Инициатива объединяет спорт, интерактивные технологии и благотворительность, предлагая посетителям катка поддержать спортивные мечты детей и взрослых с ограниченными возможностями здоровья прямо во время прогулки на коньках. Ключевым элементом проекта стал интерактивный арт-объект с капсулами, внутри которых размещены истории и мечты тех, кто хочет заниматься спортом. Принять участие в акции можно одним касанием: взаимодействие с объектом запускает динамичный визуальный вихрь, после чего ДоброFON перечисляет 50 рублей на исполнение спортивной мечты. Кроме того, посетители могут отсканировать QR-код и перейти на специальный лендинг, где доступны дополнительные возможности совершать добрые дела. Еще одна тематическая бренд-зона открылась рядом с мультимедийным объектом «Таинственный лес». Здесь гости могут присоединиться к цепочке добрых дел вместе с амбассадорами бренда Александром Овечкиным, Алексеем Ягудиным, Романом Костомаровым, Евгенией Медведевой, Камилой Валиевой и др. Для комфортного отдыха пространство оборудовано теплыми диванами, чтобы согреться и восстановить силы между выходами на лед. Обе площадки делают благотворительность частью зимнего досуга и показывают, что для участия в добрых инициативах не обязательно совершать большие поступки. Проект «Приводи мечты в движение» призван напомнить о важности равных возможностей и подчеркнуть главный принцип инициативы: спорт должен быть доступен каждому. Ведь именно поддержка, внимание и участие окружающих помогают людям с ограниченными возможностями здоровья преодолевать барьеры и приближаться к своим спортивным мечтам.",
-  "image": "",
-  "link": "https://www.sports.ru/betting/industry/1117500241-v-luzhnikax-startoval-blagotvoritelnyj-proekt-privodi-mechty-v-dvizhen.html",
-  "source": "Спортс.ру",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "98c24ac9c93315c5",
-  "roots": [
-   "благ",
-   "лужн",
-   "прое",
-   "стар"
-  ],
-  "queued_at": "2026-12-25T17:02:02+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://tass.ru/obschestvo/28455273",
   "title": "В Северной Осетии построили коттеджный поселок для семей сотрудников агропредприятия",
   "title_ru": "В Северной Осетии построили поселок для семей сотрудников агропредприятия",
@@ -1027,5 +1004,126 @@
   "queued_at": "2026-12-28T16:02:09+00:00",
   "checked": true,
   "joy": 7
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245464",
+  "title": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
+  "title_ru": "В США зафиксирован рекордный уровень волонтерства",
+  "post": "В 2025 году число волонтеров в США достигло рекордных 83,8 миллиона человек. Почти каждый третий американец посвятил свое время помощи другим, работая в школах, больницах и продовольственных банках.",
+  "summary": "While compiling a 2-year survey, researchers found that 83.8 million Americans volunteered through an organization in 2025—the strongest year for formal volunteering in the country’s recorded history. Nearly 1 in 3 Americans gave their time to help others, whether at food banks, schools, hospitals, shelters, or the countless local organizations that rely on volunteers to […] The post Volunteering in America Surges to Highest Rate on Record According to Two-Year Study appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "2dd94a2c950acc71",
+  "roots": [
+   "воло",
+   "зафи",
+   "реко",
+   "уров"
+  ],
+  "queued_at": "2026-12-28T17:16:35+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/sports/chess/indias-pranav-v-dethrones-magnus-carlsen-to-become-new-world-rapid-champion/articleshow/137116875.cms",
+  "title": "Pranav V dethrones Carlsen to become 1st Indian after Anand to win World Rapid C'ship",
+  "title_ru": "Пранав Венкатеш стал чемпионом мира по рапиду",
+  "post": "В 13 турах турнира 18-летний гроссмейстер набрал 10 очков. Это первый случай с 2017 года, когда титул достается представителю Индии после Вишванатана Ананда.",
+  "summary": "Indian Grandmaster Pranav V won the World Rapid Championship with 10 points from 13 rounds, ending Magnus Carlsen’s reign as rapid champion. Carlsen’s draw in the final round opened the door for Pranav to claim the title. He becomes the first Indian since Viswanathan Anand to win the prestigious world rapid crown.",
+  "image": "https://static.toiimg.com/photo/msid-137117029,imgsize-95306.cms",
+  "link": "https://timesofindia.indiatimes.com/sports/chess/indias-pranav-v-dethrones-magnus-carlsen-to-become-new-world-rapid-champion/articleshow/137116875.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "e068c0af5b9b88da",
+  "roots": [
+   "венк",
+   "пран",
+   "рапи",
+   "чемп"
+  ],
+  "queued_at": "2026-12-28T17:16:35+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
+  "title": "A common mineral may hold the key to shutting down gut inflammation",
+  "title_ru": "Селен может помочь в лечении хронических воспалений кишечника",
+  "post": "Ученые обнаружили, что селен помогает организму активировать биологический переключатель для борьбы с воспалениями кишечника. Это открытие может стать основой для создания новых эффективных лекарств от хронических заболеваний.",
+  "summary": "Researchers have discovered that selenium helps activate a biological switch that enables the immune system to resolve inflammation and restore tissue health. The breakthrough could lead to more targeted treatments for inflammatory bowel disease and other chronic inflammatory conditions.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
+  "source": "Science Daily Здоровье",
+  "lang": "en",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "4594bf805c31e417",
+  "roots": [
+   "восп",
+   "кише",
+   "лече",
+   "помо",
+   "селе",
+   "хрон"
+  ],
+  "queued_at": "2026-12-28T17:16:35+00:00",
+  "checked": true,
+  "joy": 7
+ },
+ {
+  "id": "news717681688",
+  "title": "New bioprinting method builds skeletal muscle models with tiny blood vessels",
+  "title_ru": "Новый метод биопечати позволяет создавать мышечную ткань с сосудами",
+  "post": "Ученые разработали метод биопечати мышечной ткани с крошечными сосудами. Это открытие приближает медицину к созданию полноценных имплантатов для восстановления мышц, которые организм не мог вылечить самостоятельно.",
+  "summary": "Regenerative medicine has become an increasingly important field of modern health care. When a substantial portion of skeletal muscle is lost due to injury or surgery, the body cannot fully repair the damage on its own. Scientists have been exploring the use of lab-grown skeletal muscle tissue to repair such damage, yet these engineered tissues still face significant biological challenges. This is because skeletal muscle requires large amounts of energy and relies on a dense, well-organized network of microscopic blood vessels to supply oxygen and nutrients. Creating living replacement tissues for patients in the laboratory that replicate the structure and function of natural tissues remains an enormous challenge. Overcoming this challenge requires looking far beyond muscle fibers alone.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-bioprinting-method.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-bioprinting-method-skeletal-muscle-tiny.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "09a1de3e890374bb",
+  "roots": [
+   "биоп",
+   "мето",
+   "мыше",
+   "позв",
+   "созд",
+   "сосу",
+   "ткан"
+  ],
+  "queued_at": "2026-12-28T17:16:35+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "news717678107",
+  "title": "Scientists develop nanoparticle treatment to activate immune attack on cancer",
+  "title_ru": "Разработаны наночастицы для борьбы с раковыми опухолями",
+  "post": "Исследователи создали наночастицы, которые помогают иммунитету распознавать и атаковать раковые клетки. Этот подход направлен на преодоление защитных барьеров опухоли и может значительно улучшить результаты иммунотерапии.",
+  "summary": "Researchers from the National University of Singapore have developed a novel approach to overcome cancer's immune defenses while attacking tumors directly. The breakthrough could enhance cancer immunotherapy, an emerging treatment that harnesses the body's immune system to fight cancer. By overcoming the mechanisms that cancer cells use to evade immune detection, the new approach could help the immune system mount a stronger attack against tumors.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-develop-nan-2.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-scientists-nanoparticle-treatment-immune-cancer.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "07ffd139050d0912",
+  "roots": [
+   "борь",
+   "нано",
+   "опух",
+   "разр",
+   "рако"
+  ],
+  "queued_at": "2026-12-28T17:16:35+00:00",
+  "checked": true,
+  "joy": 9
  }
 ]
