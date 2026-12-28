@@ -1216,30 +1216,5 @@
   "queued_at": "2026-12-28T04:31:34+00:00",
   "checked": true,
   "joy": 7
- },
- {
-  "id": "https://news.mongabay.com/?p=340428",
-  "title": "Fungi show low-cost, eco-friendly potential to boost tigernut yields",
-  "title_ru": "Грибы помогут фермерам повысить урожайность культур",
-  "post": "Исследователи выяснили, что использование определенных видов грибов помогает улучшить структуру почвы в Западной Африке. Это позволяет удерживать питательные вещества и значительно повышает урожайность чуфы, что важно для местных фермеров.",
-  "summary": "There’s a type of soil well-known to smallholder farmers in many humid parts of West Africa, like in Nigeria and Cameroon, that really frustrates them. It’s a deep soil that’s accumulated over geological epochs, and that is vexingly incapable of retaining the nutrients needed for healthy harvests. It’s what soil taxonomists call a “paleudult” soil […]",
-  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23083443/Tigernut.Cyperus.esculentus_MarcoSchmidtBYSA3.0-768x512.jpg",
-  "link": "https://news.mongabay.com/2026/12/fungi-show-low-cost-eco-friendly-potential-to-boost-tigernut-yields/",
-  "source": "Mongabay",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "db0996fdb8c3a49d",
-  "roots": [
-   "гриб",
-   "куль",
-   "повы",
-   "помо",
-   "урож",
-   "ферм"
-  ],
-  "queued_at": "2026-12-28T05:01:43+00:00",
-  "checked": true,
-  "joy": 7
  }
 ]
