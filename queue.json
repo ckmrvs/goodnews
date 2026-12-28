@@ -809,32 +809,6 @@
   "joy": 7
  },
  {
-  "id": "https://tass.ru/kultura/28460909",
-  "title": "Заслуженный коллектив России открыл гастроли в Китае концертом в Шэньчжэне",
-  "title_ru": "Заслуженный коллектив России открыл гастроли в Китае концертом в Шэньчжэне",
-  "post": "На сцене концертного зала прозвучали Пятая симфония Петра Чайковского, а также фрагменты его балетов «Лебединое озеро» и «Щелкунчик».",
-  "summary": "На сцене концертного зала прозвучали Пятая симфония Петра Чайковского и фрагменты его балетов \"Лебединое озеро\" и \"Щелкунчик\"",
-  "image": "",
-  "link": "https://tass.ru/kultura/28460909",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "культура",
-  "score": 8.0,
-  "fingerprint": "d8bfa230a45a32f0",
-  "roots": [
-   "гаст",
-   "засл",
-   "кита",
-   "колл",
-   "конц",
-   "откр",
-   "шэнь"
-  ],
-  "queued_at": "2026-12-28T13:16:42+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://tass.ru/nauka/28461017",
   "title": "В Мурманске создали первую в РФ платформу для мониторинга северного сияния",
   "title_ru": "В Мурманске запустили первую в России платформу для мониторинга северного сияния",
@@ -1151,6 +1125,57 @@
    "трав"
   ],
   "queued_at": "2026-12-28T18:46:47+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "news717682069",
+  "title": "New bioink balances printing stability and cellular dynamics",
+  "title_ru": "Создан новый биогель для печати живых тканей",
+  "post": "Разработка помогает создавать структуры, похожие на живые ткани, решая проблему баланса между прочностью и подвижностью клеток.",
+  "summary": "Extrusion bioprinting offers a promising approach to constructing tissue-like structures by depositing living cells within hydrogel-based bioinks. However, a major challenge is that bioinks must be mechanically stable enough to maintain printed shapes while remaining dynamic at the molecular level to accommodate cell spreading and proliferation.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/3d-bioprinting.jpg",
+  "link": "https://phys.org/news/2026-12-bioink-stability-cellular-dynamics.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "a65f6a3a11b0adf3",
+  "roots": [
+   "биог",
+   "живы",
+   "печа",
+   "созд",
+   "ткан"
+  ],
+  "queued_at": "2026-12-28T19:49:22+00:00",
+  "checked": true,
+  "joy": 7
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-29/indigenous-school-turns-immersive-to-revive-language/107458650",
+  "title": "Students to be taught most subjects in 'lost' Indigenous language",
+  "title_ru": "В австралийской школе начнут обучать детей почти утраченному языку",
+  "post": "С 2027 года этот язык станет основным в детских садах первой школы Нового Южного Уэльса.",
+  "summary": "From 2027, Gumbaynggirr will be the dominant language spoken in kindergarten classes at the first indigenous school in New South Wales.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/a0897dcf8fb4d9c63137c543b31dd9c0?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-29/indigenous-school-turns-immersive-to-revive-language/107458650",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "дети",
+  "score": 8.0,
+  "fingerprint": "3d89167e92919652",
+  "roots": [
+   "авст",
+   "дете",
+   "начн",
+   "обуч",
+   "почт",
+   "утра",
+   "школ",
+   "язык"
+  ],
+  "queued_at": "2026-12-28T19:49:22+00:00",
   "checked": true,
   "joy": 8
  }
