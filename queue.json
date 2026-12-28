@@ -1032,54 +1032,6 @@
   "joy": 9
  },
  {
-  "id": "https://timesofindia.indiatimes.com/life-style/people/when-her-husbands-service-centre-closed-bihars-seema-devi-borrowed-rs-50000-to-open-a-seed-and-fertiliser-shop-she-now-helps-farmers-spray-their-fields-using-a-drone-and-charges-rs-300-to-rs-400-per-acre/articleshow/137078049.cms",
-  "title": "Bihar woman borrowed Rs 50k for shop; now helps farmers spray fields with drone",
-  "title_ru": "Женщина из индийской деревни стала оператором сельхоздронов",
-  "post": "Сима Деви из индийской деревни превратила небольшой кредит в успешный бизнес. Пройдя обучение, она стала оператором сельскохозяйственного дрона и теперь помогает фермерам обрабатывать поля, используя современные технологии.",
-  "summary": "A Rs 50,000 loan launched Seema Devi’s farm supplies business; a Jeevika self-help group then opened a path into agricultural technology. Trained in Bihta, she became Sitamarhi district’s drone operator. In June 2024, IFFCO supplied a drone and field equipment, including a vehicle and generator. Her crop-spraying service costs farmers Rs 300–400 per acre and is reported to conserve time, water and effort.",
-  "image": "https://static.toiimg.com/photo/msid-137078100,imgsize-134670.cms",
-  "link": "https://timesofindia.indiatimes.com/life-style/people/when-her-husbands-service-centre-closed-bihars-seema-devi-borrowed-rs-50000-to-open-a-seed-and-fertiliser-shop-she-now-helps-farmers-spray-their-fields-using-a-drone-and-charges-rs-300-to-rs-400-per-acre/articleshow/137078049.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "ce55960cd66c89ea",
-  "roots": [
-   "дере",
-   "женщ",
-   "инди",
-   "опер",
-   "сель"
-  ],
-  "queued_at": "2026-12-28T17:47:17+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
-  "id": "news717682406",
-  "title": "Scientists uncover natural safety mechanism in cancer-fighting immune cells",
-  "title_ru": "Ученые нашли способ снизить риски при иммунотерапии рака",
-  "post": "Исследователи из Калифорнийского университета выяснили, что модифицированные клетки CAR-NKT умеют распознавать и устранять макрофаги, вызывающие опасный воспалительный ответ. Результаты работы опубликованы в журнале Nature Progress Oncology.",
-  "summary": "UCLA scientists have uncovered a biological mechanism that helps explain why a promising type of cancer immunotherapy may be safer than conventional CAR T cell therapy without sacrificing its ability to fight cancer. The researchers found that genetically engineered natural killer T cells, known as CAR-NKT cells, have a natural ability to recognize and eliminate overactive immune cells called macrophages that drive cytokine release syndrome, a potentially life-threatening inflammatory response associated with cellular immunotherapy. The findings are published in Nature Progress Oncology.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/three-colorful-immune.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-scientists-uncover-natural-safety-mechanism.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 9.0,
-  "fingerprint": "223e4d536f9a9f10",
-  "roots": [
-   "имму",
-   "нашл",
-   "риск",
-   "сниз",
-   "спос"
-  ],
-  "queued_at": "2026-12-28T17:47:17+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://timesofindia.indiatimes.com/life-style/people/at-13-divyang-innovator-viraj-shinde-from-maharashtra-who-has-50-permanent-locomotor-disability-developed-kangi-a-smart-grain-storage-device-using-uv-technology-and-heat-to-protect-foodgrains-his-innovation-has-now-earned-him-the-bal-puraskar/articleshow/137099290.cms",
   "title": "Maharashtra boy, 13, invents smart grain storage device, wins Bal Puraskar",
   "title_ru": "Подросток изобрел устройство для защиты зерна от вредителей",
@@ -1178,5 +1130,103 @@
   "queued_at": "2026-12-28T19:49:22+00:00",
   "checked": true,
   "joy": 8
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28462133",
+  "title": "Путин подписал закон о включении прививки от ВПЧ в национальный календарь",
+  "title_ru": "Прививка от вируса папилломы человека вошла в национальный календарь",
+  "post": "После вступления документа в силу россияне смогут пройти вакцинацию на безвозмездной основе.",
+  "summary": "После вступления закона в силу пройти вакцинацию можно будет бесплатно",
+  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261228/9688175.jpg",
+  "link": "https://tass.ru/obschestvo/28462133",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "017a1f43e8ecc9dd",
+  "roots": [
+   "виру",
+   "вошл",
+   "кале",
+   "наци",
+   "папи",
+   "прив",
+   "чело"
+  ],
+  "queued_at": "2026-12-28T20:16:22+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/in-baltimore-maryland-50-year-old-running-coach-lisa-warner-completed-seven-marathons-on-seven-continents-in-seven-days-she-ran-through-a-hairline-fracture-and-twisted-ankle-and-raised-nearly-5000-for-suicide-awareness/articleshow/137100439.cms",
+  "title": "Baltimore woman, 50, runs 7 marathons on 7 continents in 7 days despite injury",
+  "title_ru": "Женщина пробежала 7 марафонов на 7 континентах за неделю",
+  "post": "Жительница Балтимора совершила невероятный забег, преодолев семь марафонов на семи континентах всего за неделю. Спортсменка решилась на этот вызов, несмотря на полученную ранее травму, доказав силу человеческого духа.",
+  "summary": "",
+  "image": "https://static.toiimg.com/photo/msid-137100697,imgsize-1158605.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/in-baltimore-maryland-50-year-old-running-coach-lisa-warner-completed-seven-marathons-on-seven-continents-in-seven-days-she-ran-through-a-hairline-fracture-and-twisted-ankle-and-raised-nearly-5000-for-suicide-awareness/articleshow/137100439.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "спорт",
+  "score": 9.0,
+  "fingerprint": "790dc2d9eb6d3743",
+  "roots": [
+   "женщ",
+   "конт",
+   "мара",
+   "неде",
+   "проб"
+  ],
+  "queued_at": "2026-12-28T20:16:22+00:00",
+  "checked": true,
+  "joy": 9
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-29/qld-weevils-bred-to-attack-water-hyacinth/107506376",
+  "title": "The South American bug keeping Queensland waterways weed-free",
+  "title_ru": "Ученые используют насекомых для очистки водоемов от сорняков",
+  "post": "Ученые в Брисбене разводят специальных долгоносиков, чтобы бороться с инвазивными сорняками в водоемах. Этот естественный метод помогает очищать реки и каналы без использования химикатов, сохраняя экосистему.",
+  "summary": "In large water tanks on an empty lot in Brisbane's north, scientists are breeding weevils to keep an invasive weed from spreading.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/0295d1e191681127ef83782325821017?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-29/qld-weevils-bred-to-attack-water-hyacinth/107506376",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "7b5dee53fdd0d0ab",
+  "roots": [
+   "водо",
+   "испо",
+   "насе",
+   "очис",
+   "сорн"
+  ],
+  "queued_at": "2026-12-28T20:16:22+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "7bbca51fe4678313a0db037a97cee533",
+  "title": "Крупнейшая в мире морская ветроэлектростанция Hornsea 3 дала первый ток",
+  "title_ru": "В Северном море запустили первую очередь ветроэлектростанции Hornsea 3",
+  "post": "Датская компания Ørsted начала подачу тока в британскую сеть с площадки, где после завершения работ установят 197 турбин. Проект стоимостью 10,8 млрд долларов обеспечит электричеством 3,3 млн домохозяйств.",
+  "summary": "Датская Ørsted запустила первую выработку на Hornsea 3 в Северном море: 197 турбин на 2,9 ГВт за $10,8 млрд должны обеспечить энергией более 3,3 млн британских домов. Датская энергокомпания Ørsted объявила о начале первой выработки электроэнергии на морской ветроэлектростанции Hornsea 3 в Северном море у побережья Великобритании. Станция уже начала поставлять энергию в национальную энергосеть страны; речь идет о первой выработке, а не о полном запуске. Проект готовили более десяти лет, его стоимость оценивают в 8,5 млрд фунтов стерлингов (около $10,8 млрд). На станции установят 197 ветрогенераторов суммарной мощностью 2,9 ГВт. После полного ввода в строй Hornsea 3 станет крупнейшей морской ветроэлектростанцией в мире и сможет ежегодно обеспечивать энергией более 3,3 млн британских домохозяйств. По сравнению с Hornsea 2 мощностью 1,32 ГВт из 165 турбин по 8 МВт новая площадка получила всего на 32 генератора больше, но ее мощность выросла более чем вдвое. Причина — переход на ветроустановки Omterra SG 14-236 мощностью по 15 МВт каждая. Верхняя точка такой турбины поднимается над морем более чем на 278 метров — это примерно высота двух колес обозрения London Eye. Диаметр ротора достигает 236 метров, а длина каждой лопасти — 115 метров, больше стандартного футбольного поля. Энергию на сушу передадут по более чем 500 км сборных подводных кабелей. Для снижения потерь построят две морские преобразовательные подстанции, которые переведут ток в высоковольтный постоянный, а также проложат 160 км морской и 53 км наземной линий электропередачи. Это поможет передавать энергию на берег с минимальными потерями.",
+  "image": "https://resizer.mail.ru/p/d4e4b81f-922e-5110-8dee-d15d47290057/AQAKdR24QveSxM6RrAtFDvagkr_7HLnkFrnWP5VKqW4vtmPCJ9WgG6JYRXaB34hMSefYC-EoKrflD1z3Ai9bzbkdaM0.png",
+  "link": "https://hi-tech.mail.ru/news/164825-hornsea-3-dala-pervyj-tok-krupnejshaya-v-mire-ves/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "ff19defa55dd4422",
+  "roots": [
+   "horn",
+   "ветр",
+   "запу",
+   "очер",
+   "севе"
+  ],
+  "queued_at": "2026-12-28T20:16:22+00:00",
+  "checked": true,
+  "joy": 7
  }
 ]
