@@ -226,29 +226,6 @@
   "joy": 7
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
-  "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
-  "title_ru": "Упражнения помогают при мерцательной аритмии",
-  "post": "Регулярные физические нагрузки помогают значительно снизить частоту приступов мерцательной аритмии. Участники исследования, которые занимались спортом в течение года, проводили на 45% меньше времени с нарушениями сердечного ритма по сравнению с теми, кто получал стандартное лечение.",
-  "summary": "Regular, structured exercise could dramatically reduce the burden of atrial fibrillation, according to a new clinical trial published in The BMJ. Patients who participated in a year-long exercise program spent 45% less time experiencing the abnormal heart rhythm than those receiving standard care alone. They also experienced improved cardiovascular fitness, fewer hospital admissions, and a reduced need for heart rhythm procedures.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
-  "source": "Science Daily Здоровье",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "c615e4f51eb33e02",
-  "roots": [
-   "арит",
-   "мерц",
-   "помо",
-   "упра"
-  ],
-  "queued_at": "2026-12-25T15:46:34+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "https://www.sports.ru/betting/industry/1117500241-v-luzhnikax-startoval-blagotvoritelnyj-proekt-privodi-mechty-v-dvizhen.html",
   "title": "В Лужниках стартовал благотворительный проект «Приводи мечты в движение»",
   "title_ru": "В Лужниках стартовал благотворительный проект",
@@ -1187,6 +1164,54 @@
    "сыгр"
   ],
   "queued_at": "2026-12-28T06:02:13+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28458895",
+  "title": "В Москве спасли девочку с редким врожденным и нарушающим носовое дыхание пороком",
+  "title_ru": "В Москве спасли ребенка с редким врожденным пороком",
+  "post": "В Москве врачи успешно провели сложнейшую операцию девочке с редким врожденным пороком, который мешал ей нормально дышать. Методику лечения применили в России впервые.",
+  "summary": "Операцию провели впервые в России по авторской методике",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28458895",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 10.0,
+  "fingerprint": "df78844947a30c44",
+  "roots": [
+   "врож",
+   "моск",
+   "поро",
+   "ребе",
+   "редк",
+   "спас"
+  ],
+  "queued_at": "2026-12-28T06:31:21+00:00",
+  "checked": true,
+  "joy": 10
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-28/surfside-residents-rebuild-dune-after-christmas-storm/107540416",
+  "title": "Residents rebuild sand dune washed away by Christmas storms",
+  "title_ru": "Жители восстанавливают разрушенную штормом дюну",
+  "post": "Жители прибрежного городка объединились, чтобы восстановить песчаную дюну, разрушенную рождественским штормом. Это естественное укрепление защищает их дома от океанских волн.",
+  "summary": "After a Christmas Day storm, residents of Surfside Beach on the NSW Far South Coast are chipping in to rebuild the sand dune that protects their homes from the ocean.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/c4c6ed5ae0309c084295059ef91260f0?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-28/surfside-residents-rebuild-dune-after-christmas-storm/107540416",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "1d3442b76b61935f",
+  "roots": [
+   "восс",
+   "жите",
+   "разр",
+   "штор"
+  ],
+  "queued_at": "2026-12-28T06:31:21+00:00",
   "checked": true,
   "joy": 8
  }
