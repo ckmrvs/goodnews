@@ -446,29 +446,6 @@
   "joy": 8
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=245359",
-  "title": "Eating Hard Cheeses Can be Good for Your heart, New Study Says",
-  "title_ru": "Твердый сыр оказался полезен для сердца",
-  "post": "Исследователи выяснили, что умеренное потребление твердых сыров может быть частью здорового рациона. Вопреки распространенному мнению, такой продукт не вредит сердцу, если не злоупотреблять количеством.",
-  "summary": "Eating moderate amounts of hard cheese is not bad for the heart after all, according to new research. To the contrary, the analysis shows it can be part of a healthy diet. Some people avoid cheeses as they are high in calories and contain saturated fats and sodium. But a review of dozens of previous […] The post Eating Hard Cheeses Can be Good for Your heart, New Study Says appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "6c3c02d5a3262cd5",
-  "roots": [
-   "оказ",
-   "поле",
-   "серд",
-   "твер"
-  ],
-  "queued_at": "2026-12-26T15:02:20+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "https://www.sports.ru/skiing/1117509313-alena-baranova-ne-dumala-o-tom-chtoby-pobedit-stepanovu-i-prervat-ee-s.html",
   "title": "Алена Баранова: «Не думала о том, чтобы победить Степанову и прервать ее серию. Узнала об этом на подиуме»",
   "title_ru": "Алена Баранова выиграла спринт на Кубке России в Красногорске",
@@ -1259,5 +1236,33 @@
   "queued_at": "2026-12-28T04:01:55+00:00",
   "checked": true,
   "joy": 9
+ },
+ {
+  "id": "https://naked-science.ru/?p=1237430",
+  "title": "У летучих мышей нашли клетки, которые помогают заново запустить биологические часы печени",
+  "title_ru": "У летучих мышей нашли клетки, помогающие печени просыпаться после спячки",
+  "post": "Исследователи обнаружили у летучих мышей особые клетки, которые помогают печени восстанавливать суточный ритм после зимней спячки. Даже при падении температуры тела до 9 градусов Цельсия в них сохраняется активность гена, отвечающего за сигнальный белок, запускающий работу органа.",
+  "summary": "У летучих мышей нашли клетки, которые, по-видимому, помогают печени вернуться к суточному ритму при пробуждении от зимнего оцепенения. Даже когда температура тела зверьков падает до девяти градусов Цельсия, в этих клетках остается доступным для считывания ген сигнального белка. С его помощью одни клетки печени могут настраивать биологические часы других.",
+  "image": "https://naked-science.ru/wp-content/uploads/2026/12/rickett-281226.webp",
+  "link": "https://naked-science.ru/article/biology/bat-liver-clock",
+  "source": "Naked Science",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "e779ad0577dfe096",
+  "roots": [
+   "клет",
+   "лету",
+   "мыше",
+   "нашл",
+   "пече",
+   "помо",
+   "посл",
+   "прос",
+   "спяч"
+  ],
+  "queued_at": "2026-12-28T04:31:34+00:00",
+  "checked": true,
+  "joy": 7
  }
 ]
