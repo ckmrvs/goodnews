@@ -911,34 +911,6 @@
   "joy": 8
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/indian-origin-educator-kallol-guha-left-india-with-3-50-in-1969-and-washed-dishes-in-denmark-his-medical-school-began-with-fewer-than-10-students-and-nearly-1000-alumni-now-practise-in-the-us-and-canada/articleshow/137090765.cms",
-  "title": "Indian man left with $3.50, washed dishes; his medical school has 1,000 alumni",
-  "title_ru": "История врача, который основал медицинскую школу после жизни в бедности",
-  "post": "Индийский врач, который в 1969 году уехал учиться с 3,5 долларами в кармане, основал медицинскую школу. Сегодня его учебное заведение выпустило уже тысячу специалистов, помогая студентам, которым отказали в других вузах.",
-  "summary": "Leaving India in 1969 with $3.50, Guha studied in Denmark and Finland before moving to the Caribbean. There, he entered education, helping students rejected by U.S. schools. In 1999, he and his wife founded Saint James School of Medicine to broaden access. From fewer than ten students, the school has graduated over 900 physicians; nearly 1,000 students now study in St Vincent and the Grenadines and volunteer locally.",
-  "image": "https://static.toiimg.com/photo/msid-137090800,imgsize-779079.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/indian-origin-educator-kallol-guha-left-india-with-3-50-in-1969-and-washed-dishes-in-denmark-his-medical-school-began-with-fewer-than-10-students-and-nearly-1000-alumni-now-practise-in-the-us-and-canada/articleshow/137090765.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 10.0,
-  "fingerprint": "68a054355b45c0f9",
-  "roots": [
-   "бедн",
-   "врач",
-   "жизн",
-   "исто",
-   "кото",
-   "меди",
-   "осно",
-   "посл",
-   "школ"
-  ],
-  "queued_at": "2026-12-28T08:01:44+00:00",
-  "checked": true,
-  "joy": 10
- },
- {
   "id": "8d9c934be1f1f067a89b1a46adabd459",
   "title": "Samsung объединила кондиционер, отопление и водонагреватель в одной системе",
   "title_ru": "Samsung представила универсальную систему для отопления и кондиционирования",
@@ -1130,5 +1102,28 @@
   "queued_at": "2026-12-28T12:16:17+00:00",
   "checked": true,
   "joy": 9
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245455",
+  "title": "Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again",
+  "title_ru": "В Лондоне вернут на поверхность скрытые под землей реки",
+  "post": "Мэрия города расширяет программу восстановления водоемов после успеха проекта 2016 года. Тогда в северном районе столицы удалось открыть 500 ярдов притока Пиммс-Брук, что значительно преобразило местную среду.",
+  "summary": "Seeing the transformative effects of bringing back a long-buried stream to the surface of a north London neighborhood, City Hall has unveiled a plan to dig up other “lost” waterways in the UK capital. Completed in 2016, the project restored around 500 yards of a tributary of Pymmes Brook that had been hidden under the […] The post Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "1bf386dd7acd728c",
+  "roots": [
+   "верн",
+   "земл",
+   "лонд",
+   "пове",
+   "скры"
+  ],
+  "queued_at": "2026-12-28T12:46:20+00:00",
+  "joy": 8
  }
 ]
