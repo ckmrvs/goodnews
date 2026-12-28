@@ -1,30 +1,5 @@
 [
  {
-  "id": "https://tass.ru/obschestvo/28455273",
-  "title": "В Северной Осетии построили коттеджный поселок для семей сотрудников агропредприятия",
-  "title_ru": "В Северной Осетии построили поселок для семей сотрудников агропредприятия",
-  "post": "На территории комплекса возвели 31 индивидуальный жилой дом. Проект реализовали для обеспечения работников комфортными условиями проживания.",
-  "summary": "На его территории возведен 31 индивидуальный жилой дом",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28455273",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "9fdf4b05c0127f8e",
-  "roots": [
-   "агро",
-   "осет",
-   "посе",
-   "пост",
-   "севе",
-   "семе"
-  ],
-  "queued_at": "2026-12-25T20:16:20+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://www.sports.ru/basketball/1117503509-vse-rabotniki-cryptocom-arena-poluchili-otkrytku-i-podarochnuyu-kartu-.html",
   "title": "«Очень ценю вашу работу». Все сотрудники Cryptocom Arena получили открытки и подарочные карты на 100 долларов от Луки Дончича",
   "title_ru": "Лука Дончич подарил сотрудникам арены по 100 долларов",
@@ -760,30 +735,6 @@
   "joy": 9
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=245455",
-  "title": "Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again",
-  "title_ru": "В Лондоне вернут на поверхность скрытые под землей реки",
-  "post": "Мэрия города расширяет программу восстановления водоемов после успеха проекта 2016 года. Тогда в северном районе столицы удалось открыть 500 ярдов притока Пиммс-Брук, что значительно преобразило местную среду.",
-  "summary": "Seeing the transformative effects of bringing back a long-buried stream to the surface of a north London neighborhood, City Hall has unveiled a plan to dig up other “lost” waterways in the UK capital. Completed in 2016, the project restored around 500 yards of a tributary of Pymmes Brook that had been hidden under the […] The post Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "1bf386dd7acd728c",
-  "roots": [
-   "верн",
-   "земл",
-   "лонд",
-   "пове",
-   "скры"
-  ],
-  "queued_at": "2026-12-28T12:46:20+00:00",
-  "joy": 8,
-  "checked": true
- },
- {
   "id": "43857b47f20234b4f36808be6720333a",
   "title": "Третий серийный МС-21 и второй «Суперджет» впервые поднялись в небо",
   "title_ru": "Третий серийный МС-21 и второй «Суперджет» впервые поднялись в небо",
@@ -1228,5 +1179,77 @@
   "queued_at": "2026-12-28T20:16:22+00:00",
   "checked": true,
   "joy": 7
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245468",
+  "title": "New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%",
+  "title_ru": "Новые КТ-сканеры снижают дозу облучения пациентов на 90%",
+  "post": "В китайских больницах начали использовать новые КТ-сканеры, которые снижают дозу радиации для пациента на 90%. Разработка велась десять лет и теперь стала доступна для широкого применения.",
+  "summary": "Chinese hospitals have started commercial use of photon-counting CT scanners, a substantially improved form of the technology that reduces a patient’s radiation exposure by up to 90%. Developed by Neusoft Medical Systems after a decade of R&D, hospitals in the far north and southeast of China took delivery of the new medical imager after it […] The post New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90% appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "32795fa65981149c",
+  "roots": [
+   "облу",
+   "паци",
+   "скан",
+   "сниж"
+  ],
+  "queued_at": "2026-12-28T20:46:14+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "108ccb45e394bb819ed13c2feab5e3b2",
+  "title": "NASA показало фото Луны с двумя «двойниками» над Канадой",
+  "title_ru": "NASA выбрало фото редкого лунного гало в Канаде снимком дня",
+  "post": "Фотограф из Канады запечатлел редкое атмосферное явление — лунное гало с яркими дугами. Снимок был признан астрономическим фото дня по версии NASA.",
+  "summary": "Фотограф Брент Маккин запечатлел вокруг Луны разноцветный венец и огромное гало со светящимися дугами. Всего через несколько минут гало и дуги исчезли. Американское космическое агентство NASA выбрало астрономическим снимком дня 28 декабря фотографию Луны над канадской провинцией Манитоба. Вокруг лунного диска видны разноцветные кольца и огромное бледное гало. Сверху и снизу его касаются светящиеся дуги, а по бокам от Луны появились два ее «двойника». Фотограф Брент Маккин заметил необычное свечение морозным зимним утром 2020 года, когда собирался ехать на работу. Для итогового снимка он объединил три кадра. Такой прием позволяет запечатлеть и яркий диск Луны, и слабое свечение дуг и гало. Ближе всего к Луне видны цветные кольца. Вместе они образуют лунный венец. Он возникает из-за дифракции света на мельчайших каплях воды или кристалликах льда в атмосфере. Огибая эти частицы, лучи разных цветов отклоняются под немного разными углами. Поэтому у самого диска заметны голубоватые оттенки, а дальше от него — красноватые. Чем мельче частицы, тем крупнее венец. У большого светлого кольца за пределами венца другое происхождение. Как объясняют в NASA, лунный свет преломлялся, проходя сквозь шестигранные столбики льда. Так возникло гало радиусом 22 градуса. Если вытянуть руку перед собой и широко развести пальцы, ладонь закроет примерно такое же расстояние на небе, как от центра Луны до кольца. Два светлых пятна на одной высоте с Луной называют ложными лунами, или парселенами. За их появление отвечают плоские шестиугольные кристаллы льда . Пока такие пластинки медленно опускаются к земле, их широкие грани обычно остаются почти горизонтальными. Преломленный ими свет концентрируется в двух точках по обе стороны от Луны.",
+  "image": "https://resizer.mail.ru/p/5e7786e0-669f-500b-b8d6-c2889466d7e2/AQAKlC3bVhBe1CLR0x98n9mqepVCrVTA06UMKWf69ZRt4wjzR_3YbJGhMFKYAuLX4iCGNDUn3R29NYh7zZ8WZqPHHW0.jpg",
+  "link": "https://hi-tech.mail.ru/news/164844-nasa-vybralo-snimkom-dnya-foto-luny-s-dvumya-dvoinikami-nad/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "космос",
+  "score": 8.0,
+  "fingerprint": "eb70081542154892",
+  "roots": [
+   "выбр",
+   "кана",
+   "лунн",
+   "редк",
+   "сним"
+  ],
+  "queued_at": "2026-12-28T20:46:14+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://mymodernmet.com/?p=866908",
+  "title": "Sweden’s Iconic ICEHOTEL Returns With 12 Spectacular Art Suites Made of Ice",
+  "title_ru": "В Швеции открылся ледяной отель с уникальными арт-номерами",
+  "post": "Отель ICEHOTEL в Швеции открыл свой 37-й сезон. В этом году над созданием 12 уникальных арт-люксов из снега и льда работали 31 художник со всего мира.",
+  "summary": "Sweden’s Iconic ICEHOTEL Returns With 12 Spectacular Art Suites Made of Ice Have you ever wanted to sleep in a hotel room made of ice? Well, now might be your chance. ICEHOTEL 37 opened its doors on Dec. 11, welcoming visitors who want to immerse themselves in art created from ice and snow by 31 artists representing 14 countries. The original ICEHOTEL opened in Jukkasjärvi, Sweden, in […]",
+  "image": "",
+  "link": "https://mymodernmet.com/icehotel-37-now-open/",
+  "source": "My Modern Met",
+  "lang": "en",
+  "category": "культура",
+  "score": 8.0,
+  "fingerprint": "20810c6a498db6d6",
+  "roots": [
+   "ледя",
+   "номе",
+   "отел",
+   "откр",
+   "уник",
+   "швец"
+  ],
+  "queued_at": "2026-12-28T20:46:14+00:00",
+  "checked": true,
+  "joy": 8
  }
 ]
