@@ -1,29 +1,5 @@
 [
  {
-  "id": "https://tass.ru/obschestvo/28452451",
-  "title": "Численность рыси в Новосибирской области за год выросла на треть",
-  "title_ru": "Численность рыси в Новосибирской области выросла на треть",
-  "post": "В Новосибирской области зафиксировали значительный рост популяции рысей. Специалисты отмечают, что численность хищников увеличилась на треть по сравнению с прошлым годом, что говорит о благоприятных условиях в регионе.",
-  "summary": "",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28452451",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "животные",
-  "score": 8.0,
-  "fingerprint": "f2855c9b784ca478",
-  "roots": [
-   "выро",
-   "ново",
-   "обла",
-   "трет",
-   "числ"
-  ],
-  "queued_at": "2026-12-25T03:46:16+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://tass.ru/obschestvo/28452561",
   "title": "Iltalehti: в Хельсинки прошел благотворительный обед для 2 тыс. человек",
   "title_ru": "В Хельсинки прошел благотворительный обед для 2 тысяч человек",
@@ -858,33 +834,6 @@
   "joy": 8
  },
  {
-  "id": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo#2",
-  "title": "The sky's the limit - what can you do with a school that cost £1?",
-  "title_ru": "Жители города выкупили старую школу и превратили её в общественный центр",
-  "post": "Жители города Кирккадбрайт выкупили здание начальной школы за символическую плату. Теперь в нем работают планетарий, гончарная мастерская и винокурня, ставшие центром притяжения для всего сообщества.",
-  "summary": "The community bought a primary in Kirkcudbright - now it hosts a planetarium, pottery and distillery.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8feb/live/af41c770-feb7-11f1-9254-ef00a0bb8b1e.jpg",
-  "link": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Наука",
-  "lang": "en",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "faae74d82bc3e0c9",
-  "roots": [
-   "выку",
-   "горо",
-   "жите",
-   "обще",
-   "прев",
-   "стар",
-   "цент",
-   "школ"
-  ],
-  "queued_at": "2026-12-27T09:31:34+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "0ea78f90-01da-11f2-b69b-798f8cc17373",
   "title": "Prague: Swimmers brave chilly Czech river for a traditional race",
   "title_ru": "В Праге прошел традиционный зимний заплыв",
@@ -929,31 +878,6 @@
    "отме"
   ],
   "queued_at": "2026-12-27T11:02:24+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
-  "id": "https://timesofindia.indiatimes.com/world/us/a-highway-pushed-the-stuart-family-off-their-massachusetts-farm-in-1961-so-they-started-again-in-new-hampshire-after-they-milked-their-last-cows-91-acres-around-the-farm-have-been-protected-from-development-for-good/articleshow/137048940.cms",
-  "title": "Family lost farm to highway in 1961; 91 acres in New Hampshire now protected",
-  "title_ru": "Семья фермеров в США передала 91 акр земли под охрану природы",
-  "post": "Семья Меррилл передала под постоянную охрану 91 акр своей фермы в Нью-Гэмпшире. Земля, которую они возделывали с 1961 года, теперь защищена от застройки, что поможет сохранить местные водно-болотные угодья и природные ландшафты.",
-  "summary": "The Merrill family secured permanent protection for 91 acres of Stuart Farm in Stratham, New Hampshire, after ending dairy operations. The family settled there in 1961, relocating from a Massachusetts farm acquired for Interstate 495 construction. Public and private funding conserved farmland, wetlands, habitat and water quality near the Squamscott River. The easement links protected lands, safeguards space for migrating salt marshes and helps limit flooding as seas rise.",
-  "image": "https://static.toiimg.com/photo/msid-137048944,imgsize-1094957.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/a-highway-pushed-the-stuart-family-off-their-massachusetts-farm-in-1961-so-they-started-again-in-new-hampshire-after-they-milked-their-last-cows-91-acres-around-the-farm-have-been-protected-from-development-for-good/articleshow/137048940.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "природа",
-  "score": 9.0,
-  "fingerprint": "40b94b9d5fe5727f",
-  "roots": [
-   "земл",
-   "охра",
-   "пере",
-   "прир",
-   "семь",
-   "ферм"
-  ],
-  "queued_at": "2026-12-27T11:31:37+00:00",
   "checked": true,
   "joy": 9
  },
@@ -1309,5 +1233,31 @@
   "queued_at": "2026-12-28T03:31:47+00:00",
   "checked": true,
   "joy": 8
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/australia/an-australian-couple-bought-a-23-metre-railway-carriage-to-turn-it-into-a-holiday-rental-but-bushfiresdestroyed-their-home-just-metres-away-they-lived-in-the-carriage-for-three-years-and-are-now-selling-it/articleshow/136994829.cms",
+  "title": "Australian couple turn railway carriage into home after bushfires destroy their",
+  "title_ru": "Австралийская пара превратила старый вагон в уютный дом после пожара",
+  "post": "После того как лесные пожары уничтожили их дом, супруги превратили старый железнодорожный вагон в уютное жилье. Они жили в нем три года, пока восстанавливали хозяйство, и превратили необычную постройку в полноценный дом.",
+  "summary": "Cynthia and Mike McStephen bought a 23-metre railway carriage in 2017, intending to turn it into holiday accommodation. When the 2019–20 Black Summer bushfires destroyed their Sarsfield home, the carriage survived, despite being just metres away. They lived in its unfinished interior for three years while rebuilding, then listed it for sale, hoping its next owner will find a fresh purpose.",
+  "image": "https://static.toiimg.com/photo/msid-136995404,imgsize-173860.cms",
+  "link": "https://timesofindia.indiatimes.com/world/australia/an-australian-couple-bought-a-23-metre-railway-carriage-to-turn-it-into-a-holiday-rental-but-bushfiresdestroyed-their-home-just-metres-away-they-lived-in-the-carriage-for-three-years-and-are-now-selling-it/articleshow/136994829.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "a4f97d9940bf54c3",
+  "roots": [
+   "авст",
+   "ваго",
+   "пожа",
+   "посл",
+   "прев",
+   "стар",
+   "уютн"
+  ],
+  "queued_at": "2026-12-28T04:01:55+00:00",
+  "checked": true,
+  "joy": 9
  }
 ]
