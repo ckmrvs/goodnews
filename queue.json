@@ -1,31 +1,5 @@
 [
  {
-  "id": "0cd2d9ae-ff19-11f1-8772-935a8f9edc59",
-  "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
-  "title_ru": "Санта-Клаусы удивляют прохожих необычными появлениями по всему миру",
-  "post": "В преддверии праздников персонаж сменил сани на сапборд в Греции, дал залп из пушки в петербургской крепости и устроил заплыв в мексиканском океанариуме.",
-  "summary": "Santa Claus has been popping up in unexpected places around the world ahead of Christmas on Friday. He trades his sleigh for a paddleboard in Greece, fires the traditional midday cannon at a fortress in Saint Petersburg and swims in an aquarium at a zoo in Mexico. FRANCE 24 takes a look at some of his most intrepid adventures.",
-  "image": "https://s.france24.com/media/display/f92b4f64-fedf-11f1-a164-dda51d11c6f2/w:1024/p:16x9/AP26354171466003.jpg",
-  "link": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
-  "source": "France 24",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "d908501a4ceebc4c",
-  "roots": [
-   "всем",
-   "клау",
-   "необ",
-   "появ",
-   "прох",
-   "сант",
-   "удив"
-  ],
-  "queued_at": "2026-12-25T05:46:08+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://tass.ru/spb-news/28452617",
   "title": "В Петербурге участницы конкурсов красоты приготовили для бездомных 119 кг оливье",
   "title_ru": "Участницы конкурсов красоты приготовили 119 кг оливье для подопечных «Ночлежки»",
@@ -1113,32 +1087,6 @@
   "joy": 8
  },
  {
-  "id": "https://lenta.ru/news/2026/12/28/propavshuyu-bez-vesti-devushku-nashli-v-samom-neozhidannom-meste/",
-  "title": "Пропавшую без вести девушку нашли в самом неожиданном месте",
-  "title_ru": "Пропавшую без вести девушку нашли в самом неожиданном месте",
-  "post": "Девушку, которую искали долгое время, удалось обнаружить в неожиданном месте. Сейчас она находится в безопасности, подробности её обнаружения не разглашаются в интересах следствия.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/25/15/20261225154906883/pic_711fdde6567678cee974f5fe6dcb81c2.jpg",
-  "link": "https://lenta.ru/news/2026/12/28/propavshuyu-bez-vesti-devushku-nashli-v-samom-neozhidannom-meste/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "80fda33c9392efd1",
-  "roots": [
-   "вест",
-   "деву",
-   "мест",
-   "нашл",
-   "неож",
-   "проп",
-   "само"
-  ],
-  "queued_at": "2026-12-28T03:31:47+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://lenta.ru/news/2026/12/28/prodali-bilet/",
   "title": "Неизвестный выиграл два миллиарда рублей перед Рождеством",
   "title_ru": "Неизвестный выиграл два миллиарда рублей перед Рождеством",
@@ -1216,5 +1164,30 @@
   "queued_at": "2026-12-28T04:31:34+00:00",
   "checked": true,
   "joy": 7
+ },
+ {
+  "id": "https://www.sports.ru/basketball/1117520606-bratya-endryu-i-rajan-nembxard-vpervye-sygrali-drug-protiv-druga-v-mat.html",
+  "title": "Братья Эндрю и Райан Нембхард впервые сыграли друг против друга в матче НБА",
+  "title_ru": "Братья Нембхард впервые сыграли друг против друга в НБА",
+  "post": "Для братьев Нембхард этот матч стал особенным: они впервые оказались на паркете НБА как соперники. Ранее их команды уже встречались, но Райан не принимал участия в играх, поэтому нынешняя встреча стала для семьи долгожданным событием.",
+  "summary": "Игра «Индианы» и « Денвера » стала для братьев Эндрю и Райана Нембхард первой, где они вышли на паркет друг против друга в НБА . До этого команды братьев встречались трижды, но в тех матчах Райан не выходил на площадку. Сегодня Эндрю принес «Пэйсерс» 2 очка и 7 передач (0 из 7 с игры), а Райан помог «Наггетс» победить со счетом 125:102, набрав 7 очков (1 из 1 с игры).",
+  "image": "",
+  "link": "https://www.sports.ru/basketball/1117520606-bratya-endryu-i-rajan-nembxard-vpervye-sygrali-drug-protiv-druga-v-mat.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "753fceebc323b1f5",
+  "roots": [
+   "брат",
+   "впер",
+   "друг",
+   "немб",
+   "прот",
+   "сыгр"
+  ],
+  "queued_at": "2026-12-28T06:02:13+00:00",
+  "checked": true,
+  "joy": 8
  }
 ]
