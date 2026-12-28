@@ -1,8 +1,5 @@
 {
  "seen_ids": [
-  "https://www.dw.com/en/lebanon-ex-president-michel-aoun-slams-port-blast-indictment/a-80280152?maca=en-rss-en-all-1573-rdf",
-  "https://www.abc.net.au/news/2026-12-23/victoria-gunnamatta-beach-drowning/107530370",
-  "https://www.sports.ru/hockey/1117486131-roman-rotenberg-finskaya-liga-lishilas-doxodov-eto-czikl-zhizni-produk.html",
   "https://www.theartnewspaper.com/2026/12/22/leader-national-coalition-against-censorship-ice-art",
   "hxiX4EUfGT8s6MJSMRkvzY",
   "https://lenta.ru/news/2026/12/22/dva-zhenskih-fonda-vernuli-artemiyu-lebedevu-ego-pozhertvovaniya-posle-skandalnogo-video/",
@@ -7999,7 +7996,10 @@
   "https://tass.ru/obschestvo/28461505",
   "https://www.sports.ru/football/1117523409-gendirektor-axmata-kasintura-govorit-po-russki-luchshe-chem-mnogie-nas.html",
   "https://lenta.ru/news/2026/12/28/kastro-i-prezident-kuby-otkazalis-pokidat-stranu/",
-  "https://www.aljazeera.com/?t=1798461410"
+  "https://www.aljazeera.com/?t=1798461410",
+  "https://lenta.ru/news/2026/12/28/turistka-soglasilas-na-sovmestnoe-foto-s-muzhchinami-v-indii-i-podverglas-domogatelstvam/",
+  "https://www.sports.ru/football/1117523557-yamal-luchshij-igrok-la-ligi-2025-26-po-versii-globe-soccer-awards-fli.html",
+  "https://www.sports.ru/figure-skating/1117523450-plemyannik-tarasovoj-o-proshhanii-s-nej-xotim-sdelat-czerkovnuyu-czere.html"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -8537,7 +8537,8 @@
   "d95e9c8658ab25c5",
   "0c42a6f9504c888f",
   "440b933afb3b217b",
-  "24a9a51a5b6ecdb4"
+  "24a9a51a5b6ecdb4",
+  "84c2bb2240652b6c"
  ],
  "published": [
   {
@@ -12791,19 +12792,18 @@
    "score": 9.0,
    "category": "животные",
    "at": "2026-12-28T16:02:21+00:00"
+  },
+  {
+   "title": "В Новосибирске откроют центр разработки технологий протезирования",
+   "post": "В Новосибирске открывается специализированный центр, где будут создавать современные протезы. Новые разработки помогут улучшить качество жизни людей, нуждающихся в высокотехнологичной помощи.",
+   "link": "https://tass.ru/nauka/28458429",
+   "source": "ТАСС",
+   "score": 8.0,
+   "category": "технологии",
+   "at": "2026-12-28T16:31:51+00:00"
   }
  ],
  "published_roots": [
-  [
-   "барь",
-   "боль",
-   "врем",
-   "дайв",
-   "кора",
-   "нашл",
-   "разм",
-   "футб"
-  ],
   [
    "выиг",
    "гига",
@@ -16783,9 +16783,17 @@
    "напа",
    "соба",
    "сосе"
+  ],
+  [
+   "ново",
+   "откр",
+   "прот",
+   "разр",
+   "техн",
+   "цент"
   ]
  ],
- "last_category": "животные",
+ "last_category": "технологии",
  "served": {
   "Smithsonian": "2026-12-28T13:16:42+00:00",
   "My Modern Met": "2026-12-28T16:02:09+00:00",
@@ -17652,7 +17660,7 @@
    "ТАСС": {
     "seen": 130,
     "good": 17,
-    "posted": 3
+    "posted": 4
    },
    "Лента.ру": {
     "seen": 112,

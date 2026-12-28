@@ -1,21 +1,20 @@
-# Последний запуск — 28.12.2026 19:02 МСК
+# Последний запуск — 28.12.2026 19:31 МСК
 
-- собрано свежих новостей: 749
-- отсеяно: уже видели — 359, стоп-слово — 11, дубль — 17
-- дошло до оценки: 362
-- модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 1 из 1
-- добавлено в очередь: 3, протухло: 1
-- опубликовано: 1, осталось в запасе: 43
+- собрано свежих новостей: 755
+- отсеяно: уже видели — 384, стоп-слово — 3, дубль — 17
+- дошло до оценки: 351
+- модель: НЕ РАБОТАЕТ (gemini-3.1-flash-lite → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.5-flash-lite → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.8-flash → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-2.5-flash-lite → HTTP 404: This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the lates; gemini-2.5-flash → HTTP 404: This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fea. Доступны ключу: gemini-2.5-flash-preview-tts, gemini-flash-latest, gemini-flash-lite-latest, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-flash-lite-preview) — работал словарь
+- добавлено в очередь: 0
+- опубликовано: 1, осталось в запасе: 42
 
 ## Что опубликовано
 
-- **Сосед спас женщину и её собаку от нападения койотов** (Good News Network, животные) — категория «животные» по очереди
-- картинка: 1280×720
+- **В Новосибирске откроют центр разработки технологий протезирования** (ТАСС, технологии) — категория «технологии» по очереди
+- картинка: без картинки (картинки нет)
 
 ## Запас по категориям
 
-общество — 15, спорт — 12, технологии — 6, животные — 3, дети — 2, космос — 2, природа — 1, культура — 1, медицина — 1
+общество — 15, спорт — 12, технологии — 5, животные — 3, дети — 2, космос — 2, природа — 1, культура — 1, медицина — 1
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -43,7 +42,6 @@
 | 8 | Волонтеры доставили воду и горячие обеды жителям Дудинки | общество | ТАСС |
 | 8 | Вертолет эвакуировал пару с неисправного гидроцикла у берегов Северной территории | общество | ABC Australia |
 | 8 | Супруги почти завершили пеший переход из Москвы во Владивосток | общество | Лента.ру |
-| 8 | В Новосибирске откроют центр разработки технологий протезирования | технологии | ТАСС |
 | 8 | Неизвестный выиграл два миллиарда рублей перед Рождеством | общество | Лента.ру |
 | 8 | В Казани открылся один из самых фотогеничных катков России | общество | Лента.ру |
 | 8 | В Лондоне вернут на поверхность скрытые под землей реки | природа | Good News Network |
@@ -61,6 +59,7 @@
 | 7 | Samsung представила универсальную систему для отопления и кондиционирования | технологии | Hi-Tech Mail |
 | 7 | Ученые научились делать протеиновые батончики из пластика | технологии | Hi-Tech Mail |
 | 7 | Энтузиаст перенес первую часть GTA в 3D | технологии | Hi-Tech Mail |
+| 7 | Третий серийный МС-21 и второй «Суперджет» впервые поднялись в небо | технологии | Hi-Tech Mail |
 
 </details>
 
@@ -68,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 9 | FDA-cleared blood test helps improve accuracy of Alzheimer's diagnosis | Medical Xpress | Важное медицинское достижение, упрощающее диагностику серьезного заболевания. |
-| 9 | Российские школьники завоевали 140 медалей на международных олимпиадах | ТАСС | Успех детей, отличная новость. |
-| 8 | Webb Telescope Brings Hidden Stars to Light | NASA | Красивая научная новость, вдохновляющая визуализация космоса. |
-| 6 | Акупунктуру с моксотерапией связали со снижением интенсивности симптомов депрессии | N+1 | Любопытное исследование о методах облегчения состояния при депрессии. |
-| 6 | New Theory Suggests Jan van Eyck’s Famous ‘Arnolfini Portrait‘ May Actually Be a Self | My Modern Met | Интересная новость из мира искусства, хотя и является лишь теорией. |
-| 6 | Can Africa build its own humanoid robots? | Deutsche Welle | Технологическое развитие в регионе, интересная тенденция. |
-| 6 | Кондитеры отказываются делать торты по картинкам из нейросетей | Hi-Tech Mail | Забавная социальная новость о влиянии технологий на быт. |
-| 5 | A guessing game hints at when children's pattern predictions become more adultlike | Phys.org | Научное наблюдение за развитием детского мышления, нейтральная новость. |
-| 5 | Four Hills Tournament: Women jump for the first time | Deutsche Welle | Спортивная новость, но акцент на неравенстве призовых, что не является вдохновля |
-| 5 | Мод с трассировкой лучей для Fallout 4 стал бесплатным | Лента.ру | Техническая новость для геймеров, не несет общественной значимости. |
-| 5 | Researchers propose a new method for detecting quantum coherence | Phys.org | Узкоспециальная научная новость. |
-| 4 | From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite | NASA | Техническая новость о методах оценки данных, не несет радостной или вдохновляюще |
-| 4 | Кибербезопасность для богатых и пузырь ИИ: большое интервью с топ-менеджером «Лаборат | Hi-Tech Mail | Корпоративное интервью, узкоспециальная тема. |
-| 4 | Гендиректор «Ахмата»: «Касинтура говорит по-русски лучше, чем многие наши сограждане. | Спортс.ру | Спортивная новость, не является выдающимся событием. |
-| 3 | Springer Nature’s websites have been offline for days after a cyberattack | The Verge | Технический сбой, негативная новость о кибератаке. |
-| 3 | Королев вручил награды сотрудникам регионального управления МЧС | ТАСС | Официальное мероприятие, рутинная новость. |
-| 3 | Brilliant Bedingham leaves England needing history | BBC Sport | Рядовой спортивный отчет, не является выдающимся событием. |
-| 3 | Trump refuses to sign tougher AI export control bill — but will let it become law | The Verge | Политическое решение, регулирование экспорта. |
-| 2 | Trump says Cuba faces 'overwhelming attack' if it retaliates against strike | ABC Australia | Политический конфликт, угрозы военных действий. |
-| 2 | Владимир Пономарев: «УЕФА – паразиты, с ними мы только мучаемся. Они сами к нам прибе | Спортс.ру | Политические высказывания, конфликтная тема. |
-| 2 | From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy? | Al Jazeera | Политическая аналитика, конфликтная тема. |
-| 2 | REPLAY - Trump hails "flawless performance" after US strikes on Cuba | France 24 | Политический конфликт, военные действия. |
-| 2 | ‘Reckless president’: Ro Khanna slams Trump after Cuba strikes, demands impeachment | Times of India | Политический скандал, критика президента. |
-| 2 | Кастро и президент Кубы отказались покидать страну | Лента.ру | Политический конфликт, угроза безопасности. |
-| 2 | US launches strike on Cuba: What we know | Al Jazeera | Политический конфликт, военные действия. |
+| 4 | Создан тест крови, выявляющий болезнь Альцгеймера с рекордной точностью | ТАСС | плюсы: создан, рекорд |
+| 3 | Scientists develop nanoparticle treatment to activate immune attack on cancer | Medical Xpress | плюсы: develop |
+| 3 | В Москве Голикова и Собянин открыли флагманский центр здорового долголетия | ТАСС | плюсы: открыл |
+| 3 | Сова из Duolingo пришла на партию Магнуса Карлсена на чемпионате мира по рапиду и бли | Спортс.ру | плюсы: чемпион |
+| 2 | Four stories of elephants in 2026 and their conservation challenges | Mongabay | плюсы: conservation |
+| 2 | Объявлено о полученной Кадыровым от Путина награде | Лента.ру | плюсы: наград |
+| 2 | More than 70% of the rare earth elements in aluminum refinery waste may be recoverabl | Phys.org | плюсы: recover |
+| 2 | В Калининграде открыли модульный фиджитал-центр | ТАСС | плюсы: открыл |
+| 1 | A lipid in the cell membrane speeds up a receptor that helps quiet nerve cells | Phys.org | нейтрально |
+| 1 | LILYGO выпустила карманный компьютер для переписки без интернета | Hi-Tech Mail | нейтрально |
+| 1 | У Мостового украли тренерскую лицензию в новогоднем видео «Спартака»: «Елки-палки, мо | Спортс.ру | нейтрально |
+| 1 | ИИ научили прогнозировать головную боль после сотрясения мозга | Hi-Tech Mail | нейтрально |
+| 0 | Did Cuba’s missiles, drones really pose a threat to the US? | Al Jazeera | плюсы: cub; минусы: threat |
+| 0 | 🔴 Live: Trump says US military objective ‘has been accomplished’, warns Cuba not to r | France 24 | плюсы: cub; минусы: warn |
+| 0 | Carson Teal’s Stained-Glass Sculptures Illuminate Ties Between Nature and Technology | Colossal | нейтрально |
+| 0 | Putin blames 'technical malfunction' for Russian missile in Finland's airspace, presi | France 24 | нейтрально |
+| 0 | Anderson through but Self's dream run ends | BBC Sport | нейтрально |
+| 0 | Gamma-linolenic acid may help suppress excessive intestinal motility | Medical Xpress | нейтрально |
+| 0 | Волочкова отказалась праздновать Новый год и назвала неожиданную причину | Лента.ру | нейтрально |
+| 0 | Gaganyaan G1 orbital module clears key environmental tests, set for Sriharikota in Ja | Times of India | нейтрально |
+| 0 | Brilliant Bedingham leaves England needing history | BBC Sport | нейтрально |
+| 0 | Yemeni government forces advance in Taiz, Lahij: What’s the latest? | Al Jazeera | нейтрально |
+| -1 | Розовый шум сократил продолжительность быстрого сна | Hi-Tech Mail | минусы: пожар |
+| -1 | Trump threatens Cuba with 'crippling' attack if it retaliates | Deutsche Welle | плюсы: cub; минусы: warn, threat |
+| -2 | Ex-Bangladesh captain, Sheikh Hasina's party MP Mashrafe Mortaza arrested in Dhaka | Times of India | минусы: arrest |
 
 </details>
 
@@ -101,18 +100,18 @@
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
 | Times of India | 46 | 941 | 167 | 24 |
-| ТАСС | 99 | 1164 | 145 | 30 |
+| ТАСС | 100 | 1164 | 145 | 31 |
 | Hi-Tech Mail | 50 | 386 | 90 | 32 |
-| Phys.org | 15 | 169 | 52 | 14 |
-| Medical Xpress | 3 | 127 | 45 | 8 |
+| Phys.org | 16 | 169 | 52 | 14 |
+| Medical Xpress | 5 | 127 | 45 | 8 |
 | Спортс.ру | 20 | 959 | 32 | 20 |
-| BBC Sport | 42 | 574 | 31 | 10 |
+| BBC Sport | 44 | 574 | 31 | 10 |
 | ABC Australia | 25 | 308 | 29 | 17 |
 | Good News Network | 9 | 39 | 28 | 23 |
 | Лента.ру | 200 | 1037 | 24 | 13 |
 | Science Daily | 5 | 29 | 23 | 16 |
 | Naked Science | 7 | 55 | 22 | 14 |
-| Mongabay | 7 | 53 | 22 | 13 |
+| Mongabay | 8 | 53 | 22 | 13 |
 | BBC Наука | 10 | 49 | 20 | 9 |
 | Al Jazeera | 25 | 398 | 12 | 4 |
 | France 24 | 24 | 138 | 12 | 4 |
@@ -131,7 +130,7 @@
 | Такие дела | 1 | 2 | 2 | 0 |
 | Deutsche Welle | 20 | 129 | 2 | 0 |
 | ESA | 4 | 16 | 2 | 0 |
-| Good News Network Дети | 4 | 2 | 2 | 1 |
+| Good News Network Дети | 3 | 2 | 2 | 1 |
 | The Verge | 9 | 52 | 2 | 2 |
 | Good News Network Земля | 1 | 2 | 1 | 1 |
 | The Art Newspaper | — | 17 | 1 | 1 |
