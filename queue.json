@@ -1036,32 +1036,6 @@
   "joy": 8
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/australia/an-australian-couple-bought-a-23-metre-railway-carriage-to-turn-it-into-a-holiday-rental-but-bushfiresdestroyed-their-home-just-metres-away-they-lived-in-the-carriage-for-three-years-and-are-now-selling-it/articleshow/136994829.cms",
-  "title": "Australian couple turn railway carriage into home after bushfires destroy their",
-  "title_ru": "Австралийская пара превратила старый вагон в уютный дом после пожара",
-  "post": "После того как лесные пожары уничтожили их дом, супруги превратили старый железнодорожный вагон в уютное жилье. Они жили в нем три года, пока восстанавливали хозяйство, и превратили необычную постройку в полноценный дом.",
-  "summary": "Cynthia and Mike McStephen bought a 23-metre railway carriage in 2017, intending to turn it into holiday accommodation. When the 2019–20 Black Summer bushfires destroyed their Sarsfield home, the carriage survived, despite being just metres away. They lived in its unfinished interior for three years while rebuilding, then listed it for sale, hoping its next owner will find a fresh purpose.",
-  "image": "https://static.toiimg.com/photo/msid-136995404,imgsize-173860.cms",
-  "link": "https://timesofindia.indiatimes.com/world/australia/an-australian-couple-bought-a-23-metre-railway-carriage-to-turn-it-into-a-holiday-rental-but-bushfiresdestroyed-their-home-just-metres-away-they-lived-in-the-carriage-for-three-years-and-are-now-selling-it/articleshow/136994829.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "a4f97d9940bf54c3",
-  "roots": [
-   "авст",
-   "ваго",
-   "пожа",
-   "посл",
-   "прев",
-   "стар",
-   "уютн"
-  ],
-  "queued_at": "2026-12-28T04:01:55+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://www.sports.ru/basketball/1117520606-bratya-endryu-i-rajan-nembxard-vpervye-sygrali-drug-protiv-druga-v-mat.html",
   "title": "Братья Эндрю и Райан Нембхард впервые сыграли друг против друга в матче НБА",
   "title_ru": "Братья Нембхард впервые сыграли друг против друга в НБА",
@@ -1165,27 +1139,28 @@
   "joy": 7
  },
  {
-  "id": "74804827d6e05282bfe6f714034a11ef",
-  "title": "Инженер создал механические часы, работающие на атмосферном давлении",
-  "title_ru": "Инженер создал часы, работающие на атмосферном давлении",
-  "post": "Инженер Райли Колбоу разработал механизм, который приводит стрелки в движение за счет разницы атмосферного давления. Прототип пока работает недолго, но демонстрирует необычный способ использования физических законов в часовом деле.",
-  "summary": "Инженер-дизайнер Райли Колбоу придумал часы, которые двигает атмосферное давление. Прототип хранит запас хода около пяти часов, но для повседневной носки пока не готов. Инженер-дизайнер Райли Колбоу (Works By Design) создал прототип механических часов, которым для работы нужны только вакуум и атмосферное давление. Устройство обходится без батарейки и заводной пружины, а запас хода составляет около пяти часов. Об этом пишет Interesting Engineering. Изначально Колбоу экспериментировал с углекислым газом: он хотел использовать давление газа для приведения часового механизма в движение. Однако по мере расходования газа давление в баллоне снижалось, из-за чего механизм получал неравномерное усилие. Тогда инженер предложил обратный подход — использовать атмосферное давление. Внутри герметичного цилиндра находится поршень. При его вытягивании образуется вакуум, после чего внешнее атмосферное давление толкает поршень обратно. Это движение передается зубчатой передаче с помощью специальных шестеренок, нарезанных на латунном цилиндре, и приводит в действие часовой механизм. Для реализации идеи Колбоу не пришлось менять сам механизм часов — достаточно было убрать заводную пружину и заменить ее вакуумной системой. Перезарядка происходит с помощью винта на задней крышке корпуса: он позволяет выпустить воздух или снова создать герметичность внутри цилиндра. В отличие от обычной пружины или системы со сжатым газом, усилие здесь не должно постепенно ослабевать по мере работы. Его обеспечивает атмосферное давление, которое остается относительно стабильным. Однако на точность и работу часов все равно могут влиять погодные условия и высота над уровнем моря.",
-  "image": "https://resizer.mail.ru/p/5be1cd43-b0b5-5fca-8a86-447d8e9cfc43/AQAKCw6j_kHUKjdehzNcEJf9JuBUi6YHDwFsMrE-lHUMRtADYoWg6O0xKCDkgPtSpfaAM3jo321MNiFNbWq31eB31fY.png",
-  "link": "https://hi-tech.mail.ru/news/164730-chasy-works-by-design-vakuum-atmosfernoe-davlenie/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 8.0,
-  "fingerprint": "099460209e21d99d",
+  "id": "https://timesofindia.indiatimes.com/world/australia/endangered-whites-seahorses-found-in-sydney-harbour-seagrass-restoration-site-10-months-after-800-shoots-were-planted/articleshow/136994841.cms",
+  "title": "Endangered seahorses found in Sydney Harbour 10 months after seagrass planting",
+  "title_ru": "В Сиднее восстановили популяцию редких морских коньков",
+  "post": "Биологи обнаружили двух морских коньков редкого вида в Сиднейской гавани. Это произошло спустя 10 месяцев после высадки морской травы для восстановления экосистемы. Один из найденных коньков — самец с потомством, что доказывает эффективность проекта по спасению среды обитания.",
+  "summary": "Marine biologists have spotted two endangered White’s seahorses at Balmoral, ten months after seagrass restoration began in Sydney Harbour. One was a male carrying developing young, offering encouraging evidence that the recovering habitat could support breeding. Launched in February 2026, Project Restore volunteers planted 800 Posidonia australis shoots beneath eco-friendly moorings designed to prevent chains from scouring seagrass beds.",
+  "image": "https://static.toiimg.com/photo/msid-136995622,imgsize-73298.cms",
+  "link": "https://timesofindia.indiatimes.com/world/australia/endangered-whites-seahorses-found-in-sydney-harbour-seagrass-restoration-site-10-months-after-800-shoots-were-planted/articleshow/136994841.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "животные",
+  "score": 9.0,
+  "fingerprint": "9889cbe9f5eabcff",
   "roots": [
-   "атмо",
-   "давл",
-   "инже",
-   "рабо",
-   "созд"
+   "восс",
+   "конь",
+   "морс",
+   "попу",
+   "редк",
+   "сидн"
   ],
-  "queued_at": "2026-12-28T08:31:28+00:00",
+  "queued_at": "2026-12-28T09:01:56+00:00",
   "checked": true,
-  "joy": 8
+  "joy": 9
  }
 ]
