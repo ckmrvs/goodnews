@@ -959,33 +959,6 @@
   "joy": 7
  },
  {
-  "id": "https://www.abc.net.au/news/2026-12-29/indigenous-school-turns-immersive-to-revive-language/107458650",
-  "title": "Students to be taught most subjects in 'lost' Indigenous language",
-  "title_ru": "В австралийской школе начнут обучать детей почти утраченному языку",
-  "post": "С 2027 года этот язык станет основным в детских садах первой школы Нового Южного Уэльса.",
-  "summary": "From 2027, Gumbaynggirr will be the dominant language spoken in kindergarten classes at the first indigenous school in New South Wales.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/a0897dcf8fb4d9c63137c543b31dd9c0?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2026-12-29/indigenous-school-turns-immersive-to-revive-language/107458650",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "дети",
-  "score": 8.0,
-  "fingerprint": "3d89167e92919652",
-  "roots": [
-   "авст",
-   "дете",
-   "начн",
-   "обуч",
-   "почт",
-   "утра",
-   "школ",
-   "язык"
-  ],
-  "queued_at": "2026-12-28T19:49:22+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://tass.ru/obschestvo/28462133",
   "title": "Путин подписал закон о включении прививки от ВПЧ в национальный календарь",
   "title_ru": "Прививка от вируса папилломы человека вошла в национальный календарь",
@@ -1310,6 +1283,32 @@
    "элем"
   ],
   "queued_at": "2026-12-28T21:46:11+00:00",
+  "checked": true,
+  "joy": 7
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-29/snow-patrol-kylie-minogue-gary-lightbody-interview-these-alarms/107511044",
+  "title": "Snow Patrol had a problem only Kylie Minogue could solve",
+  "title_ru": "Кайли Миноуг помогла группе Snow Patrol завершить песню",
+  "post": "Группа Snow Patrol не могла закончить свою новую песню, пока к записи не присоединилась Кайли Миноуг. Именно её участие помогло музыкантам поставить финальную точку в работе над треком.",
+  "summary": "Snow Patrol recorded a song they knew wasn't quite finished. There was only one person who could complete it.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/d28c0ef698312786a8334130125f1daa?impolicy=wcms_crop_resize&cropH=2250&cropW=4000&xPos=0&yPos=444&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-29/snow-patrol-kylie-minogue-gary-lightbody-interview-these-alarms/107511044",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "72a4abe5c9bec23e",
+  "roots": [
+   "patr",
+   "груп",
+   "заве",
+   "кайл",
+   "мино",
+   "песн",
+   "помо"
+  ],
+  "queued_at": "2026-12-28T22:16:20+00:00",
   "checked": true,
   "joy": 7
  }
