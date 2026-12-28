@@ -274,31 +274,6 @@
   "joy": 8
  },
  {
-  "id": "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo#1",
-  "title": "Lulamba becomes joint-youngest King George winner",
-  "title_ru": "Пятилетний конь стал самым молодым победителем престижной скачки",
-  "post": "Пятилетний скакун Луламба одержал победу в престижной гонке King George VI Chase. Он стал самым молодым победителем этого турнира за последние 76 лет, показав впечатляющий результат на дистанции.",
-  "summary": "Five-year-old Lulamba surges to a spectacular victory to become the youngest horse in 76 years to win the King George VI Chase.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b3/live/d87ee1d0-0142-11f2-a84a-8b8cbb0ee789.jpg",
-  "link": "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Sport",
-  "lang": "en",
-  "category": "спорт",
-  "score": 8.0,
-  "fingerprint": "d95e9c8658ab25c5",
-  "roots": [
-   "моло",
-   "побе",
-   "прес",
-   "пяти",
-   "самы",
-   "скач"
-  ],
-  "queued_at": "2026-12-26T16:32:43+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://lenta.ru/news/2026/12/26/v-moskve-prigotovili-olivie-vesom-bolee-500-kilogrammov/",
   "title": "В Москве приготовили оливье весом более 500 килограммов",
   "title_ru": "В Москве приготовили оливье весом более 500 килограммов",
@@ -1104,5 +1079,29 @@
   "queued_at": "2026-12-28T13:49:21+00:00",
   "checked": true,
   "joy": 8
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245459",
+  "title": "Woman and Her Dog Rescued by Neighbor After Getting Swarmed by Coyotes",
+  "title_ru": "Сосед спас женщину и её собаку от нападения койотов",
+  "post": "Сосед вовремя пришел на помощь женщине, которую вместе с собакой окружила стая койотов. Мужчина заметил опасность, проезжая мимо на машине, и успел забрать их в салон до того, как животные напали.",
+  "summary": "“I could have been Jack the Ripper and she was getting in,” said the motorist who saved a woman and her dog from an impending coyote attack. A suburb in Washington state was the stage for what could have been a tragedy red in tooth and claw, as one of Rose Adams’ neighbors found herself […] The post Woman and Her Dog Rescued by Neighbor After Getting Swarmed by Coyotes appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "животные",
+  "score": 9.0,
+  "fingerprint": "24a9a51a5b6ecdb4",
+  "roots": [
+   "женщ",
+   "койо",
+   "напа",
+   "соба",
+   "сосе"
+  ],
+  "queued_at": "2026-12-28T14:16:25+00:00",
+  "checked": true,
+  "joy": 9
  }
 ]
