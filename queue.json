@@ -1112,32 +1112,6 @@
   "joy": 10
  },
  {
-  "id": "https://reasonstobecheerful.world/?p=29751",
-  "title": "How Bogotá Took Back Its Streets With Paint and Plants",
-  "title_ru": "Как в Боготе превратили опасный перекресток в уютное место для пешеходов",
-  "post": "В Боготе перекресток, который раньше считался опасным для пешеходов, превратили в комфортное пространство. С помощью яркой разметки и озеленения удалось снизить скорость машин и сделать переход дороги безопасным и приятным.",
-  "summary": "The junction between Calle 75 and Carrera 22 used to be a pedestrian’s nightmare, recalls Johanna Morales. In Bogotá’s bohemian San Felipe neighborhood, reckless driving and insufficient speed restrictions had made crossing the road a quasi-religious experience. Not anymore, though. “Today, traffic feels more considerate, and drivers seem to have... The post How Bogotá Took Back Its Streets With Paint and Plants appeared first on Reasons to be Cheerful .",
-  "image": "",
-  "link": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
-  "source": "Reasons to be Cheerful",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "676b37bea761e2d1",
-  "roots": [
-   "бого",
-   "мест",
-   "опас",
-   "пере",
-   "пеше",
-   "прев",
-   "уютн"
-  ],
-  "queued_at": "2026-12-28T07:01:48+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/us/indian-origin-educator-kallol-guha-left-india-with-3-50-in-1969-and-washed-dishes-in-denmark-his-medical-school-began-with-fewer-than-10-students-and-nearly-1000-alumni-now-practise-in-the-us-and-canada/articleshow/137090765.cms",
   "title": "Indian man left with $3.50, washed dishes; his medical school has 1,000 alumni",
   "title_ru": "История врача, который основал медицинскую школу после жизни в бедности",
@@ -1189,5 +1163,29 @@
   "queued_at": "2026-12-28T08:01:44+00:00",
   "checked": true,
   "joy": 7
+ },
+ {
+  "id": "74804827d6e05282bfe6f714034a11ef",
+  "title": "Инженер создал механические часы, работающие на атмосферном давлении",
+  "title_ru": "Инженер создал часы, работающие на атмосферном давлении",
+  "post": "Инженер Райли Колбоу разработал механизм, который приводит стрелки в движение за счет разницы атмосферного давления. Прототип пока работает недолго, но демонстрирует необычный способ использования физических законов в часовом деле.",
+  "summary": "Инженер-дизайнер Райли Колбоу придумал часы, которые двигает атмосферное давление. Прототип хранит запас хода около пяти часов, но для повседневной носки пока не готов. Инженер-дизайнер Райли Колбоу (Works By Design) создал прототип механических часов, которым для работы нужны только вакуум и атмосферное давление. Устройство обходится без батарейки и заводной пружины, а запас хода составляет около пяти часов. Об этом пишет Interesting Engineering. Изначально Колбоу экспериментировал с углекислым газом: он хотел использовать давление газа для приведения часового механизма в движение. Однако по мере расходования газа давление в баллоне снижалось, из-за чего механизм получал неравномерное усилие. Тогда инженер предложил обратный подход — использовать атмосферное давление. Внутри герметичного цилиндра находится поршень. При его вытягивании образуется вакуум, после чего внешнее атмосферное давление толкает поршень обратно. Это движение передается зубчатой передаче с помощью специальных шестеренок, нарезанных на латунном цилиндре, и приводит в действие часовой механизм. Для реализации идеи Колбоу не пришлось менять сам механизм часов — достаточно было убрать заводную пружину и заменить ее вакуумной системой. Перезарядка происходит с помощью винта на задней крышке корпуса: он позволяет выпустить воздух или снова создать герметичность внутри цилиндра. В отличие от обычной пружины или системы со сжатым газом, усилие здесь не должно постепенно ослабевать по мере работы. Его обеспечивает атмосферное давление, которое остается относительно стабильным. Однако на точность и работу часов все равно могут влиять погодные условия и высота над уровнем моря.",
+  "image": "https://resizer.mail.ru/p/5be1cd43-b0b5-5fca-8a86-447d8e9cfc43/AQAKCw6j_kHUKjdehzNcEJf9JuBUi6YHDwFsMrE-lHUMRtADYoWg6O0xKCDkgPtSpfaAM3jo321MNiFNbWq31eB31fY.png",
+  "link": "https://hi-tech.mail.ru/news/164730-chasy-works-by-design-vakuum-atmosfernoe-davlenie/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 8.0,
+  "fingerprint": "099460209e21d99d",
+  "roots": [
+   "атмо",
+   "давл",
+   "инже",
+   "рабо",
+   "созд"
+  ],
+  "queued_at": "2026-12-28T08:31:28+00:00",
+  "checked": true,
+  "joy": 8
  }
 ]
