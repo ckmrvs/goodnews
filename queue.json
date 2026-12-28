@@ -1191,30 +1191,5 @@
   "queued_at": "2026-12-28T07:01:48+00:00",
   "checked": true,
   "joy": 8
- },
- {
-  "id": "https://www.bbc.co.uk/sport/olympics/articles/crx23vp2q0zgo#5",
-  "title": "How bowling pins are helping Jenkins' Olympic dream",
-  "title_ru": "Паралимпиец готовится к Олимпиаде с помощью необычных тренировок",
-  "post": "Мировой рекордсмен Майк Дженкинс поставил цель стать первым британским паралимпийцем, который выступит на Олимпийских играх в легкой атлетике. В подготовке ему помогают необычные тренировки с кеглями для боулинга.",
-  "summary": "World record holder Mike Jenkins is aiming to become the first British Para-athlete to compete at an Olympic Games in athletics.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/189f/live/8ee4a0a0-d6c7-11f1-ac20-7783925c811f.jpg",
-  "link": "https://www.bbc.co.uk/sport/olympics/articles/crx23vp2q0zgo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Sport",
-  "lang": "en",
-  "category": "спорт",
-  "score": 8.0,
-  "fingerprint": "a104e0a307d92545",
-  "roots": [
-   "гото",
-   "необ",
-   "олим",
-   "пара",
-   "помо",
-   "трен"
-  ],
-  "queued_at": "2026-12-28T07:01:48+00:00",
-  "checked": true,
-  "joy": 8
  }
 ]
