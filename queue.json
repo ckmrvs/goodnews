@@ -182,29 +182,6 @@
   "edition": 2
  },
  {
-  "id": "4b2181827d78e54d05b7f3b278105b7f",
-  "title": "Первую GTA перенесли в 3D",
-  "title_ru": "Энтузиаст перенес первую часть GTA в 3D",
-  "post": "Энтузиаст перенес классическую игру 1997 года в полноценное 3D, добавив современные механики и физику. В проект интегрировали модели транспорта из более поздних частей серии, что позволило взглянуть на культовую игру по-новому.",
-  "summary": "Энтузиаст восстановил исходный код оригинала и добавил трехмерный режим с новыми механиками. Энтузиаст под ником Indah Solagracia Arie Tiranda показал трехмерную версию первой Grand Theft Auto 1997 года. Фанатский проект получил модели автомобилей из GTA III, мотоциклы из Vice City и физику персонажей. Демонстрация появилась на YouTube-канале автора . Оригинальная GTA сильно отличалась от современных частей серии: игроки наблюдали за происходящим с высоты, а не из-за спины персонажа. Моддер решил переосмыслить классику и, по его словам, самостоятельно восстановил исходный код игры с помощью обратной разработки. Помимо полноценного трехмерного режима, проект получил сумеречный режим и камеру в стиле GTA 2. В качестве транспорта используются автомобили из GTA III и мотоцикл из Vice City. Также появилась физика деформации кузова при столкновениях, которую можно включать и отключать. Для главного героя доступны модели персонажей из GTA: San Andreas. В опубликованном ролике моддер показал прогулку по городу, перестрелку и доступные модели персонажей. Судя по видео, проект уже позволяет полноценно побегать по трехмерному городу. Ранее мы рассказывали, как в браузерной версии GTA: San Andreas появился мультиплеер с кооперативом на четверых .",
-  "image": "https://resizer.mail.ru/p/7db8ab8d-70ce-5dff-aabc-492f98d46040/AQAKae7O6YJrLgR9oCXcu709b6K3hS7mgt57z0cfSSq_eDuC9oTB64V--ipLEWhIYdfHV9gdpuhxSU_tXwLmZX5YiOo.png",
-  "link": "https://hi-tech.mail.ru/news/164776-pervuyu-gta-perenesli-v-3d/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "d3fb5588f7f42ed2",
-  "roots": [
-   "пере",
-   "част",
-   "энту"
-  ],
-  "queued_at": "2026-12-28T11:46:20+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "43857b47f20234b4f36808be6720333a",
   "title": "Третий серийный МС-21 и второй «Суперджет» впервые поднялись в небо",
   "title_ru": "Третий серийный МС-21 и второй «Суперджет» впервые поднялись в небо",
@@ -1158,33 +1135,6 @@
   "edition": 2
  },
  {
-  "id": "https://timesofindia.indiatimes.com/city/noida/a-torn-delhi-metro-ticket-a-qr-code-and-chatgpt-noida-commuter-claims-ai-rebuilt-damaged-ticket-in-5-minutes-helping-him-get-through-exit-gate-reddit-post-sparks-debate-over-ais-capabilities-and-ticket-misuse/articleshow/137145705.cms",
-  "title": "ChatGPT rebuilds torn Delhi Metro QR ticket in 5 minutes, Noida commuter claims",
-  "title_ru": "ChatGPT помог пассажиру восстановить порванный билет на метро",
-  "post": "Пассажир метро в Дели смог восстановить QR-код своего разорванного билета с помощью нейросети. Он сфотографировал обрывки, а ИИ-инструмент собрал их в рабочее изображение, позволив мужчине выйти со станции.",
-  "summary": "A Delhi Metro commuter said ChatGPT Astra reconstructed a QR code from his torn ticket, letting him exit. He had torn the ticket while returning to Noida with friends after an outing in Delhi on Christmas night. After photographing its pieces, he asked the AI tool to rebuild the code, which it produced after about five minutes.",
-  "image": "https://static.toiimg.com/photo/msid-137145771,imgsize-116051.cms",
-  "link": "https://timesofindia.indiatimes.com/city/noida/a-torn-delhi-metro-ticket-a-qr-code-and-chatgpt-noida-commuter-claims-ai-rebuilt-damaged-ticket-in-5-minutes-helping-him-get-through-exit-gate-reddit-post-sparks-debate-over-ais-capabilities-and-ticket-misuse/articleshow/137145705.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "92f95e0da1674b26",
-  "roots": [
-   "chat",
-   "биле",
-   "восс",
-   "метр",
-   "пасс",
-   "помо",
-   "порв"
-  ],
-  "queued_at": "2026-12-29T16:31:52+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/lost-in-rajkot-returned-in-pune-sri-lankan-cricketer-janith-liyanage-thanks-stranger-for-finding-his-wallet/articleshow/137146699.cms",
   "title": "Lost in Rajkot, returned in Pune: SL cricketer thanks stranger for finding his wallet",
   "title_ru": "Житель Индии вернул потерянный кошелек спортсмену",
@@ -1283,30 +1233,6 @@
   "queued_at": "2026-12-29T17:31:37+00:00",
   "checked": true,
   "joy": 7,
-  "edition": 2
- },
- {
-  "id": "https://mymodernmet.com/?p=866646",
-  "title": "The World’s Largest Guggenheim Museum Has Officially Opened in Abu Dhabi",
-  "title_ru": "В Абу-Даби открылся крупнейший музей Гуггенхайма",
-  "post": "Здание на острове Саадият спроектировал архитектор Фрэнк Гери. Строительство объекта, ставшего четвертым и самым масштабным музеем в сети, заняло 20 лет.",
-  "summary": "The World’s Largest Guggenheim Museum Has Officially Opened in Abu Dhabi After two decades of development, the long-awaited Guggenheim Abu Dhabi has officially opened its doors. Located on Saadiyat Island in the United Arab Emirates, the museum is the fourth institution in the Guggenheim network and its largest yet. Designed by the late architect Frank Gehry, the ambitious building offers a new destination for modern and […]",
-  "image": "",
-  "link": "https://mymodernmet.com/guggenheim-abu-dhabi-museum-opening/",
-  "source": "My Modern Met",
-  "lang": "en",
-  "category": "культура",
-  "score": 8.0,
-  "fingerprint": "30d48247cd99c0e0",
-  "roots": [
-   "гугг",
-   "круп",
-   "музе",
-   "откр"
-  ],
-  "queued_at": "2026-12-29T18:01:53+00:00",
-  "checked": true,
-  "joy": 8,
   "edition": 2
  },
  {
@@ -1620,6 +1546,88 @@
   "queued_at": "2026-12-29T20:31:46+00:00",
   "checked": true,
   "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "b3e503028a3aedc3fb287c12d8b45b16",
+  "title": "Парализованный разработчик собрал кресло-коляску с управлением силой мысли",
+  "title_ru": "Парализованный разработчик создал кресло-коляску с управлением силой мысли",
+  "post": "Разработчик Ван Нин, который сам перенес паралич, вместе с супругой создал уникальное кресло-коляску. Устройство считывает сигналы мозга через специальную гарнитуру, позволяя человеку управлять движением, просто представляя определенные цвета.",
+  "summary": "Чтобы дать команду, пользователю нужно представить определенный цвет. Гарнитура считывает сигналы мозга, а программа распознает команды ехать вперед, ехать назад или остановиться. Разработчик Ван Нин, дважды перенесший паралич, вместе с женой Хуан Цзиньхуа собрал кресло-коляску с управлением по сигналам мозга. Первый прототип супруги сделали за 48 часов, сообщает Interesting Engineering со ссылкой на Global Times. Сначала кресло могло ехать только прямо. Еще три месяца доработок понадобилось, чтобы оно научилось поворачивать. В 2020 году у Вана обнаружили опухоль спинного мозга размером 13 см. У него художественное образование, а устройства для людей с ограниченной подвижностью он научился собирать самостоятельно. Когда готовые датчики мозговой активности ему не подошли, Ван спроектировал собственную печатную плату и отладил электронику. Искусственный интеллект помог ему разобраться в работах по нейробиологии, доработать алгоритмы и написать код управления. Для управления достаточно надеть гарнитуру, которая регистрирует электрическую активность мозга методом электроэнцефалографии . Операция, кнопки и голосовые команды не нужны. Чтобы сигнал был устойчивым, пользователь представляет определенный цвет. Программа различает шаблоны таких сигналов и сопоставляет их с командами ехать вперед, двигаться назад или остановиться. Управление по сигналам мозга может срабатывать с задержкой. Чтобы ее компенсировать, Ван оснастил кресло лазерным датчиком расстояния и камерой глубины. Они помогают коляске ориентироваться самостоятельно, а пользователь лишь подтверждает, можно ли ехать. Если человек слишком устал или сильно возбужден, система отключает управление.",
+  "image": "https://resizer.mail.ru/p/acc3a857-232b-579f-9177-c364d4977615/AQAKPLk6M0aEt5gRUJWnjdWrhC-TNYayr1MC-uoUWmRgIIpPN4i96Nm9Au9nK4-wsnncLK2JZE6I6gqaEftthn4Qnys.png",
+  "link": "https://hi-tech.mail.ru/news/165004-suprugi-sobrali-kreslo-kolyasku-s-upravleniem-siloi-mysli/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 10.0,
+  "fingerprint": "ca041703c156ea97",
+  "roots": [
+   "коля",
+   "крес",
+   "мысл",
+   "пара",
+   "разр",
+   "сило",
+   "созд",
+   "упра"
+  ],
+  "queued_at": "2026-12-29T21:01:50+00:00",
+  "checked": true,
+  "joy": 10,
+  "edition": 2
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/life-style/people/kumaon-villagers-tell-a-wildlife-researcher-when-king-cobras-build-nests-near-their-homes-over-two-decades-jignasu-dolia-and-his-team-have-monitored-56-nests-and-released-around-1000-hatchlings/articleshow/137111312.cms",
+  "title": "Kumaon villagers help save king cobras; team releases about 1,000 hatchlings",
+  "title_ru": "Жители индийских деревень помогли выпустить в природу тысячу королевских кобр",
+  "post": "За 20 лет сотрудничества с учеными сельчане из штата Уттаракханд взяли под охрану 56 гнезд редких змей. Местные жители сообщают о местах кладок и следят за их безопасностью, получая за это вознаграждение.",
+  "summary": "For two decades, Dolia has partnered with Uttarakhand villagers to study king cobra nesting. Since 2006, his team has tracked 56 nests and helped release around 1,000 hatchlings into forests. Residents report and guard nests, earning payments or recognition. Awareness sessions encourage coexistence, while the team and officials prevent disturbance near homes. Forest fires remain a threat as conservation work continues across Kumaon.",
+  "image": "https://static.toiimg.com/photo/msid-137111503,imgsize-292670.cms",
+  "link": "https://timesofindia.indiatimes.com/life-style/people/kumaon-villagers-tell-a-wildlife-researcher-when-king-cobras-build-nests-near-their-homes-over-two-decades-jignasu-dolia-and-his-team-have-monitored-56-nests-and-released-around-1000-hatchlings/articleshow/137111312.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "животные",
+  "score": 9.0,
+  "fingerprint": "2b58efd217cb18bc",
+  "roots": [
+   "выпу",
+   "дере",
+   "жите",
+   "инди",
+   "коро",
+   "помо",
+   "прир",
+   "тыся"
+  ],
+  "queued_at": "2026-12-29T21:01:50+00:00",
+  "checked": true,
+  "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "269feda7c49fb37c781a51a0f2ca1bdb",
+  "title": "Великое затмение века и звездопады: календарь главных небесных явлений 2027 года для россиян",
+  "title_ru": "Астрономы опубликовали календарь главных небесных явлений 2027 года",
+  "post": "Жители России смогут увидеть большинство событий, включая январские Квадрантиды с интенсивностью до 100 метеоров в час, невооруженным глазом. Для наблюдения за полным солнечным затмением потребуется поездка в Египет.",
+  "summary": "Астрономы назвали ключевые даты будущего года: какие зрелища увидят жители России прямо с балкона, а ради какого события стоит заранее взять билет в Египет. Предстоящие двенадцать месяцев подарят любителям звездного неба сразу несколько редких событий — от мощнейшего январского звездопада и сближения планет до «затмения века», ради которого туристы со всего мира уже бронируют отели. Хорошая новость для жителей России заключается в том, что большинство ярких явлений можно будет наблюдать невооруженным глазом прямо из дома или на ближайшей загородной поляне. Однако для главного космического шоу года придется спланировать зарубежную поездку — и в 2027 году маршрут окажется на редкость удобным для россиян. Зима 2027: огненные Квадрантиды, Волчье суперлуние и дуэт Марса с Юпитером Уже утром 4 января 2027 года наступит пик метеорного потока Квадрантиды. Этот поток славится яркими болидами и интенсивностью более 100 метеоров в час. Главное везение 2027 года — тонкий серп убывающей Луны на утреннем небе, который почти не засветит звезды. Наблюдать Квадрантиды отлично смогут жители всей России, особенно за городом в ясную морозную ночь. В те же утра 3 и 4 января на востоке перед рассветом рядом с серпом Луны ярко вспыхнет Венера. В ночь с 21 на 22 января на небе взойдет первое полнолуние года — Волчье суперлуние. Оно станет самым близким и крупным полнолунием всего 2027 года. В феврале эстафету перехватят планеты. 10–11 февраля Земля окажется точно между Солнцем и Юпитером, а вскоре пройдет противостояние и Марс. Обе планеты будут сиять невероятно ярко и близко друг к другу в созвездии Льва рядом со звездой Регул, а 19–20 февраля мимо этого трио пройдет февральское суперлуние.",
+  "image": "https://resizer.mail.ru/p/48fac93d-20d8-5970-a9b2-2b2c76112044/AQAKuG3ciwD2sMhYGimxRRhNtmug_bfBUUDra7SvYgONQGtzsbmefoNY6naOsKgGuSEYIvm5dkuzHHKf7viFPXpaxoU.jpg",
+  "link": "https://hi-tech.mail.ru/news/164993-velikoe-zatmenie-veka-i-zvezdopadyi-kalendar-glavnyih-nebesnyih-yavlenij-2027-goda-dlya-rossiyan/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "космос",
+  "score": 7.0,
+  "fingerprint": "80e6b81e824f2acf",
+  "roots": [
+   "астр",
+   "глав",
+   "кале",
+   "небе",
+   "опуб",
+   "явле"
+  ],
+  "queued_at": "2026-12-29T21:01:50+00:00",
+  "checked": true,
+  "joy": 7,
   "edition": 2
  }
 ]
