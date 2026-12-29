@@ -889,31 +889,6 @@
   "joy": 8
  },
  {
-  "id": "https://mymodernmet.com/?p=866908",
-  "title": "Sweden’s Iconic ICEHOTEL Returns With 12 Spectacular Art Suites Made of Ice",
-  "title_ru": "В Швеции открылся ледяной отель с уникальными арт-номерами",
-  "post": "Отель ICEHOTEL в Швеции открыл свой 37-й сезон. В этом году над созданием 12 уникальных арт-люксов из снега и льда работали 31 художник со всего мира.",
-  "summary": "Sweden’s Iconic ICEHOTEL Returns With 12 Spectacular Art Suites Made of Ice Have you ever wanted to sleep in a hotel room made of ice? Well, now might be your chance. ICEHOTEL 37 opened its doors on Dec. 11, welcoming visitors who want to immerse themselves in art created from ice and snow by 31 artists representing 14 countries. The original ICEHOTEL opened in Jukkasjärvi, Sweden, in […]",
-  "image": "",
-  "link": "https://mymodernmet.com/icehotel-37-now-open/",
-  "source": "My Modern Met",
-  "lang": "en",
-  "category": "культура",
-  "score": 8.0,
-  "fingerprint": "20810c6a498db6d6",
-  "roots": [
-   "ледя",
-   "номе",
-   "отел",
-   "откр",
-   "уник",
-   "швец"
-  ],
-  "queued_at": "2026-12-28T20:46:14+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://tass.ru/nauka/28462267",
   "title": "В РФ впервые применили клеточные технологии для пластики уретры и мочеточника",
   "title_ru": "В России впервые применили клеточные технологии для реконструкции мочевыводящих путей",
@@ -1115,30 +1090,6 @@
   "joy": 8
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/an-18-year-old-horse-named-charlotte-bonded-with-a-surrendered-mare-named-maddie-after-being-rescued-from-severe-neglect-when-separation-distressed-them-both-a-california-sanctuary-adopted-the-pair/articleshow/137036626.cms",
-  "title": "Two rescued horses couldn't bear separation; California sanctuary takes both",
-  "title_ru": "Двух неразлучных лошадей приютили в одном центре",
-  "post": "Две лошади, Шарлотта и Мэдди, обрели новый дом в приюте The Gentle Barn. Животные оказались настолько привязаны друг к другу, что их решили не разлучать, обеспечив им совместную жизнь в комфортных условиях.",
-  "summary": "Charlotte and Maddie were adopted together after their strong bond became clear during foster care. Charlotte had been rescued from neglect, while Maddie was surrendered after knee problems and laminitis. At their foster home, months together made separation difficult. Now at The Gentle Barn, they have a permanent home, receive veterinary care and therapies, and Charlotte joins the herd as a caretaker.",
-  "image": "https://static.toiimg.com/photo/msid-137037378,imgsize-133614.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/an-18-year-old-horse-named-charlotte-bonded-with-a-surrendered-mare-named-maddie-after-being-rescued-from-severe-neglect-when-separation-distressed-them-both-a-california-sanctuary-adopted-the-pair/articleshow/137036626.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "животные",
-  "score": 9.0,
-  "fingerprint": "357de2addc7d7b5b",
-  "roots": [
-   "лоша",
-   "нера",
-   "одно",
-   "прию",
-   "цент"
-  ],
-  "queued_at": "2026-12-29T05:16:12+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://tass.ru/elka-zhelaniy/28462995",
   "title": "Баканов в рамках \"Елки желаний\" подарил детям телескоп и космические экскурсии",
   "title_ru": "Дети получили подарки и поздравления от космонавтов МКС",
@@ -1160,5 +1111,55 @@
   "queued_at": "2026-12-29T06:16:12+00:00",
   "checked": true,
   "joy": 9
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/europe/a-29-year-old-art-specialist-spotted-two-paintings-in-an-online-catalogue-with-a-starting-bid-of-200-for-the-pair-he-traced-them-to-a-family-whose-art-was-seized-by-the-nazis-and-they-could-fetch-1-2-million/articleshow/137038824.cms",
+  "title": "Two Nazi-looted paintings listed for €200 each could now fetch $1.2m",
+  "title_ru": "Две украденные нацистами картины вернут законным владельцам",
+  "post": "Специалист аукционного дома Christie's случайно обнаружил в каталоге две картины, украденные нацистами у семьи Гарри Фулда-младшего. Благодаря архивным фото удалось доказать происхождение полотен, которые теперь вернутся к наследникам владельцев.",
+  "summary": "Christie's specialist Oliver Rordorf spotted two paintings in an online Augsburg auction catalogue and matched them to photographs in Bernard Berenson's archive. Research tied them to Harry Fuld Jr., whose family collection the Nazis seized after he fled. Christie's restitution staff traced the panels to Fuld's heirs, and experts attributed them to Andrea Vanni. The works will be offered in New York in February 2027, with proceeds shared with heirs.",
+  "image": "https://static.toiimg.com/photo/msid-137039037,imgsize-56566.cms",
+  "link": "https://timesofindia.indiatimes.com/world/europe/a-29-year-old-art-specialist-spotted-two-paintings-in-an-online-catalogue-with-a-starting-bid-of-200-for-the-pair-he-traced-them-to-a-family-whose-art-was-seized-by-the-nazis-and-they-could-fetch-1-2-million/articleshow/137038824.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "культура",
+  "score": 9.0,
+  "fingerprint": "1f74a2561777bb8d",
+  "roots": [
+   "верн",
+   "влад",
+   "зако",
+   "карт",
+   "наци",
+   "укра"
+  ],
+  "queued_at": "2026-12-29T06:46:24+00:00",
+  "checked": true,
+  "joy": 9
+ },
+ {
+  "id": "c924c802f260be82653030a24634d28a",
+  "title": "В Китае появилась солнечная электростанция, которая работает даже ночью",
+  "title_ru": "В Китае запустили солнечную электростанцию, работающую по ночам",
+  "post": "Станция мощностью 100 МВт использует расплавленную соль для накопления тепла. Это позволяет ей продолжать выработку энергии даже в ночное время, сглаживая перепады в работе солнечных и ветровых генераторов региона.",
+  "summary": "В китайской провинции Цзилинь подключили к сети солнечную электростанцию мощностью 100 МВт на расплавленной соли. Она будет накапливать тепло и сглаживать колебания ветровой и солнечной генерации в регионе. Станция стала второй высокоширотной электростанцией на расплавленной соли в северо-восточном регионе Китая. Первую — проект корпорации China General Nuclear (CGN) той же мощности — запустили в июне этого года. Новый проект совместно построили китайские компании PowerChina New Energy и SPIC Green Energy. Ожидается, что станция будет вырабатывать около 170 млн кВт·ч электроэнергии в год, что эквивалентно экономии примерно 50 000 тонн условного топлива и снижению выбросов CO2 на 150 000 тонн в год. На станции установлены 19 720 гелиостатов, которые в реальном времени отслеживают положение солнца и направляют его лучи на башню-приемник. Свет преобразуется в тепло, которое запасается в резервуарах с расплавленной солью. Это позволяет вырабатывать электричество ночью и в пасмурную погоду. Такой тип называют солнечной электростанцией башенного типа (CSP): в отличие от обычных фотоэлектрических панелей, она сначала превращает солнечный свет в тепло, а уже потом в электричество. Именно это дает возможность накапливать энергию и выдавать ее в сеть по мере необходимости. Западная часть Цзилиня богата ветровыми и солнечными ресурсами, однако выработка таких источников зависит от погоды и постоянно колеблется, что осложняет диспетчеризацию сети. Станция с хранилищем расплавленной соли помогает заполнять провалы генерации и сглаживать колебания, чтобы отдавать электроэнергию в сеть стабильнее.",
+  "image": "https://resizer.mail.ru/p/67abede6-300c-5ea9-be04-63e8d4a04083/AQAKGEsrvIHf6kYFcTxkByHX3I_y-j2k_8-LyeQrgRRs1fTWr3vcXWIgNHUdV9LKpwkV3pGNJG8uC6xJ0xRDxdMInRQ.jpg",
+  "link": "https://hi-tech.mail.ru/news/164861-v-kitae-podklyuchili-k-seti-solnechnuyu-elektrostanciyu-na-soli/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 8.0,
+  "fingerprint": "a6de786ecdbcf9ed",
+  "roots": [
+   "запу",
+   "кита",
+   "ноча",
+   "рабо",
+   "солн",
+   "элек"
+  ],
+  "queued_at": "2026-12-29T06:46:24+00:00",
+  "checked": true,
+  "joy": 8
  }
 ]
