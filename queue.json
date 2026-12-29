@@ -924,32 +924,6 @@
   "edition": 2
  },
  {
-  "id": "https://lenta.ru/news/2026/12/29/studentka-ekaterina-pasynkova-predstavila-proekt-pomoschi-pozhilym-lyudyam-v-osvoenii-ii/",
-  "title": "Студентка Екатерина Пасынкова представила проект помощи пожилым людям в освоении ИИ",
-  "title_ru": "Студентка создала проект для обучения пожилых людей ИИ",
-  "post": "Студентка Екатерина Пасынкова разработала проект, который помогает пожилым людям осваивать современные технологии и искусственный интеллект. Инициатива направлена на то, чтобы сделать цифровой мир доступнее и понятнее для старшего поколения.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/29/15/20261229153915537/pic_bbfaa647f479002efeeabba2a62d479a.jpg",
-  "link": "https://lenta.ru/news/2026/12/29/studentka-ekaterina-pasynkova-predstavila-proekt-pomoschi-pozhilym-lyudyam-v-osvoenii-ii/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "добрые дела",
-  "score": 8.0,
-  "fingerprint": "00c8851b09f0ed47",
-  "roots": [
-   "люде",
-   "обуч",
-   "пожи",
-   "прое",
-   "созд",
-   "студ"
-  ],
-  "queued_at": "2026-12-29T13:02:05+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/nauka/28464485",
   "title": "Создан экспресс-тест для подбора лучшего антибиотика для каждого пациента",
   "title_ru": "Создан экспресс-тест для быстрого подбора антибиотиков",
@@ -1280,5 +1254,78 @@
   "checked": true,
   "joy": 7,
   "edition": 2
+ },
+ {
+  "id": "news717257581",
+  "title": "Blood stem cell discovery offers new insights into childhood blood diseases",
+  "title_ru": "Открытие в биологии стволовых клеток поможет лечить болезни крови у детей",
+  "post": "Ученые из Сан-Диего обнаружили ключевые различия в биологии стволовых клеток крови, которые формируются еще до рождения ребенка. Это открытие поможет лучше понять причины возникновения тяжелых заболеваний крови у детей и найти новые способы их лечения.",
+  "summary": "Some of the most devastating childhood blood diseases begin before a child is even born. Now, researchers at the University of California San Diego and Rady Children's Hospital San Diego have uncovered fundamental differences in the biology of developing blood stem cells that could help explain why these cells are particularly vulnerable to disease.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2025/blood.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-blood-stem-cell-discovery-insights.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "19d4798058736898",
+  "roots": [
+   "биол",
+   "боле",
+   "дете",
+   "клет",
+   "кров",
+   "лечи",
+   "откр",
+   "помо",
+   "ство"
+  ],
+  "queued_at": "2026-12-29T16:01:50+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/rest-of-world/south-korea-records-zero-foreign-adoptions-in-2026-as-government-takes-control-of-system/articleshow/137145017.cms",
+  "title": "South Korea records zero foreign adoptions in 2026 as govt takes control of system",
+  "title_ru": "Южная Корея практически завершила программу международного усыновления",
+  "post": "С июля 2025 года система перешла под госконтроль, после чего ведомства перестали одобрять усыновления иностранцами. За 2026 год не было зарегистрировано ни одного случая, кроме переезда ребенка к тете в США.",
+  "summary": "South Korea may end 2026 without sending children abroad for adoption, ending a seven-decade practice. Government control began in July 2025, and no non-relative adoptions have been approved since then. This year’s sole cross-border adoption involves a child expected to join an aunt in America. The programme sent 200,000 children abroad, while investigations documented fraud, abuse and wrongful family separations.",
+  "image": "https://static.toiimg.com/photo/msid-137145259,imgsize-280290.cms",
+  "link": "https://timesofindia.indiatimes.com/world/rest-of-world/south-korea-records-zero-foreign-adoptions-in-2026-as-government-takes-control-of-system/articleshow/137145017.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "234fb64a9fb00ed9",
+  "roots": [
+   "заве",
+   "коре",
+   "прак",
+   "прог",
+   "усын",
+   "южна"
+  ],
+  "queued_at": "2026-12-29T16:01:50+00:00",
+  "checked": true
+ },
+ {
+  "id": "news717748935",
+  "title": "AI model spots maize leaf diseases and pests from field photos",
+  "title_ru": "ИИ научили выявлять болезни кукурузы по фото",
+  "post": "Разработчики создали нейросеть PlantDefender, которая по фотографиям листьев кукурузы определяет болезни и наличие вредителей. Система помогает фермерам оперативно выявлять проблемы, которые сложно заметить невооруженным глазом.",
+  "summary": "Maize leaves often show disease as small streaks and spots that look alike, and insect pests can be hard to see against the plant. Researchers at Qassim University and two partner universities in Pakistan have tested a single artificial intelligence design, called PlantDefender, on both problems.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2020/maize.jpg",
+  "link": "https://phys.org/news/2026-12-ai-maize-leaf-diseases-pests.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "9d49938eff35f75d",
+  "roots": [
+   "боле",
+   "выяв",
+   "куку",
+   "науч"
+  ],
+  "queued_at": "2026-12-29T16:01:50+00:00",
+  "checked": true
  }
 ]
