@@ -209,32 +209,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
-  "title": "A common mineral may hold the key to shutting down gut inflammation",
-  "title_ru": "Селен может помочь в лечении хронических воспалений кишечника",
-  "post": "Ученые обнаружили, что селен помогает организму активировать биологический переключатель для борьбы с воспалениями кишечника. Это открытие может стать основой для создания новых эффективных лекарств от хронических заболеваний.",
-  "summary": "Researchers have discovered that selenium helps activate a biological switch that enables the immune system to resolve inflammation and restore tissue health. The breakthrough could lead to more targeted treatments for inflammatory bowel disease and other chronic inflammatory conditions.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
-  "source": "Science Daily Здоровье",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "4594bf805c31e417",
-  "roots": [
-   "восп",
-   "кише",
-   "лече",
-   "помо",
-   "селе",
-   "хрон"
-  ],
-  "queued_at": "2026-12-28T17:16:35+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "news717681688",
   "title": "New bioprinting method builds skeletal muscle models with tiny blood vessels",
   "title_ru": "Новый метод биопечати позволяет создавать мышечную ткань с сосудами",
