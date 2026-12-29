@@ -1,31 +1,5 @@
 [
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/a-family-gave-250000-to-the-pennsylvania-rehab-hospital-that-treated-their-relative-after-a-trauma-47-nurses-and-therapists-will-now-get-up-to-about-5000-each-to-pay-down-their-student-loans-around-christmas/articleshow/137048532.cms",
-  "title": "Pennsylvania family gives $250k to help 47 hospital staff repay student loans",
-  "title_ru": "Семья пожертвовала деньги на погашение кредитов для врачей",
-  "post": "Семья пожертвовала 250 тысяч долларов больнице, где лечили их близкого человека. Эти средства помогут 47 медсестрам и терапевтам закрыть долги за обучение, став для них существенной поддержкой в карьере.",
-  "summary": "A $250,000 donation to Bryn Mawr Rehab Hospital will help 47 nurses and therapists repay student loans, offering each up to about $5,000. The gift came from a family grateful for care given to a relative after a traumatic event. Tiffany Gambill, a nurse with two children and $68,000 in debt, said the aid could ease holiday expenses. Hospital officials said it recognizes staff supporting patients through lengthy recoveries.",
-  "image": "https://static.toiimg.com/photo/msid-137048704,imgsize-975667.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/a-family-gave-250000-to-the-pennsylvania-rehab-hospital-that-treated-their-relative-after-a-trauma-47-nurses-and-therapists-will-now-get-up-to-about-5000-each-to-pay-down-their-student-loans-around-christmas/articleshow/137048532.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "добрые дела",
-  "score": 10.0,
-  "fingerprint": "be946b2506b828f8",
-  "roots": [
-   "врач",
-   "день",
-   "кред",
-   "пога",
-   "поже",
-   "семь"
-  ],
-  "queued_at": "2026-12-26T18:02:19+00:00",
-  "checked": true,
-  "joy": 10,
-  "edition": 2
- },
- {
   "id": "https://www.abc.net.au/news/2026-12-27/tas-daniel-j-townsend-creativity-disability-idpwd/107516020",
   "title": "A poetry workshop changed a lifetime of self-perception for Daniel J Townsend",
   "title_ru": "Поэтический кружок помог музыканту обрести уверенность в себе",
@@ -948,34 +922,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=245520",
-  "title": "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
-  "title_ru": "Двое сотрудников береговой охраны Филиппин спасли сотни пассажиров тонущего парома",
-  "post": "За проявленное мужество и лидерство при эвакуации людей с судна MV Trisha Kerstin 3 спасатели получили награду. Они организовали выход пассажиров после того, как паром накренился из-за технических неполадок, и покинули борт последними.",
-  "summary": "Two Philippine coast guard members have been recognized for “exceptional bravery, leadership and determination” in leading the evacuation response from a ferry they were stationed on which went down after nightfall. Encountering technical problems just after midnight, the MV Trisha Kerstin 3 suddenly tilted to one side in the wind, and began to take on […] The post They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "герои",
-  "score": 10.0,
-  "fingerprint": "b5c50681a3fde33e",
-  "roots": [
-   "бере",
-   "охра",
-   "паро",
-   "пасс",
-   "сотн",
-   "спас",
-   "тону",
-   "фили"
-  ],
-  "queued_at": "2026-12-29T14:01:56+00:00",
-  "checked": true,
-  "joy": 10,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/obschestvo/28464589",
   "title": "Скворцова: вакцину от менингококка зарегистрируют в ближайшие дни",
   "title_ru": "В России в ближайшие дни зарегистрируют вакцину от менингококка",
@@ -1512,6 +1458,33 @@
   "queued_at": "2026-12-29T18:01:53+00:00",
   "checked": true,
   "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://mymodernmet.com/?p=867211",
+  "title": "2026 Nature inFocus Photography Awards Reveal Incredible Winning Images",
+  "title_ru": "Объявлены победители фотоконкурса дикой природы Nature inFocus 2026",
+  "post": "Победители конкурса Nature inFocus 2026 представили невероятные кадры дикой природы. Жюри выбрало лучшие работы из более чем 15 тысяч заявок со всего мира, запечатлевших жизнь редких животных и красоту нетронутых ландшафтов.",
+  "summary": "2026 Nature inFocus Photography Awards Reveal Incredible Winning Images The winners of the 2026 Nature inFocus Photography Awards have been announced, showcasing some of the most remarkable wildlife and nature images from around the world. This year’s competition attracted more than 15,000 entries from 961 photographers across 42 countries, all vying for the renowned Photographer of the Year title or recognition in one of […]",
+  "image": "",
+  "link": "https://mymodernmet.com/nature-infocus-photography-awards-winners-2026/",
+  "source": "My Modern Met",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "f22974a7b37b3cde",
+  "roots": [
+   "info",
+   "natu",
+   "дико",
+   "объя",
+   "побе",
+   "прир",
+   "фото"
+  ],
+  "queued_at": "2026-12-29T18:31:23+00:00",
+  "checked": true,
+  "joy": 8,
   "edition": 2
  }
 ]
