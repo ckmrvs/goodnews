@@ -1,31 +1,5 @@
 [
  {
-  "id": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo#4",
-  "title": "Briton Cameron outpoints Mayer in enthralling title rematch",
-  "title_ru": "Шантель Кэмерон защитила титул чемпионки мира в бою с Микаэлой Майер",
-  "post": "Британка Шантель Кэмерон успешно защитила свои чемпионские титулы в напряженном матче-реванше против американки Микаэлы Майер. Поединок в Дубае завершился победой Кэмерон по очкам.",
-  "summary": "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c4a/live/bc297d80-ffe7-11f1-bbfa-9bd082d2a0da.jpg",
-  "link": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Sport",
-  "lang": "en",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "fcbde23f83cce6f7",
-  "roots": [
-   "защи",
-   "кэме",
-   "майе",
-   "мика",
-   "титу",
-   "чемп",
-   "шант"
-  ],
-  "queued_at": "2026-12-26T08:17:02+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "https://tass.ru/sport/28456161",
   "title": "Мирра Андреева вышла в финал выставочного турнира в Республике Корея",
   "title_ru": "Мирра Андреева вышла в финал выставочного турнира в Республике Корея",
@@ -491,32 +465,6 @@
    "эвак"
   ],
   "queued_at": "2026-12-28T01:01:42+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
-  "id": "https://lenta.ru/news/2026/12/28/iduschie-peshkom-iz-moskvy-vo-vladivostok-suprugi-pochti-doshli-do-tseli/",
-  "title": "Идущие пешком из Москвы во Владивосток супруги почти дошли до цели",
-  "title_ru": "Супруги почти завершили пеший переход из Москвы во Владивосток",
-  "post": "Супруги преодолели более 9600 километров пешком, начав свой путь в Москве. Сейчас они находятся на финальном этапе своего масштабного путешествия к берегам Тихого океана.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/28/04/20261228042809463/pic_dd7ba0ca47050fb94e8197c09e1a37c5.jpeg",
-  "link": "https://lenta.ru/news/2026/12/28/iduschie-peshkom-iz-moskvy-vo-vladivostok-suprugi-pochti-doshli-do-tseli/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "affca088ce8502d0",
-  "roots": [
-   "влад",
-   "заве",
-   "моск",
-   "пере",
-   "пеши",
-   "почт",
-   "супр"
-  ],
-  "queued_at": "2026-12-28T01:31:40+00:00",
   "checked": true,
   "joy": 8
  },
@@ -1234,6 +1182,35 @@
    "серд"
   ],
   "queued_at": "2026-12-29T08:16:28+00:00",
+  "checked": true,
+  "joy": 7
+ },
+ {
+  "id": "11e37f4a-0327-11f2-abfb-85a765acf26c",
+  "title": "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo",
+  "title_ru": "Килиан Мбаппе признан лучшим игроком и нападающим сезона на Globe Soccer Awards",
+  "post": "Награды футболисту вручил Криштиану Роналду во время церемонии в ОАЭ. Португальский форвард также получил персональные призы по итогам года.",
+  "summary": "Real Madrid striker and French captain Kylian Mbappé won the Best Striker and Best Player of the season awards at the Globe Soccer Awards ceremony in the United Arab Emirates. His awards were presented by his idol, Cristiano Ronaldo, who was also honoured at the ceremony.",
+  "image": "https://s.france24.com/media/display/dc0027a8-0325-11f2-b987-b345180e84f4/w:1024/p:16x9/AP26362651319335.jpg",
+  "link": "https://www.france24.com/en/tv-shows/sports/20261229-kylian-mbapp%C3%A9-receives-globe-soccer-award-from-idol-cristiano-ronaldo",
+  "source": "France 24",
+  "lang": "en",
+  "category": "спорт",
+  "score": 7.0,
+  "fingerprint": "8b6c74e742591d55",
+  "roots": [
+   "awar",
+   "glob",
+   "socc",
+   "игро",
+   "кили",
+   "лучш",
+   "мбап",
+   "напа",
+   "приз",
+   "сезо"
+  ],
+  "queued_at": "2026-12-29T09:01:38+00:00",
   "checked": true,
   "joy": 7
  }
