@@ -990,31 +990,6 @@
   "joy": 10
  },
  {
-  "id": "https://www.abc.net.au/news/2026-12-29/william-upchurch-turns-old-swags-into-awardwinning-artworks/107425396",
-  "title": "Artist turns battered old swags into award-winning portraits",
-  "title_ru": "Художник из глубинки прославился портретами на старом брезенте",
-  "post": "Художник из отдаленного региона Австралии нашел способ создавать портреты на старых брезентовых полотнах. Его необычные работы получили признание на национальном уровне и принесли автору престижные награды.",
-  "summary": "At a remote cattle station in WA's Kimberley region, William Upchurch stumbled upon a unique way of painting those closest to him, winning regional and national recognition.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/ebe3402190f9e967e5cb6ebeb02eb5b0?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2026-12-29/william-upchurch-turns-old-swags-into-awardwinning-artworks/107425396",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "культура",
-  "score": 8.0,
-  "fingerprint": "0385a83ddabea4ed",
-  "roots": [
-   "брез",
-   "глуб",
-   "порт",
-   "прос",
-   "стар",
-   "худо"
-  ],
-  "queued_at": "2026-12-28T21:46:11+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://www.abc.net.au/news/2026-12-29/snow-patrol-kylie-minogue-gary-lightbody-interview-these-alarms/107511044",
   "title": "Snow Patrol had a problem only Kylie Minogue could solve",
   "title_ru": "Кайли Миноуг помогла группе Snow Patrol завершить песню",
@@ -1062,34 +1037,6 @@
   "queued_at": "2026-12-29T01:15:01+00:00",
   "checked": true,
   "joy": 10
- },
- {
-  "id": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/gujarat-titans-kounain-quraishi-the-brothers-sacrifice-behind-his-ipl-dream/articleshow/137117714.cms",
-  "title": "Gujarat Titans' Kounain Quraishi: The brother's sacrifice behind his IPL dream",
-  "title_ru": "История успеха крикетиста, который исполнил мечту благодаря поддержке брата",
-  "post": "Кунаин Кураиши был выбран командой Gujarat Titans на аукционе IPL. Его успех стал возможен благодаря старшему брату Хаснайну, который когда-то сам мечтал о карьере крикетиста, но отказался от амбиций, чтобы работать и помогать младшему брату пробиться в профессиональный спорт.",
-  "summary": "Kounain Quraishi's selection by Gujarat Titans for Rs 30 lakh at the IPL 2027 auction carries a story of sacrifice and family support. His elder brother Hasnain, once a district-level cricketer, gave up his own ambitions to support their family business and help Kounain pursue cricket. From missing Jharkhand age-group selections to scoring a maiden first-class century in the Duleep Trophy, the 23-year-old has earned his IPL opportunity through domestic performances.",
-  "image": "https://static.toiimg.com/photo/msid-137125001,imgsize-39864.cms",
-  "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/gujarat-titans-kounain-quraishi-the-brothers-sacrifice-behind-his-ipl-dream/articleshow/137117714.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "спорт",
-  "score": 9.0,
-  "fingerprint": "ea76190ab870d1a5",
-  "roots": [
-   "благ",
-   "брат",
-   "испо",
-   "исто",
-   "кото",
-   "крик",
-   "мечт",
-   "подд",
-   "успе"
-  ],
-  "queued_at": "2026-12-29T01:15:01+00:00",
-  "checked": true,
-  "joy": 9
  },
  {
   "id": "https://news.mongabay.com/?p=340607",
@@ -1183,6 +1130,58 @@
    "футб"
   ],
   "queued_at": "2026-12-29T03:46:15+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/australia/an-australian-mother-could-not-donate-a-kidney-directly-to-her-three-year-old-son-so-she-gave-hers-to-a-stranger-four-donors-took-part-in-a-swap-on-the-same-day-and-her-son-received-a-kidney-from-another-donor/articleshow/137021189.cms",
+  "title": "Australian mother gives kidney to stranger so her 3-year-old son can get one",
+  "title_ru": "Австралийка спасла сына, пожертвовав почку незнакомому человеку",
+  "post": "Австралийская мать пожертвовала почку незнакомцу, чтобы ее трехлетний сын Эвенн смог получить донорский орган по программе обмена. Мальчик, страдающий редким синдромом, долгое время находился на диализе, и эта цепочка операций подарила ему шанс на полноценную жизнь.",
+  "summary": "When Ewenn Chrisostomo-Coelho needed a kidney, his mother could not donate directly. Through a same-day paired exchange across hospitals, she donated to a stranger while three other donors enabled Ewenn’s transplant. Living with TRIM-8 syndrome, he had spent about one-third of his life on dialysis. After surgery, his energy, speech and movement improved, and his parents no longer connected him to dialysis every night.",
+  "image": "https://static.toiimg.com/photo/msid-137039834,imgsize-159442.cms",
+  "link": "https://timesofindia.indiatimes.com/world/australia/an-australian-mother-could-not-donate-a-kidney-directly-to-her-three-year-old-son-so-she-gave-hers-to-a-stranger-four-donors-took-part-in-a-swap-on-the-same-day-and-her-son-received-a-kidney-from-another-donor/articleshow/137021189.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "39ddddd0819b9a63",
+  "roots": [
+   "авст",
+   "незн",
+   "поже",
+   "почк",
+   "спас",
+   "чело"
+  ],
+  "queued_at": "2026-12-29T04:16:22+00:00",
+  "checked": true,
+  "joy": 9
+ },
+ {
+  "id": "https://www.japantimes.co.jp/article/650869/",
+  "title": "Kvandal beats Prevc to win inaugural women’s Four Hills event",
+  "title_ru": "Эйрин Мария Квандаль выиграла первый женский турнир «Турне четырех трамплинов»",
+  "post": "Норвежская спортсменка заняла первое место по сумме баллов. Третьей в итоговом протоколе стала японка Нодзоми Маруяма, набравшая 288,6 очка.",
+  "summary": "Japan's Nozomi Maruyama completed the podium on 288.6 points.",
+  "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581620.jpg",
+  "link": "https://www.japantimes.co.jp/sports/2026/12/29/more-sports/kvandal-prevc-maruyama-four-hills/",
+  "source": "The Japan Times",
+  "lang": "en",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "cf3735ffbc8da858",
+  "roots": [
+   "выиг",
+   "женс",
+   "кван",
+   "мари",
+   "трам",
+   "турн",
+   "четы",
+   "эйри"
+  ],
+  "queued_at": "2026-12-29T04:16:22+00:00",
   "checked": true,
   "joy": 8
  }
