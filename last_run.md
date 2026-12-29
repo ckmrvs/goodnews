@@ -1,19 +1,14 @@
-# Последний запуск — 29.12.2026 12:01 МСК
+# Последний запуск — 29.12.2026 12:31 МСК
 
-- собрано свежих новостей: 780
-- отсеяно: уже видели — 490, стоп-слово — 7, дубль — 8
-- дошло до оценки: 275
-- модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 1 из 1
-- не прошло проверку настроения: 1
-  - Импортозамещенный Суперджет завершил основные испытания (5) — завершены испытания нового российского самолета
-- добавлено в очередь: 2, протухло: 1
+- собрано свежих новостей: 0
+- дошло до оценки: 0
+- модель: не вызывалась
+- добавлено в очередь: 0
 - опубликовано: 1, осталось в запасе: 49
 
 ## Что опубликовано
 
-- **Супруги почти завершили пеший переход из Москвы во Владивосток** (Лента.ру, общество) — категория «общество» — в предыдущих новостей не было
-- картинка: без картинки (мелкая, 420×280; заглушка или плашка издания)
+- **Сияющее облако в глубоком космосе** (NASA, фото дня) — раз в день
 
 ## Запас по категориям
 
@@ -66,78 +61,46 @@
 
 </details>
 
-<details><summary>Что оценивалось в этот раз</summary>
-
-| Оценка | Новость | Источник | Вердикт |
-|---:|---|---|---|
-| 8 | Импортозамещенный «Суперджет» завершил основной этап летных испытаний | Hi-Tech Mail | Важное достижение в авиастроении, завершение длительного этапа испытаний. |
-| 7 | Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo | France 24 | Красивая история о признании таланта кумиром. |
-| 6 | Watch Mongabay’s top videos of 2026 | Mongabay | Хорошая подборка вдохновляющих историй о защите природы. |
-| 5 | UK customs confiscate Dubai-bound ancient demon head | The Art Newspaper | Интересная археологическая находка, но новость носит скорее информационный харак |
-| 5 | Обзор Infinix Mini X1: маленький ПК с большим потенциалом | Hi-Tech Mail | Обзор техники, не новость. |
-| 4 | Исследование Hi-Tech Mail: 58% россиян хотят получить гаджет на Новый год, а 18% план | Hi-Tech Mail | Нейтральная статистика потребительских предпочтений. |
-| 4 | Посол РФ рассказал, сколько российских детей родились в Таиланде в 2026 году | ТАСС | Статистическая информация. |
-| 3 | Reasons to be Cheerful’s 2026 Annual Report | Reasons to be Cheerful | Это просьба о донатах, а не новость. |
-| 3 | Евролига. «Фенербахче» примет «Панатинаикос», «Реал» сыграет против «Дубая» и другие  | Спортс.ру | Рядовое спортивное расписание. |
-| 3 | Facial recognition paused in ACT Woolworths stores after cyber attacks | ABC Australia | Предупреждение о кибератаках и приостановка сервиса. |
-| 3 | The potential striker signings that could save a club's season | BBC Sport | Спортивная аналитика, не новость. |
-| 3 | Газзаев о любимых исторических фигурах: «Бюсты Юлия Цезаря и Суворова стоят в моем ка | Спортс.ру | Мнение частного лица, не новость. |
-| 3 | В Подмосковье почти 4 млн человек привились от гриппа | ТАСС | Статистика вакцинации, не событие. |
-| 3 | ОАК запустила производство боевых самолетов на 2027 год | Лента.ру | Корпоративный анонс производства. |
-| 3 | 'Perfect storm' for Aussie dollar hits travellers' pockets | ABC Australia | Экономическая сводка, негатив для путешественников. |
-| 3 | Youth, exits and a left-side issue - Arsenal's transfer dilemmas | BBC Sport | Спортивная аналитика. |
-| 2 | Serbia's student-led movement declares victory in presidential election | BBC | Политика, выборы. |
-| 2 | Помогавшие «хозяину Анаты» экс-судьи лишились роскошного имущества на миллиарды | Лента.ру | Криминальная хроника. |
-| 2 | Digital Agency confirms possible data leak of public officials’ personal info | The Japan Times | Негативная новость об утечке данных. |
-| 2 | Tharoor breaks ranks with Congress, backs Centre's stand on Cuba strikes | Times of India | Политика. |
-| 2 | Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role | Al Jazeera | Политика. |
-| 2 | Overshadowed by Cuba, Trump’s Taiwan remarks point to shift | The Japan Times | Политика. |
-| 2 | 'My community was ruined by you': Kharge loses cool over RS chairman's remark; watch | Times of India | Политический конфликт. |
-| 2 | Родуолд из «Салавата» потерял 2 млн рублей из-за мошенников. Ранее 3 млн украли у Мад | Спортс.ру | Криминал, мошенничество. |
-| 2 | ФСБ показала кадры задержания главы компании за помощь СБУ | ТАСС | Криминал, спецслужбы. |
-
-</details>
-
 <details><summary>Источники за 7 дней</summary>
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Times of India | 45 | 999 | 193 | 24 |
-| ТАСС | 99 | 1228 | 147 | 31 |
-| Hi-Tech Mail | 50 | 381 | 86 | 30 |
-| Phys.org | 30 | 159 | 42 | 14 |
-| Medical Xpress | 10 | 90 | 36 | 9 |
-| Спортс.ру | 20 | 999 | 35 | 22 |
-| BBC Sport | 36 | 591 | 33 | 13 |
-| ABC Australia | 25 | 320 | 29 | 20 |
-| Good News Network | 8 | 31 | 22 | 23 |
-| Лента.ру | 200 | 1089 | 21 | 17 |
-| Naked Science | 16 | 57 | 19 | 13 |
-| BBC Наука | 8 | 40 | 19 | 10 |
-| Science Daily | 3 | 25 | 18 | 15 |
-| Mongabay | 16 | 46 | 17 | 12 |
-| Al Jazeera | 25 | 405 | 11 | 4 |
-| Africanews | 24 | 79 | 11 | 7 |
-| France 24 | 24 | 128 | 10 | 3 |
-| Space.com | 5 | 34 | 10 | 5 |
-| Science Daily Здоровье | 4 | 12 | 9 | 5 |
-| My Modern Met | 7 | 20 | 9 | 7 |
-| The Japan Times | 30 | 224 | 8 | 1 |
-| N+1 | 10 | 43 | 7 | 3 |
-| BBC | 17 | 115 | 5 | 2 |
-| NASA | 7 | 17 | 5 | 3 |
-| CBC | 10 | 27 | 4 | 0 |
-| Такие дела | 0 | 2 | 2 | 0 |
-| Smithsonian | 3 | 13 | 2 | 1 |
-| Reasons to be Cheerful | 1 | 3 | 1 | 1 |
-| Deutsche Welle | 19 | 107 | 1 | 0 |
-| The Verge | 8 | 37 | 1 | 1 |
-| ESA | 3 | 7 | 0 | 0 |
-| Good News Network Земля | 1 | 0 | 0 | 0 |
-| Good News Network Животные | 2 | 0 | 0 | 1 |
-| Good News Network Дети | 3 | 0 | 0 | 0 |
-| Open Culture | 2 | 5 | 0 | 0 |
-| The Art Newspaper | 4 | 9 | 0 | 0 |
-| Colossal | 5 | 8 | 0 | 0 |
+| Times of India | — | 999 | 193 | 24 |
+| ТАСС | — | 1228 | 147 | 31 |
+| Hi-Tech Mail | — | 381 | 86 | 30 |
+| Phys.org | — | 159 | 42 | 14 |
+| Medical Xpress | — | 90 | 36 | 9 |
+| Спортс.ру | — | 999 | 35 | 22 |
+| BBC Sport | — | 591 | 33 | 13 |
+| ABC Australia | — | 320 | 29 | 20 |
+| Good News Network | — | 31 | 22 | 23 |
+| Лента.ру | — | 1089 | 21 | 17 |
+| Naked Science | — | 57 | 19 | 13 |
+| BBC Наука | — | 40 | 19 | 10 |
+| Science Daily | — | 25 | 18 | 15 |
+| Mongabay | — | 46 | 17 | 12 |
+| Al Jazeera | — | 405 | 11 | 4 |
+| Africanews | — | 79 | 11 | 7 |
+| France 24 | — | 128 | 10 | 3 |
+| Space.com | — | 34 | 10 | 5 |
+| Science Daily Здоровье | — | 12 | 9 | 5 |
+| My Modern Met | — | 20 | 9 | 7 |
+| The Japan Times | — | 224 | 8 | 1 |
+| N+1 | — | 43 | 7 | 3 |
+| BBC | — | 115 | 5 | 2 |
+| NASA | — | 17 | 5 | 3 |
+| CBC | — | 27 | 4 | 0 |
+| Такие дела | — | 2 | 2 | 0 |
+| Smithsonian | — | 13 | 2 | 1 |
+| Reasons to be Cheerful | — | 3 | 1 | 1 |
+| Deutsche Welle | — | 107 | 1 | 0 |
+| The Verge | — | 37 | 1 | 1 |
+| ESA | — | 7 | 0 | 0 |
+| Good News Network Земля | — | 0 | 0 | 0 |
+| Good News Network Животные | — | 0 | 0 | 1 |
+| Good News Network Дети | — | 0 | 0 | 0 |
+| Open Culture | — | 5 | 0 | 0 |
+| The Art Newspaper | — | 9 | 0 | 0 |
+| Colossal | — | 8 | 0 | 0 |
 
 </details>

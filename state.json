@@ -8573,15 +8573,6 @@
  ],
  "published": [
   {
-   "title": "Пилот с 38-летним стажем совершила свой последний рейс",
-   "link": "https://timesofindia.indiatimes.com/world/us/in-1988-nancy-martin-belitz-began-her-flying-career-with-southwest-airlines-38-years-later-the-airlines-longest-serving-female-pilot-has-completed-her-final-scheduled-passenger-flight-with-family-and-friends-onboard/articleshow/136756316.cms",
-   "score": 8.0,
-   "category": "общество",
-   "at": "2026-12-18T06:32:18+00:00",
-   "post": "Нэнси Мартин-Белиц совершила свой последний полет после 38 лет работы в авиации. Она стала самым опытным пилотом-женщиной в истории своей авиакомпании и помогла запустить программу наставничества для будущих летчиков.",
-   "message_id": 71
-  },
-  {
    "title": "На Сахалине спасли обнаруженного у трассы детеныша нерпы",
    "link": "https://tass.ru/obschestvo/28430211",
    "score": 9.0,
@@ -13382,6 +13373,16 @@
    "category": "общество",
    "at": "2026-12-29T09:01:45+00:00",
    "message_id": 570
+  },
+  {
+   "title": "Сияющее облако в глубоком космосе",
+   "post": "Телескоп Джеймс Уэбб запечатлел светящееся облако в 200 000 световых лет от нас. Это редкий кадр далекого космического пространства.",
+   "link": "https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/",
+   "source": "Фото дня",
+   "score": 0,
+   "category": "фото дня",
+   "message_id": 571,
+   "at": "2026-12-29T09:31:09+00:00"
   }
  ],
  "published_roots": [
@@ -18261,5 +18262,16 @@
   "https://lenta.ru/news/2026/12/25/nasa-otpravit-na-lunu-drony/": 2,
   "https://lenta.ru/news/2026/12/25/rossiya-i-armeniya-zapustyat-sputnik-v-2027-godu/": 1,
   "https://lenta.ru/news/2026/12/28/basta-stal-dedom-morozom-i-nagryanul-k-pare-vrachey-iz-rostova/": 1
+ },
+ "specials": {
+  "tries": {
+   "photo 2026-12-29": 1
+  },
+  "photos": [
+   "https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/"
+  ],
+  "photo_from": "NASA",
+  "photo": "photo 2026-12-29",
+  "last_at": "2026-12-29T09:31:09+00:00"
  }
 }
