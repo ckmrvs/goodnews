@@ -866,29 +866,6 @@
   "joy": 7
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=245468",
-  "title": "New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%",
-  "title_ru": "Новые КТ-сканеры снижают дозу облучения пациентов на 90%",
-  "post": "В китайских больницах начали использовать новые КТ-сканеры, которые снижают дозу радиации для пациента на 90%. Разработка велась десять лет и теперь стала доступна для широкого применения.",
-  "summary": "Chinese hospitals have started commercial use of photon-counting CT scanners, a substantially improved form of the technology that reduces a patient’s radiation exposure by up to 90%. Developed by Neusoft Medical Systems after a decade of R&D, hospitals in the far north and southeast of China took delivery of the new medical imager after it […] The post New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90% appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "32795fa65981149c",
-  "roots": [
-   "облу",
-   "паци",
-   "скан",
-   "сниж"
-  ],
-  "queued_at": "2026-12-28T20:46:14+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://tass.ru/nauka/28462267",
   "title": "В РФ впервые применили клеточные технологии для пластики уретры и мочеточника",
   "title_ru": "В России впервые применили клеточные технологии для реконструкции мочевыводящих путей",
@@ -1161,5 +1138,55 @@
   "queued_at": "2026-12-29T06:46:24+00:00",
   "checked": true,
   "joy": 8
+ },
+ {
+  "id": "34b61a622819b966cccff40366b9e557",
+  "title": "«Лучший год в жизни»: Маск показал видео ловли Starship и Super Heavy",
+  "title_ru": "Маск показал видео успешной ловли ступеней Starship",
+  "post": "SpaceX успешно завершила серию испытаний, впервые поймав обе ступени ракеты Starship с помощью башни-манипулятора. Илон Маск назвал прошедший год самым продуктивным для компании в освоении космоса.",
+  "summary": "В 16-м полете Starship SpaceX впервые за одну миссию вернула ускоритель Super Heavy и корабль Ship 43: обе ступени поймала башня на Starbase. Илон Маск опубликовал в X видео SpaceX с ловлей ускорителя Super Heavy и корабля Ship 43 в 16-м полете Starship. Пост он сопроводил фразой «Best year ever» — «Лучший год в жизни». Запись появилась в аккаунте Маска 29 декабря около 8 утра по московскому времени. Она цитирует сообщение SpaceX от 28 декабря о поимке обеих ступеней на второй башне космодрома Starbase. В посте два ролика в разрешении 4K длительностью около 40 и 24 секунд: механические руки башни подхватывают ускоритель, а затем корабль. Flight 16 стартовал 21 декабря с площадки Pad 2 в Техасе. Ракету высотой 124 метра подняли 33 двигателя Raptor 3, а запуск сдвинули на сутки из-за утечки топлива в наземном оборудовании. Примерно через 6,5 минуты после старта башня поймала Super Heavy — впервые для версии V3 и впервые с марта 2025 года, когда восстановили ускоритель в восьмом полете. Предыдущие четыре ускорителя V3 SpaceX потеряла. Корабль Ship 43 остался на орбите. За 22,5 часа он развернул 24 спутника Starlink V3, а 22 декабря около 14:45 по восточному времени США вернулся к той же башне и тоже попал в «руки» Mechazilla. Обе ступени орбитальной ракеты поймали за одну миссию: это первое в истории полное возвращение орбитального носителя. Flight 16 стал последним запуском Starship в 2026 году и третьим полетом с выводом рабочих спутников Starlink V3. В ноябре, в 15-м полете, SpaceX впервые поймала сам корабль, но ускоритель увели в море из-за нехватки топлива, и там он взорвался. К 16-му полету запас для возвращения увеличили, а инженеры собираются осмотреть пойманный ускоритель Booster 23 и изучить данные, чтобы запустить его снова. Первый старт Starship из Флориды компания планирует на начало 2027 года.",
+  "image": "https://resizer.mail.ru/p/0365b4bd-c2c7-5a4d-86cb-e213afc99b64/AQAKZZnHpS4315eTnBiHn5fU8TrerCrSyqWfEuWxV_a_BTfUspsvjb_Srnj5JBolbvrKGfUjslC2N-OP_S2tVznchk0.png",
+  "link": "https://hi-tech.mail.ru/news/164855-mask-pokazal-video-lovli-starship-i-super-heavy/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "космос",
+  "score": 8.0,
+  "fingerprint": "6a99f4aec073589f",
+  "roots": [
+   "star",
+   "виде",
+   "ловл",
+   "пока",
+   "ступ",
+   "успе"
+  ],
+  "queued_at": "2026-12-29T07:16:13+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo#0",
+  "title": "Cushendun teenager joins project to save hometown coastline",
+  "title_ru": "Подросток из Кушендана спасает побережье родного города",
+  "post": "Девятнадцатилетний Ксавье Логан присоединился к экологическому проекту по защите побережья в своем родном городе Кушендан. Молодой человек обеспокоен изменениями ландшафта и решил внести свой вклад в сохранение местной природы.",
+  "summary": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7181/live/4e627940-fdf4-11f1-857b-116d6e26972c.jpg",
+  "link": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Наука",
+  "lang": "en",
+  "category": "природа",
+  "score": 7.0,
+  "fingerprint": "6a583fb1fe301a43",
+  "roots": [
+   "горо",
+   "куше",
+   "побе",
+   "подр",
+   "родн",
+   "спас"
+  ],
+  "queued_at": "2026-12-29T07:16:13+00:00",
+  "checked": true,
+  "joy": 7
  }
 ]
