@@ -1287,31 +1287,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
-  "title": "Velociraptor was hiding three new dinosaur species in plain sight",
-  "title_ru": "Ученые обнаружили новые виды динозавров среди известных окаменелостей",
-  "post": "Новый метод анализа окаменелостей показал, что под видом одного вида велоцираптора скрывались четыре разных. Это открытие доказывает, что разнообразие динозавров в прошлом было гораздо выше, чем предполагалось.",
-  "summary": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may have been seriously underestimated, with other species potentially hiding in plain sight.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "история",
-  "score": 7.0,
-  "fingerprint": "20e916d9e468e747",
-  "roots": [
-   "дино",
-   "изве",
-   "обна",
-   "окам",
-   "сред"
-  ],
-  "queued_at": "2026-12-29T16:31:52+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://timesofindia.indiatimes.com/city/noida/a-torn-delhi-metro-ticket-a-qr-code-and-chatgpt-noida-commuter-claims-ai-rebuilt-damaged-ticket-in-5-minutes-helping-him-get-through-exit-gate-reddit-post-sparks-debate-over-ais-capabilities-and-ticket-misuse/articleshow/137145705.cms",
   "title": "ChatGPT rebuilds torn Delhi Metro QR ticket in 5 minutes, Noida commuter claims",
   "title_ru": "ChatGPT помог пассажиру восстановить порванный билет на метро",
@@ -1385,6 +1360,81 @@
    "функ"
   ],
   "queued_at": "2026-12-29T17:02:28+00:00",
+  "checked": true,
+  "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://www.sports.ru/figure-skating/1117529677-alina-gorbacheva-vpervye-za-4-mesyacza-ya-mogu-bezhat-bez-boli.html",
+  "title": "Алина Горбачева: «Впервые за 4 месяца я могу бежать без боли»",
+  "title_ru": "Фигуристка Алина Горбачева вернулась к тренировкам без боли",
+  "post": "Фигуристка Алина Горбачева поделилась радостной новостью: спустя четыре месяца реабилитации она вновь может бегать без боли. Спортсменка поблагодарила своего физиотерапевта за помощь в восстановлении.",
+  "summary": "Фигуристка Алина Горбачева рассказала, что теперь может бегать, не испытывая боль. Спортсменка поделилась видео, на котором бежит на беговой дорожке. «Впервые за 4 месяца я могу бежать без боли 🥳😁», – написала Горбачева, отметив и поблагодарив в публикации физиотерапевта. Ранее фигуристка сообщила, что прилетела в Катар.",
+  "image": "",
+  "link": "https://www.sports.ru/figure-skating/1117529677-alina-gorbacheva-vpervye-za-4-mesyacza-ya-mogu-bezhat-bez-boli.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "8f998e51e3376a94",
+  "roots": [
+   "алин",
+   "верн",
+   "горб",
+   "трен",
+   "фигу"
+  ],
+  "queued_at": "2026-12-29T17:31:37+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "news717748038",
+  "title": "Offshore generators could turn ocean waves into electricity while helping beaches hold onto sand",
+  "title_ru": "Генераторы волн помогут спасти пляжи от эрозии",
+  "post": "Инженеры разрабатывают генераторы, которые преобразуют энергию морских волн в электричество. Установка таких систем у побережья поможет не только получать чистую энергию, но и защитить пляжи от эрозии, удерживая песок на берегу.",
+  "summary": "Ocean waves constantly reshape Australia's coast. They sweep sand along the shores, eroding some beaches while building others up. But as sea levels slowly rise, erosion is gaining the upper hand on many of the world's beaches. By 2100, the world could lose half its sandy beaches due to coastal erosion and sea level rise.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/an-underwater-view-of.jpg",
+  "link": "https://phys.org/news/2026-12-offshore-generators-ocean-electricity-beaches.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "технологии",
+  "score": 8.0,
+  "fingerprint": "36f88ca08b7b4029",
+  "roots": [
+   "гене",
+   "пляж",
+   "помо",
+   "спас",
+   "эроз"
+  ],
+  "queued_at": "2026-12-29T17:31:37+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "982baa015d9f0826d22dc266ad12bbab",
+  "title": "Представлен настольный 3D-принтер для печати металлом без лазера",
+  "title_ru": "Представлен 3D-принтер для печати металлом без лазера",
+  "post": "Американский стартап представил настольный 3D-принтер, который печатает металлические детали без использования лазера. Устройство спекает порошок меди или стали в печи, а керамический наполнитель помогает сохранять форму изделия в процессе нагрева.",
+  "summary": "Mesa 1 спекает порошок меди или углеродистой стали в печи. Форму детали при нагреве удерживает керамический порошок, который после печати достаточно счистить щеткой. Американский стартап Studio 3e8 представил настольный 3D-принтер Mesa 1, который изготавливает детали из меди или углеродистой стали без лазера. Как сообщает New Atlas, принтер укладывает металлический порошок при комнатной температуре, а затем спекает его в печи. Во время нагрева форму детали удерживает подложка из керамического порошка с добавками. Перед печатью пользователь загружает 3D-модель в программу подготовки. Она автоматически определяет, где укладывать металл, а где керамику, и учитывает усадку при спекании. Принтер укладывает оба материала прямо в тигель, после чего нагревает их. По словам разработчиков, такой нагрев позволяет избежать локальных скачков температуры, при которых металл может испаряться. После спекания металл образует цельную деталь, а керамика остается сыпучей. Чтобы достать изделие, достаточно вынуть тигель и счистить остатки порошка щеткой. Срезать опоры с детали не нужно. При загрузке оба материала подаются из герметичных картриджей, но при очистке с сыпучим порошком все же придется иметь дело. Для работы Mesa 1 не нужны газовые баллоны и растворители для удаления связующего. По данным New Atlas, печь может нагреваться до 1200 °C, при этом внешний корпус принтера остается прохладным на ощупь. При работе с принтером все же рекомендуют использовать вытяжную вентиляцию.",
+  "image": "https://resizer.mail.ru/p/aad8db6a-ddf6-564c-b5ee-95175c2599c9/AQAKeHeacLF3Mb6Ln2NDjr4lzMgUurXTx4RCBNFJUKI335pySpMpTD9nwCekgHNdowOVKJu3gLlYxih3nRkMNgrUgl0.png",
+  "link": "https://hi-tech.mail.ru/news/165022-predstavlen-nastolnyi-3d-printer-dlya-pechati-metallom-bez-lazera/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "abe4d871a372b586",
+  "roots": [
+   "лазе",
+   "мета",
+   "печа",
+   "пред",
+   "прин"
+  ],
+  "queued_at": "2026-12-29T17:31:37+00:00",
   "checked": true,
   "joy": 7,
   "edition": 2
