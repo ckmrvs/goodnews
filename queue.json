@@ -1285,31 +1285,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.sports.ru/figure-skating/1117529677-alina-gorbacheva-vpervye-za-4-mesyacza-ya-mogu-bezhat-bez-boli.html",
-  "title": "Алина Горбачева: «Впервые за 4 месяца я могу бежать без боли»",
-  "title_ru": "Фигуристка Алина Горбачева вернулась к тренировкам без боли",
-  "post": "Фигуристка Алина Горбачева поделилась радостной новостью: спустя четыре месяца реабилитации она вновь может бегать без боли. Спортсменка поблагодарила своего физиотерапевта за помощь в восстановлении.",
-  "summary": "Фигуристка Алина Горбачева рассказала, что теперь может бегать, не испытывая боль. Спортсменка поделилась видео, на котором бежит на беговой дорожке. «Впервые за 4 месяца я могу бежать без боли 🥳😁», – написала Горбачева, отметив и поблагодарив в публикации физиотерапевта. Ранее фигуристка сообщила, что прилетела в Катар.",
-  "image": "",
-  "link": "https://www.sports.ru/figure-skating/1117529677-alina-gorbacheva-vpervye-za-4-mesyacza-ya-mogu-bezhat-bez-boli.html",
-  "source": "Спортс.ру",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 8.0,
-  "fingerprint": "8f998e51e3376a94",
-  "roots": [
-   "алин",
-   "верн",
-   "горб",
-   "трен",
-   "фигу"
-  ],
-  "queued_at": "2026-12-29T17:31:37+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "news717748038",
   "title": "Offshore generators could turn ocean waves into electricity while helping beaches hold onto sand",
   "title_ru": "Генераторы волн помогут спасти пляжи от эрозии",
@@ -1507,6 +1482,60 @@
   "queued_at": "2026-12-29T19:01:40+00:00",
   "checked": true,
   "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245486",
+  "title": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
+  "title_ru": "Бейсболист Ли Чжон Ху направил доходы от своих игр на помощь детям с инвалидностью",
+  "post": "Бейсболист Ли Чжон Ху решил направить средства от своих достижений на поле в корейский реабилитационный центр. За каждый свой хит и пробежку в прошлом сезоне он сделал пожертвование, чтобы поддержать детей с ограниченными возможностями здоровья.",
+  "summary": "San Francisco Giants outfielder Jung Hoo Lee had 149 hits last season and each one meant a lot more than a trip around the diamond. After making good on his promise of one donation for each of his runs, plus an additional gift on top, a South Korean rehabilitation center helping kids with disabilities received […] The post San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "добрые дела",
+  "score": 9.0,
+  "fingerprint": "0b9177b2dfafc077",
+  "roots": [
+   "бейс",
+   "детя",
+   "дохо",
+   "инва",
+   "напр",
+   "помо",
+   "свои"
+  ],
+  "queued_at": "2026-12-29T19:31:33+00:00",
+  "checked": true,
+  "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-30/scuttled-ship-off-adelaide-coast-shows-signs-of-life/107501200",
+  "title": "Scuttled ship showing signs of life months after sinking off SA coast",
+  "title_ru": "Затопленное судно у берегов Австралии стало домом для морских обитателей",
+  "post": "Спустя три месяца после затопления списанного судна у побережья Аделаиды, дайверы отмечают, что искусственный риф начал активно заселяться морскими организмами. Место стало новой точкой притяжения для подводной флоры и фауны.",
+  "summary": "Three months after a long-serving dredging ship was sunk off the Adelaide coastline to create an artificial reef, recreational divers say the wreck is teeming with new life.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/cf9e601f21f1fcaf364537c4ed1e38da?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-30/scuttled-ship-off-adelaide-coast-shows-signs-of-life/107501200",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "7cb318941c154495",
+  "roots": [
+   "авст",
+   "бере",
+   "домо",
+   "зато",
+   "морс",
+   "обит",
+   "судн"
+  ],
+  "queued_at": "2026-12-29T19:31:33+00:00",
+  "checked": true,
+  "joy": 8,
   "edition": 2
  }
 ]
