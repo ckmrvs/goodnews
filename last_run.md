@@ -1,23 +1,23 @@
-# Последний запуск — 29.12.2026 17:35 МСК
+# Последний запуск — 29.12.2026 18:02 МСК
 
-- собрано свежих новостей: 597
-- отсеяно: уже видели — 377, стоп-слово — 8, дубль — 4
-- дошло до оценки: 208
-- модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 1 из 1
-- убрано повторов: 1
-  - У Папы Римского появился щенок чау-чау по кличке Макс = Папа Римский Лео XIV завел щенка чау-чау по кличке Макс
-- добавлено в очередь: 5
+- собрано свежих новостей: 731
+- отсеяно: уже видели — 455, стоп-слово — 6, дубль — 6
+- дошло до оценки: 264
+- модель: gemini-3.5-flash-lite, оценено 25
+- не прошло проверку настроения: 2
+  - Спутник помог изучить влияние солнечной радиации на атмосферу Земли (5) — ученые изучили влияние солнечной радиации с помощью спутника
+  - Нейробиологи выяснили, как мозг жертвует точностью ради скорости при страхе (5) — нейробиологи выяснили принципы работы мозга при страхе
+- добавлено в очередь: 3
 - опубликовано: 1, осталось в запасе: 49
 
 ## Что опубликовано
 
-- **Индийский шахматист стал чемпионом мира, пройдя путь от бедности до успеха** (Times of India, спорт) — категория «спорт» по очереди
-- картинка: 1280×720
+- **Братья воссоединились спустя 50 лет разлуки** (Times of India, общество) — категория «общество» — в предыдущих новостей не было
+- картинка: 1344×756
 
 ## Запас по категориям
 
-медицина — 11, общество — 8, технологии — 7, животные — 5, наука — 5, космос — 4, культура — 3, добрые дела — 2, герои — 2, спорт — 1, дети — 1
+медицина — 11, общество — 7, технологии — 7, животные — 6, наука — 5, космос — 4, культура — 3, добрые дела — 2, герои — 2, спорт — 1, дети — 1
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -25,7 +25,6 @@
 |---:|---|---|---|
 | 10 | Семья пожертвовала деньги на погашение кредитов для врачей | добрые дела | Times of India |
 | 10 | Курьер спас раненую собаку во время доставки заказа | животные | Times of India |
-| 10 | Братья воссоединились спустя 50 лет разлуки | общество | Times of India |
 | 10 | Во Флориде спасли и вернули в океан больную черепаху | животные | Times of India |
 | 10 | Двое сотрудников береговой охраны Филиппин спасли сотни пассажиров тонущего парома | герои | Good News Network |
 | 10 | Дешевые инкубаторы спасли тысячи жизней новорожденных | медицина | Good News Network |
@@ -56,6 +55,7 @@
 | 8 | Ученые выяснили, как замедлить старение сердца | медицина | Medical Xpress |
 | 8 | Елочная игрушка, которая звенит при пролете космических частиц | космос | Hi-Tech Mail |
 | 8 | Часовщик создал новогодние часы со снегопадом внутри | культура | Hi-Tech Mail |
+| 8 | В Калифорнии спасли более 500 испачканных нефтью птиц | животные | Smithsonian |
 | 7 | В Праге прошел традиционный зимний заплыв | общество | France 24 |
 | 7 | Энтузиаст перенес первую часть GTA в 3D | технологии | Hi-Tech Mail |
 | 7 | Третий серийный МС-21 и второй «Суперджет» впервые поднялись в небо | технологии | Hi-Tech Mail |
@@ -70,31 +70,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 10 | New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries | Good News Network | Отличная новость о спасении жизней новорожденных с помощью доступных технологий. |
-| 7 | Pope Leo's household has a new member of the fold: Max the chow chow puppy | CBC | Милая и добрая новость о питомце в папской резиденции. |
-| 7 | Энтузиаст собрал елочную игрушку, которая звенит при пролете мюонов | Hi-Tech Mail | Любопытное изобретение, которое делает науку наглядной и праздничной. |
-| 7 | Researchers develop root-inspired microneedle patch that stays attached, even inside  | Medical Xpress | Инновационная разработка в медицине, повышающая комфорт лечения. |
-| 7 | Часовщики создали новогодние часы с глазами Санты, в которых скрыт настоящий снегопад | Hi-Tech Mail | Красивая и необычная работа мастера, создающая праздничное настроение. |
-| 6 | Скворцова: более 3 тыс. россиян уже привились вакциной от аллергии | ТАСС | Медицинская новость о доступности вакцины, но без данных об эффективности лечени |
-| 6 | Pregnant sheep, Roman glass and a belt with 16 beads mark early Viking burial | Phys.org | Интересная археологическая находка, проливающая свет на быт викингов. |
-| 6 | Corncob waste can produce valuable industrial chemicals | Phys.org | Экологичная переработка отходов в полезные химические вещества. |
-| 5 | An 11-year-old takes Mongolia's highest Buddhist throne | Deutsche Welle | Важное событие, но с политическим подтекстом и неопределенностью. |
-| 5 | В Новосибирске в более половины оставшихся без отопления домов вернули тепло | ТАСС | Нейтральная новость о ходе ремонтных работ, не является завершенным успехом. |
-| 4 | After right-wing turn, Bengal Biennale considers how to 'contend with darkness' | The Art Newspaper | Культурное событие, но без конкретных результатов или радостных поводов. |
-| 3 | The 10 best sci-fi TV shows of 2026: Star Trek, Fallout, For All Mankind & more | Space.com | Подборка рекомендаций, не является новостью. |
-| 3 | Balogun World Cup ban row backfired on USA - Pochettino | BBC Sport | Спортивный скандал, не является хорошей новостью. |
-| 3 | Psychology explains why some wives constantly check on their husbands | Times of India | Психологическое исследование, не является хорошей новостью. |
-| 3 | Fitness trackers substitute scores for health goals—stressing users and undermining t | Medical Xpress | Критический взгляд на технологии, не является хорошей новостью. |
-| 2 | McInnes warns of Dundee threat to Premiership leaders | BBC Sport | Спортивная аналитика и прогнозы, не является свершившимся радостным событием. |
-| 2 | НХЛ. «Питтсбург» примет «Каролину», «Нью-Джерси» сыграет с «Ютой», «Рейнджерс» – с «Д | Спортс.ру | Анонс спортивных матчей, не является новостью о событии. |
-| 2 | 'Shocking': Somalis fear impact of US ban on cash transfers | Africanews | Негативная новость о кризисе и гуманитарных проблемах. |
-| 2 | Bets n Bombs: War wagers fuel suspicion about Cuba strikes | Times of India | Политика, военные угрозы и скандалы. |
-| 2 | Число людей с синдромом Гийена — Барре выросло в 1,7 раза с 1990 по 2023 год | N+1 | Статистика заболеваемости, негативный контекст. |
-| 2 | Sudan’s army should choose dialogue over confrontation with Ethiopia | Al Jazeera | Политика и международные конфликты. |
-| 2 | Taipei alarmed after Trump describes Taiwan as part of China | ABC Australia | Политика и международные отношения. |
-| 2 | UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict | BBC | Военный конфликт и гуманитарная катастрофа. |
-| 2 | Почеттино о 17-м месте «МЮ» в АПЛ: «Я не смотрел в таблицу в последние недели. Мы хот | Спортс.ру | Спортивная неудача и комментарии тренера. |
-| 2 | Pix of the Day: 29 December, 2026 - Syrian FM condemns attacks on Saudi Arabia | Africanews | Политика и международные конфликты. |
+| 8 | More Than 500 Oil-Covered Birds Have Been Rescued in California. A 1953 Shipwreck Nea | Smithsonian | Спасено более 500 птиц, пострадавших из-за старого кораблекрушения |
+| 7 | How solar radiation affects the Earth's upper atmosphere and satellite movement | Phys.org | Научное исследование верхних слоев атмосферы с помощью сверхмалого спутника |
+| 7 | Using a video game, neuroscientists map every brain area we use to navigate the world | Medical Xpress | Нейробиологи использовали видеоигру для картирования зон мозга, отвечающих за на |
+| 7 | Нейробиологи раскрыли неожиданный механизм обучения страху | Hi-Tech Mail | Новое открытие нейробиологов о механизмах работы мозга и памяти |
+| 6 | Birds of a different feather / Space photo of the day for Dec. 29, 2026 | Space.com | Красивый снимок скопы на фоне ракеты NASA перед стартом |
+| 4 | Artist Kaanchi Chopra Creates Beautiful Botanical Art Urging Us To Appreciate Plant L | My Modern Met | Мнение художника о важности растений, нет конкретного события |
+| 4 | Doja Cat устроила скандал со Square Enix из-за фишинговой ссылки | Hi-Tech Mail | Курьезный случай с певицей и фишинговой ссылкой |
+| 4 | What day is it? The science of losing track of time between Christmas and New Year's | Phys.org | Познавательная статья о восприятии времени между праздниками |
+| 4 | Some people find new meaning after trauma, but it's not a test of recovery | Medical Xpress | Психологическая статья о переживании травматического опыта |
+| 3 | Королевский монетный двор Великобритании выпустил монету в честь 150-летия «Уимблдона | Спортс.ру | Рядовой выпуск коллекционных монет, интереса для широкой аудитории нет |
+| 3 | «Боруссия» может арендовать Фримпонга. Зарплата защитника «Ливерпуля» – более 10 млн  | Спортс.ру | Рядовой трансферный слух футбольного клуба |
+| 3 | McInnes warns of Dundee threat to Premiership leaders | BBC Sport | Спортивный анонс перед матчем чемпионата Шотландии |
+| 3 | 'Overwhelming for us': Steve Waugh spells out why Australia struggle to win in India | Times of India | Мнение бывшего спортсмена о предстоящей серии матчей по крикету |
+| 3 | South Africa beat England by 191 runs in second Test to level the series | Al Jazeera | Обычный результат матча по крикету между сборными |
+| 3 | Канадский защитник Желина продолжит карьеру в ЦСКА («Чемпионат») | Спортс.ру | Рядовой переход игрока в хоккейный клуб |
+| 3 | Стала известна российская стоимость машин самого успешного автостартапа в Китае | Лента.ру | Коммерческая новость о ценах на автомобили китайского бренда |
+| 2 | 'Mistake to stay quiet' - Fofana apologises to Chelsea fans | BBC Sport | Извинения футболиста после интервью, скандальная тема |
+| 2 | Энберт выразил уверенность в новых победах Валиевой | Лента.ру | Мнения и комментарии о фигуристке, рядовой инфоповод |
+| 2 | From wildfires to floods: The growing cost of the climate crisis | France 24 | Негативная новость об экономических убытках от климатических катастроф |
+| 2 | J&K avalanche toll climbs to 23: Six more bodies recovered from snow-hit Gurez | Times of India | Трагедия, гибель людей при сходе лавины |
+| 2 | What’s driving Marco Rubio, mastermind behind US strike on Cuba? | Al Jazeera | Политическая новость о внешнеполитической стратегии США |
+| 2 | Trump warns of further action against Cuba as New Yorkers protest US strikes | Africanews | Политика, угрозы и международная напряженность между США и Кубой |
+| 2 | Франция поддержала предложение России по Кубе | Лента.ру | Политическое заявление Франции о поддержке инициативы России |
+| 2 | Crans-Montana fire: One year on, survivors struggle to rebuild | France 24 | Годовщина трагического пожара со множеством жертв |
+| 2 | Well-known English cricket figure linked to spiking and sexual assault allegations | BBC Sport | Уголовное дело, расследование обвинений в сексуальном насилии |
 
 </details>
 
@@ -102,33 +102,33 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Times of India | 47 | 1021 | 196 | 25 |
-| ТАСС | 99 | 1251 | 154 | 33 |
-| Hi-Tech Mail | 50 | 393 | 89 | 33 |
-| Phys.org | 30 | 172 | 44 | 14 |
-| Medical Xpress | 24 | 102 | 41 | 10 |
-| Спортс.ру | 20 | 1024 | 35 | 22 |
-| BBC Sport | 30 | 615 | 33 | 13 |
+| Times of India | 47 | 1023 | 196 | 26 |
+| ТАСС | — | 1251 | 154 | 33 |
+| Hi-Tech Mail | 50 | 395 | 90 | 33 |
+| Phys.org | 30 | 174 | 45 | 14 |
+| Medical Xpress | 27 | 104 | 42 | 10 |
+| Спортс.ру | 20 | 1027 | 35 | 22 |
+| BBC Sport | 38 | 618 | 33 | 13 |
 | ABC Australia | 25 | 327 | 30 | 21 |
 | Good News Network | 9 | 33 | 24 | 23 |
-| Лента.ру | — | 1107 | 22 | 17 |
-| Naked Science | — | 60 | 20 | 13 |
+| Лента.ру | 200 | 1110 | 22 | 17 |
+| Naked Science | 19 | 60 | 20 | 13 |
 | BBC Наука | 6 | 40 | 19 | 11 |
 | Science Daily | 3 | 25 | 18 | 15 |
-| Mongabay | 20 | 50 | 17 | 12 |
-| Africanews | 37 | 94 | 15 | 7 |
-| France 24 | 24 | 142 | 12 | 4 |
-| Al Jazeera | 25 | 424 | 11 | 4 |
-| Space.com | 9 | 38 | 11 | 5 |
+| Mongabay | 21 | 50 | 17 | 12 |
+| Africanews | 37 | 95 | 15 | 7 |
+| France 24 | 24 | 144 | 12 | 4 |
+| Al Jazeera | 25 | 426 | 11 | 4 |
+| Space.com | 10 | 39 | 11 | 5 |
 | Science Daily Здоровье | 4 | 12 | 9 | 5 |
-| My Modern Met | 6 | 20 | 9 | 7 |
+| My Modern Met | 7 | 21 | 9 | 7 |
 | The Japan Times | 30 | 233 | 8 | 1 |
 | N+1 | 10 | 46 | 7 | 3 |
 | BBC | 17 | 118 | 6 | 2 |
 | CBC | 9 | 28 | 5 | 0 |
 | NASA | 7 | 17 | 5 | 3 |
+| Smithsonian | 5 | 14 | 3 | 1 |
 | Такие дела | 0 | 2 | 2 | 0 |
-| Smithsonian | 4 | 13 | 2 | 1 |
 | Reasons to be Cheerful | 1 | 3 | 1 | 1 |
 | Deutsche Welle | 20 | 113 | 1 | 0 |
 | The Verge | 10 | 44 | 1 | 1 |
@@ -138,7 +138,7 @@
 | Good News Network Дети | 2 | 0 | 0 | 0 |
 | Open Culture | 2 | 5 | 0 | 0 |
 | The Art Newspaper | 7 | 12 | 0 | 0 |
-| Colossal | 5 | 8 | 0 | 0 |
+| Colossal | 4 | 8 | 0 | 0 |
 
 </details>
 
@@ -146,5 +146,4 @@
 
 Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.
 
-- Naked Science (ConnectTimeout)
-- Лента.ру (ConnectTimeout)
+- ТАСС (ConnectTimeout)

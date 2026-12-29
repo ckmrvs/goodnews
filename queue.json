@@ -469,30 +469,6 @@
   "edition": 2
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/nebraska-man-posted-the-same-christmas-wish-on-facebook-for-years-to-find-his-lost-brother-and-planned-to-give-up-after-one-last-try-then-a-message-led-to-him-and-they-have-now-shared-a-first-christmas-in-over-50-years/articleshow/137104281.cms",
-  "title": "Nebraska brothers share first Christmas together in over 50 years",
-  "title_ru": "Братья воссоединились спустя 50 лет разлуки",
-  "post": "Аллен Васкес десятилетиями искал младшего брата Тима, разлученного с семьей в младенчестве. Помог пост в соцсетях: на него откликнулась бывшая приемная сестра Тима. Братья встретились в январе и впервые за 50 лет вместе отпраздновали Рождество.",
-  "summary": "For decades, Allen Vasquez searched for his younger brother Tim Neumann, who was separated from the family when he was six months old. A final Christmas appeal on Facebook led to contact from Neumann's former foster sister. The brothers reunited in January and have now celebrated their first Christmas together in more than 50 years.",
-  "image": "https://static.toiimg.com/photo/msid-137104670,imgsize-2288442.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/nebraska-man-posted-the-same-christmas-wish-on-facebook-for-years-to-find-his-lost-brother-and-planned-to-give-up-after-one-last-try-then-a-message-led-to-him-and-they-have-now-shared-a-first-christmas-in-over-50-years/articleshow/137104281.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 10.0,
-  "fingerprint": "1f93b22b3f261a57",
-  "roots": [
-   "брат",
-   "восс",
-   "разл",
-   "спус"
-  ],
-  "queued_at": "2026-12-29T01:15:01+00:00",
-  "checked": true,
-  "joy": 10,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/obschestvo/28462511",
   "title": "В ООН выявили рекордный рост колонии одной из редчайших в мире птиц в Приморье",
   "title_ru": "В Приморье выросла колония редчайших птиц",
@@ -1250,6 +1226,30 @@
   ],
   "queued_at": "2026-12-29T14:34:37+00:00",
   "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://www.smithsonianmag.com/smart-news/more-than-500-oil-covered-birds-have-been-rescued-in-california-a-1953-shipwreck-near-san-francisco-is-to-blame-180990112/",
+  "title": "More Than 500 Oil-Covered Birds Have Been Rescued in California. A 1953 Shipwreck Near San Francisco Is to Blame",
+  "title_ru": "В Калифорнии спасли более 500 испачканных нефтью птиц",
+  "post": "Более 500 пернатых спасли волонтеры в Калифорнии после того, как штормы подняли со дна нефть с затонувшего в 1953 году судна.",
+  "summary": "Recent storms and high tides have dislodged oil from the S.S. Jacob Luckenbach, a 468-foot steamship that sank 17 miles from the city after being struck by another ship amid dense fog",
+  "image": "https://th-thumbnailer.cdn-si-edu.com/RM1uMJvDVHeHY9ex2eZa3VYv7HE=/420x240/filters:focal(3000x2000:3001x2001)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/81/2c/812ca732-56bc-4935-ac17-4e53ab126cbf/owcn_oiled_american_loon_credit_owcn.jpg",
+  "link": "https://www.smithsonianmag.com/smart-news/more-than-500-oil-covered-birds-have-been-rescued-in-california-a-1953-shipwreck-near-san-francisco-is-to-blame-180990112/",
+  "source": "Smithsonian",
+  "lang": "en",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "8d7cbfb97e077a79",
+  "roots": [
+   "боле",
+   "испа",
+   "кали",
+   "нефт",
+   "спас"
+  ],
+  "queued_at": "2026-12-29T15:02:26+00:00",
   "joy": 8,
   "edition": 2
  }
