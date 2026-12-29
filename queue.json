@@ -1015,29 +1015,6 @@
   "joy": 10
  },
  {
-  "id": "https://news.mongabay.com/?p=340607",
-  "title": "From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026",
-  "title_ru": "Успехи в защите природы Юго-Восточной Азии",
-  "post": "В Юго-Восточной Азии местные сообщества добились значительных успехов в охране природы. Бывшие браконьеры в Индонезии перешли к защите птиц, а в Таиланде внедрили методы рыболовства, безопасные для дюгоней.",
-  "summary": "From dugong-friendly fishing practices in Thailand to former poachers switching to monitoring the birds they once hunted in Indonesia, grassroots conservation efforts across Southeast Asia provided some precious glimmers of hope in 2026. The past year has seen conservation in the region contend with booming demand for natural resources and infrastructure growth to fuel emerging […]",
-  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/05/19143502/Azman-Shah-PHOTO-2026-05-18-06-30-16-768x512.jpg",
-  "link": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/",
-  "source": "Mongabay",
-  "lang": "en",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "be4824593f0d3e8d",
-  "roots": [
-   "вост",
-   "защи",
-   "прир",
-   "успе"
-  ],
-  "queued_at": "2026-12-29T01:46:16+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://tass.ru/obschestvo/28462511",
   "title": "В ООН выявили рекордный рост колонии одной из редчайших в мире птиц в Приморье",
   "title_ru": "В Приморье выросла колония редчайших птиц",
@@ -1163,29 +1140,6 @@
   "joy": 8
  },
  {
-  "id": "https://timesofindia.indiatimes.com/sports/chess/from-magnus-carlsens-buddy-to-indias-new-world-champion-how-pranav-v-ended-his-coachs-regret/articleshow/137126925.cms",
-  "title": "From Carlsen’s ‘Buddy’ to India’s new world champ: How Pranav ended coach’s regret",
-  "title_ru": "Пранав Венкатеш стал чемпионом мира по рапиду",
-  "post": "Индийский гроссмейстер прошел путь от знакомства с Магнусом Карлсеном до завоевания мирового титула. Победа закрыла давний гештальт его тренера, который переживал из-за результатов подопечного на турнире в Нью-Йорке два года назад.",
-  "summary": "For two years, a coach carried a small regret from a blitz tournament in New York. Pranav Venkatesh's World Rapid title has just ended it. From an unusual introduction to chess to becoming Magnus Carlsen’s ‘Buddy’, India’s newest world rapid champion has built a remarkable journey through talent, friendships, hard work and a growing collection of global titles.",
-  "image": "https://static.toiimg.com/photo/msid-137127118,imgsize-105234.cms",
-  "link": "https://timesofindia.indiatimes.com/sports/chess/from-magnus-carlsens-buddy-to-indias-new-world-champion-how-pranav-v-ended-his-coachs-regret/articleshow/137126925.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "спорт",
-  "score": 9.0,
-  "fingerprint": "df37ce66dabeab83",
-  "roots": [
-   "венк",
-   "пран",
-   "рапи",
-   "чемп"
-  ],
-  "queued_at": "2026-12-29T04:46:20+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://www.sports.ru/hockey/1117526768-kochetkov-zapisal-v-aktiv-20-pobed-v-23-igrax-so-starta-sezona-i-povto.html",
   "title": "Кочетков повторил рекорд НХЛ, записав в актив 20 побед в 23 играх со старта сезона. Он был установлен Тайни Томпсоном в сезоне-1929/30",
   "title_ru": "Петр Кочетков повторил рекорд НХЛ по скорости достижения 20 побед",
@@ -1209,5 +1163,29 @@
   "queued_at": "2026-12-29T04:46:20+00:00",
   "checked": true,
   "joy": 8
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/an-18-year-old-horse-named-charlotte-bonded-with-a-surrendered-mare-named-maddie-after-being-rescued-from-severe-neglect-when-separation-distressed-them-both-a-california-sanctuary-adopted-the-pair/articleshow/137036626.cms",
+  "title": "Two rescued horses couldn't bear separation; California sanctuary takes both",
+  "title_ru": "Двух неразлучных лошадей приютили в одном центре",
+  "post": "Две лошади, Шарлотта и Мэдди, обрели новый дом в приюте The Gentle Barn. Животные оказались настолько привязаны друг к другу, что их решили не разлучать, обеспечив им совместную жизнь в комфортных условиях.",
+  "summary": "Charlotte and Maddie were adopted together after their strong bond became clear during foster care. Charlotte had been rescued from neglect, while Maddie was surrendered after knee problems and laminitis. At their foster home, months together made separation difficult. Now at The Gentle Barn, they have a permanent home, receive veterinary care and therapies, and Charlotte joins the herd as a caretaker.",
+  "image": "https://static.toiimg.com/photo/msid-137037378,imgsize-133614.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/an-18-year-old-horse-named-charlotte-bonded-with-a-surrendered-mare-named-maddie-after-being-rescued-from-severe-neglect-when-separation-distressed-them-both-a-california-sanctuary-adopted-the-pair/articleshow/137036626.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "животные",
+  "score": 9.0,
+  "fingerprint": "357de2addc7d7b5b",
+  "roots": [
+   "лоша",
+   "нера",
+   "одно",
+   "прию",
+   "цент"
+  ],
+  "queued_at": "2026-12-29T05:16:12+00:00",
+  "checked": true,
+  "joy": 9
  }
 ]
