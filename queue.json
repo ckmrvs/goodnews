@@ -1261,30 +1261,6 @@
   "edition": 2
  },
  {
-  "id": "news717748935",
-  "title": "AI model spots maize leaf diseases and pests from field photos",
-  "title_ru": "ИИ научили выявлять болезни кукурузы по фото",
-  "post": "Разработчики создали нейросеть PlantDefender, которая по фотографиям листьев кукурузы определяет болезни и наличие вредителей. Система помогает фермерам оперативно выявлять проблемы, которые сложно заметить невооруженным глазом.",
-  "summary": "Maize leaves often show disease as small streaks and spots that look alike, and insect pests can be hard to see against the plant. Researchers at Qassim University and two partner universities in Pakistan have tested a single artificial intelligence design, called PlantDefender, on both problems.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2020/maize.jpg",
-  "link": "https://phys.org/news/2026-12-ai-maize-leaf-diseases-pests.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "9d49938eff35f75d",
-  "roots": [
-   "боле",
-   "выяв",
-   "куку",
-   "науч"
-  ],
-  "queued_at": "2026-12-29T16:01:50+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
   "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
   "title_ru": "Лунная порода опровергла теорию происхождения воды на Земле",
@@ -1358,6 +1334,57 @@
    "порв"
   ],
   "queued_at": "2026-12-29T16:31:52+00:00",
+  "checked": true,
+  "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/lost-in-rajkot-returned-in-pune-sri-lankan-cricketer-janith-liyanage-thanks-stranger-for-finding-his-wallet/articleshow/137146699.cms",
+  "title": "Lost in Rajkot, returned in Pune: SL cricketer thanks stranger for finding his wallet",
+  "title_ru": "Житель Индии вернул потерянный кошелек спортсмену",
+  "post": "Крикетист Джанит Лиянаге потерял кошелек в Индии, но местный житель нашел его и передал полиции. Благодаря слаженной работе правоохранителей и спортивных чиновников, вещь вернули владельцу в целости и сохранности.",
+  "summary": "Janith Liyanage lost his wallet in Rajkot ahead of Sri Lanka’s T20I series against India. Local resident Gopal Bhai found it and handed it to police. BCCI liaison officer Krishna Pophale and the Saurashtra Cricket Association coordinated its delivery to Liyanage in Pune. Returned intact on December 27, the wallet still held its cash and identity cards. Liyanage thanked everyone involved as India sealed a 3-0 series sweep in Pune.",
+  "image": "https://static.toiimg.com/photo/msid-137146968,imgsize-672063.cms",
+  "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/lost-in-rajkot-returned-in-pune-sri-lankan-cricketer-janith-liyanage-thanks-stranger-for-finding-his-wallet/articleshow/137146699.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "добрые дела",
+  "score": 8.0,
+  "fingerprint": "5a8eef0756b72286",
+  "roots": [
+   "верн",
+   "жите",
+   "инди",
+   "коше",
+   "поте",
+   "спор"
+  ],
+  "queued_at": "2026-12-29T17:02:28+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "1412a1e598bef3e010d3a063ba0b4ac2",
+  "title": "В ChatGPT теперь можно создавать iOS-приложения прямо с iPhone",
+  "title_ru": "В ChatGPT появилась функция создания приложений для iOS",
+  "post": "Теперь пользователи ChatGPT могут создавать приложения для iOS и iPadOS прямо со смартфона. Система сама пишет код на основе текстового описания, что значительно упрощает процесс разработки для владельцев подписки.",
+  "summary": "OpenAI сообщила, что в ChatGPT теперь можно создавать приложения для iOS и iPadOS прямо со смартфона. Функция работает на базе облачной среды Codex Cloud и доступна подписчикам Plus, Pro и Business. Достаточно описать приложение, которое хочется собрать, — на десктопе или в мобильном приложении ChatGPT. Рядом с чатом появляется живой предпросмотр будущей программы: с ним можно взаимодействовать и вносить правки прямо по ходу работы. Настраивать для этого среду разработки Xcode не нужно. Правда, совсем без Xcode обойтись не получится: установить готовое приложение на устройство или опубликовать его в App Store без среды разработки Apple не выйдет. Поэтому обычные пользователи пока могут работать с созданными программами только внутри интерфейса ChatGPT. Новая функция доступна подписчикам тарифов ChatGPT Plus, Pro и Business — на бесплатном тарифе опция пока не работает. Предпросмотр поддерживает разработку приложений как для iPhone, так и для iPad. Сборка работает на базе Codex Cloud — облачной среды OpenAI, которая пишет и запускает код по текстовому описанию. Компания двигалась в эту сторону постепенно: ранее Codex уже добавили в мобильное приложение ChatGPT, а теперь он превращается в полноценный инструмент для создания iOS-приложений без компьютера. Codex Cloud пишет, запускает и проверяет код без локальной настройки, а для iOS-приложений формирует проект, который затем можно перенести в Xcode для финальной сборки и публикации в App Store. Анонс появился в официальном аккаунте OpenAI для разработчиков.",
+  "image": "https://resizer.mail.ru/p/82983388-d795-5f43-8c70-f8f46380b02f/AQAKUQ3btxc66AUTx0qdLSJdMnC5ba4LKK43ZvOWIlVfzSnPUYIbGT_wQM8QJ_wsFOZos9bSXdKSgW4x9JTXe3Ls988.jpg",
+  "link": "https://hi-tech.mail.ru/news/164854-v-chatgpt-teper-mozhno-sozdavat-ios-prilozheniya/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "bb891d5641e432b9",
+  "roots": [
+   "chat",
+   "появ",
+   "прил",
+   "созд",
+   "функ"
+  ],
+  "queued_at": "2026-12-29T17:02:28+00:00",
   "checked": true,
   "joy": 7,
   "edition": 2
