@@ -1238,31 +1238,6 @@
   "joy": 7
  },
  {
-  "id": "https://lenta.ru/news/2026/12/29/serial-o-garri-pottere-obognal-dom-drakona-stal-samoy-populyarnoy-premieroy-hbo/",
-  "title": "Сериал о Гарри Поттере обогнал «Дом Дракона» и стал самой популярной премьерой HBO",
-  "title_ru": "Сериал о Гарри Поттере стал самой популярной премьерой HBO",
-  "post": "Новый сериал о Гарри Поттере установил рекорд на платформе HBO. Проект обошел по количеству просмотров «Дом Дракона», став самой успешной премьерой сервиса на текущий момент.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/29/01/20261229014635886/pic_b607ac1e02c185a67b1cde0339384bca.jpg",
-  "link": "https://lenta.ru/news/2026/12/29/serial-o-garri-pottere-obognal-dom-drakona-stal-samoy-populyarnoy-premieroy-hbo/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "культура",
-  "score": 8.0,
-  "fingerprint": "48f200b8840e23be",
-  "roots": [
-   "гарр",
-   "попу",
-   "потт",
-   "прем",
-   "само",
-   "сери"
-  ],
-  "queued_at": "2026-12-28T23:16:11+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "e42a6687d7f890b76ec1453ab0c25c55",
   "title": "Claude Opus 5.6 создала прототип игры в стиле Fallout",
   "title_ru": "ИИ-модель помогла разработчику создать прототип игры в стиле Fallout",
