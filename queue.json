@@ -725,31 +725,6 @@
   "edition": 2
  },
  {
-  "id": "http://www.africanews.com/2026/12/29/greek-capital-glows-as-thousands-release-lanterns-into-the-sky/",
-  "title": "Greek capital glows as thousands release lanterns into the sky",
-  "title_ru": "В Афинах тысячи людей запустили фонарики в небо",
-  "post": "Тысячи жителей Афин собрались на площади Коциа, чтобы запустить в небо фонарики с пожеланиями мира и здоровья. Традиционная «Ночь желаний» стала символом единства перед наступающим годом.",
-  "summary": "Crowds filled Kotzia Square in Athens for the Night of Wishes, sending lanterns skyward with messages of health, peace and unity ahead of New Year celebrations.",
-  "image": "http://images.euronews.com/articles/stories/10/05/12/03/640x360_cmsv2_ef43bef5-3695-5e45-bd95-a1c34bc1ff8c-10051203.jpg?1798522794",
-  "link": "http://www.africanews.com/2026/12/29/greek-capital-glows-as-thousands-release-lanterns-into-the-sky/",
-  "source": "Africanews",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "87820f470de7e3aa",
-  "roots": [
-   "афин",
-   "запу",
-   "люде",
-   "тыся",
-   "фона"
-  ],
-  "queued_at": "2026-12-29T11:01:48+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/obschestvo/28464061",
   "title": "Омский микроминиатюрист создал символ наступающего года на волоске козы",
   "title_ru": "Омский мастер создал символ года на волоске козы",
@@ -1620,6 +1595,31 @@
   "queued_at": "2026-12-29T20:01:43+00:00",
   "checked": true,
   "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://www.smithsonianmag.com/smart-news/its-amazing-meet-chinas-rare-all-white-panda-which-wildlife-researchers-tracked-for-seven-years-as-he-grew-into-an-adult-180990119/",
+  "title": "'It's Amazing': Meet China's Rare All-White Panda, Which Wildlife Researchers Tracked for Seven Years as He Grew Into an Adult",
+  "title_ru": "В Китае обнаружили редкую белую панду",
+  "post": "Ученые семь лет наблюдали за редким белым пандой в провинции Сычуань. Это единственный известный случай, когда животное с такой особенностью окраса смогло дожить до взрослого возраста в естественной среде обитания.",
+  "summary": "The unusual animal, which lives in China's Sichuan province, is the only white panda known to have survived to adulthood. Scientists aren't sure what caused the striking discoloration, although they suspect it's albinism",
+  "image": "https://th-thumbnailer.cdn-si-edu.com/M7_LsUnnq2P99DfRi3KkRt_bmb4=/420x240/filters:focal(639x283:640x284)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/2f/18/2f18f0d4-1e3a-4e89-89b6-939120b68b41/march_2026_the_white_giant_panda_moving_alone_through_the_moun-00d600928488bbef4c4028517d8de263.jpg",
+  "link": "https://www.smithsonianmag.com/smart-news/its-amazing-meet-chinas-rare-all-white-panda-which-wildlife-researchers-tracked-for-seven-years-as-he-grew-into-an-adult-180990119/",
+  "source": "Smithsonian",
+  "lang": "en",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "c57dd509a8429bb6",
+  "roots": [
+   "белу",
+   "кита",
+   "обна",
+   "панд",
+   "редк"
+  ],
+  "queued_at": "2026-12-29T20:31:46+00:00",
+  "checked": true,
+  "joy": 8,
   "edition": 2
  }
 ]
