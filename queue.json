@@ -1165,28 +1165,28 @@
   "joy": 8
  },
  {
-  "id": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo#0",
-  "title": "Cushendun teenager joins project to save hometown coastline",
-  "title_ru": "Подросток из Кушендана спасает побережье родного города",
-  "post": "Девятнадцатилетний Ксавье Логан присоединился к экологическому проекту по защите побережья в своем родном городе Кушендан. Молодой человек обеспокоен изменениями ландшафта и решил внести свой вклад в сохранение местной природы.",
-  "summary": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7181/live/4e627940-fdf4-11f1-857b-116d6e26972c.jpg",
-  "link": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Наука",
+  "id": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o#2",
+  "title": "The amateur goalkeepers with millions of online fans",
+  "title_ru": "Любители-вратари стали звездами интернета с миллионной аудиторией",
+  "post": "Раньше за игрой любительских команд наблюдали лишь пара человек, а теперь их матчи собирают миллионы просмотров в сети. Новые технологии и соцсети превратили обычных вратарей-энтузиастов в настоящих звезд интернета.",
+  "summary": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8037/live/e17b1940-ed9f-11f1-99a1-253766e7ad8b.png",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
   "lang": "en",
-  "category": "природа",
-  "score": 7.0,
-  "fingerprint": "6a583fb1fe301a43",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "42b12fabb23a876f",
   "roots": [
-   "горо",
-   "куше",
-   "побе",
-   "подр",
-   "родн",
-   "спас"
+   "ауди",
+   "врат",
+   "звез",
+   "инте",
+   "люби",
+   "милл"
   ],
-  "queued_at": "2026-12-29T07:16:13+00:00",
+  "queued_at": "2026-12-29T07:46:20+00:00",
   "checked": true,
-  "joy": 7
+  "joy": 8
  }
 ]
