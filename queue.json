@@ -740,29 +740,6 @@
   "joy": 8
  },
  {
-  "id": "https://tass.ru/obschestvo/28461505",
-  "title": "Российские школьники завоевали 140 медалей на международных олимпиадах",
-  "title_ru": "Российские школьники выиграли 140 медалей на международных олимпиадах",
-  "post": "В копилке сборной 97 наград высшей пробы. Такой результат продемонстрировал высокий уровень подготовки учащихся в этом году.",
-  "summary": "Из них 97 золотых",
-  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261228/9687557.jpg",
-  "link": "https://tass.ru/obschestvo/28461505",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "дети",
-  "score": 9.0,
-  "fingerprint": "68a0c77cfb056f6a",
-  "roots": [
-   "выиг",
-   "меда",
-   "олим",
-   "школ"
-  ],
-  "queued_at": "2026-12-28T16:02:09+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://www.goodnewsnetwork.org/?p=245464",
   "title": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
   "title_ru": "В США зафиксирован рекордный уровень волонтерства",
