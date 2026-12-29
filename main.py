@@ -24,6 +24,7 @@ import requests
 import config
 import dedup
 import images
+import specials
 import llm
 import prefilter
 import queue_store
@@ -434,6 +435,10 @@ def _send(url: str, payload: dict, photo: tuple = None) -> tuple:
             resp = requests.post(url, json=payload, timeout=config.REQUEST_TIMEOUT)
         if resp.status_code != 200:
             return False, f"{resp.status_code}: {resp.text[:160]}"
+        try:                        # номер поста нужен для ссылок в итогах недели
+            REPORT["message_id"] = resp.json()["result"]["message_id"]
+        except (ValueError, KeyError, TypeError):
+            REPORT["message_id"] = None
         return True, ""
     except requests.RequestException as e:
         return False, f"{type(e).__name__}: {e}"
@@ -570,10 +575,12 @@ def state_last_post_time():
     """Когда ушёл последний пост — чтобы держать паузу между публикациями."""
     try:
         with open(config.STATE_FILE, encoding="utf-8") as f:
-            published = json.load(f).get("published", [])
-        if not published:
+            state = json.load(f)
+        times = [p["at"] for p in state.get("published", [])[-1:]]
+        times += [state.get("specials", {}).get("last_at", "")]
+        if not any(times):
             return None
-        moment = datetime.fromisoformat(published[-1]["at"])
+        moment = datetime.fromisoformat(max(times))
         return moment if moment.tzinfo else moment.replace(tzinfo=timezone.utc)
     except (FileNotFoundError, json.JSONDecodeError, KeyError, ValueError, IndexError):
         return None
@@ -662,6 +669,44 @@ def write_report(collected: int, to_publish: list, sent: int, queue: list,
         f.write("\n".join(lines) + "\n")
 
 
+def publish_special(kind: str, state: dict, now: datetime, token: str, chat_id: str, dry: bool) -> dict:
+    """Выпускает «Фото дня» или «Главное за неделю». Пустой словарь — не вышло."""
+    if kind == "photo":
+        photo = specials.find_photo(state, now)
+        if not photo:
+            print("  Фото дня: подходящего кадра нет")
+            return {}
+        text, file = specials.photo_text(photo), (photo["name"], photo["file"])
+        done = {"title": photo["title"], "source": photo["from"], "category": "фото дня", "how": "раз в день"}
+    else:
+        picks = specials.find_week(state, now)
+        if not picks:
+            print("  Главное за неделю: пять историй не набралось")
+            return {}
+        text, file = specials.week_text(picks, now), specials.week_photo(picks)
+        done = {"title": "Главное за неделю", "source": "итоги", "category": "итоги недели", "how": "воскресенье"}
+    print(f"\n--- {done['category']} ---\n{text}\n(картинка: {'есть' if file else 'нет'})\n---")
+    if dry:
+        return done
+
+    ok, error = False, ""
+    visible = html.unescape(re.sub(r"<[^>]+>", "", text))
+    if file and len(visible) <= 1024:
+        ok, error = _send(TELEGRAM_PHOTO.format(token=token),
+                          {"chat_id": chat_id, "caption": text, "parse_mode": "HTML"}, photo=file)
+    if not ok and kind == "week":       # фото дня без фото не имеет смысла
+        ok, error = _send(TELEGRAM_MESSAGE.format(token=token), {
+            "chat_id": chat_id, "text": text, "parse_mode": "HTML",
+            "link_preview_options": {"is_disabled": True}})
+    if not ok:
+        print(f"  ! Telegram: {error}")
+        return {}
+    if kind == "photo":
+        specials.remember_photo(state, photo, now, REPORT.get("message_id"))
+    specials.finish(state, kind, now)
+    return done
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--dry-run", action="store_true", help="не публиковать, только показать")
@@ -691,6 +736,28 @@ def main() -> int:
             left = int(config.MIN_MINUTES_BETWEEN_POSTS - passed)
             print(f"С прошлого поста прошло {int(passed)} мин, ждём ещё {left}. Выходим.")
             return 0
+
+    # особые посты: фото дня и итоги недели
+    now = datetime.now(timezone.utc)
+    if args.dry_run:
+        for kind in ("photo", "week"):
+            publish_special(kind, state, now, "", "", dry=True)
+    elif specials.due(state, now):
+        # параллельный запуск мог уже всё выпустить — сверяемся со свежим состоянием
+        if refresh_from_git():
+            state = load_state()
+        last_post = state_last_post_time()
+        if last_post and (now - last_post).total_seconds() / 60 < config.MIN_MINUTES_BETWEEN_POSTS:
+            print("Другой запуск только что опубликовал. Выходим.")
+            return 0
+        kind = specials.due(state, now)
+        if kind:
+            specials.tried(state, kind, now)
+            done = publish_special(kind, state, now, token, chat_id, dry=False)
+            if done:
+                save_state(state)
+                write_report(0, [done], 1, queue_store.load(), state)
+                return 0
 
     print("Собираю новости:")
     items = collect()
@@ -814,6 +881,7 @@ def main() -> int:
                 "source": item["source"],
                 "score": item["score"],
                 "category": item.get("category", ""),
+                "message_id": REPORT.get("message_id"),
                 "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             })
             state["last_category"] = item.get("category", "")

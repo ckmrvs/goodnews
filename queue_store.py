@@ -75,6 +75,11 @@ def drop_excess(items: list) -> tuple:
     return left, len(items) - len(left)
 
 
+def is_read(item: dict) -> bool:
+    """Прочитана ли новость выпускающим редактором по нынешним правилам."""
+    return "joy" in item and item.get("edition") == config.EDITION
+
+
 def drop_gloomy(items: list, read) -> tuple:
     """Убирает из запаса посты, от которых не станет веселее.
 
@@ -83,7 +88,7 @@ def drop_gloomy(items: list, read) -> tuple:
     """
     removed = []
     for _ in range(config.REPEATS_BATCHES):
-        new = [i for i in items if "joy" not in i][:config.REPEATS_BATCH]
+        new = [i for i in items if not is_read(i)][:config.REPEATS_BATCH]
         if not new:
             break
         moods = read(new)
@@ -93,8 +98,12 @@ def drop_gloomy(items: list, read) -> tuple:
         for n, item in enumerate(new):
             if n not in moods:
                 continue            # модель пропустила — спросим в следующий раз
-            joy, good, sad = moods[n]
+            joy, good, sad, category = moods[n]
             item["joy"] = joy
+            item["edition"] = config.EDITION
+            if category in config.CATEGORIES:
+                item["category"] = category
+            fix_category(item)
             item["score"] = float(joy)
             if joy < config.MIN_JOY:
                 removed.append((item.get("title_ru") or item["title"], joy, sad or good or "нечему радоваться"))
@@ -225,7 +234,7 @@ def take(items: list, last_category: str, published: list = ()) -> tuple:
 
     # непроверенные на повтор и настроение — только если проверенных не осталось
     everything = items
-    items = [i for i in everything if i.get("checked") and "joy" in i] or everything
+    items = [i for i in everything if i.get("checked") and is_read(i)] or everything
     # лимиты источников и тем; если под них попало всё, канал важнее лимитов
     items = within_limits(items, published) or items
 
