@@ -747,32 +747,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o#1",
-  "title": "Wildlife shelter to honour farmer",
-  "title_ru": "В Британии открыли приют для животных в память о фермере",
-  "post": "На ферме Бер-Марш открыли новый приют для диких животных, названный в честь фермера Джона Хотина. Проект призван сохранить память о человеке, который всю жизнь заботился о природе и сельском хозяйстве.",
-  "summary": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab20/live/27982390-f58a-11f1-9a25-eb54c6bfc352.jpg",
-  "link": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Наука",
-  "lang": "en",
-  "category": "животные",
-  "score": 9.0,
-  "fingerprint": "6cd56cbf7a06cdeb",
-  "roots": [
-   "брит",
-   "живо",
-   "откр",
-   "памя",
-   "прию",
-   "ферм"
-  ],
-  "queued_at": "2026-12-29T08:16:28+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
   "id": "450f2f76249ddd1273872aec159af313",
   "title": "У клеток сердца обнаружили кратковременную «память»",
   "title_ru": "Ученые нашли у клеток сердца кратковременную память",
@@ -1025,6 +999,57 @@
   "queued_at": "2026-12-29T11:31:33+00:00",
   "checked": true,
   "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://naked-science.ru/?p=1237859",
+  "title": "Ученые выяснили, за сколько дней бабочка способна перелететь Сахару",
+  "title_ru": "Ученые выяснили, за сколько дней бабочки перелетают Сахару",
+  "post": "Ученые разработали метод определения возраста бабочек по ДНК, чтобы отследить их миграцию. Выяснилось, что репейницы пересекают Сахару всего за 2–8 дней, преодолевая тысячи километров.",
+  "summary": "Бабочки-репейницы могут преодолевать тысячи километров во время сезонных миграций, однако установить продолжительность их перелетов до сих пор было сложно. Ученые разработали метод определения возраста бабочек по изменениям в ДНК и выяснили, что пересечение Сахары занимает у них от двух до восьми дней.",
+  "image": "https://naked-science.ru/wp-content/uploads/2026/12/painted_lady.webp",
+  "link": "https://naked-science.ru/article/biology/babochki-nad-saharoi",
+  "source": "Naked Science",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "369c63118e2f62ab",
+  "roots": [
+   "бабо",
+   "выяс",
+   "пере",
+   "саха",
+   "скол"
+  ],
+  "queued_at": "2026-12-29T12:01:44+00:00",
+  "checked": true,
+  "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "556aee2a-0376-11f2-b652-279c8f00fbe8",
+  "title": "Breakdancing tries to find its place in Kinshasa",
+  "title_ru": "Брейкдансеры в Киншасе продолжают тренировки вопреки трудностям",
+  "post": "В столице Конго брейкдансеры продолжают тренироваться на улицах, несмотря на отсутствие условий и предрассудки. Участники команды All Premier Crew упорно репетируют свои выступления, следуя за мечтой.",
+  "summary": "Upside down, Melissa Kahindo spins on the cobblestones in the bustling streets of the Congolese capital Kinshasa, where breakdancers pursue their passion, despite prejudice and limited opportunities. Half a dozen breakdancers from the All Premier Crew, wearing yellow t-shirts, rehearse their show in a square in Limete, a working-class neighbourhood where smoke from burning rubbish rises beyond a traffic-clogged avenue.",
+  "image": "https://s.france24.com/media/display/4feb3662-0376-11f2-bd96-59ec80bf33d0/w:1024/p:16x9/EN-20261229-111301-111435-CS.jpg",
+  "link": "https://www.france24.com/en/video/20261229-breakdancing-tries-to-find-its-place-in-kinshasa",
+  "source": "France 24",
+  "lang": "en",
+  "category": "герои",
+  "score": 8.0,
+  "fingerprint": "4eca548ed40dbf2f",
+  "roots": [
+   "брей",
+   "вопр",
+   "кинш",
+   "прод",
+   "трен",
+   "труд"
+  ],
+  "queued_at": "2026-12-29T12:01:44+00:00",
+  "checked": true,
+  "joy": 8,
   "edition": 2
  }
 ]
