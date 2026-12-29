@@ -44,8 +44,8 @@ jobs:
           DRY_RUN: ${{ inputs.dry_run }}
         run: |
           if [ "$DRY_RUN" = "true" ]; then
-            python main.py --dry-run
-            cat dry_run.md
+            true
+            python probe.py
           else
             python main.py
           fi
