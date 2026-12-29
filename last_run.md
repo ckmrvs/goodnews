@@ -1,24 +1,22 @@
-# Последний запуск — 29.12.2026 15:01 МСК
+# Последний запуск — 29.12.2026 15:31 МСК
 
-- собрано свежих новостей: 764
-- отсеяно: уже видели — 430, стоп-слово — 8, дубль — 7
-- дошло до оценки: 319
+- собрано свежих новостей: 800
+- отсеяно: уже видели — 425, стоп-слово — 9, дубль — 8
+- дошло до оценки: 358
 - модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 1 из 1
-- не прошло проверку настроения: 2
-  - Физик Йогеш Вохра вошел в состав Национальной академии изобретателей США (5) — физик получил почетное звание за полезное изобретение
-  - Создан сверхпроводник, устойчивый к экстремальным магнитным полям (5) — создан новый материал для развития технологий и медицины
-- добавлено в очередь: 4
-- опубликовано: 1, осталось в запасе: 41
+- не прошло проверку настроения: 1
+  - Беженцы в Эфиопии готовятся к работе в Италии (5) — беженцы получили возможность трудоустройства в Италии
+- добавлено в очередь: 3
+- опубликовано: 1, осталось в запасе: 42
 
 ## Что опубликовано
 
-- **В Британии открыли приют для животных в память о фермере** (BBC Наука, животные) — категория «животные» по очереди
-- картинка: 1024×576
+- **В Китае запустили солнечную электростанцию, работающую по ночам** (Hi-Tech Mail, технологии) — категория «технологии» по очереди
+- картинка: 1020×574
 
 ## Запас по категориям
 
-общество — 8, медицина — 7, животные — 5, технологии — 5, спорт — 3, наука — 3, космос — 3, герои — 2, культура — 2, добрые дела — 1, природа — 1, дети — 1
+общество — 8, медицина — 8, животные — 5, технологии — 4, наука — 4, спорт — 3, космос — 3, герои — 2, культура — 2, добрые дела — 1, природа — 1, дети — 1
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -44,13 +42,13 @@
 | 8 | Новый метод биопечати позволяет создавать мышечную ткань с сосудами | медицина | Medical Xpress |
 | 8 | Прививка от вируса папилломы человека вошла в национальный календарь | медицина | ТАСС |
 | 8 | В Москве открыли бесплатные пространства для творчества и обучения молодежи | общество | ТАСС |
-| 8 | В Китае запустили солнечную электростанцию, работающую по ночам | технологии | Hi-Tech Mail |
 | 8 | Маск показал видео успешной ловли ступеней Starship | космос | Hi-Tech Mail |
 | 8 | Астрономы показали Солнце в виде гигантской снежинки | космос | Hi-Tech Mail |
 | 8 | Папа Римский Лео XIV завел щенка чау-чау по кличке Макс | животные | France 24 |
 | 8 | В ростовском зоопарке родился белый медвежонок | животные | ТАСС |
 | 8 | В Афинах тысячи людей запустили фонарики в небо | общество | Africanews |
 | 8 | Брейкдансеры в Киншасе продолжают тренировки вопреки трудностям | герои | France 24 |
+| 8 | ИИ помогает выявлять риски болезней сердца | медицина | Medical Xpress |
 | 7 | В Калмыкии открыли бесплатный круглогодичный беговой центр | спорт | ТАСС |
 | 7 | В Праге прошел традиционный зимний заплыв | общество | France 24 |
 | 7 | Энтузиаст перенес первую часть GTA в 3D | технологии | Hi-Tech Mail |
@@ -71,31 +69,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | Indian-origin physicist who grew diamonds from gases earns US inventor honour | Times of India | Успех ученого, признание заслуг. |
-| 7 | Ученые выяснили, за сколько дней бабочка способна перелететь Сахару | Naked Science | Интересное научное открытие, понятное широкой аудитории. |
-| 7 | Layered superconductor withstands extreme magnetic fields | Phys.org | Важное технологическое достижение в области сверхпроводников. |
-| 7 | Breakdancing tries to find its place in Kinshasa | France 24 | Трогательная история о преодолении и увлеченности людей. |
-| 6 | Трехмерную модель делового района Токио создали на основе видео с "Киноспутника" | ТАСС | Любопытное технологическое достижение. |
-| 5 | A common language for children of concern | Phys.org | Нейтральная новость о профессиональной коммуникации, не является событием. |
-| 5 | New tool assesses older adults' protein intake | Medical Xpress | Инструмент для оценки питания — это скорее рекомендация, чем новость. |
-| 5 | Japan’s land-based salmon farming dream challenged by a cash crunch | The Japan Times | Бизнес-аналитика, не является хорошей новостью. |
-| 5 | The movies we couldn’t stop talking about in 2026 | The Verge | Обзор кино, не является событием. |
-| 3 | В Дудинке проводят вакцинацию от вирусного гепатита А | ТАСС | Медицинская профилактика, не является событием. |
-| 3 | Ферстаппен стал гонщиком года по версии боссов команд «Ф-1» в 6-й раз подряд | Спортс.ру | Спортивная статистика и опросы, не является событием. |
-| 3 | California farm dispute: Bank's bid for priority over $1.1m judgment revived | Times of India | Судебные споры, не является хорошей новостью. |
-| 3 | Drought and rising temperatures threaten Kenya's camel herds | Africanews | Негативная новость об изменении климата. |
-| 3 | Pogba urges legends to stop 'killing' Man Utd in media | BBC Sport | Спортивные скандалы и цитаты. |
-| 3 | 5 global economic risks in 2027 | Deutsche Welle | Прогнозы рисков, не является хорошей новостью. |
-| 3 | Демаркус Казинс назвал Остина Ривза лучшим атакующим защитником НБА, поставив его выш | Спортс.ру | Спортивные споры, не является событием. |
-| 3 | Cristiano Ronaldo urges world leaders to ‘stop the wars’ | Al Jazeera | Политические призывы, не является событием. |
-| 3 | Experts warn against kids’ excessive smartphone use during winter break | The Japan Times | Предупреждение, не является хорошей новостью. |
-| 3 | Konate on Liverpool exit and wanting to become best in the world | BBC Sport | Спортивные трансферы и цитаты. |
-| 2 | Fact check: Old videos falsely linked to US attack on Cuba | Deutsche Welle | Политика, фейки, конфликт. |
-| 2 | В Раде признали успех России в ударах по энергетике | Лента.ру | Политика, военная тематика. |
-| 2 | In Miami, US strikes on Cuba draw mixed emotions | Al Jazeera | Политика, конфликт. |
-| 2 | The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional | France 24 | Политика, конфликт. |
-| 2 | Россиянин передал мошенникам рекордную сумму | Лента.ру | Криминал, мошенничество. |
-| 2 | MSF suspends operations in South Sudan amid escalating violence | Africanews | Трагедия, конфликт. |
+| 8 | AI measures fat around the heart to uncover signs of cardiovascular risk | Medical Xpress | Медицинская инновация, полезная диагностика. |
+| 7 | Refugees in Ethiopia train for jobs in Italy under legal migration scheme | Africanews | Позитивная новость о профессиональном обучении беженцев. |
+| 7 | Mouse brain map unveils connections between specialized circuits | Medical Xpress | Важное научное открытие в биологии. |
+| 6 | ASRock покажет на CES 2027 компактный игровой ПК на SteamOS | Hi-Tech Mail | Технологическая новинка, интересная для широкой аудитории. |
+| 5 | Microsoft с нуля переписала «Фотографии» для Windows 11 с помощью ИИ | Hi-Tech Mail | Корпоративная новость об обновлении ПО, нейтрально. |
+| 5 | Survey highlights how loneliness varies across groups of college students | Phys.org | Научное исследование, любопытно, но не радостно. |
+| 4 | Brazil’s offshore wind push raises concerns for traditional fishing communities | Mongabay | Новость о конфликте интересов между промышленностью и местным сообществом, не яв |
+| 3 | Тайлер Дорси близок к переходу из «Олимпиакоса» в ПАОК (Betarades) | Спортс.ру | Спортивный трансфер, рядовое событие. |
+| 3 | Second seed Van Veen out after superb Gurney comeback | BBC Sport | Спорт, рядовой результат турнира. |
+| 3 | Команда Большунова заняла первое место в Кубке чемпионов | ТАСС | Спорт, выставочный турнир, не является значимым достижением. |
+| 3 | McParland hat-trick helps Northampton past Quins | BBC Sport | Спорт, рядовой матч. |
+| 3 | TSMC планирует поднять цены на кремниевые пластины для передовых чипов | Hi-Tech Mail | Экономика, повышение цен. |
+| 2 | Глава МИД Словакии назвал стратегической ошибкой ЕС военную помощь Киеву | ТАСС | Политика, негатив. |
+| 2 | 'No problem if denied ticket': Raja Warring says he will abide by Rahul Gandhi's deci | Times of India | Политика, внутрипартийные дела. |
+| 2 | What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh? | Al Jazeera | Политика, международные отношения. |
+| 2 | ‘Not really a surprise’: What a Havana resident saw as US strikes hit Cuba | France 24 | Военная тема, негатив. |
+| 2 | African Union condemns US military strikes on Cuba, calls for de-escalation | Africanews | Политика, военная тема. |
+| 2 | Hasina's failed return poses a dilemma for India | Deutsche Welle | Политика, международные отношения. |
+| 2 | Legal immigration is dwindling. That threatens America’s future. | The Japan Times | Политика, экономика, негатив. |
+| 2 | Dalai Lama-backed boy enthroned as Mongolia’s top Buddhist leader, China objects | Times of India | Политика, международный конфликт. |
+| 2 | Родолфо: «Жаль игроков в РПЛ, они живут без еврокубков. Это сильно влияет на мотиваци | Спортс.ру | Спорт, мнение о политике и отстранении. |
+| 2 | Заменявший раненого отца боец СВО вернулся с задания и узнал неожиданные сведения о с | Лента.ру | Военная тема. |
+| 2 | Why has Sudan’s army accused Ethiopia of supporting rebel RSF? | Al Jazeera | Политика, военная тема. |
+| 2 | Turkey : Building collapses onto highway | France 24 | Происшествие, разрушение. |
+| 0 | В замерзающей Дудинке начали массовую вакцинацию жителей от опасного вируса | Лента.ру | Дубликат новости о помощи жителям Дудинки. |
 
 </details>
 
@@ -103,27 +101,27 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Times of India | 44 | 1010 | 195 | 24 |
-| ТАСС | 99 | 1240 | 152 | 33 |
-| Hi-Tech Mail | 21 | 383 | 86 | 31 |
-| Phys.org | 30 | 163 | 43 | 14 |
-| Medical Xpress | 13 | 93 | 36 | 9 |
-| Спортс.ру | 20 | 1012 | 35 | 22 |
-| BBC Sport | 31 | 604 | 33 | 13 |
+| Times of India | 46 | 1012 | 195 | 24 |
+| ТАСС | 100 | 1242 | 152 | 33 |
+| Hi-Tech Mail | 50 | 386 | 86 | 32 |
+| Phys.org | 30 | 164 | 43 | 14 |
+| Medical Xpress | 15 | 95 | 38 | 9 |
+| Спортс.ру | 20 | 1014 | 35 | 22 |
+| BBC Sport | 31 | 606 | 33 | 13 |
 | ABC Australia | 25 | 325 | 29 | 21 |
 | Good News Network | 7 | 31 | 22 | 23 |
-| Лента.ру | 200 | 1099 | 21 | 17 |
+| Лента.ру | 200 | 1101 | 21 | 17 |
 | Naked Science | 19 | 60 | 20 | 13 |
 | BBC Наука | 6 | 40 | 19 | 11 |
 | Science Daily | 3 | 25 | 18 | 15 |
-| Mongabay | 18 | 48 | 17 | 12 |
-| Africanews | 33 | 89 | 14 | 7 |
-| France 24 | 24 | 135 | 12 | 3 |
-| Al Jazeera | 25 | 415 | 11 | 4 |
+| Mongabay | 19 | 49 | 17 | 12 |
+| Africanews | 34 | 91 | 15 | 7 |
+| France 24 | 24 | 137 | 12 | 3 |
+| Al Jazeera | 25 | 417 | 11 | 4 |
 | Space.com | 7 | 36 | 11 | 5 |
 | Science Daily Здоровье | 4 | 12 | 9 | 5 |
 | My Modern Met | 7 | 20 | 9 | 7 |
-| The Japan Times | 30 | 232 | 8 | 1 |
+| The Japan Times | 30 | 233 | 8 | 1 |
 | N+1 | 10 | 44 | 7 | 3 |
 | BBC | 17 | 116 | 6 | 2 |
 | NASA | 7 | 17 | 5 | 3 |
@@ -131,7 +129,7 @@
 | Такие дела | 0 | 2 | 2 | 0 |
 | Smithsonian | 3 | 13 | 2 | 1 |
 | Reasons to be Cheerful | 1 | 3 | 1 | 1 |
-| Deutsche Welle | 20 | 111 | 1 | 0 |
+| Deutsche Welle | 20 | 112 | 1 | 0 |
 | The Verge | 10 | 39 | 1 | 1 |
 | ESA | 2 | 7 | 0 | 0 |
 | Good News Network Земля | 1 | 0 | 0 | 0 |

@@ -670,32 +670,6 @@
   "edition": 2
  },
  {
-  "id": "c924c802f260be82653030a24634d28a",
-  "title": "В Китае появилась солнечная электростанция, которая работает даже ночью",
-  "title_ru": "В Китае запустили солнечную электростанцию, работающую по ночам",
-  "post": "Станция мощностью 100 МВт использует расплавленную соль для накопления тепла. Это позволяет ей продолжать выработку энергии даже в ночное время, сглаживая перепады в работе солнечных и ветровых генераторов региона.",
-  "summary": "В китайской провинции Цзилинь подключили к сети солнечную электростанцию мощностью 100 МВт на расплавленной соли. Она будет накапливать тепло и сглаживать колебания ветровой и солнечной генерации в регионе. Станция стала второй высокоширотной электростанцией на расплавленной соли в северо-восточном регионе Китая. Первую — проект корпорации China General Nuclear (CGN) той же мощности — запустили в июне этого года. Новый проект совместно построили китайские компании PowerChina New Energy и SPIC Green Energy. Ожидается, что станция будет вырабатывать около 170 млн кВт·ч электроэнергии в год, что эквивалентно экономии примерно 50 000 тонн условного топлива и снижению выбросов CO2 на 150 000 тонн в год. На станции установлены 19 720 гелиостатов, которые в реальном времени отслеживают положение солнца и направляют его лучи на башню-приемник. Свет преобразуется в тепло, которое запасается в резервуарах с расплавленной солью. Это позволяет вырабатывать электричество ночью и в пасмурную погоду. Такой тип называют солнечной электростанцией башенного типа (CSP): в отличие от обычных фотоэлектрических панелей, она сначала превращает солнечный свет в тепло, а уже потом в электричество. Именно это дает возможность накапливать энергию и выдавать ее в сеть по мере необходимости. Западная часть Цзилиня богата ветровыми и солнечными ресурсами, однако выработка таких источников зависит от погоды и постоянно колеблется, что осложняет диспетчеризацию сети. Станция с хранилищем расплавленной соли помогает заполнять провалы генерации и сглаживать колебания, чтобы отдавать электроэнергию в сеть стабильнее.",
-  "image": "https://resizer.mail.ru/p/67abede6-300c-5ea9-be04-63e8d4a04083/AQAKGEsrvIHf6kYFcTxkByHX3I_y-j2k_8-LyeQrgRRs1fTWr3vcXWIgNHUdV9LKpwkV3pGNJG8uC6xJ0xRDxdMInRQ.jpg",
-  "link": "https://hi-tech.mail.ru/news/164861-v-kitae-podklyuchili-k-seti-solnechnuyu-elektrostanciyu-na-soli/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 8.0,
-  "fingerprint": "a6de786ecdbcf9ed",
-  "roots": [
-   "запу",
-   "кита",
-   "ноча",
-   "рабо",
-   "солн",
-   "элек"
-  ],
-  "queued_at": "2026-12-29T06:46:24+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "34b61a622819b966cccff40366b9e557",
   "title": "«Лучший год в жизни»: Маск показал видео ловли Starship и Super Heavy",
   "title_ru": "Маск показал видео успешной ловли ступеней Starship",
@@ -1050,6 +1024,55 @@
   "queued_at": "2026-12-29T12:01:44+00:00",
   "checked": true,
   "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "news717745096",
+  "title": "AI measures fat around the heart to uncover signs of cardiovascular risk",
+  "title_ru": "ИИ помогает выявлять риски болезней сердца",
+  "post": "Новый алгоритм на базе ИИ научился оценивать объем жировой ткани вокруг сердца по результатам сканирования. Этот метод помогает врачам точнее выявлять риски сердечно-сосудистых заболеваний, которые не всегда заметны при стандартных обследованиях.",
+  "summary": "Traditional methods of assessing cardiovascular disease risk don't always capture the full picture. Measuring the fat enveloping the heart and its arteries can offer another useful layer of insight into cardiometabolic health, but it's not yet a routine part of clinical workflows. There are a few reasons for this, including the time and expertise it takes to quantify cardiac fat manually and the limitations of existing automated tools.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2024/cardiovascular-disease.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-ai-fat-heart-uncover-cardiovascular.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "ccb80d0acfbe1e0a",
+  "roots": [
+   "боле",
+   "выяв",
+   "помо",
+   "риск",
+   "серд"
+  ],
+  "queued_at": "2026-12-29T12:31:31+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "news717674252",
+  "title": "Mouse brain map unveils connections between specialized circuits",
+  "title_ru": "Ученые составили карту связей мозга",
+  "post": "Нейробиологи создали подробную карту связей в мозге мыши, которая показывает, как взаимодействуют специализированные нейронные цепи. Это открытие помогает лучше понять механизмы принятия решений и обработки сенсорной информации.",
+  "summary": "To fulfill its many functions, including the processing of sensory information, emotional responses, movement, perception and decision-making, the brain relies on many interconnected regions. Neuroscientists have long been trying to map the connections between different brain regions and understand how they contribute to different functions.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/mouse-brain-map-unveil.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-mouse-brain-unveils-specialized-circuits.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "c20860a48f32c458",
+  "roots": [
+   "карт",
+   "мозг",
+   "связ",
+   "сост"
+  ],
+  "queued_at": "2026-12-29T12:31:31+00:00",
+  "checked": true,
+  "joy": 7,
   "edition": 2
  }
 ]
