@@ -1,28 +1,5 @@
 [
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/a-north-carolina-couple-bought-two-bear-cubs-to-keep-them-from-being-separated-then-took-them-home-when-another-zoo-threatened-to-send-them-to-auction-the-brothers-are-now-23-and-live-together-in-california/articleshow/137010606.cms",
-  "title": "North Carolina couple saves bear brothers from auction; they are now 23 in California",
-  "title_ru": "Пара из США спасла двух медведей от продажи на аукционе",
-  "post": "Медведи Тедди и Балу родились в неволе и могли быть разлучены в раннем возрасте. Пара из Северной Каролины выкупила их на аукционе, чтобы спасти от перепродажи, и с тех пор заботится о братьях, которые сейчас живут в Калифорнии.",
-  "summary": "Born in North Carolina in 2003, brothers Teddy and Baloo were nearly separated at just two months old. A couple bought them at auction and placed them in a nearby zoo. When the zoo considered auctioning them again, the couple adopted the bears and took them home. In 2014, they moved with two other bears to Lions Tigers & Bears sanctuary. The brothers remain together at a California sanctuary.",
-  "image": "https://static.toiimg.com/photo/msid-137011608,imgsize-152558.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/a-north-carolina-couple-bought-two-bear-cubs-to-keep-them-from-being-separated-then-took-them-home-when-another-zoo-threatened-to-send-them-to-auction-the-brothers-are-now-23-and-live-together-in-california/articleshow/137010606.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "животные",
-  "score": 10.0,
-  "fingerprint": "df175735331b63ea",
-  "roots": [
-   "аукц",
-   "медв",
-   "прод",
-   "спас"
-  ],
-  "queued_at": "2026-12-26T03:01:41+00:00",
-  "checked": true,
-  "joy": 10
- },
- {
   "id": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo#4",
   "title": "Briton Cameron outpoints Mayer in enthralling title rematch",
   "title_ru": "Шантель Кэмерон защитила титул чемпионки мира в бою с Микаэлой Майер",
@@ -740,29 +717,6 @@
   "joy": 8
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=245464",
-  "title": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
-  "title_ru": "В США зафиксирован рекордный уровень волонтерства",
-  "post": "В 2025 году число волонтеров в США достигло рекордных 83,8 миллиона человек. Почти каждый третий американец посвятил свое время помощи другим, работая в школах, больницах и продовольственных банках.",
-  "summary": "While compiling a 2-year survey, researchers found that 83.8 million Americans volunteered through an organization in 2025—the strongest year for formal volunteering in the country’s recorded history. Nearly 1 in 3 Americans gave their time to help others, whether at food banks, schools, hospitals, shelters, or the countless local organizations that rely on volunteers to […] The post Volunteering in America Surges to Highest Rate on Record According to Two-Year Study appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "2dd94a2c950acc71",
-  "roots": [
-   "воло",
-   "зафи",
-   "реко",
-   "уров"
-  ],
-  "queued_at": "2026-12-28T17:16:35+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
   "title": "A common mineral may hold the key to shutting down gut inflammation",
   "title_ru": "Селен может помочь в лечении хронических воспалений кишечника",
@@ -1208,5 +1162,29 @@
   "queued_at": "2026-12-29T01:46:16+00:00",
   "checked": true,
   "joy": 9
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/science/wildlife/a-young-green-turtle-found-floating-off-the-florida-keys-in-june-could-not-dive-and-had-tumors-blocking-his-sight-six-months-of-treatment-later-he-returned-to-the-ocean-as-children-cheered-from-the-beach/articleshow/137021515.cms",
+  "title": "Florida turtle rescued with tumors returns to ocean after six months of treatment",
+  "title_ru": "Во Флориде спасли и вернули в океан больную черепаху",
+  "post": "Черепаху по имени Чарли нашли в океане с опухолями, которые мешали ей видеть и нырять. После шести месяцев лечения и операции в специализированном госпитале животное полностью восстановилось и вернулось в естественную среду обитания.",
+  "summary": "After months of treatment, Charlie returned to the Atlantic at Key West on December 21. Tumours had damaged the turtle’s eyesight and prevented him from diving after rescuers found him offshore. Surgery and six months of rehabilitation at a hospital helped prepare Charlie for release, with staff closely tracking his recovery. Children and families watched him enter the water at Higgs Beach beside hospital leaders.",
+  "image": "https://static.toiimg.com/photo/msid-137021671,imgsize-195136.cms",
+  "link": "https://timesofindia.indiatimes.com/science/wildlife/a-young-green-turtle-found-floating-off-the-florida-keys-in-june-could-not-dive-and-had-tumors-blocking-his-sight-six-months-of-treatment-later-he-returned-to-the-ocean-as-children-cheered-from-the-beach/articleshow/137021515.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "животные",
+  "score": 10.0,
+  "fingerprint": "0531c0e73c55115e",
+  "roots": [
+   "боль",
+   "верн",
+   "океа",
+   "спас",
+   "флор"
+  ],
+  "queued_at": "2026-12-29T03:16:21+00:00",
+  "checked": true,
+  "joy": 10
  }
 ]
