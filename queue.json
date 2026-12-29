@@ -763,31 +763,6 @@
   "joy": 9
  },
  {
-  "id": "https://www.nasa.gov/?post_type=image-article&p=1076110",
-  "title": "Webb Telescope Brings Hidden Stars to Light",
-  "title_ru": "Телескоп Уэбб показал рождение звезд в далеком скоплении",
-  "post": "Телескоп «Джеймс Уэбб» сделал детальный снимок звездного скопления NGC 602 в Малом Магеллановом Облаке. Этот регион начал формировать звезды около 8 миллионов лет назад, когда столкнулись два облака водорода.",
-  "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
-  "image": "",
-  "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-  "source": "NASA",
-  "lang": "en",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "d5687c9c06bb7867",
-  "roots": [
-   "дале",
-   "звез",
-   "пока",
-   "рожд",
-   "скоп",
-   "теле"
-  ],
-  "queued_at": "2026-12-28T16:02:09+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "https://www.goodnewsnetwork.org/?p=245464",
   "title": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
   "title_ru": "В США зафиксирован рекордный уровень волонтерства",
@@ -1231,7 +1206,8 @@
    "успе"
   ],
   "queued_at": "2026-12-29T01:46:16+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8
  },
  {
   "id": "https://tass.ru/obschestvo/28462511",
@@ -1244,7 +1220,7 @@
   "source": "ТАСС",
   "lang": "ru",
   "category": "животные",
-  "score": 8.0,
+  "score": 9.0,
   "fingerprint": "1ee6ab93f9d98c79",
   "roots": [
    "выро",
@@ -1253,30 +1229,7 @@
    "редч"
   ],
   "queued_at": "2026-12-29T01:46:16+00:00",
-  "checked": true
- },
- {
-  "id": "https://tass.ru/obschestvo/28462509",
-  "title": "Работникам морского порта на Камчатке после вмешательства прокуратуры повысили зарплату",
-  "title_ru": "Портовикам на Камчатке повысили зарплату после проверки",
-  "post": "После вмешательства прокуратуры работникам морского порта на Камчатке пересчитали и повысили зарплату. Трудовые права сотрудников были восстановлены в полном объеме.",
-  "summary": "",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28462509",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "c118b26137767bd2",
-  "roots": [
-   "зарп",
-   "камч",
-   "повы",
-   "порт",
-   "посл",
-   "пров"
-  ],
-  "queued_at": "2026-12-29T01:46:16+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9
  }
 ]
