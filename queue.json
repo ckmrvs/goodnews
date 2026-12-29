@@ -1,57 +1,5 @@
 [
  {
-  "id": "https://tass.ru/sport/28456161",
-  "title": "Мирра Андреева вышла в финал выставочного турнира в Республике Корея",
-  "title_ru": "Мирра Андреева вышла в финал выставочного турнира в Республике Корея",
-  "post": "В полуфинальном матче российская теннисистка одержала победу над первой ракеткой мира Игой Свёнтек.",
-  "summary": "В полуфинале россиянка победила Игу Свёнтек",
-  "image": "",
-  "link": "https://tass.ru/sport/28456161",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 8.0,
-  "fingerprint": "bba99ed62d065a71",
-  "roots": [
-   "андр",
-   "выст",
-   "вышл",
-   "коре",
-   "мирр",
-   "респ",
-   "турн",
-   "фина"
-  ],
-  "queued_at": "2026-12-26T11:47:02+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
-  "id": "https://www.sports.ru/skiing/1117509313-alena-baranova-ne-dumala-o-tom-chtoby-pobedit-stepanovu-i-prervat-ee-s.html",
-  "title": "Алена Баранова: «Не думала о том, чтобы победить Степанову и прервать ее серию. Узнала об этом на подиуме»",
-  "title_ru": "Алена Баранова выиграла спринт на Кубке России в Красногорске",
-  "post": "Спортсменка преодолела дистанцию классическим стилем и прервала серию из восьми побед Вероники Степановой, занявшей второе место.",
-  "summary": "Лыжница Алена Баранова высказалась о победе в спринте классическим стилем на Кубке России. Баранова победила на соревнованиях в Красногорске. Второе место заняла Вероника Степанова , которая до этого выиграла восемь гонок Кубка России подряд. «Гонка была сегодня хорошей. Конечно, я довольна своим результатом, ведь сегодня победила. Я не думала о том, чтобы победить Веронику и прервать ее серию, узнала об этом на подиуме. Она, мне кажется, тоже не думала о своей серии, так что особо на это не обращаем внимания», – сказала спортсменка.",
-  "image": "",
-  "link": "https://www.sports.ru/skiing/1117509313-alena-baranova-ne-dumala-o-tom-chtoby-pobedit-stepanovu-i-prervat-ee-s.html",
-  "source": "Спортс.ру",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "3fc3171b358040a8",
-  "roots": [
-   "ален",
-   "бара",
-   "выиг",
-   "крас",
-   "кубк",
-   "спри"
-  ],
-  "queued_at": "2026-12-26T15:02:20+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
   "id": "https://tass.ru/sport/28456437",
   "title": "В Калмыкии открыли круглогодичный бесплатный беговой центр",
   "title_ru": "В Калмыкии открыли бесплатный круглогодичный беговой центр",
@@ -62,7 +10,7 @@
   "source": "ТАСС",
   "lang": "ru",
   "category": "спорт",
-  "score": 8.0,
+  "score": 7.0,
   "fingerprint": "407d7f4c7798b591",
   "roots": [
    "бего",
@@ -74,32 +22,8 @@
   ],
   "queued_at": "2026-12-26T16:32:43+00:00",
   "checked": true,
-  "joy": 8
- },
- {
-  "id": "https://lenta.ru/news/2026/12/26/v-moskve-prigotovili-olivie-vesom-bolee-500-kilogrammov/",
-  "title": "В Москве приготовили оливье весом более 500 килограммов",
-  "title_ru": "В Москве приготовили оливье весом более 500 килограммов",
-  "post": "Блюдо стало одним из главных угощений на столичных новогодних площадках.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/26/19/20261226195301275/pic_f6987538c319703b30927e141fa6820a.jpg",
-  "link": "https://lenta.ru/news/2026/12/26/v-moskve-prigotovili-olivie-vesom-bolee-500-kilogrammov/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "a9cd1909ab2be9b0",
-  "roots": [
-   "боле",
-   "весо",
-   "кило",
-   "моск",
-   "олив",
-   "приг"
-  ],
-  "queued_at": "2026-12-26T17:32:16+00:00",
-  "checked": true,
-  "joy": 8
+  "joy": 7,
+  "edition": 2
  },
  {
   "id": "https://timesofindia.indiatimes.com/world/us/a-family-gave-250000-to-the-pennsylvania-rehab-hospital-that-treated-their-relative-after-a-trauma-47-nurses-and-therapists-will-now-get-up-to-about-5000-each-to-pay-down-their-student-loans-around-christmas/articleshow/137048532.cms",
@@ -111,7 +35,7 @@
   "link": "https://timesofindia.indiatimes.com/world/us/a-family-gave-250000-to-the-pennsylvania-rehab-hospital-that-treated-their-relative-after-a-trauma-47-nurses-and-therapists-will-now-get-up-to-about-5000-each-to-pay-down-their-student-loans-around-christmas/articleshow/137048532.cms",
   "source": "Times of India",
   "lang": "en",
-  "category": "общество",
+  "category": "добрые дела",
   "score": 10.0,
   "fingerprint": "be946b2506b828f8",
   "roots": [
@@ -124,7 +48,8 @@
   ],
   "queued_at": "2026-12-26T18:02:19+00:00",
   "checked": true,
-  "joy": 10
+  "joy": 10,
+  "edition": 2
  },
  {
   "id": "https://www.abc.net.au/news/2026-12-27/tas-daniel-j-townsend-creativity-disability-idpwd/107516020",
@@ -149,125 +74,8 @@
   ],
   "queued_at": "2026-12-26T22:31:29+00:00",
   "checked": true,
-  "joy": 8
- },
- {
-  "id": "https://www.japantimes.co.jp/article/650791/",
-  "title": "Japanese power and city gas companies to slash rates in January",
-  "title_ru": "Японские энергокомпании снизят тарифы в январе",
-  "post": "Средний чек за электричество для домохозяйств уменьшится на 713–910 иен, а за газ — на 179–236 иен по сравнению с декабрем.",
-  "summary": "Monthly electricity bills for standard households are expected to fall by ¥713 to ¥910 and gas bills by ¥179 to ¥236 from the previous month.",
-  "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/27/581276.jpg",
-  "link": "https://www.japantimes.co.jp/business/2026/12/27/companies/japan-power-gas-rates-down-january/",
-  "source": "The Japan Times",
-  "lang": "en",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "bb80300be8aca8fd",
-  "roots": [
-   "сниз",
-   "тари",
-   "энер",
-   "янва",
-   "япон"
-  ],
-  "queued_at": "2026-12-27T02:02:34+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
-  "id": "https://www.sports.ru/basketball/1117513286-kuper-flegg-stal-samym-molodym-igrokom-v-istorii-nba-nabravshim-40-och.html",
-  "title": "Купер Флэгг стал самым молодым игроком в истории НБА, набравшим 40+ очков и 15+ передач",
-  "title_ru": "Купер Флэгг установил рекорд результативности в НБА",
-  "post": "20-летний форвард Далласа стал самым молодым игроком в истории НБА, которому удалось набрать более 40 очков и сделать 15 передач в одном матче. Это достижение зафиксировано в игре против Финикса.",
-  "summary": "Форвард « Далласа » Купер Флэгг (20 лет, 5 дней) стал самым молодым игроком в истории НБА , набравшим 40+ очков и 15+ передач. В матче против « Финикса » второгодка записал на свой счет 41 очко, 7 подборов и 15 передач при 6 потерях, реализовав 13 из 23 бросков с игры, 0 из 4 трехочковых и 15 из 16 штрафных. Теперь в истории «Мэверикс» только двое баскетболистов набирали 40+ очков и 15+ передач за одну игру – Флэгг и Лука Дончич (дважды). «Даллас» обыграл «Финикс» (117:109), одержав свою четвертую победу подряд.",
-  "image": "",
-  "link": "https://www.sports.ru/basketball/1117513286-kuper-flegg-stal-samym-molodym-igrokom-v-istorii-nba-nabravshim-40-och.html",
-  "source": "Спортс.ру",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 8.0,
-  "fingerprint": "f905e96e62ec6d55",
-  "roots": [
-   "купе",
-   "резу",
-   "реко",
-   "уста",
-   "флэг"
-  ],
-  "queued_at": "2026-12-27T05:01:48+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
-  "id": "https://www.sports.ru/hockey/1117513270-prospekt-vashingtona-suvanto-nabral-31-v-matche-mchm-protiv-shveczii-u.html",
-  "title": "Проспект «Вашингтона» Суванто набрал 3+1 в матче МЧМ с Швецией. У 18-летнего форварда 17 очков в 30 играх за «Таппару» в финской лиге",
-  "title_ru": "Молодой финский форвард Суванто оформил хет-трик на МЧМ",
-  "post": "18-летний нападающий молодежной сборной Финляндии оформил хет-трик и отдал результативную передачу в матче против Швеции. Игрок, выбранный на драфте Вашингтоном, был признан лучшим в этой встрече.",
-  "summary": "Форвард молодежной сборной Финляндии Оливер Суванто сделал хет-трик и результативную передачу в игре группового этапа МЧМ-2027 против Швеции (5:3). 18-летний игрок был признан лучшим игроком матча. В этом году он был выбран « Вашингтоном » на драфте НХЛ под общим 18-м номером. В текущем сезоне у нападающего 17 (3+14) очков в 30 играх за «Таппару» во взрослой финской лиге при полезности «+9». Отметим, что 5 (1+4) очков в этом матче набрал 19-летний форвард финнов Маттиас Ванханен (проспект « Нью-Джерси »), 4 (1+3) балла на счету 18-летнего Оскара Хемминга (проспекта « Коламбуса »).",
-  "image": "",
-  "link": "https://www.sports.ru/hockey/1117513270-prospekt-vashingtona-suvanto-nabral-31-v-matche-mchm-protiv-shveczii-u.html",
-  "source": "Спортс.ру",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 8.0,
-  "fingerprint": "bed7aec4db735336",
-  "roots": [
-   "моло",
-   "офор",
-   "сува",
-   "финс",
-   "форв"
-  ],
-  "queued_at": "2026-12-27T05:01:48+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
-  "id": "https://www.sports.ru/basketball/1117513700-naz-rid-nabral-31-ochko-prinesya-sharlott-pobedu-nad-atlantoj.html",
-  "title": "Наз Рид набрал 31 очко и 10 подборов, принеся «Шарлотт» победу над «Атлантой»",
-  "title_ru": "Наз Рид принес победу Шарлотт личным рекордом",
-  "post": "Центровой «Шарлотт» Наз Рид выдал лучший матч в карьере, набрав 31 очко и совершив 10 подборов в игре против «Атланты». Его результативность стала решающим фактором, позволившим команде одержать победу в напряженной концовке встречи.",
-  "summary": "Центровой « Шарлотт » Наз Рид провел самый результативный матч сезона, набрав 31 очко в игре с «Атлантой». Проведя на паркете 31 минуты, Рид попал 12 из 18 бросков с игры, 3 из 7 из-за дуги и 4 из 7 штрафных, добавив к этому 10 подборов и 3 передачи при 3 потерях. За 1 минуту до конца центровой вывел свою команду вперед попаданием со средней дистанции (108:107), а затем реализовал 3 из 4 штрафных, обеспечив «Хорнетс» победу (111:107), которая стала для них седьмой за последние восемь матчей.",
-  "image": "",
-  "link": "https://www.sports.ru/basketball/1117513700-naz-rid-nabral-31-ochko-prinesya-sharlott-pobedu-nad-atlantoj.html",
-  "source": "Спортс.ру",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "3567b6607699277e",
-  "roots": [
-   "личн",
-   "побе",
-   "прин",
-   "реко",
-   "шарл"
-  ],
-  "queued_at": "2026-12-27T06:31:32+00:00",
-  "checked": true,
-  "joy": 7
- },
- {
-  "id": "https://www.sports.ru/hockey/1117513626-panarin-nabral-02-v-matche-s-yutoj-u-nego-10-ochkov-v-poslednix-4-igra.html",
-  "title": "Панарин набрал 0+2 в матче с «Ютой». У него 10 очков в последних 4 играх и 998 в регулярках НХЛ за карьеру",
-  "title_ru": "Панарин близок к 1000 очков в НХЛ",
-  "post": "Артемий Панарин продолжает демонстрировать отличную форму, набрав 10 очков за последние четыре матча. Сейчас на счету 35-летнего нападающего уже 998 очков за карьеру в регулярных чемпионатах НХЛ, и он вплотную приблизился к знаковой отметке в тысячу баллов.",
-  "summary": "Форвард « Лос-Анджелеса » Артемий Панарин дважды ассистировал партнерам в матче регулярного чемпионата НХЛ с «Ютой» (4:0). На счету 35-летнего россиянина стало 44 (14+30) очка в 32 играх в текущем сезоне при полезности «минус 8». При этом в 4 последних играх Панарин отметился 10 (1+9) баллами. За карьеру в рамках регулярок лиги на его счету стало 998 (344+654) очков в 852 играх. Сегодня Артемий (18:24, 3:19 – в большинстве) завершил встречу с «+1». У него 3 броска в сторону ворот (все – мимо створа), 3 потери и 1 перехват.",
-  "image": "",
-  "link": "https://www.sports.ru/hockey/1117513626-panarin-nabral-02-v-matche-s-yutoj-u-nego-10-ochkov-v-poslednix-4-igra.html",
-  "source": "Спортс.ру",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "251c945ea9708d09",
-  "roots": [
-   "близ",
-   "очко",
-   "пана"
-  ],
-  "queued_at": "2026-12-27T06:31:32+00:00",
-  "checked": true,
-  "joy": 7
+  "joy": 8,
+  "edition": 2
  },
  {
   "id": "https://www.sports.ru/tennis/1117514356-andreeva-sobolenko-potryasayushhie-dlinnye-nogi-prekrasnoe-chuvstvo-st.html",
@@ -294,7 +102,8 @@
   ],
   "queued_at": "2026-12-27T08:31:27+00:00",
   "checked": true,
-  "joy": 8
+  "joy": 8,
+  "edition": 2
  },
  {
   "id": "https://tass.ru/obschestvo/28457255",
@@ -318,7 +127,8 @@
   ],
   "queued_at": "2026-12-27T09:31:34+00:00",
   "checked": true,
-  "joy": 8
+  "joy": 8,
+  "edition": 2
  },
  {
   "id": "0ea78f90-01da-11f2-b69b-798f8cc17373",
@@ -331,7 +141,7 @@
   "source": "France 24",
   "lang": "en",
   "category": "общество",
-  "score": 8.0,
+  "score": 7.0,
   "fingerprint": "a9b27b4bae2299ce",
   "roots": [
    "запл",
@@ -342,7 +152,8 @@
   ],
   "queued_at": "2026-12-27T10:32:18+00:00",
   "checked": true,
-  "joy": 8
+  "joy": 7,
+  "edition": 2
  },
  {
   "id": "https://tass.ru/obschestvo/28457471",
@@ -355,7 +166,7 @@
   "source": "ТАСС",
   "lang": "ru",
   "category": "общество",
-  "score": 9.0,
+  "score": 8.0,
   "fingerprint": "0f4f5ad100f32670",
   "roots": [
    "вете",
@@ -366,7 +177,8 @@
   ],
   "queued_at": "2026-12-27T11:02:24+00:00",
   "checked": true,
-  "joy": 9
+  "joy": 8,
+  "edition": 2
  },
  {
   "id": "https://tass.ru/obschestvo/28457503",
@@ -378,8 +190,8 @@
   "link": "https://tass.ru/obschestvo/28457503",
   "source": "ТАСС",
   "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
+  "category": "добрые дела",
+  "score": 9.0,
   "fingerprint": "7d4ed87ff20a4932",
   "roots": [
    "воло",
@@ -391,7 +203,8 @@
   ],
   "queued_at": "2026-12-27T11:31:37+00:00",
   "checked": true,
-  "joy": 8
+  "joy": 9,
+  "edition": 2
  },
  {
   "id": "https://timesofindia.indiatimes.com/city/chandigarh/a-10-minute-blinkit-delivery-turned-into-a-life-saving-mission-in-manali-rider-spots-an-injured-dog-puts-it-inside-his-delivery-bag-and-rushes-it-to-an-animal-rescue-shelter/articleshow/137082831.cms",
@@ -416,31 +229,8 @@
   ],
   "queued_at": "2026-12-27T14:47:00+00:00",
   "checked": true,
-  "joy": 10
- },
- {
-  "id": "https://tass.ru/kultura/28457921",
-  "title": "В Екатеринбурге открылся зимний фестиваль \"Энергия РМК\"",
-  "title_ru": "В Екатеринбурге открылся зимний фестиваль «Энергия РМК»",
-  "post": "Для жителей и гостей города заработали несколько тематических площадок. Посетителей ждут активности на свежем воздухе.",
-  "summary": "Для жителей и гостей города открыли несколько тематических площадок",
-  "image": "",
-  "link": "https://tass.ru/kultura/28457921",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "96072665372290a8",
-  "roots": [
-   "екат",
-   "зимн",
-   "откр",
-   "фест",
-   "энер"
-  ],
-  "queued_at": "2026-12-27T18:17:08+00:00",
-  "checked": true,
-  "joy": 7
+  "joy": 10,
+  "edition": 2
  },
  {
   "id": "https://www.abc.net.au/news/2026-12-28/two-rescued-jetski-failed-near-the-vernon-islands-marine-rescue/107540112",
@@ -452,8 +242,8 @@
   "link": "https://www.abc.net.au/news/2026-12-28/two-rescued-jetski-failed-near-the-vernon-islands-marine-rescue/107540112",
   "source": "ABC Australia",
   "lang": "en",
-  "category": "общество",
-  "score": 8.0,
+  "category": "герои",
+  "score": 9.0,
   "fingerprint": "9e002c72d7b19876",
   "roots": [
    "бере",
@@ -466,32 +256,8 @@
   ],
   "queued_at": "2026-12-28T01:01:42+00:00",
   "checked": true,
-  "joy": 8
- },
- {
-  "id": "8d9c934be1f1f067a89b1a46adabd459",
-  "title": "Samsung объединила кондиционер, отопление и водонагреватель в одной системе",
-  "title_ru": "Samsung представила универсальную систему для отопления и кондиционирования",
-  "post": "Новая система Samsung объединяет кондиционер, отопление и водонагреватель в одном внешнем блоке. Устройство использует тепло уличного воздуха, что позволяет эффективно управлять климатом в доме с помощью одного прибора.",
-  "summary": "Samsung представила систему EHS All-in-One — единый тепловой насос, который берет тепло из уличного воздуха и обеспечивает кондиционирование, отопление и горячую воду. Новинку покажут на выставке CES 2027. В основе системы — один внешний блок, который берет тепло из уличного воздуха и одновременно закрывает три задачи: охлаждение помещений, их обогрев и нагрев воды для дома. Технология рекуперации тепла повторно использует тепло, выделяемое при охлаждении, для нагрева воды. Благодаря этому система может одновременно охлаждать помещение и производить горячую воду. По данным внутренних тестов Samsung, коэффициент производительности (COP) системы достигает 8,1—8,2 при одновременном охлаждении и нагреве воды. Этот показатель означает, что на каждый киловатт затраченного электричества приходится более восьми киловатт тепловой энергии. Внешний блок соединяется с гидравлическим модулем по водяным трубам, а не по фреоновым магистралям. Это упрощает установку в помещениях, где действуют ограничения на использование хладагента. Для управления предусмотрен внутренний блок ClimateHub с 7-дюймовым экраном. Через него можно следить за отоплением и горячей водой, а также управлять подключенной техникой через платформу SmartThings. При подключении системы к совместимой солнечной электростанции через SmartThings ClimateHub позволяет отслеживать расход солнечной энергии и направлять ее излишки на отопление и нагрев воды.",
-  "image": "https://resizer.mail.ru/p/cb8c2cd5-1550-5d0a-9614-20283e10f567/AQAKEY4q9G8FgkVcms5zFPtM5Z0IY5A-QhRtne0ZYT5hPruF7JwgkHNoe5VH63s1ko458vwENaMUPR9weBw-8EGvcUI.jpg",
-  "link": "https://hi-tech.mail.ru/news/164732-samsung-obedinila-kondicioner-otoplenie-i-vodonagrevatel/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "902a4f9d0b668811",
-  "roots": [
-   "sams",
-   "конд",
-   "отоп",
-   "пред",
-   "сист",
-   "унив"
-  ],
-  "queued_at": "2026-12-28T08:01:44+00:00",
-  "checked": true,
-  "joy": 7
+  "joy": 9,
+  "edition": 2
  },
  {
   "id": "2efb2300c41fa351c5de0b6c802c1547",
@@ -503,8 +269,8 @@
   "link": "https://hi-tech.mail.ru/news/164758-uchenyie-prevratili-plastikovyie-othodyi-v-proteinovyie-batonchiki/",
   "source": "Hi-Tech Mail",
   "lang": "ru",
-  "category": "технологии",
-  "score": 7.0,
+  "category": "наука",
+  "score": 8.0,
   "fingerprint": "6fa51d02544bcf5d",
   "roots": [
    "бато",
@@ -515,7 +281,8 @@
   ],
   "queued_at": "2026-12-28T10:01:51+00:00",
   "checked": true,
-  "joy": 7
+  "joy": 8,
+  "edition": 2
  },
  {
   "id": "4b2181827d78e54d05b7f3b278105b7f",
@@ -537,7 +304,8 @@
   ],
   "queued_at": "2026-12-28T11:46:20+00:00",
   "checked": true,
-  "joy": 7
+  "joy": 7,
+  "edition": 2
  },
  {
   "id": "https://tass.ru/kultura/28460663",
@@ -560,7 +328,8 @@
   ],
   "queued_at": "2026-12-28T12:16:17+00:00",
   "checked": true,
-  "joy": 9
+  "joy": 9,
+  "edition": 2
  },
  {
   "id": "43857b47f20234b4f36808be6720333a",
@@ -585,7 +354,8 @@
   ],
   "queued_at": "2026-12-28T13:16:42+00:00",
   "checked": true,
-  "joy": 7
+  "joy": 7,
+  "edition": 2
  },
  {
   "id": "https://tass.ru/nauka/28461017",
@@ -597,8 +367,8 @@
   "link": "https://tass.ru/nauka/28461017",
   "source": "ТАСС",
   "lang": "ru",
-  "category": "космос",
-  "score": 8.0,
+  "category": "наука",
+  "score": 7.0,
   "fingerprint": "40d0d0b93dbdf2b4",
   "roots": [
    "запу",
@@ -610,7 +380,8 @@
   ],
   "queued_at": "2026-12-28T13:49:21+00:00",
   "checked": true,
-  "joy": 8
+  "joy": 7,
+  "edition": 2
  },
  {
   "id": "1a19141104ba8a086fa27ba5578c2486",
@@ -636,7 +407,8 @@
   ],
   "queued_at": "2026-12-28T14:46:20+00:00",
   "joy": 7,
-  "checked": true
+  "checked": true,
+  "edition": 2
  },
  {
   "id": "news717257521",
@@ -662,7 +434,8 @@
   ],
   "queued_at": "2026-12-28T16:02:09+00:00",
   "checked": true,
-  "joy": 8
+  "joy": 8,
+  "edition": 2
  },
  {
   "id": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
@@ -675,7 +448,7 @@
   "source": "Science Daily Здоровье",
   "lang": "en",
   "category": "медицина",
-  "score": 7.0,
+  "score": 8.0,
   "fingerprint": "4594bf805c31e417",
   "roots": [
    "восп",
@@ -687,7 +460,8 @@
   ],
   "queued_at": "2026-12-28T17:16:35+00:00",
   "checked": true,
-  "joy": 7
+  "joy": 8,
+  "edition": 2
  },
  {
   "id": "news717681688",
@@ -713,31 +487,8 @@
   ],
   "queued_at": "2026-12-28T17:16:35+00:00",
   "checked": true,
-  "joy": 8
- },
- {
-  "id": "https://tass.ru/sport/28462069",
-  "title": "Хоккеист Малкин рассказал, что восстановился от травмы",
-  "title_ru": "Евгений Малкин восстановился после травмы",
-  "post": "Российский нападающий пропустил три последних матча «Питтсбурга». Теперь спортсмен готов вернуться на лед и помочь команде в ближайших играх.",
-  "summary": "Россиянин пропустил три последних матча \"Питтсбурга\"",
-  "image": "",
-  "link": "https://tass.ru/sport/28462069",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 8.0,
-  "fingerprint": "8cfeddcf000d9a62",
-  "roots": [
-   "восс",
-   "евге",
-   "малк",
-   "посл",
-   "трав"
-  ],
-  "queued_at": "2026-12-28T18:46:47+00:00",
-  "checked": true,
-  "joy": 8
+  "joy": 8,
+  "edition": 2
  },
  {
   "id": "news717682069",
@@ -761,7 +512,8 @@
   ],
   "queued_at": "2026-12-28T19:49:22+00:00",
   "checked": true,
-  "joy": 7
+  "joy": 7,
+  "edition": 2
  },
  {
   "id": "https://tass.ru/obschestvo/28462133",
@@ -787,7 +539,8 @@
   ],
   "queued_at": "2026-12-28T20:16:22+00:00",
   "checked": true,
-  "joy": 8
+  "joy": 8,
+  "edition": 2
  },
  {
   "id": "7bbca51fe4678313a0db037a97cee533",
@@ -799,7 +552,7 @@
   "link": "https://hi-tech.mail.ru/news/164825-hornsea-3-dala-pervyj-tok-krupnejshaya-v-mire-ves/",
   "source": "Hi-Tech Mail",
   "lang": "ru",
-  "category": "технологии",
+  "category": "природа",
   "score": 7.0,
   "fingerprint": "ff19defa55dd4422",
   "roots": [
@@ -811,7 +564,8 @@
   ],
   "queued_at": "2026-12-28T20:16:22+00:00",
   "checked": true,
-  "joy": 7
+  "joy": 7,
+  "edition": 2
  },
  {
   "id": "https://tass.ru/nauka/28462267",
@@ -837,7 +591,8 @@
   ],
   "queued_at": "2026-12-28T21:16:36+00:00",
   "checked": true,
-  "joy": 9
+  "joy": 9,
+  "edition": 2
  },
  {
   "id": "https://timesofindia.indiatimes.com/world/us/in-palm-beach-county-florida-teenager-olivia-knowles-turned-an-80-kindergarten-fundraiser-into-an-11-year-hot-cocoa-tradition-her-annual-stand-has-now-raised-30000-for-grandmas-place-helping-children-and-families-facing-difficult-circumstances/articleshow/137103082.cms",
@@ -850,7 +605,7 @@
   "source": "Times of India",
   "lang": "en",
   "category": "дети",
-  "score": 10.0,
+  "score": 9.0,
   "fingerprint": "ee1982d28db58b84",
   "roots": [
    "благ",
@@ -863,33 +618,8 @@
   ],
   "queued_at": "2026-12-28T21:46:11+00:00",
   "checked": true,
-  "joy": 10
- },
- {
-  "id": "https://www.abc.net.au/news/2026-12-29/snow-patrol-kylie-minogue-gary-lightbody-interview-these-alarms/107511044",
-  "title": "Snow Patrol had a problem only Kylie Minogue could solve",
-  "title_ru": "Кайли Миноуг помогла группе Snow Patrol завершить песню",
-  "post": "Группа Snow Patrol не могла закончить свою новую песню, пока к записи не присоединилась Кайли Миноуг. Именно её участие помогло музыкантам поставить финальную точку в работе над треком.",
-  "summary": "Snow Patrol recorded a song they knew wasn't quite finished. There was only one person who could complete it.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/d28c0ef698312786a8334130125f1daa?impolicy=wcms_crop_resize&cropH=2250&cropW=4000&xPos=0&yPos=444&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2026-12-29/snow-patrol-kylie-minogue-gary-lightbody-interview-these-alarms/107511044",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "культура",
-  "score": 7.0,
-  "fingerprint": "72a4abe5c9bec23e",
-  "roots": [
-   "patr",
-   "груп",
-   "заве",
-   "кайл",
-   "мино",
-   "песн",
-   "помо"
-  ],
-  "queued_at": "2026-12-28T22:16:20+00:00",
-  "checked": true,
-  "joy": 7
+  "joy": 9,
+  "edition": 2
  },
  {
   "id": "https://timesofindia.indiatimes.com/world/us/nebraska-man-posted-the-same-christmas-wish-on-facebook-for-years-to-find-his-lost-brother-and-planned-to-give-up-after-one-last-try-then-a-message-led-to-him-and-they-have-now-shared-a-first-christmas-in-over-50-years/articleshow/137104281.cms",
@@ -912,7 +642,8 @@
   ],
   "queued_at": "2026-12-29T01:15:01+00:00",
   "checked": true,
-  "joy": 10
+  "joy": 10,
+  "edition": 2
  },
  {
   "id": "https://tass.ru/obschestvo/28462511",
@@ -935,7 +666,8 @@
   ],
   "queued_at": "2026-12-29T01:46:16+00:00",
   "checked": true,
-  "joy": 9
+  "joy": 9,
+  "edition": 2
  },
  {
   "id": "https://timesofindia.indiatimes.com/science/wildlife/a-young-green-turtle-found-floating-off-the-florida-keys-in-june-could-not-dive-and-had-tumors-blocking-his-sight-six-months-of-treatment-later-he-returned-to-the-ocean-as-children-cheered-from-the-beach/articleshow/137021515.cms",
@@ -959,34 +691,8 @@
   ],
   "queued_at": "2026-12-29T03:16:21+00:00",
   "checked": true,
-  "joy": 10
- },
- {
-  "id": "https://www.japantimes.co.jp/article/650869/",
-  "title": "Kvandal beats Prevc to win inaugural women’s Four Hills event",
-  "title_ru": "Эйрин Мария Квандаль выиграла первый женский турнир «Турне четырех трамплинов»",
-  "post": "Норвежская спортсменка заняла первое место по сумме баллов. Третьей в итоговом протоколе стала японка Нодзоми Маруяма, набравшая 288,6 очка.",
-  "summary": "Japan's Nozomi Maruyama completed the podium on 288.6 points.",
-  "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581620.jpg",
-  "link": "https://www.japantimes.co.jp/sports/2026/12/29/more-sports/kvandal-prevc-maruyama-four-hills/",
-  "source": "The Japan Times",
-  "lang": "en",
-  "category": "спорт",
-  "score": 8.0,
-  "fingerprint": "cf3735ffbc8da858",
-  "roots": [
-   "выиг",
-   "женс",
-   "кван",
-   "мари",
-   "трам",
-   "турн",
-   "четы",
-   "эйри"
-  ],
-  "queued_at": "2026-12-29T04:16:22+00:00",
-  "checked": true,
-  "joy": 8
+  "joy": 10,
+  "edition": 2
  },
  {
   "id": "https://tass.ru/obschestvo/28452097",
@@ -1012,7 +718,8 @@
   ],
   "queued_at": "2026-12-29T04:46:20+00:00",
   "checked": true,
-  "joy": 8
+  "joy": 8,
+  "edition": 2
  },
  {
   "id": "https://tass.ru/elka-zhelaniy/28462995",
@@ -1035,7 +742,8 @@
   ],
   "queued_at": "2026-12-29T06:16:12+00:00",
   "checked": true,
-  "joy": 9
+  "joy": 9,
+  "edition": 2
  },
  {
   "id": "https://timesofindia.indiatimes.com/world/europe/a-29-year-old-art-specialist-spotted-two-paintings-in-an-online-catalogue-with-a-starting-bid-of-200-for-the-pair-he-traced-them-to-a-family-whose-art-was-seized-by-the-nazis-and-they-could-fetch-1-2-million/articleshow/137038824.cms",
@@ -1060,7 +768,8 @@
   ],
   "queued_at": "2026-12-29T06:46:24+00:00",
   "checked": true,
-  "joy": 9
+  "joy": 9,
+  "edition": 2
  },
  {
   "id": "c924c802f260be82653030a24634d28a",
@@ -1085,7 +794,8 @@
   ],
   "queued_at": "2026-12-29T06:46:24+00:00",
   "checked": true,
-  "joy": 8
+  "joy": 8,
+  "edition": 2
  },
  {
   "id": "34b61a622819b966cccff40366b9e557",
@@ -1110,7 +820,8 @@
   ],
   "queued_at": "2026-12-29T07:16:13+00:00",
   "checked": true,
-  "joy": 8
+  "joy": 8,
+  "edition": 2
  },
  {
   "id": "4f5d3e991e54d7d31e569ec9b7794f98",
@@ -1134,7 +845,8 @@
   ],
   "queued_at": "2026-12-29T08:16:28+00:00",
   "checked": true,
-  "joy": 8
+  "joy": 8,
+  "edition": 2
  },
  {
   "id": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o#1",
@@ -1147,7 +859,7 @@
   "source": "BBC Наука",
   "lang": "en",
   "category": "животные",
-  "score": 8.0,
+  "score": 9.0,
   "fingerprint": "6cd56cbf7a06cdeb",
   "roots": [
    "брит",
@@ -1159,7 +871,8 @@
   ],
   "queued_at": "2026-12-29T08:16:28+00:00",
   "checked": true,
-  "joy": 8
+  "joy": 9,
+  "edition": 2
  },
  {
   "id": "450f2f76249ddd1273872aec159af313",
@@ -1171,7 +884,7 @@
   "link": "https://hi-tech.mail.ru/news/164872-u-kletok-serdtsa-krolikov-obnaruzhili-kratkovremennuyu-pamyat/",
   "source": "Hi-Tech Mail",
   "lang": "ru",
-  "category": "медицина",
+  "category": "наука",
   "score": 7.0,
   "fingerprint": "637715ae9df9f0b8",
   "roots": [
@@ -1183,35 +896,31 @@
   ],
   "queued_at": "2026-12-29T08:16:28+00:00",
   "checked": true,
-  "joy": 7
+  "joy": 7,
+  "edition": 2
  },
  {
-  "id": "11e37f4a-0327-11f2-abfb-85a765acf26c",
-  "title": "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo",
-  "title_ru": "Килиан Мбаппе признан лучшим игроком и нападающим сезона на Globe Soccer Awards",
-  "post": "Награды футболисту вручил Криштиану Роналду во время церемонии в ОАЭ. Португальский форвард также получил персональные призы по итогам года.",
-  "summary": "Real Madrid striker and French captain Kylian Mbappé won the Best Striker and Best Player of the season awards at the Globe Soccer Awards ceremony in the United Arab Emirates. His awards were presented by his idol, Cristiano Ronaldo, who was also honoured at the ceremony.",
-  "image": "https://s.france24.com/media/display/dc0027a8-0325-11f2-b987-b345180e84f4/w:1024/p:16x9/AP26362651319335.jpg",
-  "link": "https://www.france24.com/en/tv-shows/sports/20261229-kylian-mbapp%C3%A9-receives-globe-soccer-award-from-idol-cristiano-ronaldo",
+  "id": "fe9f202c-0369-11f2-88fa-c59b47803fec",
+  "title": "Pope Leo XIV gets a Chow Chow puppy named Max, breaking Vatican tradition",
+  "title_ru": "Папа Римский Лео XIV завел щенка чау-чау по кличке Макс",
+  "post": "Пушистый белый пес теперь живет в Апостольском дворце. По сообщениям итальянских СМИ, появление собаки стало отступлением от многолетних традиций Ватикана.",
+  "summary": "Pope Leo XIV now has a pet dog: a fluffy white puppy was given to him in recent weeks, Italian media have reported. The dog – a Chow Chow named Max – lives in the Apostolic Palace.",
+  "image": "https://s.france24.com/media/display/f5ed8874-0369-11f2-bbc7-b345180e84f4/w:1024/p:16x9/Capture-250.jpg",
+  "link": "https://www.france24.com/en/europe/20261229-pope-leo-xiv-gets-chow-chow-puppy-named-max-breaking-vatican-tradition",
   "source": "France 24",
   "lang": "en",
-  "category": "спорт",
-  "score": 7.0,
-  "fingerprint": "8b6c74e742591d55",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "6a195912804fe99d",
   "roots": [
-   "awar",
-   "glob",
-   "socc",
-   "игро",
-   "кили",
-   "лучш",
-   "мбап",
-   "напа",
-   "приз",
-   "сезо"
+   "заве",
+   "клич",
+   "римс",
+   "щенк"
   ],
-  "queued_at": "2026-12-29T09:01:38+00:00",
+  "queued_at": "2026-12-29T10:04:45+00:00",
   "checked": true,
-  "joy": 7
+  "joy": 8,
+  "edition": 2
  }
 ]
