@@ -768,30 +768,6 @@
   "joy": 8
  },
  {
-  "id": "news717678107",
-  "title": "Scientists develop nanoparticle treatment to activate immune attack on cancer",
-  "title_ru": "Разработаны наночастицы для борьбы с раковыми опухолями",
-  "post": "Исследователи создали наночастицы, которые помогают иммунитету распознавать и атаковать раковые клетки. Этот подход направлен на преодоление защитных барьеров опухоли и может значительно улучшить результаты иммунотерапии.",
-  "summary": "Researchers from the National University of Singapore have developed a novel approach to overcome cancer's immune defenses while attacking tumors directly. The breakthrough could enhance cancer immunotherapy, an emerging treatment that harnesses the body's immune system to fight cancer. By overcoming the mechanisms that cancer cells use to evade immune detection, the new approach could help the immune system mount a stronger attack against tumors.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-develop-nan-2.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-scientists-nanoparticle-treatment-immune-cancer.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 9.0,
-  "fingerprint": "07ffd139050d0912",
-  "roots": [
-   "борь",
-   "нано",
-   "опух",
-   "разр",
-   "рако"
-  ],
-  "queued_at": "2026-12-28T17:16:35+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://tass.ru/sport/28462069",
   "title": "Хоккеист Малкин рассказал, что восстановился от травмы",
   "title_ru": "Евгений Малкин восстановился после травмы",
@@ -1134,31 +1110,6 @@
   "joy": 8
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/australia/an-australian-mother-could-not-donate-a-kidney-directly-to-her-three-year-old-son-so-she-gave-hers-to-a-stranger-four-donors-took-part-in-a-swap-on-the-same-day-and-her-son-received-a-kidney-from-another-donor/articleshow/137021189.cms",
-  "title": "Australian mother gives kidney to stranger so her 3-year-old son can get one",
-  "title_ru": "Австралийка спасла сына, пожертвовав почку незнакомому человеку",
-  "post": "Австралийская мать пожертвовала почку незнакомцу, чтобы ее трехлетний сын Эвенн смог получить донорский орган по программе обмена. Мальчик, страдающий редким синдромом, долгое время находился на диализе, и эта цепочка операций подарила ему шанс на полноценную жизнь.",
-  "summary": "When Ewenn Chrisostomo-Coelho needed a kidney, his mother could not donate directly. Through a same-day paired exchange across hospitals, she donated to a stranger while three other donors enabled Ewenn’s transplant. Living with TRIM-8 syndrome, he had spent about one-third of his life on dialysis. After surgery, his energy, speech and movement improved, and his parents no longer connected him to dialysis every night.",
-  "image": "https://static.toiimg.com/photo/msid-137039834,imgsize-159442.cms",
-  "link": "https://timesofindia.indiatimes.com/world/australia/an-australian-mother-could-not-donate-a-kidney-directly-to-her-three-year-old-son-so-she-gave-hers-to-a-stranger-four-donors-took-part-in-a-swap-on-the-same-day-and-her-son-received-a-kidney-from-another-donor/articleshow/137021189.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "медицина",
-  "score": 9.0,
-  "fingerprint": "39ddddd0819b9a63",
-  "roots": [
-   "авст",
-   "незн",
-   "поже",
-   "почк",
-   "спас",
-   "чело"
-  ],
-  "queued_at": "2026-12-29T04:16:22+00:00",
-  "checked": true,
-  "joy": 9
- },
- {
   "id": "https://www.japantimes.co.jp/article/650869/",
   "title": "Kvandal beats Prevc to win inaugural women’s Four Hills event",
   "title_ru": "Эйрин Мария Квандаль выиграла первый женский турнир «Турне четырех трамплинов»",
@@ -1182,6 +1133,80 @@
    "эйри"
   ],
   "queued_at": "2026-12-29T04:16:22+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28452097",
+  "title": "Музыка, блог, 3D-печать, и все бесплатно: как работают мультиформатные пространства Москвы",
+  "title_ru": "В Москве открыли бесплатные пространства для творчества и обучения молодежи",
+  "post": "В московских молодежных центрах открыли бесплатный доступ к профессиональному оборудованию. Теперь любой желающий может записать трек, освоить 3D-печать, создать дизайн одежды или запустить собственный блог под руководством наставников.",
+  "summary": "Записать собственную песню, поставить танец, напечатать необычную 3D-фигурку, создать дизайн одежды или запустить блог — все это можно сделать бесплатно в мультиформатных пространствах \"Молодежи Москвы\". Здесь молодые люди получают доступ к профессиональному оборудованию, посещают мастер-классы, пробуют себя в новых направлениях и находят единомышленников. Какие студии работают на городских площадках и чем они интересны молодежи — в материале ТАСС",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28452097",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "986c86902e00e716",
+  "roots": [
+   "бесп",
+   "моло",
+   "моск",
+   "обуч",
+   "откр",
+   "прос",
+   "твор"
+  ],
+  "queued_at": "2026-12-29T04:46:20+00:00",
+  "checked": true,
+  "joy": 8
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/sports/chess/from-magnus-carlsens-buddy-to-indias-new-world-champion-how-pranav-v-ended-his-coachs-regret/articleshow/137126925.cms",
+  "title": "From Carlsen’s ‘Buddy’ to India’s new world champ: How Pranav ended coach’s regret",
+  "title_ru": "Пранав Венкатеш стал чемпионом мира по рапиду",
+  "post": "Индийский гроссмейстер прошел путь от знакомства с Магнусом Карлсеном до завоевания мирового титула. Победа закрыла давний гештальт его тренера, который переживал из-за результатов подопечного на турнире в Нью-Йорке два года назад.",
+  "summary": "For two years, a coach carried a small regret from a blitz tournament in New York. Pranav Venkatesh's World Rapid title has just ended it. From an unusual introduction to chess to becoming Magnus Carlsen’s ‘Buddy’, India’s newest world rapid champion has built a remarkable journey through talent, friendships, hard work and a growing collection of global titles.",
+  "image": "https://static.toiimg.com/photo/msid-137127118,imgsize-105234.cms",
+  "link": "https://timesofindia.indiatimes.com/sports/chess/from-magnus-carlsens-buddy-to-indias-new-world-champion-how-pranav-v-ended-his-coachs-regret/articleshow/137126925.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "спорт",
+  "score": 9.0,
+  "fingerprint": "df37ce66dabeab83",
+  "roots": [
+   "венк",
+   "пран",
+   "рапи",
+   "чемп"
+  ],
+  "queued_at": "2026-12-29T04:46:20+00:00",
+  "checked": true,
+  "joy": 9
+ },
+ {
+  "id": "https://www.sports.ru/hockey/1117526768-kochetkov-zapisal-v-aktiv-20-pobed-v-23-igrax-so-starta-sezona-i-povto.html",
+  "title": "Кочетков повторил рекорд НХЛ, записав в актив 20 побед в 23 играх со старта сезона. Он был установлен Тайни Томпсоном в сезоне-1929/30",
+  "title_ru": "Петр Кочетков повторил рекорд НХЛ по скорости достижения 20 побед",
+  "post": "Российский вратарь Петр Кочетков одержал 20 побед в своих первых 23 матчах сезона НХЛ. Он повторил рекорд лиги, установленный почти сто лет назад, в 1930 году.",
+  "summary": "Вратарь «Каролины» Петр Кочетков вышел в старте на матч регулярного чемпионата НХЛ с « Тампой » (6:2). 27-летний россиянин отразил 15 из 17 бросков (88,2%). Победа стала для него 20-й в 23 играх в текущем сезоне (91,1% сэйвов, коэффициент надежности 1,82). Отметим, что в 11 победных матчах из 20 по воротам Кочеткова наносилось менее 20 бросков. Петр повторил рекорд НХЛ по скорости достижения отметки 20 побед в сезоне. Он был установлен вратарем «Бостона» Тайни Томпсоном в сезоне-1929/30,",
+  "image": "",
+  "link": "https://www.sports.ru/hockey/1117526768-kochetkov-zapisal-v-aktiv-20-pobed-v-23-igrax-so-starta-sezona-i-povto.html",
+  "source": "Спортс.ру",
+  "lang": "ru",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "98a54021690364b5",
+  "roots": [
+   "дост",
+   "коче",
+   "побе",
+   "повт",
+   "реко",
+   "скор"
+  ],
+  "queued_at": "2026-12-29T04:46:20+00:00",
   "checked": true,
   "joy": 8
  }
