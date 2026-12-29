@@ -1027,31 +1027,6 @@
   "edition": 2
  },
  {
-  "id": "news717745096",
-  "title": "AI measures fat around the heart to uncover signs of cardiovascular risk",
-  "title_ru": "ИИ помогает выявлять риски болезней сердца",
-  "post": "Новый алгоритм на базе ИИ научился оценивать объем жировой ткани вокруг сердца по результатам сканирования. Этот метод помогает врачам точнее выявлять риски сердечно-сосудистых заболеваний, которые не всегда заметны при стандартных обследованиях.",
-  "summary": "Traditional methods of assessing cardiovascular disease risk don't always capture the full picture. Measuring the fat enveloping the heart and its arteries can offer another useful layer of insight into cardiometabolic health, but it's not yet a routine part of clinical workflows. There are a few reasons for this, including the time and expertise it takes to quantify cardiac fat manually and the limitations of existing automated tools.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2024/cardiovascular-disease.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-ai-fat-heart-uncover-cardiovascular.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "ccb80d0acfbe1e0a",
-  "roots": [
-   "боле",
-   "выяв",
-   "помо",
-   "риск",
-   "серд"
-  ],
-  "queued_at": "2026-12-29T12:31:31+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "news717674252",
   "title": "Mouse brain map unveils connections between specialized circuits",
   "title_ru": "Ученые составили карту связей мозга",
@@ -1073,6 +1048,32 @@
   "queued_at": "2026-12-29T12:31:31+00:00",
   "checked": true,
   "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/29/studentka-ekaterina-pasynkova-predstavila-proekt-pomoschi-pozhilym-lyudyam-v-osvoenii-ii/",
+  "title": "Студентка Екатерина Пасынкова представила проект помощи пожилым людям в освоении ИИ",
+  "title_ru": "Студентка создала проект для обучения пожилых людей ИИ",
+  "post": "Студентка Екатерина Пасынкова разработала проект, который помогает пожилым людям осваивать современные технологии и искусственный интеллект. Инициатива направлена на то, чтобы сделать цифровой мир доступнее и понятнее для старшего поколения.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/29/15/20261229153915537/pic_bbfaa647f479002efeeabba2a62d479a.jpg",
+  "link": "https://lenta.ru/news/2026/12/29/studentka-ekaterina-pasynkova-predstavila-proekt-pomoschi-pozhilym-lyudyam-v-osvoenii-ii/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "добрые дела",
+  "score": 8.0,
+  "fingerprint": "00c8851b09f0ed47",
+  "roots": [
+   "люде",
+   "обуч",
+   "пожи",
+   "прое",
+   "созд",
+   "студ"
+  ],
+  "queued_at": "2026-12-29T13:02:05+00:00",
+  "checked": true,
+  "joy": 8,
   "edition": 2
  }
 ]

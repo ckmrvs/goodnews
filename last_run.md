@@ -1,22 +1,20 @@
-# Последний запуск — 29.12.2026 15:31 МСК
+# Последний запуск — 29.12.2026 16:02 МСК
 
 - собрано свежих новостей: 800
-- отсеяно: уже видели — 425, стоп-слово — 9, дубль — 8
-- дошло до оценки: 358
+- отсеяно: уже видели — 459, стоп-слово — 4, дубль — 6
+- дошло до оценки: 331
 - модель: gemini-3.1-flash-lite, оценено 25
-- не прошло проверку настроения: 1
-  - Беженцы в Эфиопии готовятся к работе в Италии (5) — беженцы получили возможность трудоустройства в Италии
-- добавлено в очередь: 3
+- добавлено в очередь: 1
 - опубликовано: 1, осталось в запасе: 42
 
 ## Что опубликовано
 
-- **В Китае запустили солнечную электростанцию, работающую по ночам** (Hi-Tech Mail, технологии) — категория «технологии» по очереди
-- картинка: 1020×574
+- **ИИ помогает выявлять риски болезней сердца** (Medical Xpress, медицина) — категория «медицина» — в предыдущих новостей не было
+- картинка: 800×456
 
 ## Запас по категориям
 
-общество — 8, медицина — 8, животные — 5, технологии — 4, наука — 4, спорт — 3, космос — 3, герои — 2, культура — 2, добрые дела — 1, природа — 1, дети — 1
+общество — 8, медицина — 7, животные — 5, технологии — 4, наука — 4, спорт — 3, космос — 3, добрые дела — 2, герои — 2, культура — 2, природа — 1, дети — 1
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -48,7 +46,7 @@
 | 8 | В ростовском зоопарке родился белый медвежонок | животные | ТАСС |
 | 8 | В Афинах тысячи людей запустили фонарики в небо | общество | Africanews |
 | 8 | Брейкдансеры в Киншасе продолжают тренировки вопреки трудностям | герои | France 24 |
-| 8 | ИИ помогает выявлять риски болезней сердца | медицина | Medical Xpress |
+| 8 | Студентка создала проект для обучения пожилых людей ИИ | добрые дела | Лента.ру |
 | 7 | В Калмыкии открыли бесплатный круглогодичный беговой центр | спорт | ТАСС |
 | 7 | В Праге прошел традиционный зимний заплыв | общество | France 24 |
 | 7 | Энтузиаст перенес первую часть GTA в 3D | технологии | Hi-Tech Mail |
@@ -69,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | AI measures fat around the heart to uncover signs of cardiovascular risk | Medical Xpress | Медицинская инновация, полезная диагностика. |
-| 7 | Refugees in Ethiopia train for jobs in Italy under legal migration scheme | Africanews | Позитивная новость о профессиональном обучении беженцев. |
-| 7 | Mouse brain map unveils connections between specialized circuits | Medical Xpress | Важное научное открытие в биологии. |
-| 6 | ASRock покажет на CES 2027 компактный игровой ПК на SteamOS | Hi-Tech Mail | Технологическая новинка, интересная для широкой аудитории. |
-| 5 | Microsoft с нуля переписала «Фотографии» для Windows 11 с помощью ИИ | Hi-Tech Mail | Корпоративная новость об обновлении ПО, нейтрально. |
-| 5 | Survey highlights how loneliness varies across groups of college students | Phys.org | Научное исследование, любопытно, но не радостно. |
-| 4 | Brazil’s offshore wind push raises concerns for traditional fishing communities | Mongabay | Новость о конфликте интересов между промышленностью и местным сообществом, не яв |
-| 3 | Тайлер Дорси близок к переходу из «Олимпиакоса» в ПАОК (Betarades) | Спортс.ру | Спортивный трансфер, рядовое событие. |
-| 3 | Second seed Van Veen out after superb Gurney comeback | BBC Sport | Спорт, рядовой результат турнира. |
-| 3 | Команда Большунова заняла первое место в Кубке чемпионов | ТАСС | Спорт, выставочный турнир, не является значимым достижением. |
-| 3 | McParland hat-trick helps Northampton past Quins | BBC Sport | Спорт, рядовой матч. |
-| 3 | TSMC планирует поднять цены на кремниевые пластины для передовых чипов | Hi-Tech Mail | Экономика, повышение цен. |
-| 2 | Глава МИД Словакии назвал стратегической ошибкой ЕС военную помощь Киеву | ТАСС | Политика, негатив. |
-| 2 | 'No problem if denied ticket': Raja Warring says he will abide by Rahul Gandhi's deci | Times of India | Политика, внутрипартийные дела. |
-| 2 | What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh? | Al Jazeera | Политика, международные отношения. |
-| 2 | ‘Not really a surprise’: What a Havana resident saw as US strikes hit Cuba | France 24 | Военная тема, негатив. |
-| 2 | African Union condemns US military strikes on Cuba, calls for de-escalation | Africanews | Политика, военная тема. |
-| 2 | Hasina's failed return poses a dilemma for India | Deutsche Welle | Политика, международные отношения. |
-| 2 | Legal immigration is dwindling. That threatens America’s future. | The Japan Times | Политика, экономика, негатив. |
-| 2 | Dalai Lama-backed boy enthroned as Mongolia’s top Buddhist leader, China objects | Times of India | Политика, международный конфликт. |
-| 2 | Родолфо: «Жаль игроков в РПЛ, они живут без еврокубков. Это сильно влияет на мотиваци | Спортс.ру | Спорт, мнение о политике и отстранении. |
-| 2 | Заменявший раненого отца боец СВО вернулся с задания и узнал неожиданные сведения о с | Лента.ру | Военная тема. |
-| 2 | Why has Sudan’s army accused Ethiopia of supporting rebel RSF? | Al Jazeera | Политика, военная тема. |
-| 2 | Turkey : Building collapses onto highway | France 24 | Происшествие, разрушение. |
-| 0 | В замерзающей Дудинке начали массовую вакцинацию жителей от опасного вируса | Лента.ру | Дубликат новости о помощи жителям Дудинки. |
+| 8 | Студентка Екатерина Пасынкова представила проект помощи пожилым людям в освоении ИИ | Лента.ру | Хорошая новость о социальной инициативе студента. |
+| 6 | Alien rings could be brighter than their own planets | Phys.org | Научное открытие, интересная информация о космосе. |
+| 6 | Preclinical study explores a drug target for obesity-related atrial fibrillation | Medical Xpress | Медицинское исследование, поиск новых методов лечения. |
+| 5 | What has SpaceX become? How Elon Musk's company changed in a transformative 2026 | Space.com | Корпоративный отчет SpaceX, не является выдающимся событием для широкой аудитори |
+| 5 | Two astronauts complete third spacewalk to fix broken ISS pump | France 24 | Техническая работа на МКС, рядовое событие для космонавтики. |
+| 5 | Insulin resistance accelerates during the transition into menopause, new study shows | Medical Xpress | Научное исследование, полезная информация, но не является событием-достижением. |
+| 5 | Floating plastic may be a breeding trap for some wildlife, lake experiment reveals | Phys.org | Экологическая проблема, не является хорошей новостью. |
+| 4 | Елена Радионова: «Одно из главных событий фигурного катания в 2026 году – возвращение | Спортс.ру | Мнение эксперта о спортивном событии, не является новостью о свершившемся факте  |
+| 4 | Services activity expands 9.9% in October as transport, banking and IT drive growth | Times of India | Экономическая статистика, не является радостной новостью для широкой аудитории. |
+| 4 | Названы российские города с самыми дорогими Дедами Морозами | Hi-Tech Mail | Потребительская аналитика, не является хорошей новостью. |
+| 4 | "Автостат": недельные продажи Lada Iskra в РФ впервые превысили 1,1 тыс. авто | ТАСС | Статистика продаж, корпоративная новость. |
+| 4 | Арвид Линдблад о риске потерять место в «Ф-1»: «Не чувствую давления, хочу стать чемп | Спортс.ру | Спортивное интервью, личные амбиции. |
+| 3 | Claude’s office suite is a logical step toward workplace slopification | The Verge | Это новость о продукте и корпоративном ПО, не несет радостной или общественно зн |
+| 3 | Команда Большунова выиграла Кубок чемпионов | Лента.ру | Спортивная статистика, рядовое событие. |
+| 3 | Роспотребнадзор призвал россиян не уезжать за границу на Новый год | Hi-Tech Mail | Предупреждение и совет, не является хорошей новостью. |
+| 3 | Quiz: Test your knowledge of 2026 in rugby league | BBC Sport | Развлекательный контент, викторина. |
+| 3 | A guide to Congress’ big plans for Big Tech | The Verge | Политический анонс, обсуждение регулирования. |
+| 3 | New Jersey man told lottery prize was too big to pay; court says he won nothing | Times of India | Бытовая неудача, не является хорошей новостью. |
+| 3 | A decade at the helm of the UN: Assessing Guterres's legacy | France 24 | Политический обзор, подведение итогов работы чиновника. |
+| 3 | Misfiring Bath, a Bristol bolter and restart skullduggery - Prem talking points | BBC Sport | Спортивная аналитика, обзор матчей. |
+| 3 | Президент Кубы поблагодарил иностранного лидера за помощь | Лента.ру | Политическая новость, не хватает конкретики. |
+| 2 | Посол Кубы отметил сильную поддержку России после агрессии США | ТАСС | Политический конфликт, международные отношения. |
+| 2 | Britain cannot support US strike on Cuba, Foreign Secretary says | Al Jazeera | Политика, международный конфликт. |
+| 2 | Соболев о 3 причинах, по которым его можно не любить: «Переход из «Спартака» в «Зенит | Спортс.ру | Скандал, личное мнение спортсмена, негатив. |
+| 2 | Fight, submit or rise up? What are Cuba’s options after US attack? | Al Jazeera | Политика, международный конфликт. |
 
 </details>
 
@@ -101,24 +99,24 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Times of India | 46 | 1012 | 195 | 24 |
-| ТАСС | 100 | 1242 | 152 | 33 |
-| Hi-Tech Mail | 50 | 386 | 86 | 32 |
-| Phys.org | 30 | 164 | 43 | 14 |
-| Medical Xpress | 15 | 95 | 38 | 9 |
-| Спортс.ру | 20 | 1014 | 35 | 22 |
-| BBC Sport | 31 | 606 | 33 | 13 |
+| Times of India | 46 | 1014 | 195 | 24 |
+| ТАСС | 99 | 1244 | 152 | 33 |
+| Hi-Tech Mail | 50 | 388 | 86 | 32 |
+| Phys.org | 30 | 166 | 43 | 14 |
+| Medical Xpress | 17 | 97 | 38 | 10 |
+| Спортс.ру | 20 | 1017 | 35 | 22 |
+| BBC Sport | 29 | 608 | 33 | 13 |
 | ABC Australia | 25 | 325 | 29 | 21 |
+| Лента.ру | 200 | 1104 | 22 | 17 |
 | Good News Network | 7 | 31 | 22 | 23 |
-| Лента.ру | 200 | 1101 | 21 | 17 |
 | Naked Science | 19 | 60 | 20 | 13 |
 | BBC Наука | 6 | 40 | 19 | 11 |
 | Science Daily | 3 | 25 | 18 | 15 |
 | Mongabay | 19 | 49 | 17 | 12 |
 | Africanews | 34 | 91 | 15 | 7 |
-| France 24 | 24 | 137 | 12 | 3 |
-| Al Jazeera | 25 | 417 | 11 | 4 |
-| Space.com | 7 | 36 | 11 | 5 |
+| France 24 | 24 | 139 | 12 | 3 |
+| Al Jazeera | 25 | 419 | 11 | 4 |
+| Space.com | 8 | 37 | 11 | 5 |
 | Science Daily Здоровье | 4 | 12 | 9 | 5 |
 | My Modern Met | 7 | 20 | 9 | 7 |
 | The Japan Times | 30 | 233 | 8 | 1 |
@@ -130,7 +128,7 @@
 | Smithsonian | 3 | 13 | 2 | 1 |
 | Reasons to be Cheerful | 1 | 3 | 1 | 1 |
 | Deutsche Welle | 20 | 112 | 1 | 0 |
-| The Verge | 10 | 39 | 1 | 1 |
+| The Verge | 10 | 41 | 1 | 1 |
 | ESA | 2 | 7 | 0 | 0 |
 | Good News Network Земля | 1 | 0 | 0 | 0 |
 | Good News Network Животные | 2 | 0 | 0 | 1 |
