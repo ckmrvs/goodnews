@@ -1259,33 +1259,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=245486",
-  "title": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
-  "title_ru": "Бейсболист Ли Чжон Ху направил доходы от своих игр на помощь детям с инвалидностью",
-  "post": "Бейсболист Ли Чжон Ху решил направить средства от своих достижений на поле в корейский реабилитационный центр. За каждый свой хит и пробежку в прошлом сезоне он сделал пожертвование, чтобы поддержать детей с ограниченными возможностями здоровья.",
-  "summary": "San Francisco Giants outfielder Jung Hoo Lee had 149 hits last season and each one meant a lot more than a trip around the diamond. After making good on his promise of one donation for each of his runs, plus an additional gift on top, a South Korean rehabilitation center helping kids with disabilities received […] The post San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "добрые дела",
-  "score": 9.0,
-  "fingerprint": "0b9177b2dfafc077",
-  "roots": [
-   "бейс",
-   "детя",
-   "дохо",
-   "инва",
-   "напр",
-   "помо",
-   "свои"
-  ],
-  "queued_at": "2026-12-29T19:31:33+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
   "id": "https://www.abc.net.au/news/2026-12-30/scuttled-ship-off-adelaide-coast-shows-signs-of-life/107501200",
   "title": "Scuttled ship showing signs of life months after sinking off SA coast",
   "title_ru": "Затопленное судно у берегов Австралии стало домом для морских обитателей",
@@ -1627,6 +1600,32 @@
   "queued_at": "2026-12-29T21:31:34+00:00",
   "checked": true,
   "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://www.aljazeera.com/?t=1798577541",
+  "title": "Driver rescued alive after four days buried under snow in Kashmir",
+  "title_ru": "В Кашмире спасли водителя, четыре дня пробывшего под лавиной",
+  "post": "Водитель провел четыре дня под обломками лавины в индийском Кашмире. Спасателям удалось найти и вытащить мужчину живым, сейчас он находится под наблюдением врачей.",
+  "summary": "A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris.",
+  "image": "",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
+  "source": "Al Jazeera",
+  "lang": "en",
+  "category": "герои",
+  "score": 9.0,
+  "fingerprint": "b016ffee247761d3",
+  "roots": [
+   "води",
+   "кашм",
+   "лави",
+   "проб",
+   "спас",
+   "четы"
+  ],
+  "queued_at": "2026-12-29T22:01:42+00:00",
+  "checked": true,
+  "joy": 9,
   "edition": 2
  }
 ]
