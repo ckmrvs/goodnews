@@ -469,30 +469,6 @@
   "edition": 2
  },
  {
-  "id": "https://tass.ru/obschestvo/28462511",
-  "title": "В ООН выявили рекордный рост колонии одной из редчайших в мире птиц в Приморье",
-  "title_ru": "В Приморье выросла колония редчайших птиц",
-  "post": "В Приморье зафиксирован рекордный рост численности редчайшей птицы. Специалисты ООН отметили, что принятые меры по защите среды обитания позволили колонии значительно увеличиться.",
-  "summary": "",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28462511",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "животные",
-  "score": 9.0,
-  "fingerprint": "1ee6ab93f9d98c79",
-  "roots": [
-   "выро",
-   "коло",
-   "прим",
-   "редч"
-  ],
-  "queued_at": "2026-12-29T01:46:16+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
   "id": "https://timesofindia.indiatimes.com/science/wildlife/a-young-green-turtle-found-floating-off-the-florida-keys-in-june-could-not-dive-and-had-tumors-blocking-his-sight-six-months-of-treatment-later-he-returned-to-the-ocean-as-children-cheered-from-the-beach/articleshow/137021515.cms",
   "title": "Florida turtle rescued with tumors returns to ocean after six months of treatment",
   "title_ru": "Во Флориде спасли и вернули в океан больную черепаху",
@@ -1266,7 +1242,7 @@
   "source": "Medical Xpress",
   "lang": "en",
   "category": "медицина",
-  "score": 8.0,
+  "score": 9.0,
   "fingerprint": "19d4798058736898",
   "roots": [
    "биол",
@@ -1280,31 +1256,9 @@
    "ство"
   ],
   "queued_at": "2026-12-29T16:01:50+00:00",
-  "checked": true
- },
- {
-  "id": "https://timesofindia.indiatimes.com/world/rest-of-world/south-korea-records-zero-foreign-adoptions-in-2026-as-government-takes-control-of-system/articleshow/137145017.cms",
-  "title": "South Korea records zero foreign adoptions in 2026 as govt takes control of system",
-  "title_ru": "Южная Корея практически завершила программу международного усыновления",
-  "post": "С июля 2025 года система перешла под госконтроль, после чего ведомства перестали одобрять усыновления иностранцами. За 2026 год не было зарегистрировано ни одного случая, кроме переезда ребенка к тете в США.",
-  "summary": "South Korea may end 2026 without sending children abroad for adoption, ending a seven-decade practice. Government control began in July 2025, and no non-relative adoptions have been approved since then. This year’s sole cross-border adoption involves a child expected to join an aunt in America. The programme sent 200,000 children abroad, while investigations documented fraud, abuse and wrongful family separations.",
-  "image": "https://static.toiimg.com/photo/msid-137145259,imgsize-280290.cms",
-  "link": "https://timesofindia.indiatimes.com/world/rest-of-world/south-korea-records-zero-foreign-adoptions-in-2026-as-government-takes-control-of-system/articleshow/137145017.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "234fb64a9fb00ed9",
-  "roots": [
-   "заве",
-   "коре",
-   "прак",
-   "прог",
-   "усын",
-   "южна"
-  ],
-  "queued_at": "2026-12-29T16:01:50+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 9,
+  "edition": 2
  },
  {
   "id": "news717748935",
@@ -1326,6 +1280,86 @@
    "науч"
   ],
   "queued_at": "2026-12-29T16:01:50+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
+  "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
+  "title_ru": "Лунная порода опровергла теорию происхождения воды на Земле",
+  "post": "Анализ лунных пород показал, что вода на Земле появилась не из-за метеоритов, как считалось ранее. Это открытие заставляет ученых пересмотреть теории о том, как наша планета стала пригодной для жизни.",
+  "summary": "Apollo Moon rocks have revealed that water-rich meteorites arriving over the past 4 billion years could not have supplied most of Earth’s water. The discovery challenges a long-standing theory about the origin of our oceans and offers fresh clues to how Earth became habitable.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
+  "source": "Science Daily",
+  "lang": "en",
+  "category": "космос",
+  "score": 7.0,
+  "fingerprint": "4915a2dc5b368c6a",
+  "roots": [
+   "земл",
+   "лунн",
+   "опро",
+   "поро",
+   "прои",
+   "теор"
+  ],
+  "queued_at": "2026-12-29T16:31:52+00:00",
+  "checked": true,
+  "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+  "title": "Velociraptor was hiding three new dinosaur species in plain sight",
+  "title_ru": "Ученые обнаружили новые виды динозавров среди известных окаменелостей",
+  "post": "Новый метод анализа окаменелостей показал, что под видом одного вида велоцираптора скрывались четыре разных. Это открытие доказывает, что разнообразие динозавров в прошлом было гораздо выше, чем предполагалось.",
+  "summary": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may have been seriously underestimated, with other species potentially hiding in plain sight.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+  "source": "Science Daily",
+  "lang": "en",
+  "category": "история",
+  "score": 7.0,
+  "fingerprint": "20e916d9e468e747",
+  "roots": [
+   "дино",
+   "изве",
+   "обна",
+   "окам",
+   "сред"
+  ],
+  "queued_at": "2026-12-29T16:31:52+00:00",
+  "checked": true,
+  "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/city/noida/a-torn-delhi-metro-ticket-a-qr-code-and-chatgpt-noida-commuter-claims-ai-rebuilt-damaged-ticket-in-5-minutes-helping-him-get-through-exit-gate-reddit-post-sparks-debate-over-ais-capabilities-and-ticket-misuse/articleshow/137145705.cms",
+  "title": "ChatGPT rebuilds torn Delhi Metro QR ticket in 5 minutes, Noida commuter claims",
+  "title_ru": "ChatGPT помог пассажиру восстановить порванный билет на метро",
+  "post": "Пассажир метро в Дели смог восстановить QR-код своего разорванного билета с помощью нейросети. Он сфотографировал обрывки, а ИИ-инструмент собрал их в рабочее изображение, позволив мужчине выйти со станции.",
+  "summary": "A Delhi Metro commuter said ChatGPT Astra reconstructed a QR code from his torn ticket, letting him exit. He had torn the ticket while returning to Noida with friends after an outing in Delhi on Christmas night. After photographing its pieces, he asked the AI tool to rebuild the code, which it produced after about five minutes.",
+  "image": "https://static.toiimg.com/photo/msid-137145771,imgsize-116051.cms",
+  "link": "https://timesofindia.indiatimes.com/city/noida/a-torn-delhi-metro-ticket-a-qr-code-and-chatgpt-noida-commuter-claims-ai-rebuilt-damaged-ticket-in-5-minutes-helping-him-get-through-exit-gate-reddit-post-sparks-debate-over-ais-capabilities-and-ticket-misuse/articleshow/137145705.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "92f95e0da1674b26",
+  "roots": [
+   "chat",
+   "биле",
+   "восс",
+   "метр",
+   "пасс",
+   "помо",
+   "порв"
+  ],
+  "queued_at": "2026-12-29T16:31:52+00:00",
+  "checked": true,
+  "joy": 7,
+  "edition": 2
  }
 ]
