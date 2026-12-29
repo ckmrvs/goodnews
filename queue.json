@@ -1058,33 +1058,6 @@
   "joy": 9
  },
  {
-  "id": "https://www.sports.ru/football/1117524924-deulofeu-vernulsya-k-trenirovkam-s-udineze-32-letnij-ispanecz-ne-igral.html",
-  "title": "Деулофеу вернулся к тренировкам с «Удинезе». 32-летний испанец не играл с января 2023-го из-за осложнений после травмы колена",
-  "title_ru": "Жерар Деулофеу вернулся к тренировкам с «Удинезе» после двухлетнего перерыва",
-  "post": "Испанский нападающий, пропустивший матчи с января 2023 года из-за травмы колена и осложнений, приступил к занятиям в общей группе 28 декабря. Для возвращения в официальную игру футболисту потребуется от двух до четырех месяцев.",
-  "summary": "Нападающий Жерар Деулофеу вернулся к тренировкам с «Удинезе». 32-летний испанец не играл с января 2023-го года из-за травмы крестообразной связки колена, которая была осложнена инфекцией хрящевой ткани. Сообщается, что первую тренировку с клубом он провел 22 декабря, а 28 декабря тренировался в общей группе. В 2025 году Деулофеу и « Удинезе » расторгли контракт, но сохранили связь. По словам Жерара, для достижения формы, которая позволит сыграть в официальном матче, потребуется от двух до четырех месяцев.",
-  "image": "",
-  "link": "https://www.sports.ru/football/1117524924-deulofeu-vernulsya-k-trenirovkam-s-udineze-32-letnij-ispanecz-ne-igral.html",
-  "source": "Спортс.ру",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 8.0,
-  "fingerprint": "454e30772e42a507",
-  "roots": [
-   "верн",
-   "двух",
-   "деул",
-   "жера",
-   "пере",
-   "посл",
-   "трен",
-   "удин"
-  ],
-  "queued_at": "2026-12-28T21:16:36+00:00",
-  "checked": true,
-  "joy": 8
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/us/in-palm-beach-county-florida-teenager-olivia-knowles-turned-an-80-kindergarten-fundraiser-into-an-11-year-hot-cocoa-tradition-her-annual-stand-has-now-raised-30000-for-grandmas-place-helping-children-and-families-facing-difficult-circumstances/articleshow/137103082.cms",
   "title": "Florida girl began hot cocoa stand in kindergarten; has raised $30k for charity",
   "title_ru": "Школьница собрала 30 тысяч долларов на благотворительность продажей какао",
@@ -1237,5 +1210,73 @@
   "queued_at": "2026-12-29T01:15:01+00:00",
   "checked": true,
   "joy": 9
+ },
+ {
+  "id": "https://news.mongabay.com/?p=340607",
+  "title": "From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026",
+  "title_ru": "Успехи в защите природы Юго-Восточной Азии",
+  "post": "В Юго-Восточной Азии местные сообщества добились значительных успехов в охране природы. Бывшие браконьеры в Индонезии перешли к защите птиц, а в Таиланде внедрили методы рыболовства, безопасные для дюгоней.",
+  "summary": "From dugong-friendly fishing practices in Thailand to former poachers switching to monitoring the birds they once hunted in Indonesia, grassroots conservation efforts across Southeast Asia provided some precious glimmers of hope in 2026. The past year has seen conservation in the region contend with booming demand for natural resources and infrastructure growth to fuel emerging […]",
+  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/05/19143502/Azman-Shah-PHOTO-2026-05-18-06-30-16-768x512.jpg",
+  "link": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/",
+  "source": "Mongabay",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "be4824593f0d3e8d",
+  "roots": [
+   "вост",
+   "защи",
+   "прир",
+   "успе"
+  ],
+  "queued_at": "2026-12-29T01:46:16+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28462511",
+  "title": "В ООН выявили рекордный рост колонии одной из редчайших в мире птиц в Приморье",
+  "title_ru": "В Приморье выросла колония редчайших птиц",
+  "post": "В Приморье зафиксирован рекордный рост численности редчайшей птицы. Специалисты ООН отметили, что принятые меры по защите среды обитания позволили колонии значительно увеличиться.",
+  "summary": "",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28462511",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "1ee6ab93f9d98c79",
+  "roots": [
+   "выро",
+   "коло",
+   "прим",
+   "редч"
+  ],
+  "queued_at": "2026-12-29T01:46:16+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28462509",
+  "title": "Работникам морского порта на Камчатке после вмешательства прокуратуры повысили зарплату",
+  "title_ru": "Портовикам на Камчатке повысили зарплату после проверки",
+  "post": "После вмешательства прокуратуры работникам морского порта на Камчатке пересчитали и повысили зарплату. Трудовые права сотрудников были восстановлены в полном объеме.",
+  "summary": "",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28462509",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "c118b26137767bd2",
+  "roots": [
+   "зарп",
+   "камч",
+   "повы",
+   "порт",
+   "посл",
+   "пров"
+  ],
+  "queued_at": "2026-12-29T01:46:16+00:00",
+  "checked": true
  }
 ]
