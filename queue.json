@@ -1050,32 +1050,6 @@
   "edition": 2
  },
  {
-  "id": "news717748151",
-  "title": "Researchers discover a novel mechanism that could reduce the severity of Burkholderia infections",
-  "title_ru": "Ученые нашли способ борьбы с устойчивыми к антибиотикам бактериями",
-  "post": "Ученые нашли способ ослабить опасные бактерии Burkholderia, которые устойчивы к большинству антибиотиков. Это открытие может помочь в лечении пациентов с хроническими заболеваниями легких и ослабленным иммунитетом.",
-  "summary": "Bacteria in the genus Burkholderia are resistant to many antibiotics, making the infections they cause difficult to treat and eradicate, particularly in people with weakened immune systems, cystic fibrosis or other chronic lung conditions. A new study published in ACS Infectious Diseases offers renewed hope, pointing to a potential way to treat these sometimes serious infections without antibiotics. Matthew M. Schaefers of Boston Children's Hospital and his colleagues focused instead on small molecules that could reduce bacterial virulence.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-discover-a-21.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-mechanism-severity-burkholderia-infections.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "dc39b11bc3e71713",
-  "roots": [
-   "анти",
-   "бакт",
-   "борь",
-   "нашл",
-   "спос",
-   "усто"
-  ],
-  "queued_at": "2026-12-29T14:01:56+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "news717748343",
   "title": "Is it possible to slow or reverse aging? When it comes to your heart, the answer is 'yes'",
   "title_ru": "Ученые выяснили, как замедлить старение сердца",
@@ -1251,6 +1225,60 @@
   ],
   "queued_at": "2026-12-29T15:02:26+00:00",
   "joy": 8,
+  "edition": 2,
+  "checked": true
+ },
+ {
+  "id": "news717756542",
+  "title": "Researchers teach AI to link brain structure and activity, improving depression classification",
+  "title_ru": "ИИ научили диагностировать депрессию по структуре мозга",
+  "post": "Исследователи обучили нейросеть анализировать структуру мозга и активность его зон. Это поможет врачам точнее определять тип депрессии у конкретного пациента и подбирать более эффективное лечение, учитывая индивидуальные особенности организма.",
+  "summary": "Depression is a complex mental health condition associated with differences in brain structure and communication between brain regions. These patterns vary considerably among individuals, making consistent brain-based patterns difficult to identify. While clinical assessments remain essential, AI and neuroimaging offer opportunities to investigate this biological diversity.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-from-korea.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-ai-link-brain-depression-classification.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "dea275740a0b8f29",
+  "roots": [
+   "депр",
+   "диаг",
+   "мозг",
+   "науч",
+   "стру"
+  ],
+  "queued_at": "2026-12-29T15:31:29+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "news717755572",
+  "title": "New mapping method helps cities pinpoint sources of neighborhood air pollution",
+  "title_ru": "Разработан метод точного поиска источников загрязнения воздуха в городах",
+  "post": "Новый метод картографирования позволяет городским службам точно определять источники загрязнения воздуха в каждом районе. Это поможет властям эффективнее бороться с вредными выбросами и улучшать экологическую обстановку для жителей.",
+  "summary": "Almost everyone on the planet is exposed to polluted air of some sort, whether from cooking over a gas stove or traveling in a city packed with fuel-burning cars, according to the World Health Organization. That exposure increases the risk of cancer, heart disease, stroke and other serious health conditions. But one major challenge to addressing urban air pollution has been collecting enough information to fully understand it at the local level, said Joshua Apte, an associate professor of civil and environmental engineering and public health at UC Berkeley.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-mapping-method-hel.jpg",
+  "link": "https://phys.org/news/2026-12-method-cities-sources-neighborhood-air.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "f99bfcbb6195c21c",
+  "roots": [
+   "возд",
+   "горо",
+   "загр",
+   "исто",
+   "мето",
+   "поис",
+   "разр",
+   "точн"
+  ],
+  "queued_at": "2026-12-29T15:31:29+00:00",
+  "checked": true,
+  "joy": 7,
   "edition": 2
  }
 ]
