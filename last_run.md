@@ -1,20 +1,20 @@
-# Последний запуск — 30.12.2026 19:01 МСК
+# Последний запуск — 30.12.2026 20:02 МСК
 
-- собрано свежих новостей: 870
-- отсеяно: уже видели — 474, стоп-слово — 5, дубль — 28
-- дошло до оценки: 363
-- модель: НЕ РАБОТАЕТ (gemini-3.1-flash-lite → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.5-flash-lite → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.8-flash → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-2.5-flash-lite → HTTP 404: This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the lates; gemini-2.5-flash → HTTP 404: This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fea. Доступны ключу: gemini-2.5-flash-preview-tts, gemini-flash-latest, gemini-flash-lite-latest, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-flash-lite-preview) — работал словарь
-- добавлено в очередь: 0
-- опубликовано: 1, осталось в запасе: 53
+- собрано свежих новостей: 865
+- отсеяно: уже видели — 420, стоп-слово — 8, дубль — 31
+- дошло до оценки: 406
+- модель: gemini-3.1-flash-lite, оценено 25
+- добавлено в очередь: 5
+- опубликовано: 1, осталось в запасе: 57
 
 ## Что опубликовано
 
-- **Гольфист с ампутацией вошел в сборную Англии** (BBC Sport, спорт) — категория «спорт» по очереди
-- картинка: 1024×575
+- **Елочная игрушка, которая звенит при пролете космических частиц** (Hi-Tech Mail, космос) — категория «космос» по очереди
+- картинка: 1200×675
 
 ## Запас по категориям
 
-технологии — 11, медицина — 9, животные — 9, космос — 6, природа — 5, общество — 3, культура — 3, добрые дела — 3, наука — 2, герои — 2
+технологии — 12, медицина — 10, животные — 9, космос — 5, природа — 5, общество — 4, культура — 4, добрые дела — 4, наука — 2, герои — 2
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -30,6 +30,7 @@
 | 9 | Шимпанзе впервые в мире установили кардиостимулятор | животные | Times of India |
 | 9 | Джокович помог травмированному ребенку на корте | герои | ТАСС |
 | 9 | Заброшенный туалет стал пунктом сбора еды для нуждающихся | добрые дела | Good News Network |
+| 9 | Бегун завершает 365-й благотворительный полумарафон подряд | добрые дела | Good News Network |
 | 8 | Анализ крови поможет точнее диагностировать болезнь Альцгеймера | медицина | Medical Xpress |
 | 8 | Новый метод биопечати позволяет создавать мышечную ткань с сосудами | медицина | Medical Xpress |
 | 8 | Прививка от вируса папилломы человека вошла в национальный календарь | медицина | ТАСС |
@@ -38,7 +39,6 @@
 | 8 | Папа Римский Лео XIV завел щенка чау-чау по кличке Макс | животные | France 24 |
 | 8 | В ростовском зоопарке родился белый медвежонок | животные | ТАСС |
 | 8 | Создан экспресс-тест для быстрого подбора антибиотиков | медицина | ТАСС |
-| 8 | Елочная игрушка, которая звенит при пролете космических частиц | космос | Hi-Tech Mail |
 | 8 | Часовщик создал новогодние часы со снегопадом внутри | культура | Hi-Tech Mail |
 | 8 | В Калифорнии спасли более 500 испачканных нефтью птиц | животные | Smithsonian |
 | 8 | В Греции построили дома, спрятанные в скалах | культура | Hi-Tech Mail |
@@ -50,6 +50,8 @@
 | 8 | В Аризоне заметили ягуара | природа | Phys.org |
 | 8 | Вырубка лесов в Бразилии сократилась до рекордного минимума | природа | Good News Network |
 | 8 | Популяция бабочек выросла на 60 процентов в одном из заповедных мест | природа | BBC Наука |
+| 8 | Белок, вырабатываемый при тренировках, защищает память | медицина | Science Daily Здоровье |
+| 8 | Украшения из дерева, светящиеся благодаря грибам | технологии | Smithsonian |
 | 7 | Создан новый биогель для печати живых тканей | медицина | Phys.org |
 | 7 | В Нигерии прошел крупнейший уличный карнавал | общество | Africanews |
 | 7 | Робот NEO успешно пробежал по солончаку в жару | технологии | Hi-Tech Mail |
@@ -58,8 +60,6 @@
 | 7 | Разработан метод точного поиска источников загрязнения воздуха в городах | технологии | Phys.org |
 | 7 | В ChatGPT появилась функция создания приложений для iOS | технологии | Hi-Tech Mail |
 | 7 | Представлен 3D-принтер для печати металлом без лазера | технологии | Hi-Tech Mail |
-| 7 | 11-летний мальчик стал духовным лидером буддистов Монголии | общество | BBC |
-| 7 | Вышел трейлер Ведьмака 4 с русской озвучкой | технологии | Hi-Tech Mail |
 
 </details>
 
@@ -67,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 3 | В Ленинградском зоопарке родился ленивец | ТАСС | плюсы: родил |
-| 3 | Гасилин допустил, что Соболев – лучший игрок РПЛ в 2026-м: «Стал важнейшим футболисто | Спортс.ру | плюсы: доказал |
-| 2 | Двукратный олимпийский чемпион из Японии прислал белые розы на прощание с Тарасовой | Лента.ру | плюсы: чемпион |
-| 2 | Запасы нефти в США за неделю выросли на 5 млн баррелей | ТАСС | плюсы: вырос |
-| 2 | Экс-глава PlayStation оценил успех Clair Obscur: Expedition 33 | Лента.ру | плюсы: успех |
-| 1 | Камилла Нелюбова показала, как исполняет четверные лутц и тулуп | Спортс.ру | нейтрально |
-| 1 | Гибридный ИИ-чип GPNPU сократил трафик памяти на 99,6% и обошелся без CUDA | Hi-Tech Mail | нейтрально |
-| 0 | From praise‑singers to hypemen: How Nigeria turned flattery into a business | Phys.org | нейтрально |
-| 0 | Fifa said NI players needed British passport in 2006 | BBC Sport | нейтрально |
-| 0 | January 2027 Opportunities: Open Calls, Residencies, and Grants for Artists | Colossal | нейтрально |
-| 0 | Pix of the Day: 30 December, 2026 - Hooded vultures poisoned and beheaded in The Gamb | Africanews | нейтрально |
-| 0 | A Yellow-Bellied Bird With a Strange Call Appeared in Rhode Island. Birders Are Flock | Smithsonian | нейтрально |
-| 0 | Bishop says more than 30 Christians beheaded in Mozambique | BBC | нейтрально |
-| 0 | Meet Bilkis Naz Mirza, one of 3 women chosen to drive India's first bullet trains | Times of India | нейтрально |
-| 0 | Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire | Al Jazeera | нейтрально |
-| 0 | Can AI replace India's traditional astrologers? | Deutsche Welle | нейтрально |
-| 0 | Snapchat will add a 90-minute time limit for teens as part of child safety settlement | The Verge | нейтрально |
-| 0 | Fashion House Reimagines 19th-Century Paintings as Intricately Beaded Works of Wearab | My Modern Met | нейтрально |
-| 0 | Can a bellbird really kill a gum tree? Amazingly, the answer is 'yes' (with some help | Phys.org | нейтрально |
-| 0 | The 'next Van Dijk' thriving after Barca and Chelsea setbacks | BBC Sport | нейтрально |
-| 0 | Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio | BBC | нейтрально |
-| 0 | Nitin Gadkari: Barrier-free FASTag tolls on all national highways in 6 months | Times of India | нейтрально |
-| -2 | Rare 'eye stroke' behind GLP-1 warning linked to common eye trait | Medical Xpress | минусы: warn |
-| -2 | Massive El Niño-fuelled storm hits California, floods San Francisco airport tarmac | France 24 | минусы: threat |
-| -2 | В интернете ежедневно голосуют, какую страну стереть с карты мира. Кто выбыл 30 декаб | Hi-Tech Mail | скучное: гол в |
+| 9 | Runner Prepares for 365th Charity Half Marathon on New Year’s Eve | Good News Network | Вдохновляющая история преодоления и благотворительности. |
+| 8 | The secret to exercise’s brain-protecting power may be hiding in your blood | Science Daily Здоровье | Важное открытие в медицине, которое может помочь в борьбе с болезнями памяти. |
+| 7 | You Could One Day Light Up a Room by Wearing Wooden Jewelry That Glows Thanks to a Bi | Smithsonian | Интересное технологическое решение, вдохновленное природой. |
+| 7 | 1958 Rolex found among garage tools fetches $29,000 at New Hampshire auction | Times of India | Удивительная находка, интересная история успеха. |
+| 7 | Fashion House Reimagines 19th-Century Paintings as Intricately Beaded Works of Wearab | My Modern Met | Красивое сочетание искусства и моды. |
+| 6 | Snowy Chicago | NASA | Красивое фото из космоса, вызывает интерес к планете. |
+| 6 | Двукратный олимпийский чемпион из Японии прислал белые розы на прощание с Тарасовой | Лента.ру | Трогательный жест уважения. |
+| 6 | On this day in space! Dec. 30, 1930: US Army balloonist snaps 1st photo of the curvat | Space.com | Интересный исторический факт о космосе. |
+| 6 | Do New Year’s resolutions really work? Scientists have a surprising answer | Science Daily | Любопытное научное исследование, опровергающее стереотипы. |
+| 6 | How fights over mates may have given walruses their tusks | Phys.org | Интересный факт из палеонтологии. |
+| 5 | Life on Mars could be hiding just millimeters beneath the surface | Science Daily | Интересная научная гипотеза, но носит спекулятивный характер без практического п |
+| 4 | Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental  | Phys.org | Сложная научная теория, не имеющая пока практического применения или подтвержден |
+| 4 | Rare 'eye stroke' behind GLP-1 warning linked to common eye trait | Medical Xpress | Медицинское исследование, но носит скорее предупреждающий характер. |
+| 3 | Sale flanker Ben Curry extends contract | BBC Sport | Рядовая спортивная новость о продлении контракта. |
+| 3 | January 2027 Opportunities: Open Calls, Residencies, and Grants for Artists | Colossal | Рекламный анонс грантов и возможностей, не является новостью. |
+| 3 | В интернете ежедневно голосуют, какую страну стереть с карты мира. Кто выбыл 30 декаб | Hi-Tech Mail | Развлекательный контент, не является новостью. |
+| 3 | Gucci apologizes for leaked "cow" comments about customers | Deutsche Welle | Корпоративный скандал, негатив. |
+| 3 | South Korean regulator blocks Naver’s $11b purchase of crypto exchange | Al Jazeera | Бизнес-сделка, узкоспециальное. |
+| 3 | Snapchat reaches $770m settlement over teen addiction claims | ABC Australia | Судебное разбирательство, корпоративный скандал. |
+| 3 | Мостовой о Головине в «Спартаке»: «4 млн евро в год при нынешней жизни – слишком мног | Спортс.ру | Спортивные слухи, обсуждение денег. |
+| 2 | Андрей Прокунин: «В сборной большая проблема с патронами, они не такого хорошего каче | Спортс.ру | Спортивный скандал, жалобы на инвентарь, не является хорошей новостью. |
+| 2 | Hezbollah supporters block Beirut roads as protests erupt over Lebanese government cr | Africanews | Политические протесты и беспорядки. |
+| 2 | Cuba 'will not kneel before the empire', President Díaz-Canel says | BBC | Политический конфликт и военная угроза. |
+| 2 | Число пострадавших при атаке ВСУ по Льгову выросло до 40 | ТАСС | Военная сводка, пострадавшие. |
+| 0 | Snapchat will add a 90-minute time limit for teens as part of child safety settlement | The Verge | дубль другой новости |
 
 </details>
 
@@ -99,42 +99,48 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Times of India | 48 | 1036 | 203 | 17 |
-| ТАСС | 100 | 1274 | 149 | 33 |
-| Hi-Tech Mail | 50 | 368 | 77 | 31 |
-| Спортс.ру | 20 | 1031 | 35 | 22 |
-| ABC Australia | 25 | 324 | 33 | 23 |
-| BBC Sport | 36 | 650 | 32 | 13 |
-| Medical Xpress | 30 | 74 | 27 | 14 |
-| Good News Network | 8 | 33 | 25 | 24 |
-| Phys.org | 30 | 139 | 25 | 14 |
-| Лента.ру | 200 | 1128 | 23 | 19 |
+| Times of India | 48 | 1037 | 204 | 17 |
+| ТАСС | 99 | 1275 | 149 | 33 |
+| Hi-Tech Mail | 50 | 369 | 77 | 32 |
+| Спортс.ру | 20 | 1033 | 35 | 22 |
+| ABC Australia | 25 | 325 | 33 | 23 |
+| BBC Sport | 39 | 651 | 32 | 13 |
+| Medical Xpress | 30 | 75 | 27 | 14 |
+| Good News Network | 10 | 34 | 26 | 24 |
+| Phys.org | 30 | 141 | 25 | 14 |
+| Лента.ру | 200 | 1129 | 23 | 19 |
 | Naked Science | 16 | 54 | 19 | 16 |
-| Science Daily | 6 | 25 | 17 | 13 |
+| Science Daily | 9 | 27 | 17 | 13 |
 | BBC Наука | 13 | 40 | 16 | 8 |
-| Africanews | 33 | 91 | 16 | 8 |
+| Africanews | 34 | 92 | 16 | 8 |
 | Mongabay | 32 | 55 | 16 | 12 |
-| France 24 | 24 | 147 | 12 | 5 |
-| Al Jazeera | 25 | 428 | 11 | 5 |
-| Space.com | 9 | 35 | 9 | 5 |
-| My Modern Met | 10 | 21 | 9 | 9 |
-| BBC | 30 | 126 | 7 | 2 |
+| France 24 | — | 147 | 12 | 5 |
+| Al Jazeera | 25 | 429 | 11 | 5 |
+| My Modern Met | 10 | 22 | 10 | 9 |
+| Space.com | 12 | 36 | 9 | 5 |
+| Science Daily Здоровье | 7 | 11 | 8 | 6 |
+| BBC | 30 | 127 | 7 | 2 |
 | The Japan Times | 30 | 220 | 7 | 1 |
-| Science Daily Здоровье | 2 | 10 | 7 | 6 |
 | N+1 | 10 | 46 | 5 | 3 |
-| Deutsche Welle | 24 | 114 | 3 | 1 |
+| Smithsonian | 10 | 10 | 4 | 2 |
+| Deutsche Welle | 24 | 115 | 3 | 1 |
 | CBC | 14 | 28 | 3 | 0 |
-| Smithsonian | 8 | 9 | 3 | 2 |
 | Такие дела | 1 | 3 | 2 | 0 |
-| NASA | 6 | 17 | 2 | 1 |
+| NASA | 6 | 18 | 2 | 1 |
 | Reasons to be Cheerful | 0 | 2 | 1 | 1 |
-| The Verge | 10 | 39 | 1 | 1 |
+| The Verge | 10 | 40 | 1 | 1 |
 | ESA | 1 | 7 | 0 | 0 |
 | Good News Network Земля | 2 | 0 | 0 | 0 |
-| Good News Network Животные | 2 | 0 | 0 | 0 |
+| Good News Network Животные | 3 | 0 | 0 | 0 |
 | Good News Network Дети | 2 | 0 | 0 | 0 |
 | Open Culture | 3 | 5 | 0 | 0 |
 | The Art Newspaper | 8 | 13 | 0 | 0 |
-| Colossal | 2 | 8 | 0 | 0 |
+| Colossal | 2 | 9 | 0 | 0 |
 
 </details>
+
+## Ленты, которые не ответили
+
+Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.
+
+- France 24 (HTTP 403)
