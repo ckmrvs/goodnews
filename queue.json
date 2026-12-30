@@ -101,33 +101,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.abc.net.au/news/2026-12-28/two-rescued-jetski-failed-near-the-vernon-islands-marine-rescue/107540112",
-  "title": "Couple rescued by chopper after jetski damaged near remote islands",
-  "title_ru": "Вертолет эвакуировал пару с неисправного гидроцикла у берегов Северной территории",
-  "post": "Спасатели провели операцию в сложных приливных условиях у отдаленного острова. Пострадавших удалось благополучно доставить на сушу с помощью авиации.",
-  "summary": "Two people have been rescued by a helicopter after their jetski was damaged near a remote NT island, with tidal conditions complicating the rescue mission.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/8733039154d8424bfb2369a3846f8c2b?impolicy=wcms_crop_resize&cropH=2312&cropW=4110&xPos=2650&yPos=1145&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2026-12-28/two-rescued-jetski-failed-near-the-vernon-islands-marine-rescue/107540112",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "герои",
-  "score": 9.0,
-  "fingerprint": "9e002c72d7b19876",
-  "roots": [
-   "бере",
-   "верт",
-   "гидр",
-   "неис",
-   "севе",
-   "терр",
-   "эвак"
-  ],
-  "queued_at": "2026-12-28T01:01:42+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
   "id": "news717257521",
   "title": "FDA-cleared blood test helps improve accuracy of Alzheimer's diagnosis",
   "title_ru": "Анализ крови поможет точнее диагностировать болезнь Альцгеймера",
@@ -485,34 +458,6 @@
    "улич"
   ],
   "queued_at": "2026-12-29T10:31:35+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
-  "id": "https://tass.ru/obschestvo/28463895",
-  "title": "Число участников олимпиады \"Будущее Сибири\" выросло почти в четыре раза за 5 лет",
-  "title_ru": "Число участников олимпиады «Будущее Сибири» выросло почти в четыре раза за 5 лет",
-  "post": "В интеллектуальном состязании по точным наукам теперь ежегодно соревнуются тысячи учеников 10-х и 11-х классов.",
-  "summary": "Олимпиада рассчитана на учеников 10-х и 11-х классов",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28463895",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "дети",
-  "score": 7.0,
-  "fingerprint": "6a9f8b22aea86228",
-  "roots": [
-   "буду",
-   "выро",
-   "олим",
-   "почт",
-   "сиби",
-   "учас",
-   "четы",
-   "числ"
-  ],
-  "queued_at": "2026-12-29T11:01:48+00:00",
   "checked": true,
   "joy": 7,
   "edition": 2
@@ -1377,6 +1322,56 @@
    "парт"
   ],
   "queued_at": "2026-12-30T04:16:16+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://tass.ru/sport/28466275",
+  "title": "Джокович помог ребенку, который получил травму на корте во время тренировки",
+  "title_ru": "Джокович помог травмированному ребенку на корте",
+  "post": "Новак Джокович прервал тренировку, чтобы помочь юному теннисисту, получившему травму на корте. Спортсмен лично проводил мальчика до выхода, проявив заботу и внимание к ребенку.",
+  "summary": "Мальчик покинул корт в сопровождении теннисиста",
+  "image": "",
+  "link": "https://tass.ru/sport/28466275",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "герои",
+  "score": 9.0,
+  "fingerprint": "89389cd34bce52bf",
+  "roots": [
+   "джок",
+   "корт",
+   "помо",
+   "ребе",
+   "трав"
+  ],
+  "queued_at": "2026-12-30T05:16:17+00:00",
+  "checked": true,
+  "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "https://news.mongabay.com/?post_type=short-article&p=340960",
+  "title": "An Australian lizard finds allies in Indigenous rangers",
+  "title_ru": "Австралийские рейнджеры спасают редких ящериц",
+  "post": "Австралийские рейнджеры из числа коренных народов взяли под опеку редкую пустынную ящерицу — тиакуру. Эти оранжевые рептилии живут семейными группами, что большая редкость для их вида, и теперь благодаря заботе людей их популяция находится в безопасности.",
+  "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. The great desert skink, or tjakura, is a stout orange lizard that, rather unusually for a reptile, lives in family groups. Parents and offspring from successive years share a burrow. When predators approach, the father ventures out to […]",
+  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04063554/sknkChristine-with-sunrise-tjakura-768x512.jpg",
+  "link": "https://news.mongabay.com/short-article/2026/12/an-australian-lizard-finds-allies-in-indigenous-rangers/",
+  "source": "Mongabay",
+  "lang": "en",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "4e1d65d8b11bf5fa",
+  "roots": [
+   "авст",
+   "редк",
+   "рейн",
+   "спас",
+   "ящер"
+  ],
+  "queued_at": "2026-12-30T05:16:17+00:00",
   "checked": true,
   "joy": 8,
   "edition": 2
