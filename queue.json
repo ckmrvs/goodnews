@@ -437,32 +437,6 @@
   "edition": 2
  },
  {
-  "id": "https://tass.ru/nauka/28464107",
-  "title": "Создана система автономной навигации для \"гоночных\" дронов на базе нейросетей",
-  "title_ru": "Создана система управления дронами с помощью нейросетей",
-  "post": "Разработчики создали систему, которая позволяет гоночным дронам понимать голосовые команды и самостоятельно принимать решения в полете. Это избавляет оператора от необходимости постоянно управлять аппаратом вручную.",
-  "summary": "Разработка позволяет беспилотникам самим интерпретировать словесные инструкции и принимать решения без постоянного участия оператора",
-  "image": "",
-  "link": "https://tass.ru/nauka/28464107",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "8c547d597b020925",
-  "roots": [
-   "дрон",
-   "нейр",
-   "помо",
-   "сист",
-   "созд",
-   "упра"
-  ],
-  "queued_at": "2026-12-29T11:31:33+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/nauka/28464485",
   "title": "Создан экспресс-тест для подбора лучшего антибиотика для каждого пациента",
   "title_ru": "Создан экспресс-тест для быстрого подбора антибиотиков",
@@ -1343,6 +1317,80 @@
    "физи"
   ],
   "queued_at": "2026-12-30T07:17:00+00:00",
+  "checked": true,
+  "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://tass.ru/nauka/28466673",
+  "title": "В России созданы два 100-кубитных квантовых компьютера",
+  "title_ru": "В России создали два 100-кубитных квантовых компьютера",
+  "post": "Российские специалисты разработали два квантовых компьютера мощностью 100 кубитов каждый. Это значительный шаг вперед для отечественных вычислительных технологий, открывающий новые возможности для сложных расчетов.",
+  "summary": "",
+  "image": "",
+  "link": "https://tass.ru/nauka/28466673",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "4a02667f1f3857dd",
+  "roots": [
+   "кван",
+   "комп",
+   "куби",
+   "созд"
+  ],
+  "queued_at": "2026-12-30T07:46:20+00:00",
+  "checked": true,
+  "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "ff21f86c-0422-11f2-a180-a9ea54411e71",
+  "title": "Landmark EU anti-deforestation law takes effect",
+  "title_ru": "В Евросоюзе вступил в силу закон о защите лесов",
+  "post": "Новый закон Евросоюза запрещает продажу товаров, производство которых привело к вырубке лесов. Экологи называют это важным шагом в борьбе с изменением климата и защите природных экосистем по всему миру.",
+  "summary": "A landmark EU law banning the sale of several goods cultivated on deforested lands came into force Wednesday after several years of delay. Adopted in 2023, the legislation has been hailed by green groups as a breakthrough in the fight to protect nature and combat climate change.",
+  "image": "https://s.france24.com/media/display/c9bc647e-0421-11f2-a882-dda51d11c6f2/w:1024/p:16x9/AP26224710252412.jpg",
+  "link": "https://www.france24.com/en/europe/20261230-landmark-eu-anti-deforestation-law-takes-effect",
+  "source": "France 24",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "25020723c5658875",
+  "roots": [
+   "всту",
+   "евро",
+   "зако",
+   "защи",
+   "лесо"
+  ],
+  "queued_at": "2026-12-30T07:46:20+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://www.aljazeera.com/?t=1798615135",
+  "title": "Vikings lead traditional torchlight procession in Scotland",
+  "title_ru": "В Эдинбурге прошло традиционное факельное шествие",
+  "post": "Около 15 тысяч участников с огнями прошли по улицам города. На мероприятие собрались тысячи зрителей.",
+  "summary": "Thousands gathered in Edinburgh to watch some 15,000 torchbearers march through the city’s streets.",
+  "image": "",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/vikings-lead-traditional-torchlight-procession-in-scotland?traffic_source=rss",
+  "source": "Al Jazeera",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "46470898a538e41a",
+  "roots": [
+   "прош",
+   "трад",
+   "факе",
+   "шест",
+   "эдин"
+  ],
+  "queued_at": "2026-12-30T07:46:20+00:00",
   "checked": true,
   "joy": 7,
   "edition": 2
