@@ -1,23 +1,20 @@
-# Последний запуск — 30.12.2026 04:33 МСК
+# Последний запуск — 30.12.2026 05:01 МСК
 
-- собрано свежих новостей: 646
-- отсеяно: уже видели — 521, стоп-слово — 4, дубль — 14
-- дошло до оценки: 107
+- собрано свежих новостей: 842
+- отсеяно: уже видели — 597, стоп-слово — 3, дубль — 14
+- дошло до оценки: 228
 - модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 2 из 2
-- не прошло проверку настроения: 1
-  - В Кировском районе Новосибирска устранили последствия коммунальной аварии (5) — произошла коммунальная авария, но всё починили
-- добавлено в очередь: 2
-- опубликовано: 1, осталось в запасе: 57
+- добавлено в очередь: 0
+- опубликовано: 1, осталось в запасе: 56
 
 ## Что опубликовано
 
-- **Лунная порода опровергла теорию происхождения воды на Земле** (Science Daily, космос) — категория «космос» по очереди
-- картинка: 1920×1080
+- **Выпускница из Канберры добилась успеха в бизнесе благодаря инклюзивной поддержке** (ABC Australia, общество) — категория «общество» по очереди
+- картинка: 768×432
 
 ## Запас по категориям
 
-технологии — 13, медицина — 11, общество — 8, животные — 8, культура — 4, космос — 4, наука — 3, дети — 2, герои — 1, природа — 1, добрые дела — 1, история — 1
+технологии — 13, медицина — 11, животные — 8, общество — 7, культура — 4, космос — 4, наука — 3, дети — 2, герои — 1, природа — 1, добрые дела — 1, история — 1
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -70,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | В Новосибирске после аварии полностью восстановили теплоснабжение | ТАСС | Хорошая новость: последствия аварии устранены, людям вернули тепло. |
-| 7 | In 1930, an 11,000-ton Indianapolis building moved with staff working inside | Times of India | Любопытный исторический факт, вызывает интерес. |
-| 7 | Eleven-year-old becomes Mongolia's top Buddhist leader | BBC | Необычная история, интересное событие в мире культуры и религии. |
-| 6 | How white dwarf magnetism could power alien habitability | Phys.org | Интересное научное предположение о жизни во Вселенной. |
-| 5 | Mine expansion threatens to drown out marine soundscape for whales in Canadian Arctic | Mongabay | Экологическая проблема, но без конкретного позитивного события. |
-| 5 | Australian champion heading to US bronc bucking bonanza | ABC Australia | Спортивное событие, не является выдающимся достижением или историей преодоления. |
-| 5 | Adoption rights campaigner Philomena Lee dies aged 93 | BBC | Некролог, не является хорошей новостью. |
-| 2 | Сиэтл – Филадельфия: смотреть онлайн прямую трансляцию матча, 30 декабря 2026 | Спортс.ру | Рядовой спортивный матч, не подходит под критерии канала. |
-| 2 | Balogun World Cup ban row backfired on USA - Pochettino | BBC Sport | Спортивный скандал, не является хорошей новостью. |
-| 2 | US: F-16 fighter jets collide on tarmac of Arizona airport | Deutsche Welle | Авария военной техники, даже без жертв это не позитивная новость. |
-| 2 | Google says cutting-edge AI code stolen in Christmas hack | BBC | Киберпреступление, негативная новость. |
-| 2 | Якутия проведет восстановительные работы на 16 объектах в Докучаевске в ДНР | ТАСС | Политика и восстановление инфраструктуры в зоне конфликта. |
-| 2 | US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro | Al Jazeera | Криминальная хроника, арест. |
-| 2 | Government eyes foreign asset disclosures of Rs 25k crore | Times of India | Финансовая новость, не является хорошей новостью. |
-| 2 | Ukraine’s drone chief is getting worried about AI use in warfare | The Japan Times | Военная тематика, негатив. |
-| 2 | Чикаго – Бостон – во сколько и где смотреть трансляцию матча, НБА 2026/2027, 31 декаб | Спортс.ру | Рядовой спортивный матч. |
-| 2 | Well-known English cricket figure linked to spiking and sexual assault allegations | BBC Sport | Криминальная хроника, скандал. |
-| 2 | The end of the world? Why some experts are worried - and others aren't | BBC | Кликбейт, спекуляции на страхе. |
-| 2 | Цена Brent опустилась ниже $87 за баррель впервые с 17 декабря | ТАСС | Биржевая сводка, негатив. |
-| 2 | Muslims in German town to lose prayer space after AfD resolution | Al Jazeera | Конфликт на почве религии и политики. |
-| 2 | Sooryavanshi-led Bihar relegated to Plate division after seven consecutive defeats | Times of India | Спортивная статистика, рядовое событие. |
-| 2 | Quiz: Test your knowledge of 2026 in rugby league | BBC Sport | Рекламный контент, викторина. |
-| 2 | Белый дом: удары по Кубе показали, что США никому не позволят себе угрожать | ТАСС | Политика, военная риторика. |
-| 2 | ‘Keeps hope alive’: A year of seeking accountability for US foreign policy | Al Jazeera | Политика, критика внешней политики. |
-| 2 | Pogba urges legends to stop 'killing' Man Utd in media | BBC Sport | Спортивные сплетни, скандал. |
+| 8 | Pope welcomes Chow Chow puppy Max to Vatican | BBC | Милая история с животным, вызывает интерес и радость. |
+| 4 | Delhi government on ‘cloud mine’ over Monday’s rain, experts disagree | Times of India | Нейтральная новость, спор экспертов о причинах погоды. |
+| 4 | Mongolia enthrones boy as Buddhist leader, risking China ire | The Japan Times | Религиозная и политическая новость, неоднозначный контекст. |
+| 3 | Сакраменто – Филадельфия: смотреть онлайн прямую трансляцию матча, 30 декабря 2026 | Спортс.ру | Рядовой спортивный матч, не подходит под критерии хороших новостей. |
+| 3 | Misfiring Bath, a Bristol bolter and restart skullduggery - Prem talking points | BBC Sport | Спортивная аналитика, не является хорошей новостью. |
+| 3 | 'He swore quite loudly': Hans Niemann accuses Magnus Carlsen during blitz game | Times of India | Конфликт между спортсменами, не является хорошей новостью. |
+| 3 | Even as policy challenges mount, the Fed is retreating from transparency | The Japan Times | Экономика, корпоративная политика, отсутствие позитива. |
+| 3 | Konate on Liverpool exit and wanting to become best in the world | BBC Sport | Трансферные новости, не является хорошей новостью. |
+| 3 | Россиянам назвали допустимую порцию холодца | Лента.ру | Советы и рекомендации, не является новостью о событии. |
+| 3 | Sydney Hobart overall winner expected today | ABC Australia | Спортивная статистика, рядовое событие. |
+| 3 | Canadian man gets $50,000 after neighbour drives lawn mower towards him | Times of India | Бытовой конфликт, судебное решение. |
+| 3 | "Самолет" заключил соглашение с банками о санации на 441,5 млрд рублей | ТАСС | Корпоративные финансы, бизнес-новости. |
+| 3 | From dream debut to Vegas heartbreak - Lindblad's first F1 season | BBC Sport | Спортивные итоги сезона, не является хорошей новостью. |
+| 3 | Россиян призвали выйти на работу 2 января | Лента.ру | Рабочий график, не является хорошей новостью. |
+| 3 | Why some husbands feel uncomfortable discussing money and spending with wives | Times of India | Психологическая заметка, не является новостью. |
+| 2 | Лавров оценил обещания Европы о помощи Украине | Лента.ру | Политика, международные отношения. |
+| 2 | Cuba backlash puts distance between US and European allies | BBC | Политика, международные отношения. |
+| 2 | Prosecutor casts doubts on Elizabeth Holmes's fraud appeal | ABC Australia | Уголовное дело, скандал. |
+| 2 | Трамп и Рубио не уточнили, с кем из представителей Кубы США ведут переговоры | ТАСС | Политика, дипломатия. |
+| 2 | В Севастополе сбили 15 БПЛА | ТАСС | Военная тематика. |
+| 2 | Bangladesh lashes out at India over ex-leader’s return bid | The Japan Times | Политика, международный конфликт. |
+| 2 | Australian rules player Impey dies in boat accident | BBC Sport | Трагедия, гибель человека. |
+| 2 | Российский город подвергся атаке БПЛА | Лента.ру | Военная тематика. |
+| 2 | Democrats push war powers measure after Trump's strikes on Cuba | BBC | Политика, военная тематика. |
+| 2 | Президент Мулино напомнил Трампу, кому принадлежит Панамский канал | ТАСС | Политика, международные отношения. |
 
 </details>
 
@@ -102,30 +99,30 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Times of India | 46 | 961 | 191 | 16 |
-| ТАСС | 100 | 1190 | 133 | 30 |
+| Times of India | 46 | 965 | 191 | 16 |
+| ТАСС | 100 | 1194 | 133 | 30 |
 | Hi-Tech Mail | 50 | 351 | 77 | 30 |
-| Спортс.ру | 20 | 958 | 34 | 22 |
-| ABC Australia | 25 | 296 | 31 | 20 |
-| BBC Sport | 37 | 607 | 30 | 12 |
+| Спортс.ру | 20 | 959 | 34 | 22 |
+| ABC Australia | 25 | 298 | 31 | 21 |
+| BBC Sport | 37 | 611 | 30 | 12 |
 | Medical Xpress | 30 | 66 | 26 | 11 |
-| Good News Network | 8 | 30 | 23 | 23 |
+| Good News Network | 7 | 30 | 23 | 23 |
 | Phys.org | 30 | 119 | 22 | 12 |
-| Лента.ру | — | 1052 | 18 | 16 |
+| Лента.ру | 200 | 1056 | 18 | 16 |
 | Science Daily | 7 | 25 | 17 | 13 |
 | Naked Science | 12 | 47 | 16 | 13 |
-| Africanews | 35 | 83 | 15 | 8 |
+| Africanews | 34 | 83 | 15 | 8 |
 | BBC Наука | 8 | 34 | 13 | 8 |
 | Mongabay | 26 | 45 | 12 | 11 |
 | France 24 | 24 | 130 | 11 | 4 |
 | Al Jazeera | 25 | 391 | 10 | 5 |
-| Space.com | 8 | 32 | 9 | 5 |
+| Space.com | 7 | 32 | 9 | 5 |
 | My Modern Met | 10 | 20 | 9 | 9 |
-| The Japan Times | 30 | 192 | 7 | 1 |
+| BBC | 22 | 110 | 7 | 2 |
+| The Japan Times | 30 | 195 | 7 | 1 |
 | Science Daily Здоровье | 5 | 10 | 7 | 6 |
-| BBC | 21 | 107 | 6 | 2 |
 | N+1 | 10 | 38 | 5 | 3 |
-| CBC | 16 | 26 | 3 | 0 |
+| CBC | 14 | 26 | 3 | 0 |
 | Такие дела | 1 | 3 | 2 | 0 |
 | NASA | 7 | 15 | 2 | 1 |
 | Smithsonian | 5 | 6 | 2 | 0 |
@@ -141,9 +138,3 @@
 | Colossal | 2 | 8 | 0 | 0 |
 
 </details>
-
-## Ленты, которые не ответили
-
-Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.
-
-- Лента.ру (ConnectTimeout)
