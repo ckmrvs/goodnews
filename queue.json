@@ -822,35 +822,6 @@
   "edition": 2
  },
  {
-  "id": "news717257581",
-  "title": "Blood stem cell discovery offers new insights into childhood blood diseases",
-  "title_ru": "Открытие в биологии стволовых клеток поможет лечить болезни крови у детей",
-  "post": "Ученые из Сан-Диего обнаружили ключевые различия в биологии стволовых клеток крови, которые формируются еще до рождения ребенка. Это открытие поможет лучше понять причины возникновения тяжелых заболеваний крови у детей и найти новые способы их лечения.",
-  "summary": "Some of the most devastating childhood blood diseases begin before a child is even born. Now, researchers at the University of California San Diego and Rady Children's Hospital San Diego have uncovered fundamental differences in the biology of developing blood stem cells that could help explain why these cells are particularly vulnerable to disease.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2025/blood.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-blood-stem-cell-discovery-insights.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 9.0,
-  "fingerprint": "19d4798058736898",
-  "roots": [
-   "биол",
-   "боле",
-   "дете",
-   "клет",
-   "кров",
-   "лечи",
-   "откр",
-   "помо",
-   "ство"
-  ],
-  "queued_at": "2026-12-29T16:01:50+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
   "id": "1412a1e598bef3e010d3a063ba0b4ac2",
   "title": "В ChatGPT теперь можно создавать iOS-приложения прямо с iPhone",
   "title_ru": "В ChatGPT появилась функция создания приложений для iOS",
