@@ -1324,30 +1324,6 @@
   "edition": 2
  },
  {
-  "id": "https://lenta.ru/news/2026/12/30/rossiyskiy-shkolnik-podtyanulsya-na-turnike-8-5-tysyachi-raz-i-ustanovil-rekord/",
-  "title": "Российский школьник подтянулся на турнике 8,5 тысячи раз и установил рекорд",
-  "title_ru": "Российский школьник подтянулся на турнике 8,5 тысячи раз",
-  "post": "Юный спортсмен установил новый рекорд, выполнив упражнение такое количество раз подряд. Достижение стало результатом длительных тренировок.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/29/20/20261229204518809/pic_5b16803606ce56aafbbd9f3f9c0649d6.jpg",
-  "link": "https://lenta.ru/news/2026/12/30/rossiyskiy-shkolnik-podtyanulsya-na-turnike-8-5-tysyachi-raz-i-ustanovil-rekord/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "дети",
-  "score": 9.0,
-  "fingerprint": "1522b7e76f2fd831",
-  "roots": [
-   "подт",
-   "турн",
-   "тыся",
-   "школ"
-  ],
-  "queued_at": "2026-12-30T05:46:16+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
   "id": "https://news.mongabay.com/?p=340561",
   "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off Canada",
   "title_ru": "У берегов Канады нашли миллионы яиц глубоководных скатов",
