@@ -1348,31 +1348,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=245577",
-  "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
-  "title_ru": "В Саудовскую Аравию вернули редких каракалов",
-  "post": "Двух особей выпустили в заповедник на северо-западе страны, где этот вид не видели с 90-х годов. Это первые хищники, возвращенные в дикую природу в рамках программы ReWild Arabia по восстановлению 23 видов животных.",
-  "summary": "Conservationists have returned two Arabian caracals to a reserve in Saudi Arabia, a species not recorded in the country’s northwest since the 90s. The medium-sized wild cat is also the first predator brought back under the country’s ReWild Arabia program which seeks to restore healthy populations of 23 large wild animals on a landscape scale […] The post ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "животные",
-  "score": 8.0,
-  "fingerprint": "95a41bee05ddb2b6",
-  "roots": [
-   "арав",
-   "верн",
-   "кара",
-   "редк",
-   "сауд"
-  ],
-  "queued_at": "2026-12-30T17:32:24+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
   "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
   "title_ru": "Листья клубники могут помочь в борьбе с болезнью Паркинсона",
@@ -1499,6 +1474,30 @@
   "queued_at": "2026-12-30T20:01:48+00:00",
   "checked": true,
   "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/an-oklahoma-school-secretary-served-students-for-38-years-before-facing-a-condemned-home-built-by-her-father-local-police-officers-businesses-and-volunteers-built-her-a-new-house-at-no-cost-in-just-33-days/articleshow/137159780.cms",
+  "title": "Oklahoma school secretary served 38 years; community builds her home in 33 days",
+  "title_ru": "Волонтеры построили дом для школьного секретаря",
+  "post": "После 38 лет работы в школе дом секретаря Они Мэсси пришел в негодность. Узнав об этом, местные жители, предприниматели и волонтеры объединились и всего за 33 дня построили для нее новый дом, чтобы отблагодарить за многолетний труд.",
+  "summary": "After 38 years as secretary at Pocola Elementary School, Onie Massey had supported generations of students. When her father's deteriorating home was condemned, police officers planned repairs but soon realized it could not be saved. Local businesses and volunteers built Massey a new home in 33 days, donating labor and materials. They preserved her father's front door and restored her old swing.",
+  "image": "https://static.toiimg.com/photo/msid-137159992,imgsize-68892.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/an-oklahoma-school-secretary-served-students-for-38-years-before-facing-a-condemned-home-built-by-her-father-local-police-officers-businesses-and-volunteers-built-her-a-new-house-at-no-cost-in-just-33-days/articleshow/137159780.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "добрые дела",
+  "score": 10.0,
+  "fingerprint": "cf3bb72e342bb95d",
+  "roots": [
+   "воло",
+   "пост",
+   "секр",
+   "школ"
+  ],
+  "queued_at": "2026-12-30T20:31:34+00:00",
+  "checked": true,
+  "joy": 10,
   "edition": 2
  }
 ]
