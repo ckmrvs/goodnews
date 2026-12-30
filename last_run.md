@@ -1,22 +1,23 @@
-# Последний запуск — 30.12.2026 04:01 МСК
+# Последний запуск — 30.12.2026 04:33 МСК
 
-- собрано свежих новостей: 844
-- отсеяно: уже видели — 586, стоп-слово — 1, дубль — 20
-- дошло до оценки: 237
+- собрано свежих новостей: 646
+- отсеяно: уже видели — 521, стоп-слово — 4, дубль — 14
+- дошло до оценки: 107
 - модель: gemini-3.1-flash-lite, оценено 25
+- переписано неудачных текстов: 2 из 2
 - не прошло проверку настроения: 1
-  - В Новосибирске восстановили отопление в тысячах квартир (5) — была авария на теплосети, но всё починили
+  - В Кировском районе Новосибирска устранили последствия коммунальной аварии (5) — произошла коммунальная авария, но всё починили
 - добавлено в очередь: 2
-- опубликовано: 1, осталось в запасе: 58
+- опубликовано: 1, осталось в запасе: 57
 
 ## Что опубликовано
 
-- **Мирра Андреева красиво поздравила Соболенко после победы в финале** (Спортс.ру, спорт) — категория «спорт» по очереди
-- картинка: 1200×630
+- **Лунная порода опровергла теорию происхождения воды на Земле** (Science Daily, космос) — категория «космос» по очереди
+- картинка: 1920×1080
 
 ## Запас по категориям
 
-технологии — 13, медицина — 11, общество — 8, животные — 8, космос — 5, культура — 4, наука — 3, дети — 2, герои — 1, природа — 1, добрые дела — 1, история — 1
+технологии — 13, медицина — 11, общество — 8, животные — 8, культура — 4, космос — 4, наука — 3, дети — 2, герои — 1, природа — 1, добрые дела — 1, история — 1
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -55,7 +56,7 @@
 | 8 | В Китае обнаружили редкую белую панду | животные | Smithsonian |
 | 8 | В Тихом океане нашли подводную гору выше Бурдж-Халифы | природа | Hi-Tech Mail |
 | 8 | ИИ-дроны помогли найти древние наскальные рисунки | технологии | ABC Australia |
-| 8 | Ученые выяснили, как светились глаза древней статуи ангела | история | Times of India |
+| 8 | Как в 1930 году переместили огромное здание вместе с людьми | история | Times of India |
 | 7 | В Праге прошел традиционный зимний заплыв | общество | France 24 |
 | 7 | В Мурманске запустили первую в России платформу для мониторинга северного сияния | наука | ТАСС |
 | 7 | Создан новый биогель для печати живых тканей | медицина | Phys.org |
@@ -69,31 +70,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | 1,200-year-old Yorkshire angel's glass eyes may have glowed in candlelight | Times of India | Интересная историческая находка. |
-| 7 | В Новосибирске вернули тепло 3,7 тыс. человек в многоквартирных домах | ТАСС | Хорошая новость: коммунальная авария устранена, люди снова с теплом. |
-| 6 | Сбер и НСПК провели первую оплату по биометрии с подтверждением возраста | Hi-Tech Mail | Технологическая новость, внедрение удобного сервиса. |
-| 5 | В Якутии в 2027 году расширят обучение основам ИИ среди жителей | ТАСС | Нейтральная новость о планах по обучению, нет свершившегося события. |
-| 4 | Canadian family's island access dispute turns on a deed from 1952 | Times of India | Бытовой спор, не является хорошей новостью. |
-| 3 | Актер подал в суд на Rockstar Games из-за сходства с героем GTA 6 | Hi-Tech Mail | Судебный скандал. |
-| 3 | Psychology: How comparing children's achievements can fuel sibling resentment | Times of India | Психологический совет, не является новостью. |
-| 3 | Дешевый доступ к Claude может обернуться продажей переписок для обучения ИИ | Hi-Tech Mail | Предупреждение о мошенниках. |
-| 3 | Россиян успокоили насчет переводов между родственниками | Лента.ру | Разъяснение, не является новостью. |
-| 3 | Google says hacker stole code of two Gemini AI models in data breach | The Japan Times | Криминальная хроника в сфере ИИ. |
-| 2 | Торонто – Вашингтон – во сколько и где смотреть трансляцию матча, НБА 2026/2027, 31 д | Спортс.ру | Спортивная трансляция, не является новостью. |
-| 2 | Why did clubs fail to vote through youth football changes in 2026? | BBC Sport | Административный вопрос, не является хорошей новостью. |
-| 2 | U.S. faces broad criticism over Cuba at U.N., leaving Trump isolated | The Japan Times | Политика и международные конфликты. |
-| 2 | Russian missile attack hits Kyiv hours before New Year ceasefire | France 24 | Военные действия, негатив. |
-| 2 | What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba? | Al Jazeera | Политика и военная стратегия. |
-| 2 | В США назвали неожиданный итог атаки на Кубу | Лента.ру | Политика и военные действия. |
-| 2 | Оклахома-Сити – Милуоки: смотреть онлайн прямую трансляцию матча, 30 декабря 2026 | Спортс.ру | Спортивная трансляция. |
-| 2 | Aluko likely to lead Ipswich in next two games | BBC Sport | Рядовая новость о тренерском составе. |
-| 2 | Poland warns of Russian attempts to divide NATO over airspace incursions | The Japan Times | Политика и международная напряженность. |
-| 2 | Iran warns Seoul over expanding naval operations near Strait of Hormuz | Al Jazeera | Политика и военные угрозы. |
-| 2 | Лавров предупредил об ответе России на операцию США | Лента.ру | Политика и угрозы. |
-| 2 | Fleming 'learning a lot' from 'different' Brook | BBC Sport | Спортивная аналитика. |
-| 2 | China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon say | The Japan Times | Военная аналитика. |
-| 2 | Атаку БПЛА отражают в Новороссийске | ТАСС | Военная тема. |
-| 2 | 'Mistake to stay quiet' - Fofana apologises to Chelsea fans | BBC Sport | Спортивный скандал. |
+| 8 | В Новосибирске после аварии полностью восстановили теплоснабжение | ТАСС | Хорошая новость: последствия аварии устранены, людям вернули тепло. |
+| 7 | In 1930, an 11,000-ton Indianapolis building moved with staff working inside | Times of India | Любопытный исторический факт, вызывает интерес. |
+| 7 | Eleven-year-old becomes Mongolia's top Buddhist leader | BBC | Необычная история, интересное событие в мире культуры и религии. |
+| 6 | How white dwarf magnetism could power alien habitability | Phys.org | Интересное научное предположение о жизни во Вселенной. |
+| 5 | Mine expansion threatens to drown out marine soundscape for whales in Canadian Arctic | Mongabay | Экологическая проблема, но без конкретного позитивного события. |
+| 5 | Australian champion heading to US bronc bucking bonanza | ABC Australia | Спортивное событие, не является выдающимся достижением или историей преодоления. |
+| 5 | Adoption rights campaigner Philomena Lee dies aged 93 | BBC | Некролог, не является хорошей новостью. |
+| 2 | Сиэтл – Филадельфия: смотреть онлайн прямую трансляцию матча, 30 декабря 2026 | Спортс.ру | Рядовой спортивный матч, не подходит под критерии канала. |
+| 2 | Balogun World Cup ban row backfired on USA - Pochettino | BBC Sport | Спортивный скандал, не является хорошей новостью. |
+| 2 | US: F-16 fighter jets collide on tarmac of Arizona airport | Deutsche Welle | Авария военной техники, даже без жертв это не позитивная новость. |
+| 2 | Google says cutting-edge AI code stolen in Christmas hack | BBC | Киберпреступление, негативная новость. |
+| 2 | Якутия проведет восстановительные работы на 16 объектах в Докучаевске в ДНР | ТАСС | Политика и восстановление инфраструктуры в зоне конфликта. |
+| 2 | US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro | Al Jazeera | Криминальная хроника, арест. |
+| 2 | Government eyes foreign asset disclosures of Rs 25k crore | Times of India | Финансовая новость, не является хорошей новостью. |
+| 2 | Ukraine’s drone chief is getting worried about AI use in warfare | The Japan Times | Военная тематика, негатив. |
+| 2 | Чикаго – Бостон – во сколько и где смотреть трансляцию матча, НБА 2026/2027, 31 декаб | Спортс.ру | Рядовой спортивный матч. |
+| 2 | Well-known English cricket figure linked to spiking and sexual assault allegations | BBC Sport | Криминальная хроника, скандал. |
+| 2 | The end of the world? Why some experts are worried - and others aren't | BBC | Кликбейт, спекуляции на страхе. |
+| 2 | Цена Brent опустилась ниже $87 за баррель впервые с 17 декабря | ТАСС | Биржевая сводка, негатив. |
+| 2 | Muslims in German town to lose prayer space after AfD resolution | Al Jazeera | Конфликт на почве религии и политики. |
+| 2 | Sooryavanshi-led Bihar relegated to Plate division after seven consecutive defeats | Times of India | Спортивная статистика, рядовое событие. |
+| 2 | Quiz: Test your knowledge of 2026 in rugby league | BBC Sport | Рекламный контент, викторина. |
+| 2 | Белый дом: удары по Кубе показали, что США никому не позволят себе угрожать | ТАСС | Политика, военная риторика. |
+| 2 | ‘Keeps hope alive’: A year of seeking accountability for US foreign policy | Al Jazeera | Политика, критика внешней политики. |
+| 2 | Pogba urges legends to stop 'killing' Man Utd in media | BBC Sport | Спортивные сплетни, скандал. |
 
 </details>
 
@@ -101,36 +102,36 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Times of India | 47 | 958 | 190 | 16 |
-| ТАСС | 100 | 1186 | 132 | 30 |
+| Times of India | 46 | 961 | 191 | 16 |
+| ТАСС | 100 | 1190 | 133 | 30 |
 | Hi-Tech Mail | 50 | 351 | 77 | 30 |
-| Спортс.ру | 20 | 956 | 34 | 22 |
-| ABC Australia | 25 | 295 | 31 | 20 |
-| BBC Sport | 37 | 603 | 30 | 12 |
+| Спортс.ру | 20 | 958 | 34 | 22 |
+| ABC Australia | 25 | 296 | 31 | 20 |
+| BBC Sport | 37 | 607 | 30 | 12 |
 | Medical Xpress | 30 | 66 | 26 | 11 |
-| Good News Network | 9 | 30 | 23 | 23 |
-| Phys.org | 30 | 118 | 22 | 12 |
-| Лента.ру | 200 | 1052 | 18 | 16 |
-| Science Daily | 7 | 25 | 17 | 12 |
+| Good News Network | 8 | 30 | 23 | 23 |
+| Phys.org | 30 | 119 | 22 | 12 |
+| Лента.ру | — | 1052 | 18 | 16 |
+| Science Daily | 7 | 25 | 17 | 13 |
 | Naked Science | 12 | 47 | 16 | 13 |
 | Africanews | 35 | 83 | 15 | 8 |
 | BBC Наука | 8 | 34 | 13 | 8 |
-| Mongabay | 25 | 44 | 12 | 11 |
+| Mongabay | 26 | 45 | 12 | 11 |
 | France 24 | 24 | 130 | 11 | 4 |
-| Al Jazeera | 25 | 388 | 10 | 5 |
+| Al Jazeera | 25 | 391 | 10 | 5 |
 | Space.com | 8 | 32 | 9 | 5 |
 | My Modern Met | 10 | 20 | 9 | 9 |
-| The Japan Times | 30 | 191 | 7 | 1 |
+| The Japan Times | 30 | 192 | 7 | 1 |
 | Science Daily Здоровье | 5 | 10 | 7 | 6 |
+| BBC | 21 | 107 | 6 | 2 |
 | N+1 | 10 | 38 | 5 | 3 |
-| BBC | 19 | 103 | 5 | 2 |
 | CBC | 16 | 26 | 3 | 0 |
 | Такие дела | 1 | 3 | 2 | 0 |
 | NASA | 7 | 15 | 2 | 1 |
 | Smithsonian | 5 | 6 | 2 | 0 |
 | Reasons to be Cheerful | 1 | 2 | 1 | 1 |
 | The Verge | 10 | 34 | 1 | 1 |
-| Deutsche Welle | 20 | 100 | 0 | 0 |
+| Deutsche Welle | 21 | 101 | 0 | 0 |
 | ESA | 2 | 7 | 0 | 0 |
 | Good News Network Земля | 1 | 0 | 0 | 0 |
 | Good News Network Животные | 2 | 0 | 0 | 0 |
@@ -140,3 +141,9 @@
 | Colossal | 2 | 8 | 0 | 0 |
 
 </details>
+
+## Ленты, которые не ответили
+
+Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.
+
+- Лента.ру (ConnectTimeout)
