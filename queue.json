@@ -1,30 +1,5 @@
 [
  {
-  "id": "0ea78f90-01da-11f2-b69b-798f8cc17373",
-  "title": "Prague: Swimmers brave chilly Czech river for a traditional race",
-  "title_ru": "В Праге прошел традиционный зимний заплыв",
-  "post": "В Праге прошла 80-я ежегодная заплыв-гонка по реке Влтаве. В ледяной воде приняли участие 311 человек, включая профессиональных оперных певцов.",
-  "summary": "Hundreds of people braved the chilly waters of Prague’s Vltava River on Saturday for an annual post-Christmas swimming race, marking its 80th edition. A total of 311 competitors, including 208 men and 103 women, took part, with some returning year after year. Among them was opera singer Richard Haan, who has been participating for more than four decades. Locksmith Matej Kozubek took first place in the 750-metre race, describing the event as a warm-up for the Ice Swimming World Championships.",
-  "image": "https://s.france24.com/media/display/0991b418-01da-11f2-8095-dda51d11c6f2/w:1024/p:16x9/EN-20261227-101237-101353-CS.jpg",
-  "link": "https://www.france24.com/en/prague-swimmers-brave-chilly-czech-river-for-a-traditional-race",
-  "source": "France 24",
-  "lang": "en",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "a9b27b4bae2299ce",
-  "roots": [
-   "запл",
-   "зимн",
-   "праг",
-   "прош",
-   "трад"
-  ],
-  "queued_at": "2026-12-27T10:32:18+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/obschestvo/28457471",
   "title": "В Оренбуржье ветеран ВОВ Евгения Трушечкина отмечает столетие",
   "title_ru": "Ветеран войны из Оренбуржья отметила 100-летие",
@@ -231,33 +206,6 @@
   "queued_at": "2026-12-29T03:16:21+00:00",
   "checked": true,
   "joy": 10,
-  "edition": 2
- },
- {
-  "id": "https://tass.ru/obschestvo/28452097",
-  "title": "Музыка, блог, 3D-печать, и все бесплатно: как работают мультиформатные пространства Москвы",
-  "title_ru": "В Москве открыли бесплатные пространства для творчества и обучения молодежи",
-  "post": "В московских молодежных центрах открыли бесплатный доступ к профессиональному оборудованию. Теперь любой желающий может записать трек, освоить 3D-печать, создать дизайн одежды или запустить собственный блог под руководством наставников.",
-  "summary": "Записать собственную песню, поставить танец, напечатать необычную 3D-фигурку, создать дизайн одежды или запустить блог — все это можно сделать бесплатно в мультиформатных пространствах \"Молодежи Москвы\". Здесь молодые люди получают доступ к профессиональному оборудованию, посещают мастер-классы, пробуют себя в новых направлениях и находят единомышленников. Какие студии работают на городских площадках и чем они интересны молодежи — в материале ТАСС",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28452097",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "986c86902e00e716",
-  "roots": [
-   "бесп",
-   "моло",
-   "моск",
-   "обуч",
-   "откр",
-   "прос",
-   "твор"
-  ],
-  "queued_at": "2026-12-29T04:46:20+00:00",
-  "checked": true,
-  "joy": 8,
   "edition": 2
  },
  {
@@ -1391,6 +1339,29 @@
   "queued_at": "2026-12-30T10:32:24+00:00",
   "checked": true,
   "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "news717831481",
+  "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+  "title_ru": "В Аризоне заметили ягуара",
+  "post": "Ягуар забрел в Аризону из Мексики, что дает надежду на возвращение этих хищников в дикую природу США. Специалисты отмечают, что это важный знак для восстановления популяции вида в регионе.",
+  "summary": "Another jaguar has roamed into southern Arizona from Mexico, an encouraging sign that the cats might eventually be able to reestablish an enduring presence in the U.S. Southwest.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/jaguar-spotted.jpg",
+  "link": "https://phys.org/news/2026-12-jaguar-arizona-species.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "4f476f0461a50d86",
+  "roots": [
+   "ариз",
+   "заме",
+   "ягуа"
+  ],
+  "queued_at": "2026-12-30T11:01:56+00:00",
+  "checked": true,
+  "joy": 8,
   "edition": 2
  }
 ]
