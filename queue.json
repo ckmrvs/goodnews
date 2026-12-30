@@ -1,33 +1,5 @@
 [
  {
-  "id": "https://www.sports.ru/tennis/1117514356-andreeva-sobolenko-potryasayushhie-dlinnye-nogi-prekrasnoe-chuvstvo-st.html",
-  "title": "Андреева – Соболенко: «Потрясающие длинные ноги, прекрасное чувство стиля. Но главное – глаза, они просто невероятные»",
-  "title_ru": "Мирра Андреева красиво поздравила Соболенко после победы в финале",
-  "post": "Мирра Андреева одержала победу над Ариной Соболенко в финале выставочного турнира в Инчхоне. После матча теннисистка произнесла теплую речь, отметив профессионализм и стиль своей соперницы.",
-  "summary": "Мирра Андреева произнесла чемпионскую речь после победы над Ариной Соболенко (6:3, 6:2) в финале выставочного турнира The Six в Инчхоне. «Видимо, пришло время говорить Арине комплименты. Даже не знаю, который уже раз подряд. Хорошая неделя, несколько отличных матчей, замечательная игра. Удачи тебе в следующем сезоне! Потрясающие длинные ноги, прекрасное чувство стиля. Но главное – глаза. Глаза просто невероятные. Поздравляю и твою команду. Не думаю, что скажу вам столько же комплиментов, ведь все заслуживает Арина. Здесь всего два человека из моей команды, моя мама. Хочу поблагодарить за то, что вы здесь. Спасибо, что терпите меня и поддерживаете. Кончита, не знаю, смотришь ли, но привет! Надеюсь, увидимся в Австралии , если ты приедешь. Мне было очень весело, было весело проводить время в Сеуле. Как сказала Арина, довольно грустно уезжать – так что надеюсь, что смогу вернуться, увидеть вас всех и провести еще больше времени в этом прекрасном городе. Большое спасибо! (На корейском) Я вас люблю!»",
-  "image": "",
-  "link": "https://www.sports.ru/tennis/1117514356-andreeva-sobolenko-potryasayushhie-dlinnye-nogi-prekrasnoe-chuvstvo-st.html",
-  "source": "Спортс.ру",
-  "lang": "ru",
-  "category": "спорт",
-  "score": 8.0,
-  "fingerprint": "8116c6bb766cbd3d",
-  "roots": [
-   "андр",
-   "крас",
-   "мирр",
-   "побе",
-   "позд",
-   "посл",
-   "собо",
-   "фина"
-  ],
-  "queued_at": "2026-12-27T08:31:27+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/obschestvo/28457255",
   "title": "В Екатеринбурге четыре пары зарегистрировали брак на льду катка",
   "title_ru": "В Екатеринбурге четыре пары поженились на ледовом катке",
@@ -1442,31 +1414,6 @@
   "edition": 2
  },
  {
-  "id": "https://timesofindia.indiatimes.com/life-style/people/a-woman-from-bihars-bhojpur-took-rs-6-3-lakh-in-phased-loans-to-make-wedding-chariots-says-she-earns-rs-40000-to-rs-45000-in-profit-per-chariot-and-is-now-invited-to-the-2027-republic-day-celebrations/articleshow/137119222.cms",
-  "title": "Bihar woman makes up to Rs 45k profit per chariot; gets Republic Day invite",
-  "title_ru": "Предпринимательница из Бихара приглашена на празднование Дня Республики в Дели",
-  "post": "Химаншу Кумари из округа Бходжпур превратила свой магазин закусок в мастерскую по созданию свадебных повозок. Сейчас ее бизнес приносит до 45 тысяч рупий с каждого заказа, обеспечивая работой семерых местных ремесленников.",
-  "summary": "Himanshu Kumari, from Bihar’s Bhojpur district, turned her snacks shop into a wedding-chariot business. In 2017, she borrowed through Jeevika to buy a chariot for rentals and test demand. She now reportedly earns Rs 40,000–45,000 per chariot, with 20–25 orders yearly. Her workshop employs six to seven artisans, and she is among three local women invited to New Delhi’s 2027 Republic Day celebrations.",
-  "image": "https://static.toiimg.com/photo/msid-137119353,imgsize-138216.cms",
-  "link": "https://timesofindia.indiatimes.com/life-style/people/a-woman-from-bihars-bhojpur-took-rs-6-3-lakh-in-phased-loans-to-make-wedding-chariots-says-she-earns-rs-40000-to-rs-45000-in-profit-per-chariot-and-is-now-invited-to-the-2027-republic-day-celebrations/articleshow/137119222.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "8476e21dcfd285d4",
-  "roots": [
-   "биха",
-   "праз",
-   "пред",
-   "приг",
-   "респ"
-  ],
-  "queued_at": "2026-12-30T00:01:45+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://www.abc.net.au/news/2026-12-30/ai-drones-used-to-conserve-murujuga-rock-art/107523940",
   "title": "Ancient rock art rediscovered with help of AI-equipped drones",
   "title_ru": "ИИ-дроны помогли найти древние наскальные рисунки",
@@ -1513,6 +1460,32 @@
   "queued_at": "2026-12-30T00:01:45+00:00",
   "checked": true,
   "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/science/archaeology/a-1200-year-old-anglo-saxon-angel-once-hidden-inside-a-yorkshire-church-wall-has-glass-eyes-that-look-almost-black-from-afar-and-researchers-say-candlelight-may-have-made-them-glow-and-seem-to-follow-viewers/articleshow/137113608.cms",
+  "title": "1,200-year-old Yorkshire angel's glass eyes may have glowed in candlelight",
+  "title_ru": "Ученые выяснили, как светились глаза древней статуи ангела",
+  "post": "Исследователи изучили средневековую резьбу ангела, созданную около 1200 лет назад. Оказалось, что стеклянные глаза статуи могли эффектно светиться в мерцающем свете свечей, создавая особый визуальный эффект для прихожан.",
+  "summary": "At Holy Trinity Church in Rothwell, researchers have identified what may be glass eyes in an angel carving dating to around 800. The stone was reused in a church wall, concealing the carving as it faced inward. One glass sphere survives; researchers say flickering firelight may have made it seem to move. A 2024 X-ray found lead in the sockets, though the inserts’ date remains unknown.",
+  "image": "https://static.toiimg.com/photo/msid-137113845,imgsize-144704.cms",
+  "link": "https://timesofindia.indiatimes.com/science/archaeology/a-1200-year-old-anglo-saxon-angel-once-hidden-inside-a-yorkshire-church-wall-has-glass-eyes-that-look-almost-black-from-afar-and-researchers-say-candlelight-may-have-made-them-glow-and-seem-to-follow-viewers/articleshow/137113608.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "история",
+  "score": 8.0,
+  "fingerprint": "43a4aab3bdb8ad90",
+  "roots": [
+   "анге",
+   "выяс",
+   "глаз",
+   "древ",
+   "свет",
+   "стат"
+  ],
+  "queued_at": "2026-12-30T01:01:44+00:00",
+  "checked": true,
+  "joy": 8,
   "edition": 2
  }
 ]
