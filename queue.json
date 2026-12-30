@@ -1369,32 +1369,5 @@
   "checked": true,
   "joy": 7,
   "edition": 2
- },
- {
-  "id": "https://www.smithsonianmag.com/smart-news/museum-in-england-revises-archival-records-to-credit-indigenous-collectors-for-animal-specimens-found-in-australia-180990118/",
-  "title": "Museum in England Revises Archival Records to Credit Indigenous Collectors for Animal Specimens Found in Australia",
-  "title_ru": "Музей признал вклад коренных народов в научные коллекции",
-  "post": "Британский музей пересмотрел архивы, чтобы официально указать имена коренных жителей Австралии, которые помогали собирать образцы животных более века назад. Ранее их вклад оставался в тени европейских исследователей.",
-  "summary": "Expeditions that occurred more than a century ago helped supply museums with Australian animal specimens. A new study suggests that European researchers relied extensively on Indigenous expertise",
-  "image": "https://th-thumbnailer.cdn-si-edu.com/-aHsE_XJc-2IwsgHB3q5yKmk8V4=/420x240/filters:focal(523x374:524x375)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a8/b0/a8b07029-7e6d-46e6-afdc-f461e96a7d1a/pigfootedbandicoot.jpg",
-  "link": "https://www.smithsonianmag.com/smart-news/museum-in-england-revises-archival-records-to-credit-indigenous-collectors-for-animal-specimens-found-in-australia-180990118/",
-  "source": "Smithsonian",
-  "lang": "en",
-  "category": "история",
-  "score": 8.0,
-  "fingerprint": "ad7fb831fc5af3cf",
-  "roots": [
-   "вкла",
-   "колл",
-   "коре",
-   "музе",
-   "наро",
-   "науч",
-   "приз"
-  ],
-  "queued_at": "2026-12-30T13:31:56+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
  }
 ]
