@@ -1120,30 +1120,6 @@
   "edition": 2
  },
  {
-  "id": "https://naked-science.ru/?p=1237966",
-  "title": "Физик нашел более 1,3 миллиона новых периодических орбит в задаче трех тел",
-  "title_ru": "Физик рассчитал 1,3 миллиона новых орбит для задачи трех тел",
-  "post": "Милован Шуваков описал траектории движения объектов одинаковой массы под действием гравитации. В 15 тысячах случаев тела следуют друг за другом по одной кривой, что помогает лучше прогнозировать поведение звездных скоплений и планетных систем.",
-  "summary": "Физик Милован Шуваков рассчитал, как три тела одинаковой массы могут двигаться в одной плоскости под действием взаимного притяжения и раз за разом возвращаться в исходное состояние. Более чем в 15 тысячах новых решений все три тела следуют друг за другом по одной и той же кривой, ни разу не сталкиваясь. Новые периодические орбиты помогают лучше понять и предсказывать сложное гравитационное взаимодействие между небесными телами — от астероидов и планетных систем до звездных скоплений.",
-  "image": "https://naked-science.ru/wp-content/uploads/2026/12/three-body-suvakov.webp",
-  "link": "https://naked-science.ru/article/physics/three-body-orbits",
-  "source": "Naked Science",
-  "lang": "ru",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "7add1288d623a87f",
-  "roots": [
-   "зада",
-   "милл",
-   "орби",
-   "физи"
-  ],
-  "queued_at": "2026-12-30T07:17:00+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/nauka/28466673",
   "title": "В России созданы два 100-кубитных квантовых компьютера",
   "title_ru": "В России создали два 100-кубитных квантовых компьютера",
@@ -1390,6 +1366,33 @@
    "след"
   ],
   "queued_at": "2026-12-30T11:31:33+00:00",
+  "checked": true,
+  "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "news717832523",
+  "title": "Indigenous cultural practices shape new approach to heart health",
+  "title_ru": "Культурные традиции и родной язык помогают улучшить здоровье сердца",
+  "post": "Ученые из Гавайского университета выяснили, что изучение родного языка и следование культурным традициям помогают снизить артериальное давление. Такой подход оказался эффективным способом заботы о здоровье сердца в коренных общинах.",
+  "summary": "A University of Hawaiʻi at Mānoa researcher has co-led a study showing positive initial findings on how Indigenous languages, cultural teachings and mindfulness practices can help lower blood pressure and improve heart health in Indigenous communities.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2023/blood-pressure.jpg",
+  "link": "https://medicalxpress.com/news/2026-12-indigenous-cultural-approach-heart-health.html",
+  "source": "Medical Xpress",
+  "lang": "en",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "7db2ab3dbc340972",
+  "roots": [
+   "здор",
+   "куль",
+   "помо",
+   "родн",
+   "серд",
+   "трад",
+   "улуч"
+  ],
+  "queued_at": "2026-12-30T12:01:50+00:00",
   "checked": true,
   "joy": 7,
   "edition": 2
