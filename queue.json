@@ -1396,32 +1396,6 @@
   "edition": 2
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/at-a-new-hampshire-auction-a-1958-rolex-chronograph-that-had-been-sitting-on-its-original-owners-garage-workbench-among-tools-and-car-parts-emerged-as-a-barn-find-the-overlooked-watch-sold-for-29000-after-its-discovery-in-an-estate/articleshow/137134963.cms",
-  "title": "1958 Rolex found among garage tools fetches $29,000 at New Hampshire auction",
-  "title_ru": "Редкие часы Rolex найдены среди инструментов в гараже",
-  "post": "Владелец гаража в Нью-Гэмпшире случайно нашел редкие часы Rolex 1958 года среди старых инструментов. На аукционе винтажный хронограф в отличном состоянии ушел с молотка за 29 тысяч долларов.",
-  "summary": "A 1958 Rolex discovered in its owner’s New Hampshire garage sold for $29,000 at auction. The reference 6234 had remained with its original owner, tucked among tools and car parts, with no subsequent owners recorded. Its cream dial, three registers and working Calibre 72 chronograph drew interest despite a cracked crystal and polished case. The 489-lot sale brought in $1.89 million, a record for Jones and Horan Auctions.",
-  "image": "https://static.toiimg.com/photo/msid-47529300.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/at-a-new-hampshire-auction-a-1958-rolex-chronograph-that-had-been-sitting-on-its-original-owners-garage-workbench-among-tools-and-car-parts-emerged-as-a-barn-find-the-overlooked-watch-sold-for-29000-after-its-discovery-in-an-estate/articleshow/137134963.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "67fc451b3475b948",
-  "roots": [
-   "role",
-   "гара",
-   "инст",
-   "найд",
-   "редк",
-   "сред"
-  ],
-  "queued_at": "2026-12-30T17:01:55+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://mymodernmet.com/?p=866151",
   "title": "Fashion House Reimagines 19th-Century Paintings as Intricately Beaded Works of Wearable Art",
   "title_ru": "Картины XIX века превратили в вышитые бисером наряды",
@@ -1444,6 +1418,81 @@
   "queued_at": "2026-12-30T17:01:55+00:00",
   "checked": true,
   "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245577",
+  "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
+  "title_ru": "В Саудовскую Аравию вернули редких каракалов",
+  "post": "Двух особей выпустили в заповедник на северо-западе страны, где этот вид не видели с 90-х годов. Это первые хищники, возвращенные в дикую природу в рамках программы ReWild Arabia по восстановлению 23 видов животных.",
+  "summary": "Conservationists have returned two Arabian caracals to a reserve in Saudi Arabia, a species not recorded in the country’s northwest since the 90s. The medium-sized wild cat is also the first predator brought back under the country’s ReWild Arabia program which seeks to restore healthy populations of 23 large wild animals on a landscape scale […] The post ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "95a41bee05ddb2b6",
+  "roots": [
+   "арав",
+   "верн",
+   "кара",
+   "редк",
+   "сауд"
+  ],
+  "queued_at": "2026-12-30T17:32:24+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+  "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+  "title_ru": "Листья клубники могут помочь в борьбе с болезнью Паркинсона",
+  "post": "Ученые выяснили, что экстракт листьев клубники содержит антиоксиданты, способные защищать клетки мозга. В экспериментах на мышах это вещество помогло уменьшить повреждение нервных тканей и улучшить двигательные функции при симптомах болезни Паркинсона.",
+  "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+  "source": "Science Daily",
+  "lang": "en",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "546a6720e4380113",
+  "roots": [
+   "боле",
+   "борь",
+   "клуб",
+   "лист",
+   "могу",
+   "парк",
+   "помо"
+  ],
+  "queued_at": "2026-12-30T17:32:24+00:00",
+  "checked": true,
+  "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://tass.ru/ekonomika/28468621",
+  "title": "Россия направила в ЦАР 264 тонны продовольственной помощи",
+  "title_ru": "Россия отправила гуманитарную помощь в ЦАР",
+  "post": "Россия направила в Центральноафриканскую Республику более 260 тонн продовольствия. Партия гуманитарного груза включает горох, который поможет обеспечить питанием нуждающихся жителей региона.",
+  "summary": "Речь идет о партии колотого желтого гороха",
+  "image": "",
+  "link": "https://tass.ru/ekonomika/28468621",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "добрые дела",
+  "score": 8.0,
+  "fingerprint": "a8e16f0744b7e8c8",
+  "roots": [
+   "гума",
+   "отпр",
+   "помо"
+  ],
+  "queued_at": "2026-12-30T17:32:24+00:00",
+  "checked": true,
+  "joy": 8,
   "edition": 2
  }
 ]
