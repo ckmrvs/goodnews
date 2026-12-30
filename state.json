@@ -1,10 +1,5 @@
 {
  "seen_ids": [
-  "https://www.aljazeera.com/?t=1798122492",
-  "https://www.sports.ru/boxing/1117495060-dzho-rogan-czarukyana-ne-dolzhny-byli-nakazyvat-za-otkaz-ot-poedinka-p.html",
-  "https://www.bbc.co.uk/sport/football/articles/cwx22l76rg43o#13",
-  "https://www.bbc.co.uk/news/articles/cr200g58l81yo#2",
-  "https://www.goodnewsnetwork.org/?p=245234",
   "https://naked-science.ru/?p=1236855",
   "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf",
   "50df713a8ae8aef268738fe293384da0",
@@ -7999,7 +7994,12 @@
   "https://timesofindia.indiatimes.com/world/us/chicago-issued-more-than-22000-checks-worth-over-11-million-that-went-uncashed-between-1998-and-2018-two-recipients-sued-to-make-the-city-hand-the-money-to-the-state-but-appeal-judges-have-rejected-their-case/articleshow/137127697.cms",
   "https://tass.ru/ekonomika/28468133",
   "https://lenta.ru/news/2026/12/30/u-neymara-rodilsya-pyatyy-rebenok/",
-  "https://www.aljazeera.com/?t=1798635394"
+  "https://www.aljazeera.com/?t=1798635394",
+  "https://tass.ru/sport/28468277",
+  "https://tass.ru/politika/28468209",
+  "https://lenta.ru/news/2026/12/30/long-moschnyy-vzryv-progremel-vozle-tsentra-yadernoy-bezopasnosti-v-kieve-obrushilos-zdanie-pod-zavalami-mogut-nahoditsya-lyudi-video/",
+  "https://timesofindia.indiatimes.com/city/delhi/late-night-movie-two-loud-noises-and-no-cctv-footage-what-happened-before-jnu-students-mysterious-death-in-hostel/articleshow/137172764.cms",
+  "https://www.sports.ru/football/1117531308-barsa-i-real-vyrazili-soboleznovaniya-v-svyazi-so-smertyu-vratarya-san.html"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -8626,18 +8626,10 @@
   "fa59e4c13ea18361",
   "ad7fb831fc5af3cf",
   "721564e9295e23ff",
-  "5bd6d2fb9d2a8020"
+  "5bd6d2fb9d2a8020",
+  "220f0052dbdda07e"
  ],
  "published": [
-  {
-   "title": "У саранчи обнаружили органы обоняния на ногах",
-   "link": "https://naked-science.ru/article/biology/obonyanie-saranchi",
-   "score": 8.0,
-   "category": "наука",
-   "at": "2026-12-19T18:02:32+00:00",
-   "post": "Немецкие биологи выяснили, что саранча может чувствовать запахи не только усиками, но и лапками. На ногах насекомых обнаружили специальные рецепторы, которые помогают им воспринимать окружающий мир.",
-   "message_id": 130
-  },
   {
    "title": "Подростки из Нью-Йорка спасли 8 тонн продуктов для нуждающихся семей",
    "link": "https://timesofindia.indiatimes.com/world/us/meet-17-year-old-edwin-chen-who-saw-edible-food-going-to-waste-while-new-york-families-struggled-to-buy-groceries-he-co-founded-a-project-that-has-rescued-over-18000-pounds-and-now-reaches-over-900-families-monthly/articleshow/136859172.cms",
@@ -13502,16 +13494,19 @@
    "category": "природа",
    "message_id": 629,
    "at": "2026-12-30T15:01:55+00:00"
+  },
+  {
+   "title": "Гольфист с ампутацией вошел в сборную Англии",
+   "post": "Майк Браун, потерявший конечность во время службы в армии, нашел спасение в гольфе. Спорт помог ему не только справиться с тяжелой травмой, но и добиться профессиональных высот — теперь он выступает за сборную Англии.",
+   "link": "https://www.bbc.co.uk/sport/golf/articles/ckqx5n7epne9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "score": 9.0,
+   "category": "спорт",
+   "message_id": 630,
+   "at": "2026-12-30T16:01:46+00:00"
   }
  ],
  "published_roots": [
-  [
-   "лаза",
-   "пере",
-   "чемп",
-   "четв",
-   "юнио"
-  ],
   [
    "гала",
    "млеч",
@@ -17390,9 +17385,16 @@
    "редк",
    "спас",
    "сред"
+  ],
+  [
+   "ампу",
+   "англ",
+   "воше",
+   "голь",
+   "сбор"
   ]
  ],
- "last_category": "природа",
+ "last_category": "спорт",
  "served": {
   "Smithsonian": "2026-12-30T13:31:56+00:00",
   "My Modern Met": "2026-12-30T15:01:43+00:00",
@@ -18229,7 +18231,8 @@
    },
    "BBC Sport": {
     "seen": 59,
-    "good": 2
+    "good": 2,
+    "posted": 1
    },
    "Спортс.ру": {
     "seen": 80,
