@@ -1290,32 +1290,6 @@
   "edition": 2
  },
  {
-  "id": "https://lenta.ru/news/2026/12/30/detenysha-koyota-spasli-ot-tysyach-vpivshihsya-v-nego-igolok-kaktusa/",
-  "title": "Детеныша койота спасли от тысяч впившихся в него иголок кактуса",
-  "title_ru": "Спасатели помогли детенышу койота, пострадавшему от кактуса",
-  "post": "Маленький койот попал в неприятности, наткнувшись на кактус, и получил тысячи колючек. К счастью, его вовремя заметили и помогли избавиться от иголок, чтобы малыш мог вернуться к нормальной жизни.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/29/11/20261229112340045/pic_e947c4e768f0fe53024221504809e54e.jpg",
-  "link": "https://lenta.ru/news/2026/12/30/detenysha-koyota-spasli-ot-tysyach-vpivshihsya-v-nego-igolok-kaktusa/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "животные",
-  "score": 9.0,
-  "fingerprint": "c8b50e6a2e91f87e",
-  "roots": [
-   "дете",
-   "какт",
-   "койо",
-   "помо",
-   "пост",
-   "спас"
-  ],
-  "queued_at": "2026-12-30T11:31:33+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
   "id": "https://naked-science.ru/?p=1237977",
   "title": "Астрономы нашли новые свидетельства того, что один и тот же гамма-всплеск достиг Земли дважды",
   "title_ru": "Астрономы нашли следы одного гамма-всплеска, дошедшего до Земли дважды",
@@ -1367,6 +1341,57 @@
    "улуч"
   ],
   "queued_at": "2026-12-30T12:01:50+00:00",
+  "checked": true,
+  "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245574",
+  "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
+  "title_ru": "Заброшенный туалет стал пунктом сбора еды для нуждающихся",
+  "post": "Старый портативный туалет в штате Миссури стал символом местной благотворительности. За 10 лет необычный пункт сбора продуктов, который местные жители называют Волшебным горшком, помог собрать более 5 тонн еды для нуждающихся соседей.",
+  "summary": "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that’s collected more than 5 tons of groceries for people in need. Known as the Magic Potty, the attraction is celebrating its 10th season in December 2026, having grown from a father-daughter decorating project into an elaborate Christmas […] The post Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "добрые дела",
+  "score": 9.0,
+  "fingerprint": "a5e418ad0e1143d2",
+  "roots": [
+   "забр",
+   "нужд",
+   "пунк",
+   "сбор",
+   "туал"
+  ],
+  "queued_at": "2026-12-30T13:01:45+00:00",
+  "checked": true,
+  "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "https://www.dw.com/en/how-pakistani-music-transcends-political-borders/a-80320484?maca=en-rss-en-all-1573-rdf",
+  "title": "How Pakistani music transcends political borders",
+  "title_ru": "Музыка объединяет Индию и Пакистан вопреки политике",
+  "post": "Несмотря на отсутствие дипломатических контактов и спортивных матчей между Индией и Пакистаном, музыка продолжает преодолевать границы. Благодаря стриминговым сервисам пакистанские исполнители находят огромную аудиторию среди индийских слушателей.",
+  "summary": "India and Pakistan have not played a bilateral cricket series in over a decade. Diplomats barely speak, but Pakistani music continues to find audiences across borders, thanks to streaming platforms.",
+  "image": "",
+  "link": "https://www.dw.com/en/how-pakistani-music-transcends-political-borders/a-80320484?maca=en-rss-en-all-1573-rdf",
+  "source": "Deutsche Welle",
+  "lang": "en",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "ab8c4ccc0d3f6d45",
+  "roots": [
+   "вопр",
+   "инди",
+   "музы",
+   "объе",
+   "паки",
+   "поли"
+  ],
+  "queued_at": "2026-12-30T13:01:45+00:00",
   "checked": true,
   "joy": 7,
   "edition": 2

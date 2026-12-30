@@ -1,22 +1,20 @@
-# Последний запуск — 30.12.2026 15:34 МСК
+# Последний запуск — 30.12.2026 16:01 МСК
 
-- собрано свежих новостей: 641
-- отсеяно: уже видели — 476, стоп-слово — 13, дубль — 6
-- дошло до оценки: 146
+- собрано свежих новостей: 804
+- отсеяно: уже видели — 477, стоп-слово — 9, дубль — 19
+- дошло до оценки: 299
 - модель: gemini-3.1-flash-lite, оценено 25
-- убрано повторов: 1
-  - Астронавты успешно заменили насос на МКС = Астронавты МКС вышли в открытый космос в канун Рождества
-- добавлено в очередь: 1
-- опубликовано: 1, осталось в запасе: 54
+- добавлено в очередь: 2
+- опубликовано: 1, осталось в запасе: 55
 
 ## Что опубликовано
 
-- **В Москве помогают бездомным пережить зимние холода** (ТАСС, добрые дела) — категория «добрые дела» по очереди
-- картинка: без картинки (картинки нет)
+- **Спасатели помогли детенышу койота, пострадавшему от кактуса** (Лента.ру, животные) — категория «животные» по очереди
+- картинка: 1280×960
 
 ## Запас по категориям
 
-технологии — 12, животные — 11, медицина — 10, космос — 5, природа — 4, общество — 3, культура — 2, добрые дела — 2, наука — 2, герои — 2, спорт — 1
+технологии — 12, животные — 10, медицина — 10, космос — 5, природа — 4, общество — 3, культура — 3, добрые дела — 3, наука — 2, герои — 2, спорт — 1
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -34,7 +32,7 @@
 | 9 | Джокович помог травмированному ребенку на корте | герои | ТАСС |
 | 9 | В Калифорнии спасли среду обитания редких птиц | природа | Times of India |
 | 9 | Гольфист с ампутацией вошел в сборную Англии | спорт | BBC Sport |
-| 9 | Спасатели помогли детенышу койота, пострадавшему от кактуса | животные | Лента.ру |
+| 9 | Заброшенный туалет стал пунктом сбора еды для нуждающихся | добрые дела | Good News Network |
 | 8 | Анализ крови поможет точнее диагностировать болезнь Альцгеймера | медицина | Medical Xpress |
 | 8 | Новый метод биопечати позволяет создавать мышечную ткань с сосудами | медицина | Medical Xpress |
 | 8 | Прививка от вируса папилломы человека вошла в национальный календарь | медицина | ТАСС |
@@ -69,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | Astronauts successfully replace cooling pump on ISS: NASA | Phys.org | Успешное техническое обслуживание МКС, важная работа в космосе. |
-| 6 | ArtScape makes Seattle street art searchable | Phys.org | Интересная инициатива по оцифровке и сохранению уличного искусства. |
-| 5 | Собянин открыл "мост-парус" через Москву-реку в Мневниковской пойме | ТАСС | Инфраструктурная новость, нейтральная, без выраженного эмоционального окраса. |
-| 5 | Бабкина заявила о полном восстановлении после падения | ТАСС | Личная новость об артистке, нейтральная. |
-| 5 | В России с начала 2026 года открыли 281 месторождение полезных ископаемых | ТАСС | Статистическая новость, нейтральная. |
-| 4 | Arctic plants may fail to keep up with rapid warming | Phys.org | Научная новость о рисках для экосистемы, но подана как предупреждение о проблема |
-| 3 | Highs, lows & controversy - Scottish sport 2026 in pictures | BBC Sport | Обзор спортивных событий, не несет уникальной позитивной ценности для широкой ау |
-| 3 | Мурат Гассиев может провести бой с Фабио Уордли | Спортс.ру | Спортивные слухи и переговоры, не является свершившимся событием. |
-| 3 | England to discuss moving Root and Brook up order | BBC Sport | Рабочие обсуждения в спортивной команде, не является новостью. |
-| 3 | Aaron Rodgers' NFL future: NFC contender emerges as potential landing spot | Times of India | Спортивные слухи о трансферах. |
-| 3 | Связанные одной нитью: ФК «Спартак» и WINLINE представили зимнюю коллекцию одежды | Спортс.ру | Корпоративный анонс одежды, реклама. |
-| 3 | McIlroy eyes Masters history in 2027 before home Ryder Cup | BBC Sport | Спортивные планы на будущее, не является новостью. |
-| 3 | Japan and India take defense ties to the next level | The Japan Times | Политическое сближение стран, не является новостью. |
-| 3 | Montana woman inherited ranch; court orders $320k divorce payout recalculated | Times of India | Судебное разбирательство, частный случай. |
-| 2 | Зимние итоги Ла Лиги от BETBOOM: два крупных выигрыша на матчах «Бетиса» – 16 500 000 | Спортс.ру | Рекламный материал букмекерской конторы, не является новостью для широкой аудито |
-| 2 | New study highlights potential connection between hospital closures and medical debt | Medical Xpress | Негативная новость о проблемах здравоохранения и долгах. |
-| 2 | Manager leads recovery efforts in quake-hit Wakura Onsen | The Japan Times | Последствия стихийного бедствия, фокус на разрушениях. |
-| 2 | ‘Punjab polls will be peaceful and fear-free’: CEC Gyanesh warns against voter intimi | Times of India | Политическая новость, предупреждение о выборах. |
-| 2 | Giant hailstones pelt Argentina during severe storm | Al Jazeera | Последствия стихийного бедствия, разрушения. |
-| 2 | 20 years after Saddam Hussein: Iraq still struggling to find political and economic s | France 24 | Политическая аналитика, негативный контекст. |
-| 2 | The climate news that made a bad year worse | The Japan Times | Экологическая критика, негативная повестка. |
-| 2 | Turkiye says Russian-made S-400 missile systems have left the country | Al Jazeera | Политика и сделки с вооружением. |
-| 2 | As Paraguay River rises, locals ask themselves: Stay or go? | Phys.org | Стихийное бедствие, угроза затопления. |
-| 2 | Россия не сыграет на турнире в Бахрейне в марте из-за регламента ФИФА. Матч против сб | Спортс.ру | Спортивная новость об отмене участия, негатив. |
-| 1 | Cubans 'on alert' as fear of US attacks clouds New Year's Eve preparations | France 24 | Политический конфликт и военные действия. |
+| 9 | Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Communit | Good News Network | Трогательная история о благотворительности, которая длится 10 лет. |
+| 7 | How Pakistani music transcends political borders | Deutsche Welle | Хорошая новость о том, как культура объединяет людей вопреки политике. |
+| 6 | When machines find the proof, who does the understanding? | Phys.org | Интересная историческая заметка о математике. |
+| 5 | Наука плавного сцепления | Naked Science | Техническая статья о работе автомобильного узла, познавательно, но не является н |
+| 5 | Waist circumference decreased among users of a weight management app | Medical Xpress | Результаты исследования приложения для похудения, нейтрально. |
+| 5 | The anatomy of a simple splash of liquid | Phys.org | Научно-популярная заметка о физике капли, любопытно. |
+| 4 | How a South African teenager ended up playing with England's 1966 winners | BBC Sport | Историческая справка о спорте, любопытно, но не новость. |
+| 3 | Nvidia funded an explosion of AI companies — now it might leave them hanging | The Verge | Бизнес-аналитика, корпоративные риски. |
+| 3 | Георгиев после 2:1 с ЦСКА: «Обороне уделяется большое внимание, меньшинство у «Спарта | Спортс.ру | Спортивная цитата, рядовой матч. |
+| 3 | Cross ends Greaves' dream run as Littler marches on | BBC Sport | Спортивные результаты, рядовое событие. |
+| 3 | Владислав Гавриков: «Бобровский и Панарин помогли с адаптацией в «Коламбусе». В США в | Спортс.ру | Интервью спортсмена, личный опыт. |
+| 3 | Аэропорты Москвы вернулись к штатной работе | Лента.ру | Информационное сообщение, не является радостной новостью. |
+| 2 | England to discuss moving Root & Brook up order | BBC Sport | Спортивная аналитика, обсуждение тактики, не является значимым событием. |
+| 2 | Менеджер Ферстаппена: «Макс может выступить в Ле-Мане в подходящий момент» | Спортс.ру | Спортивные слухи и планы, не является свершившимся событием. |
+| 2 | 'Unrelenting' storms set to slam California | Phys.org | Предупреждение о погоде, не является хорошей новостью. |
+| 2 | Pope Leo urges US and Cuba to end conflict through dialogue | Deutsche Welle | Политика, международные отношения. |
+| 2 | Pennsylvania dad fears car park driveway puts kids at risk; court orders review | Times of India | Бытовой конфликт, судебное разбирательство. |
+| 1 | Russian strikes plunge parts of Ukraine into darkness before New Year truce | ABC Australia | Военный конфликт, негатив. |
+| 1 | Курс доллара к рублю вырос перед Новым годом | Лента.ру | Биржевые сводки, негатив. |
+| 1 | Курс юаня на Мосбирже превышал 12,5 рубля впервые с 8 декабря | ТАСС | Биржевые сводки. |
+| 1 | No money, no oil, yet a target: CIA plots, Fidel Castro & America's long obsession wi | Times of India | Политика, исторический контекст конфликта. |
+| 1 | Why is Israel joining UNICEF’s board despite killing 21,000 children? | Al Jazeera | Политика, конфликт. |
+| 1 | Матвиенко: Россия активно движется к победе | ТАСС | Политика. |
+| 1 | Tensions flare in Beirut as Hezbollah supporters block major roads | Al Jazeera | Политика, протесты. |
+| 0 | В России открыли продажи презервативов «Дырочка» с девятью дырками | Лента.ру | Кликбейт, сомнительный контент. |
 
 </details>
 
@@ -101,36 +99,36 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Times of India | 47 | 1027 | 203 | 16 |
-| ТАСС | 100 | 1266 | 148 | 33 |
-| Hi-Tech Mail | 50 | 366 | 77 | 31 |
-| Спортс.ру | 20 | 1020 | 35 | 22 |
-| ABC Australia | 25 | 321 | 33 | 22 |
-| BBC Sport | 38 | 639 | 31 | 12 |
-| Medical Xpress | 29 | 70 | 27 | 13 |
-| Phys.org | 30 | 129 | 25 | 14 |
-| Лента.ру | — | 1119 | 23 | 18 |
-| Good News Network | 6 | 31 | 23 | 24 |
-| Naked Science | — | 53 | 19 | 16 |
+| Times of India | 48 | 1029 | 203 | 16 |
+| ТАСС | 100 | 1268 | 148 | 33 |
+| Hi-Tech Mail | 0 | 366 | 77 | 31 |
+| Спортс.ру | 20 | 1023 | 35 | 22 |
+| ABC Australia | 25 | 322 | 33 | 22 |
+| BBC Sport | 36 | 642 | 31 | 12 |
+| Medical Xpress | 30 | 71 | 27 | 13 |
+| Phys.org | 30 | 132 | 25 | 14 |
+| Good News Network | 7 | 32 | 24 | 24 |
+| Лента.ру | 200 | 1122 | 23 | 19 |
+| Naked Science | 19 | 54 | 19 | 16 |
 | Science Daily | 6 | 25 | 17 | 13 |
 | Africanews | 32 | 91 | 16 | 8 |
 | Mongabay | 32 | 55 | 16 | 12 |
 | BBC Наука | 12 | 39 | 15 | 8 |
 | France 24 | 24 | 144 | 12 | 5 |
-| Al Jazeera | 25 | 422 | 11 | 5 |
-| Space.com | 7 | 33 | 9 | 5 |
+| Al Jazeera | 25 | 424 | 11 | 5 |
+| Space.com | — | 33 | 9 | 5 |
 | My Modern Met | 10 | 20 | 9 | 9 |
 | BBC | 28 | 122 | 7 | 2 |
 | The Japan Times | 30 | 220 | 7 | 1 |
 | Science Daily Здоровье | 2 | 10 | 7 | 6 |
 | N+1 | 10 | 44 | 5 | 3 |
+| Deutsche Welle | 22 | 111 | 3 | 1 |
 | CBC | 14 | 27 | 3 | 0 |
 | Такие дела | 1 | 3 | 2 | 0 |
-| Deutsche Welle | 22 | 109 | 2 | 1 |
 | NASA | 6 | 17 | 2 | 1 |
 | Smithsonian | 5 | 7 | 2 | 1 |
 | Reasons to be Cheerful | 0 | 2 | 1 | 1 |
-| The Verge | 10 | 36 | 1 | 1 |
+| The Verge | 10 | 37 | 1 | 1 |
 | ESA | 2 | 7 | 0 | 0 |
 | Good News Network Земля | 1 | 0 | 0 | 0 |
 | Good News Network Животные | 2 | 0 | 0 | 0 |
@@ -145,5 +143,4 @@
 
 Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.
 
-- Naked Science (ConnectTimeout)
-- Лента.ру (ConnectTimeout)
+- Space.com (HTTP 403)
