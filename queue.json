@@ -1298,31 +1298,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.smithsonianmag.com/smart-news/you-could-one-day-light-up-a-room-by-wearing-wooden-jewelry-that-glows-thanks-to-a-bioluminescent-fungus-180990122/",
-  "title": "You Could One Day Light Up a Room by Wearing Wooden Jewelry That Glows Thanks to a Bioluminescent Fungus",
-  "title_ru": "Украшения из дерева, светящиеся благодаря грибам",
-  "post": "Исследователи научились воссоздавать природное свечение грибов, известное как «лисий огонь». Эту технологию планируют использовать для создания необычных украшений из дерева, которые смогут освещать комнату мягким зеленым светом.",
-  "summary": "When certain species of fungi break down decaying wood, a light-producing chemical reaction can occur, generating what's known as \"foxfire.\" Researchers figured out a way to recreate the ghostly green glow",
-  "image": "https://th-thumbnailer.cdn-si-edu.com/N5X8uGMKxlpoq4wJG5U-hTfXQrA=/420x240/filters:focal(1024x692:1025x693)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/27/16/2716d0b3-3bcc-4de8-aaab-806b8f4805fb/glowing-wood.jpg",
-  "link": "https://www.smithsonianmag.com/smart-news/you-could-one-day-light-up-a-room-by-wearing-wooden-jewelry-that-glows-thanks-to-a-bioluminescent-fungus-180990122/",
-  "source": "Smithsonian",
-  "lang": "en",
-  "category": "технологии",
-  "score": 8.0,
-  "fingerprint": "5498dcab23d97cca",
-  "roots": [
-   "благ",
-   "гриб",
-   "дере",
-   "свет",
-   "укра"
-  ],
-  "queued_at": "2026-12-30T17:01:55+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://mymodernmet.com/?p=866151",
   "title": "Fashion House Reimagines 19th-Century Paintings as Intricately Beaded Works of Wearable Art",
   "title_ru": "Картины XIX века превратили в вышитые бисером наряды",
@@ -1498,6 +1473,34 @@
   "queued_at": "2026-12-30T20:31:34+00:00",
   "checked": true,
   "joy": 10,
+  "edition": 2
+ },
+ {
+  "id": "cc1f66d2adda3e07feb93ad673ccc7c3",
+  "title": "В метро Москвы вышел «Русич» с оформлением городов Золотого кольца",
+  "title_ru": "В московском метро появился поезд с оформлением городов Золотого кольца",
+  "post": "Состав серии «Русич», собранный на мытищинском заводе, будет курсировать по Арбатско-Покровской линии в течение полугода. Запуск приурочили к предстоящему 60-летию туристического маршрута.",
+  "summary": "На Арбатско-Покровской линии метро Москвы запустили тематический поезд «Русич», посвященный городам Золотого кольца. Состав собрали в Мытищах, а кататься в нем можно полгода. На Арбатско-Покровскую линию Московского метрополитена вышел последний в этом году тематический состав. Его посвятили городам Золотого кольца Ярославской области, сообщает Regions.ru со ссылкой на столичный Департаменте транспорта. Для оклейки выбрали поезд «Русич» модификации 81-7410.4/741.4, который собрали на мытищинском «Метровагонмаше». На этом предприятии выпускают подвижной состав для московского метро. Вагоны отсюда ежедневно перевозят миллионы пассажиров и становятся площадками для просветительских проектов. Запуск приурочили к 60-летию маршрута «Золотое кольцо», которое будут отмечать в 2027 году. Состав стал 34-м брендированным поездом, вышедшим в метрополитене за уходящий год. Каждый вагон оформили как страницу путешествия по отдельному городу. В вагоне о Мышкине пассажирам расскажут, как попасть на прием к мышиным царю и царице и попробовать настоящий сырный кофе. Рыбинск представлен фактом о братьях Шенк — выходцах из города, учредивших кинопремию «Оскар». Среди фактов об Угличе — история колокола, сосланного в Сибирь «как бунтовщика». Сцены древней Москвы из фильма «Иван Васильевич меняет профессию» снимали на территории кремля Ростова Великого. Это место тоже есть в оформлении поезда. Кататься «по городам Золотого кольца» пассажиры смогут в течение полугода.",
+  "image": "https://resizer.mail.ru/p/7c8279b1-689f-5d43-b80b-a432a655aac9/AQAKhRynWO3ZtV_T9wp-AzEK9zBGwb29wY1Kogc6g8R1v1c0t--h6RVmr2itPHtkL62ycWTJA2gFrolUsiu490GX-6Y.jpg",
+  "link": "https://hi-tech.mail.ru/news/165165-poezd-rusich-iz-mytisch-posvyatili-gorodam-zolotogo-kolca/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "8585c58555d34439",
+  "roots": [
+   "горо",
+   "золо",
+   "коль",
+   "метр",
+   "моск",
+   "офор",
+   "поез",
+   "появ"
+  ],
+  "queued_at": "2026-12-30T21:01:50+00:00",
+  "checked": true,
+  "joy": 7,
   "edition": 2
  }
 ]
