@@ -1273,31 +1273,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
-  "title": "The secret to exercise’s brain-protecting power may be hiding in your blood",
-  "title_ru": "Белок, вырабатываемый при тренировках, защищает память",
-  "post": "Ученые выяснили, что физические нагрузки насыщают кровь особым белком, который защищает память. Эксперименты на животных показали, что этот механизм помогает предотвратить возрастные когнитивные нарушения и последствия болезни Альцгеймера.",
-  "summary": "Scientists have discovered that exercise enriches tiny circulating particles with a muscle-produced protein that helps protect memory. These particles improved memory in aging mice and prevented Alzheimer’s-related memory deficits in animal models, revealing a promising new pathway for protecting brain health.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
-  "source": "Science Daily Здоровье",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "73d943a222d5b13b",
-  "roots": [
-   "бело",
-   "выра",
-   "защи",
-   "памя",
-   "трен"
-  ],
-  "queued_at": "2026-12-30T17:01:55+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://mymodernmet.com/?p=866151",
   "title": "Fashion House Reimagines 19th-Century Paintings as Intricately Beaded Works of Wearable Art",
   "title_ru": "Картины XIX века превратили в вышитые бисером наряды",
@@ -1472,6 +1447,57 @@
    "появ"
   ],
   "queued_at": "2026-12-30T21:01:50+00:00",
+  "checked": true,
+  "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "133e0f78bc00cf49ffebd7911de41696",
+  "title": "Акула-призрак с огромными глазами — глубоководный обитатель у берегов Таиланда",
+  "title_ru": "У берегов Таиланда нашли новый вид акулы-призрака",
+  "post": "Ученые описали новый вид глубоководных химер, найденный в Андаманском море. Эти рыбы, которых называют акулами-призраками, обитают на глубине около 800 метров и относятся к одной из древнейших групп позвоночных на планете.",
+  "summary": "Рыба с массивной головой и переливающимися глазами обитает на глубине почти 800 метров Глубоководные химеры — одни из древнейших рыб на планете, их история насчитывает 300–400 миллионов лет. В 2024 году в Андаманском море у побережья Таиланда нашли новый вид. Подробное описание чудища было опубликовано в научном журнале Raffles Bulletin of Zoology. Живой экземпляр заметили во время съемки на глубине 772–775 метров. Сначала ученые отнесли находку к длиннохребтовым химерам Chimaera aff. macrospina. Более детальный осмотр и сопоставление характеристик показали, что перед исследователями особь нового, еще не изученного и не описанного вида. Его назвали Chimaera supapae в честь ихтиолога Супап Монколпрасит, которая всю жизнь посвятила изучению глубоководных рыб. Обнаруженный экземпляр акулы-призрака обладает массивной головой, удлиненным телом, сужающимся к хвостовой части, и перистыми плавниками. Глаза подводного монстра переливаются, когда на них попадает свет камеры. Изучив пойманную особь, ученые пришли к выводу, что это неполовозрелый самец. Общая длина его тела составляет 50,8 сантиметра. Ранее в Японии открыли еще один вид — причудливую глубоководную медузу. Она прозрачная и имеет ярко-красный крест на теле (вернее, внутри него). Посмотреть на эту диковинку можете здесь .",
+  "image": "https://resizer.mail.ru/p/123512af-4836-5690-851c-182ce669bed6/AQAKwuYwYbq6hn6i0OkiA_wW920xcgaA6mH4ub2byjdVUJFOgjdWx8hSCGxLsnIOKY5OyTZlARNqlOqs8GzI8Zvta0g.jpg",
+  "link": "https://hi-tech.mail.ru/news/107913-zhutkoe-sushestvo-obnaruzhili-v-vodah-tailanda-foto/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "2aace2363303cce3",
+  "roots": [
+   "акул",
+   "бере",
+   "нашл",
+   "приз",
+   "таил"
+  ],
+  "queued_at": "2026-12-30T22:01:59+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-31/cape-otway-lighthouse-renovation-oldest-light-station/107507604",
+  "title": "After 178 years, oldest lighthouse on Australian mainland gets restoration",
+  "title_ru": "Старейший маяк Австралии начали реставрировать после 178 лет работы",
+  "post": "В стенах сооружения на мысе Отуэй рабочие обнаружили капсулы времени, заложенные при ремонтах в 1889 и 1939 годах.",
+  "summary": "Workers find time capsules inside the wall panels of the Cape Otway lighthouse, placed there during past renovations in 1889 and 1939.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/7872efd287acc8e00ad00721da49cfcb?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-31/cape-otway-lighthouse-renovation-oldest-light-station/107507604",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "история",
+  "score": 7.0,
+  "fingerprint": "25162cfa96fb9eb0",
+  "roots": [
+   "авст",
+   "нача",
+   "посл",
+   "рабо",
+   "рест",
+   "стар"
+  ],
+  "queued_at": "2026-12-30T22:01:59+00:00",
   "checked": true,
   "joy": 7,
   "edition": 2
