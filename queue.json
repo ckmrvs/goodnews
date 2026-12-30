@@ -1,30 +1,5 @@
 [
  {
-  "id": "https://tass.ru/obschestvo/28457471",
-  "title": "В Оренбуржье ветеран ВОВ Евгения Трушечкина отмечает столетие",
-  "title_ru": "Ветеран войны из Оренбуржья отметила 100-летие",
-  "post": "Евгения Трушечкина из Оренбургской области отметила столетний юбилей. В годы Великой Отечественной войны она работала на телеграфе и помогала в поле, а сегодня принимает поздравления от близких и земляков.",
-  "summary": "В годы войны жительница Адамовского района трудилась на телеграфе и в поле",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28457471",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "0f4f5ad100f32670",
-  "roots": [
-   "вете",
-   "войн",
-   "лети",
-   "орен",
-   "отме"
-  ],
-  "queued_at": "2026-12-27T11:02:24+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://timesofindia.indiatimes.com/city/chandigarh/a-10-minute-blinkit-delivery-turned-into-a-life-saving-mission-in-manali-rider-spots-an-injured-dog-puts-it-inside-his-delivery-bag-and-rushes-it-to-an-animal-rescue-shelter/articleshow/137082831.cms",
   "title": "Rider Rescues Injured Dog: Blinkit rider takes hurt dog to shelter; earns praise online",
   "title_ru": "Курьер спас раненую собаку во время доставки заказа",
@@ -1267,31 +1242,6 @@
   "edition": 2
  },
  {
-  "id": "https://lenta.ru/news/2026/12/30/v-sadu-ermitazh-ustroyat-besplatnyy-prazdnik-s-ledovym-shou-v-novyy-god/",
-  "title": "В саду «Эрмитаж» устроят бесплатный праздник с ледовым шоу в Новый год",
-  "title_ru": "В саду Эрмитаж устроят бесплатный праздник с ледовым шоу",
-  "post": "В новогодние праздники сад Эрмитаж превратится в площадку для зимних торжеств. Посетителей ждут бесплатные ледовые шоу и праздничная программа для всей семьи.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2026/12/30/12/20261230125445183/pic_0aa3ccf03c9068a5976ba280e62ca75b.jpg",
-  "link": "https://lenta.ru/news/2026/12/30/v-sadu-ermitazh-ustroyat-besplatnyy-prazdnik-s-ledovym-shou-v-novyy-god/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "культура",
-  "score": 8.0,
-  "fingerprint": "908cb2bc60bddc31",
-  "roots": [
-   "бесп",
-   "ледо",
-   "праз",
-   "устр",
-   "эрми"
-  ],
-  "queued_at": "2026-12-30T10:01:50+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o#1",
   "title": "New woodland on course for half a million trees",
   "title_ru": "В Линкольншире высадят полмиллиона деревьев",
@@ -1362,6 +1312,86 @@
   "queued_at": "2026-12-30T11:01:56+00:00",
   "checked": true,
   "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://www.bbc.co.uk/sport/golf/articles/ckqx5n7epne9o#13",
+  "title": "Golf saved my life, now I'm playing for England - amputee Browne",
+  "title_ru": "Гольфист с ампутацией вошел в сборную Англии",
+  "post": "Майк Браун, потерявший конечность во время службы в армии, нашел спасение в гольфе. Спорт помог ему не только справиться с тяжелой травмой, но и добиться профессиональных высот — теперь он выступает за сборную Англии.",
+  "summary": "Amputee golfer Mike Browne on how the sport saved his life after an accident while in the military and being selected for England.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27f5/live/86555e30-f944-11f1-91f0-89536d3253f4.jpg",
+  "link": "https://www.bbc.co.uk/sport/golf/articles/ckqx5n7epne9o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "lang": "en",
+  "category": "спорт",
+  "score": 9.0,
+  "fingerprint": "220f0052dbdda07e",
+  "roots": [
+   "ампу",
+   "англ",
+   "воше",
+   "голь",
+   "сбор"
+  ],
+  "queued_at": "2026-12-30T11:31:33+00:00",
+  "checked": true,
+  "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/30/detenysha-koyota-spasli-ot-tysyach-vpivshihsya-v-nego-igolok-kaktusa/",
+  "title": "Детеныша койота спасли от тысяч впившихся в него иголок кактуса",
+  "title_ru": "Спасатели помогли детенышу койота, пострадавшему от кактуса",
+  "post": "Маленький койот попал в неприятности, наткнувшись на кактус, и получил тысячи колючек. К счастью, его вовремя заметили и помогли избавиться от иголок, чтобы малыш мог вернуться к нормальной жизни.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/29/11/20261229112340045/pic_e947c4e768f0fe53024221504809e54e.jpg",
+  "link": "https://lenta.ru/news/2026/12/30/detenysha-koyota-spasli-ot-tysyach-vpivshihsya-v-nego-igolok-kaktusa/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "животные",
+  "score": 9.0,
+  "fingerprint": "c8b50e6a2e91f87e",
+  "roots": [
+   "дете",
+   "какт",
+   "койо",
+   "помо",
+   "пост",
+   "спас"
+  ],
+  "queued_at": "2026-12-30T11:31:33+00:00",
+  "checked": true,
+  "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "https://naked-science.ru/?p=1237977",
+  "title": "Астрономы нашли новые свидетельства того, что один и тот же гамма-всплеск достиг Земли дважды",
+  "title_ru": "Астрономы нашли следы одного гамма-всплеска, дошедшего до Земли дважды",
+  "post": "Астрономы зафиксировали два гамма-всплеска, которые могут оказаться одним и тем же событием, дошедшим до Земли разными путями. Если гипотеза подтвердится, это поможет ученым лучше понять структуру и устройство нашей Вселенной.",
+  "summary": "В ноябре и декабре 2025 года космический телескоп «Ферми» зарегистрировал два гамма-всплеска. Второй был втрое слабее первого, но в нем повторилась даже мелкая деталь на склоне первого пика яркости. Если до нас дважды дошел свет одного взрыва, по задержке между сигналами можно будет уточнить, как быстро расширяется Вселенная.",
+  "image": "https://naked-science.ru/wp-content/uploads/2026/12/grb-jet-nasa.webp",
+  "link": "https://naked-science.ru/article/astronomy/grb-lens",
+  "source": "Naked Science",
+  "lang": "ru",
+  "category": "космос",
+  "score": 7.0,
+  "fingerprint": "7abc44bbcadcc6e2",
+  "roots": [
+   "астр",
+   "вспл",
+   "гамм",
+   "дваж",
+   "доше",
+   "земл",
+   "нашл",
+   "одно",
+   "след"
+  ],
+  "queued_at": "2026-12-30T11:31:33+00:00",
+  "checked": true,
+  "joy": 7,
   "edition": 2
  }
 ]
