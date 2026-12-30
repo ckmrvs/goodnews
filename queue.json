@@ -1324,29 +1324,27 @@
   "edition": 2
  },
  {
-  "id": "https://news.mongabay.com/?p=340561",
-  "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off Canada",
-  "title_ru": "У берегов Канады нашли миллионы яиц глубоководных скатов",
-  "post": "Биолог Шерисс Дю Приз обнаружила на океанском дне масштабные природные инкубаторы. Это открытие поможет ученым лучше изучить экосистему западного побережья страны.",
-  "summary": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about an ancient reef threatened by fishing and climate change and how a collaborative project is uncovering the secrets of the deep. VICTORIA, Canada — Cherisse Du Preez, a marine biologist with Fisheries and Oceans Canada, […]",
-  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/27005046/0_Behind-the-scenes_skates_credit-NEPDEP-partners-ROPOS_3-768x512.jpg",
-  "link": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
-  "source": "Mongabay",
-  "lang": "en",
+  "id": "https://naked-science.ru/?p=1237966",
+  "title": "Физик нашел более 1,3 миллиона новых периодических орбит в задаче трех тел",
+  "title_ru": "Физик рассчитал 1,3 миллиона новых орбит для задачи трех тел",
+  "post": "Милован Шуваков описал траектории движения объектов одинаковой массы под действием гравитации. В 15 тысячах случаев тела следуют друг за другом по одной кривой, что помогает лучше прогнозировать поведение звездных скоплений и планетных систем.",
+  "summary": "Физик Милован Шуваков рассчитал, как три тела одинаковой массы могут двигаться в одной плоскости под действием взаимного притяжения и раз за разом возвращаться в исходное состояние. Более чем в 15 тысячах новых решений все три тела следуют друг за другом по одной и той же кривой, ни разу не сталкиваясь. Новые периодические орбиты помогают лучше понять и предсказывать сложное гравитационное взаимодействие между небесными телами — от астероидов и планетных систем до звездных скоплений.",
+  "image": "https://naked-science.ru/wp-content/uploads/2026/12/three-body-suvakov.webp",
+  "link": "https://naked-science.ru/article/physics/three-body-orbits",
+  "source": "Naked Science",
+  "lang": "ru",
   "category": "наука",
-  "score": 8.0,
-  "fingerprint": "d9e249c7b7081958",
+  "score": 7.0,
+  "fingerprint": "7add1288d623a87f",
   "roots": [
-   "бере",
-   "глуб",
-   "кана",
+   "зада",
    "милл",
-   "нашл",
-   "скат"
+   "орби",
+   "физи"
   ],
-  "queued_at": "2026-12-30T06:16:15+00:00",
+  "queued_at": "2026-12-30T07:17:00+00:00",
   "checked": true,
-  "joy": 8,
+  "joy": 7,
   "edition": 2
  }
 ]
