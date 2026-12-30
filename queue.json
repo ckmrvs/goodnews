@@ -286,32 +286,6 @@
   "edition": 2
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/europe/a-29-year-old-art-specialist-spotted-two-paintings-in-an-online-catalogue-with-a-starting-bid-of-200-for-the-pair-he-traced-them-to-a-family-whose-art-was-seized-by-the-nazis-and-they-could-fetch-1-2-million/articleshow/137038824.cms",
-  "title": "Two Nazi-looted paintings listed for €200 each could now fetch $1.2m",
-  "title_ru": "Две украденные нацистами картины вернут законным владельцам",
-  "post": "Специалист аукционного дома Christie's случайно обнаружил в каталоге две картины, украденные нацистами у семьи Гарри Фулда-младшего. Благодаря архивным фото удалось доказать происхождение полотен, которые теперь вернутся к наследникам владельцев.",
-  "summary": "Christie's specialist Oliver Rordorf spotted two paintings in an online Augsburg auction catalogue and matched them to photographs in Bernard Berenson's archive. Research tied them to Harry Fuld Jr., whose family collection the Nazis seized after he fled. Christie's restitution staff traced the panels to Fuld's heirs, and experts attributed them to Andrea Vanni. The works will be offered in New York in February 2027, with proceeds shared with heirs.",
-  "image": "https://static.toiimg.com/photo/msid-137039037,imgsize-56566.cms",
-  "link": "https://timesofindia.indiatimes.com/world/europe/a-29-year-old-art-specialist-spotted-two-paintings-in-an-online-catalogue-with-a-starting-bid-of-200-for-the-pair-he-traced-them-to-a-family-whose-art-was-seized-by-the-nazis-and-they-could-fetch-1-2-million/articleshow/137038824.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "культура",
-  "score": 9.0,
-  "fingerprint": "1f74a2561777bb8d",
-  "roots": [
-   "верн",
-   "влад",
-   "зако",
-   "карт",
-   "наци",
-   "укра"
-  ],
-  "queued_at": "2026-12-29T06:46:24+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
   "id": "34b61a622819b966cccff40366b9e557",
   "title": "«Лучший год в жизни»: Маск показал видео ловли Starship и Super Heavy",
   "title_ru": "Маск показал видео успешной ловли ступеней Starship",
@@ -1249,33 +1223,6 @@
   "edition": 2
  },
  {
-  "id": "news717748195",
-  "title": "Astronomers just doubled the number of known transiting exocomet systems",
-  "title_ru": "Астрономы увеличили вдвое число известных систем с экзокометами",
-  "post": "Это открытие поможет ученым глубже изучить процессы, которые происходят при формировании планетных систем в нашей Галактике.",
-  "summary": "Comets are relatively small things in the grand scheme of the cosmos. Sometimes we even have a hard time detecting them in our own backyard, so it might come as a surprise that, in some cases, we've been able to detect them around other stars.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/artists-depiction-of-e.jpg",
-  "link": "https://phys.org/news/2026-12-astronomers-transiting-exocomet.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "8579ca35d1641724",
-  "roots": [
-   "астр",
-   "вдво",
-   "изве",
-   "сист",
-   "увел",
-   "числ",
-   "экзо"
-  ],
-  "queued_at": "2026-12-30T03:46:15+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/obschestvo/28466113",
   "title": "Московский зоопарк принял бурого медведя Потапыча из Абхазии",
   "title_ru": "Московский зоопарк принял медведя из Абхазии",
@@ -1374,6 +1321,55 @@
   "queued_at": "2026-12-30T05:16:17+00:00",
   "checked": true,
   "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/science/wildlife/california-wildlife-preserve-used-its-water-rights-to-maintain-habitat-in-2026-the-area-supported-up-to-3000-tricolored-blackbird-nests-while-two-nests-of-endangered-vireos-produced-seven-young-birds/articleshow/137118259.cms",
+  "title": "California wildlife preserve used its water rights to maintain habitat in 2026",
+  "title_ru": "В Калифорнии спасли среду обитания редких птиц",
+  "post": "Природоохранный центр в Калифорнии успешно использовал свои водные ресурсы для поддержания среды обитания редких птиц. Благодаря усилиям экологов удалось вырастить семь птенцов виреона и защитить тысячи гнезд черных дроздов.",
+  "summary": "Kern River Preserve’s 2026 conservation work combined habitat care, research, and community collaboration. Two Least Bell’s Vireo nests yielded seven fledglings, while protected water rights supported 2,500 to 3,000 Tricolored Blackbird nests. Researchers banded blackbirds and monitored returning cuckoos. Partnerships with tribes and ranchers advanced wildlife water features, Burrowing Owl research, Tübatulabal-led conservation, land acquisition, and public engagement.",
+  "image": "https://static.toiimg.com/photo/msid-137129973,imgsize-180518.cms",
+  "link": "https://timesofindia.indiatimes.com/science/wildlife/california-wildlife-preserve-used-its-water-rights-to-maintain-habitat-in-2026-the-area-supported-up-to-3000-tricolored-blackbird-nests-while-two-nests-of-endangered-vireos-produced-seven-young-birds/articleshow/137118259.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "природа",
+  "score": 9.0,
+  "fingerprint": "5bd6d2fb9d2a8020",
+  "roots": [
+   "кали",
+   "обит",
+   "редк",
+   "спас",
+   "сред"
+  ],
+  "queued_at": "2026-12-30T05:46:16+00:00",
+  "checked": true,
+  "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/30/rossiyskiy-shkolnik-podtyanulsya-na-turnike-8-5-tysyachi-raz-i-ustanovil-rekord/",
+  "title": "Российский школьник подтянулся на турнике 8,5 тысячи раз и установил рекорд",
+  "title_ru": "Российский школьник подтянулся на турнике 8,5 тысячи раз",
+  "post": "Юный спортсмен установил новый рекорд, выполнив упражнение такое количество раз подряд. Достижение стало результатом длительных тренировок.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/29/20/20261229204518809/pic_5b16803606ce56aafbbd9f3f9c0649d6.jpg",
+  "link": "https://lenta.ru/news/2026/12/30/rossiyskiy-shkolnik-podtyanulsya-na-turnike-8-5-tysyachi-raz-i-ustanovil-rekord/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "дети",
+  "score": 9.0,
+  "fingerprint": "1522b7e76f2fd831",
+  "roots": [
+   "подт",
+   "турн",
+   "тыся",
+   "школ"
+  ],
+  "queued_at": "2026-12-30T05:46:16+00:00",
+  "checked": true,
+  "joy": 9,
   "edition": 2
  }
 ]
