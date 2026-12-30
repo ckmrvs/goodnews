@@ -1,9 +1,5 @@
 {
  "seen_ids": [
-  "news717310696",
-  "https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o#2",
-  "https://tass.ru/politika/28451363",
-  "https://lenta.ru/news/2026/12/24/stalo-izvestno-o-smerti-esche-odnoy-zhitelnitsy-zamerzayuschego-rossiyskogo-goroda/",
   "https://lenta.ru/news/2026/12/24/rossiyanin-shest-let-nasiloval-maloletnih-docherey/",
   "https://www.bbc.co.uk/news/articles/cw0779pndgngo#0",
   "https://www.sports.ru/football/1117494692-mixail-kerzhakov-protiv-rasshireniya-rpl-ya-igral-v-komandax-kotorye-b.html",
@@ -7999,7 +7995,11 @@
   "https://tass.ru/kultura/28467983",
   "https://lenta.ru/news/2026/12/30/rossiyane-poluchat-menshe-premiy-po-itogam-goda/",
   "https://www.sports.ru/basketball/1117531204-memfis-poteryal-novichka-karima-lopesa-na-neopredelennyj-srok.html",
-  "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo#3"
+  "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo#3",
+  "https://tass.ru/obschestvo/28468131",
+  "https://tass.ru/obschestvo/28468123",
+  "https://tass.ru/obschestvo/28468021",
+  "https://www.sports.ru/hockey/1117531234-konsul-rf-v-gonkonge-o-smerti-sharifyanova-naxodimsya-v-kontakte-s-rod.html"
  ],
  "fingerprints": [
   "22cd84cbca7477a4",
@@ -8624,18 +8624,10 @@
   "be306e89f788694a",
   "c8b50e6a2e91f87e",
   "fa59e4c13ea18361",
-  "ad7fb831fc5af3cf"
+  "ad7fb831fc5af3cf",
+  "721564e9295e23ff"
  ],
  "published": [
-  {
-   "title": "Пять четверных и балл перевеса. Как юниор Лазарев стал чемпионом России",
-   "link": "https://tass.ru/sport/28434513",
-   "score": 7.0,
-   "category": "спорт",
-   "at": "2026-12-19T17:01:51+00:00",
-   "post": "17-летний фигурист Лев Лазарев стал чемпионом России, исполнив пять четверных прыжков. В напряженной борьбе он опередил соперников всего на один балл.",
-   "message_id": 128
-  },
   {
    "title": "В Млечном Пути нашли черную дыру-рекордсменку: она помнит рождение галактики",
    "link": "https://hi-tech.mail.ru/news/163958-v-mlechnom-puti-nashli-chernuyu-dyru-rekordsmenku-ona-pomnit-rozhdenie-galaktiki/",
@@ -13497,16 +13489,19 @@
    "category": "история",
    "message_id": 627,
    "at": "2026-12-30T14:01:45+00:00"
+  },
+  {
+   "title": "Ученые выяснили, как замедлить старение сердца",
+   "post": "Ученые подтвердили, что старение сердца можно замедлить или даже частично обратить вспять. Исследование молекулярных и клеточных механизмов открывает новые возможности для поддержания здоровья сердечно-сосудистой системы.",
+   "link": "https://medicalxpress.com/news/2026-12-reverse-aging-heart.html",
+   "source": "Medical Xpress",
+   "score": 8.0,
+   "category": "медицина",
+   "message_id": 628,
+   "at": "2026-12-30T14:32:09+00:00"
   }
  ],
  "published_roots": [
-  [
-   "крым",
-   "опер",
-   "откр",
-   "пров",
-   "серд"
-  ],
   [
    "глуб",
    "модн",
@@ -17390,9 +17385,15 @@
    "наро",
    "науч",
    "приз"
+  ],
+  [
+   "выяс",
+   "заме",
+   "серд",
+   "стар"
   ]
  ],
- "last_category": "история",
+ "last_category": "медицина",
  "served": {
   "Smithsonian": "2026-12-30T13:31:56+00:00",
   "My Modern Met": "2026-12-29T20:31:46+00:00",
@@ -18219,7 +18220,7 @@
   "2026-12-30": {
    "Medical Xpress": {
     "seen": 8,
-    "posted": 2,
+    "posted": 3,
     "good": 1
    },
    "Phys.org": {

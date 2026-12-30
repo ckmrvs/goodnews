@@ -1,20 +1,20 @@
-# Последний запуск — 30.12.2026 17:01 МСК
+# Последний запуск — 30.12.2026 17:32 МСК
 
-- собрано свежих новостей: 865
-- отсеяно: уже видели — 506, стоп-слово — 7, дубль — 29
-- дошло до оценки: 323
-- модель: gemini-3.1-flash-lite, оценено 25
+- собрано свежих новостей: 870
+- отсеяно: уже видели — 509, стоп-слово — 4, дубль — 30
+- дошло до оценки: 327
+- модель: НЕ РАБОТАЕТ (gemini-3.1-flash-lite → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.5-flash-lite → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.8-flash → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-2.5-flash-lite → HTTP 404: This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the lates; gemini-2.5-flash → HTTP 404: This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fea. Доступны ключу: gemini-2.5-flash-preview-tts, gemini-flash-latest, gemini-flash-lite-latest, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-flash-lite-preview) — работал словарь
 - добавлено в очередь: 0
-- опубликовано: 1, осталось в запасе: 54
+- опубликовано: 1, осталось в запасе: 53
 
 ## Что опубликовано
 
-- **Музей признал вклад коренных народов в научные коллекции** (Smithsonian, история) — категория «история» по очереди
-- картинка: 1046×744
+- **Ученые выяснили, как замедлить старение сердца** (Medical Xpress, медицина) — категория «медицина» по очереди
+- картинка: 800×530
 
 ## Запас по категориям
 
-технологии — 11, животные — 10, медицина — 10, космос — 5, природа — 4, общество — 3, культура — 3, добрые дела — 3, наука — 2, герои — 2, спорт — 1
+технологии — 11, животные — 10, медицина — 9, космос — 5, природа — 4, общество — 3, культура — 3, добрые дела — 3, наука — 2, герои — 2, спорт — 1
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -41,7 +41,6 @@
 | 8 | Папа Римский Лео XIV завел щенка чау-чау по кличке Макс | животные | France 24 |
 | 8 | В ростовском зоопарке родился белый медвежонок | животные | ТАСС |
 | 8 | Создан экспресс-тест для быстрого подбора антибиотиков | медицина | ТАСС |
-| 8 | Ученые выяснили, как замедлить старение сердца | медицина | Medical Xpress |
 | 8 | Елочная игрушка, которая звенит при пролете космических частиц | космос | Hi-Tech Mail |
 | 8 | Часовщик создал новогодние часы со снегопадом внутри | культура | Hi-Tech Mail |
 | 8 | В Калифорнии спасли более 500 испачканных нефтью птиц | животные | Smithsonian |
@@ -60,6 +59,7 @@
 | 7 | Разработан метод точного поиска источников загрязнения воздуха в городах | технологии | Phys.org |
 | 7 | В ChatGPT появилась функция создания приложений для iOS | технологии | Hi-Tech Mail |
 | 7 | Представлен 3D-принтер для печати металлом без лазера | технологии | Hi-Tech Mail |
+| 7 | 11-летний мальчик стал духовным лидером буддистов Монголии | общество | BBC |
 
 </details>
 
@@ -67,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 7 | 'It seems to be turning' - trailblazer Greaves inspiring both boys and girls | BBC Sport | История успеха и вдохновения в спорте. |
-| 6 | Горка высотой с девятиэтажный дом открылась на Урале | Лента.ру | Позитивная новость о досуге. |
-| 6 | China embraces the skiing boom | France 24 | Популяризация спорта и здорового образа жизни. |
-| 5 | Forming planet WISPIT 2b shows moderately eccentric orbit | Phys.org | Научная новость, но довольно узкоспециальная. |
-| 5 | SwitchBot’s new AI Art Frame made me rethink color E Ink | The Verge | Обзор гаджета, нейтральная новость. |
-| 5 | 'Hot-dust clock' reveals how quasar feedback shapes host galaxies | Phys.org | Научное исследование, интересно, но не является событием с прямой пользой. |
-| 4 | Младенческий сверхинтеллект и спецслужбы по навозу | N+1 | Это обзор книг, а не новость о событии. |
-| 4 | Doctors' phone habits reveal a more nuanced story about the effects of screen time | Medical Xpress | Это аналитическая статья о привычках, а не новость. |
-| 4 | На участие в восьмой Московской неделе моды открыли прием заявок | ТАСС | Корпоративный анонс. |
-| 3 | От поддельных билетов до дипфейков: чего ждать от мошенников в новогодние праздники и | Hi-Tech Mail | Предупреждение о мошенниках, не является хорошей новостью. |
-| 3 | The end of the world? Why some experts are worried - and others aren't | BBC | Спекуляции на тему конца света, не является хорошей новостью. |
-| 3 | Люзенков после 3:1 с «Адмиралом»: «Ключевой момент был в третьем периоде, когда «Сиби | Спортс.ру | Рядовой спортивный матч. |
-| 3 | Returning Raducanu confident but expects 'hiccups' after seven months out | BBC Sport | Возвращение после травмы — рядовое событие. |
-| 3 | Почему для ремонта электрокара нужен айтишник — объясняет эксперт | Hi-Tech Mail | Совет эксперта, не является новостью. |
-| 3 | Tennessee man moved $21k from joint accounts; court upholds equal divorce split | Times of India | Судебное решение по разделу имущества. |
-| 3 | Cross ends Greaves' dream run as Littler marches on | BBC Sport | Рядовой спортивный результат. |
-| 2 | Тренер «Адмирала» Браташ не пришел на пресс-конференцию после 1:3 с «Сибирью» | Спортс.ру | Спортивная новость, не соответствующая критериям значимости. |
-| 2 | Heads of AI companies to face U.S. Congress in February as Democrats seek regulation | CBC | Политическое событие, не подходит по правилам. |
-| 2 | A direct threat or pretext? What images of alleged Cuban drones shared by Trump revea | France 24 | Политика и конфликт. |
-| 2 | Финляндия модернизирует военную технику почти за €41 млн | ТАСС | Военная тема. |
-| 2 | US strikes on Cuba draw African criticism | Deutsche Welle | Политика и международный конфликт. |
-| 2 | Train crashes into SUV stuck on railway tracks in New York | Al Jazeera | Происшествие, негатив. |
-| 2 | Россияне получат меньше премий по итогам года | Лента.ру | Негативная экономическая новость. |
-| 2 | «Мемфис» потерял новичка Карима Лопеса на неопределенный срок | Спортс.ру | Спортивная травма — рядовое событие. |
-| 0 | Pakistani woman kills 5-year-old son to complete dark web game punishment task | Times of India | Трагедия, негатив. |
+| 3 | Гигапикселями по Вселенной: как обсерватория Веры Рубин меняет представление о мире в | ТАСС | нейтрально |
+| 3 | Почеттино об отмене бана Балогуна: «Кто знает, как все было на самом деле? Юристы фед | Спортс.ру | плюсы: помог |
+| 3 | BBI: Илон Маск и Джефф Безос увеличили свое состояние вполовину за год | ТАСС | плюсы: увеличил |
+| 2 | Manhattan student, 16, completes 12 AP courses; wins full Wharton scholarship | Times of India | нейтрально |
+| 2 | Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record  | Good News Network | плюсы: record |
+| 2 | У Неймара родился пятый ребенок | Лента.ру | плюсы: родил |
+| 2 | Никишин и Свечников помогли «Каролине» обыграть «Питтсбург» | Лента.ру | плюсы: помог |
+| 1 | Butterfly numbers booming in an 'unlikely spot' | BBC Наука | нейтрально |
+| 1 | Giant radio bubbles offer clues to the origin of odd radio circles | Phys.org | нейтрально |
+| 1 | В метро Москвы вышел «Русич» с оформлением городов Золотого кольца | Hi-Tech Mail | нейтрально |
+| 1 | Топ-10 новинок декабря: iQOO 16, TCL P80 и техника Mijia от Xiaomi | Hi-Tech Mail | нейтрально |
+| 1 | «Милан» и «Виртус» завершили последние финансовые годы с убытками | Спортс.ру | нейтрально |
+| 0 | ‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims? | Al Jazeera | плюсы: cub; минусы: threat |
+| 0 | Физики поспорили о природе загадочного события LZ | N+1 | нейтрально |
+| 0 | Chelsea open to selling Fofana - Wednesday's gossip | BBC Sport | нейтрально |
+| 0 | Netflix unwraps a brutal battle for Earth in ‘3 Body Problem’ season 2 trailer (video | Space.com | нейтрально |
+| 0 | Hasina return row: Awami League alleges journalists attacked at border | Times of India | нейтрально |
+| 0 | Israel joining UNICEF board despite killing more than 20,000 children | Al Jazeera | нейтрально |
+| 0 | Russia and Ukraine POW exchange underway in Belarus | Deutsche Welle | нейтрально |
+| 0 | Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire | France 24 | нейтрально |
+| 0 | Google’s Gemini AI code breach is being investigated by the FBI | The Verge | нейтрально |
+| 0 | Gravity shapes seafloor volcanoes on ocean worlds | Phys.org | нейтрально |
+| 0 | Fleming is a coach, not a magician - he needs time to fix England's top seven | BBC Sport | нейтрально |
+| 0 | Aluko likely to lead Ipswich in next two games | BBC Sport | нейтрально |
+| -0 | Андриевский о 4:3 с «Сочи»: «Удаления нас подкосили, концовочку «Амур» провел не очен | Спортс.ру | скучное: гол в |
 
 </details>
 
@@ -104,33 +104,33 @@
 | Hi-Tech Mail | 50 | 368 | 77 | 31 |
 | Спортс.ру | 20 | 1029 | 35 | 22 |
 | ABC Australia | 25 | 322 | 33 | 23 |
-| BBC Sport | 36 | 648 | 32 | 12 |
-| Medical Xpress | 30 | 73 | 27 | 13 |
+| BBC Sport | 37 | 648 | 32 | 12 |
+| Medical Xpress | 30 | 73 | 27 | 14 |
 | Phys.org | 30 | 137 | 25 | 14 |
-| Good News Network | 7 | 32 | 24 | 24 |
+| Good News Network | 8 | 32 | 24 | 24 |
 | Лента.ру | 200 | 1126 | 23 | 19 |
 | Naked Science | 19 | 54 | 19 | 16 |
 | Science Daily | 6 | 25 | 17 | 13 |
 | Africanews | 33 | 91 | 16 | 8 |
 | Mongabay | 32 | 55 | 16 | 12 |
-| BBC Наука | 12 | 39 | 15 | 8 |
+| BBC Наука | 13 | 39 | 15 | 8 |
 | France 24 | 24 | 146 | 12 | 5 |
 | Al Jazeera | 25 | 426 | 11 | 5 |
-| Space.com | 8 | 34 | 9 | 5 |
+| Space.com | 9 | 34 | 9 | 5 |
 | My Modern Met | 10 | 20 | 9 | 9 |
 | BBC | 28 | 126 | 7 | 2 |
 | The Japan Times | 30 | 220 | 7 | 1 |
 | Science Daily Здоровье | 2 | 10 | 7 | 6 |
 | N+1 | 10 | 45 | 5 | 3 |
-| Deutsche Welle | 22 | 113 | 3 | 1 |
-| CBC | 15 | 28 | 3 | 0 |
+| Deutsche Welle | 23 | 113 | 3 | 1 |
+| CBC | 14 | 28 | 3 | 0 |
 | Smithsonian | 7 | 9 | 3 | 2 |
 | Такие дела | 1 | 3 | 2 | 0 |
 | NASA | 6 | 17 | 2 | 1 |
 | Reasons to be Cheerful | 0 | 2 | 1 | 1 |
 | The Verge | 10 | 38 | 1 | 1 |
 | ESA | 1 | 7 | 0 | 0 |
-| Good News Network Земля | 1 | 0 | 0 | 0 |
+| Good News Network Земля | 2 | 0 | 0 | 0 |
 | Good News Network Животные | 2 | 0 | 0 | 0 |
 | Good News Network Дети | 2 | 0 | 0 | 0 |
 | Open Culture | 3 | 5 | 0 | 0 |
