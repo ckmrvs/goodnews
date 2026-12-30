@@ -1,19 +1,21 @@
-# Последний запуск — 30.12.2026 21:02 МСК
+# Последний запуск — 30.12.2026 21:31 МСК
 
-- собрано свежих новостей: 848
-- отсеяно: уже видели — 456, стоп-слово — 3, дубль — 30
-- дошло до оценки: 359
+- собрано свежих новостей: 889
+- отсеяно: уже видели — 467, стоп-слово — 8, дубль — 30
+- дошло до оценки: 384
 - модель: gemini-3.1-flash-lite, оценено 25
-- не прошло проверку настроения: 2
-  - Женщина отсудила 9 млн долларов за увольнение из-за болезни (3) — женщину уволили из-за тяжелой болезни
-  - Ученые рекомендуют снизить целевой уровень артериального давления (5) — новые рекомендации помогут снизить риск инфарктов
-- добавлено в очередь: 2
+- переписано неудачных текстов: 2 из 2
+- не прошло проверку настроения: 1
+  - Южная Калифорния готовится к наводнениям из-за мощных штормов (2) — региону грозят сильные наводнения и ураганный ветер
+- убрано повторов: 1
+  - В России увеличили мощность квантовых компьютеров = В России создали два 100-кубитных квантовых компьютера
+- добавлено в очередь: 3
 - опубликовано: 1, осталось в запасе: 58
 
 ## Что опубликовано
 
-- **В Греции построили дома, спрятанные в скалах** (Hi-Tech Mail, культура) — категория «культура» по очереди
-- картинка: 1200×675
+- **11-летняя Бодхана Сиванандан заняла второе место на чемпионате мира по блицу** (ТАСС, дети) — категория «дети» по очереди
+- картинка: без картинки (картинки нет)
 
 ## Запас по категориям
 
@@ -70,31 +72,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | California woman lost job after seeking remote work for cancer care; wins $9m | Times of India | История борьбы за права работника и победа справедливости в суде после несправед |
-| 7 | How low should your blood pressure go? Researchers make the case for going lower | Science Daily Здоровье | Медицинское исследование с понятной пользой для здоровья широкой аудитории. |
-| 6 | A new family of exotic particles made entirely of charm quarks | Phys.org | Научное открытие в области физики элементарных частиц, расширяющее понимание уст |
-| 6 | New Euro Banknotes Will Celebrate Europe’s Birds and Natural Landscapes | My Modern Met | Интересная новость о смене дизайна валюты с акцентом на природу и экологию. |
-| 6 | Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and | Space.com | Подборка красивых и вдохновляющих кадров из космоса за год. |
-| 6 | Giant radio bubbles offer clues to the origin of odd radio circles | Phys.org | Астрономическое открытие, расширяющее знания о космосе. |
-| 6 | Число корпоративных волонтеров в компании-лидере ЭКГ-рейтинга выросло вчетверо | ТАСС | Хорошая новость о росте волонтерства и социальной ответственности бизнеса. |
-| 5 | Loughnane beats McCoy's calendar year record | BBC Sport | Спортивный рекорд, но это узкоспециализированная новость о скачках, не имеющая ш |
-| 5 | Emirati business women hit new record in 2026 ― despite gender bias | Deutsche Welle | Экономическая новость, не является радостным событием в чистом виде. |
-| 5 | A Yellow-Bellied Bird With a Strange Call Appeared in Rhode Island. Birders Are Flock | Smithsonian | Любопытная новость о редкой птице, но без значимого события. |
-| 4 | В Москве создали космический мини-шаттл | Лента.ру | Техническая новость без подробностей. |
-| 4 | India's astrologers losing customers to AI apps | Deutsche Welle | Любопытная тенденция, но не радостная новость. |
-| 3 | Шахматист Карлсен в пятый раз подряд выиграл чемпионат мира по блицу | ТАСС | Рядовая спортивная победа, не подходит под критерии исключительности. |
-| 3 | Питер Уиндзор о Хорнере и «Феррари»: «Успехи Кристиана в «Ред Булл» полностью строили | Спортс.ру | Спортивная аналитика, не является новостью о событии. |
-| 3 | Экс-глава PlayStation оценил успех Clair Obscur: Expedition 33 | Лента.ру | Корпоративный анонс/мнение. |
-| 3 | Musk's SpaceX secretly used Claude to train Grok, Anthropic raises objections | Times of India | Корпоративный конфликт. |
-| 3 | Aston Villa vs Liverpool LIVE: Premier League | Al Jazeera | Рядовой спортивный матч. |
-| 2 | Каори Сакамото: «Личный турнир в Милане дался тяжело. Я впала в настоящее отчаяние и  | Спортс.ру | Спортивная новость о личных переживаниях и завершении карьеры, не является выдаю |
-| 2 | Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack | BBC | Политическая аналитика. |
-| 2 | Spain’s king nominates right-wing leader to face parliamentary PM vote | Al Jazeera | Политическая новость. |
-| 2 | Why Trump can't expect a repeat of Venezuela-style regime change in Cuba | France 24 | Политическая аналитика. |
-| 2 | Pix of the Day: 30 December, 2026 - Hooded vultures poisoned and beheaded in The Gamb | Africanews | Негативная новость о гибели животных. |
-| 2 | Car leaves path of destruction in Colorado craft store crash | BBC | Происшествие, негатив. |
-| 2 | Trump overturns Obama's openings to Iran and Cuba | France 24 | Политическая новость. |
-| 1 | Loughnane passes McCoy's single-code mark for year | BBC Sport | дубль другой новости |
+| 8 | 11-летняя шахматистка Сиванандан стала вице-чемпионкой мира по блицу | ТАСС | Успех юной спортсменки на мировом уровне. |
+| 7 | California reels from another winter storm as New Year's parade faces uncertainty | BBC Наука | Хорошая новость о методе терапии для пациентов с болезнью Паркинсона. |
+| 7 | В России увеличили число кубитов в квантовых компьютерах: что это значит | Hi-Tech Mail | Важное достижение в области квантовых вычислений. |
+| 6 | French Duo Pinaffo & Pluvinage Make Air Visible With Mesmerizing Kinetic Installation | My Modern Met | Интересная новость из мира искусства и технологий. |
+| 6 | Gravity shapes seafloor volcanoes on ocean worlds | Phys.org | Научное открытие о строении вулканов на других планетах. |
+| 5 | A simple model could explain why some plant roots grow in waves | Phys.org | Любопытное научное наблюдение, но без практического применения. |
+| 4 | WWE внедрила ИИ для продвижения рестлеров по активности в соцсетях | Hi-Tech Mail | Нейтральная новость о внедрении ИИ в корпоративные процессы. |
+| 3 | Ахтямов о России и Канаде: «По климату Торонто напоминает Казань, но менталитет у люд | Спортс.ру | Спортивное интервью, не является новостью о выдающемся достижении. |
+| 3 | Jarman Impey lived life in the fast lane but always behaved, friend says | ABC Australia | Воспоминания о человеке, не является новостью. |
+| 3 | Декабрь в Москве окажется близок к одному рекорду | Лента.ру | Погодная сводка, не является хорошей новостью. |
+| 3 | Шэмс Чарания: «Карри был шокирован обменом Грина, но доверяет руководству «Голден Стэ | Спортс.ру | Спортивные сплетни и инсайды. |
+| 3 | Ruthless Anderson books spot in 11th quarter-final | BBC Sport | Рядовая спортивная победа. |
+| 3 | AI may displace 15-20 lakh tech jobs in India by 2031, create up to 40 lakh new roles | Times of India | Прогноз рынка труда, не является хорошей новостью. |
+| 3 | Никишин и Свечников помогли «Каролине» обыграть «Питтсбург» | Лента.ру | Рядовая спортивная победа. |
+| 2 | Devine 'just couldn't give anymore' at Glens | BBC Sport | Новость об увольнении тренера из-за проблем со здоровьем. |
+| 2 | Centre constitutes delimitation commission; CEC Gyanesh Kumar to serve as ex officio  | Times of India | Политическая новость. |
+| 2 | Switzerland offers to negotiate US-Cuba crisis as European criticism grows | Al Jazeera | Политическая новость. |
+| 2 | Russia and Ukraine POW exchange underway in Belarus | Deutsche Welle | Политическая новость о конфликте. |
+| 2 | Largest Russia-Ukraine POW swap since start of war enters final stage | France 24 | Политическая новость о конфликте. |
+| 2 | 2026 was the year we realised how fragile the economy is | ABC Australia | Экономический обзор, не является хорошей новостью. |
+| 2 | В Дудинке восстановили теплоснабжение в 118 из 126 многоквартирных домов | ТАСС | Новость об аварийной ситуации в ЖКХ. |
+| 2 | How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah? | Al Jazeera | Политическая новость. |
+| 2 | African states condemn US strikes on Cuba | Deutsche Welle | Политическая новость. |
+| 1 | Bishop says more than 30 Christians beheaded in Mozambique | BBC | Трагическая новость о гибели людей. |
+| 0 | New study could help bring therapeutic singing to more people living with Parkinson's | Medical Xpress |  |
 
 </details>
 
@@ -102,31 +104,31 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Times of India | 47 | 1041 | 205 | 18 |
-| ТАСС | 99 | 1279 | 150 | 33 |
-| Hi-Tech Mail | 6 | 371 | 77 | 33 |
-| Спортс.ру | 20 | 1037 | 35 | 22 |
-| ABC Australia | 25 | 325 | 33 | 23 |
-| BBC Sport | 42 | 655 | 32 | 13 |
+| Times of India | 48 | 1043 | 205 | 18 |
+| ТАСС | 99 | 1281 | 151 | 34 |
+| Hi-Tech Mail | 50 | 373 | 78 | 33 |
+| Спортс.ру | 20 | 1039 | 35 | 22 |
+| ABC Australia | 25 | 327 | 33 | 23 |
+| BBC Sport | 41 | 657 | 32 | 13 |
 | Good News Network | 10 | 35 | 27 | 24 |
-| Medical Xpress | 30 | 75 | 27 | 14 |
-| Phys.org | 30 | 145 | 25 | 14 |
-| Лента.ру | 200 | 1131 | 23 | 19 |
-| Naked Science | 16 | 54 | 19 | 16 |
+| Medical Xpress | 30 | 76 | 27 | 14 |
+| Phys.org | 30 | 147 | 25 | 14 |
+| Лента.ру | 200 | 1133 | 23 | 19 |
+| Naked Science | 13 | 54 | 19 | 16 |
 | Science Daily | 9 | 28 | 18 | 13 |
-| BBC Наука | 13 | 40 | 16 | 8 |
+| BBC Наука | 14 | 41 | 17 | 8 |
 | Africanews | 36 | 94 | 16 | 8 |
 | Mongabay | 32 | 55 | 16 | 12 |
-| France 24 | 24 | 151 | 12 | 5 |
-| Al Jazeera | 25 | 433 | 11 | 5 |
+| France 24 | 24 | 152 | 12 | 5 |
+| Al Jazeera | 25 | 435 | 11 | 5 |
 | Science Daily Здоровье | 7 | 13 | 10 | 6 |
-| My Modern Met | 10 | 23 | 10 | 9 |
+| My Modern Met | 10 | 24 | 10 | 9 |
 | Space.com | 12 | 38 | 9 | 5 |
-| BBC | 31 | 130 | 7 | 2 |
+| BBC | 31 | 131 | 7 | 2 |
 | The Japan Times | 30 | 220 | 7 | 1 |
 | N+1 | 10 | 46 | 5 | 3 |
 | Smithsonian | 10 | 12 | 4 | 2 |
-| Deutsche Welle | 24 | 119 | 3 | 1 |
+| Deutsche Welle | 23 | 121 | 3 | 1 |
 | CBC | 14 | 28 | 3 | 0 |
 | Такие дела | 1 | 3 | 2 | 0 |
 | NASA | 5 | 18 | 2 | 1 |
