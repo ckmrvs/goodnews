@@ -662,31 +662,6 @@
   "checked": true
  },
  {
-  "id": "news717756542",
-  "title": "Researchers teach AI to link brain structure and activity, improving depression classification",
-  "title_ru": "ИИ научили диагностировать депрессию по структуре мозга",
-  "post": "Исследователи обучили нейросеть анализировать структуру мозга и активность его зон. Это поможет врачам точнее определять тип депрессии у конкретного пациента и подбирать более эффективное лечение, учитывая индивидуальные особенности организма.",
-  "summary": "Depression is a complex mental health condition associated with differences in brain structure and communication between brain regions. These patterns vary considerably among individuals, making consistent brain-based patterns difficult to identify. While clinical assessments remain essential, AI and neuroimaging offer opportunities to investigate this biological diversity.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-from-korea.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-ai-link-brain-depression-classification.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "dea275740a0b8f29",
-  "roots": [
-   "депр",
-   "диаг",
-   "мозг",
-   "науч",
-   "стру"
-  ],
-  "queued_at": "2026-12-29T15:31:29+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "news717755572",
   "title": "New mapping method helps cities pinpoint sources of neighborhood air pollution",
   "title_ru": "Разработан метод точного поиска источников загрязнения воздуха в городах",
@@ -1391,6 +1366,31 @@
   "queued_at": "2026-12-30T08:16:24+00:00",
   "checked": true,
   "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-30/dramatic-rescue-esperance-tourists-beach-safety/107545224",
+  "title": "Dramatic rescue after near-drowning at Esperance's 'most dangerous beach'",
+  "title_ru": "Австралиец спас тонущего человека на опасном пляже",
+  "post": "Мужчина бросился в океан на опасном пляже, чтобы помочь тонущему человеку. Несмотря на сильные волны, ему удалось вытащить пострадавшего на берег и предотвратить трагедию.",
+  "summary": "When Addam Edwards went into the ocean to help a man in trouble, he was scared they would both get stuck in the \"solid swell\".",
+  "image": "https://live-production.wcms.abc-cdn.net.au/6c8e746395484ce2503906c01d12978c?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-30/dramatic-rescue-esperance-tourists-beach-safety/107545224",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "герои",
+  "score": 10.0,
+  "fingerprint": "ea7534a4beae9552",
+  "roots": [
+   "авст",
+   "опас",
+   "пляж",
+   "тону",
+   "чело"
+  ],
+  "queued_at": "2026-12-30T09:31:33+00:00",
+  "checked": true,
+  "joy": 10,
   "edition": 2
  }
 ]
