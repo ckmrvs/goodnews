@@ -1,21 +1,23 @@
-# Последний запуск — 30.12.2026 20:32 МСК
+# Последний запуск — 30.12.2026 21:02 МСК
 
-- собрано свежих новостей: 692
-- отсеяно: уже видели — 432, стоп-слово — 5, дубль — 18
-- дошло до оценки: 237
+- собрано свежих новостей: 848
+- отсеяно: уже видели — 456, стоп-слово — 3, дубль — 30
+- дошло до оценки: 359
 - модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 2 из 2
-- добавлено в очередь: 3
-- опубликовано: 1, осталось в запасе: 59
+- не прошло проверку настроения: 2
+  - Женщина отсудила 9 млн долларов за увольнение из-за болезни (3) — женщину уволили из-за тяжелой болезни
+  - Ученые рекомендуют снизить целевой уровень артериального давления (5) — новые рекомендации помогут снизить риск инфарктов
+- добавлено в очередь: 2
+- опубликовано: 1, осталось в запасе: 58
 
 ## Что опубликовано
 
-- **Редкие часы Rolex найдены среди инструментов в гараже** (Times of India, общество) — категория «общество» по очереди
-- картинка: 1200×630
+- **В Греции построили дома, спрятанные в скалах** (Hi-Tech Mail, культура) — категория «культура» по очереди
+- картинка: 1200×675
 
 ## Запас по категориям
 
-технологии — 12, медицина — 11, животные — 10, космос — 5, природа — 5, добрые дела — 5, культура — 4, общество — 3, наука — 2, герои — 2
+технологии — 12, медицина — 11, животные — 10, космос — 5, природа — 5, добрые дела — 5, общество — 3, культура — 3, наука — 2, герои — 2
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -42,7 +44,6 @@
 | 8 | Создан экспресс-тест для быстрого подбора антибиотиков | медицина | ТАСС |
 | 8 | Часовщик создал новогодние часы со снегопадом внутри | культура | Hi-Tech Mail |
 | 8 | В Калифорнии спасли более 500 испачканных нефтью птиц | животные | Smithsonian |
-| 8 | В Греции построили дома, спрятанные в скалах | культура | Hi-Tech Mail |
 | 8 | В Тихом океане нашли подводную гору выше Бурдж-Халифы | природа | Hi-Tech Mail |
 | 8 | Абхазия отправила партию мандаринов для детей из Дудинки | добрые дела | ТАСС |
 | 8 | Австралийские рейнджеры спасают редких ящериц | животные | Mongabay |
@@ -61,6 +62,7 @@
 | 7 | Кровь животных поможет сделать современные строительные растворы водостойкими | технологии | Phys.org |
 | 7 | Разработан пластырь, который держится даже во рту | технологии | Medical Xpress |
 | 7 | Разработан метод точного поиска источников загрязнения воздуха в городах | технологии | Phys.org |
+| 7 | В ChatGPT появилась функция создания приложений для iOS | технологии | Hi-Tech Mail |
 
 </details>
 
@@ -68,31 +70,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 9 | ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert | Good News Network | Успешная программа по восстановлению популяции редкого вида животных. |
-| 9 | A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors | Science Daily Здоровье | Важное медицинское открытие, которое поможет точнее диагностировать болезнь Альц |
-| 8 | Scientists discover how discarded strawberry leaves could help fight Parkinson’s | Science Daily | Перспективное исследование, которое может помочь в лечении тяжелого заболевания. |
-| 7 | Россия направила в ЦАР 264 тонны продовольственной помощи | ТАСС | Гуманитарная помощь нуждающимся. |
-| 6 | Гибридный ИИ-чип GPNPU сократил трафик памяти на 99,6% и обошелся без CUDA | Hi-Tech Mail | Технологическое достижение, которое может сделать работу нейросетей эффективнее. |
-| 5 | Marvel at the Wonder of Our Solar System and Beyond With These 11 Stunning Celestial  | Smithsonian | Познавательный список астрономических событий, но не является новостью. |
-| 5 | Home of human spaceflight... from space  / Space photo of the day for Dec. 30, 2026 | Space.com | Красивое фото из космоса, но не является новостью. |
-| 5 | Can a bellbird really kill a gum tree? Amazingly, the answer is 'yes' (with some help | Phys.org | Интересный биологический факт, но не является новостью. |
-| 5 | How the quest for immortality gave us fireworks | Deutsche Welle | Исторический экскурс, не является новостью. |
-| 4 | From praise‑singers to hypemen: How Nigeria turned flattery into a business | Phys.org | Любопытный этнографический факт, но не является хорошей новостью. |
-| 4 | 9 anticipated cultural highlights of 2027 | Deutsche Welle | Анонс культурных событий, не является новостью о свершившемся событии. |
-| 3 | Why has the RBI reportedly asked banks to simulate cyberattack scenarios | Times of India | Предупреждение о кибербезопасности, не является хорошей новостью. |
-| 3 | Snapchat owner agrees to pay up to $500m in US child safety settlement | BBC | Новость о судебном урегулировании и штрафах, не является хорошей новостью. |
-| 3 | «Факел» арендовал Пономарчука у ЦСКА до конца сезона | Спортс.ру | Рядовой трансфер в спорте. |
-| 3 | Ruthless Anderson books spot in 11th quarter-final | BBC Sport | Рядовая спортивная победа. |
-| 3 | Находка ИИ вскрыла 26-летнюю дыру в Linux | Hi-Tech Mail | Предупреждение об уязвимости, не является хорошей новостью. |
-| 3 | Noida schools up to Class 8 shut till January 6 amid cold wave, applies to all boards | Times of India | Инструкция/предупреждение из-за погоды, не является хорошей новостью. |
-| 2 | Моуринью устраивает игра Трента в центре поля – поэтому он согласился отпустить Питар | Спортс.ру | Спортивная новость о трансферах и тактических решениях тренера, не подходит под  |
-| 2 | I expected more from Scarlets squad - boss Davies | BBC Sport | Рядовая новость о спортивном клубе, не является хорошей новостью. |
-| 2 | Ukraine war: The battle goes underground | France 24 | Военная тематика, не подходит для канала. |
-| 2 | ТАСС: летевший из Люксембурга в США самолет вернулся из-за тревоги на борту | ТАСС | Негативная новость о происшествии, не является хорошей новостью. |
-| 2 | Record crises, eroding rules: Is the world becoming more unstable? | Al Jazeera | Политическая и негативная повестка. |
-| 2 | Voter apathy threatens turnout in Nigeria's general election | Africanews | Политическая новость о низкой явке на выборах. |
-| 2 | Malagasy police combat seasonal crime wave | France 24 | Криминальная хроника. |
-| 2 | Cuban president says US claims of drone threat ‘completely ridiculous’ | Al Jazeera | Политический конфликт и споры. |
+| 8 | California woman lost job after seeking remote work for cancer care; wins $9m | Times of India | История борьбы за права работника и победа справедливости в суде после несправед |
+| 7 | How low should your blood pressure go? Researchers make the case for going lower | Science Daily Здоровье | Медицинское исследование с понятной пользой для здоровья широкой аудитории. |
+| 6 | A new family of exotic particles made entirely of charm quarks | Phys.org | Научное открытие в области физики элементарных частиц, расширяющее понимание уст |
+| 6 | New Euro Banknotes Will Celebrate Europe’s Birds and Natural Landscapes | My Modern Met | Интересная новость о смене дизайна валюты с акцентом на природу и экологию. |
+| 6 | Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and | Space.com | Подборка красивых и вдохновляющих кадров из космоса за год. |
+| 6 | Giant radio bubbles offer clues to the origin of odd radio circles | Phys.org | Астрономическое открытие, расширяющее знания о космосе. |
+| 6 | Число корпоративных волонтеров в компании-лидере ЭКГ-рейтинга выросло вчетверо | ТАСС | Хорошая новость о росте волонтерства и социальной ответственности бизнеса. |
+| 5 | Loughnane beats McCoy's calendar year record | BBC Sport | Спортивный рекорд, но это узкоспециализированная новость о скачках, не имеющая ш |
+| 5 | Emirati business women hit new record in 2026 ― despite gender bias | Deutsche Welle | Экономическая новость, не является радостным событием в чистом виде. |
+| 5 | A Yellow-Bellied Bird With a Strange Call Appeared in Rhode Island. Birders Are Flock | Smithsonian | Любопытная новость о редкой птице, но без значимого события. |
+| 4 | В Москве создали космический мини-шаттл | Лента.ру | Техническая новость без подробностей. |
+| 4 | India's astrologers losing customers to AI apps | Deutsche Welle | Любопытная тенденция, но не радостная новость. |
+| 3 | Шахматист Карлсен в пятый раз подряд выиграл чемпионат мира по блицу | ТАСС | Рядовая спортивная победа, не подходит под критерии исключительности. |
+| 3 | Питер Уиндзор о Хорнере и «Феррари»: «Успехи Кристиана в «Ред Булл» полностью строили | Спортс.ру | Спортивная аналитика, не является новостью о событии. |
+| 3 | Экс-глава PlayStation оценил успех Clair Obscur: Expedition 33 | Лента.ру | Корпоративный анонс/мнение. |
+| 3 | Musk's SpaceX secretly used Claude to train Grok, Anthropic raises objections | Times of India | Корпоративный конфликт. |
+| 3 | Aston Villa vs Liverpool LIVE: Premier League | Al Jazeera | Рядовой спортивный матч. |
+| 2 | Каори Сакамото: «Личный турнир в Милане дался тяжело. Я впала в настоящее отчаяние и  | Спортс.ру | Спортивная новость о личных переживаниях и завершении карьеры, не является выдаю |
+| 2 | Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack | BBC | Политическая аналитика. |
+| 2 | Spain’s king nominates right-wing leader to face parliamentary PM vote | Al Jazeera | Политическая новость. |
+| 2 | Why Trump can't expect a repeat of Venezuela-style regime change in Cuba | France 24 | Политическая аналитика. |
+| 2 | Pix of the Day: 30 December, 2026 - Hooded vultures poisoned and beheaded in The Gamb | Africanews | Негативная новость о гибели животных. |
+| 2 | Car leaves path of destruction in Colorado craft store crash | BBC | Происшествие, негатив. |
+| 2 | Trump overturns Obama's openings to Iran and Cuba | France 24 | Политическая новость. |
+| 1 | Loughnane passes McCoy's single-code mark for year | BBC Sport | дубль другой новости |
 
 </details>
 
@@ -100,31 +102,31 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Times of India | 48 | 1039 | 204 | 18 |
-| ТАСС | 99 | 1277 | 150 | 33 |
-| Hi-Tech Mail | 50 | 371 | 77 | 32 |
-| Спортс.ру | 20 | 1035 | 35 | 22 |
+| Times of India | 47 | 1041 | 205 | 18 |
+| ТАСС | 99 | 1279 | 150 | 33 |
+| Hi-Tech Mail | 6 | 371 | 77 | 33 |
+| Спортс.ру | 20 | 1037 | 35 | 22 |
 | ABC Australia | 25 | 325 | 33 | 23 |
-| BBC Sport | 41 | 653 | 32 | 13 |
+| BBC Sport | 42 | 655 | 32 | 13 |
 | Good News Network | 10 | 35 | 27 | 24 |
 | Medical Xpress | 30 | 75 | 27 | 14 |
-| Phys.org | 30 | 143 | 25 | 14 |
-| Лента.ру | — | 1129 | 23 | 19 |
+| Phys.org | 30 | 145 | 25 | 14 |
+| Лента.ру | 200 | 1131 | 23 | 19 |
 | Naked Science | 16 | 54 | 19 | 16 |
 | Science Daily | 9 | 28 | 18 | 13 |
 | BBC Наука | 13 | 40 | 16 | 8 |
-| Africanews | 36 | 93 | 16 | 8 |
+| Africanews | 36 | 94 | 16 | 8 |
 | Mongabay | 32 | 55 | 16 | 12 |
-| France 24 | 24 | 149 | 12 | 5 |
-| Al Jazeera | 25 | 431 | 11 | 5 |
-| My Modern Met | 10 | 22 | 10 | 9 |
-| Science Daily Здоровье | 7 | 12 | 9 | 6 |
-| Space.com | 12 | 37 | 9 | 5 |
-| BBC | 31 | 128 | 7 | 2 |
+| France 24 | 24 | 151 | 12 | 5 |
+| Al Jazeera | 25 | 433 | 11 | 5 |
+| Science Daily Здоровье | 7 | 13 | 10 | 6 |
+| My Modern Met | 10 | 23 | 10 | 9 |
+| Space.com | 12 | 38 | 9 | 5 |
+| BBC | 31 | 130 | 7 | 2 |
 | The Japan Times | 30 | 220 | 7 | 1 |
 | N+1 | 10 | 46 | 5 | 3 |
-| Smithsonian | 10 | 11 | 4 | 2 |
-| Deutsche Welle | 24 | 117 | 3 | 1 |
+| Smithsonian | 10 | 12 | 4 | 2 |
+| Deutsche Welle | 24 | 119 | 3 | 1 |
 | CBC | 14 | 28 | 3 | 0 |
 | Такие дела | 1 | 3 | 2 | 0 |
 | NASA | 5 | 18 | 2 | 1 |
@@ -139,9 +141,3 @@
 | Colossal | 1 | 9 | 0 | 0 |
 
 </details>
-
-## Ленты, которые не ответили
-
-Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.
-
-- Лента.ру (ConnectionError)
