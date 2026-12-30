@@ -1,30 +1,5 @@
 [
  {
-  "id": "https://tass.ru/obschestvo/28457255",
-  "title": "В Екатеринбурге четыре пары зарегистрировали брак на льду катка",
-  "title_ru": "В Екатеринбурге четыре пары поженились на ледовом катке",
-  "post": "Четыре пары решили сделать свою свадьбу незабываемой и обменялись кольцами прямо на ледовом катке. После официальной части молодожены исполнили вальс на коньках под музыку.",
-  "summary": "Молодожены обменялись кольцами и станцевали вальс на коньках",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28457255",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "af7e2cd149e06701",
-  "roots": [
-   "екат",
-   "катк",
-   "ледо",
-   "поже",
-   "четы"
-  ],
-  "queued_at": "2026-12-27T09:31:34+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "0ea78f90-01da-11f2-b69b-798f8cc17373",
   "title": "Prague: Swimmers brave chilly Czech river for a traditional race",
   "title_ru": "В Праге прошел традиционный зимний заплыв",
@@ -1270,31 +1245,6 @@
   "edition": 2
  },
  {
-  "id": "ff21f86c-0422-11f2-a180-a9ea54411e71",
-  "title": "Landmark EU anti-deforestation law takes effect",
-  "title_ru": "В Евросоюзе вступил в силу закон о защите лесов",
-  "post": "Новый закон Евросоюза запрещает продажу товаров, производство которых привело к вырубке лесов. Экологи называют это важным шагом в борьбе с изменением климата и защите природных экосистем по всему миру.",
-  "summary": "A landmark EU law banning the sale of several goods cultivated on deforested lands came into force Wednesday after several years of delay. Adopted in 2023, the legislation has been hailed by green groups as a breakthrough in the fight to protect nature and combat climate change.",
-  "image": "https://s.france24.com/media/display/c9bc647e-0421-11f2-a882-dda51d11c6f2/w:1024/p:16x9/AP26224710252412.jpg",
-  "link": "https://www.france24.com/en/europe/20261230-landmark-eu-anti-deforestation-law-takes-effect",
-  "source": "France 24",
-  "lang": "en",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "25020723c5658875",
-  "roots": [
-   "всту",
-   "евро",
-   "зако",
-   "защи",
-   "лесо"
-  ],
-  "queued_at": "2026-12-30T07:46:20+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://www.aljazeera.com/?t=1798615135",
   "title": "Vikings lead traditional torchlight procession in Scotland",
   "title_ru": "В Эдинбурге прошло традиционное факельное шествие",
@@ -1391,6 +1341,31 @@
   "queued_at": "2026-12-30T09:31:33+00:00",
   "checked": true,
   "joy": 10,
+  "edition": 2
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/30/v-sadu-ermitazh-ustroyat-besplatnyy-prazdnik-s-ledovym-shou-v-novyy-god/",
+  "title": "В саду «Эрмитаж» устроят бесплатный праздник с ледовым шоу в Новый год",
+  "title_ru": "В саду Эрмитаж устроят бесплатный праздник с ледовым шоу",
+  "post": "В новогодние праздники сад Эрмитаж превратится в площадку для зимних торжеств. Посетителей ждут бесплатные ледовые шоу и праздничная программа для всей семьи.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/30/12/20261230125445183/pic_0aa3ccf03c9068a5976ba280e62ca75b.jpg",
+  "link": "https://lenta.ru/news/2026/12/30/v-sadu-ermitazh-ustroyat-besplatnyy-prazdnik-s-ledovym-shou-v-novyy-god/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "культура",
+  "score": 8.0,
+  "fingerprint": "908cb2bc60bddc31",
+  "roots": [
+   "бесп",
+   "ледо",
+   "праз",
+   "устр",
+   "эрми"
+  ],
+  "queued_at": "2026-12-30T10:01:50+00:00",
+  "checked": true,
+  "joy": 8,
   "edition": 2
  }
 ]
