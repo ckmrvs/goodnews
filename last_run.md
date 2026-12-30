@@ -1,20 +1,20 @@
-# Последний запуск — 30.12.2026 16:01 МСК
+# Последний запуск — 30.12.2026 16:33 МСК
 
-- собрано свежих новостей: 804
-- отсеяно: уже видели — 477, стоп-слово — 9, дубль — 19
-- дошло до оценки: 299
+- собрано свежих новостей: 816
+- отсеяно: уже видели — 503, стоп-слово — 5, дубль — 20
+- дошло до оценки: 288
 - модель: gemini-3.1-flash-lite, оценено 25
-- добавлено в очередь: 2
+- добавлено в очередь: 1
 - опубликовано: 1, осталось в запасе: 55
 
 ## Что опубликовано
 
-- **Спасатели помогли детенышу койота, пострадавшему от кактуса** (Лента.ру, животные) — категория «животные» по очереди
-- картинка: 1280×960
+- **ИИ-дроны помогли найти древние наскальные рисунки** (ABC Australia, технологии) — категория «технологии» по очереди
+- картинка: 862×485
 
 ## Запас по категориям
 
-технологии — 12, животные — 10, медицина — 10, космос — 5, природа — 4, общество — 3, культура — 3, добрые дела — 3, наука — 2, герои — 2, спорт — 1
+технологии — 11, животные — 10, медицина — 10, космос — 5, природа — 4, общество — 3, культура — 3, добрые дела — 3, наука — 2, герои — 2, спорт — 1, история — 1
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -47,12 +47,12 @@
 | 8 | В Калифорнии спасли более 500 испачканных нефтью птиц | животные | Smithsonian |
 | 8 | В Греции построили дома, спрятанные в скалах | культура | Hi-Tech Mail |
 | 8 | В Тихом океане нашли подводную гору выше Бурдж-Халифы | природа | Hi-Tech Mail |
-| 8 | ИИ-дроны помогли найти древние наскальные рисунки | технологии | ABC Australia |
 | 8 | Абхазия отправила партию мандаринов для детей из Дудинки | добрые дела | ТАСС |
 | 8 | Австралийские рейнджеры спасают редких ящериц | животные | Mongabay |
 | 8 | В Китае создали авто на магнитной подушке для Луны | технологии | ТАСС |
 | 8 | В Линкольншире высадят полмиллиона деревьев | природа | BBC Наука |
 | 8 | В Аризоне заметили ягуара | природа | Phys.org |
+| 8 | Музей признал вклад коренных народов в научные коллекции | история | Smithsonian |
 | 7 | Создан новый биогель для печати живых тканей | медицина | Phys.org |
 | 7 | В Нигерии прошел крупнейший уличный карнавал | общество | Africanews |
 | 7 | Робот NEO успешно пробежал по солончаку в жару | технологии | Hi-Tech Mail |
@@ -67,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 9 | Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Communit | Good News Network | Трогательная история о благотворительности, которая длится 10 лет. |
-| 7 | How Pakistani music transcends political borders | Deutsche Welle | Хорошая новость о том, как культура объединяет людей вопреки политике. |
-| 6 | When machines find the proof, who does the understanding? | Phys.org | Интересная историческая заметка о математике. |
-| 5 | Наука плавного сцепления | Naked Science | Техническая статья о работе автомобильного узла, познавательно, но не является н |
-| 5 | Waist circumference decreased among users of a weight management app | Medical Xpress | Результаты исследования приложения для похудения, нейтрально. |
-| 5 | The anatomy of a simple splash of liquid | Phys.org | Научно-популярная заметка о физике капли, любопытно. |
-| 4 | How a South African teenager ended up playing with England's 1966 winners | BBC Sport | Историческая справка о спорте, любопытно, но не новость. |
-| 3 | Nvidia funded an explosion of AI companies — now it might leave them hanging | The Verge | Бизнес-аналитика, корпоративные риски. |
-| 3 | Георгиев после 2:1 с ЦСКА: «Обороне уделяется большое внимание, меньшинство у «Спарта | Спортс.ру | Спортивная цитата, рядовой матч. |
-| 3 | Cross ends Greaves' dream run as Littler marches on | BBC Sport | Спортивные результаты, рядовое событие. |
-| 3 | Владислав Гавриков: «Бобровский и Панарин помогли с адаптацией в «Коламбусе». В США в | Спортс.ру | Интервью спортсмена, личный опыт. |
-| 3 | Аэропорты Москвы вернулись к штатной работе | Лента.ру | Информационное сообщение, не является радостной новостью. |
-| 2 | England to discuss moving Root & Brook up order | BBC Sport | Спортивная аналитика, обсуждение тактики, не является значимым событием. |
-| 2 | Менеджер Ферстаппена: «Макс может выступить в Ле-Мане в подходящий момент» | Спортс.ру | Спортивные слухи и планы, не является свершившимся событием. |
-| 2 | 'Unrelenting' storms set to slam California | Phys.org | Предупреждение о погоде, не является хорошей новостью. |
-| 2 | Pope Leo urges US and Cuba to end conflict through dialogue | Deutsche Welle | Политика, международные отношения. |
-| 2 | Pennsylvania dad fears car park driveway puts kids at risk; court orders review | Times of India | Бытовой конфликт, судебное разбирательство. |
-| 1 | Russian strikes plunge parts of Ukraine into darkness before New Year truce | ABC Australia | Военный конфликт, негатив. |
-| 1 | Курс доллара к рублю вырос перед Новым годом | Лента.ру | Биржевые сводки, негатив. |
-| 1 | Курс юаня на Мосбирже превышал 12,5 рубля впервые с 8 декабря | ТАСС | Биржевые сводки. |
-| 1 | No money, no oil, yet a target: CIA plots, Fidel Castro & America's long obsession wi | Times of India | Политика, исторический контекст конфликта. |
-| 1 | Why is Israel joining UNICEF’s board despite killing 21,000 children? | Al Jazeera | Политика, конфликт. |
-| 1 | Матвиенко: Россия активно движется к победе | ТАСС | Политика. |
-| 1 | Tensions flare in Beirut as Hezbollah supporters block major roads | Al Jazeera | Политика, протесты. |
-| 0 | В России открыли продажи презервативов «Дырочка» с девятью дырками | Лента.ру | Кликбейт, сомнительный контент. |
+| 7 | Museum in England Revises Archival Records to Credit Indigenous Collectors for Animal | Smithsonian | Восстановление исторической справедливости и признание вклада коренных народов. |
+| 6 | A nearly century-old museum skin confirms Kenya's legendary spotted marozi was a lion | Phys.org | Интересное научное открытие, подтверждающее легенду. |
+| 4 | How Derek Jeter went from Yankees legend to successful business investor | Times of India | Бизнес-история, нейтрально. |
+| 3 | «Спартак» и Головин ведут продвинутые переговоры по контракту. С «Монако» договоренно | Спортс.ру | Спортивные трансферные слухи не являются хорошей новостью. |
+| 3 | Patients of high-performing endoscopists have lower colorectal cancer risk | Medical Xpress | Это медицинская рекомендация/предупреждение, а не новость о свершившемся событии |
+| 3 | Sale flanker Ben Curry extends contract | BBC Sport | Рядовое продление контракта в спорте. |
+| 3 | Six Scientific Discoveries From 2026 That Could Lead to New Inventions | Smithsonian | Обзорная статья с прогнозами, не является новостью. |
+| 3 | Best space and sci-fi games of 2026: Halo, Star Trek, Star Wars and more | Space.com | Подборка игр, не является новостью. |
+| 3 | 'He's not rude, just expressing himself': Chief arbiter backs Carlsen in swearing row | Times of India | Спортивный конфликт, не является хорошей новостью. |
+| 3 | How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report | Al Jazeera | Прогноз и негатив о рынке труда. |
+| 3 | Савиков о СКА: «Для такого клуба непозволительно находиться так низко. Пора выполнять | Спортс.ру | Спортивная критика и статистика. |
+| 3 | Exhausted after 2026? Here's how to reset for 2027 | Phys.org | Советы по ментальному здоровью. |
+| 3 | Spurs on the up but De Zerbi must fix obvious striker flaw | BBC Sport | Спортивная аналитика и трансферные слухи. |
+| 3 | Максим Афанасьев об ожиданиях на 2027 год: «Ожидаю масштабирования модели prediction  | Спортс.ру | Мнение эксперта о ставках. |
+| 3 | Study proposes framework to guide deployment of orchid–fungal symbioses in the field | Phys.org | Узкоспециальная научная рекомендация. |
+| 3 | Leeds fans dreaming of Europe after hammering Hull to reach top four | BBC Sport | Рядовая спортивная новость о турнирной таблице. |
+| 3 | New Dune film to be released in China despite cancellation of premiere | BBC | Культурная новость с политическим подтекстом. |
+| 2 | Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows' | BBC | Скандал и бизнес-негатив. |
+| 2 | Под Тулой задержали студента за хищение у пенсионера более 11 млн рублей | ТАСС | Криминальная хроника. |
+| 2 | Матвиенко заявила о движении России к победе | Лента.ру | Политическое заявление. |
+| 2 | Turkey's Russian S-400s out of country, clearing way for US F-35 deal | Deutsche Welle | Политика и военная техника. |
+| 2 | A Ukrainian's double life as a stage director and air defence volunteer | BBC | Военная тематика. |
+| 2 | Россия вернула 350 военных из украинского плена | ТАСС | Военная тематика. |
+| 2 | Число жертв удара ВСУ по российскому городу резко выросло | Лента.ру | Трагедия. |
+| 2 | Carluke couple agreed to pay £93k for road access; lose case against solicitors | Times of India | Судебный спор. |
 
 </details>
 
@@ -99,34 +99,34 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Times of India | 48 | 1029 | 203 | 16 |
-| ТАСС | 100 | 1268 | 148 | 33 |
+| Times of India | 48 | 1032 | 203 | 16 |
+| ТАСС | 100 | 1270 | 148 | 33 |
 | Hi-Tech Mail | 0 | 366 | 77 | 31 |
-| Спортс.ру | 20 | 1023 | 35 | 22 |
-| ABC Australia | 25 | 322 | 33 | 22 |
-| BBC Sport | 36 | 642 | 31 | 12 |
-| Medical Xpress | 30 | 71 | 27 | 13 |
-| Phys.org | 30 | 132 | 25 | 14 |
+| Спортс.ру | 20 | 1026 | 35 | 22 |
+| ABC Australia | 25 | 322 | 33 | 23 |
+| BBC Sport | 36 | 645 | 31 | 12 |
+| Medical Xpress | 30 | 72 | 27 | 13 |
+| Phys.org | 30 | 135 | 25 | 14 |
 | Good News Network | 7 | 32 | 24 | 24 |
-| Лента.ру | 200 | 1122 | 23 | 19 |
+| Лента.ру | 200 | 1124 | 23 | 19 |
 | Naked Science | 19 | 54 | 19 | 16 |
 | Science Daily | 6 | 25 | 17 | 13 |
 | Africanews | 32 | 91 | 16 | 8 |
 | Mongabay | 32 | 55 | 16 | 12 |
 | BBC Наука | 12 | 39 | 15 | 8 |
 | France 24 | 24 | 144 | 12 | 5 |
-| Al Jazeera | 25 | 424 | 11 | 5 |
-| Space.com | — | 33 | 9 | 5 |
+| Al Jazeera | 25 | 425 | 11 | 5 |
+| Space.com | 8 | 34 | 9 | 5 |
 | My Modern Met | 10 | 20 | 9 | 9 |
-| BBC | 28 | 122 | 7 | 2 |
+| BBC | 30 | 125 | 7 | 2 |
 | The Japan Times | 30 | 220 | 7 | 1 |
 | Science Daily Здоровье | 2 | 10 | 7 | 6 |
 | N+1 | 10 | 44 | 5 | 3 |
-| Deutsche Welle | 22 | 111 | 3 | 1 |
+| Deutsche Welle | 22 | 112 | 3 | 1 |
 | CBC | 14 | 27 | 3 | 0 |
+| Smithsonian | 7 | 9 | 3 | 1 |
 | Такие дела | 1 | 3 | 2 | 0 |
 | NASA | 6 | 17 | 2 | 1 |
-| Smithsonian | 5 | 7 | 2 | 1 |
 | Reasons to be Cheerful | 0 | 2 | 1 | 1 |
 | The Verge | 10 | 37 | 1 | 1 |
 | ESA | 2 | 7 | 0 | 0 |
@@ -138,9 +138,3 @@
 | Colossal | 2 | 8 | 0 | 0 |
 
 </details>
-
-## Ленты, которые не ответили
-
-Если лента в этом списке каждый раз, уберите её из `SOURCES` в `config.py`.
-
-- Space.com (HTTP 403)
