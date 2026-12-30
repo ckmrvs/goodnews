@@ -1,26 +1,25 @@
-# Последний запуск — 30.12.2026 17:32 МСК
+# Последний запуск — 30.12.2026 18:01 МСК
 
-- собрано свежих новостей: 870
-- отсеяно: уже видели — 509, стоп-слово — 4, дубль — 30
-- дошло до оценки: 327
-- модель: НЕ РАБОТАЕТ (gemini-3.1-flash-lite → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.5-flash-lite → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.8-flash → HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-2.5-flash-lite → HTTP 404: This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the lates; gemini-2.5-flash → HTTP 404: This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fea. Доступны ключу: gemini-2.5-flash-preview-tts, gemini-flash-latest, gemini-flash-lite-latest, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-flash-lite-preview) — работал словарь
-- добавлено в очередь: 0
-- опубликовано: 1, осталось в запасе: 53
+- собрано свежих новостей: 820
+- отсеяно: уже видели — 468, стоп-слово — 4, дубль — 25
+- дошло до оценки: 323
+- модель: gemini-3.1-flash-lite, оценено 25
+- добавлено в очередь: 3, протухло: 1
+- опубликовано: 1, осталось в запасе: 54
 
 ## Что опубликовано
 
-- **Ученые выяснили, как замедлить старение сердца** (Medical Xpress, медицина) — категория «медицина» по очереди
-- картинка: 800×530
+- **В Калифорнии спасли среду обитания редких птиц** (Times of India, природа) — категория «природа» — в предыдущих новостей не было
+- картинка: 1280×720
 
 ## Запас по категориям
 
-технологии — 11, животные — 10, медицина — 9, космос — 5, природа — 4, общество — 3, культура — 3, добрые дела — 3, наука — 2, герои — 2, спорт — 1
+технологии — 11, медицина — 9, животные — 9, космос — 6, природа — 5, общество — 3, культура — 3, добрые дела — 3, наука — 2, герои — 2, спорт — 1
 
 <details><summary>Что лежит в очереди</summary>
 
 | Оценка | Новость | Категория | Источник |
 |---:|---|---|---|
-| 10 | Курьер спас раненую собаку во время доставки заказа | животные | Times of India |
 | 10 | Во Флориде спасли и вернули в океан больную черепаху | животные | Times of India |
 | 10 | Австралиец спас тонущего человека на опасном пляже | герои | ABC Australia |
 | 9 | В России впервые применили клеточные технологии для реконструкции мочевыводящих путей | медицина | ТАСС |
@@ -30,7 +29,6 @@
 | 9 | Британец вернул золотые монеты, найденные 60 лет назад | добрые дела | Times of India |
 | 9 | Шимпанзе впервые в мире установили кардиостимулятор | животные | Times of India |
 | 9 | Джокович помог травмированному ребенку на корте | герои | ТАСС |
-| 9 | В Калифорнии спасли среду обитания редких птиц | природа | Times of India |
 | 9 | Гольфист с ампутацией вошел в сборную Англии | спорт | BBC Sport |
 | 9 | Заброшенный туалет стал пунктом сбора еды для нуждающихся | добрые дела | Good News Network |
 | 8 | Анализ крови поможет точнее диагностировать болезнь Альцгеймера | медицина | Medical Xpress |
@@ -51,6 +49,8 @@
 | 8 | В Китае создали авто на магнитной подушке для Луны | технологии | ТАСС |
 | 8 | В Линкольншире высадят полмиллиона деревьев | природа | BBC Наука |
 | 8 | В Аризоне заметили ягуара | природа | Phys.org |
+| 8 | Вырубка лесов в Бразилии сократилась до рекордного минимума | природа | Good News Network |
+| 8 | Популяция бабочек выросла на 60 процентов в одном из заповедных мест | природа | BBC Наука |
 | 7 | Создан новый биогель для печати живых тканей | медицина | Phys.org |
 | 7 | В Нигерии прошел крупнейший уличный карнавал | общество | Africanews |
 | 7 | Робот NEO успешно пробежал по солончаку в жару | технологии | Hi-Tech Mail |
@@ -67,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 3 | Гигапикселями по Вселенной: как обсерватория Веры Рубин меняет представление о мире в | ТАСС | нейтрально |
-| 3 | Почеттино об отмене бана Балогуна: «Кто знает, как все было на самом деле? Юристы фед | Спортс.ру | плюсы: помог |
-| 3 | BBI: Илон Маск и Джефф Безос увеличили свое состояние вполовину за год | ТАСС | плюсы: увеличил |
-| 2 | Manhattan student, 16, completes 12 AP courses; wins full Wharton scholarship | Times of India | нейтрально |
-| 2 | Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record  | Good News Network | плюсы: record |
-| 2 | У Неймара родился пятый ребенок | Лента.ру | плюсы: родил |
-| 2 | Никишин и Свечников помогли «Каролине» обыграть «Питтсбург» | Лента.ру | плюсы: помог |
-| 1 | Butterfly numbers booming in an 'unlikely spot' | BBC Наука | нейтрально |
-| 1 | Giant radio bubbles offer clues to the origin of odd radio circles | Phys.org | нейтрально |
-| 1 | В метро Москвы вышел «Русич» с оформлением городов Золотого кольца | Hi-Tech Mail | нейтрально |
-| 1 | Топ-10 новинок декабря: iQOO 16, TCL P80 и техника Mijia от Xiaomi | Hi-Tech Mail | нейтрально |
-| 1 | «Милан» и «Виртус» завершили последние финансовые годы с убытками | Спортс.ру | нейтрально |
-| 0 | ‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims? | Al Jazeera | плюсы: cub; минусы: threat |
-| 0 | Физики поспорили о природе загадочного события LZ | N+1 | нейтрально |
-| 0 | Chelsea open to selling Fofana - Wednesday's gossip | BBC Sport | нейтрально |
-| 0 | Netflix unwraps a brutal battle for Earth in ‘3 Body Problem’ season 2 trailer (video | Space.com | нейтрально |
-| 0 | Hasina return row: Awami League alleges journalists attacked at border | Times of India | нейтрально |
-| 0 | Israel joining UNICEF board despite killing more than 20,000 children | Al Jazeera | нейтрально |
-| 0 | Russia and Ukraine POW exchange underway in Belarus | Deutsche Welle | нейтрально |
-| 0 | Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire | France 24 | нейтрально |
-| 0 | Google’s Gemini AI code breach is being investigated by the FBI | The Verge | нейтрально |
-| 0 | Gravity shapes seafloor volcanoes on ocean worlds | Phys.org | нейтрально |
-| 0 | Fleming is a coach, not a magician - he needs time to fix England's top seven | BBC Sport | нейтрально |
-| 0 | Aluko likely to lead Ipswich in next two games | BBC Sport | нейтрально |
-| -0 | Андриевский о 4:3 с «Сочи»: «Удаления нас подкосили, концовочку «Амур» провел не очен | Спортс.ру | скучное: гол в |
+| 9 | Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record  | Good News Network | Отличная новость об экологическом прогрессе и защите лесов. |
+| 8 | Butterfly numbers booming in an 'unlikely spot' | BBC Наука | Позитивная новость об увеличении популяции насекомых в конкретном регионе. |
+| 7 | Гигапикселями по Вселенной: как обсерватория Веры Рубин меняет представление о мире в | ТАСС | Важное научное событие, открытие обсерватории. |
+| 6 | Blinkit's 6-minute Coca-Cola delivery leaves American man impressed by India | Times of India | Забавная история о скорости сервиса, вызывает интерес. |
+| 5 | LA Art Show Returns for Its 32nd Edition With a Focus on Accessibility and Inclusion | My Modern Met | Анонс культурного мероприятия, нейтральная новость. |
+| 4 | Century-old unfinished manuscript asks how money began | Phys.org | Любопытный исторический факт, но не является новостью в классическом понимании. |
+| 4 | BBI: Илон Маск и Джефф Безос увеличили свое состояние вполовину за год | ТАСС | Финансовая сводка, не является хорошей новостью для широкой аудитории. |
+| 4 | У Неймара родился пятый ребенок | Лента.ру | Светская хроника, нейтрально. |
+| 3 | Физики поспорили о природе загадочного события LZ | N+1 | Узкоспециальная научная дискуссия без понятного результата. |
+| 3 | Don't let New Year's Eve become an unsafe celebration | Medical Xpress | Предупреждение и советы по безопасности, не является хорошей новостью. |
+| 3 | Netflix unwraps a brutal battle for Earth in ‘3 Body Problem’ season 2 trailer (video | Space.com | Анонс сериала, не является хорошей новостью. |
+| 3 | How climate change is complicating lending to some of the world's poorest | Phys.org | Проблемы климата, негативная повестка. |
+| 3 | Tourist bypasses security and parachutes from Tower of Pisa | Al Jazeera | Нарушение закона, хулиганство. |
+| 2 | Рубцов о причинах успеха «Спартака»: «Игровая дисциплина и настрой. Все выполняют зад | Спортс.ру | Спортивная новость о текущих результатах матча, не является выдающимся событием. |
+| 2 | Sporting director Freedman leaves role amid Premier League return links | BBC Sport | Спортивные трансферные слухи и кадровые перестановки. |
+| 2 | Meta AI chief apologises for calling humans 'stupid' and using ableist slur | ABC Australia | Скандал в корпоративной среде, негатив. |
+| 2 | В России высказались о запросе помощи от Кубы после атаки США | Лента.ру | Политическая тема, международные отношения. |
+| 2 | Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts | Al Jazeera | Политическая и экономическая критика, негатив. |
+| 2 | Legal experts say US strikes on Cuba may be unconstitutional | France 24 | Политический конфликт, международное право. |
+| 2 | Trump has 'strong feeling' Putin wants to end war in Ukraine | Deutsche Welle | Политика, военная тематика. |
+| 2 | Google’s Gemini AI code breach is being investigated by the FBI | The Verge | Киберпреступление, негатив. |
+| 2 | Ди Лоренцо тренировался с «Наполи», Буонджорно присоединится к команде на следующей н | Спортс.ру | Спортивная новость о тренировках, рядовое событие. |
+| 2 | Chelsea open to selling Fofana - Wednesday's gossip | BBC Sport | Спортивные трансферные слухи. |
+| 2 | Gucci bosses face backlash after leaked comments about 'milking' customers | ABC Australia | Корпоративный скандал, негатив. |
+| 2 | Chicago issued over $11m in cheques that went uncashed; court rejects lawsuit | Times of India | Административная проблема, негатив. |
 
 </details>
 
@@ -99,36 +99,36 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Times of India | 48 | 1034 | 203 | 16 |
-| ТАСС | 100 | 1272 | 148 | 33 |
-| Hi-Tech Mail | 50 | 368 | 77 | 31 |
-| Спортс.ру | 20 | 1029 | 35 | 22 |
-| ABC Australia | 25 | 322 | 33 | 23 |
-| BBC Sport | 37 | 648 | 32 | 12 |
-| Medical Xpress | 30 | 73 | 27 | 14 |
-| Phys.org | 30 | 137 | 25 | 14 |
-| Good News Network | 8 | 32 | 24 | 24 |
-| Лента.ру | 200 | 1126 | 23 | 19 |
+| Times of India | 48 | 1036 | 203 | 17 |
+| ТАСС | 100 | 1274 | 149 | 33 |
+| Hi-Tech Mail | 0 | 368 | 77 | 31 |
+| Спортс.ру | 20 | 1031 | 35 | 22 |
+| ABC Australia | 25 | 324 | 33 | 23 |
+| BBC Sport | 37 | 650 | 32 | 12 |
+| Medical Xpress | 30 | 74 | 27 | 14 |
+| Good News Network | 8 | 33 | 25 | 24 |
+| Phys.org | 30 | 139 | 25 | 14 |
+| Лента.ру | 200 | 1128 | 23 | 19 |
 | Naked Science | 19 | 54 | 19 | 16 |
 | Science Daily | 6 | 25 | 17 | 13 |
+| BBC Наука | 13 | 40 | 16 | 8 |
 | Africanews | 33 | 91 | 16 | 8 |
 | Mongabay | 32 | 55 | 16 | 12 |
-| BBC Наука | 13 | 39 | 15 | 8 |
-| France 24 | 24 | 146 | 12 | 5 |
-| Al Jazeera | 25 | 426 | 11 | 5 |
-| Space.com | 9 | 34 | 9 | 5 |
-| My Modern Met | 10 | 20 | 9 | 9 |
+| France 24 | 24 | 147 | 12 | 5 |
+| Al Jazeera | 25 | 428 | 11 | 5 |
+| Space.com | 9 | 35 | 9 | 5 |
+| My Modern Met | 10 | 21 | 9 | 9 |
 | BBC | 28 | 126 | 7 | 2 |
 | The Japan Times | 30 | 220 | 7 | 1 |
 | Science Daily Здоровье | 2 | 10 | 7 | 6 |
-| N+1 | 10 | 45 | 5 | 3 |
-| Deutsche Welle | 23 | 113 | 3 | 1 |
+| N+1 | 10 | 46 | 5 | 3 |
+| Deutsche Welle | 23 | 114 | 3 | 1 |
 | CBC | 14 | 28 | 3 | 0 |
 | Smithsonian | 7 | 9 | 3 | 2 |
 | Такие дела | 1 | 3 | 2 | 0 |
 | NASA | 6 | 17 | 2 | 1 |
 | Reasons to be Cheerful | 0 | 2 | 1 | 1 |
-| The Verge | 10 | 38 | 1 | 1 |
+| The Verge | 10 | 39 | 1 | 1 |
 | ESA | 1 | 7 | 0 | 0 |
 | Good News Network Земля | 2 | 0 | 0 | 0 |
 | Good News Network Животные | 2 | 0 | 0 | 0 |
