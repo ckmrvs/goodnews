@@ -1171,32 +1171,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=245582",
-  "title": "Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026",
-  "title_ru": "Вырубка лесов в Бразилии сократилась до рекордного минимума",
-  "post": "В бразильских лесах Амазонии и саванне Серрадо зафиксирован самый низкий уровень вырубки за всю историю наблюдений. Площадь потерянных лесов сократилась на 42% по сравнению с предыдущим годом.",
-  "summary": "Brazil has recorded its lowest levels of deforestation in both the Amazon rainforest and the neighboring Cerrado savannah since monitoring began. The Amazon Basin lost just 1,288 square miles of forests between July of 2025 and 2026. That represents a 42% reduction from the previous 12-month period, and marks a significant milestone for the country’s […] The post Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026 appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "24801e5d66ba226d",
-  "roots": [
-   "браз",
-   "выру",
-   "лесо",
-   "мини",
-   "реко",
-   "сокр"
-  ],
-  "queued_at": "2026-12-30T15:01:43+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o#1",
   "title": "Butterfly numbers booming in an 'unlikely spot'",
   "title_ru": "Популяция бабочек выросла на 60 процентов в одном из заповедных мест",
@@ -1500,6 +1474,32 @@
   "queued_at": "2026-12-30T22:01:59+00:00",
   "checked": true,
   "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://www.abc.net.au/news/2026-12-31/five-works-to-see-jim-henson-goma/107416248",
+  "title": "What to see at Make, Believe, Magic: The Worlds of The Jim Henson Company",
+  "title_ru": "В Брисбене открылась выставка кукол Джима Хенсона",
+  "post": "Экспозиция включает персонажей из «Улицы Сезам», «Фрэггл Рок» и «Темного кристалла». Это единственная в мире выставка, где собраны работы знаменитого кукольника для широкой публики.",
+  "summary": "From Sesame Street favourites to Fraggle Rock and The Dark Crystal, Jim Henson's puppets have delighted generations and are on display in a world-exclusive exhibition in Brisbane.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/d3841cf70b22240339d8eecaaa35ebaf?impolicy=wcms_crop_resize&cropH=1721&cropW=3060&xPos=0&yPos=362&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2026-12-31/five-works-to-see-jim-henson-goma/107416248",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "культура",
+  "score": 8.0,
+  "fingerprint": "53ea627636908b59",
+  "roots": [
+   "брис",
+   "выст",
+   "джим",
+   "куко",
+   "откр",
+   "хенс"
+  ],
+  "queued_at": "2026-12-30T22:31:37+00:00",
+  "checked": true,
+  "joy": 8,
   "edition": 2
  }
 ]
