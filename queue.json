@@ -1092,32 +1092,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.abc.net.au/news/2026-12-31/five-works-to-see-jim-henson-goma/107416248",
-  "title": "What to see at Make, Believe, Magic: The Worlds of The Jim Henson Company",
-  "title_ru": "В Брисбене открылась выставка кукол Джима Хенсона",
-  "post": "Экспозиция включает персонажей из «Улицы Сезам», «Фрэггл Рок» и «Темного кристалла». Это единственная в мире выставка, где собраны работы знаменитого кукольника для широкой публики.",
-  "summary": "From Sesame Street favourites to Fraggle Rock and The Dark Crystal, Jim Henson's puppets have delighted generations and are on display in a world-exclusive exhibition in Brisbane.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/d3841cf70b22240339d8eecaaa35ebaf?impolicy=wcms_crop_resize&cropH=1721&cropW=3060&xPos=0&yPos=362&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2026-12-31/five-works-to-see-jim-henson-goma/107416248",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "культура",
-  "score": 8.0,
-  "fingerprint": "53ea627636908b59",
-  "roots": [
-   "брис",
-   "выст",
-   "джим",
-   "куко",
-   "откр",
-   "хенс"
-  ],
-  "queued_at": "2026-12-30T22:31:37+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "7a810e9e3aa0118acaecbe96a5772683",
   "title": "Китайские астрономы вычислили массу сложного для измерений звездного дуэта",
   "title_ru": "Астрономы вычислили массу звезд в сложной системе",
@@ -1420,6 +1394,29 @@
    "пода"
   ],
   "queued_at": "2026-12-31T04:01:52+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o#3",
+  "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+  "title_ru": "Клуб выживших после нападения акул",
+  "post": "Дэйв Пирсон основал клуб для тех, кто пережил нападение акул. Участники сообщества помогают друг другу справиться с психологическими последствиями травм, делясь опытом и поддерживая тех, кому сложно вернуться к привычной жизни.",
+  "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/402b/live/1b4eae00-fcd9-11f1-b462-6bbda1ac84cb.jpg",
+  "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "e9a1a51de24b23fa",
+  "roots": [
+   "выжи",
+   "напа",
+   "посл"
+  ],
+  "queued_at": "2026-12-31T04:31:30+00:00",
   "checked": true,
   "joy": 8,
   "edition": 2
