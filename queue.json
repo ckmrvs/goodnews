@@ -258,30 +258,6 @@
   "edition": 2
  },
  {
-  "id": "news717755923",
-  "title": "Researchers develop root-inspired microneedle patch that stays attached, even inside the mouth",
-  "title_ru": "Разработан пластырь, который держится даже во рту",
-  "post": "Инженеры создали пластырь с микроиглами, вдохновленный структурой древесных корней. Благодаря особому строению он надежно держится на слизистой оболочке рта, что открывает новые возможности для доставки лекарств.",
-  "summary": "A research team led by Professor Sangyul Baik of the Department of Mechanical Engineering at SKKU, in collaboration with researchers from Samsung Medical Center, Pusan National University and Kyung Hee University, has developed a microneedle patch inspired by the structure of tree roots that can remain securely attached to wet and highly dynamic biological tissues. The findings were published in Advanced Science.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/research-figures.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-root-microneedle-patch-stays-mouth.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "53a970697d09fe90",
-  "roots": [
-   "держ",
-   "кото",
-   "плас",
-   "разр"
-  ],
-  "queued_at": "2026-12-29T14:34:37+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "a36dbc2d7dc26674fe2ee1b659e7bdf0",
   "title": "Часовщики создали новогодние часы с глазами Санты, в которых скрыт настоящий снегопад",
   "title_ru": "Часовщик создал новогодние часы со снегопадом внутри",
@@ -1268,6 +1244,33 @@
    "редк"
   ],
   "queued_at": "2026-12-31T09:31:32+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "http://www.africanews.com/2026/12/31/kenyan-company-gives-recycled-newspapers-a-new-life/",
+  "title": "Kenyan company gives recycled newspapers a new life",
+  "title_ru": "В Кении делают карандаши из газет с семенами растений внутри",
+  "post": "Кенийская компания нашла способ дать вторую жизнь старым газетам. Из них делают карандаши, в кончик которых встроены капсулы с семенами деревьев, овощей и трав. После использования карандаш можно просто посадить в землю.",
+  "summary": "Green Pencils uses them to make pencils with capsules at the end that contain seeds of trees, vegetables, herbs, and spices that can be planted.",
+  "image": "http://images.euronews.com/articles/stories/10/05/35/44/640x360_cmsv2_e5d4807e-8df0-57d5-b09c-a19f707db25a-10053544.jpg?1798698234",
+  "link": "http://www.africanews.com/2026/12/31/kenyan-company-gives-recycled-newspapers-a-new-life/",
+  "source": "Africanews",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "ff16c7cfedc82780",
+  "roots": [
+   "внут",
+   "газе",
+   "дела",
+   "кара",
+   "кени",
+   "раст",
+   "семе"
+  ],
+  "queued_at": "2026-12-31T11:01:45+00:00",
   "checked": true,
   "joy": 8,
   "edition": 2
