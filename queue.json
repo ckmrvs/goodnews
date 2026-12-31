@@ -1,32 +1,5 @@
 [
  {
-  "id": "news717257521",
-  "title": "FDA-cleared blood test helps improve accuracy of Alzheimer's diagnosis",
-  "title_ru": "Анализ крови поможет точнее диагностировать болезнь Альцгеймера",
-  "post": "Новый анализ крови позволяет выявить признаки болезни Альцгеймера на ранних стадиях. Это значительно упрощает работу врачей и помогает пациентам быстрее получить точный диагноз при первых жалобах на память.",
-  "summary": "A blood test from St. Louis–based C2N Diagnostics, a Washington University startup, can accurately detect one of the brain changes of Alzheimer's disease in people with memory and thinking problems, and can substantially improve doctors' ability to diagnose the disease. This is according to a large international study led by researchers at WashU Medicine.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/fda-cleared-blood-test.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-fda-blood-accuracy-alzheimer-diagnosis.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "899d2af49f55cde0",
-  "roots": [
-   "альц",
-   "анал",
-   "боле",
-   "диаг",
-   "кров",
-   "помо",
-   "точн"
-  ],
-  "queued_at": "2026-12-28T16:02:09+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "news717682069",
   "title": "New bioink balances printing stability and cellular dynamics",
   "title_ru": "Создан новый биогель для печати живых тканей",
@@ -1175,7 +1148,7 @@
   "link": "https://lenta.ru/news/2026/12/31/v-ekaterinburge-naydena-ushedshaya-s-neznakomtsem-v-kostyume-deda-moroza-devochka/",
   "source": "Лента.ру",
   "lang": "ru",
-  "category": "дети",
+  "category": "герои",
   "score": 10.0,
   "fingerprint": "413f53c75b03b194",
   "roots": [
@@ -1185,7 +1158,9 @@
    "проп"
   ],
   "queued_at": "2026-12-31T16:01:38+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 10,
+  "edition": 2
  },
  {
   "id": "https://www.smithsonianmag.com/smart-news/a-200-year-old-crucifix-painting-was-found-hidden-behind-a-portrait-of-spanish-conquistador-hernan-cortes-180990123/",
@@ -1209,7 +1184,9 @@
    "скры"
   ],
   "queued_at": "2026-12-31T16:01:38+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 8,
+  "edition": 2
  },
  {
   "id": "news717835339",
@@ -1233,7 +1210,9 @@
    "фрук"
   ],
   "queued_at": "2026-12-31T16:01:38+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7,
+  "edition": 2
  },
  {
   "id": "https://timesofindia.indiatimes.com/world/us/italian-immigrants-raphael-and-frances-verdile-opened-a-restaurant-in-troy-new-york-in-1943-83-years-later-their-grandson-has-served-its-last-meal-not-because-of-money-trouble-but-to-spend-time-with-his-children/articleshow/137162924.cms",
@@ -1257,6 +1236,34 @@
    "спус"
   ],
   "queued_at": "2026-12-31T16:01:38+00:00",
-  "checked": true
+  "checked": true,
+  "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/cmx22y85enewo#1",
+  "title": "Wildcats breed in England for first time in a century",
+  "title_ru": "В Англии впервые за век начали размножаться дикие лесные коты",
+  "post": "Дикие лесные коты снова начали размножаться в Англии спустя сто лет после исчезновения. Ученые заметили потомство у особей, которых выпустили в дикую природу в Сомерсете пару лет назад.",
+  "summary": "The critically endangered species has been spotted after being released in Somerset in 2025.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/472a/live/67b84890-0536-11f2-99bc-6bc8f8b395ce.jpg",
+  "link": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Наука",
+  "lang": "en",
+  "category": "животные",
+  "score": 9.0,
+  "fingerprint": "e75083d9ec595e60",
+  "roots": [
+   "англ",
+   "впер",
+   "дики",
+   "лесн",
+   "нача",
+   "разм"
+  ],
+  "queued_at": "2026-12-31T16:31:38+00:00",
+  "checked": true,
+  "joy": 9,
+  "edition": 2
  }
 ]
