@@ -433,33 +433,6 @@
   "edition": 2
  },
  {
-  "id": "https://timesofindia.indiatimes.com/sports/international-sports/inspiring-story-of-the-day-love-is-in-the-air-and-life-is-better-with-you-by-my-side-how-tiger-woods-and-vanessa-trump-turned-a-quiet-friendship-into-an-unbreakable-bond-through-legal-storms-and-cancer-fight/articleshow/137182576.cms",
-  "title": "Tiger Woods and Vanessa Trump: How Love Survived Health and Legal Challenges",
-  "title_ru": "Тайгер Вудс и Ванесса Трамп преодолели личные кризисы и болезнь",
-  "post": "Тайгер Вудс и Ванесса Трамп прошли через серьезные испытания, включая автомобильную аварию и борьбу с раком груди. Ванесса поделилась радостной новостью о том, что болезнь отступила, а Вудс смог вернуться к профессиональным соревнованиям.",
-  "summary": "Tiger Woods and Vanessa Trump’s relationship has faced several difficult moments since they went public in 2025. From Woods’ legal troubles following his car crash to Vanessa’s breast cancer diagnosis, 2026 tested them both. Vanessa later shared that she was cancer-free, while Woods returned to competitive golf in December, with Vanessa and their children supporting him.",
-  "image": "https://static.toiimg.com/photo/msid-137182582,imgsize-243033.cms",
-  "link": "https://timesofindia.indiatimes.com/sports/international-sports/inspiring-story-of-the-day-love-is-in-the-air-and-life-is-better-with-you-by-my-side-how-tiger-woods-and-vanessa-trump-turned-a-quiet-friendship-into-an-unbreakable-bond-through-legal-storms-and-cancer-fight/articleshow/137182576.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "медицина",
-  "score": 9.0,
-  "fingerprint": "8626b72cf3c9e4f4",
-  "roots": [
-   "боле",
-   "ване",
-   "криз",
-   "личн",
-   "прео",
-   "тайг",
-   "трам"
-  ],
-  "queued_at": "2026-12-31T00:31:44+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
   "id": "44242f2cf194577d291e5e62d621c6e1",
   "title": "Энтузиасты запустили нейросеть и DOOM внутри Super Mario Bros. 1985 года",
   "title_ru": "Энтузиасты запустили DOOM внутри старой игры про Марио",
@@ -1020,34 +993,6 @@
   "edition": 2
  },
  {
-  "id": "https://mymodernmet.com/?p=866433",
-  "title": "Vast Prairie Ecosystem Celebrated Through a Series of Monumental Translucent Quilts",
-  "title_ru": "Канадский художник посвятил серию текстильных полотен экосистеме прерий",
-  "post": "Канадский художник создал текстильную серию монументальных квилтов, посвященную экосистеме Великих равнин.",
-  "summary": "Vast Prairie Ecosystem Celebrated Through a Series of Monumental Translucent Quilts In 2022, Canadian artist Wally Dion began working on a textile art project. Titled Grass Quilts, the endeavor pays tribute to each element of the Great Plains ecosystem with an individual quilt. Both a snapshot of a specific region and a global warning about our delicate ecosystems, the finished project is now on view as […]",
-  "image": "",
-  "link": "https://mymodernmet.com/wally-dion-grass-quilts-ngv-triennial/",
-  "source": "My Modern Met",
-  "lang": "en",
-  "category": "культура",
-  "score": 7.0,
-  "fingerprint": "827347b60ab92f3e",
-  "roots": [
-   "кана",
-   "поло",
-   "посв",
-   "прер",
-   "сери",
-   "текс",
-   "худо",
-   "экос"
-  ],
-  "queued_at": "2026-12-31T18:01:41+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "news717836121",
   "title": "Turning plants into efficient biofactories",
   "title_ru": "Ученые предложили использовать растения в качестве эффективных биофабрик",
@@ -1249,6 +1194,30 @@
   "queued_at": "2026-12-31T22:01:38+00:00",
   "checked": true,
   "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/life-style/people/his-parents-earned-a-living-stitching-clothes-and-his-father-worked-up-to-18-hours-a-day-ahmedabads-manish-parmar-quit-his-job-secured-a-gate-rank-in-the-top-100-studied-at-iit-bombay-and-has-now-been-selected-for-isro/articleshow/137192480.cms",
+  "title": "Ahmedabad tailor's son studied at IIT Bombay; now selected for Isro",
+  "title_ru": "Сын портного стал инженером в космическом центре ISRO",
+  "post": "Сын портного из Ахмадабада прошел путь от обучения в колледже до работы в центре спутников ISRO. Маниш Пармар успешно сдал сложный экзамен GATE, попал в сотню лучших и окончил престижный IIT Bombay.",
+  "summary": "After completing his studies at IIT Bombay, Manish Parmar was selected for ISRO's U R Rao Satellite Centre. The Ahmedabad tailor's son pursued engineering at L D College and worked for L&T in Surat before leaving to prepare for GATE. He placed among the exam's top 100 and entered IIT Bombay, supported throughout by parents—including a father who worked 18-hour days. His brother is preparing for government exams.",
+  "image": "https://static.toiimg.com/photo/msid-137192819,imgsize-1366674.cms",
+  "link": "https://timesofindia.indiatimes.com/life-style/people/his-parents-earned-a-living-stitching-clothes-and-his-father-worked-up-to-18-hours-a-day-ahmedabads-manish-parmar-quit-his-job-secured-a-gate-rank-in-the-top-100-studied-at-iit-bombay-and-has-now-been-selected-for-isro/articleshow/137192480.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "космос",
+  "score": 9.0,
+  "fingerprint": "f4ef6af1f68d4e3c",
+  "roots": [
+   "инже",
+   "косм",
+   "порт",
+   "цент"
+  ],
+  "queued_at": "2026-12-31T23:04:36+00:00",
+  "checked": true,
+  "joy": 9,
   "edition": 2
  }
 ]
