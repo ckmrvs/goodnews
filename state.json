@@ -8662,15 +8662,6 @@
  ],
  "published": [
   {
-   "title": "Ученые нашли причину развития глиомы мозга",
-   "link": "https://medicalxpress.com/news/2026-12-gliomas-cell-fate.html",
-   "score": 8.0,
-   "category": "медицина",
-   "at": "2026-12-20T10:00:07+00:00",
-   "post": "Ученые выяснили, что мутация, вызывающая глиому, меняет судьбу клеток мозга. Это открытие может помочь в разработке новых методов лечения онкологии.",
-   "message_id": 162
-  },
-  {
    "title": "Фермер получил награду за 47 лет заботы о земле",
    "link": "https://timesofindia.indiatimes.com/world/us/mississippi-farmer-sledge-taylor-first-planted-cover-crops-on-100-acres-in-1979-and-47-years-later-his-familys-panola-county-farm-has-won-the-states-leopold-conservation-award-and-10000/articleshow/136873710.cms",
    "score": 8.0,
@@ -13567,6 +13558,16 @@
    "category": "спорт",
    "message_id": 661,
    "at": "2026-12-31T08:31:26+00:00"
+  },
+  {
+   "title": "Яркая туманность Орион А",
+   "post": "Область активного звездообразования в созвездии Ориона, напоминающая ледяные сосульки.",
+   "link": "https://www.nasa.gov/image-detail/chandra-orion-a/",
+   "source": "Фото дня",
+   "score": 0,
+   "category": "фото дня",
+   "message_id": 662,
+   "at": "2026-12-31T09:01:25+00:00"
   }
  ],
  "published_roots": [
@@ -18354,14 +18355,15 @@
  },
  "specials": {
   "tries": {
-   "photo 2026-12-30": 1
+   "photo 2026-12-31": 1
   },
   "photos": [
    "https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/",
-   "File:021 Wild Baby Alpine Ibex Creux du Van Photo by Giles Laurent.jpg"
+   "File:021 Wild Baby Alpine Ibex Creux du Van Photo by Giles Laurent.jpg",
+   "https://www.nasa.gov/image-detail/chandra-orion-a/"
   ],
-  "photo_from": "Викисклад",
-  "photo": "photo 2026-12-30",
-  "last_at": "2026-12-30T09:01:22+00:00"
+  "photo_from": "NASA",
+  "photo": "photo 2026-12-31",
+  "last_at": "2026-12-31T09:01:25+00:00"
  }
 }
