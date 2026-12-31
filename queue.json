@@ -1475,31 +1475,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.aljazeera.com/?t=1798675049",
-  "title": "Hong Kong lights up skies with its largest-ever drone show",
-  "title_ru": "В Гонконге прошло крупнейшее в истории шоу дронов",
-  "post": "В небе над гаванью Виктория в Гонконге состоялось масштабное световое представление. В нем приняли участие рекордные 5000 дронов, создавших сложные фигуры над водой.",
-  "summary": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
-  "image": "",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
-  "source": "Al Jazeera",
-  "lang": "en",
-  "category": "технологии",
-  "score": 8.0,
-  "fingerprint": "abdc8f35f2ba34fd",
-  "roots": [
-   "гонк",
-   "дрон",
-   "исто",
-   "круп",
-   "прош"
-  ],
-  "queued_at": "2026-12-31T00:31:44+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/us/travel-presenter-rick-steves-donated-his-4-million-24-unit-apartment-complex-to-ywca-to-provide-stable-housing-for-homeless-women-and-children/articleshow/137164983.cms",
   "title": "Rick Steves donated $4m apartment complex to house homeless women and children",
   "title_ru": "Рик Стивс подарил жилой комплекс для помощи бездомным",
