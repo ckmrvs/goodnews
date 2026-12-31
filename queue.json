@@ -1,32 +1,5 @@
 [
  {
-  "id": "https://tass.ru/nauka/28462267",
-  "title": "В РФ впервые применили клеточные технологии для пластики уретры и мочеточника",
-  "title_ru": "В России впервые применили клеточные технологии для реконструкции мочевыводящих путей",
-  "post": "В России впервые провели операцию по восстановлению мочеточника с помощью клеточных технологий. Этот метод позволяет тканям пациента быстрее и качественнее восстанавливаться после хирургического вмешательства.",
-  "summary": "Это позволяет достигнуть максимальной регенерации тканей в зоне операции, сообщили в Сеченовском университете",
-  "image": "",
-  "link": "https://tass.ru/nauka/28462267",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 9.0,
-  "fingerprint": "fbec9fc26c66b15d",
-  "roots": [
-   "впер",
-   "клет",
-   "моче",
-   "прим",
-   "путе",
-   "реко",
-   "техн"
-  ],
-  "queued_at": "2026-12-28T21:16:36+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
   "id": "https://timesofindia.indiatimes.com/science/wildlife/a-young-green-turtle-found-floating-off-the-florida-keys-in-june-could-not-dive-and-had-tumors-blocking-his-sight-six-months-of-treatment-later-he-returned-to-the-ocean-as-children-cheered-from-the-beach/articleshow/137021515.cms",
   "title": "Florida turtle rescued with tumors returns to ocean after six months of treatment",
   "title_ru": "Во Флориде спасли и вернули в океан больную черепаху",
@@ -1070,30 +1043,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm",
-  "title": "This mysterious “blind snake” has been hiding in plain sight for over 120 years",
-  "title_ru": "В Бразилии открыли новый вид скрытной амфибии",
-  "post": "В Бразилии обнаружили новый вид земноводного, похожего на змею. Существо более ста лет оставалось незамеченным, так как его ошибочно принимали за другой вид, изученный еще в начале XX века.",
-  "summary": "A mysterious snake-like amphibian that spends most of its life underground has been identified as a new species in Brazil. Scientists discovered that the creature had been hiding in plain sight for more than a century, with specimens mistakenly classified as another species as early as 1902.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "5bfc99efa374e23e",
-  "roots": [
-   "амфи",
-   "браз",
-   "откр",
-   "скры"
-  ],
-  "queued_at": "2026-12-31T17:31:38+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://www.sciencedaily.com/releases/2026/12/261214215238.htm",
   "title": "Explosive cosmic winds could solve one of James Webb’s biggest mysteries",
   "title_ru": "Астрономы разгадали тайну сверхъярких галактик ранней Вселенной",
@@ -1328,26 +1277,29 @@
   "edition": 2
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/australia/a-couple-built-their-home-using-old-railway-beams-and-salvaged-school-trusses-with-an-old-grain-silo-serving-as-their-bathroom-the-unusual-house-cost-less-than-100000/articleshow/137170690.cms",
-  "title": "Australian couple built home for under $100k with old railway beams and a silo",
-  "title_ru": "Австралийцы построили дом из старых балок и силоса",
-  "post": "Пара из Австралии построила собственный дом менее чем за 100 тысяч долларов, используя старые железнодорожные балки и зерновой силос. Проект стал примером того, как можно создать комфортное жилье из вторичных материалов.",
+  "id": "https://timesofindia.indiatimes.com/world/us/ray-dalio-and-wife-barbara-announce-nearly-60-million-gift-for-connecticut-children-through-trump-accounts-the-donation-covers-nearly-230000-youngsters-living-in-zip-codes-with-median-family-incomes-of-150000-or-below/articleshow/137194142.cms",
+  "title": "Ray Dalio and wife announce nearly $60m gift for 230,000 Connecticut children",
+  "title_ru": "Рэй Далио с супругой направили почти 60 миллионов долларов на помощь детям",
+  "post": "Средства направят на помощь 230 тысячам детей в штате Коннектикут.",
   "summary": "",
-  "image": "https://static.toiimg.com/photo/msid-137170936,imgsize-2061257.cms",
-  "link": "https://timesofindia.indiatimes.com/world/australia/a-couple-built-their-home-using-old-railway-beams-and-salvaged-school-trusses-with-an-old-grain-silo-serving-as-their-bathroom-the-unusual-house-cost-less-than-100000/articleshow/137170690.cms",
+  "image": "https://static.toiimg.com/photo/msid-137194258,imgsize-1429123.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/ray-dalio-and-wife-barbara-announce-nearly-60-million-gift-for-connecticut-children-through-trump-accounts-the-donation-covers-nearly-230000-youngsters-living-in-zip-codes-with-median-family-incomes-of-150000-or-below/articleshow/137194142.cms",
   "source": "Times of India",
   "lang": "en",
-  "category": "общество",
+  "category": "добрые дела",
   "score": 8.0,
-  "fingerprint": "d602d09854a6efc7",
+  "fingerprint": "e414c2a4cd0718f3",
   "roots": [
-   "авст",
-   "бало",
-   "пост",
-   "сило",
-   "стар"
+   "дали",
+   "детя",
+   "долл",
+   "милл",
+   "напр",
+   "помо",
+   "почт",
+   "супр"
   ],
-  "queued_at": "2026-12-31T21:04:34+00:00",
+  "queued_at": "2026-12-31T21:31:23+00:00",
   "checked": true,
   "joy": 8,
   "edition": 2
