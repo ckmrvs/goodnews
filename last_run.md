@@ -1,20 +1,20 @@
-# Последний запуск — 31.12.2026 20:32 МСК
+# Последний запуск — 31.12.2026 21:01 МСК
 
-- собрано свежих новостей: 892
-- отсеяно: уже видели — 669, дубль — 16
-- дошло до оценки: 207
-- модель: gemini-3.1-flash-lite, оценено 25
+- собрано свежих новостей: 845
+- отсеяно: уже видели — 646, дубль — 14
+- дошло до оценки: 185
+- модель: gemini-3.5-flash-lite, оценено 25
 - добавлено в очередь: 4
-- опубликовано: 1, осталось в запасе: 53
+- опубликовано: 1, осталось в запасе: 56
 
 ## Что опубликовано
 
-- **Часовщик создал новогодние часы со снегопадом внутри** (Hi-Tech Mail, культура) — категория «культура» по очереди
-- картинка: 1200×675
+- **Ученые раскрыли секрет создания растениями редкого противоракового соединения** (Science Daily, наука) — категория «наука» — в предыдущих новостей не было
+- картинка: 1920×1080
 
 ## Запас по категориям
 
-медицина — 10, животные — 7, природа — 6, добрые дела — 6, технологии — 5, космос — 4, герои — 4, общество — 3, культура — 3, наука — 3, история — 2
+медицина — 10, животные — 7, природа — 6, добрые дела — 6, космос — 5, технологии — 5, герои — 4, культура — 4, наука — 4, общество — 3, история — 2
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -67,31 +67,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | NASA’s Webb reveals what happened inside a star just hours before it exploded | Science Daily | Интересное научное открытие, позволяющее лучше понять процессы во Вселенной. |
-| 8 | This mysterious “blind snake” has been hiding in plain sight for over 120 years | Science Daily | Интересное открытие нового вида животного, которое долго скрывалось от ученых. |
-| 8 | A tiny chip reveals a hidden weakness in a rare kidney cancer | Science Daily Здоровье | Важное медицинское открытие, которое может помочь в лечении рака. |
-| 7 | Умелец встроил экран электронной книги в елочный шар | Hi-Tech Mail | Милая и изобретательная история о подарке, вызывает улыбку. |
-| 5 | Eggs survive a 4-story drop with less than half an inch of gel-soaked sponge | Phys.org | Любопытный эксперимент, но не несет значимой пользы для широкой аудитории. |
-| 5 | Россиянин разогнал компьютер на морозе в детском бассейне | Hi-Tech Mail | Забавный эксперимент энтузиаста, но не является значимым событием. |
-| 3 | Карседо – тренер года в Кубке России. «Спартак» взял трофей под руководством испанца | Спортс.ру | Спортивная новость о награде тренера, не является выдающимся событием для широко |
-| 3 | Scientists identify nearly 500 chemicals in pesticides that may increase breast cance | Science Daily Здоровье | Новость-предупреждение об опасности, не является хорошей новостью. |
-| 3 | BBC Inside Science | BBC Наука | Анонс передачи, не является новостью. |
-| 3 | 'There will be dew': Eden curator's big warning ahead of India-Zimbabwe ODI | Times of India | Спортивная аналитика перед матчем, не является хорошей новостью. |
-| 3 | Песков: работы по восстановлению систем ЖКХ в Дудинке идут круглосуточно | ТАСС | Рабочая новость о восстановлении инфраструктуры, не является позитивным событием |
-| 3 | «Реал» подписал 16-летнего Джей-Джей Габриэла. «МЮ» получил более миллиона фунтов и п | Спортс.ру | Рядовой спортивный трансфер. |
-| 3 | 'Make or break' - Championship transfer window preview | BBC Sport | Анонс спортивных трансферов. |
-| 3 | Патриарх Кирилл призвал молиться о мире в новом году | ТАСС | Религиозный призыв, не является новостью. |
-| 3 | Купер Флэгг не поможет «Далласу» в первых матчах 2027 года | Спортс.ру | Рядовая спортивная травма. |
-| 3 | WRU optimistic but expects more financial losses | BBC Sport | Корпоративные финансовые новости. |
-| 2 | Everton aiming to have new owners by summer 2027 | BBC Sport | Корпоративные новости о смене владельцев клуба не подходят для канала с хорошими |
-| 2 | South Africa confirms Zika virus case in traveller returning from Vietnam | Africanews | Негативная новость о болезни. |
-| 2 | 2026 in review: Wars, elections and the year’s biggest stories | Al Jazeera | Политика и военные конфликты. |
-| 2 | Cтала известна личность уведшего семилетнюю школьницу Деда Мороза | Лента.ру | Криминальная хроника. |
-| 2 | Trump signs bill banning Chinese car sales in US for 15 years | France 24 | Политика и торговые ограничения. |
-| 2 | Former Liberia VP back in prison after house arrest over drug charges | Africanews | Криминальная новость. |
-| 2 | ​CM Yogi is UP’s Lee Kuan Yew, BJP will break past poll records: Rajnath Singh | Times of India | Политика. |
-| 2 | Ex-Panama president Martinelli sentenced to 10 years for money laundering | Al Jazeera | Криминальная новость. |
-| 2 | Украинский дрон лишил жизни российскую пенсионерку за два часа до перемирия | Лента.ру | Трагедия, гибель человека. |
+| 8 | Scientists unlock nature’s secret recipe for a rare cancer-fighting compound | Science Daily | Важное научное открытие соединения для борьбы с болезнями. |
+| 8 | Explosive cosmic winds could solve one of James Webb’s biggest mysteries | Science Daily | Важное астрономическое открытие. |
+| 7 | Vast Prairie Ecosystem Celebrated Through a Series of Monumental Translucent Quilts | My Modern Met | Культурный арт-проект о природе. |
+| 7 | Turning plants into efficient biofactories | Phys.org | Интересное технологическое исследование. |
+| 6 | What’s Up: January 2027 Skywatching Tips from NASA | NASA | Астрономический гид на месяц. |
+| 4 | Bizarre crocodiles ruled Australia for 50 million years. What happened to them? | Science Daily | Историко-палеонтологическая заметка. |
+| 3 | Arsenal's Dowman signs first professional contract | BBC Sport | Трансферные новости и контракты. |
+| 3 | Anthropic's New Year's resolution: Slow down AI if needed to stop hackers | CBC | Заявление руководства компании о планах и безопасности. |
+| 3 | Эндрик сломал плюсневую кость стопы, сообщил «Реал». Форварда прооперируют | Спортс.ру | Травма спортсмена и операция. |
+| 3 | Man Utd have clicked under Pochettino - Mainoo | BBC Sport | Комментарий игрока о матчах команды. |
+| 3 | What the U.S.'s Protect College Sports Act means for Canadian athletes | CBC | Законодательные новости. |
+| 3 | Футболист "Реала" Эндрик может пропустить остаток сезона из-за операции | ТАСС | Спортивная травма и пропуск сезона. |
+| 3 | Transfer sagas and wonder kids - young players to watch in 2027 | BBC Sport | Обзорный анонс молодых игроков. |
+| 3 | Тимура Ревенко назначили председателем Верховного суда Дагестана | ТАСС | Назначение на должность. |
+| 2 | South Africa confirms Zika virus in traveler from Vietnam | Medical Xpress | Медицинская сводка о завозном случае вируса. |
+| 2 | 'Inko kya pata hai?': Akhilesh's cheeky reply as Dimple dodges SP-Cong seat alliance  | Times of India | Политическая перепалка. |
+| 2 | ТАСС: подозреваемого в похищении девочки на Урале зовут Джейсон Крюгер | ТАСС | Криминальная хроника. |
+| 2 | Уведшего семилетнюю школьницу Деда Мороза описали словами «вечно орущий маньячила» | Лента.ру | Криминальная новость. |
+| 2 | Indian-origin man paid NZ$52k for job; cousin and firm face NZ$170k penalty | Times of India | Новость о трудовом мошенничестве и штрафах. |
+| 2 | Патриарх Кирилл призвал молиться за мир для России в 2027 году | Лента.ру | Религиозный призыв. |
+| 2 | California storms force Rose Parade delay as worst yet to come | Phys.org | Непогода и отмена мероприятий. |
+| 2 | Кучеров готов до конца сезона тренироваться отдельно от «Тампы» (Эмили Каплан) | Спортс.ру | Конфликт в спортивной команде. |
+| 2 | Canada's Cuba conundrum: Join Havana and call out U.S. aggression — or hold back to a | CBC | Политическая ситуация и отношения стран. |
+| 2 | At 21, Assam hockey captain faces heartbreaking choice: Sport or survival | Times of India | Тяжелая жизненная ситуация спортсменки из-за нехватки денег. |
+| 0 | Артем Дзюба: «С наступающим Новым годом, мои золотые! Это самый лучший праздник на пл | Спортс.ру | Новогоднее поздравление спортсмена. |
 
 </details>
 
@@ -99,17 +99,17 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Times of India | 47 | 1036 | 201 | 13 |
-| ТАСС | 100 | 1257 | 151 | 33 |
-| Hi-Tech Mail | 50 | 350 | 82 | 32 |
-| BBC Sport | 49 | 703 | 46 | 12 |
-| Спортс.ру | 20 | 1043 | 36 | 22 |
+| Times of India | 47 | 1039 | 201 | 13 |
+| ТАСС | 100 | 1260 | 151 | 33 |
+| Hi-Tech Mail | 0 | 350 | 82 | 32 |
+| BBC Sport | 48 | 706 | 46 | 12 |
+| Спортс.ру | 20 | 1046 | 36 | 22 |
 | ABC Australia | 25 | 322 | 32 | 25 |
 | Good News Network | 11 | 36 | 28 | 24 |
-| Medical Xpress | 20 | 57 | 21 | 16 |
-| Лента.ру | 200 | 1121 | 20 | 16 |
-| Phys.org | 30 | 124 | 19 | 15 |
-| Science Daily | 9 | 26 | 17 | 11 |
+| Medical Xpress | 20 | 58 | 21 | 16 |
+| Лента.ру | 200 | 1123 | 20 | 16 |
+| Phys.org | 30 | 126 | 20 | 15 |
+| Science Daily | 9 | 29 | 19 | 12 |
 | Mongabay | 32 | 58 | 15 | 11 |
 | Naked Science | 8 | 42 | 14 | 15 |
 | France 24 | 24 | 163 | 13 | 7 |
@@ -117,17 +117,17 @@
 | Africanews | 29 | 83 | 11 | 5 |
 | Al Jazeera | 25 | 442 | 10 | 6 |
 | Science Daily Здоровье | 9 | 14 | 10 | 7 |
+| My Modern Met | 10 | 23 | 9 | 9 |
 | The Japan Times | 30 | 217 | 8 | 2 |
-| My Modern Met | 10 | 22 | 8 | 9 |
 | BBC | 33 | 127 | 7 | 2 |
 | Space.com | 11 | 34 | 7 | 5 |
 | Smithsonian | 10 | 17 | 7 | 6 |
 | Deutsche Welle | 25 | 131 | 6 | 2 |
-| CBC | 16 | 35 | 3 | 0 |
+| CBC | 19 | 38 | 3 | 0 |
 | N+1 | 10 | 34 | 2 | 2 |
 | Такие дела | 0 | 2 | 1 | 0 |
 | Reasons to be Cheerful | 1 | 3 | 1 | 1 |
-| NASA | 7 | 21 | 1 | 1 |
+| NASA | 8 | 22 | 1 | 1 |
 | The Verge | 10 | 36 | 1 | 1 |
 | The Art Newspaper | 10 | 13 | 1 | 0 |
 | ESA | 2 | 8 | 0 | 0 |
