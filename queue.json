@@ -993,32 +993,6 @@
   "edition": 2
  },
  {
-  "id": "news717836121",
-  "title": "Turning plants into efficient biofactories",
-  "title_ru": "Ученые предложили использовать растения в качестве эффективных биофабрик",
-  "post": "Метод одновременного внедрения нескольких генов в хлоропласты открывает возможности для создания биоматериалов и ценных белков.",
-  "summary": "One major advantage of chloroplast genetic engineering is the ability to introduce several synthetic genes into chloroplasts at once as a single piece of DNA. This offers considerable potential for using plants as production platforms for biomaterials, high-value proteins and pharmaceuticals.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tobacco-plants-carryin.jpg",
-  "link": "https://phys.org/news/2026-12-efficient-biofactories.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "c452b55d833a723e",
-  "roots": [
-   "биоф",
-   "испо",
-   "каче",
-   "пред",
-   "раст",
-   "эффе"
-  ],
-  "queued_at": "2026-12-31T18:01:41+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/us/a-6-year-old-husky-named-mooka-climbed-out-of-her-wisconsin-familys-yard-and-vanished-for-more-than-2-years-until-a-stranger-found-her-on-a-deck-and-a-microchip-finally-led-her-back-home/articleshow/137181942.cms",
   "title": "Wisconsin husky missing for over two years reunites with family via microchip",
   "title_ru": "Пропавшая два года назад собака вернулась к хозяевам благодаря микрочипу",
@@ -1218,6 +1192,33 @@
   "queued_at": "2026-12-31T23:04:36+00:00",
   "checked": true,
   "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "https://tass.ru/kosmos/28470231",
+  "title": "На Земле в январе можно будет увидеть первый в году яркий метеорный поток",
+  "title_ru": "В январе жители Земли увидят первый в году яркий метеорный поток",
+  "post": "В начале месяца планета окажется в перигелии — на минимальном расстоянии от Солнца. Это астрономическое событие делает начало года особенным для наблюдений за небом.",
+  "summary": "В начале месяца Земля окажется на минимальном расстоянии от Солнца",
+  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261231/9697157.jpg",
+  "link": "https://tass.ru/kosmos/28470231",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "космос",
+  "score": 8.0,
+  "fingerprint": "1073f944794afc58",
+  "roots": [
+   "жите",
+   "земл",
+   "мете",
+   "пото",
+   "увид",
+   "янва",
+   "ярки"
+  ],
+  "queued_at": "2026-12-31T23:31:31+00:00",
+  "checked": true,
+  "joy": 8,
   "edition": 2
  }
 ]
