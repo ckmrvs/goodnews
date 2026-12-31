@@ -1,30 +1,5 @@
 [
  {
-  "id": "news717682069",
-  "title": "New bioink balances printing stability and cellular dynamics",
-  "title_ru": "Создан новый биогель для печати живых тканей",
-  "post": "Разработка помогает создавать структуры, похожие на живые ткани, решая проблему баланса между прочностью и подвижностью клеток.",
-  "summary": "Extrusion bioprinting offers a promising approach to constructing tissue-like structures by depositing living cells within hydrogel-based bioinks. However, a major challenge is that bioinks must be mechanically stable enough to maintain printed shapes while remaining dynamic at the molecular level to accommodate cell spreading and proliferation.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/3d-bioprinting.jpg",
-  "link": "https://phys.org/news/2026-12-bioink-stability-cellular-dynamics.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "a65f6a3a11b0adf3",
-  "roots": [
-   "биог",
-   "живы",
-   "печа",
-   "созд",
-   "ткан"
-  ],
-  "queued_at": "2026-12-28T19:49:22+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/nauka/28462267",
   "title": "В РФ впервые применили клеточные технологии для пластики уретры и мочеточника",
   "title_ru": "В России впервые применили клеточные технологии для реконструкции мочевыводящих путей",
@@ -1033,32 +1008,6 @@
   "queued_at": "2026-12-31T16:01:38+00:00",
   "checked": true,
   "joy": 10,
-  "edition": 2
- },
- {
-  "id": "https://www.smithsonianmag.com/smart-news/a-200-year-old-crucifix-painting-was-found-hidden-behind-a-portrait-of-spanish-conquistador-hernan-cortes-180990123/",
-  "title": "A 200-Year-Old Crucifix Painting Was Found Hidden Behind a Portrait of Spanish Conquistador Hernán Cortés",
-  "title_ru": "Под портретом конкистадора нашли скрытую 200-летнюю картину",
-  "post": "Во время подготовки музея к открытию реставраторы обнаружили скрытое изображение распятия под портретом конкистадора Эрнана Кортеса. Картине около 200 лет, и теперь эксперты изучают её историю, чтобы понять, почему она была спрятана.",
-  "summary": "Conservators made the discovery while preparing for the reopening of the Gilcrease Museum in Tulsa, Oklahoma",
-  "image": "https://th-thumbnailer.cdn-si-edu.com/alRBF1ersYKi5RKeWtaWRTl-Its=/420x240/filters:focal(700x527:701x528)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/15/4c/154c524e-7cb2-4666-ae5c-62f7d21e80aa/untitled_design_35.png",
-  "link": "https://www.smithsonianmag.com/smart-news/a-200-year-old-crucifix-painting-was-found-hidden-behind-a-portrait-of-spanish-conquistador-hernan-cortes-180990123/",
-  "source": "Smithsonian",
-  "lang": "en",
-  "category": "история",
-  "score": 8.0,
-  "fingerprint": "2fcfef674dfea303",
-  "roots": [
-   "карт",
-   "конк",
-   "летн",
-   "нашл",
-   "порт",
-   "скры"
-  ],
-  "queued_at": "2026-12-31T16:01:38+00:00",
-  "checked": true,
-  "joy": 8,
   "edition": 2
  },
  {
