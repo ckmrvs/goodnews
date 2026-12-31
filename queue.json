@@ -689,55 +689,6 @@
   "edition": 2
  },
  {
-  "id": "https://timesofindia.indiatimes.com/science/wildlife/a-35-year-old-chimpanzee-at-save-the-chimps-sanctuary-in-fort-pierce-florida-became-the-first-of-his-species-known-to-receive-a-pacemaker-three-months-after-the-august-procedure-his-heart-readings-were-normal-and-he-had-returned-to-leading-his-group/articleshow/137129618.cms",
-  "title": "Florida sanctuary chimp, 35, becomes first of his kind to receive pacemaker",
-  "title_ru": "Шимпанзе впервые в мире установили кардиостимулятор",
-  "post": "35-летний шимпанзе Роджер стал первым представителем своего вида, которому установили кардиостимулятор. Операцию провели ветеринары совместно со специалистами по медицине приматов, чтобы помочь животному с сердечной блокадой.",
-  "summary": "At a Florida sanctuary, chimpanzee Roger received a pacemaker after doctors diagnosed a heart block. Sanctuary veterinarians worked with specialists from the Great Ape Heart Project to place a device inside his heart, avoiding exposed wires or implants he might disturb. Twice-weekly ECG readings have stayed normal, and Roger has returned to leading his group, though ongoing monitoring is needed and the treatment’s long-term effectiveness remains uncertain.",
-  "image": "https://static.toiimg.com/photo/msid-137129753,imgsize-90854.cms",
-  "link": "https://timesofindia.indiatimes.com/science/wildlife/a-35-year-old-chimpanzee-at-save-the-chimps-sanctuary-in-fort-pierce-florida-became-the-first-of-his-species-known-to-receive-a-pacemaker-three-months-after-the-august-procedure-his-heart-readings-were-normal-and-he-had-returned-to-leading-his-group/articleshow/137129618.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "животные",
-  "score": 9.0,
-  "fingerprint": "bd81502d78a98e03",
-  "roots": [
-   "впер",
-   "кард",
-   "уста",
-   "шимп"
-  ],
-  "queued_at": "2026-12-30T03:46:15+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
-  "id": "https://tass.ru/obschestvo/28466113",
-  "title": "Московский зоопарк принял бурого медведя Потапыча из Абхазии",
-  "title_ru": "Московский зоопарк принял медведя из Абхазии",
-  "post": "Бурый медведь Потапыч переехал из Абхазии в Московский зоопарк. Животное уже осваивается на новом месте под присмотром специалистов.",
-  "summary": "",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28466113",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "животные",
-  "score": 7.0,
-  "fingerprint": "2a852f0b94e1a19b",
-  "roots": [
-   "абха",
-   "зооп",
-   "медв",
-   "моск",
-   "прин"
-  ],
-  "queued_at": "2026-12-30T03:46:15+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/obschestvo/28466123",
   "title": "ТАСС: Абхазия прислала для детей из Дудинки партию мандаринов",
   "title_ru": "Абхазия отправила партию мандаринов для детей из Дудинки",
@@ -984,32 +935,6 @@
   "queued_at": "2026-12-30T13:01:45+00:00",
   "checked": true,
   "joy": 7,
-  "edition": 2
- },
- {
-  "id": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o#1",
-  "title": "Butterfly numbers booming in an 'unlikely spot'",
-  "title_ru": "Популяция бабочек выросла на 60 процентов в одном из заповедных мест",
-  "post": "В зоне, за которой волонтеры наблюдают с 1976 года, численность бабочек выросла на 60%. Это отличный показатель восстановления местной экосистемы.",
-  "summary": "Butterfly numbers are up 60% in an area monitored by volunteers since 1976.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5651/live/b46c6b20-0447-11f2-b2f2-99ab563de293.jpg",
-  "link": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Наука",
-  "lang": "en",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "384915480bd92d46",
-  "roots": [
-   "бабо",
-   "выро",
-   "запо",
-   "одно",
-   "попу",
-   "проц"
-  ],
-  "queued_at": "2026-12-30T15:01:43+00:00",
-  "checked": true,
-  "joy": 8,
   "edition": 2
  },
  {
@@ -1446,6 +1371,57 @@
   "queued_at": "2026-12-31T02:31:29+00:00",
   "checked": true,
   "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/city/delhi/a-mumbai-couple-sold-their-home-left-citys-fast-paced-life-and-moved-to-remote-village-near-mahabaleshwar-where-they-transformed-3-5-acres-of-degraded-farmland-into-regenerative-farm-with-over-500-trees-and-solar-powered-home/articleshow/137185705.cms",
+  "title": "Mumbai couple move to village, turn 3.5 acres into thriving food forest",
+  "title_ru": "Пара превратила заброшенный участок в процветающий лес",
+  "post": "Пара из Мумбаи оставила городскую жизнь, чтобы превратить 3,5 акра земли в процветающий продовольственный лес. За несколько лет они восстановили почву с помощью органических методов, и теперь их ферма обеспечивает их урожаем.",
+  "summary": "After nearly seven years of preparation, Swapnil Rao and actor Mrunmayee Deshpande left Mumbai to build a regenerative farm in Malusar village, buying 3.5 acres in 2020. They spent a year observing the land before restoring its soil with compost, mulch and cover crops. Today, the farm grows food, supports native wildlife, uses solar energy and rainwater, and hosts workshops alongside its handmade personal-care business.",
+  "image": "https://static.toiimg.com/photo/msid-137185819,imgsize-133943.cms",
+  "link": "https://timesofindia.indiatimes.com/city/delhi/a-mumbai-couple-sold-their-home-left-citys-fast-paced-life-and-moved-to-remote-village-near-mahabaleshwar-where-they-transformed-3-5-acres-of-degraded-farmland-into-regenerative-farm-with-over-500-trees-and-solar-powered-home/articleshow/137185705.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "природа",
+  "score": 9.0,
+  "fingerprint": "1b2ec89ad888b7ae",
+  "roots": [
+   "забр",
+   "прев",
+   "проц",
+   "учас"
+  ],
+  "queued_at": "2026-12-31T03:31:34+00:00",
+  "checked": true,
+  "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "https://tass.ru/armiya-i-opk/28469125",
+  "title": "В \"Севере\" сообщили об организации футбольных соревнований для 30 детей",
+  "title_ru": "Бойцы подразделения «Север» провели футбольный турнир для 30 детей",
+  "post": "Замкомандира взвода с позывным Рис отметил, что помимо спортивных соревнований участникам вручили сладкие подарки.",
+  "summary": "Бойцы также вручили им сладкие подарки, отметил замкомандира взвода с позывным Рис",
+  "image": "",
+  "link": "https://tass.ru/armiya-i-opk/28469125",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "добрые дела",
+  "score": 8.0,
+  "fingerprint": "e3d6ca8eb34065bb",
+  "roots": [
+   "бойц",
+   "дете",
+   "подр",
+   "пров",
+   "севе",
+   "турн",
+   "футб"
+  ],
+  "queued_at": "2026-12-31T03:31:34+00:00",
+  "checked": true,
+  "joy": 8,
   "edition": 2
  }
 ]
