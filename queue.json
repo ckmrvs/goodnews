@@ -664,32 +664,6 @@
   "edition": 2
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/australia/a-retired-navy-officer-in-melbourne-pulled-over-on-the-way-to-hospital-at-6-am-on-christmas-day-and-delivered-his-own-baby-daughter-by-the-roadside-guided-over-the-phone-by-a-triple-zero-dispatcher/articleshow/137133286.cms",
-  "title": "Retired navy officer delivers own baby daughter by roadside on Christmas Day",
-  "title_ru": "Бывший морской офицер принял роды у жены на обочине дороги",
-  "post": "Натан Эллис и Эмили Чан направлялись в больницу Сандрингема, когда роды начались прямо в машине на улице Уайт-стрит в Мельбурне. Мужчина успешно справился с задачей под руководством диспетчера экстренной службы, и в 6:10 утра 25 декабря на свет появилась здоровая девочка.",
-  "summary": "As labour intensified on Christmas morning, Nathan Ellis and Emily Chan set off for Sandringham Hospital. Ellis stopped on White Street in Mordialloc and called Triple Zero, where a dispatcher coached him through the delivery by phone. Their daughter arrived beside the road at 6:10 am on December 25. Mother and baby were healthy, making the Melbourne couple’s unexpected birth a memorable holiday story.",
-  "image": "https://static.toiimg.com/photo/msid-137133550,imgsize-210768.cms",
-  "link": "https://timesofindia.indiatimes.com/world/australia/a-retired-navy-officer-in-melbourne-pulled-over-on-the-way-to-hospital-at-6-am-on-christmas-day-and-delivered-his-own-baby-daughter-by-the-roadside-guided-over-the-phone-by-a-triple-zero-dispatcher/articleshow/137133286.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "герои",
-  "score": 9.0,
-  "fingerprint": "c7b6f5df2da4057e",
-  "roots": [
-   "бывш",
-   "доро",
-   "морс",
-   "обоч",
-   "офиц",
-   "прин"
-  ],
-  "queued_at": "2026-12-31T02:31:29+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
   "id": "https://timesofindia.indiatimes.com/city/delhi/a-mumbai-couple-sold-their-home-left-citys-fast-paced-life-and-moved-to-remote-village-near-mahabaleshwar-where-they-transformed-3-5-acres-of-degraded-farmland-into-regenerative-farm-with-over-500-trees-and-solar-powered-home/articleshow/137185705.cms",
   "title": "Mumbai couple move to village, turn 3.5 acres into thriving food forest",
   "title_ru": "Пара превратила заброшенный участок в процветающий лес",
@@ -1187,6 +1161,30 @@
    "прои"
   ],
   "queued_at": "2026-12-31T15:01:50+00:00",
+  "checked": true,
+  "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "338dfa34-052b-11f2-aa88-896508f2d386",
+  "title": "Senegalese flavours bring a twist to year-end sweets",
+  "title_ru": "Сенегальские вкусы в праздничных сладостях",
+  "post": "Молодой кондитер решил добавить африканские нотки в традиционные праздничные сладости. В рецептах шоколадных десертов теперь используются орехи кешью, сок баобаба и гибискус, что придает привычным угощениям необычный вкус.",
+  "summary": "What if this year's festive treats came with a taste of Senegal? Bouye, bissap and cashew nuts are finding their way into the season's sweet treats, bringing a distinctive West African flavour to the festive table. An aspiring young pastry chef is putting a local twist on traditional Christmas chocolates and biscuits, incorporating ingredients sourced from Senegal. Her homemade, artisanal creations are attracting growing interest. FRANCE 24's Aminatou Diallo reports.",
+  "image": "https://s.france24.com/media/display/2e987090-052b-11f2-9b89-c96e65c7c051/w:1024/p:16x9/EN-20261230-215317-215450-CS.jpg",
+  "link": "https://www.france24.com/en/video/20261231-senegalese-flavours-bring-a-twist-to-year-end-sweets",
+  "source": "France 24",
+  "lang": "en",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "95fa15d190b00baa",
+  "roots": [
+   "вкус",
+   "праз",
+   "сене",
+   "слад"
+  ],
+  "queued_at": "2026-12-31T15:31:38+00:00",
   "checked": true,
   "joy": 7,
   "edition": 2
