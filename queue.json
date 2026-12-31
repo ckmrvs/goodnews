@@ -409,30 +409,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o#1",
-  "title": "New woodland on course for half a million trees",
-  "title_ru": "В Линкольншире высадят полмиллиона деревьев",
-  "post": "Проект поможет увеличить площадь лесных насаждений в регионе, где сейчас один из самых низких показателей по всей Великобритании.",
-  "summary": "The project aims to increase tree coverage in Lincolnshire, which is among the lowest in the UK.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e73a/live/1b46d3a0-fb09-11f1-a65e-c357c97eeb8b.jpg",
-  "link": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Наука",
-  "lang": "en",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "8718b2506eedec15",
-  "roots": [
-   "выса",
-   "дере",
-   "линк",
-   "полм"
-  ],
-  "queued_at": "2026-12-30T10:32:24+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "news717832523",
   "title": "Indigenous cultural practices shape new approach to heart health",
   "title_ru": "Культурные традиции и родной язык помогают улучшить здоровье сердца",
@@ -1188,5 +1164,99 @@
   "checked": true,
   "joy": 7,
   "edition": 2
+ },
+ {
+  "id": "https://lenta.ru/news/2026/12/31/v-ekaterinburge-naydena-ushedshaya-s-neznakomtsem-v-kostyume-deda-moroza-devochka/",
+  "title": "В Екатеринбурге найдена ушедшая с незнакомцем в костюме Деда Мороза девочка",
+  "title_ru": "В Екатеринбурге нашли пропавшую девочку",
+  "post": "В Екатеринбурге завершились поиски девочки, которая ушла с незнакомцем. Ребенок найден живым и здоровым, сейчас с ней работают специалисты.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2026/12/31/18/20261231183013005/pic_6fc331487dfc96b61c0025da162da8e9.jpg",
+  "link": "https://lenta.ru/news/2026/12/31/v-ekaterinburge-naydena-ushedshaya-s-neznakomtsem-v-kostyume-deda-moroza-devochka/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "дети",
+  "score": 10.0,
+  "fingerprint": "413f53c75b03b194",
+  "roots": [
+   "дево",
+   "екат",
+   "нашл",
+   "проп"
+  ],
+  "queued_at": "2026-12-31T16:01:38+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://www.smithsonianmag.com/smart-news/a-200-year-old-crucifix-painting-was-found-hidden-behind-a-portrait-of-spanish-conquistador-hernan-cortes-180990123/",
+  "title": "A 200-Year-Old Crucifix Painting Was Found Hidden Behind a Portrait of Spanish Conquistador Hernán Cortés",
+  "title_ru": "Под портретом конкистадора нашли скрытую 200-летнюю картину",
+  "post": "Во время подготовки музея к открытию реставраторы обнаружили скрытое изображение распятия под портретом конкистадора Эрнана Кортеса. Картине около 200 лет, и теперь эксперты изучают её историю, чтобы понять, почему она была спрятана.",
+  "summary": "Conservators made the discovery while preparing for the reopening of the Gilcrease Museum in Tulsa, Oklahoma",
+  "image": "https://th-thumbnailer.cdn-si-edu.com/alRBF1ersYKi5RKeWtaWRTl-Its=/420x240/filters:focal(700x527:701x528)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/15/4c/154c524e-7cb2-4666-ae5c-62f7d21e80aa/untitled_design_35.png",
+  "link": "https://www.smithsonianmag.com/smart-news/a-200-year-old-crucifix-painting-was-found-hidden-behind-a-portrait-of-spanish-conquistador-hernan-cortes-180990123/",
+  "source": "Smithsonian",
+  "lang": "en",
+  "category": "история",
+  "score": 8.0,
+  "fingerprint": "2fcfef674dfea303",
+  "roots": [
+   "карт",
+   "конк",
+   "летн",
+   "нашл",
+   "порт",
+   "скры"
+  ],
+  "queued_at": "2026-12-31T16:01:38+00:00",
+  "checked": true
+ },
+ {
+  "id": "news717835339",
+  "title": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
+  "title_ru": "Ученые выяснили, как редкий фрукт обманывает рецепторы сладости",
+  "post": "Ученые составили молекулярную карту белка тауматина, который содержится в западноафриканских фруктах. Это вещество в 100 тысяч раз слаще обычного сахара, и открытие помогает понять, как именно оно взаимодействует с рецепторами вкуса.",
+  "summary": "Sweetness isn't just for sugars. Proteins can have a sugary taste as well, including thaumatin, a sweet protein made by a West African fruit. Molecule for molecule, it's more than 100,000 times sweeter than common table sugar.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/much-sweeter-than-suga.jpg",
+  "link": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "04493c20e8610db0",
+  "roots": [
+   "выяс",
+   "обма",
+   "редк",
+   "реце",
+   "слад",
+   "фрук"
+  ],
+  "queued_at": "2026-12-31T16:01:38+00:00",
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/italian-immigrants-raphael-and-frances-verdile-opened-a-restaurant-in-troy-new-york-in-1943-83-years-later-their-grandson-has-served-its-last-meal-not-because-of-money-trouble-but-to-spend-time-with-his-children/articleshow/137162924.cms",
+  "title": "New York restaurant closes after 83 years as owner chooses time with children",
+  "title_ru": "Владельцы ресторана закрыли бизнес спустя 83 года ради семьи",
+  "post": "Семейный ресторан в Нью-Йорке закрылся после 83 лет работы. Владельцы решили уйти на пенсию, чтобы проводить больше времени с детьми, сохранив при этом добрые отношения с постоянными клиентами.",
+  "summary": "Verdile’s, a family restaurant in Troy, New York, served its final dinner on December 27, 2026. It had operated since 1943, when Italian immigrants Raphael and Frances Verdile opened the restaurant. Mike and Erin retired to spend more time with their children, with no financial difficulties prompting their decision. Three generations ran the restaurant, and longtime employees, familiar dishes and awards became part of its history.",
+  "image": "https://static.toiimg.com/photo/msid-137163056,imgsize-156092.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/italian-immigrants-raphael-and-frances-verdile-opened-a-restaurant-in-troy-new-york-in-1943-83-years-later-their-grandson-has-served-its-last-meal-not-because-of-money-trouble-but-to-spend-time-with-his-children/articleshow/137162924.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "af0036f335a700ad",
+  "roots": [
+   "бизн",
+   "влад",
+   "закр",
+   "рест",
+   "семь",
+   "спус"
+  ],
+  "queued_at": "2026-12-31T16:01:38+00:00",
+  "checked": true
  }
 ]
