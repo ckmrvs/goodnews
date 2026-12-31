@@ -333,31 +333,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.aljazeera.com/?t=1798615135",
-  "title": "Vikings lead traditional torchlight procession in Scotland",
-  "title_ru": "В Эдинбурге прошло традиционное факельное шествие",
-  "post": "Около 15 тысяч участников с огнями прошли по улицам города. На мероприятие собрались тысячи зрителей.",
-  "summary": "Thousands gathered in Edinburgh to watch some 15,000 torchbearers march through the city’s streets.",
-  "image": "",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/vikings-lead-traditional-torchlight-procession-in-scotland?traffic_source=rss",
-  "source": "Al Jazeera",
-  "lang": "en",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "46470898a538e41a",
-  "roots": [
-   "прош",
-   "трад",
-   "факе",
-   "шест",
-   "эдин"
-  ],
-  "queued_at": "2026-12-30T07:46:20+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/nauka/28466517",
   "title": "SCMP: в Китае создали авто на магнитной подушке",
   "title_ru": "В Китае создали авто на магнитной подушке для Луны",
@@ -1215,32 +1190,6 @@
   "edition": 2
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/italian-immigrants-raphael-and-frances-verdile-opened-a-restaurant-in-troy-new-york-in-1943-83-years-later-their-grandson-has-served-its-last-meal-not-because-of-money-trouble-but-to-spend-time-with-his-children/articleshow/137162924.cms",
-  "title": "New York restaurant closes after 83 years as owner chooses time with children",
-  "title_ru": "Владельцы ресторана закрыли бизнес спустя 83 года ради семьи",
-  "post": "Семейный ресторан в Нью-Йорке закрылся после 83 лет работы. Владельцы решили уйти на пенсию, чтобы проводить больше времени с детьми, сохранив при этом добрые отношения с постоянными клиентами.",
-  "summary": "Verdile’s, a family restaurant in Troy, New York, served its final dinner on December 27, 2026. It had operated since 1943, when Italian immigrants Raphael and Frances Verdile opened the restaurant. Mike and Erin retired to spend more time with their children, with no financial difficulties prompting their decision. Three generations ran the restaurant, and longtime employees, familiar dishes and awards became part of its history.",
-  "image": "https://static.toiimg.com/photo/msid-137163056,imgsize-156092.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/italian-immigrants-raphael-and-frances-verdile-opened-a-restaurant-in-troy-new-york-in-1943-83-years-later-their-grandson-has-served-its-last-meal-not-because-of-money-trouble-but-to-spend-time-with-his-children/articleshow/137162924.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "af0036f335a700ad",
-  "roots": [
-   "бизн",
-   "влад",
-   "закр",
-   "рест",
-   "семь",
-   "спус"
-  ],
-  "queued_at": "2026-12-31T16:01:38+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://www.bbc.co.uk/news/articles/cmx22y85enewo#1",
   "title": "Wildcats breed in England for first time in a century",
   "title_ru": "В Англии впервые за век начали размножаться дикие лесные коты",
@@ -1264,6 +1213,86 @@
   "queued_at": "2026-12-31T16:31:38+00:00",
   "checked": true,
   "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245631",
+  "title": "Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation",
+  "title_ru": "Владельцы земли в Южной Африке отдали участки под заповедники",
+  "post": "В уникальном регионе Южной Африки, где сосредоточено около 9,5 тысячи редких видов растений, собственники добровольно расширили охраняемые территории.",
+  "summary": "This year, private landowners voluntarily committed their properties to help create a new suite of protected areas in one of Africa’s most beautiful places, where 70% of its approximately 9,500 plant species are found nowhere else on Earth. Scientists call it a “Floral Kingdom,” a place where every year millions of wildflowers carpet coastal grasslands […] The post Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "79709ea93b1c93d0",
+  "roots": [
+   "афри",
+   "влад",
+   "запо",
+   "земл",
+   "отда",
+   "учас",
+   "южно"
+  ],
+  "queued_at": "2026-12-31T17:01:57+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28470193",
+  "title": "Спасенные из пещеры под Красноярском туристы доставлены на базу",
+  "title_ru": "Заблудившихся в пещере под Красноярском туристов благополучно вывели наружу",
+  "post": "Группу путешественников оперативно вывели на поверхность и доставили на базу после поисковой операции в Красноярском крае.",
+  "summary": "Никто не пострадал",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28470193",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "герои",
+  "score": 8.0,
+  "fingerprint": "b52ca7e146a37480",
+  "roots": [
+   "благ",
+   "выве",
+   "забл",
+   "крас",
+   "нару",
+   "пеще",
+   "тури"
+  ],
+  "queued_at": "2026-12-31T17:01:57+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/houston-built-an-underground-reservoir-capable-of-holding-15-million-gallons-of-water-then-abandoned-it-after-a-leak-a-century-after-construction-its-221-columns-now-form-the-backdrop-to-art-and-public-tours/articleshow/137163547.cms",
+  "title": "Houston's abandoned 15m-gallon reservoir is now a venue for art and tours",
+  "title_ru": "В Хьюстоне старый подземный резервуар для воды превратили в музей",
+  "post": "Подземное сооружение 1926 года площадью более 8 тысяч квадратных метров после утечки воды и десятилетий забвения переоборудовали для экскурсий и выставок.",
+  "summary": "Built in 1926, Houston’s Buffalo Bayou Cistern once stored water, until a pipe leak shut it down in 2007. The 87,500-square-foot reservoir held 15 million gallons beneath 221 columns, each about 25 feet tall. Discovered during park development in 2010, it was restored with visitor access and opened in 2016. Today, tours, art, performances, and meditation bring its remarkable 17-second echo to life.",
+  "image": "https://static.toiimg.com/photo/msid-137165148,imgsize-128668.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/houston-built-an-underground-reservoir-capable-of-holding-15-million-gallons-of-water-then-abandoned-it-after-a-leak-a-century-after-construction-its-221-columns-now-form-the-backdrop-to-art-and-public-tours/articleshow/137163547.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "5616e7955350a650",
+  "roots": [
+   "музе",
+   "подз",
+   "прев",
+   "резе",
+   "стар",
+   "хьюс"
+  ],
+  "queued_at": "2026-12-31T17:01:57+00:00",
+  "checked": true,
+  "joy": 7,
   "edition": 2
  }
 ]
