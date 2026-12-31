@@ -1,21 +1,22 @@
-# Последний запуск — 31.12.2026 12:31 МСК
+# Последний запуск — 31.12.2026 13:01 МСК
 
-- собрано свежих новостей: 840
-- отсеяно: уже видели — 562, стоп-слово — 12, дубль — 10
-- дошло до оценки: 256
+- собрано свежих новостей: 841
+- отсеяно: уже видели — 577, стоп-слово — 5, дубль — 13
+- дошло до оценки: 246
 - модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 1 из 1
+- не прошло проверку настроения: 1
+  - Художница Ннена Калу получила титул дамы (6) — художница получила почетный титул дамы
 - добавлено в очередь: 1
-- опубликовано: 1, осталось в запасе: 52
+- опубликовано: 1, осталось в запасе: 51
 
 ## Что опубликовано
 
-- **Клуб выживших после нападения акул** (BBC, общество) — категория «общество» — в предыдущих новостей не было
-- картинка: 1024×576
+- **Создатель Уоллеса и Громита стал рыцарем** (Deutsche Welle, культура) — категория «культура» по очереди
+- картинка: 940×529
 
 ## Запас по категориям
 
-медицина — 11, технологии — 8, животные — 6, добрые дела — 6, космос — 5, культура — 5, общество — 4, природа — 3, герои — 3, наука — 1
+медицина — 11, технологии — 8, животные — 6, добрые дела — 6, космос — 5, общество — 4, культура — 4, природа — 3, герои — 3, наука — 1
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -68,31 +69,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 7 | Редкий компьютер DOT 1983 года выпуска впервые запустили | Hi-Tech Mail | Интересная находка, восстановление редкой техники. |
-| 5 | Обретенное время | N+1 | Интересная заметка, но скорее познавательная, чем новостная. |
-| 5 | Uganda to start pumping crude oil for export on January 22, Museveni says | Africanews | Экономическая новость, нейтральная для широкой аудитории. |
-| 4 | Municipalities prepare ahead of system to draw external participants to local events | The Japan Times | Административное изменение, нейтрально. |
-| 3 | Журова рассказала, как Путин сделал подарки победительницам и призерам Олимпиады-2006 | Спортс.ру | Корпоративно-политическая новость, не является общественно значимым событием. |
-| 3 | Can you beat BBC Sport's bumper sports quiz of 2026? | BBC Sport | Это интерактивный тест, а не новость. |
-| 3 | Названы 7 продуктов, которые помогают уменьшить храп | Hi-Tech Mail | Советы и инструкции, не является новостью. |
-| 3 | Россиянам назвали законный способ защиты от шумных соседей во время новогодних праздн | Лента.ру | Инструкция, не является новостью. |
-| 3 | Лавиолетт о 1000-м очке Панарина в НХЛ: «У него невероятный талант. Такие рубежи поко | Спортс.ру | Спортивная статистика, рядовое достижение. |
-| 3 | Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights | BBC Sport | Спортивный обзор, не является новостью. |
-| 3 | Дед Мороз пожелал защитникам Родины надежного тыла и победы | ТАСС | Политическое высказывание, не новость. |
-| 2 | As criticism swirls over Cuba strike, Trump surrounds himself with praise | CBC | Политика и международный конфликт. |
-| 2 | Former Liberia vice-president ordered back to prison over drug charges | BBC | Криминальная хроника. |
-| 2 | US rapper Future accused of raping ex-girlfriend | ABC Australia | Криминал, скандал. |
-| 2 | What next after UNIFIL? UN peacekeepers begin withdrawing from southern Lebanon | France 24 | Политика, конфликт, вывод миротворцев. |
-| 2 | Спасатели имеют голосовую связь с туристами под завалом в пещере под Красноярском | ТАСС | Спасательная операция, но есть угроза жизни, исход неизвестен. |
-| 2 | Guatemala receives final US deportees as 73,000 return in 2026 | Al Jazeera | Миграционная политика, статистика депортаций. |
-| 2 | Who is SC Sharma, retired SC judge heading the Delimitation Commission | Times of India | Узкоспециальная политическая новость. |
-| 2 | Canadian stocks are beating Wall Street — until you factor in the weaker loonie | CBC | Биржевые сводки, экономика. |
-| 2 | Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack | BBC | Политика, выборы. |
-| 2 | At least 60 people feared buried under avalanche in Indian Kashmir valley | ABC Australia | Трагедия, есть пострадавшие. |
-| 2 | Oil prices spike after reports Trump considering new strikes on Iran | Al Jazeera | Биржевые сводки, политика. |
-| 2 | Leaked video, apology, billions lost: How Gucci's 'milk them like cows' row unfolded | Times of India | Скандал, бизнес-конфликт. |
-| 2 | Минобороны сделало заявление о режиме прекращения огня | Лента.ру | Политика, военная тема. |
-| 2 | Parts of Japan to ring in the new year with a major winter storm | The Japan Times | Погода, предупреждение. |
+| 7 | UK New Year Honours—Turner Prize winner Nnena Kalu is made a Dame | The Art Newspaper | Признание заслуг деятеля искусства, позитивная новость. |
+| 6 | Nevada woman lost property in foreclosure; court rejects firm's $315k claim | Times of India | Восстановление справедливости в суде, позитивный исход для человека. |
+| 4 | With its raccoons evicted and asbestos stripped out, Canadian PMs’ home takes next st | The Art Newspaper | Ремонтные работы, нейтральная новость. |
+| 3 | Watch the World’s Most Popular New Year’s Eve Movie: The Soviet Rom-Com The Irony of  | Open Culture | Анонс фильма, не является новостью. |
+| 3 | Как этот салат может сбалансировать гормональный фон | Hi-Tech Mail | Советы по здоровью, не является новостью. |
+| 3 | Ball-tampering at MCG? New Zealand Cricket breaks silence on viral Smith-Conway video | Times of India | Спортивный скандал, рядовое событие. |
+| 3 | Toho tops tech stocks with a little help from anime hits and Godzilla | The Japan Times | Биржевые сводки, бизнес. |
+| 3 | Воспитанник «Спартака» Иварлак поедет с «Зенитом» на персый сбор в январе («СЭ») | Спортс.ру | Спортивный трансфер, рядовое событие. |
+| 3 | Humphries powers through and Joyce wins thriller to complete last-eight line-up | BBC Sport | Спортивный результат, рядовое событие. |
+| 3 | Бортпроводники рассказали, по каким мелочам сразу вычисляют пассажиров без оплаченног | Hi-Tech Mail | Советы, не является новостью. |
+| 3 | Asian financial firms sacrifice speed, efficiency as cyber threats mount | The Japan Times | Бизнес-риски, кибербезопасность. |
+| 3 | 'He's a player I love' - Arteta rules out Lewis-Skelly move | BBC Sport | Спортивные новости, рядовое событие. |
+| 3 | Перед отпуском отключите роутер: специалисты объяснили, чем опасно оставлять его вклю | Hi-Tech Mail | Советы по безопасности, не является новостью. |
+| 2 | Алексей Мишин: «Спорт и алкоголь несовместимы. Но я в кругу моей семьи буду встречать | Спортс.ру | Личное мнение о праздновании и алкоголе, не является новостью. |
+| 2 | Nigerian billionaire Dangote’s ambitious refinery plan in Kenya faces land rights tes | Mongabay | Бизнес-конфликт, политика. |
+| 2 | Palestinians hope 2027 finally brings peace after years of Israel’s war | Al Jazeera | Политика, конфликт. |
+| 2 | Гимнастка Мельникова поздравила читателей ТАСС с Новым годом | ТАСС | Дежурное поздравление, не является новостью. |
+| 2 | В Иране заявили о готовности к новой войне с США | Лента.ру | Политика, военная угроза. |
+| 2 | Boss of Gucci owner apologises after saying they 'milk' big spenders like cows | BBC | Корпоративный скандал. |
+| 2 | Ten events that defined 2026: War in Iran, French student protests and the US midterm | France 24 | Политика, обзор событий. |
+| 2 | Hezbollah protesters block roads near Lebanon’s central bank | Al Jazeera | Политика, протесты. |
+| 2 | ТАСС: томские спелеологи могут находиться под завалами в пещере под Красноярском | ТАСС | Трагедия, пропавшие люди. |
+| 2 | В Минобороны отчитались о поражении системы электроснабжения на Украине | Лента.ру | Военная тематика. |
+| 2 | Третьяк поздравил с наступающим Новым годом: «Хочу пожелать нам вернуться на междунар | Спортс.ру | Политика, спорт. |
+| 1 | Who am I? Plus today's other quizzes | BBC Sport | Развлекательный контент, не является новостью. |
 
 </details>
 
@@ -100,42 +101,42 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Times of India | 47 | 987 | 190 | 12 |
-| ТАСС | 100 | 1209 | 147 | 31 |
-| Hi-Tech Mail | 50 | 326 | 71 | 31 |
-| BBC Sport | 46 | 649 | 42 | 12 |
-| Спортс.ру | 20 | 987 | 35 | 22 |
+| Times of India | 47 | 989 | 190 | 12 |
+| ТАСС | 100 | 1211 | 147 | 31 |
+| Hi-Tech Mail | 50 | 329 | 71 | 31 |
+| BBC Sport | 46 | 652 | 42 | 12 |
+| Спортс.ру | 20 | 990 | 35 | 22 |
 | ABC Australia | 25 | 319 | 32 | 25 |
 | Good News Network | 7 | 32 | 24 | 23 |
 | Medical Xpress | 15 | 53 | 20 | 14 |
-| Лента.ру | 200 | 1076 | 18 | 16 |
+| Лента.ру | 200 | 1078 | 18 | 16 |
 | Phys.org | 30 | 118 | 18 | 14 |
 | Science Daily | 4 | 24 | 15 | 11 |
 | Naked Science | 8 | 42 | 14 | 15 |
-| Mongabay | 32 | 54 | 14 | 11 |
+| Mongabay | 32 | 55 | 14 | 11 |
 | BBC Наука | 16 | 30 | 11 | 7 |
-| Al Jazeera | 25 | 418 | 10 | 5 |
-| France 24 | 24 | 138 | 10 | 5 |
+| Al Jazeera | 25 | 420 | 10 | 5 |
+| France 24 | 24 | 139 | 10 | 5 |
 | Africanews | 18 | 75 | 10 | 4 |
 | Science Daily Здоровье | 5 | 12 | 9 | 7 |
-| The Japan Times | 30 | 213 | 8 | 2 |
+| The Japan Times | 30 | 215 | 8 | 2 |
 | My Modern Met | 10 | 21 | 8 | 8 |
-| BBC | 30 | 120 | 7 | 2 |
-| Deutsche Welle | 21 | 124 | 6 | 1 |
+| BBC | 30 | 121 | 7 | 2 |
+| Deutsche Welle | 21 | 124 | 6 | 2 |
 | Space.com | 6 | 29 | 6 | 4 |
 | Smithsonian | 8 | 15 | 6 | 6 |
-| CBC | 15 | 33 | 3 | 0 |
+| CBC | 14 | 33 | 3 | 0 |
 | N+1 | 10 | 33 | 2 | 2 |
 | Такие дела | 0 | 2 | 1 | 0 |
 | Reasons to be Cheerful | 1 | 3 | 1 | 1 |
 | NASA | 8 | 20 | 1 | 1 |
 | The Verge | 10 | 33 | 1 | 1 |
+| The Art Newspaper | 9 | 12 | 1 | 0 |
 | ESA | 1 | 7 | 0 | 0 |
 | Good News Network Земля | 2 | 0 | 0 | 0 |
 | Good News Network Животные | 3 | 0 | 0 | 0 |
 | Good News Network Дети | 2 | 0 | 0 | 0 |
-| Open Culture | 2 | 4 | 0 | 0 |
-| The Art Newspaper | 8 | 10 | 0 | 0 |
+| Open Culture | 3 | 5 | 0 | 0 |
 | Colossal | 1 | 9 | 0 | 0 |
 
 </details>
