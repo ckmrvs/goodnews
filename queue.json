@@ -407,34 +407,6 @@
   "edition": 2
  },
  {
-  "id": "news717755572",
-  "title": "New mapping method helps cities pinpoint sources of neighborhood air pollution",
-  "title_ru": "Разработан метод точного поиска источников загрязнения воздуха в городах",
-  "post": "Новый метод картографирования позволяет городским службам точно определять источники загрязнения воздуха в каждом районе. Это поможет властям эффективнее бороться с вредными выбросами и улучшать экологическую обстановку для жителей.",
-  "summary": "Almost everyone on the planet is exposed to polluted air of some sort, whether from cooking over a gas stove or traveling in a city packed with fuel-burning cars, according to the World Health Organization. That exposure increases the risk of cancer, heart disease, stroke and other serious health conditions. But one major challenge to addressing urban air pollution has been collecting enough information to fully understand it at the local level, said Joshua Apte, an associate professor of civil and environmental engineering and public health at UC Berkeley.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-mapping-method-hel.jpg",
-  "link": "https://phys.org/news/2026-12-method-cities-sources-neighborhood-air.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "f99bfcbb6195c21c",
-  "roots": [
-   "возд",
-   "горо",
-   "загр",
-   "исто",
-   "мето",
-   "поис",
-   "разр",
-   "точн"
-  ],
-  "queued_at": "2026-12-29T15:31:29+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "1412a1e598bef3e010d3a063ba0b4ac2",
   "title": "В ChatGPT теперь можно создавать iOS-приложения прямо с iPhone",
   "title_ru": "В ChatGPT появилась функция создания приложений для iOS",
@@ -1394,6 +1366,58 @@
   "queued_at": "2026-12-31T06:01:44+00:00",
   "checked": true,
   "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28468897",
+  "title": "В областном онкодиспансере на Запорожье запустили аппарат ядерной диагностики",
+  "title_ru": "В Запорожском онкодиспансере заработал первый аппарат ядерной диагностики",
+  "post": "По словам министра здравоохранения региона Марселя Миннуллина, это первое подобное оборудование в Донбассе и Новороссии. Техника обеспечит проведение высокоточных исследований для раннего выявления онкологии.",
+  "summary": "Это первый такой аппарат в Донбассе и Новороссии, сообщил министр здравоохранения региона Марсель Миннуллин",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28468897",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "bf94b3680c3c23a9",
+  "roots": [
+   "аппа",
+   "диаг",
+   "запо",
+   "зара",
+   "онко",
+   "ядер"
+  ],
+  "queued_at": "2026-12-31T06:35:05+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo#0",
+  "title": "Tribe could have lost some sight in right eye without Christmas operation",
+  "title_ru": "Крикетист Эйса Трайб спас зрение благодаря экстренной операции",
+  "post": "Игрок сборной Англии перенес вмешательство в канун Рождества. Медики отметили, что без своевременной помощи спортсмен мог частично ослепнуть на правый глаз, сейчас он идет на поправку.",
+  "summary": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac6c/live/4f066f90-0485-11f2-8bbd-1fb17f04c9ed.jpg",
+  "link": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "lang": "en",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "da97dc5081360797",
+  "roots": [
+   "благ",
+   "зрен",
+   "крик",
+   "опер",
+   "трай",
+   "экст"
+  ],
+  "queued_at": "2026-12-31T06:35:05+00:00",
+  "checked": true,
+  "joy": 9,
   "edition": 2
  }
 ]
