@@ -1142,31 +1142,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm",
-  "title": "A tiny chip reveals a hidden weakness in a rare kidney cancer",
-  "title_ru": "Ученые нашли слабое место редкого вида рака почек",
-  "post": "Микрочипы, имитирующие опухоли, помогли ученым выявить уязвимость редкого вида рака почек. Это открытие может стать основой для разработки новых методов терапии, которые ранее были недоступны.",
-  "summary": "Tiny tumor-on-a-chip models have revealed that two genetically similar cancers use surprisingly different strategies to secure their blood supply. The discovery exposes a hidden dependency in a rare kidney cancer that could point to new treatment opportunities.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm",
-  "source": "Science Daily Здоровье",
-  "lang": "en",
-  "category": "медицина",
-  "score": 9.0,
-  "fingerprint": "f06f1940850a55ce",
-  "roots": [
-   "мест",
-   "нашл",
-   "поче",
-   "редк",
-   "слаб"
-  ],
-  "queued_at": "2026-12-31T17:31:38+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
   "id": "https://www.sciencedaily.com/releases/2026/12/261214215238.htm",
   "title": "Explosive cosmic winds could solve one of James Webb’s biggest mysteries",
   "title_ru": "Астрономы разгадали тайну сверхъярких галактик ранней Вселенной",
