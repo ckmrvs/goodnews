@@ -514,31 +514,6 @@
   "edition": 2
  },
  {
-  "id": "https://mymodernmet.com/?p=866151",
-  "title": "Fashion House Reimagines 19th-Century Paintings as Intricately Beaded Works of Wearable Art",
-  "title_ru": "Картины XIX века превратили в вышитые бисером наряды",
-  "post": "В Австралии представили коллекцию одежды, вдохновленную европейской живописью XIX века. Мастера вручную украсили наряды сложной вышивкой бисером, превратив классические полотна в уникальные произведения искусства.",
-  "summary": "Fashion House Reimagines 19th-Century Paintings as Intricately Beaded Works of Wearable Art The National Gallery of Victoria in Melbourne, Australia, is home to a remarkable collection of 19th-century European paintings. The artists behind these works likely never could have imagined that, some 200 years later, their creations would inspire a collection of haute couture. Commissioned by the museum, fashion brand Farah Khan has reinterpreted eight historic paintings […]",
-  "image": "",
-  "link": "https://mymodernmet.com/farah-khan-willies-gan/",
-  "source": "My Modern Met",
-  "lang": "en",
-  "category": "культура",
-  "score": 7.0,
-  "fingerprint": "cf3f4f879eb05eaa",
-  "roots": [
-   "бисе",
-   "выши",
-   "карт",
-   "наря",
-   "прев"
-  ],
-  "queued_at": "2026-12-30T17:01:55+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
   "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
   "title_ru": "Листья клубники могут помочь в борьбе с болезнью Паркинсона",
@@ -1246,6 +1221,31 @@
   "queued_at": "2026-12-31T12:01:51+00:00",
   "checked": true,
   "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245617",
+  "title": "Lost in the Woods, A Hansel and Gretel Trail of Hotdogs Brought a Woman’s Beloved Dog Home",
+  "title_ru": "Собака нашлась благодаря дорожке из сосисок",
+  "post": "Хозяйка три недели искала своего пса Таккера, который потерялся в лесу. Чтобы выманить собаку, она оставляла на тропе кусочки сосисок, и этот необычный метод сработал — питомец благополучно вернулся домой.",
+  "summary": "A woman’s lost dog in the Adirondacks captured the hearts of his rescuers after a 3-week goose chase that saw him play homewrecker among a family of coyotes. Tucker just has that about him: one look into the gentle eyes of this border collie-black Lab mix is all it takes—whether you’re a man or a […] The post Lost in the Woods, A Hansel and Gretel Trail of Hotdogs Brought a Woman’s Beloved Dog Home appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "животные",
+  "score": 9.0,
+  "fingerprint": "3335a4262edbc55d",
+  "roots": [
+   "благ",
+   "доро",
+   "нашл",
+   "соба",
+   "соси"
+  ],
+  "queued_at": "2026-12-31T13:01:50+00:00",
+  "checked": true,
+  "joy": 9,
   "edition": 2
  }
 ]
