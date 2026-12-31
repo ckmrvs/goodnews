@@ -179,31 +179,6 @@
   "edition": 2
  },
  {
-  "id": "https://tass.ru/obschestvo/28463905",
-  "title": "В зоопарке Ростова-на-Дону родился белый медвежонок",
-  "title_ru": "В ростовском зоопарке родился белый медвежонок",
-  "post": "Малыш чувствует себя хорошо. Посетители смогут увидеть его вместе с мамой в вольере весной, когда он немного подрастет.",
-  "summary": "Увидеть медвежонка посетители смогут весной, когда он немного подрастет и впервые выйдет вместе с мамой в вольер",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28463905",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "животные",
-  "score": 8.0,
-  "fingerprint": "552994b0371bdcd4",
-  "roots": [
-   "белы",
-   "зооп",
-   "медв",
-   "роди",
-   "рост"
-  ],
-  "queued_at": "2026-12-29T10:31:35+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/nauka/28463875",
   "title": "Японские биологи сделали шаг к созданию терапии от неизлечимого синдрома Ретта",
   "title_ru": "Японские биологи приблизились к лечению синдрома Ретта",
@@ -678,29 +653,6 @@
    "полм"
   ],
   "queued_at": "2026-12-30T10:32:24+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
-  "id": "news717831481",
-  "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-  "title_ru": "В Аризоне заметили ягуара",
-  "post": "Ягуар забрел в Аризону из Мексики, что дает надежду на возвращение этих хищников в дикую природу США. Специалисты отмечают, что это важный знак для восстановления популяции вида в регионе.",
-  "summary": "Another jaguar has roamed into southern Arizona from Mexico, an encouraging sign that the cats might eventually be able to reestablish an enduring presence in the U.S. Southwest.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/jaguar-spotted.jpg",
-  "link": "https://phys.org/news/2026-12-jaguar-arizona-species.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "4f476f0461a50d86",
-  "roots": [
-   "ариз",
-   "заме",
-   "ягуа"
-  ],
-  "queued_at": "2026-12-30T11:01:56+00:00",
   "checked": true,
   "joy": 8,
   "edition": 2
@@ -1385,6 +1337,30 @@
    "узна"
   ],
   "queued_at": "2026-12-31T07:31:46+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28469499",
+  "title": "Самой старой кошке в мире исполнился 31 год",
+  "title_ru": "Самой старой кошке в мире исполнился 31 год",
+  "post": "Кошка по кличке Флосси официально признана старейшей из ныне живущих. В свои 31 год она чувствует себя хорошо и продолжает радовать хозяев, несмотря на почтенный возраст.",
+  "summary": "В ноябре 2022 года \"Книга рекордов Гиннесса\" официально признала кошку Флосси старейшей из ныне живущих",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28469499",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "ee3ccbc66e80d63c",
+  "roots": [
+   "испо",
+   "кошк",
+   "само",
+   "стар"
+  ],
+  "queued_at": "2026-12-31T08:01:40+00:00",
   "checked": true,
   "joy": 8,
   "edition": 2
