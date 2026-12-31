@@ -1,20 +1,24 @@
-# Последний запуск — 31.12.2026 21:01 МСК
+# Последний запуск — 31.12.2026 21:32 МСК
 
-- собрано свежих новостей: 845
-- отсеяно: уже видели — 646, дубль — 14
-- дошло до оценки: 185
-- модель: gemini-3.5-flash-lite, оценено 25
-- добавлено в очередь: 4
-- опубликовано: 1, осталось в запасе: 56
+- собрано свежих новостей: 891
+- отсеяно: уже видели — 675, стоп-слово — 1, дубль — 15
+- дошло до оценки: 200
+- модель: gemini-3.1-flash-lite, оценено 25
+- переписано неудачных текстов: 2 из 2
+- не прошло проверку настроения: 2
+  - Nintendo запатентовала метод сжатия игр через микронейросети (5) — технология позволит делать игры компактнее и быстрее
+  - Спортсмен получил награду за борьбу с онкологией (3) — у спортсмена диагностировали неоперабельную опухоль мозга
+- добавлено в очередь: 5
+- опубликовано: 1, осталось в запасе: 57
 
 ## Что опубликовано
 
-- **Ученые раскрыли секрет создания растениями редкого противоракового соединения** (Science Daily, наука) — категория «наука» — в предыдущих новостей не было
-- картинка: 1920×1080
+- **Рик Стивс подарил жилой комплекс для помощи бездомным** (Times of India, добрые дела) — категория «добрые дела» по очереди
+- картинка: 1280×720
 
 ## Запас по категориям
 
-медицина — 10, животные — 7, природа — 6, добрые дела — 6, космос — 5, технологии — 5, герои — 4, культура — 4, наука — 4, общество — 3, история — 2
+медицина — 11, животные — 8, космос — 6, природа — 6, добрые дела — 5, технологии — 5, герои — 4, наука — 4, общество — 3, культура — 3, история — 2
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -22,8 +26,8 @@
 |---:|---|---|---|
 | 10 | Во Флориде спасли и вернули в океан больную черепаху | животные | Times of India |
 | 10 | Волонтеры построили дом для школьного секретаря | добрые дела | Times of India |
-| 10 | Рик Стивс подарил жилой комплекс для помощи бездомным | добрые дела | Times of India |
 | 10 | В Екатеринбурге нашли пропавшую девочку | герои | Лента.ру |
+| 10 | Пропавшая два года назад собака вернулась к хозяевам благодаря микрочипу | животные | Times of India |
 | 9 | В России впервые применили клеточные технологии для реконструкции мочевыводящих путей | медицина | ТАСС |
 | 9 | Японские биологи приблизились к лечению синдрома Ретта | медицина | ТАСС |
 | 9 | Джокович помог травмированному ребенку на корте | герои | ТАСС |
@@ -59,7 +63,7 @@
 | 8 | Заблудившихся в пещере под Красноярском туристов благополучно вывели наружу | герои | ТАСС |
 | 8 | В Бразилии открыли новый вид скрытной амфибии | природа | Science Daily |
 | 8 | Инженер встроил экран электронной книги в елочный шар | технологии | Hi-Tech Mail |
-| 7 | Создан новый биогель для печати живых тканей | медицина | Phys.org |
+| 8 | Ученые нашли способ выявлять клетки, отвечающие за старение | медицина | Science Daily |
 
 </details>
 
@@ -67,31 +71,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | Scientists unlock nature’s secret recipe for a rare cancer-fighting compound | Science Daily | Важное научное открытие соединения для борьбы с болезнями. |
-| 8 | Explosive cosmic winds could solve one of James Webb’s biggest mysteries | Science Daily | Важное астрономическое открытие. |
-| 7 | Vast Prairie Ecosystem Celebrated Through a Series of Monumental Translucent Quilts | My Modern Met | Культурный арт-проект о природе. |
-| 7 | Turning plants into efficient biofactories | Phys.org | Интересное технологическое исследование. |
-| 6 | What’s Up: January 2027 Skywatching Tips from NASA | NASA | Астрономический гид на месяц. |
-| 4 | Bizarre crocodiles ruled Australia for 50 million years. What happened to them? | Science Daily | Историко-палеонтологическая заметка. |
-| 3 | Arsenal's Dowman signs first professional contract | BBC Sport | Трансферные новости и контракты. |
-| 3 | Anthropic's New Year's resolution: Slow down AI if needed to stop hackers | CBC | Заявление руководства компании о планах и безопасности. |
-| 3 | Эндрик сломал плюсневую кость стопы, сообщил «Реал». Форварда прооперируют | Спортс.ру | Травма спортсмена и операция. |
-| 3 | Man Utd have clicked under Pochettino - Mainoo | BBC Sport | Комментарий игрока о матчах команды. |
-| 3 | What the U.S.'s Protect College Sports Act means for Canadian athletes | CBC | Законодательные новости. |
-| 3 | Футболист "Реала" Эндрик может пропустить остаток сезона из-за операции | ТАСС | Спортивная травма и пропуск сезона. |
-| 3 | Transfer sagas and wonder kids - young players to watch in 2027 | BBC Sport | Обзорный анонс молодых игроков. |
-| 3 | Тимура Ревенко назначили председателем Верховного суда Дагестана | ТАСС | Назначение на должность. |
-| 2 | South Africa confirms Zika virus in traveler from Vietnam | Medical Xpress | Медицинская сводка о завозном случае вируса. |
-| 2 | 'Inko kya pata hai?': Akhilesh's cheeky reply as Dimple dodges SP-Cong seat alliance  | Times of India | Политическая перепалка. |
-| 2 | ТАСС: подозреваемого в похищении девочки на Урале зовут Джейсон Крюгер | ТАСС | Криминальная хроника. |
-| 2 | Уведшего семилетнюю школьницу Деда Мороза описали словами «вечно орущий маньячила» | Лента.ру | Криминальная новость. |
-| 2 | Indian-origin man paid NZ$52k for job; cousin and firm face NZ$170k penalty | Times of India | Новость о трудовом мошенничестве и штрафах. |
-| 2 | Патриарх Кирилл призвал молиться за мир для России в 2027 году | Лента.ру | Религиозный призыв. |
-| 2 | California storms force Rose Parade delay as worst yet to come | Phys.org | Непогода и отмена мероприятий. |
-| 2 | Кучеров готов до конца сезона тренироваться отдельно от «Тампы» (Эмили Каплан) | Спортс.ру | Конфликт в спортивной команде. |
-| 2 | Canada's Cuba conundrum: Join Havana and call out U.S. aggression — or hold back to a | CBC | Политическая ситуация и отношения стран. |
-| 2 | At 21, Assam hockey captain faces heartbreaking choice: Sport or survival | Times of India | Тяжелая жизненная ситуация спортсменки из-за нехватки денег. |
-| 0 | Артем Дзюба: «С наступающим Новым годом, мои золотые! Это самый лучший праздник на пл | Спортс.ру | Новогоднее поздравление спортсмена. |
+| 10 | Wisconsin husky missing for over two years reunites with family via microchip | Times of India | Трогательная история воссоединения питомца с семьей. |
+| 9 | A grad student’s “crazy” idea led to a major breakthrough in aging research | Science Daily | Важное научное открытие в медицине, потенциал для лечения болезней старения. |
+| 8 | Инженеры Nintendo запатентовали сжатие игр с помощью ИИ без потери графики | Hi-Tech Mail | Технологическое изобретение, полезное для индустрии. |
+| 8 | Swimmer Goodburn says MBE for brain cancer advocacy is 'bittersweet' | BBC Sport | История преодоления и общественной значимости. |
+| 7 | Как астрономы измерили расстояние до самой далекой «красной точки» | Hi-Tech Mail | Научное открытие, расширение знаний о Вселенной. |
+| 6 | Australia's 'native cat' needs more appreciation — and territory | ABC Australia | Популяризация редкого вида животных. |
+| 5 | Artist Uses Simple Wooden Sculptures to Explore the Divisions Shaping Our Society | My Modern Met | Нейтральная новость об искусстве. |
+| 3 | Championship transfer window - your club-by-club guide | BBC Sport | Корпоративный анонс, спортивная аналитика. |
+| 3 | Actor sues over Grand Theft Auto 6 character's resemblance to him | BBC | Судебные разбирательства, скандал. |
+| 3 | Friday news quiz: US strikes Cuba, a pull-up record and an 11yo spiritual leader | ABC Australia | Кликбейт, новостной квиз. |
+| 3 | France takes down ID and passport website as a precaution after hacks | France 24 | Кибербезопасность, утечка данных. |
+| 3 | Спортс’’ поздравляет с Новым годом! | Спортс.ру | Корпоративное поздравление. |
+| 3 | WRU optimistic but expects more financial losses | BBC Sport | Финансовые потери, корпоративные новости. |
+| 3 | Файзуллин: в семи объектах в Дудинке требуется полная замена коммуникаций | ТАСС | ЖКХ, рабочие вопросы. |
+| 3 | В Кремле высказались о состоянии коммунальных сетей в Дудинке | Лента.ру | Политика, ЖКХ. |
+| 3 | Новак Джокович: «Я хочу и дальше вписывать свое имя в историю тенниса» | Спортс.ру | Цитата спортсмена, рядовая новость. |
+| 3 | Childhood dementia among conditions causing kids to lose skills they once had | ABC Australia | Медицинская информация о тяжелом состоянии. |
+| 2 | Губерниев об экс-главе ОКР Позднякове: «Великий спортсмен и абсолютно позорный руково | Спортс.ру | Политика и критика в спортивной среде. |
+| 2 | Trump signs law targeting Chinese vehicle technology over US security fears | Al Jazeera | Политика, международные ограничения. |
+| 2 | ‘We heard cries for help’: How neighbouring villagers discovered Gurez avalanche trag | Times of India | Трагедия с большим количеством погибших. |
+| 2 | США советовали украинцам подготовиться к отъезду при лишении права быть в стране | ТАСС | Политика, миграционные вопросы. |
+| 2 | Путин назначил нового председателя Верховного суда Дагестана | Лента.ру | Административное назначение. |
+| 2 | Tour bus crashes in Turkey, killing 23 and injuring 25 | BBC | Трагедия, много погибших. |
+| 2 | Cuba deploys military vehicle in Havana after US strike | Al Jazeera | Политика, военная эскалация. |
+| 2 | UK woman trafficked to Epstein ranch, New Mexico investigation alleges | BBC | Криминал, скандал. |
 
 </details>
 
@@ -99,27 +103,27 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Times of India | 47 | 1039 | 201 | 13 |
-| ТАСС | 100 | 1260 | 151 | 33 |
-| Hi-Tech Mail | 0 | 350 | 82 | 32 |
-| BBC Sport | 48 | 706 | 46 | 12 |
-| Спортс.ру | 20 | 1046 | 36 | 22 |
-| ABC Australia | 25 | 322 | 32 | 25 |
+| Times of India | 45 | 1041 | 202 | 14 |
+| ТАСС | 100 | 1262 | 151 | 33 |
+| Hi-Tech Mail | 50 | 352 | 84 | 32 |
+| BBC Sport | 49 | 709 | 47 | 12 |
+| Спортс.ру | 20 | 1049 | 36 | 22 |
+| ABC Australia | 25 | 325 | 32 | 25 |
 | Good News Network | 11 | 36 | 28 | 24 |
 | Medical Xpress | 20 | 58 | 21 | 16 |
-| Лента.ру | 200 | 1123 | 20 | 16 |
+| Лента.ру | 200 | 1125 | 20 | 16 |
+| Science Daily | 9 | 30 | 20 | 12 |
 | Phys.org | 30 | 126 | 20 | 15 |
-| Science Daily | 9 | 29 | 19 | 12 |
 | Mongabay | 32 | 58 | 15 | 11 |
 | Naked Science | 8 | 42 | 14 | 15 |
-| France 24 | 24 | 163 | 13 | 7 |
-| BBC Наука | 19 | 34 | 12 | 8 |
-| Africanews | 29 | 83 | 11 | 5 |
-| Al Jazeera | 25 | 442 | 10 | 6 |
+| France 24 | 24 | 164 | 13 | 7 |
+| BBC Наука | 17 | 34 | 12 | 8 |
+| Africanews | 28 | 83 | 11 | 5 |
+| Al Jazeera | 25 | 444 | 10 | 6 |
 | Science Daily Здоровье | 9 | 14 | 10 | 7 |
-| My Modern Met | 10 | 23 | 9 | 9 |
+| My Modern Met | 10 | 24 | 9 | 9 |
 | The Japan Times | 30 | 217 | 8 | 2 |
-| BBC | 33 | 127 | 7 | 2 |
+| BBC | 33 | 130 | 7 | 2 |
 | Space.com | 11 | 34 | 7 | 5 |
 | Smithsonian | 10 | 17 | 7 | 6 |
 | Deutsche Welle | 25 | 131 | 6 | 2 |
