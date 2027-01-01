@@ -1,20 +1,20 @@
-# Последний запуск — 01.01.2027 15:31 МСК
+# Последний запуск — 01.01.2027 16:01 МСК
 
-- собрано свежих новостей: 730
-- отсеяно: уже видели — 603, стоп-слово — 3, дубль — 13
-- дошло до оценки: 111
-- модель: gemini-3.1-flash-lite, оценено 25
+- собрано свежих новостей: 732
+- отсеяно: уже видели — 594, стоп-слово — 8, дубль — 12
+- дошло до оценки: 118
+- модель: gemini-3.5-flash-lite, оценено 25
 - добавлено в очередь: 1
-- опубликовано: 1, осталось в запасе: 37
+- опубликовано: 1, осталось в запасе: 36
 
 ## Что опубликовано
 
-- **В Грузии создали заповедник для защиты редких осетровых** (Mongabay, природа) — категория «природа» — в предыдущих новостей не было
-- картинка: 768×512
+- **11-летний мальчик стал духовным лидером буддистов Монголии** (BBC, общество) — категория «общество» — в предыдущих новостей не было
+- картинка: 1024×576
 
 ## Запас по категориям
 
-природа — 5, добрые дела — 5, космос — 5, животные — 4, общество — 3, герои — 3, медицина — 3, технологии — 3, дети — 3, наука — 2, культура — 1
+природа — 5, добрые дела — 5, космос — 5, животные — 4, герои — 3, медицина — 3, технологии — 3, дети — 3, наука — 2, общество — 2, культура — 1
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -48,7 +48,6 @@
 | 8 | На Камчатке родился первый в 2027 году ребенок | дети | ТАСС |
 | 8 | С января вырастет срок оплачиваемого больничного по уходу за ребенком | общество | ТАСС |
 | 8 | Школьный проект совершил кругосветное путешествие | дети | Good News Network |
-| 7 | 11-летний мальчик стал духовным лидером буддистов Монголии | общество | BBC |
 | 7 | Листья клубники могут помочь в борьбе с болезнью Паркинсона | медицина | Science Daily |
 | 7 | Астрономы определили возраст далекого объекта CW-LRD-z10 | космос | Hi-Tech Mail |
 | 7 | Создан умный лоток, следящий за здоровьем кошки | технологии | Hi-Tech Mail |
@@ -64,31 +63,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 9 | Middle School’s Mini-Sailboat Project ‘Mr. Boat-Jangles’ Completes 197-day Trip, Land | Good News Network | Трогательная и вдохновляющая история о школьном проекте, который совершил долгое |
-| 7 | В Петербурге в новогоднюю ночь родили 15 детей | ТАСС | Хорошая новость о рождении детей в праздничную ночь. |
-| 5 | Моряки в Тихом океане последними на планете встретили новый год | ТАСС | Любопытный факт, но не является значимой хорошей новостью. |
-| 4 | Can Japan break China's grip on rare earths? | Deutsche Welle | Экономическая и геополитическая аналитика. |
-| 4 | Около 2,2 млн россиян приняли участие в праздничных мероприятиях в Новый год | ТАСС | Статистическая новость о праздниках. |
-| 2 | «Коростелев разочаровал. Терентьева в предстоящих гонках будет бороться за призовые м | Спортс.ру | Спортивная аналитика и критика, не является хорошей новостью. |
-| 2 | Glasgow's Brown agrees shock Edinburgh move | BBC Sport | Рядовая новость о трансфере в спорте. |
-| 2 | Северная Корея заявила об успешном испытании комплекса ПВО против баллистических раке | Лента.ру | Военная тематика, испытания оружия. |
-| 2 | British MP sparks racism row over Diljit Dosanjh's song at London New Year fireworks | Times of India | Скандал, политический контекст. |
-| 2 | Сооснователь MVP: «PFL в прежнем виде не могла существовать в долгосрочной перспектив | Спортс.ру | Корпоративные новости, увольнения, бизнес-модели. |
-| 2 | Everton to open talks with Espanyol striker Fernandez | BBC Sport | Рядовая новость о трансферных переговорах. |
-| 2 | Олимпийский чемпион Большунов выступит на этапе Кубка России в Казани | ТАСС | Анонс спортивного мероприятия. |
-| 2 | Москвичи решили провести новогодние каникулы в клетках | Лента.ру | Странная новость, не несущая позитива. |
-| 2 | Сирелли об отстранении Кучерова: «Я люблю Куча как человека, он отличный друг. Но мы  | Спортс.ру | Спортивный скандал, дисциплинарное отстранение. |
-| 2 | Everton aiming to have new owners by summer 2027 | BBC Sport | Корпоративные новости, бизнес. |
-| 2 | Трамп захотел вернуться к закону времен холодной войны | Лента.ру | Политика. |
-| 2 | Гобер о стычке с Данном: «Драка с малышом мне ничего не даст, поэтому пришлось держат | Спортс.ру | Спортивный конфликт. |
-| 2 | Real Madrid agree to sign Gabriel, 16, on three-year deal | BBC Sport | Рядовой трансфер в спорте. |
-| 2 | How Netanyahu is plotting Eisenkot government’s fall | Times of India | Политическая борьба. |
-| 2 | «Ред Булл» вернет Кубок конструкторов, «Феррари» выиграет 5 гонок – «смелые прогнозы» | Спортс.ру | Спортивные прогнозы и статистика. |
-| 1 | Another avalanche strikes J&K's Gurez; more casualties feared in the valley | Times of India | Трагедия, гибель людей. |
-| 1 | Священное дерево рухнуло на людей | Лента.ру | Несчастный случай, травмы. |
-| 0 | In pictures: World rings in new year with spectacular celebrations | BBC | дубль другой новости |
-| 0 | Who did New Year best? The world welcomes 2027 | Al Jazeera | дубль другой новости |
-| 0 | Gurez avalanche: Visuals capture the scale of devastation in village | Times of India | дубль другой новости |
+| 8 | Diljit Dosanjh donates Rs 2 crore to PAU, promises free Punjab concerts for life | Times of India | generous donation and free concerts for the region |
+| 4 | English homeowner renovates Victorian house; inspector rejects 'sterile' look | Times of India | minor neighborhood dispute over renovation |
+| 4 | London homeowner loses extension appeal for exceeding 6-metre limit by 25cm | Times of India | minor property appeal case |
+| 4 | Canadian couple bought rental home in 1989; court grants man sole ownership | Times of India | legal property dispute |
+| 3 | Full Moon names for 2027 — When to see them and how they got their names | Space.com | calendars and schedules are not news |
+| 3 | What to expect at CES 2027 | The Verge | announcement and preview |
+| 3 | Бюджет ТФОМС ЛНР в 2027 году увеличили на 12,6% | ТАСС | budget news, routine regional update |
+| 3 | Patterson-White can handle decider - Atkinson | BBC Sport | routine sports news |
+| 3 | «Барселона» уволила Александера Секулича | Спортс.ру | routine sports news, coaching change |
+| 3 | Meet the new tech laws of 2027 | The Verge | law overview and warnings |
+| 3 | В ДНР планируют закупать не менее 125 единиц транспорта ежегодно | ТАСС | routine regional plan |
+| 3 | MVP release 'hundreds' of fighters as PFL brand dropped | BBC Sport | routine sports news |
+| 3 | Жоао Педро не обсуждал с Анчелотти невызов на ЧМ: «Это выбор главного тренера, и его  | Спортс.ру | routine sports news, player quote |
+| 3 | В Москве 1-2 января ожидается сильный ветер | ТАСС | weather warning, not a good news event |
+| 3 | Джо Джонсон поставил себя выше Майкла Джордана, Леброна Джеймса и Кобе Брайанта в кла | Спортс.ру | athlete quote and debate |
+| 3 | Историк Хойер: Мерц не готов к ожидающим Германию в 2027 году переменам | ТАСС | political commentary and analytics |
+| 2 | Стали известны новые подробности гибели бразильского футболиста в море | Лента.ру | tragedy and negative news |
+| 2 | Russia bookends ceasefires with attacks so Ukraine gets no respite | Al Jazeera | military conflict, negative news |
+| 2 | Иран ответил на заявления о поставках дронов Кубе | Лента.ру | political denial |
+| 2 | Ethiopia’s elusive quest for regional hegemony | Al Jazeera | political conflict |
+| 2 | Во Льгове простились с жертвами атаки ВСУ | Лента.ру | tragedy and military attack |
+| 2 | Basketball coach faces lengthy ban after 'impending violence' threat | BBC Sport | threat and disciplinary action |
+| 2 | Запрет на «прославление Путина» салютами в Риге не сработал | Лента.ру | conflict and prohibition |
+| 0 | We discussed following legends - Maresca on Moyes chat | BBC Sport | sports duplicate and low score |
+| 0 | «Меня могли исключить из академии из-за храпа. Я стоял в шоке». Самойлов о тренировка | Спортс.ру | routine sports news |
 
 </details>
 
@@ -96,35 +95,35 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Times of India | 47 | 1009 | 193 | 12 |
-| ТАСС | 100 | 1193 | 129 | 32 |
+| Times of India | 46 | 1013 | 194 | 12 |
+| ТАСС | 100 | 1197 | 129 | 32 |
 | Hi-Tech Mail | 0 | 316 | 78 | 31 |
-| BBC Sport | 36 | 756 | 49 | 11 |
+| BBC Sport | 35 | 760 | 49 | 11 |
 | ABC Australia | 25 | 339 | 34 | 27 |
-| Спортс.ру | 20 | 965 | 30 | 17 |
+| Спортс.ру | 20 | 969 | 30 | 17 |
 | Good News Network | 7 | 33 | 25 | 24 |
 | Phys.org | 9 | 119 | 19 | 16 |
 | Medical Xpress | 6 | 54 | 19 | 15 |
 | Science Daily | 6 | 28 | 18 | 16 |
-| Лента.ру | 200 | 1046 | 16 | 13 |
+| Лента.ру | 200 | 1050 | 16 | 13 |
 | Mongabay | 32 | 60 | 15 | 10 |
 | BBC Наука | 18 | 39 | 12 | 9 |
 | France 24 | 24 | 161 | 11 | 6 |
-| Al Jazeera | 25 | 429 | 10 | 8 |
+| Al Jazeera | 25 | 431 | 10 | 8 |
 | Africanews | 21 | 79 | 9 | 4 |
 | Science Daily Здоровье | 4 | 11 | 9 | 8 |
 | Naked Science | 0 | 34 | 8 | 12 |
 | The Japan Times | 30 | 206 | 8 | 2 |
-| BBC | 27 | 138 | 7 | 1 |
+| BBC | 27 | 138 | 7 | 2 |
 | Smithsonian | 3 | 18 | 7 | 7 |
 | My Modern Met | 10 | 22 | 7 | 7 |
-| Deutsche Welle | 22 | 123 | 6 | 4 |
-| Space.com | 5 | 28 | 5 | 2 |
+| Deutsche Welle | 23 | 123 | 6 | 4 |
+| Space.com | 6 | 29 | 5 | 2 |
 | CBC | 18 | 44 | 4 | 0 |
 | Такие дела | 0 | 2 | 1 | 0 |
 | Reasons to be Cheerful | 2 | 4 | 1 | 1 |
 | NASA | 7 | 24 | 1 | 1 |
-| The Verge | 4 | 34 | 1 | 1 |
+| The Verge | 6 | 36 | 1 | 1 |
 | The Art Newspaper | 8 | 14 | 1 | 0 |
 | N+1 | 2 | 26 | 0 | 2 |
 | ESA | 2 | 8 | 0 | 0 |
