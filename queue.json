@@ -1061,29 +1061,28 @@
   "edition": 2
  },
  {
-  "id": "https://www.aljazeera.com/?t=1798786483",
-  "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
-  "title_ru": "В Абудже впервые устроили официальный новогодний салют",
-  "post": "Столица Нигерии впервые в своей истории организовала официальное шоу фейерверков в честь наступления Нового года. Тысячи жителей Абуджи собрались в центре города, чтобы увидеть праздничный салют.",
-  "summary": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show.",
-  "image": "",
-  "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
-  "source": "Al Jazeera",
+  "id": "https://news.mongabay.com/?post_type=short-article&p=341150",
+  "title": "Snapshots of hope: 5 wildlife sightings that researchers celebrated in 2026",
+  "title_ru": "Пять редких встреч с животными, которые порадовали ученых в 2026 году",
+  "post": "Исследователи подвели итоги года, выделив пять случаев, когда удалось обнаружить редких животных там, где их не видели десятилетиями. Эти находки дают надежду на восстановление популяций редких видов по всему миру.",
+  "summary": "Every year, Mongabay reports on wildlife sightings that have brought conservation hope: an animal spotted where it’s not been seen for decades, a bird documented in a country for the first time, or the successful photograph of a species only recorded a handful of times in the past. Below are five rare wildlife sightings Mongabay […]",
+  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11045413/MatGoodman_Patas-768x512.jpg",
+  "link": "https://news.mongabay.com/short-article/2027/01/snapshots-of-hope-5-wildlife-sightings-that-researchers-celebrated-in-2026/",
+  "source": "Mongabay",
   "lang": "en",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "3a001655fc95a110",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "59c27518621f8c38",
   "roots": [
-   "абуд",
-   "впер",
-   "ново",
-   "офиц",
-   "салю",
-   "устр"
+   "встр",
+   "живо",
+   "кото",
+   "пора",
+   "редк"
   ],
-  "queued_at": "2027-01-01T07:31:36+00:00",
+  "queued_at": "2027-01-01T08:01:34+00:00",
   "checked": true,
-  "joy": 7,
+  "joy": 8,
   "edition": 2
  }
 ]
