@@ -458,30 +458,6 @@
   "edition": 2
  },
  {
-  "id": "https://timesofindia.indiatimes.com/city/delhi/a-mumbai-couple-sold-their-home-left-citys-fast-paced-life-and-moved-to-remote-village-near-mahabaleshwar-where-they-transformed-3-5-acres-of-degraded-farmland-into-regenerative-farm-with-over-500-trees-and-solar-powered-home/articleshow/137185705.cms",
-  "title": "Mumbai couple move to village, turn 3.5 acres into thriving food forest",
-  "title_ru": "Пара превратила заброшенный участок в процветающий лес",
-  "post": "Пара из Мумбаи оставила городскую жизнь, чтобы превратить 3,5 акра земли в процветающий продовольственный лес. За несколько лет они восстановили почву с помощью органических методов, и теперь их ферма обеспечивает их урожаем.",
-  "summary": "After nearly seven years of preparation, Swapnil Rao and actor Mrunmayee Deshpande left Mumbai to build a regenerative farm in Malusar village, buying 3.5 acres in 2020. They spent a year observing the land before restoring its soil with compost, mulch and cover crops. Today, the farm grows food, supports native wildlife, uses solar energy and rainwater, and hosts workshops alongside its handmade personal-care business.",
-  "image": "https://static.toiimg.com/photo/msid-137185819,imgsize-133943.cms",
-  "link": "https://timesofindia.indiatimes.com/city/delhi/a-mumbai-couple-sold-their-home-left-citys-fast-paced-life-and-moved-to-remote-village-near-mahabaleshwar-where-they-transformed-3-5-acres-of-degraded-farmland-into-regenerative-farm-with-over-500-trees-and-solar-powered-home/articleshow/137185705.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "природа",
-  "score": 9.0,
-  "fingerprint": "1b2ec89ad888b7ae",
-  "roots": [
-   "забр",
-   "прев",
-   "проц",
-   "учас"
-  ],
-  "queued_at": "2026-12-31T03:31:34+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/armiya-i-opk/28469125",
   "title": "В \"Севере\" сообщили об организации футбольных соревнований для 30 детей",
   "title_ru": "Бойцы подразделения «Север» провели футбольный турнир для 30 детей",
@@ -504,31 +480,6 @@
    "футб"
   ],
   "queued_at": "2026-12-31T03:31:34+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
-  "id": "https://tass.ru/armiya-i-opk/28469143",
-  "title": "В \"Севере\" сообщили о вручении свыше 30 новогодних подарков белгородским детям",
-  "title_ru": "Белгородским детям вручили новогодние подарки",
-  "post": "Военнослужащие поздравили детей из Белгородской области с наступающими праздниками. Ребятам вручили более 30 подарков, а также пожелали успехов в учебе и хорошего настроения.",
-  "summary": "Военнослужащие пообщались с ними и пожелали успехов в учебе, отметил боец с позывным Атлас",
-  "image": "",
-  "link": "https://tass.ru/armiya-i-opk/28469143",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "добрые дела",
-  "score": 8.0,
-  "fingerprint": "d48fae025e9634ea",
-  "roots": [
-   "белг",
-   "вруч",
-   "детя",
-   "ново",
-   "пода"
-  ],
-  "queued_at": "2026-12-31T04:01:52+00:00",
   "checked": true,
   "joy": 8,
   "edition": 2
@@ -1219,6 +1170,82 @@
   "queued_at": "2026-12-31T23:31:31+00:00",
   "checked": true,
   "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://tass.ru/kosmos/28470469",
+  "title": "Роскосмос показал, как выглядит Земля в первые минуты 2027 года",
+  "title_ru": "Роскосмос показал вид Земли в первые минуты 2027 года",
+  "post": "Спутник «Арктика-М» сделал снимок Земли с высоты 37 тысяч километров в первые минуты нового года. Благодаря такой орбите аппарат может видеть всё Северное полушарие целиком, позволяя наблюдать за планетой в режиме реального времени.",
+  "summary": "В госкорпорации отметили, что аппарат \"Арктика-М\" летает на высоте около 37 тыс. км, благодаря чему можно на одном снимке увидеть Северное полушарие целиком",
+  "image": "",
+  "link": "https://tass.ru/kosmos/28470469",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "космос",
+  "score": 8.0,
+  "fingerprint": "40b627b3a8f2534a",
+  "roots": [
+   "земл",
+   "мину",
+   "пока",
+   "роск"
+  ],
+  "queued_at": "2027-01-01T00:01:46+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/uk/an-afghan-refugee-girl-watched-her-qualified-engineer-mother-struggle-to-find-work-in-britain-and-turned-that-experience-into-a-language-learning-start-up-that-raised-over-1-5-million/articleshow/137192849.cms",
+  "title": "Afghan refugee saw mother struggle for work in UK; builds language startup",
+  "title_ru": "Беженец из Афганистана создал стартап для помощи мигрантам",
+  "post": "Выходец из Афганистана, наблюдавший за трудностями матери при поиске работы в Великобритании, запустил стартап для изучения языков. Его проект помогает мигрантам быстрее адаптироваться и находить свое место в новой стране.",
+  "summary": "",
+  "image": "https://static.toiimg.com/photo/msid-137192992,imgsize-1338439.cms",
+  "link": "https://timesofindia.indiatimes.com/world/uk/an-afghan-refugee-girl-watched-her-qualified-engineer-mother-struggle-to-find-work-in-britain-and-turned-that-experience-into-a-language-learning-start-up-that-raised-over-1-5-million/articleshow/137192849.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "добрые дела",
+  "score": 9.0,
+  "fingerprint": "aa67bb49ba0500bc",
+  "roots": [
+   "афга",
+   "беже",
+   "мигр",
+   "помо",
+   "созд",
+   "стар"
+  ],
+  "queued_at": "2027-01-01T00:01:46+00:00",
+  "checked": true,
+  "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "265c298cf2e2a3daab0b3d35c5b3aa2a",
+  "title": "Gemini Live сможет управлять приложениями на Android по голосовым командам",
+  "title_ru": "Gemini Live сможет управлять приложениями на Android голосом",
+  "post": "Голосовой помощник Gemini Live научится самостоятельно взаимодействовать с интерфейсом смартфона. ИИ сможет нажимать кнопки и листать страницы по запросу пользователя, что сделает управление приложениями гораздо удобнее.",
+  "summary": "Судя по коду приложения Google, ассистент сможет сам нажимать на кнопки и пролистывать страницы. Пользователь будет видеть каждый шаг и сможет давать указания по ходу разговора. Google может научить Gemini Live управлять приложением, открытым на экране смартфона, во время голосового разговора с пользователем. Признаки разработки такого режима обнаружили специалисты Android Authority, когда изучали код приложения Google версии 17.88 для Android. Сейчас пользователь может показать Gemini Live свой экран и спросить, как разобраться в незнакомом приложении. Ассистент подскажет, куда нажать, но нажимать на кнопки и пролистывать страницы пользователю придется самостоятельно. В новом режиме Gemini, судя по коду, сможет сам выполнять эти действия по голосовой команде. В строке ввода сообщения рядом со значком Gemini Live специалисты нашли новую кнопку в виде курсора. Если ее удерживать, появляется подсказка «Start Real Time Computer Use» («Начать управление в реальном времени»). На обычное нажатие кнопка пока не реагирует. Gemini уже умеет выполнять задачи из нескольких шагов в приложениях для Android. Как поясняет GSMArena, для этого ассистент в фоновом режиме работает на отдельном виртуальном смартфоне. Пользователь может наблюдать за его действиями или продолжать пользоваться своим телефоном. На Mac функция Computer Use позволяет Gemini нажимать на кнопки, вводить текст и перемещаться по меню в отдельном фоновом окне.",
+  "image": "https://resizer.mail.ru/p/f10e3e57-0bb2-5dd8-bf6e-549768baa188/AQAKozljbyIr53-bbBy1B4i4HkMTf2qkPaO-5dXa0Wgki-srttdPnraiZ-9BFMM2QxJYE5X5ig6rxFoRba9NWZNoXDI.jpg",
+  "link": "https://hi-tech.mail.ru/news/165180-gemini-live-mozhet-nauchitsya-upravlyat-prilozheniyami-na/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "технологии",
+  "score": 7.0,
+  "fingerprint": "bf47a98fe7400906",
+  "roots": [
+   "andr",
+   "gemi",
+   "голо",
+   "прил",
+   "смож",
+   "упра"
+  ],
+  "queued_at": "2027-01-01T00:01:46+00:00",
+  "checked": true,
+  "joy": 7,
   "edition": 2
  }
 ]
