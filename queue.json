@@ -104,29 +104,6 @@
   "edition": 2
  },
  {
-  "id": "https://tass.ru/ekonomika/28468621",
-  "title": "Россия направила в ЦАР 264 тонны продовольственной помощи",
-  "title_ru": "Россия отправила гуманитарную помощь в ЦАР",
-  "post": "Россия направила в Центральноафриканскую Республику более 260 тонн продовольствия. Партия гуманитарного груза включает горох, который поможет обеспечить питанием нуждающихся жителей региона.",
-  "summary": "Речь идет о партии колотого желтого гороха",
-  "image": "",
-  "link": "https://tass.ru/ekonomika/28468621",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "добрые дела",
-  "score": 8.0,
-  "fingerprint": "a8e16f0744b7e8c8",
-  "roots": [
-   "гума",
-   "отпр",
-   "помо"
-  ],
-  "queued_at": "2026-12-30T17:32:24+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/ekonomika/28468733",
   "title": "\"Промомед рус\" будет производить препараты от ВИЧ без владельцев патентов",
   "title_ru": "«Промомед» начнет выпуск препаратов от ВИЧ без согласия правообладателей",
@@ -608,32 +585,6 @@
   "edition": 2
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/uk/an-afghan-refugee-girl-watched-her-qualified-engineer-mother-struggle-to-find-work-in-britain-and-turned-that-experience-into-a-language-learning-start-up-that-raised-over-1-5-million/articleshow/137192849.cms",
-  "title": "Afghan refugee saw mother struggle for work in UK; builds language startup",
-  "title_ru": "Беженец из Афганистана создал стартап для помощи мигрантам",
-  "post": "Выходец из Афганистана, наблюдавший за трудностями матери при поиске работы в Великобритании, запустил стартап для изучения языков. Его проект помогает мигрантам быстрее адаптироваться и находить свое место в новой стране.",
-  "summary": "",
-  "image": "https://static.toiimg.com/photo/msid-137192992,imgsize-1338439.cms",
-  "link": "https://timesofindia.indiatimes.com/world/uk/an-afghan-refugee-girl-watched-her-qualified-engineer-mother-struggle-to-find-work-in-britain-and-turned-that-experience-into-a-language-learning-start-up-that-raised-over-1-5-million/articleshow/137192849.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "добрые дела",
-  "score": 9.0,
-  "fingerprint": "aa67bb49ba0500bc",
-  "roots": [
-   "афга",
-   "беже",
-   "мигр",
-   "помо",
-   "созд",
-   "стар"
-  ],
-  "queued_at": "2027-01-01T00:01:46+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
   "id": "265c298cf2e2a3daab0b3d35c5b3aa2a",
   "title": "Gemini Live сможет управлять приложениями на Android по голосовым командам",
   "title_ru": "Gemini Live сможет управлять приложениями на Android голосом",
@@ -906,6 +857,82 @@
    "чело"
   ],
   "queued_at": "2027-01-01T13:31:38+00:00",
+  "checked": true,
+  "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/rest-of-world/an-indian-origin-man-in-auckland-helped-provide-free-meals-to-500000-people-during-the-pandemic-and-opened-a-gurdwara-for-vaccinations-ranvir-singh-lali-has-been-named-in-new-zealands-new-year-honours/articleshow/137225325.cms",
+  "title": "Indian-origin Auckland man honoured for helping feed 500,000 during pandemic",
+  "title_ru": "Житель Окленда получил награду за помощь 500 тысячам человек",
+  "post": "Ранвир Сингх Лали из Окленда получил государственную награду за помощь нуждающимся во время пандемии. Он организовал питание для 500 тысяч человек и превратил местный храм в центр вакцинации.",
+  "summary": "From organising pandemic food support to strengthening Sikh community life, Ranvir Singh Lali’s service has earned him appointment as a Member of the New Zealand Order of Merit. Programmes he helped lead fed 500,000 people, and a gurdwara became a vaccination hub. He founded Takanini Gurdwara and Sports Complex, backed cultural and sporting events, advocated for elders, and represented Sikh communities in Auckland cohesion discussions.",
+  "image": "https://static.toiimg.com/photo/msid-137225390,imgsize-1169059.cms",
+  "link": "https://timesofindia.indiatimes.com/world/rest-of-world/an-indian-origin-man-in-auckland-helped-provide-free-meals-to-500000-people-during-the-pandemic-and-opened-a-gurdwara-for-vaccinations-ranvir-singh-lali-has-been-named-in-new-zealands-new-year-honours/articleshow/137225325.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "герои",
+  "score": 9.0,
+  "fingerprint": "f23ee3d1521e66ce",
+  "roots": [
+   "жите",
+   "нагр",
+   "окле",
+   "полу",
+   "помо",
+   "тыся",
+   "чело"
+  ],
+  "queued_at": "2027-01-01T14:01:51+00:00",
+  "checked": true,
+  "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "https://lenta.ru/news/2027/01/01/muzhchina-sluchayno-nashel-dva-klada-v-odin-den/",
+  "title": "Мужчина случайно нашел два клада в один день",
+  "title_ru": "Мужчина случайно нашел два клада за один день",
+  "post": "Мужчине невероятно повезло: за один день он случайно обнаружил сразу два клада. Подробности находки пока не раскрываются, но такие события случаются крайне редко.",
+  "summary": "",
+  "image": "https://icdn.lenta.ru/images/2027/01/01/16/20270101163534560/pic_611c357c1f56f98f83f446792fd40660.jpg",
+  "link": "https://lenta.ru/news/2027/01/01/muzhchina-sluchayno-nashel-dva-klada-v-odin-den/",
+  "source": "Лента.ру",
+  "lang": "ru",
+  "category": "история",
+  "score": 8.0,
+  "fingerprint": "550b9ad513d5f65c",
+  "roots": [
+   "клад",
+   "мужч",
+   "наше",
+   "случ"
+  ],
+  "queued_at": "2027-01-01T14:01:51+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://www.theverge.com/?p=1063572",
+  "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+  "title_ru": "Классика ужасов 1931 года перешла в общественное достояние",
+  "post": "Классические фильмы ужасов 1931 года, включая Дракулу и Франкенштейна, теперь официально стали общественным достоянием. Это значит, что их можно свободно использовать, переосмысливать и показывать без ограничений авторских прав.",
+  "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is […]",
+  "image": "",
+  "link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+  "source": "The Verge",
+  "lang": "en",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "6335a724073819df",
+  "roots": [
+   "дост",
+   "клас",
+   "обще",
+   "пере",
+   "ужас"
+  ],
+  "queued_at": "2027-01-01T14:01:51+00:00",
   "checked": true,
   "joy": 7,
   "edition": 2
