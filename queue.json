@@ -839,33 +839,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261214215238.htm",
-  "title": "Explosive cosmic winds could solve one of James Webb’s biggest mysteries",
-  "title_ru": "Астрономы разгадали тайну сверхъярких галактик ранней Вселенной",
-  "post": "Излучение молодых звезд создает мощные ветры, которые очищают пространство от пыли и помогают телескопу видеть далекие галактики.",
-  "summary": "Powerful ultraviolet radiation from young stars may explain why the James Webb Space Telescope has discovered so many unexpectedly bright galaxies in the early universe. The radiation generates explosive winds that sweep away obscuring gas and dust, revealing stars that would otherwise be hidden from view.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261214215238.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "1299971c461a6276",
-  "roots": [
-   "астр",
-   "всел",
-   "гала",
-   "разг",
-   "ранн",
-   "свер",
-   "тайн"
-  ],
-  "queued_at": "2026-12-31T18:01:41+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/us/a-6-year-old-husky-named-mooka-climbed-out-of-her-wisconsin-familys-yard-and-vanished-for-more-than-2-years-until-a-stranger-found-her-on-a-deck-and-a-microchip-finally-led-her-back-home/articleshow/137181942.cms",
   "title": "Wisconsin husky missing for over two years reunites with family via microchip",
   "title_ru": "Пропавшая два года назад собака вернулась к хозяевам благодаря микрочипу",
@@ -1191,6 +1164,32 @@
   "queued_at": "2027-01-01T00:31:50+00:00",
   "checked": true,
   "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://news.mongabay.com/?p=340933",
+  "title": "In the Comoros, reforestation takes root when farmers pick the trees",
+  "title_ru": "Восстановление лесов помогло фермерам на Коморских островах",
+  "post": "Фермеры на Коморских островах начали массово высаживать деревья на склонах. Корни растений укрепили почву, защитив участки от эрозии, что позволило местным жителям вернуть плодородные земли и улучшить урожай.",
+  "summary": "On the steep slopes above Ngandzale, a village on the island of Anjouan in the Comoros, heavy rains used to carry away Ahmed Attoumane’s soil. Now tree roots hold it in place. “I gained more land because erosion had been carrying the soil away,” Attoumane told Mongabay in a voice message. “Now I have an […]",
+  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29214055/07_Dahari_Cartier_for_Nature_Ben_Buckland-129_Grand-768x512.png",
+  "link": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/",
+  "source": "Mongabay",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "33735cc5b11fd416",
+  "roots": [
+   "восс",
+   "комо",
+   "лесо",
+   "остр",
+   "помо",
+   "ферм"
+  ],
+  "queued_at": "2027-01-01T02:31:26+00:00",
+  "checked": true,
+  "joy": 8,
   "edition": 2
  }
 ]
