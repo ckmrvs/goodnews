@@ -710,32 +710,6 @@
   "edition": 2
  },
  {
-  "id": "news717835339",
-  "title": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
-  "title_ru": "Ученые выяснили, как редкий фрукт обманывает рецепторы сладости",
-  "post": "Ученые составили молекулярную карту белка тауматина, который содержится в западноафриканских фруктах. Это вещество в 100 тысяч раз слаще обычного сахара, и открытие помогает понять, как именно оно взаимодействует с рецепторами вкуса.",
-  "summary": "Sweetness isn't just for sugars. Proteins can have a sugary taste as well, including thaumatin, a sweet protein made by a West African fruit. Molecule for molecule, it's more than 100,000 times sweeter than common table sugar.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/much-sweeter-than-suga.jpg",
-  "link": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "04493c20e8610db0",
-  "roots": [
-   "выяс",
-   "обма",
-   "редк",
-   "реце",
-   "слад",
-   "фрук"
-  ],
-  "queued_at": "2026-12-31T16:01:38+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/obschestvo/28470193",
   "title": "Спасенные из пещеры под Красноярском туристы доставлены на базу",
   "title_ru": "Заблудившихся в пещере под Красноярском туристов благополучно вывели наружу",
@@ -1141,6 +1115,31 @@
   "queued_at": "2027-01-01T04:01:34+00:00",
   "checked": true,
   "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28470613",
+  "title": "Пятеро детей родились в Якутии в новогоднюю ночь",
+  "title_ru": "Пятеро детей родились в Якутии в новогоднюю ночь",
+  "post": "В новогоднюю ночь в Якутии на свет появились пятеро малышей. Врачи отмечают, что роды прошли успешно, а новорожденные и их мамы чувствуют себя хорошо.",
+  "summary": "",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28470613",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "дети",
+  "score": 9.0,
+  "fingerprint": "f0b400bccbd305de",
+  "roots": [
+   "дете",
+   "ново",
+   "пяте",
+   "роди",
+   "якут"
+  ],
+  "queued_at": "2027-01-01T04:31:21+00:00",
+  "checked": true,
+  "joy": 9,
   "edition": 2
  }
 ]
