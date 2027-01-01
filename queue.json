@@ -989,32 +989,6 @@
   "edition": 2
  },
  {
-  "id": "https://news.mongabay.com/?p=340933",
-  "title": "In the Comoros, reforestation takes root when farmers pick the trees",
-  "title_ru": "Восстановление лесов помогло фермерам на Коморских островах",
-  "post": "Фермеры на Коморских островах начали массово высаживать деревья на склонах. Корни растений укрепили почву, защитив участки от эрозии, что позволило местным жителям вернуть плодородные земли и улучшить урожай.",
-  "summary": "On the steep slopes above Ngandzale, a village on the island of Anjouan in the Comoros, heavy rains used to carry away Ahmed Attoumane’s soil. Now tree roots hold it in place. “I gained more land because erosion had been carrying the soil away,” Attoumane told Mongabay in a voice message. “Now I have an […]",
-  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29214055/07_Dahari_Cartier_for_Nature_Ben_Buckland-129_Grand-768x512.png",
-  "link": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/",
-  "source": "Mongabay",
-  "lang": "en",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "33735cc5b11fd416",
-  "roots": [
-   "восс",
-   "комо",
-   "лесо",
-   "остр",
-   "помо",
-   "ферм"
-  ],
-  "queued_at": "2027-01-01T02:31:26+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://www.abc.net.au/news/2027-01-01/amelie-prosser-shaw-la-olympic-flag-football-push/107549678",
   "title": "Being snubbed by AFLW draft put player on path to LA Olympics",
   "title_ru": "Спортсменка пробилась на Олимпиаду после отказа в драфте",
@@ -1088,6 +1062,56 @@
   "queued_at": "2027-01-01T05:01:41+00:00",
   "checked": true,
   "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28470689",
+  "title": "Володин: оплачиваемый больничный по уходу за ребенком увеличится с января",
+  "title_ru": "С января вырастет срок оплачиваемого больничного по уходу за ребенком",
+  "post": "Родители детей младше семи лет смогут оформлять до 90 дней больничного в год. Если заболевание входит в специальный перечень, срок увеличивается до 120 дней.",
+  "summary": "Количество дней при уходе за больным ребенком младше семи лет вырастет до 90 дней в год, а при заболевании из специального перечня - до 120",
+  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250114/8006417.jpg",
+  "link": "https://tass.ru/obschestvo/28470689",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "e94e5fa38d96c141",
+  "roots": [
+   "боль",
+   "выра",
+   "опла",
+   "ребе",
+   "уход",
+   "янва"
+  ],
+  "queued_at": "2027-01-01T06:31:33+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://www.aljazeera.com/?t=1798782136",
+  "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
+  "title_ru": "Города мира встретили 2027 год праздничными салютами",
+  "post": "В торжествах приняли участие жители Окленда, Сиднея, Гонконга, Стамбула, Берлина, Лондона и Нью-Йорка. Праздник сопровождался музыкой и традиционными гуляньями.",
+  "summary": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, people are welcoming 2027 with fireworks.",
+  "image": "",
+  "link": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
+  "source": "Al Jazeera",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "f1fbb30917ca5ff3",
+  "roots": [
+   "встр",
+   "горо",
+   "праз",
+   "салю"
+  ],
+  "queued_at": "2027-01-01T06:31:33+00:00",
+  "checked": true,
+  "joy": 7,
   "edition": 2
  }
 ]
