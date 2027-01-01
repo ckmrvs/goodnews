@@ -610,31 +610,6 @@
   "edition": 2
  },
  {
-  "id": "https://tass.ru/obschestvo/28470969",
-  "title": "Гонконг отметил первый день Нового года танцем львов и драконов",
-  "title_ru": "Гонконг отметил Новый год танцем львов и драконов",
-  "post": "Празднование прошло в рамках Всемирного дня дракона и льва. Яркие выступления артистов стали частью торжеств, посвященных 30-летию создания специального административного района.",
-  "summary": "Шоу состоялось в рамках девятого Всемирного дня дракона и льва, а также стало частью торжеств по случаю 30-й годовщины создания Специального административного района КНР Гонконг",
-  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20270101/9697879.png",
-  "link": "https://tass.ru/obschestvo/28470969",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "культура",
-  "score": 7.0,
-  "fingerprint": "4c4d5c8daa660a91",
-  "roots": [
-   "гонк",
-   "драк",
-   "льво",
-   "отме",
-   "танц"
-  ],
-  "queued_at": "2027-01-01T11:01:35+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "75796e8c9647e91955131ad9e5bfd35c",
   "title": "Биологи нашли у собак и людей общие гены смелости",
   "title_ru": "Биологи нашли общие гены смелости у собак и человека",
@@ -839,29 +814,6 @@
   "queued_at": "2027-01-01T16:04:44+00:00",
   "checked": true,
   "joy": 7,
-  "edition": 2
- },
- {
-  "id": "V2K9zGhq6mnt6axDveoMmQ",
-  "title": "New Year's fireworks from space | Space photo of the day for Jan. 1, 2027",
-  "title_ru": "Вид на новогодние салюты из космоса",
-  "post": "Астронавты на МКС поделились необычным видом на Землю в новогоднюю ночь. С высоты орбиты праздничные салюты в европейских городах выглядели как яркие вспышки света на ночной стороне планеты.",
-  "summary": "Amid the shining night lights from cities across Europe, astronauts on the International Space Station could see the sparkle of fireworks in celebration of the New Year.",
-  "image": "https://cdn.mos.cms.futurecdn.net/h6xdkwFDb7MN6HSzERU9A5-1920-80.jpg",
-  "link": "https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027",
-  "source": "Space.com",
-  "lang": "en",
-  "category": "космос",
-  "score": 8.0,
-  "fingerprint": "039d74abe41b2c52",
-  "roots": [
-   "косм",
-   "ново",
-   "салю"
-  ],
-  "queued_at": "2027-01-01T16:31:39+00:00",
-  "checked": true,
-  "joy": 8,
   "edition": 2
  },
  {
@@ -1242,6 +1194,55 @@
   "queued_at": "2027-01-01T22:02:01+00:00",
   "checked": true,
   "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o#0",
+  "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+  "title_ru": "Жители Кашмира приютили туристов, застрявших из-за снегопада",
+  "post": "Местные семьи предоставили путешественникам еду и кров, когда из-за сильной непогоды те оказались отрезаны от транспортного сообщения.",
+  "summary": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7867/live/5b3e4890-04ef-11f2-b114-f7f97bf34b2c.jpg",
+  "link": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Наука",
+  "lang": "en",
+  "category": "добрые дела",
+  "score": 9.0,
+  "fingerprint": "090a0f306dbc33ed",
+  "roots": [
+   "жите",
+   "заст",
+   "кашм",
+   "прию",
+   "снег",
+   "тури"
+  ],
+  "queued_at": "2027-01-01T22:31:20+00:00",
+  "checked": true,
+  "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "https://tass.ru/kosmos/28471311",
+  "title": "Луна не помешает наблюдению 4 января первого звездопада года",
+  "title_ru": "Первый звездопад года пройдет 4 января",
+  "post": "В ночь на 4 января ожидается пик первого в году метеорного потока Квадрантиды. Астрономы обещают до 120 вспышек в час, а отсутствие яркой Луны на небе позволит наблюдать за падающими звездами даже невооруженным глазом.",
+  "summary": "Мощность метеорного потока во время пика составит до 120 вспышек в час",
+  "image": "",
+  "link": "https://tass.ru/kosmos/28471311",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "космос",
+  "score": 8.0,
+  "fingerprint": "ba71088e97707b70",
+  "roots": [
+   "звез",
+   "прой",
+   "янва"
+  ],
+  "queued_at": "2027-01-01T22:31:20+00:00",
+  "checked": true,
+  "joy": 8,
   "edition": 2
  }
 ]
