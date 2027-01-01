@@ -1,30 +1,5 @@
 [
  {
-  "id": "4f5d3e991e54d7d31e569ec9b7794f98",
-  "title": "Российские астрономы показали Солнце в виде гигантской снежинки",
-  "title_ru": "Астрономы показали Солнце в виде гигантской снежинки",
-  "post": "Российские астрономы запечатлели Солнце в необычном ракурсе: на снимках оно напоминает гигантскую снежинку. Такой эффект создают светлые лучи и петли горячей плазмы, расходящиеся от солнечного диска.",
-  "summary": "Лаборатория солнечной астрономии ИКИ РАН показала Солнце в виде гигантской снежинки: на обработанных снимках во все стороны от диска расходятся светлые лучи, а по краям видны яркие петли из горячей плазмы. Лаборатория солнечной астрономии Института космических исследований РАН опубликовала девятисекундный ролик, на котором Солнце выглядит как гигантская снежинка. Узор сложился из тонких светлых лучей, расходящихся во все стороны от диска, и ярких петель по его краям. По изгибам светящихся нитей можно судить о том, как устроено невидимое магнитное поле звезды. На кадре у левого края солнечного диска видно, как несколько ярких дуг поднимаются над поверхностью и возвращаются к ней. У верхнего и нижнего краев диска рисунок другой: узкие лучи расходятся веером, и в пределах кадра не видно, где они заканчиваются. По словам авторов ролика, разглядеть эти детали удалось после обработки изображений специальными фильтрами. Светится в этих дугах и лучах горячая плазма солнечной короны — внешней части атмосферы звезды. Плазма состоит из электрически заряженных частиц, которые в магнитном поле движутся гораздо свободнее вдоль силовых линий, чем поперек. Поэтому очертания потоков плазмы помогают проследить направление поля. Одни силовые линии образуют петли между двумя участками поверхности Солнца, другие уходят далеко в межпланетное пространство — по словам астрономов, на сотни миллионов километров. Для сравнения: Землю от Солнца отделяют в среднем около 150 млн километров. Ранее мы рассказывали , как российские ученые объяснили затишье на Солнце.",
-  "image": "https://resizer.mail.ru/p/a72dceba-5280-5993-91f3-ee19c631dba3/AQAKiPWPOO4a5SVbgRM5Jr4Kmp6-fzSj09hpYktGthBkvWKySWl6h9xPM_6lzN5HwtZovB_CGY8asfmkfEkubBeaprI.png",
-  "link": "https://hi-tech.mail.ru/news/164873-rossijskie-astronomy-pokazali-solnce-v-vide-gigantskoj-snezhinki/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "космос",
-  "score": 8.0,
-  "fingerprint": "6409e70d22a4af33",
-  "roots": [
-   "астр",
-   "гига",
-   "пока",
-   "снеж",
-   "солн"
-  ],
-  "queued_at": "2026-12-29T08:16:28+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/nauka/28463875",
   "title": "Японские биологи сделали шаг к созданию терапии от неизлечимого синдрома Ретта",
   "title_ru": "Японские биологи приблизились к лечению синдрома Ретта",
@@ -251,32 +226,6 @@
    "улуч"
   ],
   "queued_at": "2026-12-30T12:01:50+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
-  "id": "https://www.dw.com/en/how-pakistani-music-transcends-political-borders/a-80320484?maca=en-rss-en-all-1573-rdf",
-  "title": "How Pakistani music transcends political borders",
-  "title_ru": "Музыка объединяет Индию и Пакистан вопреки политике",
-  "post": "Несмотря на отсутствие дипломатических контактов и спортивных матчей между Индией и Пакистаном, музыка продолжает преодолевать границы. Благодаря стриминговым сервисам пакистанские исполнители находят огромную аудиторию среди индийских слушателей.",
-  "summary": "India and Pakistan have not played a bilateral cricket series in over a decade. Diplomats barely speak, but Pakistani music continues to find audiences across borders, thanks to streaming platforms.",
-  "image": "",
-  "link": "https://www.dw.com/en/how-pakistani-music-transcends-political-borders/a-80320484?maca=en-rss-en-all-1573-rdf",
-  "source": "Deutsche Welle",
-  "lang": "en",
-  "category": "культура",
-  "score": 7.0,
-  "fingerprint": "ab8c4ccc0d3f6d45",
-  "roots": [
-   "вопр",
-   "инди",
-   "музы",
-   "объе",
-   "паки",
-   "поли"
-  ],
-  "queued_at": "2026-12-30T13:01:45+00:00",
   "checked": true,
   "joy": 7,
   "edition": 2
@@ -1081,6 +1030,32 @@
    "редк"
   ],
   "queued_at": "2027-01-01T08:01:34+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://news.mongabay.com/?p=340832",
+  "title": "Eight-year-old Miss Little Environment Kenya Marren Akeyo’s 2027 New Year’s Wishes",
+  "title_ru": "Восьмилетняя активистка из Кении борется за чистоту природы",
+  "post": "Восьмилетняя Маррен Акейо из Кении стала известна благодаря своим выступлениям на климатических конференциях ООН. Девочка начала бороться за чистоту окружающей среды после того, как увидела, сколько пластикового мусора скапливается на берегах озера Виктория.",
+  "summary": "She is only eight years old, but Marren Akeyo has already addressed delegates at a United Nations climate conference, during the COP31 in Türkiye. Growing up in Kisumu, on the shores of Lake Victoria in western Kenya, she became interested in environmental protection after witnessing plastic pollution in the lake. Since then, she has been […]",
+  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29132546/WhatsApp-Image-2026-12-15-at-16.31.29-1-1-e1798550868522-768x512.jpeg",
+  "link": "https://news.mongabay.com/2027/01/eight-year-old-miss-little-environment-kenya-marren-akeyos-2027-new-years-wishes/",
+  "source": "Mongabay",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "85fa4f86a25155dc",
+  "roots": [
+   "акти",
+   "боре",
+   "вось",
+   "кени",
+   "прир",
+   "чист"
+  ],
+  "queued_at": "2027-01-01T08:31:32+00:00",
   "checked": true,
   "joy": 8,
   "edition": 2
