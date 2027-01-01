@@ -278,32 +278,6 @@
   "edition": 2
  },
  {
-  "id": "ab1b70c56635f49b463295440b255b66",
-  "title": "Деревья со мхом и лишайником лучше обычных лесов сдерживают паводки",
-  "title_ru": "Мхи и лишайники помогают лесам лучше сдерживать паводки",
-  "post": "Леса, покрытые мхом и лишайниками, оказались вдвое эффективнее обычных в борьбе с паводками. Исследователи выяснили, что такая растительность удерживает гораздо больше влаги, снижая пиковый сток рек на 38%.",
-  "summary": "Они снижают пиковый паводковый сток рек на 38% против 20% у обычных лесов. Но почему? Экологи из Университета Лидса и британского агентства Natural England установили , что редкие умеренные дождевые леса, в которых стволы и ветви деревьев густо покрыты мхом и лишайниками, почти вдвое эффективнее обычных лесов защищают долины от сильных паводков. К такому выводу специалисты пришли после компьютерного моделирования трех крупных штормов на северо-западе Англии. Расчеты показали, что если большую часть речной долины занимает обычный лиственный лес без плотного покрова на коре, пиковый уровень воды в реке во время ливня снижается в среднем на 20%. Однако при наличии густого слоя мха и лишайников на тех же деревьях пиковый сток падает сразу на 38%. Секрет кроется в особом классе растений — эпифитах, к которым относятся мхи, лишайники и папоротники, живущие прямо на поверхности коры и веток. Они работают как гигантская многоярусная губка, перехватывая дождевые капли еще до того, как вода успеет стечь по стволам в почву и реки. Древесные лишайники способны впитывать количество воды, в четыре раза превышающее их собственный сухой вес. А лесные мхи и родственные им растения удерживают влагу в объеме до 10 раз больше собственной массы. Раньше способность накапливать колоссальные объемы воды экологи связывали в основном со сфагновыми мхами на торфяных болотах. Новая работа показала, что «подвесные» ковры мха в кронах деревьев выполняют схожую роль, замедляя поток воды по склонам и сглаживая опасные пики наводнений.",
-  "image": "https://resizer.mail.ru/p/61066d07-48f8-504b-9921-cb53efdd027e/AQAKM9bdWanJIs5foOlTKjTrEt2D51ppGXtV4A9wV-E0C21dPWH6Hui00pXdcQBZpwkKFMm9Q_Hxfd6Se74P23Waaak.jpg",
-  "link": "https://hi-tech.mail.ru/news/164999-derevya-so-mhom-i-lishajnikom-luchshe-obyichnyih-lesov-sderzhivayut-pavodki/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "b31f8b36dfaa53f2",
-  "roots": [
-   "леса",
-   "лиша",
-   "лучш",
-   "паво",
-   "помо",
-   "сдер"
-  ],
-  "queued_at": "2026-12-31T15:01:50+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/obschestvo/28470193",
   "title": "Спасенные из пещеры под Красноярском туристы доставлены на базу",
   "title_ru": "Заблудившихся в пещере под Красноярском туристов благополучно вывели наружу",
@@ -582,31 +556,6 @@
   "queued_at": "2027-01-01T06:31:33+00:00",
   "checked": true,
   "joy": 8,
-  "edition": 2
- },
- {
-  "id": "https://timesofindia.indiatimes.com/world/us/a-flamingo-flew-out-of-a-kansas-zoo-on-a-stormy-night-in-2005-before-its-wings-were-clipped-nearly-17-years-later-a-leg-band-showed-it-was-still-alive-on-the-texas-coast/articleshow/137190302.cms",
-  "title": "Flamingo escapes Kansas zoo, resurfaces alive on Texas coast 17 years later",
-  "title_ru": "Сбежавший 17 лет назад фламинго нашелся в Техасе",
-  "post": "Фламинго, сбежавший из зоопарка в Канзасе во время шторма в 2005 году, спустя 17 лет был замечен на побережье Техаса. Птицу удалось идентифицировать по кольцу на лапе, она чувствует себя хорошо.",
-  "summary": "Flamingo Number 492 escaped Sedgwick County Zoo in Kansas during a June 2005 storm after keepers left its feathers unclipped. Another flamingo escaped with it, but the two split up: its companion moved north, while 492 travelled south to the Texas coast. Officials identified 492 by its leg band and chose not to capture it. Researchers confirmed a sighting in 2023; a 2024 report lacked photos verifying the band.",
-  "image": "https://static.toiimg.com/photo/msid-137190441,imgsize-35386.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/a-flamingo-flew-out-of-a-kansas-zoo-on-a-stormy-night-in-2005-before-its-wings-were-clipped-nearly-17-years-later-a-leg-band-showed-it-was-still-alive-on-the-texas-coast/articleshow/137190302.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "животные",
-  "score": 9.0,
-  "fingerprint": "28843f81ffe6f3c9",
-  "roots": [
-   "наза",
-   "наше",
-   "сбеж",
-   "теха",
-   "флам"
-  ],
-  "queued_at": "2027-01-01T10:01:57+00:00",
-  "checked": true,
-  "joy": 9,
   "edition": 2
  },
  {
@@ -1143,31 +1092,6 @@
   "edition": 2
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/florida-couple-george-and-judi-stewart-agreed-to-accept-100000-for-a-conservation-easement-on-their-118-63-acre-property-and-donate-the-remaining-2-32-million-in-value-they-can-continue-living-on-the-land/articleshow/137181197.cms",
-  "title": "Florida couple donate $2.32m in development rights to protect 118-acre property",
-  "title_ru": "Пара из Флориды пожертвовала миллионы на защиту природы",
-  "post": "Супруги Стюарт передали права на использование своей земли площадью 118 акров под охрану, чтобы защитить местную экосистему. Они пожертвовали более 2 миллионов долларов, сохранив при этом право владения и проживания на участке.",
-  "summary": "In Bradford County, George and Judi Stewart have protected 118.63 acres through a conservation easement with North Florida Land Trust. They received $100,000 and donated the remaining $2.32 million, while keeping ownership and living there. Located within the Ocala to Osceola Wildlife Corridor, the property includes sandhill, forest, pine and scrub habitats. Restoration will add native plants and use prescribed burns, supporting wildlife including gopher tortoises, deer and quail.",
-  "image": "https://static.toiimg.com/photo/msid-137181253,imgsize-1391461.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/florida-couple-george-and-judi-stewart-agreed-to-accept-100000-for-a-conservation-easement-on-their-118-63-acre-property-and-donate-the-remaining-2-32-million-in-value-they-can-continue-living-on-the-land/articleshow/137181197.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "добрые дела",
-  "score": 8.0,
-  "fingerprint": "7ec4c61132ee3026",
-  "roots": [
-   "защи",
-   "милл",
-   "поже",
-   "прир",
-   "флор"
-  ],
-  "queued_at": "2027-01-01T21:04:31+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "84df46405e7351d8b94a3db6689f3a47",
   "title": "В 1999 году солнечный ветер исчез на один день: ученые нашли причину этого феномена",
   "title_ru": "Ученые выяснили, почему в 1999 году на день исчез солнечный ветер",
@@ -1266,6 +1190,58 @@
   "queued_at": "2027-01-01T21:34:21+00:00",
   "checked": true,
   "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/a-minnesota-couple-took-the-back-roads-home-in-a-snowstorm-and-found-two-people-stranded-on-a-car-in-a-frozen-lake-the-husband-turned-the-ladder-in-his-truck-into-a-bridge-to-the-shore/articleshow/137181337.cms",
+  "title": "Minnesota couple use ladder to rescue two people stranded on car in frozen lake",
+  "title_ru": "Семейная пара спасла людей из провалившейся под лед машины",
+  "post": "Супруги Эндрю и Габби Риски заметили машину, провалившуюся под лед озера Пеликан в 15 футах от берега. Они оперативно использовали лестницу, чтобы помочь людям выбраться из тонущего автомобиля до приезда экстренных служб.",
+  "summary": "While returning from Monticello, Minnesota couple Andrew and Gabby Ryski spotted two people stranded atop a car that had broken through Pelican Lake’s ice, about fifteen feet from shore. They used a ladder to help both occupants reach land safely, completing the rescue before deputies, firefighters, and medical personnel arrived. The teenagers were unharmed, and a later online post revealed one was connected to their neighbour’s family.",
+  "image": "https://static.toiimg.com/photo/msid-137181390,imgsize-727046.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/a-minnesota-couple-took-the-back-roads-home-in-a-snowstorm-and-found-two-people-stranded-on-a-car-in-a-frozen-lake-the-husband-turned-the-ladder-in-his-truck-into-a-bridge-to-the-shore/articleshow/137181337.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "герои",
+  "score": 10.0,
+  "fingerprint": "982b7874ed046628",
+  "roots": [
+   "люде",
+   "маши",
+   "пров",
+   "семе",
+   "спас"
+  ],
+  "queued_at": "2027-01-01T22:02:01+00:00",
+  "checked": true,
+  "joy": 10,
+  "edition": 2
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/life-style/parenting/moments/from-sushmita-sens-inspiration-to-her-own-motherhood-dream-bigg-boss-20s-aamrapali-dubey-applies-to-adopt-a-baby-girl-after-years-of-waiting/articleshow/137196838.cms",
+  "title": "Inspired by Sushmita Sen, Aamrapali Dubey applies to adopt a baby girl",
+  "title_ru": "Актриса Амрапали Дубей подала документы на удочерение девочки",
+  "post": "На этот шаг артистку вдохновил пример Сушмиты Сен, чье воспитание приемных дочерей показало ей разные формы семьи. Сейчас Дубей проходит необходимые формальности и планирует график съемок так, чтобы уделять время ребенку.",
+  "summary": "Bhojpuri actor Aamrapali Dubey is hoping to welcome a baby girl through adoption, with her application still moving through the required formalities. She has said interviews with Sushmita Sen during her childhood helped shape her decision, as Sen’s adoption of daughters Renee and Alisah showed her that family can take many forms. Dubey has also planned to choose acting projects that leave room for parenting; no timeline is confirmed.",
+  "image": "https://static.toiimg.com/photo/msid-137196869,imgsize-92690.cms",
+  "link": "https://timesofindia.indiatimes.com/life-style/parenting/moments/from-sushmita-sens-inspiration-to-her-own-motherhood-dream-bigg-boss-20s-aamrapali-dubey-applies-to-adopt-a-baby-girl-after-years-of-waiting/articleshow/137196838.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 9.0,
+  "fingerprint": "a0d27f91ab1ddcd3",
+  "roots": [
+   "актр",
+   "амра",
+   "дево",
+   "доку",
+   "дубе",
+   "пода",
+   "удоч"
+  ],
+  "queued_at": "2027-01-01T22:02:01+00:00",
+  "checked": true,
+  "joy": 9,
   "edition": 2
  }
 ]
