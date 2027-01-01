@@ -328,31 +328,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=245625",
-  "title": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows",
-  "title_ru": "Деревья по всему миру стали поглощать на 25% больше углекислого газа",
-  "post": "Международная команда исследователей проанализировала годичные кольца 144 видов деревьев из 500 лесов планеты за период с 1901 года.",
-  "summary": "Since 1901, tree species from around the world have become markedly more efficient at performing photosynthesis, the process by which carbon dioxide is taken in through a plant’s leaves. By measuring over 100 years of tree-ring data across 144 tree species from 500 different forests around the world, an international team of researchers has determined […] The post Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "557aba573c123925",
-  "roots": [
-   "боль",
-   "всем",
-   "дере",
-   "погл",
-   "угле"
-  ],
-  "queued_at": "2026-12-31T14:31:33+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "ab1b70c56635f49b463295440b255b66",
   "title": "Деревья со мхом и лишайником лучше обычных лесов сдерживают паводки",
   "title_ru": "Мхи и лишайники помогают лесам лучше сдерживать паводки",
@@ -936,6 +911,33 @@
   "queued_at": "2027-01-01T14:31:44+00:00",
   "checked": true,
   "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "news717244883",
+  "title": "Early farmers in Spain baked stone to make blades 7,400 years ago",
+  "title_ru": "Древние фермеры в Испании обжигали камни для создания инструментов",
+  "post": "Древние земледельцы в Испании 7400 лет назад научились обжигать камень, чтобы легче придавать ему нужную форму. Этот метод помогал им создавать острые лезвия для повседневных нужд, решая проблему хрупкости материала.",
+  "summary": "Early farmers in northeastern Spain had access to plenty of stone for making blades. Their problem was getting it to break where they wanted it to. About 7,400 years ago, they were already solving that problem by baking the rock partway through the job.",
+  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/early-farmers-in-spain-2.jpg",
+  "link": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "category": "история",
+  "score": 7.0,
+  "fingerprint": "57d696b030ad705c",
+  "roots": [
+   "древ",
+   "инст",
+   "испа",
+   "камн",
+   "обжи",
+   "созд",
+   "ферм"
+  ],
+  "queued_at": "2027-01-01T15:01:44+00:00",
+  "checked": true,
+  "joy": 7,
   "edition": 2
  }
 ]
