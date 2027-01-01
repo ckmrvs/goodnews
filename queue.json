@@ -204,33 +204,6 @@
   "edition": 2
  },
  {
-  "id": "news717832523",
-  "title": "Indigenous cultural practices shape new approach to heart health",
-  "title_ru": "Культурные традиции и родной язык помогают улучшить здоровье сердца",
-  "post": "Ученые из Гавайского университета выяснили, что изучение родного языка и следование культурным традициям помогают снизить артериальное давление. Такой подход оказался эффективным способом заботы о здоровье сердца в коренных общинах.",
-  "summary": "A University of Hawaiʻi at Mānoa researcher has co-led a study showing positive initial findings on how Indigenous languages, cultural teachings and mindfulness practices can help lower blood pressure and improve heart health in Indigenous communities.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2023/blood-pressure.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-indigenous-cultural-approach-heart-health.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "7db2ab3dbc340972",
-  "roots": [
-   "здор",
-   "куль",
-   "помо",
-   "родн",
-   "серд",
-   "трад",
-   "улуч"
-  ],
-  "queued_at": "2026-12-30T12:01:50+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
   "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
   "title_ru": "Листья клубники могут помочь в борьбе с болезнью Паркинсона",
@@ -686,30 +659,6 @@
   "edition": 2
  },
  {
-  "id": "https://timesofindia.indiatimes.com/life-style/people/called-jungle-ki-sherni-by-villagers-jharkhand-home-guard-kandoni-soren-leads-40-adivasi-women-who-protect-about-100-hectares-of-forest-from-illegal-tree-felling-near-their-village/articleshow/137177290.cms",
-  "title": "Jharkhand home guard leads 40 tribal women protecting 100 hectares of forest",
-  "title_ru": "Женщины в Индии встали на защиту леса",
-  "post": "Группа из 40 женщин в Индии под руководством Кандони Сорен взяла под охрану 100 гектаров леса. Они патрулируют территорию, чтобы предотвратить незаконную вырубку деревьев и сохранить природу для будущих поколений.",
-  "summary": "A home guard by day and forest guardian afterward, Kandoni Soren leads 40 Hariyali Sakaam women in protecting 250 forest acres near Sarakghutu. Founded in 2011 with five members, the group formed when complaints did little to deter outsiders from cutting trees. Its four patrol teams follow WhatsApp alerts, report suspected offenders, and help safeguard a forest that supplies villagers with fuelwood, food, produce, and medicinal plants.",
-  "image": "https://static.toiimg.com/photo/msid-137177391,imgsize-409340.cms",
-  "link": "https://timesofindia.indiatimes.com/life-style/people/called-jungle-ki-sherni-by-villagers-jharkhand-home-guard-kandoni-soren-leads-40-adivasi-women-who-protect-about-100-hectares-of-forest-from-illegal-tree-felling-near-their-village/articleshow/137177290.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "природа",
-  "score": 9.0,
-  "fingerprint": "36dab1a6f9293f82",
-  "roots": [
-   "вста",
-   "женщ",
-   "защи",
-   "инди"
-  ],
-  "queued_at": "2026-12-31T22:01:38+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
   "id": "533bddfad61660b61b4533f3f513a640",
   "title": "В космосе есть «новогодняя елка»: она находится на расстоянии 2500 световых лет от Земли",
   "title_ru": "В космосе нашли звездное скопление в форме елки",
@@ -1033,6 +982,57 @@
   "queued_at": "2027-01-01T08:31:32+00:00",
   "checked": true,
   "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/a-flamingo-flew-out-of-a-kansas-zoo-on-a-stormy-night-in-2005-before-its-wings-were-clipped-nearly-17-years-later-a-leg-band-showed-it-was-still-alive-on-the-texas-coast/articleshow/137190302.cms",
+  "title": "Flamingo escapes Kansas zoo, resurfaces alive on Texas coast 17 years later",
+  "title_ru": "Сбежавший 17 лет назад фламинго нашелся в Техасе",
+  "post": "Фламинго, сбежавший из зоопарка в Канзасе во время шторма в 2005 году, спустя 17 лет был замечен на побережье Техаса. Птицу удалось идентифицировать по кольцу на лапе, она чувствует себя хорошо.",
+  "summary": "Flamingo Number 492 escaped Sedgwick County Zoo in Kansas during a June 2005 storm after keepers left its feathers unclipped. Another flamingo escaped with it, but the two split up: its companion moved north, while 492 travelled south to the Texas coast. Officials identified 492 by its leg band and chose not to capture it. Researchers confirmed a sighting in 2023; a 2024 report lacked photos verifying the band.",
+  "image": "https://static.toiimg.com/photo/msid-137190441,imgsize-35386.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/a-flamingo-flew-out-of-a-kansas-zoo-on-a-stormy-night-in-2005-before-its-wings-were-clipped-nearly-17-years-later-a-leg-band-showed-it-was-still-alive-on-the-texas-coast/articleshow/137190302.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "животные",
+  "score": 9.0,
+  "fingerprint": "28843f81ffe6f3c9",
+  "roots": [
+   "наза",
+   "наше",
+   "сбеж",
+   "теха",
+   "флам"
+  ],
+  "queued_at": "2027-01-01T10:01:57+00:00",
+  "checked": true,
+  "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "df9845f32cf83ddb1f234e5817abc67f",
+  "title": "Раскрыта невероятная польза фиолетовых продуктов",
+  "title_ru": "Фиолетовые овощи и фрукты помогают организму восстанавливаться",
+  "post": "Ученые выяснили, что черника, черная смородина, пурпурный батат и краснокочанная капуста помогают организму быстрее восстанавливаться после тренировок. Эти продукты также содержат вещества, замедляющие старение клеток.",
+  "summary": "Ученые из Университета Николая Коперника в Польше выяснили, что фиолетовые овощи и фрукты, такие как черника, черная смородина, пурпурный батат и краснокочанная капуста — способны заметно улучшать восстановление организма после физических нагрузок и защищать клетки от старения. Фиолетовые овощи и фрукты, включая чернику, черную смородину, пурпурный батат и краснокочанную капусту, могут ускорять восстановление после нагрузок и защищать клетки от старения. К такому выводу пришли ученые из Университета Николая Коперника в Польше. Главная роль здесь принадлежит антоцианам — природным пигментам, которые и придают растениям фиолетовый цвет. Согласно публикации в Nutrients, эти соединения запускают антиоксидантные механизмы, снижают воспаление и поддерживают работу сердца и сосудов. Исследователи отмечают, что антоцианы влияют на важные клеточные пути Nrf2 и NF-κB. Это помогает организму лучше справляться с окислительным стрессом, который усиливается после интенсивных тренировок и связан с усталостью, воспалением и повреждением тканей. При этом антоцианы усваиваются не полностью: до клеток доходит лишь около 2% поступивших с пищей соединений. Чтобы повысить эффективность, ученые изучают микрокапсулированные и наноэмульсионные формы, а также советуют сочетать такие продукты с витамином C, который улучшает их усвоение. Авторы работы считают, что регулярное включение фиолетовых овощей и ягод в рацион может стать простым и безопасным способом поддержать здоровье, повысить выносливость и замедлить процессы старения.",
+  "image": "https://resizer.mail.ru/p/0a692f69-700c-5b3b-b984-187bcf09b281/AQAKa8RsvRzaPvPu_a5fGVKV7-CbSNYQkkKIU8uGzg3xXdIUh4gDk0Zsj3d5wlOfu68yz5L4ODHoRcKKQjomGRVOAKk.png",
+  "link": "https://hi-tech.mail.ru/news/135694-raskryita-neveroyatnaya-polza-fioletovyih-produktov/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "c7a47d742c57cc5b",
+  "roots": [
+   "восс",
+   "овощ",
+   "орга",
+   "помо",
+   "фиол",
+   "фрук"
+  ],
+  "queued_at": "2027-01-01T10:01:57+00:00",
+  "checked": true,
+  "joy": 7,
   "edition": 2
  }
 ]
