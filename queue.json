@@ -1,31 +1,5 @@
 [
  {
-  "id": "34b61a622819b966cccff40366b9e557",
-  "title": "«Лучший год в жизни»: Маск показал видео ловли Starship и Super Heavy",
-  "title_ru": "Маск показал видео успешной ловли ступеней Starship",
-  "post": "SpaceX успешно завершила серию испытаний, впервые поймав обе ступени ракеты Starship с помощью башни-манипулятора. Илон Маск назвал прошедший год самым продуктивным для компании в освоении космоса.",
-  "summary": "В 16-м полете Starship SpaceX впервые за одну миссию вернула ускоритель Super Heavy и корабль Ship 43: обе ступени поймала башня на Starbase. Илон Маск опубликовал в X видео SpaceX с ловлей ускорителя Super Heavy и корабля Ship 43 в 16-м полете Starship. Пост он сопроводил фразой «Best year ever» — «Лучший год в жизни». Запись появилась в аккаунте Маска 29 декабря около 8 утра по московскому времени. Она цитирует сообщение SpaceX от 28 декабря о поимке обеих ступеней на второй башне космодрома Starbase. В посте два ролика в разрешении 4K длительностью около 40 и 24 секунд: механические руки башни подхватывают ускоритель, а затем корабль. Flight 16 стартовал 21 декабря с площадки Pad 2 в Техасе. Ракету высотой 124 метра подняли 33 двигателя Raptor 3, а запуск сдвинули на сутки из-за утечки топлива в наземном оборудовании. Примерно через 6,5 минуты после старта башня поймала Super Heavy — впервые для версии V3 и впервые с марта 2025 года, когда восстановили ускоритель в восьмом полете. Предыдущие четыре ускорителя V3 SpaceX потеряла. Корабль Ship 43 остался на орбите. За 22,5 часа он развернул 24 спутника Starlink V3, а 22 декабря около 14:45 по восточному времени США вернулся к той же башне и тоже попал в «руки» Mechazilla. Обе ступени орбитальной ракеты поймали за одну миссию: это первое в истории полное возвращение орбитального носителя. Flight 16 стал последним запуском Starship в 2026 году и третьим полетом с выводом рабочих спутников Starlink V3. В ноябре, в 15-м полете, SpaceX впервые поймала сам корабль, но ускоритель увели в море из-за нехватки топлива, и там он взорвался. К 16-му полету запас для возвращения увеличили, а инженеры собираются осмотреть пойманный ускоритель Booster 23 и изучить данные, чтобы запустить его снова. Первый старт Starship из Флориды компания планирует на начало 2027 года.",
-  "image": "https://resizer.mail.ru/p/0365b4bd-c2c7-5a4d-86cb-e213afc99b64/AQAKZZnHpS4315eTnBiHn5fU8TrerCrSyqWfEuWxV_a_BTfUspsvjb_Srnj5JBolbvrKGfUjslC2N-OP_S2tVznchk0.png",
-  "link": "https://hi-tech.mail.ru/news/164855-mask-pokazal-video-lovli-starship-i-super-heavy/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "космос",
-  "score": 8.0,
-  "fingerprint": "6a99f4aec073589f",
-  "roots": [
-   "star",
-   "виде",
-   "ловл",
-   "пока",
-   "ступ",
-   "успе"
-  ],
-  "queued_at": "2026-12-29T07:16:13+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "4f5d3e991e54d7d31e569ec9b7794f98",
   "title": "Российские астрономы показали Солнце в виде гигантской снежинки",
   "title_ru": "Астрономы показали Солнце в виде гигантской снежинки",
@@ -660,33 +634,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
-  "title": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
-  "title_ru": "Телескоп Уэбб раскрыл тайну последних часов жизни звезды",
-  "post": "Телескоп Джеймс Уэбб помог астрономам заглянуть в прошлое массивной звезды. Ученые обнаружили химические следы, которые раскрывают, что происходило внутри светила всего за несколько часов до его гибели.",
-  "summary": "NASA’s James Webb Space Telescope has uncovered evidence that a massive star underwent a dramatic internal transformation possibly just hours before exploding. Chemical fingerprints hidden in its scattered remains are allowing astronomers to reconstruct the star’s final moments centuries after its destruction.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "cd7362f01920dffa",
-  "roots": [
-   "жизн",
-   "звез",
-   "посл",
-   "раск",
-   "тайн",
-   "теле",
-   "часо"
-  ],
-  "queued_at": "2026-12-31T17:31:38+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/us/a-6-year-old-husky-named-mooka-climbed-out-of-her-wisconsin-familys-yard-and-vanished-for-more-than-2-years-until-a-stranger-found-her-on-a-deck-and-a-microchip-finally-led-her-back-home/articleshow/137181942.cms",
   "title": "Wisconsin husky missing for over two years reunites with family via microchip",
   "title_ru": "Пропавшая два года назад собака вернулась к хозяевам благодаря микрочипу",
@@ -1084,6 +1031,57 @@
    "салю"
   ],
   "queued_at": "2027-01-01T06:31:33+00:00",
+  "checked": true,
+  "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o#1",
+  "title": "Trust hopes to return wild beavers to county in 2027",
+  "title_ru": "В Ноттингемшире планируют вернуть диких бобров к 2027 году",
+  "post": "Проект по возвращению диких бобров в графство Ноттингемшир получил необходимое финансирование. Специалисты планируют завершить подготовку к заселению животных к 2027 году.",
+  "summary": "The Nottinghamshire Wildlife Trust says the project is moving forward thanks to crucial funding.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0af5/live/b2c33940-fad6-11f1-9a3b-5d1eca5dc5f4.png",
+  "link": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Наука",
+  "lang": "en",
+  "category": "природа",
+  "score": 7.0,
+  "fingerprint": "89673f320f1ccc87",
+  "roots": [
+   "бобр",
+   "верн",
+   "дики",
+   "нотт",
+   "план"
+  ],
+  "queued_at": "2027-01-01T07:31:36+00:00",
+  "checked": true,
+  "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://www.aljazeera.com/?t=1798786483",
+  "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
+  "title_ru": "В Абудже впервые устроили официальный новогодний салют",
+  "post": "Столица Нигерии впервые в своей истории организовала официальное шоу фейерверков в честь наступления Нового года. Тысячи жителей Абуджи собрались в центре города, чтобы увидеть праздничный салют.",
+  "summary": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show.",
+  "image": "",
+  "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
+  "source": "Al Jazeera",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "3a001655fc95a110",
+  "roots": [
+   "абуд",
+   "впер",
+   "ново",
+   "офиц",
+   "салю",
+   "устр"
+  ],
+  "queued_at": "2027-01-01T07:31:36+00:00",
   "checked": true,
   "joy": 7,
   "edition": 2
