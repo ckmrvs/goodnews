@@ -433,33 +433,6 @@
   "edition": 2
  },
  {
-  "id": "https://tass.ru/armiya-i-opk/28469125",
-  "title": "В \"Севере\" сообщили об организации футбольных соревнований для 30 детей",
-  "title_ru": "Бойцы подразделения «Север» провели футбольный турнир для 30 детей",
-  "post": "Замкомандира взвода с позывным Рис отметил, что помимо спортивных соревнований участникам вручили сладкие подарки.",
-  "summary": "Бойцы также вручили им сладкие подарки, отметил замкомандира взвода с позывным Рис",
-  "image": "",
-  "link": "https://tass.ru/armiya-i-opk/28469125",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "добрые дела",
-  "score": 8.0,
-  "fingerprint": "e3d6ca8eb34065bb",
-  "roots": [
-   "бойц",
-   "дете",
-   "подр",
-   "пров",
-   "севе",
-   "турн",
-   "футб"
-  ],
-  "queued_at": "2026-12-31T03:31:34+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/obschestvo/28468897",
   "title": "В областном онкодиспансере на Запорожье запустили аппарат ядерной диагностики",
   "title_ru": "В Запорожском онкодиспансере заработал первый аппарат ядерной диагностики",
@@ -1138,6 +1111,31 @@
    "якут"
   ],
   "queued_at": "2027-01-01T04:31:21+00:00",
+  "checked": true,
+  "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/technology/tech-news/bill-gates-has-donated-10-billion-to-a-new-foundation-that-has-almost-no-employees-and-one-of-the-two-directors-works-at-his-family-office-analysts-say-that-the-new-organisation-is-set-up-so-it-can-push-/articleshow/137215577.cms",
+  "title": "Bill Gates gives $10 billion to a nonprofit with no employees",
+  "title_ru": "Билл Гейтс пожертвовал 10 миллиардов долларов на благотворительность",
+  "post": "Билл Гейтс направил 10 миллиардов долларов в некоммерческую организацию. Часть этих средств уже выделена в виде гранта на исследования, направленные на борьбу с болезнью Альцгеймера.",
+  "summary": "Bill Gates reportedly gave about $10 billion to Gates Global Philanthropy, which was formed as a 501(c)(4) nonprofit. The organisation reported no employees, two directors, and $10 billion in assets, according to its 2025 tax filing. Its 2025 filing recorded a $5 million grant to the Alzheimer’s Disease Data Initiative, which Gates helped found.",
+  "image": "https://static.toiimg.com/photo/msid-137215595,imgsize-52616.cms",
+  "link": "https://timesofindia.indiatimes.com/technology/tech-news/bill-gates-has-donated-10-billion-to-a-new-foundation-that-has-almost-no-employees-and-one-of-the-two-directors-works-at-his-family-office-analysts-say-that-the-new-organisation-is-set-up-so-it-can-push-/articleshow/137215577.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "добрые дела",
+  "score": 9.0,
+  "fingerprint": "888f92c06033b1ff",
+  "roots": [
+   "благ",
+   "гейт",
+   "долл",
+   "милл",
+   "поже"
+  ],
+  "queued_at": "2027-01-01T05:01:41+00:00",
   "checked": true,
   "joy": 9,
   "edition": 2
