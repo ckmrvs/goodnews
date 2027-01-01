@@ -1,20 +1,20 @@
-# Последний запуск — 01.01.2027 16:01 МСК
+# Последний запуск — 01.01.2027 16:31 МСК
 
-- собрано свежих новостей: 732
-- отсеяно: уже видели — 594, стоп-слово — 8, дубль — 12
-- дошло до оценки: 118
+- собрано свежих новостей: 782
+- отсеяно: уже видели — 639, стоп-слово — 1, дубль — 15
+- дошло до оценки: 127
 - модель: gemini-3.5-flash-lite, оценено 25
 - добавлено в очередь: 1
 - опубликовано: 1, осталось в запасе: 36
 
 ## Что опубликовано
 
-- **11-летний мальчик стал духовным лидером буддистов Монголии** (BBC, общество) — категория «общество» — в предыдущих новостей не было
-- картинка: 1024×576
+- **Школьный проект совершил кругосветное путешествие** (Good News Network, дети) — категория «дети» — в предыдущих новостей не было
+- картинка: 1332×750
 
 ## Запас по категориям
 
-природа — 5, добрые дела — 5, космос — 5, животные — 4, герои — 3, медицина — 3, технологии — 3, дети — 3, наука — 2, общество — 2, культура — 1
+природа — 5, добрые дела — 5, космос — 5, животные — 4, герои — 3, медицина — 3, технологии — 3, наука — 3, общество — 2, дети — 2, культура — 1
 
 <details><summary>Что лежит в очереди</summary>
 
@@ -47,7 +47,6 @@
 | 8 | Роскосмос показал вид Земли в первые минуты 2027 года | космос | ТАСС |
 | 8 | На Камчатке родился первый в 2027 году ребенок | дети | ТАСС |
 | 8 | С января вырастет срок оплачиваемого больничного по уходу за ребенком | общество | ТАСС |
-| 8 | Школьный проект совершил кругосветное путешествие | дети | Good News Network |
 | 7 | Листья клубники могут помочь в борьбе с болезнью Паркинсона | медицина | Science Daily |
 | 7 | Астрономы определили возраст далекого объекта CW-LRD-z10 | космос | Hi-Tech Mail |
 | 7 | Создан умный лоток, следящий за здоровьем кошки | технологии | Hi-Tech Mail |
@@ -56,6 +55,7 @@
 | 7 | В Ноттингемшире планируют вернуть диких бобров к 2027 году | природа | BBC Наука |
 | 7 | Фиолетовые овощи и фрукты помогают организму восстанавливаться | наука | Hi-Tech Mail |
 | 7 | Гонконг отметил Новый год танцем львов и драконов | культура | ТАСС |
+| 7 | Биологи нашли общие гены смелости у собак и человека | наука | Hi-Tech Mail |
 
 </details>
 
@@ -63,31 +63,31 @@
 
 | Оценка | Новость | Источник | Вердикт |
 |---:|---|---|---|
-| 8 | Diljit Dosanjh donates Rs 2 crore to PAU, promises free Punjab concerts for life | Times of India | generous donation and free concerts for the region |
-| 4 | English homeowner renovates Victorian house; inspector rejects 'sterile' look | Times of India | minor neighborhood dispute over renovation |
-| 4 | London homeowner loses extension appeal for exceeding 6-metre limit by 25cm | Times of India | minor property appeal case |
-| 4 | Canadian couple bought rental home in 1989; court grants man sole ownership | Times of India | legal property dispute |
-| 3 | Full Moon names for 2027 — When to see them and how they got their names | Space.com | calendars and schedules are not news |
-| 3 | What to expect at CES 2027 | The Verge | announcement and preview |
-| 3 | Бюджет ТФОМС ЛНР в 2027 году увеличили на 12,6% | ТАСС | budget news, routine regional update |
-| 3 | Patterson-White can handle decider - Atkinson | BBC Sport | routine sports news |
-| 3 | «Барселона» уволила Александера Секулича | Спортс.ру | routine sports news, coaching change |
-| 3 | Meet the new tech laws of 2027 | The Verge | law overview and warnings |
-| 3 | В ДНР планируют закупать не менее 125 единиц транспорта ежегодно | ТАСС | routine regional plan |
-| 3 | MVP release 'hundreds' of fighters as PFL brand dropped | BBC Sport | routine sports news |
-| 3 | Жоао Педро не обсуждал с Анчелотти невызов на ЧМ: «Это выбор главного тренера, и его  | Спортс.ру | routine sports news, player quote |
-| 3 | В Москве 1-2 января ожидается сильный ветер | ТАСС | weather warning, not a good news event |
-| 3 | Джо Джонсон поставил себя выше Майкла Джордана, Леброна Джеймса и Кобе Брайанта в кла | Спортс.ру | athlete quote and debate |
-| 3 | Историк Хойер: Мерц не готов к ожидающим Германию в 2027 году переменам | ТАСС | political commentary and analytics |
-| 2 | Стали известны новые подробности гибели бразильского футболиста в море | Лента.ру | tragedy and negative news |
-| 2 | Russia bookends ceasefires with attacks so Ukraine gets no respite | Al Jazeera | military conflict, negative news |
-| 2 | Иран ответил на заявления о поставках дронов Кубе | Лента.ру | political denial |
-| 2 | Ethiopia’s elusive quest for regional hegemony | Al Jazeera | political conflict |
-| 2 | Во Льгове простились с жертвами атаки ВСУ | Лента.ру | tragedy and military attack |
-| 2 | Basketball coach faces lengthy ban after 'impending violence' threat | BBC Sport | threat and disciplinary action |
-| 2 | Запрет на «прославление Путина» салютами в Риге не сработал | Лента.ру | conflict and prohibition |
-| 0 | We discussed following legends - Maresca on Moyes chat | BBC Sport | sports duplicate and low score |
-| 0 | «Меня могли исключить из академии из-за храпа. Я стоял в шоке». Самойлов о тренировка | Спортс.ру | routine sports news |
+| 8 | Биологи нашли у собак и людей общие гены смелости | Hi-Tech Mail | Интересное научное открытие о генетической связи между людьми и собаками |
+| 7 | В регионах УрФО в новогоднюю ночь родились 36 детей | ТАСС | Милая новость о детях, родившихся в новогоднюю ночь |
+| 5 | В Москве назвали три главные тенденции культурной жизни в 2026 году | ТАСС | Нейтральная новость об итогах развития городской инфраструктуры |
+| 4 | Rethinking AC electrosynthesis: Direct current can be just as selective and more effi | Phys.org | Новость о химических технологиях, без эмоциональной или яркой составляющей для ш |
+| 4 | Canadian woman's brothers claim family cottage; lawyer's notes prove it is hers | Times of India | Судебный спор о наследстве дачи между родственниками |
+| 4 | Для чего в Якутии заготавливают питьевой лед. А главное — как | Hi-Tech Mail | Познавательный материал о традиционном ремесле в Якутии |
+| 3 | England face Ireland, France and Italy in World Cup warm-ups | BBC Sport | Рядовая спортивная новость о расписании будущих матчей |
+| 3 | Why saving South Asia’s pangolins requires cross-border action: Interview with Priyan | Mongabay | Интервью о проблемах браконьерства и исчезновения редких животных, призыв к дейс |
+| 3 | Флик о матче с «Эспаньолом»: «Начать год с дерби – не проблема. Это сложная игра, но  | Спортс.ру | Рядовые цитаты тренера перед футбольным матчем |
+| 3 | Pakistan batter goes level with Rohit Sharma; scores 264 runs in One-Day game | Times of India | Статистическое достижение в рядовом матче по крикету |
+| 3 | Davis joins Warriors as Green moves to Wizards in blockbuster deal | BBC Sport | Трансферные новости и переходы игроков в спортивных клубах |
+| 3 | Раскрыта связь нелеченых зубов с отставанием детей в развитии | Лента.ру | Медицинское предупреждение о рисках и последствиях |
+| 3 | Можно ли обратить вспять последствия употребления алкоголя? Ученые дали ответ | Hi-Tech Mail | Предупреждение о вреде алкоголя и рассуждения без реального позитивного события |
+| 3 | 2026 in Review: The year's best sports moments | France 24 | Итоги спортивного года, обзорный материал |
+| 3 | Прыгун с трамплина Котик о чемпионе мира Коте: «Он мне никогда особо не нравился. Я б | Спортс.ру | Цитаты спортсмена, обычное интервью |
+| 3 | The rising cost of running a marathon | BBC Sport | Рассуждения о росте цен на спортивные мероприятия |
+| 2 | Powerful storm batters California | France 24 | Стихийное бедствие, наводнения и оползни, негативная новость |
+| 2 | News of Kashmir avalanche did not reach outside world for days, locals tell BBC | BBC | Трагедия, сход лавины, изоляция людей без связи |
+| 2 | Загитова распаковала новогодние подарки от болельщиков: «Для меня самое важное не в м | Спортс.ру | Обычная распаковка подарков блогером/спортсменом, рядовая заметка |
+| 2 | В Башкирии добыча медведей выросла до 30% после введения выплат | ТАСС | Добыча (отстрел) животных, не подходит по правилам добрых новостей |
+| 2 | PM Modi responds to Rahman's call for a reset in relations amid Hasina return row | Times of India | Политика, дипломатические заявления |
+| 2 | Iran to host meeting with five regional countries: Why it matters | Al Jazeera | Политика, международные отношения и угрозы ударов |
+| 2 | Trump raises Castro family on Cuba | France 24 | Политика, военные удары и заявления президента |
+| 2 | 19-летняя девушка планировала травить военных в Николаеве | Лента.ру | Криминал, подготовка преступления |
+| 1 | Похитившего школьницу Джейсона Крюгера заподозрили в съемках детской порнографии | Лента.ру | Уголовное дело, криминал |
 
 </details>
 
@@ -95,26 +95,26 @@
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Times of India | 46 | 1013 | 194 | 12 |
-| ТАСС | 100 | 1197 | 129 | 32 |
-| Hi-Tech Mail | 0 | 316 | 78 | 31 |
-| BBC Sport | 35 | 760 | 49 | 11 |
+| Times of India | 46 | 1016 | 194 | 12 |
+| ТАСС | 100 | 1200 | 130 | 32 |
+| Hi-Tech Mail | 50 | 319 | 79 | 31 |
+| BBC Sport | 35 | 763 | 49 | 11 |
 | ABC Australia | 25 | 339 | 34 | 27 |
-| Спортс.ру | 20 | 969 | 30 | 17 |
-| Good News Network | 7 | 33 | 25 | 24 |
-| Phys.org | 9 | 119 | 19 | 16 |
+| Спортс.ру | 20 | 972 | 30 | 17 |
+| Good News Network | 7 | 33 | 25 | 25 |
+| Phys.org | 9 | 120 | 19 | 16 |
 | Medical Xpress | 6 | 54 | 19 | 15 |
 | Science Daily | 6 | 28 | 18 | 16 |
-| Лента.ру | 200 | 1050 | 16 | 13 |
-| Mongabay | 32 | 60 | 15 | 10 |
-| BBC Наука | 18 | 39 | 12 | 9 |
-| France 24 | 24 | 161 | 11 | 6 |
-| Al Jazeera | 25 | 431 | 10 | 8 |
+| Лента.ру | 200 | 1053 | 16 | 13 |
+| Mongabay | 32 | 61 | 15 | 10 |
+| BBC Наука | 19 | 39 | 12 | 9 |
+| France 24 | 24 | 164 | 11 | 6 |
+| Al Jazeera | 25 | 432 | 10 | 8 |
 | Africanews | 21 | 79 | 9 | 4 |
 | Science Daily Здоровье | 4 | 11 | 9 | 8 |
 | Naked Science | 0 | 34 | 8 | 12 |
 | The Japan Times | 30 | 206 | 8 | 2 |
-| BBC | 27 | 138 | 7 | 2 |
+| BBC | 26 | 139 | 7 | 2 |
 | Smithsonian | 3 | 18 | 7 | 7 |
 | My Modern Met | 10 | 22 | 7 | 7 |
 | Deutsche Welle | 23 | 123 | 6 | 4 |
