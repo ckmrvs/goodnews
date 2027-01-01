@@ -8709,15 +8709,6 @@
  ],
  "published": [
   {
-   "title": "Новорожденную с воспалением пуповины выписали из российского роддома",
-   "link": "https://lenta.ru/news/2026/12/21/novorozhdennuyu-s-vospaleniem-pupoviny-vypisali-iz-rossiyskogo-roddoma/",
-   "score": 8.0,
-   "category": "медицина",
-   "at": "2026-12-21T10:16:56+00:00",
-   "post": "Малышку, родившуюся с воспалением пуповины, успешно вылечили и выписали домой. Врачи роддома вовремя провели необходимое лечение, и сейчас жизни и здоровью ребенка ничего не угрожает.",
-   "message_id": 210
-  },
-  {
    "title": "Более 700 тыс. волонтеров участвовали в акциях \"Сад памяти\" и \"Сохраним лес\"",
    "link": "https://tass.ru/obschestvo/28438197",
    "score": 8.0,
@@ -13665,6 +13656,16 @@
    "category": "культура",
    "message_id": 709,
    "at": "2027-01-01T08:31:39+00:00"
+  },
+  {
+   "title": "Кристальная структура снежинки",
+   "post": "Макроснимок снежинки, сделанный с помощью микроскопа и метода стекинга фокуса в Эстонии.",
+   "link": "https://commons.wikimedia.org/wiki/File:Snowflake_(lumehelves).jpg",
+   "source": "Фото дня",
+   "score": 0,
+   "category": "фото дня",
+   "message_id": 710,
+   "at": "2027-01-01T09:01:17+00:00"
   }
  ],
  "published_roots": [
@@ -18412,15 +18413,16 @@
  },
  "specials": {
   "tries": {
-   "photo 2026-12-31": 1
+   "photo 2027-01-01": 1
   },
   "photos": [
    "https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/",
    "File:021 Wild Baby Alpine Ibex Creux du Van Photo by Giles Laurent.jpg",
-   "https://www.nasa.gov/image-detail/chandra-orion-a/"
+   "https://www.nasa.gov/image-detail/chandra-orion-a/",
+   "File:Snowflake (lumehelves).jpg"
   ],
-  "photo_from": "NASA",
-  "photo": "photo 2026-12-31",
-  "last_at": "2026-12-31T09:01:25+00:00"
+  "photo_from": "Викисклад",
+  "photo": "photo 2027-01-01",
+  "last_at": "2027-01-01T09:01:17+00:00"
  }
 }
