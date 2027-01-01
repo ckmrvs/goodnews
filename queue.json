@@ -865,33 +865,6 @@
   "edition": 2
  },
  {
-  "id": "news717244883",
-  "title": "Early farmers in Spain baked stone to make blades 7,400 years ago",
-  "title_ru": "Древние фермеры в Испании обжигали камни для создания инструментов",
-  "post": "Древние земледельцы в Испании 7400 лет назад научились обжигать камень, чтобы легче придавать ему нужную форму. Этот метод помогал им создавать острые лезвия для повседневных нужд, решая проблему хрупкости материала.",
-  "summary": "Early farmers in northeastern Spain had access to plenty of stone for making blades. Their problem was getting it to break where they wanted it to. About 7,400 years ago, they were already solving that problem by baking the rock partway through the job.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/early-farmers-in-spain-2.jpg",
-  "link": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "история",
-  "score": 7.0,
-  "fingerprint": "57d696b030ad705c",
-  "roots": [
-   "древ",
-   "инст",
-   "испа",
-   "камн",
-   "обжи",
-   "созд",
-   "ферм"
-  ],
-  "queued_at": "2027-01-01T15:01:44+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://www.sciencedaily.com/releases/2026/12/261218221248.htm",
   "title": "A natural compound in green tea may help build muscle and fight fat",
   "title_ru": "Зеленый чай может помочь в борьбе с лишним весом",
@@ -1065,6 +1038,29 @@
    "псих"
   ],
   "queued_at": "2027-01-01T16:04:44+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "V2K9zGhq6mnt6axDveoMmQ",
+  "title": "New Year's fireworks from space | Space photo of the day for Jan. 1, 2027",
+  "title_ru": "Вид на новогодние салюты из космоса",
+  "post": "Астронавты на МКС поделились необычным видом на Землю в новогоднюю ночь. С высоты орбиты праздничные салюты в европейских городах выглядели как яркие вспышки света на ночной стороне планеты.",
+  "summary": "Amid the shining night lights from cities across Europe, astronauts on the International Space Station could see the sparkle of fireworks in celebration of the New Year.",
+  "image": "https://cdn.mos.cms.futurecdn.net/h6xdkwFDb7MN6HSzERU9A5-1920-80.jpg",
+  "link": "https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027",
+  "source": "Space.com",
+  "lang": "en",
+  "category": "космос",
+  "score": 8.0,
+  "fingerprint": "039d74abe41b2c52",
+  "roots": [
+   "косм",
+   "ново",
+   "салю"
+  ],
+  "queued_at": "2027-01-01T16:31:39+00:00",
   "checked": true,
   "joy": 8,
   "edition": 2
