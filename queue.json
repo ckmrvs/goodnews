@@ -409,31 +409,6 @@
   "edition": 2
  },
  {
-  "id": "0f1577159469a3dc005ce8611e57d35e",
-  "title": "Комета внезапно остановилась и закрутилась в обратную сторону",
-  "title_ru": "Жительница Канберры спустя 60 лет нашла биологического отца",
-  "post": "Поиск родственника увенчался успехом благодаря результатам ДНК-теста. Женщина, которая долгие годы не знала ничего о своей семье, смогла установить личность отца и встретиться с ним.",
-  "summary": "Мощные струи испаряющегося газа сработали как реактивные двигатели и буквально провернули ледяную глыбу 41P вспять. Астрономы при изучении архивных снимков космического телескопа Hubble обнаружили невероятное поведение кометы 41P/Туттля — Джакобини — Кресака. Подлетев к Солнцу, эта ледяная глыба начала выбрасывать настолько мощные струи газа, что они сработали как настоящие реактивные двигатели. Вращение кометы резко затормозилось, затем полностью остановилось, а после она впервые в истории наблюдений начала крутиться в обратную сторону. Подробный разбор редчайшего события исследователи опубликовали в журнале The Astronomical Journal. Ядро кометы устроено как рыхлый грязный снежок из замерзшей воды, углекислого газа и пыли. Когда оно приближается к Солнцу, лед под темной коркой резко нагревается, мгновенно превращается в пар и со свистом вырывается наружу через трещины, словно пар из носика кипящего чайника. Если такие струи бьют неровно с одного бока, они начинают подкручивать или тормозить ядро. Обычно у комет этот эффект лишь слегка сдвигает длину суток на несколько минут. Но у компактной кометы 41P газовые фонтаны оказались настолько сильными, что перебороли инерцию всего небесного тела и полностью развернули его вращение. По расчетам специалистов, такие резкие нагрузки опасны для самой кометы. Постоянные газовые толчки расшатывают ее рыхлую структуру. Если при следующих пролетах возле Солнца вращение снова разгонится слишком сильно, центробежная сила может просто разорвать ледяную глыбу на несколько осколков.",
-  "image": "https://resizer.mail.ru/p/87b4479a-ccde-5109-a247-4eb78ad19cd1/AQAKsMnaFxVgtYubLzgvSOUt8RE4Cb6yW17YkmlnkWpdBbKGVT76KF-Cfm5NFfz__9XVpCfqAKyf97SMi6sEjhhFcOU.jpg",
-  "link": "https://hi-tech.mail.ru/news/164091-kometa-vnezapno-ostanovilas-i-zakrutilas-v-obratnuyu-storonu/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "общество",
-  "score": 10.0,
-  "fingerprint": "f99587f820e913a8",
-  "roots": [
-   "биол",
-   "жите",
-   "канб",
-   "нашл",
-   "спус"
-  ],
-  "queued_at": "2026-12-31T19:31:30+00:00",
-  "checked": true,
-  "joy": 10,
-  "edition": 2
- },
- {
   "id": "acef8197ec55ee867adebc99314a3249",
   "title": "Инженеры создали умный кошачий лоток, который замечает болезнь питомца раньше хозяина",
   "title_ru": "Создан умный лоток, следящий за здоровьем кошки",
@@ -1137,6 +1112,83 @@
   "queued_at": "2027-01-01T18:01:34+00:00",
   "checked": true,
   "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "https://mymodernmet.com/?p=865592",
+  "title": "A 16th-Century Renaissance Masterpiece Is Now on View at Rome’s Fiumicino Airport",
+  "title_ru": "В аэропорту Рима выставили шедевр эпохи Возрождения",
+  "post": "В аэропорту Фьюмичино в Риме установили монументальное полотно XVI века «Вознесение Девы Марии». Теперь пассажиры могут увидеть шедевр эпохи Возрождения прямо перед вылетом, превращая ожидание рейса в культурный досуг.",
+  "summary": "A 16th-Century Renaissance Masterpiece Is Now on View at Rome’s Fiumicino Airport Travelers passing through the Fiumicino Airport in Rome can now encounter a little piece of Renaissance history before boarding their flights. The airport has installed The Assumption of the Virgin, a monumental 16th-century painting by Italian master Jacopo Robusti, better known as Tintoretto, in Terminal 1’s departures area. The exhibition, inaugurated on November 10, 2026, […]",
+  "image": "",
+  "link": "https://mymodernmet.com/renaissance-masterpiece-rome-fiumicino-airport/",
+  "source": "My Modern Met",
+  "lang": "en",
+  "category": "культура",
+  "score": 8.0,
+  "fingerprint": "e1a04cc1172aeab3",
+  "roots": [
+   "аэро",
+   "возр",
+   "выст",
+   "шеде",
+   "эпох"
+  ],
+  "queued_at": "2027-01-01T18:34:20+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28471199",
+  "title": "В Гааге тысячи человек вместе с мэром окунулись в Северное море в честь Нового года",
+  "title_ru": "Тысячи жителей Гааги встретили Новый год традиционным заплывом в море",
+  "post": "В Гааге тысячи горожан вместе с мэром приняли участие в традиционном новогоднем заплыве. Массовое купание в Северном море прошло впервые за три года, собрав любителей активного отдыха на пляже Схевенинген.",
+  "summary": "Традиционные новогодние купания состоялись впервые за три года",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28471199",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "0e37ebbd0acdc0c5",
+  "roots": [
+   "встр",
+   "гааг",
+   "жите",
+   "запл",
+   "трад",
+   "тыся"
+  ],
+  "queued_at": "2027-01-01T18:34:20+00:00",
+  "checked": true,
+  "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://www.abc.net.au/news/2027-01-02/georgian-folk-musics-unlikely-home-at-footscray-hotel/107497052",
+  "title": "At a gritty Melbourne pub, Georgian folk music has found an unlikely home",
+  "title_ru": "В австралийском пабе нашли приют грузинские народные песни",
+  "post": "В обычном пабе Мельбурна каждую неделю собираются местные жители, чтобы исполнять грузинскую народную музыку. Использование иностранных ритмов и гармоний помогает людям отвлечься от повседневной суеты и найти отдушину в творчестве.",
+  "summary": "The sounds of Europe emanate from a working class Australian pub every Tuesday, as locals use foreign rhythms and harmony to escape the chaos of daily life.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/f878e8382bf26bb401ecee6df02ea4a6?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=308&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2027-01-02/georgian-folk-musics-unlikely-home-at-footscray-hotel/107497052",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "культура",
+  "score": 8.0,
+  "fingerprint": "33859046cb8538b6",
+  "roots": [
+   "авст",
+   "груз",
+   "наро",
+   "нашл",
+   "песн",
+   "прию"
+  ],
+  "queued_at": "2027-01-01T18:34:20+00:00",
+  "checked": true,
+  "joy": 8,
   "edition": 2
  }
 ]
