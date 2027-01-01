@@ -1171,33 +1171,6 @@
   "edition": 2
  },
  {
-  "id": "news717672733",
-  "title": "New imaging technology spots genes that shape soybean roots",
-  "title_ru": "Новая технология поможет вывести более устойчивые сорта сои",
-  "post": "Новая технология визуализации позволила ученым увидеть гены, отвечающие за развитие корней сои. Это поможет вывести сорта, устойчивые к засухе и наводнениям, что критически важно для обеспечения продовольственной безопасности.",
-  "summary": "The global population is growing, and we need the food to support it. At the same time, extreme weather is becoming more frequent, increasing the likelihood of floods and droughts even in the world's agricultural regions. What if the solution to these problems has been growing beneath our feet all along?",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-imaging-technology-5.jpg",
-  "link": "https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "технологии",
-  "score": 7.0,
-  "fingerprint": "36509c8ac58c063b",
-  "roots": [
-   "боле",
-   "выве",
-   "нова",
-   "помо",
-   "сорт",
-   "техн",
-   "усто"
-  ],
-  "queued_at": "2027-01-01T19:01:38+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://timesofindia.indiatimes.com/science/wildlife/scientists-released-a-natural-scent-into-australias-great-barrier-reef-and-filmed-a-wild-crown-of-thorns-starfish-moving-towards-it-a-first-step-towards-controlling-a-species-that-can-eat-10-sq-m-of-coral-a-year/articleshow/137187944.cms",
   "title": "Scientists use natural scent to lure coral-eating starfish at Great Barrier Reef",
   "title_ru": "Ученые научились приманивать вредных морских звезд запахом",
@@ -1221,6 +1194,32 @@
   "queued_at": "2027-01-01T20:01:40+00:00",
   "checked": true,
   "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://www.abc.net.au/news/2027-01-02/hidden-history-of-australian-heritage-cinemas-and-theatres/107447534",
+  "title": "History of cinemas and theatres spared by 'demolition spree' unearthed",
+  "title_ru": "Историки рассказали о судьбе старинных зданий, спасенных от сноса",
+  "post": "Исследователи обнаружили историю старинных зданий, которые удалось спасти от сноса. Многие из них, где сегодня располагаются театры и кинотеатры, раньше были шумными рынками и цирковыми аренами.",
+  "summary": "Some heritage-listed buildings still functioning as entertainment hubs were once home to bustling markets, circus shows and office buildings.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/7833a5cd6e22eb99639cba54acf538d0?impolicy=wcms_crop_resize&cropH=1013&cropW=1800&xPos=0&yPos=0&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2027-01-02/hidden-history-of-australian-heritage-cinemas-and-theatres/107447534",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "история",
+  "score": 7.0,
+  "fingerprint": "bdd8b2590d6194b3",
+  "roots": [
+   "здан",
+   "исто",
+   "снос",
+   "спас",
+   "стар",
+   "судь"
+  ],
+  "queued_at": "2027-01-01T20:31:21+00:00",
+  "checked": true,
+  "joy": 7,
   "edition": 2
  }
 ]
