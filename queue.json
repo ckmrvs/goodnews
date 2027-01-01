@@ -890,31 +890,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261215075928.htm",
-  "title": "Avoiding these three risk factors could mean living 13 more years without dementia",
-  "title_ru": "Три привычки помогут отсрочить развитие деменции на 13 лет",
-  "post": "Контроль артериального давления, отказ от курения и профилактика диабета в среднем возрасте могут продлить жизнь без деменции почти на 13 лет. Ученые подчеркивают, что забота о сердечно-сосудистой системе критически важна для долголетия.",
-  "summary": "People who avoided three major risk factors in midlife (high blood pressure, diabetes, and smoking) lived nearly 13 years longer without dementia than those with all three. The findings suggest that protecting cardiovascular health could be an important strategy for extending the number of years people live with their memory and thinking abilities intact.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261215075928.htm",
-  "source": "Science Daily Здоровье",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "dcceb82bad1d7131",
-  "roots": [
-   "деме",
-   "отср",
-   "помо",
-   "прив",
-   "разв"
-  ],
-  "queued_at": "2027-01-01T15:31:24+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
   "title": "CERN may have just uncovered the hidden structure of empty space",
   "title_ru": "Ученые CERN нашли доказательства теории 50-летней давности",
@@ -1062,6 +1037,76 @@
   ],
   "queued_at": "2027-01-01T16:31:39+00:00",
   "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://naked-science.ru/?p=1238134",
+  "title": "Художники представили туристический рейс по маршруту «Вояджера-2»",
+  "title_ru": "Художники показали туристический рейс по маршруту Вояджера-2",
+  "post": "Художники создали плакат с расписанием рейсов мимо Юпитера, Сатурна, Урана и Нептуна, которые можно повторять раз в 175 лет.",
+  "summary": "На плакате студии Invisible Creature пять пассажирских кораблей летят мимо планеты с кольцами. Внизу стоит пометка «Идет посадка», а рядом — «Раз в 175 лет». Примерно с таким интервалом можно повторить маршрут «Вояджера-2» мимо Юпитера, Сатурна, Урана и Нептуна.",
+  "image": "https://naked-science.ru/wp-content/uploads/2027/01/voyager-flight-50.jpg",
+  "link": "https://naked-science.ru/article/sci-fi/voyager-grand-tour",
+  "source": "Naked Science",
+  "lang": "ru",
+  "category": "космос",
+  "score": 7.0,
+  "fingerprint": "a7ca45c64b8230a5",
+  "roots": [
+   "вояд",
+   "марш",
+   "пока",
+   "тури",
+   "худо"
+  ],
+  "queued_at": "2027-01-01T17:01:40+00:00",
+  "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://www.aljazeera.com/?t=1798820997",
+  "title": "Chinese astronauts ring in 2027 from orbit",
+  "title_ru": "Китайские космонавты встретили Новый год на орбите",
+  "post": "Экипаж из трех человек встретил праздник на высоте 400 километров над Землей.",
+  "summary": "China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.",
+  "image": "",
+  "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
+  "source": "Al Jazeera",
+  "lang": "en",
+  "category": "космос",
+  "score": 7.0,
+  "fingerprint": "e6d8ec8be3ffeb59",
+  "roots": [
+   "встр",
+   "кита",
+   "косм",
+   "орби"
+  ],
+  "queued_at": "2027-01-01T17:01:40+00:00",
+  "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://naked-science.ru/?p=1238131",
+  "title": "В NASA показали, как изменится вид Луны с Земли за 2027 год",
+  "title_ru": "NASA показало изменение вида Луны с Земли за целый год",
+  "post": "Видео длится меньше пяти минут и наглядно показывает все изменения лунного диска и его легкое покачивание в течение года.",
+  "summary": "В NASA уместили все фазы Луны за 2027 год в четыре минуты и 52 секунды. Если сравнить два полнолуния с разницей в полгода, окажется, что в январе лунный диск в поперечнике на 13,5 процента больше, чем в июле. А если следить за темными пятнами у края диска, можно заметить, как Луна покачивается.",
+  "image": "https://naked-science.ru/wp-content/uploads/2027/01/moon-libration-2027.jpg",
+  "link": "https://naked-science.ru/article/video/moon-2027",
+  "source": "Naked Science",
+  "lang": "ru",
+  "category": "космос",
+  "score": 8.0,
+  "fingerprint": "2fb964a950b590da",
+  "roots": [
+   "земл",
+   "изме",
+   "пока",
+   "целы"
+  ],
+  "queued_at": "2027-01-01T17:01:40+00:00",
   "joy": 8,
   "edition": 2
  }
