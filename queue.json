@@ -1,56 +1,5 @@
 [
  {
-  "id": "https://tass.ru/nauka/28463875",
-  "title": "Японские биологи сделали шаг к созданию терапии от неизлечимого синдрома Ретта",
-  "title_ru": "Японские биологи приблизились к лечению синдрома Ретта",
-  "post": "Японские биологи обнаружили связь между двумя генами и структурой митохондрий в нейронах. Это открытие стало важным шагом к разработке терапии для лечения синдрома Ретта, который ранее считался неизлечимым.",
-  "summary": "Они выявили два гена, связанные с развитием синдрома, изучая перемены в структуре митохондрий, \"клеточных энергостанций\", в нейронах ее носителей",
-  "image": "",
-  "link": "https://tass.ru/nauka/28463875",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "медицина",
-  "score": 9.0,
-  "fingerprint": "c136c2ee8aa92bfd",
-  "roots": [
-   "биол",
-   "лече",
-   "приб",
-   "ретт",
-   "синд",
-   "япон"
-  ],
-  "queued_at": "2026-12-29T10:31:35+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
-  "id": "http://www.africanews.com/2026/12/29/calabar-carnival-transforms-nigerian-streets-into-africas-biggest-party/",
-  "title": "Calabar carnival transforms Nigerian streets into Africa’s biggest party",
-  "title_ru": "В Нигерии прошел крупнейший уличный карнавал",
-  "post": "В Нигерии прошел масштабный карнавал Калабар, который называют крупнейшим уличным праздником Африки. Участники в ярких костюмах наполнили улицы города, демонстрируя местную музыку и танцевальные традиции.",
-  "summary": "Dancers in vivid costumes filled Calabar for Nigeria’s Calabar Carnival, celebrating music, dance and culture in Africa’s ‘biggest street party’.",
-  "image": "http://images.euronews.com/articles/stories/10/05/13/31/640x360_cmsv2_5e1b952f-4a44-5fc2-9ffe-8c86666ed910-10051331.jpg?1798528504",
-  "link": "http://www.africanews.com/2026/12/29/calabar-carnival-transforms-nigerian-streets-into-africas-biggest-party/",
-  "source": "Africanews",
-  "lang": "en",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "e512ed3468bafc91",
-  "roots": [
-   "карн",
-   "круп",
-   "ниге",
-   "прош",
-   "улич"
-  ],
-  "queued_at": "2026-12-29T10:31:35+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o#0",
   "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
   "title_ru": "11-летний мальчик стал духовным лидером буддистов Монголии",
@@ -886,30 +835,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.aljazeera.com/?t=1798782136",
-  "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
-  "title_ru": "Города мира встретили 2027 год праздничными салютами",
-  "post": "В торжествах приняли участие жители Окленда, Сиднея, Гонконга, Стамбула, Берлина, Лондона и Нью-Йорка. Праздник сопровождался музыкой и традиционными гуляньями.",
-  "summary": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, people are welcoming 2027 with fireworks.",
-  "image": "",
-  "link": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
-  "source": "Al Jazeera",
-  "lang": "en",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "f1fbb30917ca5ff3",
-  "roots": [
-   "встр",
-   "горо",
-   "праз",
-   "салю"
-  ],
-  "queued_at": "2027-01-01T06:31:33+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o#1",
   "title": "Trust hopes to return wild beavers to county in 2027",
   "title_ru": "В Ноттингемшире планируют вернуть диких бобров к 2027 году",
@@ -1008,6 +933,31 @@
   "queued_at": "2027-01-01T10:31:26+00:00",
   "checked": true,
   "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28470969",
+  "title": "Гонконг отметил первый день Нового года танцем львов и драконов",
+  "title_ru": "Гонконг отметил Новый год танцем львов и драконов",
+  "post": "Празднование прошло в рамках Всемирного дня дракона и льва. Яркие выступления артистов стали частью торжеств, посвященных 30-летию создания специального административного района.",
+  "summary": "Шоу состоялось в рамках девятого Всемирного дня дракона и льва, а также стало частью торжеств по случаю 30-й годовщины создания Специального административного района КНР Гонконг",
+  "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20270101/9697879.png",
+  "link": "https://tass.ru/obschestvo/28470969",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "4c4d5c8daa660a91",
+  "roots": [
+   "гонк",
+   "драк",
+   "льво",
+   "отме",
+   "танц"
+  ],
+  "queued_at": "2027-01-01T11:01:35+00:00",
+  "checked": true,
+  "joy": 7,
   "edition": 2
  }
 ]
