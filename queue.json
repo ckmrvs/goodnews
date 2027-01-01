@@ -1069,31 +1069,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.abc.net.au/news/2027-01-02/act-orchestra-program-connecting-generations-through-music/107526944",
-  "title": "Canberra orchestra program connecting generations through music",
-  "title_ru": "Оркестр в Канберре объединяет поколения через музыку",
-  "post": "Программа Канберрского симфонического оркестра помогает школьникам осваивать инструменты под руководством опытных наставников. Музыкальные встречи объединяют профессионалов и начинающих музыкантов, создавая пространство для обмена опытом и творческого общения.",
-  "summary": "The Canberra Symphony Orchestra's Future Pathways Program provides opportunities for students to develop their technical and performance skills, while being mentored by professional musicians.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/941a4fef73808dcccc8a4d622682bb41?impolicy=wcms_crop_resize&cropH=2384&cropW=4238&xPos=104&yPos=0&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2027-01-02/act-orchestra-program-connecting-generations-through-music/107526944",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "культура",
-  "score": 8.0,
-  "fingerprint": "302b8d6b987b3d9c",
-  "roots": [
-   "канб",
-   "музы",
-   "объе",
-   "орке",
-   "поко"
-  ],
-  "queued_at": "2027-01-01T21:34:21+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/us/a-minnesota-couple-took-the-back-roads-home-in-a-snowstorm-and-found-two-people-stranded-on-a-car-in-a-frozen-lake-the-husband-turned-the-ladder-in-his-truck-into-a-bridge-to-the-shore/articleshow/137181337.cms",
   "title": "Minnesota couple use ladder to rescue two people stranded on car in frozen lake",
   "title_ru": "Семейная пара спасла людей из провалившейся под лед машины",
@@ -1219,6 +1194,31 @@
   "queued_at": "2027-01-01T23:01:41+00:00",
   "checked": true,
   "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "5f983252196f8bf01e40d9f75f796893",
+  "title": "Почему кошка оставляет еду на дне миски: ученые узнали причину",
+  "title_ru": "Ученые выяснили, почему кошки оставляют еду на дне миски",
+  "post": "Японские исследователи выяснили, что домашним питомцам требуется разнообразие вкусов и текстур, из-за чего они могут отказываться от привычной еды на дне миски.",
+  "summary": "Животным тоже нужно разнообразие. Японские ученые провели исследование, чтобы выяснить, почему многие кошки предпочитают не доедать сухой корм, оставляя часть его на дне миски. Причем это может происходить даже в том случае, если животное голодное. Авторы работы показали, что степень сытости — не единственная причина, которая побуждает кошку есть или отказаться от еды. Привередливость кошек в еде — отдельная тема для обсуждений и шуток. Кот может устроить истерику, если в точное время корм не окажется в миске, но потом съедает только половину порции или того меньше. Порой животное возвращается и доедает пищу в течение дня, но нередко питомец просит еще еды, хотя в миске еще остается сухой корм. Именно последняя особенность озадачила авторов исследования. Для проведения серии экспериментов ученые отобрали 12 нестерилизованных кошек. Для них приготовили шесть разных видов сухого корма, проранжировав их по степени предпочтительности. В первой серии испытаний животных кормили порциями в течение шести циклов. Сначала им давали один и тот же вид корма на протяжении всех циклов, затем на каждом цикле меняли пищу. Так удалось установить, что при одинаковых режимах питания одним и тем же видом корма кошки с каждым разом съедали все меньше пищи. Даже если речь шла о самом предпочтительном изначально типе. А при чередовании питомцы поглощали гораздо больше еды. Отдельно проверили гипотезу на смешанных циклах: пять раз кошкам давали одно и то же, а на шестой — что-то другое. Постепенно потребление снижалось — вплоть до шестого раза, когда животное снова съедало много корма.",
+  "image": "https://resizer.mail.ru/p/61171983-02c5-523d-aa2e-45d82960b0ce/AQAKr-nT6vSgvyxiLvRqo1S3qiAttablMcGwfPxYTa4_-_yBHQYUlTnti9QTRIV6NTtq070U56p6V1DyhxhG38TNR5I.jpg",
+  "link": "https://hi-tech.mail.ru/news/145766-pochemu-koshka-ostavlyaet-edu-na-dne-miski-uchenye-uznali-prichinu/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "животные",
+  "score": 8.0,
+  "fingerprint": "8595aa7a983b78d4",
+  "roots": [
+   "выяс",
+   "кошк",
+   "миск",
+   "оста",
+   "поче"
+  ],
+  "queued_at": "2027-01-01T23:31:24+00:00",
+  "checked": true,
+  "joy": 8,
   "edition": 2
  }
 ]
