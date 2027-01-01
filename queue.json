@@ -889,30 +889,6 @@
   "edition": 2
  },
  {
-  "id": "https://lenta.ru/news/2027/01/01/muzhchina-sluchayno-nashel-dva-klada-v-odin-den/",
-  "title": "Мужчина случайно нашел два клада в один день",
-  "title_ru": "Мужчина случайно нашел два клада за один день",
-  "post": "Мужчине невероятно повезло: за один день он случайно обнаружил сразу два клада. Подробности находки пока не раскрываются, но такие события случаются крайне редко.",
-  "summary": "",
-  "image": "https://icdn.lenta.ru/images/2027/01/01/16/20270101163534560/pic_611c357c1f56f98f83f446792fd40660.jpg",
-  "link": "https://lenta.ru/news/2027/01/01/muzhchina-sluchayno-nashel-dva-klada-v-odin-den/",
-  "source": "Лента.ру",
-  "lang": "ru",
-  "category": "история",
-  "score": 8.0,
-  "fingerprint": "550b9ad513d5f65c",
-  "roots": [
-   "клад",
-   "мужч",
-   "наше",
-   "случ"
-  ],
-  "queued_at": "2027-01-01T14:01:51+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://www.theverge.com/?p=1063572",
   "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
   "title_ru": "Классика ужасов 1931 года перешла в общественное достояние",
@@ -935,6 +911,31 @@
   "queued_at": "2027-01-01T14:01:51+00:00",
   "checked": true,
   "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245653",
+  "title": "Teaching Himself, Passionate Teen Leads Effort to Repair Town’s 136-year-old Church Organ",
+  "title_ru": "Подросток восстановил старинный церковный орган",
+  "post": "Шестнадцатилетний Доминик Боте самостоятельно изучил устройство старинного органа 1890 года постройки. На восстановление инструмента у подростка ушло много времени, но теперь прихожане церкви в Теннесси снова могут слушать живую музыку во время служб.",
+  "summary": "A 16-year-old student has helped bring a 136-year-old church organ back to life, restoring music to a Tennessee congregation that had gone years without hearing it during services. Dominic Botea wasn’t pawing around in guts of Bell Buckle United Methodist Church’s broken organ because he was hired to fix it, but rather because he had […] The post Teaching Himself, Passionate Teen Leads Effort to Repair Town’s 136-year-old Church Organ appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "культура",
+  "score": 9.0,
+  "fingerprint": "59007f581d9b695b",
+  "roots": [
+   "восс",
+   "орга",
+   "подр",
+   "стар",
+   "церк"
+  ],
+  "queued_at": "2027-01-01T14:31:44+00:00",
+  "checked": true,
+  "joy": 9,
   "edition": 2
  }
 ]
