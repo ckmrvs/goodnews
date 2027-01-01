@@ -662,31 +662,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
-  "title": "CERN may have just uncovered the hidden structure of empty space",
-  "title_ru": "Ученые CERN нашли доказательства теории 50-летней давности",
-  "post": "На Большом адронном коллайдере нашли следы загадочного явления, предсказанного физиками еще 50 лет назад. Это открытие может пролить свет на скрытую структуру пустого пространства и фундаментальные законы Вселенной.",
-  "summary": "Scientists at CERN’s Large Hadron Collider may have uncovered the first evidence of a mysterious phenomenon predicted by physicists nearly 50 years ago. Researchers analyzing proton collisions discovered an unexpected surplus of events in which particles scattered remarkably evenly in all directions, a potential signature of elusive processes known as QCD instantons. If confirmed, the discovery would demonstrate that seemingly empty space possesses a complex underlying structure capable of influencing particle collisions.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "da66a577f80ff2af",
-  "roots": [
-   "давн",
-   "дока",
-   "летн",
-   "нашл",
-   "теор"
-  ],
-  "queued_at": "2027-01-01T15:31:24+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
   "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
   "title_ru": "Ученые нашли клетки мозга, связанные с развитием депрессии",
