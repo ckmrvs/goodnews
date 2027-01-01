@@ -684,30 +684,6 @@
   "edition": 2
  },
  {
-  "id": "https://timesofindia.indiatimes.com/life-style/people/his-parents-earned-a-living-stitching-clothes-and-his-father-worked-up-to-18-hours-a-day-ahmedabads-manish-parmar-quit-his-job-secured-a-gate-rank-in-the-top-100-studied-at-iit-bombay-and-has-now-been-selected-for-isro/articleshow/137192480.cms",
-  "title": "Ahmedabad tailor's son studied at IIT Bombay; now selected for Isro",
-  "title_ru": "Сын портного стал инженером в космическом центре ISRO",
-  "post": "Сын портного из Ахмадабада прошел путь от обучения в колледже до работы в центре спутников ISRO. Маниш Пармар успешно сдал сложный экзамен GATE, попал в сотню лучших и окончил престижный IIT Bombay.",
-  "summary": "After completing his studies at IIT Bombay, Manish Parmar was selected for ISRO's U R Rao Satellite Centre. The Ahmedabad tailor's son pursued engineering at L D College and worked for L&T in Surat before leaving to prepare for GATE. He placed among the exam's top 100 and entered IIT Bombay, supported throughout by parents—including a father who worked 18-hour days. His brother is preparing for government exams.",
-  "image": "https://static.toiimg.com/photo/msid-137192819,imgsize-1366674.cms",
-  "link": "https://timesofindia.indiatimes.com/life-style/people/his-parents-earned-a-living-stitching-clothes-and-his-father-worked-up-to-18-hours-a-day-ahmedabads-manish-parmar-quit-his-job-secured-a-gate-rank-in-the-top-100-studied-at-iit-bombay-and-has-now-been-selected-for-isro/articleshow/137192480.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "космос",
-  "score": 9.0,
-  "fingerprint": "f4ef6af1f68d4e3c",
-  "roots": [
-   "инже",
-   "косм",
-   "порт",
-   "цент"
-  ],
-  "queued_at": "2026-12-31T23:04:36+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/kosmos/28470231",
   "title": "На Земле в январе можно будет увидеть первый в году яркий метеорный поток",
   "title_ru": "В январе жители Земли увидят первый в году яркий метеорный поток",
@@ -959,32 +935,6 @@
   "edition": 2
  },
  {
-  "id": "https://news.mongabay.com/?p=340832",
-  "title": "Eight-year-old Miss Little Environment Kenya Marren Akeyo’s 2027 New Year’s Wishes",
-  "title_ru": "Восьмилетняя активистка из Кении борется за чистоту природы",
-  "post": "Восьмилетняя Маррен Акейо из Кении стала известна благодаря своим выступлениям на климатических конференциях ООН. Девочка начала бороться за чистоту окружающей среды после того, как увидела, сколько пластикового мусора скапливается на берегах озера Виктория.",
-  "summary": "She is only eight years old, but Marren Akeyo has already addressed delegates at a United Nations climate conference, during the COP31 in Türkiye. Growing up in Kisumu, on the shores of Lake Victoria in western Kenya, she became interested in environmental protection after witnessing plastic pollution in the lake. Since then, she has been […]",
-  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29132546/WhatsApp-Image-2026-12-15-at-16.31.29-1-1-e1798550868522-768x512.jpeg",
-  "link": "https://news.mongabay.com/2027/01/eight-year-old-miss-little-environment-kenya-marren-akeyos-2027-new-years-wishes/",
-  "source": "Mongabay",
-  "lang": "en",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "85fa4f86a25155dc",
-  "roots": [
-   "акти",
-   "боре",
-   "вось",
-   "кени",
-   "прир",
-   "чист"
-  ],
-  "queued_at": "2027-01-01T08:31:32+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/us/a-flamingo-flew-out-of-a-kansas-zoo-on-a-stormy-night-in-2005-before-its-wings-were-clipped-nearly-17-years-later-a-leg-band-showed-it-was-still-alive-on-the-texas-coast/articleshow/137190302.cms",
   "title": "Flamingo escapes Kansas zoo, resurfaces alive on Texas coast 17 years later",
   "title_ru": "Сбежавший 17 лет назад фламинго нашелся в Техасе",
@@ -1033,6 +983,31 @@
   "queued_at": "2027-01-01T10:01:57+00:00",
   "checked": true,
   "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/a-florida-woman-had-never-heard-of-monarchs-until-a-neighbour-going-away-asked-her-to-water-a-butterfly-garden-some-15-years-later-she-has-raised-1431-this-year-and-lets-them-go/articleshow/137181118.cms",
+  "title": "Florida woman raises 1,431 monarch butterflies after neighbour's garden request",
+  "title_ru": "Жительница Флориды вырастила 1431 бабочку-монарха",
+  "post": "Проект начался 15 лет назад с просьбы соседа. Теперь волонтеры помогают выпускать насекомых в садах Клируотера, обучая детей важности сохранения среды обитания и отказа от пестицидов.",
+  "summary": "In 2026, Keber raised 1,431 monarch butterflies in Florida, carrying forward a project she started 15 years ago after a neighbour asked for help. She learned to grow milkweed and safeguard caterpillars, releasing each butterfly at Clearwater Community Gardens with volunteers. These gatherings give children a close look at monarchs and pollinators, while highlighting threats such as habitat loss and pesticides and the value of pesticide-free gardens.",
+  "image": "https://static.toiimg.com/photo/msid-137181170,imgsize-1519769.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/a-florida-woman-had-never-heard-of-monarchs-until-a-neighbour-going-away-asked-her-to-water-a-butterfly-garden-some-15-years-later-she-has-raised-1431-this-year-and-lets-them-go/articleshow/137181118.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "природа",
+  "score": 9.0,
+  "fingerprint": "cafdc195a4e86170",
+  "roots": [
+   "бабо",
+   "выра",
+   "жите",
+   "мона",
+   "флор"
+  ],
+  "queued_at": "2027-01-01T10:31:26+00:00",
+  "checked": true,
+  "joy": 9,
   "edition": 2
  }
 ]
