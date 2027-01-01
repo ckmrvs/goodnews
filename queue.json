@@ -660,31 +660,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=245617",
-  "title": "Lost in the Woods, A Hansel and Gretel Trail of Hotdogs Brought a Woman’s Beloved Dog Home",
-  "title_ru": "Собака нашлась благодаря дорожке из сосисок",
-  "post": "Хозяйка три недели искала своего пса Таккера, который потерялся в лесу. Чтобы выманить собаку, она оставляла на тропе кусочки сосисок, и этот необычный метод сработал — питомец благополучно вернулся домой.",
-  "summary": "A woman’s lost dog in the Adirondacks captured the hearts of his rescuers after a 3-week goose chase that saw him play homewrecker among a family of coyotes. Tucker just has that about him: one look into the gentle eyes of this border collie-black Lab mix is all it takes—whether you’re a man or a […] The post Lost in the Woods, A Hansel and Gretel Trail of Hotdogs Brought a Woman’s Beloved Dog Home appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "животные",
-  "score": 9.0,
-  "fingerprint": "3335a4262edbc55d",
-  "roots": [
-   "благ",
-   "доро",
-   "нашл",
-   "соба",
-   "соси"
-  ],
-  "queued_at": "2026-12-31T13:01:50+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
   "id": "f0baee97a04dd08d329d7fc1b86a0c68",
   "title": "Ученые нашли на дне океана загадочных существ внутри черных яиц",
   "title_ru": "Ученые нашли на дне океана загадочных существ в коконах",
@@ -1244,6 +1219,55 @@
    "упра"
   ],
   "queued_at": "2027-01-01T00:01:46+00:00",
+  "checked": true,
+  "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28470515",
+  "title": "На Камчатке родился первый в 2027 году ребенок",
+  "title_ru": "На Камчатке родился первый в 2027 году ребенок",
+  "post": "Первый житель Камчатки в 2027 году появился на свет сразу после боя курантов. Мама и новорожденная чувствуют себя хорошо.",
+  "summary": "Мать и новорожденная чувствует себя хорошо",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28470515",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "дети",
+  "score": 8.0,
+  "fingerprint": "1cda7c9ee0814663",
+  "roots": [
+   "камч",
+   "ребе",
+   "роди"
+  ],
+  "queued_at": "2027-01-01T00:31:50+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://www.aljazeera.com/?t=1798761883",
+  "title": "Danes brave icy North Sea for New Year’s Eve swim",
+  "title_ru": "Тысячи датчан устроили новогодний заплыв в Северном море",
+  "post": "Массовое купание прошло на западном побережье страны в городе Сондервиг. Традиционная акция собрала местных жителей в последний день уходящего года.",
+  "summary": "Thousands gathered in Sondervig on Denmark's west coast for an annual New Year's Eve swim in the icy North Sea.",
+  "image": "",
+  "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
+  "source": "Al Jazeera",
+  "lang": "en",
+  "category": "общество",
+  "score": 7.0,
+  "fingerprint": "c8807b8a0dd5883c",
+  "roots": [
+   "датч",
+   "запл",
+   "ново",
+   "севе",
+   "тыся",
+   "устр"
+  ],
+  "queued_at": "2027-01-01T00:31:50+00:00",
   "checked": true,
   "joy": 7,
   "edition": 2
