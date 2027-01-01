@@ -661,31 +661,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o#1",
-  "title": "Trust hopes to return wild beavers to county in 2027",
-  "title_ru": "В Ноттингемшире планируют вернуть диких бобров к 2027 году",
-  "post": "Проект по возвращению диких бобров в графство Ноттингемшир получил необходимое финансирование. Специалисты планируют завершить подготовку к заселению животных к 2027 году.",
-  "summary": "The Nottinghamshire Wildlife Trust says the project is moving forward thanks to crucial funding.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0af5/live/b2c33940-fad6-11f1-9a3b-5d1eca5dc5f4.png",
-  "link": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Наука",
-  "lang": "en",
-  "category": "природа",
-  "score": 7.0,
-  "fingerprint": "89673f320f1ccc87",
-  "roots": [
-   "бобр",
-   "верн",
-   "дики",
-   "нотт",
-   "план"
-  ],
-  "queued_at": "2027-01-01T07:31:36+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/us/a-flamingo-flew-out-of-a-kansas-zoo-on-a-stormy-night-in-2005-before-its-wings-were-clipped-nearly-17-years-later-a-leg-band-showed-it-was-still-alive-on-the-texas-coast/articleshow/137190302.cms",
   "title": "Flamingo escapes Kansas zoo, resurfaces alive on Texas coast 17 years later",
   "title_ru": "Сбежавший 17 лет назад фламинго нашелся в Техасе",
@@ -1062,7 +1037,8 @@
   ],
   "queued_at": "2027-01-01T17:01:40+00:00",
   "joy": 7,
-  "edition": 2
+  "edition": 2,
+  "checked": true
  },
  {
   "id": "https://www.aljazeera.com/?t=1798820997",
@@ -1085,7 +1061,8 @@
   ],
   "queued_at": "2027-01-01T17:01:40+00:00",
   "joy": 7,
-  "edition": 2
+  "edition": 2,
+  "checked": true
  },
  {
   "id": "https://naked-science.ru/?p=1238131",
@@ -1108,6 +1085,55 @@
   ],
   "queued_at": "2027-01-01T17:01:40+00:00",
   "joy": 8,
+  "edition": 2,
+  "checked": true
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/city/chandigarh/punjabs-19-year-old-builds-rs-70-lakh-debt-free-dairy-empire-with-30-murrah-buffaloes-earns-rs-1-lakh-monthly-and-eyes-extra-income-from-cow-dung-cakes-inspiring-youngsters-to-choose-entrepreneurship-over-migration-abroad/articleshow/137229544.cms",
+  "title": "Punjab's 19-year-old builds Rs 70 lakh dairy empire, inspires youth to stay back",
+  "title_ru": "19-летний студент построил молочную империю",
+  "post": "Девятнадцатилетний студент из Индии построил успешную молочную ферму, начав всего с трех буйволов. Сейчас его хозяйство насчитывает 30 голов, а ежедневный удой составляет более центнера молока.",
+  "summary": "Komalpreet Singh Sandhu is building a dairy business in Malerkotla while attending college. The 19-year-old began in 2023 with three buffaloes, after persuading his father to leave dog breeding. Reinvested profits grew the herd to 30 Murrah buffaloes, producing about 1.25 quintals of milk daily. Direct sales generate roughly Rs 1 lakh in monthly net income, and his online farm tours encourage local youth.",
+  "image": "https://static.toiimg.com/photo/msid-137229726,imgsize-139833.cms",
+  "link": "https://timesofindia.indiatimes.com/city/chandigarh/punjabs-19-year-old-builds-rs-70-lakh-debt-free-dairy-empire-with-30-murrah-buffaloes-earns-rs-1-lakh-monthly-and-eyes-extra-income-from-cow-dung-cakes-inspiring-youngsters-to-choose-entrepreneurship-over-migration-abroad/articleshow/137229544.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "общество",
+  "score": 8.0,
+  "fingerprint": "06e275114e42b19e",
+  "roots": [
+   "импе",
+   "летн",
+   "моло",
+   "пост",
+   "студ"
+  ],
+  "queued_at": "2027-01-01T17:31:29+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28471151",
+  "title": "В Челябинске поймали дикую рысь",
+  "title_ru": "В Челябинске поймали дикую рысь",
+  "post": "Пойманное в городе животное было передано в фонд зоозащиты.",
+  "summary": "Животное доставили в фонд зоозащиты",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28471151",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "животные",
+  "score": 7.0,
+  "fingerprint": "41f3e95feee90663",
+  "roots": [
+   "дику",
+   "пойм",
+   "челя"
+  ],
+  "queued_at": "2027-01-01T17:31:29+00:00",
+  "checked": true,
+  "joy": 7,
   "edition": 2
  }
 ]
