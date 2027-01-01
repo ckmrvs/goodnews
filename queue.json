@@ -52,32 +52,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.abc.net.au/news/2026-12-30/offshore-oil-infrastructure-fish-ecology-findings/107372066",
-  "title": "Sharks make oil rigs home, complicating infrastructure removal plans",
-  "title_ru": "Акулы начали использовать нефтяные платформы как убежище",
-  "post": "Исследователи обнаружили, что морские обитатели, включая акул, начали использовать нефтяные платформы как безопасные места для размножения. Это меняет подход к демонтажу старых конструкций в океане.",
-  "summary": "Scientists find evidence that offshore energy infrastructure could be providing important habitat for breeding and safety for marine life.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/2437f423edeb33f4cf7fc034283d5efa?impolicy=wcms_crop_resize&cropH=986&cropW=1754&xPos=165&yPos=0&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2026-12-30/offshore-oil-infrastructure-fish-ecology-findings/107372066",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "животные",
-  "score": 7.0,
-  "fingerprint": "fa2a25a4a9f7b5c5",
-  "roots": [
-   "акул",
-   "испо",
-   "нача",
-   "нефт",
-   "плат",
-   "убеж"
-  ],
-  "queued_at": "2026-12-29T21:31:34+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/obschestvo/28466123",
   "title": "ТАСС: Абхазия прислала для детей из Дудинки партию мандаринов",
   "title_ru": "Абхазия отправила партию мандаринов для детей из Дудинки",
