@@ -919,30 +919,6 @@
   "edition": 2
  },
  {
-  "id": "733bff08aa7aa13d2ed4fafcff8fcd1b",
-  "title": "Настольные игры — это не просто развлечение: ученые раскрыли неожиданные эффекты",
-  "title_ru": "Ученые доказали пользу настольных игр для психического здоровья",
-  "post": "Исследователи из Университета Плимута выяснили, что настольные и ролевые игры значительно улучшают эмоциональное состояние. Такие занятия помогают людям с разными особенностями находить общий язык и развивать навыки общения в комфортной среде.",
-  "summary": "Настольные и ролевые игры давно вышли за рамки «развлечения для гиков» — и наука это подтверждает. Новый обзор специалистов Университета Плимута показал, что настольные и ролевые игры заметно усиливают чувство благополучия, помогают вовлекать в общение людей с разными особенностями и эффективно поддерживают обучение. Авторы работы подчеркивают: сильнее всего доказана их способность повышать вовлеченность. Особый интерес ученых был связан с тем, как игры помогают людям с аутистическими чертами, однако выводы оказались шире: настольные игры дают социальные и эмоциональные бонусы практически всем. Нынешний «золотой век» настолок подтверждают и цифры: мировой рынок настольных игр и карт в 2025 году оценивался почти в 20 млрд долларов и, по прогнозам, вырастет до 32 млрд к 2030‑му. И это при бурном росте цифровых развлечений, которые, как думали раньше, «похоронят» культуру настолок. Частично всплеск интереса к настольным играм связан с пандемией COVID‑19: исследования неоднократно показывали, что во время локдаунов настолки помогали снижать уровень стресса, скрашивать одиночество и тревожность. Но рост рынка продолжается и после снятия ограничений. Конечно, здесь играет свою роль популяризация «цифрового детокса», однако эффект настольных игр оказался куда глубже, чем просто возможность отдохнуть от смартфона.",
-  "image": "https://resizer.mail.ru/p/7c4ea057-b02f-5ccc-bf6f-a437a16965b8/AQAKBQ64-fZ3_NrhWiAVgEd94tVTz3RkTCrn1jabVk_veXHUP_eFHyXUoVCA4nF2K7qCdbSo8VxzXwnv9X8k6J8Dm1A.jpg",
-  "link": "https://hi-tech.mail.ru/news/148448-nastolnye-igry-eto-ne-prosto-razvlechenie-uchenye-raskryli-neozhidannye-effekty/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "наука",
-  "score": 8.0,
-  "fingerprint": "4d98fa36f0f00057",
-  "roots": [
-   "дока",
-   "здор",
-   "поль",
-   "псих"
-  ],
-  "queued_at": "2027-01-01T16:04:44+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "V2K9zGhq6mnt6axDveoMmQ",
   "title": "New Year's fireworks from space | Space photo of the day for Jan. 1, 2027",
   "title_ru": "Вид на новогодние салюты из космоса",
@@ -1219,6 +1195,32 @@
   "queued_at": "2027-01-01T19:01:38+00:00",
   "checked": true,
   "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/science/wildlife/scientists-released-a-natural-scent-into-australias-great-barrier-reef-and-filmed-a-wild-crown-of-thorns-starfish-moving-towards-it-a-first-step-towards-controlling-a-species-that-can-eat-10-sq-m-of-coral-a-year/articleshow/137187944.cms",
+  "title": "Scientists use natural scent to lure coral-eating starfish at Great Barrier Reef",
+  "title_ru": "Ученые научились приманивать вредных морских звезд запахом",
+  "post": "Ученые нашли способ борьбы с морскими звездами, которые уничтожают кораллы. Они использовали естественный запах, чтобы приманивать вредителей в безопасные ловушки, что поможет сохранить рифы.",
+  "summary": "At One Tree Island lagoon, researchers used a pump to release a spine-derived attractant into seawater near a wild crown-of-thorns starfish. Filming captured the animal moving toward the source, testing whether such signals can guide starfish in natural reef conditions. The result suggests lures could help divers find outbreak animals, though further trials must account for ocean currents before wider management use.",
+  "image": "https://static.toiimg.com/photo/msid-137188032,imgsize-251684.cms",
+  "link": "https://timesofindia.indiatimes.com/science/wildlife/scientists-released-a-natural-scent-into-australias-great-barrier-reef-and-filmed-a-wild-crown-of-thorns-starfish-moving-towards-it-a-first-step-towards-controlling-a-species-that-can-eat-10-sq-m-of-coral-a-year/articleshow/137187944.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "46b19c6e28074352",
+  "roots": [
+   "вред",
+   "запа",
+   "звез",
+   "морс",
+   "науч",
+   "прим"
+  ],
+  "queued_at": "2027-01-01T20:01:40+00:00",
+  "checked": true,
+  "joy": 8,
   "edition": 2
  }
 ]
