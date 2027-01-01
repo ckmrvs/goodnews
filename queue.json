@@ -1,31 +1,5 @@
 [
  {
-  "id": "553251bf70d3b23ff703963fd89e113b",
-  "title": "Подводная гора в Тихом океане оказалась в два раза выше Бурдж-Халифы",
-  "title_ru": "В Тихом океане нашли подводную гору выше Бурдж-Халифы",
-  "post": "Огромная подводная гора была обнаружена во время картографирования морского дна в Тихом океане. Она оказалась в два раза выше небоскреба Бурдж-Халифа и, по мнению исследователей, является давно потухшим вулканом.",
-  "summary": "В 2023 году во время картографирования морского дна ученые наткнулись на скрытую под водой гору в международных водах Тихого океана. Объект оказался конусообразным, очень высоким и, по предположению специалистов, связан с давно потухшим вулканом. В 2023 году исследователи океана составляли карту морского дна у побережья Гватемалы, когда случайно наткнулись на уникальную подводную гору. Главная ее особенность — высота . Находка в два раза выше Бурдж-Халифа. Для справки: этот сверхвысотный небоскреб в Дубае высотой 828 м считается самым высоким зданием в мире. Точная высота подводной горы — 1600 м. У нее конусообразный вид. Ученые предполагают, что она образовалась в результате извержения давно потухшего вулкана. «Подводная гора высотой более 1,5 км, которая до сих пор была скрыта под волнами, действительно подчеркивает, как много нам еще предстоит открыть», — поделился Джотика Вирмани, исполнительный директор Института океана Шмидта. Возвышающийся объект занимает площадь 14 кв. км. Он расположен в международных водах Тихого океана, в 156 км от вод Гватемалы. Специалисты обнаружили его с помощью многолучевого сонара, установленного на борту исследовательского судна. По спутниковым оценкам и данным NASA/NOAA существует более 100 000 неизученных подводных гор. Их будут исследовать постепенно в рамках масштабного картографирования морского дна Мирового океана. Цель этой миссии — создать полную карту дна Мирового океана к 2030 году.",
-  "image": "https://resizer.mail.ru/p/0ff05ca9-4fe0-58d9-9618-79ffa24ecb6e/AQAKIWm_YGepLPhNdYEEl2fug5VnLv4Cnwp-TkmvSnN0VYvU3ixunq0080CXAR8299bBrZuU8VYJ_sv1GVpt8K8Kf9Q.jpg",
-  "link": "https://hi-tech.mail.ru/news/104308-pod-vodoj-nashli-udivitelnuyu-goru/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "природа",
-  "score": 8.0,
-  "fingerprint": "3d64281a1c7d1250",
-  "roots": [
-   "бурд",
-   "нашл",
-   "океа",
-   "подв",
-   "тихо",
-   "хали"
-  ],
-  "queued_at": "2026-12-29T21:31:34+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/obschestvo/28466123",
   "title": "ТАСС: Абхазия прислала для детей из Дудинки партию мандаринов",
   "title_ru": "Абхазия отправила партию мандаринов для детей из Дудинки",
@@ -1118,33 +1092,6 @@
   "edition": 2
  },
  {
-  "id": "news717835348",
-  "title": "Timing is everything in new cancer vaccine design",
-  "title_ru": "Новый метод создания вакцин поможет эффективнее бороться с раком",
-  "post": "Ученые разработали способ настройки иммунной системы для борьбы с раком с помощью наномедицины. Контроль скорости обработки компонентов вакцины иммунными клетками делает терапию значительно эффективнее.",
-  "summary": "When it comes to training the immune system to fight cancer, slow and steady might win the race. By harnessing structural nanomedicine, Northwestern University scientists discovered that controlling where and how quickly immune cells process vaccine ingredients can generate more powerful cancer-fighting T cells.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/cancer-vaccine-1.jpg",
-  "link": "https://medicalxpress.com/news/2026-12-cancer-vaccine.html",
-  "source": "Medical Xpress",
-  "lang": "en",
-  "category": "медицина",
-  "score": 9.0,
-  "fingerprint": "8c5b0cafe213e9c4",
-  "roots": [
-   "боро",
-   "вакц",
-   "мето",
-   "помо",
-   "рако",
-   "созд",
-   "эффе"
-  ],
-  "queued_at": "2027-01-01T19:01:38+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
   "id": "news717672743",
   "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
   "title_ru": "Бактерии могут управлять биологическими часами человека",
@@ -1294,6 +1241,31 @@
   "queued_at": "2027-01-01T21:04:31+00:00",
   "checked": true,
   "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://www.abc.net.au/news/2027-01-02/act-orchestra-program-connecting-generations-through-music/107526944",
+  "title": "Canberra orchestra program connecting generations through music",
+  "title_ru": "Оркестр в Канберре объединяет поколения через музыку",
+  "post": "Программа Канберрского симфонического оркестра помогает школьникам осваивать инструменты под руководством опытных наставников. Музыкальные встречи объединяют профессионалов и начинающих музыкантов, создавая пространство для обмена опытом и творческого общения.",
+  "summary": "The Canberra Symphony Orchestra's Future Pathways Program provides opportunities for students to develop their technical and performance skills, while being mentored by professional musicians.",
+  "image": "https://live-production.wcms.abc-cdn.net.au/941a4fef73808dcccc8a4d622682bb41?impolicy=wcms_crop_resize&cropH=2384&cropW=4238&xPos=104&yPos=0&width=862&height=485",
+  "link": "https://www.abc.net.au/news/2027-01-02/act-orchestra-program-connecting-generations-through-music/107526944",
+  "source": "ABC Australia",
+  "lang": "en",
+  "category": "культура",
+  "score": 8.0,
+  "fingerprint": "302b8d6b987b3d9c",
+  "roots": [
+   "канб",
+   "музы",
+   "объе",
+   "орке",
+   "поко"
+  ],
+  "queued_at": "2027-01-01T21:34:21+00:00",
+  "checked": true,
+  "joy": 8,
   "edition": 2
  }
 ]
