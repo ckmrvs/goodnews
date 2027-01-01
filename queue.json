@@ -889,31 +889,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=245653",
-  "title": "Teaching Himself, Passionate Teen Leads Effort to Repair Town’s 136-year-old Church Organ",
-  "title_ru": "Подросток восстановил старинный церковный орган",
-  "post": "Шестнадцатилетний Доминик Боте самостоятельно изучил устройство старинного органа 1890 года постройки. На восстановление инструмента у подростка ушло много времени, но теперь прихожане церкви в Теннесси снова могут слушать живую музыку во время служб.",
-  "summary": "A 16-year-old student has helped bring a 136-year-old church organ back to life, restoring music to a Tennessee congregation that had gone years without hearing it during services. Dominic Botea wasn’t pawing around in guts of Bell Buckle United Methodist Church’s broken organ because he was hired to fix it, but rather because he had […] The post Teaching Himself, Passionate Teen Leads Effort to Repair Town’s 136-year-old Church Organ appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "культура",
-  "score": 9.0,
-  "fingerprint": "59007f581d9b695b",
-  "roots": [
-   "восс",
-   "орга",
-   "подр",
-   "стар",
-   "церк"
-  ],
-  "queued_at": "2027-01-01T14:31:44+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
   "id": "news717244883",
   "title": "Early farmers in Spain baked stone to make blades 7,400 years ago",
   "title_ru": "Древние фермеры в Испании обжигали камни для создания инструментов",
@@ -938,6 +913,81 @@
   "queued_at": "2027-01-01T15:01:44+00:00",
   "checked": true,
   "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261218221248.htm",
+  "title": "A natural compound in green tea may help build muscle and fight fat",
+  "title_ru": "Зеленый чай может помочь в борьбе с лишним весом",
+  "post": "Ученые обнаружили в зеленом чае соединение, которое помогает регулировать метаболизм и аппетит. Исследования на животных показали, что это вещество может способствовать росту мышечной массы и контролю уровня сахара в крови.",
+  "summary": "Scientists have discovered that a powerful compound in green tea may activate a hidden gut-brain signaling pathway that regulates metabolism, appetite, and muscle growth. Animal experiments suggest this mechanism could help control blood sugar, limit weight gain, and even mimic certain benefits of exercise.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261218221248.htm",
+  "source": "Science Daily Здоровье",
+  "lang": "en",
+  "category": "медицина",
+  "score": 7.0,
+  "fingerprint": "a26fe8a97b83ad93",
+  "roots": [
+   "борь",
+   "весо",
+   "зеле",
+   "лишн",
+   "помо"
+  ],
+  "queued_at": "2027-01-01T15:31:24+00:00",
+  "checked": true,
+  "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261215075928.htm",
+  "title": "Avoiding these three risk factors could mean living 13 more years without dementia",
+  "title_ru": "Три привычки помогут отсрочить развитие деменции на 13 лет",
+  "post": "Контроль артериального давления, отказ от курения и профилактика диабета в среднем возрасте могут продлить жизнь без деменции почти на 13 лет. Ученые подчеркивают, что забота о сердечно-сосудистой системе критически важна для долголетия.",
+  "summary": "People who avoided three major risk factors in midlife (high blood pressure, diabetes, and smoking) lived nearly 13 years longer without dementia than those with all three. The findings suggest that protecting cardiovascular health could be an important strategy for extending the number of years people live with their memory and thinking abilities intact.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261215075928.htm",
+  "source": "Science Daily Здоровье",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "dcceb82bad1d7131",
+  "roots": [
+   "деме",
+   "отср",
+   "помо",
+   "прив",
+   "разв"
+  ],
+  "queued_at": "2027-01-01T15:31:24+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
+  "title": "CERN may have just uncovered the hidden structure of empty space",
+  "title_ru": "Ученые CERN нашли доказательства теории 50-летней давности",
+  "post": "На Большом адронном коллайдере нашли следы загадочного явления, предсказанного физиками еще 50 лет назад. Это открытие может пролить свет на скрытую структуру пустого пространства и фундаментальные законы Вселенной.",
+  "summary": "Scientists at CERN’s Large Hadron Collider may have uncovered the first evidence of a mysterious phenomenon predicted by physicists nearly 50 years ago. Researchers analyzing proton collisions discovered an unexpected surplus of events in which particles scattered remarkably evenly in all directions, a potential signature of elusive processes known as QCD instantons. If confirmed, the discovery would demonstrate that seemingly empty space possesses a complex underlying structure capable of influencing particle collisions.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
+  "source": "Science Daily",
+  "lang": "en",
+  "category": "наука",
+  "score": 8.0,
+  "fingerprint": "da66a577f80ff2af",
+  "roots": [
+   "давн",
+   "дока",
+   "летн",
+   "нашл",
+   "теор"
+  ],
+  "queued_at": "2027-01-01T15:31:24+00:00",
+  "checked": true,
+  "joy": 8,
   "edition": 2
  }
 ]
