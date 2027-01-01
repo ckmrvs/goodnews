@@ -1,30 +1,5 @@
 [
  {
-  "id": "https://timesofindia.indiatimes.com/science/wildlife/a-young-green-turtle-found-floating-off-the-florida-keys-in-june-could-not-dive-and-had-tumors-blocking-his-sight-six-months-of-treatment-later-he-returned-to-the-ocean-as-children-cheered-from-the-beach/articleshow/137021515.cms",
-  "title": "Florida turtle rescued with tumors returns to ocean after six months of treatment",
-  "title_ru": "Во Флориде спасли и вернули в океан больную черепаху",
-  "post": "Черепаху по имени Чарли нашли в океане с опухолями, которые мешали ей видеть и нырять. После шести месяцев лечения и операции в специализированном госпитале животное полностью восстановилось и вернулось в естественную среду обитания.",
-  "summary": "After months of treatment, Charlie returned to the Atlantic at Key West on December 21. Tumours had damaged the turtle’s eyesight and prevented him from diving after rescuers found him offshore. Surgery and six months of rehabilitation at a hospital helped prepare Charlie for release, with staff closely tracking his recovery. Children and families watched him enter the water at Higgs Beach beside hospital leaders.",
-  "image": "https://static.toiimg.com/photo/msid-137021671,imgsize-195136.cms",
-  "link": "https://timesofindia.indiatimes.com/science/wildlife/a-young-green-turtle-found-floating-off-the-florida-keys-in-june-could-not-dive-and-had-tumors-blocking-his-sight-six-months-of-treatment-later-he-returned-to-the-ocean-as-children-cheered-from-the-beach/articleshow/137021515.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "животные",
-  "score": 10.0,
-  "fingerprint": "0531c0e73c55115e",
-  "roots": [
-   "боль",
-   "верн",
-   "океа",
-   "спас",
-   "флор"
-  ],
-  "queued_at": "2026-12-29T03:16:21+00:00",
-  "checked": true,
-  "joy": 10,
-  "edition": 2
- },
- {
   "id": "34b61a622819b966cccff40366b9e557",
   "title": "«Лучший год в жизни»: Маск показал видео ловли Starship и Super Heavy",
   "title_ru": "Маск показал видео успешной ловли ступеней Starship",
@@ -732,30 +707,6 @@
   "queued_at": "2026-12-31T15:01:50+00:00",
   "checked": true,
   "joy": 8,
-  "edition": 2
- },
- {
-  "id": "338dfa34-052b-11f2-aa88-896508f2d386",
-  "title": "Senegalese flavours bring a twist to year-end sweets",
-  "title_ru": "Сенегальские вкусы в праздничных сладостях",
-  "post": "Молодой кондитер решил добавить африканские нотки в традиционные праздничные сладости. В рецептах шоколадных десертов теперь используются орехи кешью, сок баобаба и гибискус, что придает привычным угощениям необычный вкус.",
-  "summary": "What if this year's festive treats came with a taste of Senegal? Bouye, bissap and cashew nuts are finding their way into the season's sweet treats, bringing a distinctive West African flavour to the festive table. An aspiring young pastry chef is putting a local twist on traditional Christmas chocolates and biscuits, incorporating ingredients sourced from Senegal. Her homemade, artisanal creations are attracting growing interest. FRANCE 24's Aminatou Diallo reports.",
-  "image": "https://s.france24.com/media/display/2e987090-052b-11f2-9b89-c96e65c7c051/w:1024/p:16x9/EN-20261230-215317-215450-CS.jpg",
-  "link": "https://www.france24.com/en/video/20261231-senegalese-flavours-bring-a-twist-to-year-end-sweets",
-  "source": "France 24",
-  "lang": "en",
-  "category": "культура",
-  "score": 7.0,
-  "fingerprint": "95fa15d190b00baa",
-  "roots": [
-   "вкус",
-   "праз",
-   "сене",
-   "слад"
-  ],
-  "queued_at": "2026-12-31T15:31:38+00:00",
-  "checked": true,
-  "joy": 7,
   "edition": 2
  },
  {
