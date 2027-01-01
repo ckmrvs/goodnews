@@ -1065,55 +1065,6 @@
   "checked": true
  },
  {
-  "id": "https://naked-science.ru/?p=1238131",
-  "title": "В NASA показали, как изменится вид Луны с Земли за 2027 год",
-  "title_ru": "NASA показало изменение вида Луны с Земли за целый год",
-  "post": "Видео длится меньше пяти минут и наглядно показывает все изменения лунного диска и его легкое покачивание в течение года.",
-  "summary": "В NASA уместили все фазы Луны за 2027 год в четыре минуты и 52 секунды. Если сравнить два полнолуния с разницей в полгода, окажется, что в январе лунный диск в поперечнике на 13,5 процента больше, чем в июле. А если следить за темными пятнами у края диска, можно заметить, как Луна покачивается.",
-  "image": "https://naked-science.ru/wp-content/uploads/2027/01/moon-libration-2027.jpg",
-  "link": "https://naked-science.ru/article/video/moon-2027",
-  "source": "Naked Science",
-  "lang": "ru",
-  "category": "космос",
-  "score": 8.0,
-  "fingerprint": "2fb964a950b590da",
-  "roots": [
-   "земл",
-   "изме",
-   "пока",
-   "целы"
-  ],
-  "queued_at": "2027-01-01T17:01:40+00:00",
-  "joy": 8,
-  "edition": 2,
-  "checked": true
- },
- {
-  "id": "https://timesofindia.indiatimes.com/city/chandigarh/punjabs-19-year-old-builds-rs-70-lakh-debt-free-dairy-empire-with-30-murrah-buffaloes-earns-rs-1-lakh-monthly-and-eyes-extra-income-from-cow-dung-cakes-inspiring-youngsters-to-choose-entrepreneurship-over-migration-abroad/articleshow/137229544.cms",
-  "title": "Punjab's 19-year-old builds Rs 70 lakh dairy empire, inspires youth to stay back",
-  "title_ru": "19-летний студент построил молочную империю",
-  "post": "Девятнадцатилетний студент из Индии построил успешную молочную ферму, начав всего с трех буйволов. Сейчас его хозяйство насчитывает 30 голов, а ежедневный удой составляет более центнера молока.",
-  "summary": "Komalpreet Singh Sandhu is building a dairy business in Malerkotla while attending college. The 19-year-old began in 2023 with three buffaloes, after persuading his father to leave dog breeding. Reinvested profits grew the herd to 30 Murrah buffaloes, producing about 1.25 quintals of milk daily. Direct sales generate roughly Rs 1 lakh in monthly net income, and his online farm tours encourage local youth.",
-  "image": "https://static.toiimg.com/photo/msid-137229726,imgsize-139833.cms",
-  "link": "https://timesofindia.indiatimes.com/city/chandigarh/punjabs-19-year-old-builds-rs-70-lakh-debt-free-dairy-empire-with-30-murrah-buffaloes-earns-rs-1-lakh-monthly-and-eyes-extra-income-from-cow-dung-cakes-inspiring-youngsters-to-choose-entrepreneurship-over-migration-abroad/articleshow/137229544.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 8.0,
-  "fingerprint": "06e275114e42b19e",
-  "roots": [
-   "импе",
-   "летн",
-   "моло",
-   "пост",
-   "студ"
-  ],
-  "queued_at": "2027-01-01T17:31:29+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/obschestvo/28471151",
   "title": "В Челябинске поймали дикую рысь",
   "title_ru": "В Челябинске поймали дикую рысь",
@@ -1134,6 +1085,58 @@
   "queued_at": "2027-01-01T17:31:29+00:00",
   "checked": true,
   "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245542",
+  "title": "Evanescence Raises More Than $500,000 for Charity with its 2026 Tour",
+  "title_ru": "Группа Evanescence собрала полмиллиона долларов на благотворительность",
+  "post": "Группа Evanescence и их поклонники собрали более 500 тысяч долларов во время тура 2026 года. Все средства от продажи билетов направлены на помощь людям, столкнувшимся с тяжелыми заболеваниями и гуманитарными кризисами.",
+  "summary": "Evanescence and its fans raised more than $500,000 on tour in 2026, with a donation from every concert ticket going to people dealing with serious illness and humanitarian emergencies. The Grammy-winning rock band, led by singer Amy Lee, announced the total and thanked its fans on X. “We are so beyond grateful that so many […] The post Evanescence Raises More Than $500,000 for Charity with its 2026 Tour appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/evanescence-raises-500000-charity-2026-tour/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "добрые дела",
+  "score": 9.0,
+  "fingerprint": "c270b15f83756437",
+  "roots": [
+   "evan",
+   "благ",
+   "груп",
+   "долл",
+   "полм",
+   "собр"
+  ],
+  "queued_at": "2027-01-01T18:01:34+00:00",
+  "checked": true,
+  "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/an-indian-origin-womans-parents-arrived-in-the-us-with-300-and-a-suitcase-their-daughter-jenifer-rajkumar-has-now-secured-6-million-for-12-public-schools-in-queens-before-leaving-the-new-york-state-assembly/articleshow/137230502.cms",
+  "title": "Indian-origin woman's parents came to US with $300; she secures $6m for NY schools",
+  "title_ru": "Американка привлекла 6 миллионов долларов на развитие школ в Нью-Йорке",
+  "post": "Средства помогут улучшить условия обучения для тысяч местных учеников. Успеха добилась уроженка Индии, чьи родители иммигрировали в США, имея при себе лишь 300 долларов.",
+  "summary": "",
+  "image": "https://static.toiimg.com/photo/msid-137230803,imgsize-132329.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/an-indian-origin-womans-parents-arrived-in-the-us-with-300-and-a-suitcase-their-daughter-jenifer-rajkumar-has-now-secured-6-million-for-12-public-schools-in-queens-before-leaving-the-new-york-state-assembly/articleshow/137230502.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "дети",
+  "score": 9.0,
+  "fingerprint": "aae40e31a4bfbc9c",
+  "roots": [
+   "амер",
+   "долл",
+   "йорк",
+   "милл",
+   "прив",
+   "разв"
+  ],
+  "queued_at": "2027-01-01T18:01:34+00:00",
+  "checked": true,
+  "joy": 9,
   "edition": 2
  }
 ]
