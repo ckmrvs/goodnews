@@ -920,32 +920,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
-  "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
-  "title_ru": "Ученые нашли способ выявлять клетки, отвечающие за старение",
-  "post": "Ученые нашли редкие молекулы ДНК, способные выявлять «клетки-зомби», которые накапливаются в организме с возрастом и провоцируют развитие болезней. Это открытие может стать основой для создания новых методов терапии, направленных на борьбу с возрастными изменениями.",
-  "summary": "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases. The breakthrough in mouse cells could pave the way for therapies that selectively target these problematic cells in humans.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "d4bea3c9a6d3fca8",
-  "roots": [
-   "выяв",
-   "клет",
-   "нашл",
-   "отве",
-   "спос",
-   "стар"
-  ],
-  "queued_at": "2026-12-31T18:31:49+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "a26bc81227d43f903fd96c09f1c79ec8",
   "title": "Как астрономы измерили расстояние до самой далекой «красной точки»",
   "title_ru": "Астрономы определили возраст далекого объекта CW-LRD-z10",
