@@ -924,33 +924,6 @@
   "edition": 2
  },
  {
-  "id": "http://www.africanews.com/2027/01/02/medical-drones-aim-to-speed-up-healthcare-in-ugandas-lake-victoria-islands/",
-  "title": "Medical drones aim to speed up healthcare in Uganda’s lake Victoria islands",
-  "title_ru": "Медицинские дроны ускоряют помощь жителям островов в Уганде",
-  "post": "Дроны доставляют медикаменты и лабораторные пробы на острова озера Виктория. Это позволяет врачам быстрее ставить диагнозы и начинать лечение пациентов, живущих в отдаленных районах Уганды.",
-  "summary": "Medical drones are bringing new hope to Uganda’s remote island communities, cutting delays in transporting laboratory samples and essential medical supplies.",
-  "image": "http://images.euronews.com/articles/stories/10/05/54/88/640x360_cmsv2_59957714-e70a-5959-a1e1-cb718bfc0720-10055488.jpg?1798873378",
-  "link": "http://www.africanews.com/2027/01/02/medical-drones-aim-to-speed-up-healthcare-in-ugandas-lake-victoria-islands/",
-  "source": "Africanews",
-  "lang": "en",
-  "category": "технологии",
-  "score": 8.0,
-  "fingerprint": "041a22d846864236",
-  "roots": [
-   "дрон",
-   "жите",
-   "меди",
-   "остр",
-   "помо",
-   "уган",
-   "уско"
-  ],
-  "queued_at": "2027-01-02T08:31:27+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "699b756a01fbf7c4ca32da3b2fba9c96",
   "title": "Елка лечит тромбоз: из сибирской ели сделали препарат для разжижения крови",
   "title_ru": "Ученые создали лекарство от тромбов на основе сибирской ели",
@@ -997,6 +970,31 @@
    "точн"
   ],
   "queued_at": "2027-01-02T09:31:47+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://www.bbc.co.uk/sport/tennis/articles/cm4ggd1pexdno#4",
+  "title": "No players, no money and four months to form a GB team",
+  "title_ru": "Как энтузиасты создали сборную Великобритании по паделу",
+  "post": "Двое испанцев и почти 80-летний британец смогли собрать команду Великобритании для участия в чемпионате мира по паделу. Несмотря на отсутствие финансирования и игроков, они подготовились всего за четыре месяца и представили страну на международном уровне.",
+  "summary": "How two Spaniards and a nearly 80-year-old Briton took Great Britain to the padel World Championships when hardly anyone knew what the sport was.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29ed/live/dfb44250-febe-11f1-b629-6b90790b66f4.jpg",
+  "link": "https://www.bbc.co.uk/sport/tennis/articles/cm4ggd1pexdno?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "lang": "en",
+  "category": "спорт",
+  "score": 8.0,
+  "fingerprint": "920f6c1d25dcaee8",
+  "roots": [
+   "вели",
+   "паде",
+   "сбор",
+   "созд",
+   "энту"
+  ],
+  "queued_at": "2027-01-02T10:31:23+00:00",
   "checked": true,
   "joy": 8,
   "edition": 2
