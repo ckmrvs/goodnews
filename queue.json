@@ -768,32 +768,6 @@
   "edition": 2
  },
  {
-  "id": "news717672743",
-  "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
-  "title_ru": "Бактерии могут управлять биологическими часами человека",
-  "post": "Исследователи обнаружили, что на наши внутренние часы влияют не только свет и темнота, но и бактерии в организме. Оказалось, что компоненты микрофлоры способны напрямую воздействовать на циркадные ритмы человека.",
-  "summary": "New research at the University of California, Santa Cruz, reveals that—along with light, darkness and time of day—common bacteria can control our biological clocks. The study, to be published on Jan. 1 in Science Advances, reports that soluble bacterial components directly alter circadian rhythms, shifting the internal timing of mammalian cells by hours.",
-  "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/embargoed-common-bacte.jpg",
-  "link": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "category": "наука",
-  "score": 7.0,
-  "fingerprint": "876e6a199c8216d9",
-  "roots": [
-   "бакт",
-   "биол",
-   "могу",
-   "упра",
-   "часа",
-   "чело"
-  ],
-  "queued_at": "2027-01-01T19:01:38+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://www.abc.net.au/news/2027-01-02/family-donates-ultrasound-to-adelaide-wildlife-clinic/107546902",
   "title": "Donated ultrasound a family legacy in action for Adelaide wildlife",
   "title_ru": "Подаренный УЗИ-аппарат помогает спасать коал в Австралии",
