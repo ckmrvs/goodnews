@@ -431,31 +431,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.abc.net.au/news/2027-01-02/exotic-macaw-is-mums-best-friend-and-reason-to-leave-house/107473114",
-  "title": "Exotic macaw becomes caregiving mum's friend and avenue to step outside",
-  "title_ru": "Попугай помог женщине справиться с изоляцией",
-  "post": "Шармейн Хондоу долгое время не могла выходить из дома из-за тяжелых обязанностей по уходу за близкими. Верным спутником и поддержкой для нее стал экзотический попугай, с которым она теперь чаще выбирается на прогулки и возвращается к активной жизни.",
-  "summary": "With her companion animal on her shoulder, Sharmaine Hondow dares to step outside her home and caring responsibilities to explore life again.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/c59245144cbc237cdb7ae09177b69a13?impolicy=wcms_crop_resize&cropH=1152&cropW=2048&xPos=0&yPos=112&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2027-01-02/exotic-macaw-is-mums-best-friend-and-reason-to-leave-house/107473114",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "животные",
-  "score": 8.0,
-  "fingerprint": "65fbab1522f102ab",
-  "roots": [
-   "женщ",
-   "изол",
-   "помо",
-   "попу",
-   "спра"
-  ],
-  "queued_at": "2027-01-01T21:04:31+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "672a5b8b829ef2bbd75d86bcd10b49f7",
   "title": "Новый объектив сам меняет форму линзы для фокусировки",
   "title_ru": "Инженеры создали объектив с меняющей форму линзой",
@@ -630,31 +605,6 @@
   "queued_at": "2027-01-02T02:01:38+00:00",
   "checked": true,
   "joy": 8,
-  "edition": 2
- },
- {
-  "id": "https://timesofindia.indiatimes.com/world/us/wildlife-workers-in-massachusetts-are-caring-for-76-small-arctic-seabirds-that-normally-spend-winter-at-sea-the-latest-noreaster-brought-them-ashore-and-left-two-rescue-centres-with-nearly-twice-their-usual-intake/articleshow/137203961.cms",
-  "title": "Massachusetts centres rescue 76 Arctic seabirds driven ashore by nor'easter",
-  "title_ru": "В Массачусетсе спасли более сотни морских птиц",
-  "post": "Более сотни морских птиц, сбившихся с пути из-за шторма, получили помощь в центрах дикой природы Новой Англии. Специалисты следят за состоянием их оперения и кормят подопечных, чтобы подготовить их к возвращению в естественную среду обитания.",
-  "summary": "A nor’easter pushed dovekies onto Massachusetts shores, prompting wildlife centres to care for the displaced birds. New England Wildlife Centers received 76, and Wild Care in Eastham took in 32. Blown inland, the seabirds struggled to feed in freshwater. Veterinarians checked their waterproofing, swimming, diving and feeding before release to the ocean. Experts asked residents to call centres, not return birds directly to water.",
-  "image": "https://static.toiimg.com/photo/msid-137204074,imgsize-89014.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/wildlife-workers-in-massachusetts-are-caring-for-76-small-arctic-seabirds-that-normally-spend-winter-at-sea-the-latest-noreaster-brought-them-ashore-and-left-two-rescue-centres-with-nearly-twice-their-usual-intake/articleshow/137203961.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "животные",
-  "score": 9.0,
-  "fingerprint": "420ec1afdd4ac8d0",
-  "roots": [
-   "боле",
-   "масс",
-   "морс",
-   "сотн",
-   "спас"
-  ],
-  "queued_at": "2027-01-02T05:01:32+00:00",
-  "checked": true,
-  "joy": 9,
   "edition": 2
  },
  {
@@ -936,6 +886,32 @@
   "queued_at": "2027-01-02T12:31:29+00:00",
   "checked": true,
   "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/two-atlanta-men-thought-they-could-shovel-snow-off-warplanes-abandoned-in-greenland-in-1942-and-fly-them-home-the-one-that-was-saved-lay-268-feet-down-in-the-ice-came-up-in-pieces-in-1992-and-flew-again-this-may/articleshow/137197691.cms",
+  "title": "WWII plane buried under 268 feet of Greenland ice flies again decades later",
+  "title_ru": "Истребитель P-38, пролежавший 50 лет подо льдом Гренландии, снова поднялся в небо",
+  "post": "Двое бизнесменов из Атланты искали самолет 12 лет. В 1992 году машину подняли с глубины 82 метров, восстановили на 80% из оригинальных деталей и подняли в воздух 2 мая 2026 года.",
+  "summary": "Two Atlanta businessmen began searching for World War II aircraft abandoned in Greenland in 1942, expecting to clear the snow and fly them home. Their search lasted 12 years. One P-38 fighter, Glacier Girl, was recovered from 268 feet beneath the ice in 1992, restored using about 80% of its original parts and flew again on May 2, 2026.",
+  "image": "https://static.toiimg.com/photo/msid-137198270,imgsize-26448.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/two-atlanta-men-thought-they-could-shovel-snow-off-warplanes-abandoned-in-greenland-in-1942-and-fly-them-home-the-one-that-was-saved-lay-268-feet-down-in-the-ice-came-up-in-pieces-in-1992-and-flew-again-this-may/articleshow/137197691.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "история",
+  "score": 9.0,
+  "fingerprint": "c037f4569d591967",
+  "roots": [
+   "грен",
+   "истр",
+   "льдо",
+   "подн",
+   "прол",
+   "снов"
+  ],
+  "queued_at": "2027-01-02T13:01:33+00:00",
+  "checked": true,
+  "joy": 9,
   "edition": 2
  }
 ]
