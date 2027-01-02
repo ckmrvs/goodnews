@@ -509,32 +509,6 @@
   "checked": true
  },
  {
-  "id": "https://www.abc.net.au/news/2027-01-02/georgian-folk-musics-unlikely-home-at-footscray-hotel/107497052",
-  "title": "At a gritty Melbourne pub, Georgian folk music has found an unlikely home",
-  "title_ru": "В австралийском пабе нашли приют грузинские народные песни",
-  "post": "В обычном пабе Мельбурна каждую неделю собираются местные жители, чтобы исполнять грузинскую народную музыку. Использование иностранных ритмов и гармоний помогает людям отвлечься от повседневной суеты и найти отдушину в творчестве.",
-  "summary": "The sounds of Europe emanate from a working class Australian pub every Tuesday, as locals use foreign rhythms and harmony to escape the chaos of daily life.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/f878e8382bf26bb401ecee6df02ea4a6?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=308&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2027-01-02/georgian-folk-musics-unlikely-home-at-footscray-hotel/107497052",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "культура",
-  "score": 8.0,
-  "fingerprint": "33859046cb8538b6",
-  "roots": [
-   "авст",
-   "груз",
-   "наро",
-   "нашл",
-   "песн",
-   "прию"
-  ],
-  "queued_at": "2027-01-01T18:34:20+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "84df46405e7351d8b94a3db6689f3a47",
   "title": "В 1999 году солнечный ветер исчез на один день: ученые нашли причину этого феномена",
   "title_ru": "Ученые выяснили, почему в 1999 году на день исчез солнечный ветер",
@@ -1020,6 +994,31 @@
    "рисо"
   ],
   "queued_at": "2027-01-02T07:01:35+00:00",
+  "checked": true,
+  "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o#1",
+  "title": "Four new year wildlife walks in Lincolnshire",
+  "title_ru": "Четыре новых маршрута для зимних прогулок в Линкольншире",
+  "post": "Жители и гости региона могут понаблюдать за дикой природой на лесных тропах и прибрежных болотах.",
+  "summary": "From coastal marshes to woodland trails, there are plenty of opportunities to spot winter wildlife.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45a3/live/ae7b1c40-fedc-11f1-b462-6bbda1ac84cb.jpg",
+  "link": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Наука",
+  "lang": "en",
+  "category": "природа",
+  "score": 7.0,
+  "fingerprint": "ff7517de0603b7cc",
+  "roots": [
+   "зимн",
+   "линк",
+   "марш",
+   "прог",
+   "четы"
+  ],
+  "queued_at": "2027-01-02T07:31:24+00:00",
   "checked": true,
   "joy": 7,
   "edition": 2
