@@ -972,28 +972,30 @@
   "edition": 2
  },
  {
-  "id": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o#1",
-  "title": "Four new year wildlife walks in Lincolnshire",
-  "title_ru": "Четыре новых маршрута для зимних прогулок в Линкольншире",
-  "post": "Жители и гости региона могут понаблюдать за дикой природой на лесных тропах и прибрежных болотах.",
-  "summary": "From coastal marshes to woodland trails, there are plenty of opportunities to spot winter wildlife.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45a3/live/ae7b1c40-fedc-11f1-b462-6bbda1ac84cb.jpg",
-  "link": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Наука",
+  "id": "http://www.africanews.com/2027/01/02/medical-drones-aim-to-speed-up-healthcare-in-ugandas-lake-victoria-islands/",
+  "title": "Medical drones aim to speed up healthcare in Uganda’s lake Victoria islands",
+  "title_ru": "Медицинские дроны ускоряют помощь жителям островов в Уганде",
+  "post": "Дроны доставляют медикаменты и лабораторные пробы на острова озера Виктория. Это позволяет врачам быстрее ставить диагнозы и начинать лечение пациентов, живущих в отдаленных районах Уганды.",
+  "summary": "Medical drones are bringing new hope to Uganda’s remote island communities, cutting delays in transporting laboratory samples and essential medical supplies.",
+  "image": "http://images.euronews.com/articles/stories/10/05/54/88/640x360_cmsv2_59957714-e70a-5959-a1e1-cb718bfc0720-10055488.jpg?1798873378",
+  "link": "http://www.africanews.com/2027/01/02/medical-drones-aim-to-speed-up-healthcare-in-ugandas-lake-victoria-islands/",
+  "source": "Africanews",
   "lang": "en",
-  "category": "природа",
-  "score": 7.0,
-  "fingerprint": "ff7517de0603b7cc",
+  "category": "технологии",
+  "score": 8.0,
+  "fingerprint": "041a22d846864236",
   "roots": [
-   "зимн",
-   "линк",
-   "марш",
-   "прог",
-   "четы"
+   "дрон",
+   "жите",
+   "меди",
+   "остр",
+   "помо",
+   "уган",
+   "уско"
   ],
-  "queued_at": "2027-01-02T07:31:24+00:00",
+  "queued_at": "2027-01-02T08:31:27+00:00",
   "checked": true,
-  "joy": 7,
+  "joy": 8,
   "edition": 2
  }
 ]
