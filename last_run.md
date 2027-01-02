@@ -1,19 +1,14 @@
-# Последний запуск — 02.01.2027 11:31 МСК
+# Последний запуск — 02.01.2027 12:01 МСК
 
-- собрано свежих новостей: 694
-- отсеяно: уже видели — 571, стоп-слово — 4, дубль — 10
-- дошло до оценки: 109
-- модель: gemini-3.1-flash-lite, оценено 25
-- переписано неудачных текстов: 1 из 1
-- не прошло проверку настроения: 1
-  - Билл Гейтс рассказал о последнем разговоре со Стивом Джобсом (6) — основатели IT-гигантов сохранили взаимное уважение
-- добавлено в очередь: 2
+- собрано свежих новостей: 0
+- дошло до оценки: 0
+- модель: не вызывалась
+- добавлено в очередь: 0
 - опубликовано: 1, осталось в запасе: 39
 
 ## Что опубликовано
 
-- **Четыре новых маршрута для зимних прогулок в Линкольншире** (BBC Наука, природа) — категория «природа» — в предыдущих новостей не было
-- картинка: 1024×576
+- **Заснеженный Чикаго из космоса** (NASA, фото дня) — раз в день
 
 ## Запас по категориям
 
@@ -65,78 +60,46 @@
 
 </details>
 
-<details><summary>Что оценивалось в этот раз</summary>
-
-| Оценка | Новость | Источник | Вердикт |
-|---:|---|---|---|
-| 8 | Medical drones aim to speed up healthcare in Uganda’s lake Victoria islands | Africanews | Технологии помогают в медицине, спасая жизни в труднодоступных местах. |
-| 7 | Bill Gates recalls final conversation with Steve Jobs, his ‘fiercest competitor’ | Times of India | Интересная историческая деталь о великих людях. |
-| 5 | Число турпоездок россиян в Казахстан выросло за 11 месяцев 2026 года на 26,8% | ТАСС | Статистика туризма, нейтральная новость. |
-| 3 | Семин о том, кто пил больше – футболисты или хоккеисты: «Хоккеисты играют в холоде, о | Спортс.ру | Спортивные байки, не является новостью. |
-| 3 | January transfer window 2027: Targets, clubs, dates and more | Al Jazeera | Спортивная аналитика и трансферные слухи. |
-| 3 | Littler 'might not' play in 2027 Premier League | BBC Sport | Спортивные новости, не являются значимым событием. |
-| 3 | Профсоюз игроков НХЛ вступился за отстраненного Кучерова | Лента.ру | Спортивный скандал. |
-| 3 | Гонконг (ATP). Рублев, Хачанов, Бублик и Рууд начнут со второго круга, Сафиуллин встр | Спортс.ру | Спортивная сетка турнира. |
-| 3 | Now not the time for Shaw and Maguire contract talks - Pochettino | BBC Sport | Спортивные контракты. |
-| 3 | Самсонов об итогах 2026-го: «Возвращение на международную арену было очень ярким и пр | Спортс.ру | Спортивные итоги года. |
-| 3 | Sabalenka aims for ‘more control’ of emotions with Federer’s ex-coach | Al Jazeera | Спортивная подготовка. |
-| 3 | Patterson-White can handle decider - Atkinson | BBC Sport | Спортивные прогнозы. |
-| 3 | Адриатическая лига. «Борац Чачак» примет «Будучность», ФМП сыграет со «Слованом» | Спортс.ру | Спортивное расписание. |
-| 2 | The U.S. and Israel launch new joint strikes against Iran on Saturday | Africanews | Политика и военный конфликт. |
-| 2 | 🔴 Saudi Arabia, Bahrain, Iraq, Oman… Iran hits back after US-Israeli strikes. Follow  | France 24 | Политика и военный конфликт. |
-| 2 | With strikes on Cuba and Iran Trump looks past risks to his legacy | The Japan Times | Политика и военный конфликт. |
-| 2 | 'Kejriwal's corruption ended in Delhi, now he has gone to Punjab': Amit Shah | Times of India | Политика. |
-| 2 | India news: Modi calls for de-escalation amid renewed Iran war | Deutsche Welle | Политика и военный конфликт. |
-| 2 | В Москву из-за ситуации на Ближнем Востоке вернулись три рейса "Аэрофлота" | ТАСС | Последствия военного конфликта. |
-| 2 | Iraq and Lebanon: Is Iran’s regional influence at a turning point? | Al Jazeera | Политика и военный конфликт. |
-| 2 | Раскрыты детали атаки Ирана по американским объектам | Лента.ру | Военный конфликт. |
-| 2 | Ядерный регулятор Ирана уведомил МАГАТЭ об атаке на объект в Фордо | ТАСС | Военный конфликт. |
-| 2 | Появились подробности о договоренностях США и Израиля перед новыми ударами по Ирану | Лента.ру | Военный конфликт. |
-| 2 | Red Wings скорректирует расписание рейсов в Израиль | ТАСС | Последствия военного конфликта. |
-| 2 | US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian | Al Jazeera | Политика и военный конфликт. |
-
-</details>
-
 <details><summary>Источники за 7 дней</summary>
 
 | Источник | Свежих сейчас | Оценено | Годных | Опубликовано |
 |---|---:|---:|---:|---:|
-| Times of India | 46 | 994 | 199 | 12 |
-| ТАСС | 100 | 1221 | 127 | 31 |
-| Hi-Tech Mail | 0 | 335 | 85 | 31 |
-| BBC Sport | 33 | 739 | 45 | 10 |
-| ABC Australia | 25 | 329 | 35 | 26 |
-| Спортс.ру | 20 | 934 | 26 | 13 |
-| Good News Network | 5 | 31 | 25 | 24 |
-| Phys.org | 5 | 118 | 22 | 17 |
-| Medical Xpress | 4 | 56 | 20 | 15 |
-| Лента.ру | 200 | 961 | 17 | 12 |
-| Science Daily | 3 | 25 | 15 | 14 |
-| Mongabay | 27 | 61 | 15 | 9 |
-| BBC Наука | 16 | 43 | 14 | 12 |
-| Al Jazeera | 25 | 433 | 11 | 7 |
-| France 24 | 24 | 166 | 11 | 6 |
-| Science Daily Здоровье | 4 | 13 | 11 | 10 |
-| Africanews | 22 | 84 | 10 | 4 |
-| Naked Science | 4 | 29 | 9 | 11 |
-| My Modern Met | 10 | 25 | 8 | 7 |
-| BBC | 20 | 135 | 7 | 2 |
-| The Japan Times | 29 | 199 | 7 | 2 |
-| Space.com | 5 | 30 | 7 | 3 |
-| Smithsonian | 0 | 18 | 7 | 7 |
-| Deutsche Welle | 20 | 118 | 6 | 4 |
-| CBC | 12 | 45 | 4 | 0 |
-| The Verge | 6 | 38 | 2 | 2 |
-| Такие дела | 0 | 2 | 1 | 0 |
-| Reasons to be Cheerful | 2 | 4 | 1 | 1 |
-| NASA | 4 | 24 | 1 | 1 |
-| The Art Newspaper | 7 | 14 | 1 | 0 |
-| N+1 | 3 | 29 | 0 | 1 |
-| ESA | 2 | 8 | 0 | 0 |
-| Good News Network Земля | 3 | 0 | 0 | 0 |
-| Good News Network Животные | 3 | 0 | 0 | 0 |
-| Good News Network Дети | 1 | 0 | 0 | 0 |
-| Open Culture | 3 | 5 | 0 | 0 |
-| Colossal | 1 | 9 | 0 | 0 |
+| Times of India | — | 994 | 199 | 12 |
+| ТАСС | — | 1221 | 127 | 31 |
+| Hi-Tech Mail | — | 335 | 85 | 31 |
+| BBC Sport | — | 739 | 45 | 10 |
+| ABC Australia | — | 329 | 35 | 26 |
+| Спортс.ру | — | 934 | 26 | 13 |
+| Good News Network | — | 31 | 25 | 24 |
+| Phys.org | — | 118 | 22 | 17 |
+| Medical Xpress | — | 56 | 20 | 15 |
+| Лента.ру | — | 961 | 17 | 12 |
+| Science Daily | — | 25 | 15 | 14 |
+| Mongabay | — | 61 | 15 | 9 |
+| BBC Наука | — | 43 | 14 | 12 |
+| Al Jazeera | — | 433 | 11 | 7 |
+| France 24 | — | 166 | 11 | 6 |
+| Science Daily Здоровье | — | 13 | 11 | 10 |
+| Africanews | — | 84 | 10 | 4 |
+| Naked Science | — | 29 | 9 | 11 |
+| My Modern Met | — | 25 | 8 | 7 |
+| BBC | — | 135 | 7 | 2 |
+| The Japan Times | — | 199 | 7 | 2 |
+| Space.com | — | 30 | 7 | 3 |
+| Smithsonian | — | 18 | 7 | 7 |
+| Deutsche Welle | — | 118 | 6 | 4 |
+| CBC | — | 45 | 4 | 0 |
+| The Verge | — | 38 | 2 | 2 |
+| Такие дела | — | 2 | 1 | 0 |
+| Reasons to be Cheerful | — | 4 | 1 | 1 |
+| NASA | — | 24 | 1 | 1 |
+| The Art Newspaper | — | 14 | 1 | 0 |
+| N+1 | — | 29 | 0 | 1 |
+| ESA | — | 8 | 0 | 0 |
+| Good News Network Земля | — | 0 | 0 | 0 |
+| Good News Network Животные | — | 0 | 0 | 0 |
+| Good News Network Дети | — | 0 | 0 | 0 |
+| Open Culture | — | 5 | 0 | 0 |
+| Colossal | — | 9 | 0 | 0 |
 
 </details>

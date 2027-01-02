@@ -8756,16 +8756,6 @@
  ],
  "published": [
   {
-   "title": "Вышел первый трейлер экранизации The Legend of Zelda",
-   "link": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
-   "source": "The Verge",
-   "score": 7.0,
-   "category": "культура",
-   "at": "2026-12-22T16:01:50+00:00",
-   "post": "В ролике к 40-летию серии показали королевство Хайрул, Трифорс и горонцев. Nintendo готовит фильм в формате лайв-экшн.",
-   "message_id": 258
-  },
-  {
    "title": "Экспериментальная терапия шизофрении показала многообещающие результаты",
    "link": "https://medicalxpress.com/news/2026-12-experimental-mrna-therapy-schizophrenia.html",
    "source": "Medical Xpress",
@@ -13749,6 +13739,16 @@
    "category": "природа",
    "message_id": 757,
    "at": "2027-01-02T08:31:31+00:00"
+  },
+  {
+   "title": "Заснеженный Чикаго из космоса",
+   "post": "Вид на заснеженное побережье озера Мичиган и город Чикаго. Фотография сделана с борта Международной космической станции.",
+   "link": "https://www.nasa.gov/image-detail/iss075e0327335/",
+   "source": "Фото дня",
+   "score": 0,
+   "category": "фото дня",
+   "message_id": 758,
+   "at": "2027-01-02T09:01:11+00:00"
   }
  ],
  "published_roots": [
@@ -18476,16 +18476,17 @@
  },
  "specials": {
   "tries": {
-   "photo 2027-01-01": 1
+   "photo 2027-01-02": 1
   },
   "photos": [
    "https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/",
    "File:021 Wild Baby Alpine Ibex Creux du Van Photo by Giles Laurent.jpg",
    "https://www.nasa.gov/image-detail/chandra-orion-a/",
-   "File:Snowflake (lumehelves).jpg"
+   "File:Snowflake (lumehelves).jpg",
+   "https://www.nasa.gov/image-detail/iss075e0327335/"
   ],
-  "photo_from": "Викисклад",
-  "photo": "photo 2027-01-01",
-  "last_at": "2027-01-01T09:01:17+00:00"
+  "photo_from": "NASA",
+  "photo": "photo 2027-01-02",
+  "last_at": "2027-01-02T09:01:11+00:00"
  }
 }
