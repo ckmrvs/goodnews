@@ -1,32 +1,5 @@
 [
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
-  "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
-  "title_ru": "Листья клубники могут помочь в борьбе с болезнью Паркинсона",
-  "post": "Ученые выяснили, что экстракт листьев клубники содержит антиоксиданты, способные защищать клетки мозга. В экспериментах на мышах это вещество помогло уменьшить повреждение нервных тканей и улучшить двигательные функции при симптомах болезни Паркинсона.",
-  "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "медицина",
-  "score": 7.0,
-  "fingerprint": "546a6720e4380113",
-  "roots": [
-   "боле",
-   "борь",
-   "клуб",
-   "лист",
-   "могу",
-   "парк",
-   "помо"
-  ],
-  "queued_at": "2026-12-30T17:32:24+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/ekonomika/28468733",
   "title": "\"Промомед рус\" будет производить препараты от ВИЧ без владельцев патентов",
   "title_ru": "«Промомед» начнет выпуск препаратов от ВИЧ без согласия правообладателей",
