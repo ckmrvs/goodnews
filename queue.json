@@ -202,30 +202,6 @@
   "edition": 2
  },
  {
-  "id": "https://tass.ru/obschestvo/28469499",
-  "title": "Самой старой кошке в мире исполнился 31 год",
-  "title_ru": "Самой старой кошке в мире исполнился 31 год",
-  "post": "Кошка по кличке Флосси официально признана старейшей из ныне живущих. В свои 31 год она чувствует себя хорошо и продолжает радовать хозяев, несмотря на почтенный возраст.",
-  "summary": "В ноябре 2022 года \"Книга рекордов Гиннесса\" официально признала кошку Флосси старейшей из ныне живущих",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28469499",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "животные",
-  "score": 8.0,
-  "fingerprint": "ee3ccbc66e80d63c",
-  "roots": [
-   "испо",
-   "кошк",
-   "само",
-   "стар"
-  ],
-  "queued_at": "2026-12-31T08:01:40+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/obschestvo/28469537",
   "title": "В Минобороны рассказали о первой встрече офицера с внуком на Новый год",
   "title_ru": "Офицер впервые встретился с внуком после возвращения домой",
@@ -582,33 +558,6 @@
   "queued_at": "2027-01-01T13:31:38+00:00",
   "checked": true,
   "joy": 7,
-  "edition": 2
- },
- {
-  "id": "https://timesofindia.indiatimes.com/world/rest-of-world/an-indian-origin-man-in-auckland-helped-provide-free-meals-to-500000-people-during-the-pandemic-and-opened-a-gurdwara-for-vaccinations-ranvir-singh-lali-has-been-named-in-new-zealands-new-year-honours/articleshow/137225325.cms",
-  "title": "Indian-origin Auckland man honoured for helping feed 500,000 during pandemic",
-  "title_ru": "Житель Окленда получил награду за помощь 500 тысячам человек",
-  "post": "Ранвир Сингх Лали из Окленда получил государственную награду за помощь нуждающимся во время пандемии. Он организовал питание для 500 тысяч человек и превратил местный храм в центр вакцинации.",
-  "summary": "From organising pandemic food support to strengthening Sikh community life, Ranvir Singh Lali’s service has earned him appointment as a Member of the New Zealand Order of Merit. Programmes he helped lead fed 500,000 people, and a gurdwara became a vaccination hub. He founded Takanini Gurdwara and Sports Complex, backed cultural and sporting events, advocated for elders, and represented Sikh communities in Auckland cohesion discussions.",
-  "image": "https://static.toiimg.com/photo/msid-137225390,imgsize-1169059.cms",
-  "link": "https://timesofindia.indiatimes.com/world/rest-of-world/an-indian-origin-man-in-auckland-helped-provide-free-meals-to-500000-people-during-the-pandemic-and-opened-a-gurdwara-for-vaccinations-ranvir-singh-lali-has-been-named-in-new-zealands-new-year-honours/articleshow/137225325.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "герои",
-  "score": 9.0,
-  "fingerprint": "f23ee3d1521e66ce",
-  "roots": [
-   "жите",
-   "нагр",
-   "окле",
-   "полу",
-   "помо",
-   "тыся",
-   "чело"
-  ],
-  "queued_at": "2027-01-01T14:01:51+00:00",
-  "checked": true,
-  "joy": 9,
   "edition": 2
  },
  {
@@ -1168,6 +1117,59 @@
   "queued_at": "2027-01-01T23:31:24+00:00",
   "checked": true,
   "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/life-style/people/her-grandfather-nearly-lost-2000-to-an-online-scam-now-indian-american-teenager-tejasvi-manoj-is-helping-senior-citizens-identify-cyber-fraud-had-been-named-times-2025-kid-of-the-year/articleshow/137218163.cms",
+  "title": "Grandfather nearly lost $2k to scam; Indian-American teen now fights cyber fraud",
+  "title_ru": "Подросток из США разработала сайт Shield Seniors для борьбы с интернет-мошенниками",
+  "post": "Теджасви Манодж создала платформу после попытки обмана ее дедушки. Ресурс обучает пожилых людей распознавать цифровые угрозы, проверять подозрительные сообщения и подавать жалобы, за что издание TIME признало девушку ребенком года в 2025 году.",
+  "summary": "After her grandfather received a fraudulent online request for money, Tejasvi Manoj built Shield Seniors to help older people recognize digital threats. The website explains scams, reviews suspicious messages and guides users to complaint organizations. With large text, a blue design and practical privacy advice, it was tested with seniors and used in cybercrime sessions. TIME named Tejasvi its 2025 Kid of the Year.",
+  "image": "https://static.toiimg.com/photo/msid-137218220,imgsize-1052919.cms",
+  "link": "https://timesofindia.indiatimes.com/life-style/people/her-grandfather-nearly-lost-2000-to-an-online-scam-now-indian-american-teenager-tejasvi-manoj-is-helping-senior-citizens-identify-cyber-fraud-had-been-named-times-2025-kid-of-the-year/articleshow/137218163.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "герои",
+  "score": 10.0,
+  "fingerprint": "7dd4aadc7a324dd9",
+  "roots": [
+   "seni",
+   "shie",
+   "борь",
+   "инте",
+   "моше",
+   "подр",
+   "разр"
+  ],
+  "queued_at": "2027-01-02T01:01:35+00:00",
+  "checked": true,
+  "joy": 10,
+  "edition": 2
+ },
+ {
+  "id": "277ed1a9490ba0e12cd3dd7a9d684ffe",
+  "title": "Легендарный рингтон Nokia оказался фрагментом гитарной пьесы 1902 года",
+  "title_ru": "Рингтон Nokia оказался фрагментом гитарной пьесы 1902 года",
+  "post": "Знаменитая мелодия Nokia Tune оказалась фрагментом гитарной пьесы испанского композитора Франсиско Тарреги, написанной в 1902 году. Оригинальное произведение называется Gran Vals.",
+  "summary": "Знаменитый мотив, звучавший на сотнях миллионов кнопочных аппаратов, сочинил испанский композитор задолго до появления сотовой связи. В конце 1990-х и начале 2000-х одну короткую мелодию можно было услышать в любом магазине, поезде или офисе по всему миру. Ее узнавали с первых двух нот даже те, кто никогда не пользовался финскими кнопочными телефонами. Журналисты издания Popular Science напомнили удивительную историю о том, откуда на самом деле взялся культовый рингтон Nokia Tune. Вопреки популярному заблуждению, эту музыкальную фразу не придумывали инженеры компании и даже никто из финских музыкантов. Знаменитый перебор оказался коротким отрывком из классической пьесы для гитары Gran Vals («Большой вальс»). Ее еще в 1902 году написал испанский композитор и виртуозный гитарист Франсиско Таррега. На телефоны мелодия попала почти случайно — через телевизионный ролик Nokia, вышедший в 1992 году. Как позже вспоминал руководитель звукового дизайна компании Тапио Хаканен, в ту эпоху реклама техники звучала жестко и почти всегда сопровождалась роком. Мягкая акустическая гитара на этом фоне резко выделялась и мгновенно запомнилась зрителям. Через два года компания выпустила модель Nokia 2110 — первый аппарат бренда, который умел проигрывать полноценную мелодию вместо однотонного писка. Разработчики вырезали самый узнаваемый такт из вальса Тарреги и вшили его в прошивку. В 2003 году этот же мотив стал стандартным звонком для Nokia 1100, разошедшегося рекордным тиражом в истории мобильной связи.",
+  "image": "https://resizer.mail.ru/p/9a8cc13b-753d-5285-84cf-62edb10941a3/AQAKqYNYZ4-GA_msSjgFxXeZCYIBY3PXo9yFvU7psqk8-vyhfu1dQOlHYmErJ8kOvElxyW5FEaGHR9RPSbpCLkCdDdc.jpg",
+  "link": "https://hi-tech.mail.ru/news/165076-legendarnyij-rington-nokia-okazalsya-fragmentom-gitarnoj-pesyi-1902-goda/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "96c3755854cc285c",
+  "roots": [
+   "noki",
+   "гита",
+   "оказ",
+   "пьес",
+   "ринг",
+   "фраг"
+  ],
+  "queued_at": "2027-01-02T01:01:35+00:00",
+  "checked": true,
+  "joy": 7,
   "edition": 2
  }
 ]
