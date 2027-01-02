@@ -889,30 +889,5 @@
   "checked": true,
   "joy": 8,
   "edition": 2
- },
- {
-  "id": "https://www.goodnewsnetwork.org/?p=245689",
-  "title": "Inhalable Therapy Delivers a ‘1-2 Punch’ Against Deadliest Form of Skin Cancer",
-  "title_ru": "Разработан новый ингаляционный метод лечения меланомы",
-  "post": "Новый ингаляционный метод доставки лекарств показал эффективность в борьбе с меланомой. В ходе тестов на мышах терапия помогла значительно замедлить рост опухолей, доставляя белки напрямую в легкие.",
-  "summary": "A new inhalable therapy may be able to deliver a ‘one-two punch’ against the deadliest form of skin cancer. The technique delivers two therapeutic proteins directly to the lungs to help combat advanced melanoma. Tests in mice showed that it “dramatically suppressed” tumor growth compared to other treatments. Columbia University researchers explained that immune ‘checkpoint’ […]",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/inhalable-therapy-aims-for-1-2-punch-against-deadliest-form-of-skin-cancer/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "8b825277316c9c22",
-  "roots": [
-   "инга",
-   "лече",
-   "мела",
-   "мето",
-   "разр"
-  ],
-  "queued_at": "2027-01-02T17:01:31+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
  }
 ]
