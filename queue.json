@@ -788,31 +788,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.bbc.co.uk/sport/tennis/videos/cq4gg60x6gyjo#3",
-  "title": "Raducanu makes winning return in United Cup",
-  "title_ru": "Эмма Радукану победила на турнире United Cup в Сиднее",
-  "post": "Британская теннисистка обыграла француженку Диан Парри со счетом 7:5, 6:4. Это первый официальный матч спортсменки после семимесячного перерыва, связанного с травмой.",
-  "summary": "Highlights of Emma Raducanu's 7-5 6-4 win over France's Diane Parry at the United Cup in Sydney as she returns to action after almost seven months out injured.",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/80a5/live/e4b775c0-069c-11f2-857b-116d6e26972c.jpg",
-  "link": "https://www.bbc.co.uk/sport/tennis/videos/cq4gg60x6gyjo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Sport",
-  "lang": "en",
-  "category": "спорт",
-  "score": 9.0,
-  "fingerprint": "5ba22eacc3fb9655",
-  "roots": [
-   "unit",
-   "побе",
-   "раду",
-   "сидн",
-   "турн"
-  ],
-  "queued_at": "2027-01-02T12:01:42+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
   "id": "https://timesofindia.indiatimes.com/india/miracle-in-gurez-woman-pulled-out-alive-from-under-snow-in-avalanche-hit-village/articleshow/137244285.cms",
   "title": "Miracle in Gurez: Woman pulled out alive from under snow in avalanche-hit village",
   "title_ru": "Чудо в Гурезе: женщину спасли из-под лавины",
