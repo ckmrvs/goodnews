@@ -431,33 +431,6 @@
   "edition": 2
  },
  {
-  "id": "MQ3CbxgY3TVQsgEPpuRt5X",
-  "title": "Venus, Mars and Jupiter put on a show this January — here's when to see them",
-  "title_ru": "В январе жители Земли смогут наблюдать Венеру, Марс и Юпитер",
-  "post": "Венера появится в утреннем небе, а Марс и Юпитер станут заметно ярче в преддверии противостояния.",
-  "summary": "From a dazzling Venus in the morning sky to Mars and Jupiter brightening ahead of opposition, January is a rewarding month for planet watchers.",
-  "image": "https://cdn.mos.cms.futurecdn.net/4feiNjBo8P6V9gG2RPdLqi-1920-80.jpg",
-  "link": "https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them",
-  "source": "Space.com",
-  "lang": "en",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "0d05d4db5d5ad7e5",
-  "roots": [
-   "вене",
-   "жите",
-   "земл",
-   "набл",
-   "смог",
-   "юпит",
-   "янва"
-  ],
-  "queued_at": "2027-01-01T16:04:44+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "84df46405e7351d8b94a3db6689f3a47",
   "title": "В 1999 году солнечный ветер исчез на один день: ученые нашли причину этого феномена",
   "title_ru": "Ученые выяснили, почему в 1999 году на день исчез солнечный ветер",
@@ -579,33 +552,6 @@
   "queued_at": "2027-01-01T22:31:20+00:00",
   "checked": true,
   "joy": 8,
-  "edition": 2
- },
- {
-  "id": "https://timesofindia.indiatimes.com/life-style/people/she-had-to-leave-school-after-class-7-when-the-2001-bhuj-earthquake-destroyed-her-village-school-now-she-has-turned-her-familys-traditional-soof-embroidery-into-a-rs-12-lakh-business-that-employs-15-women-full-time/articleshow/137202807.cms",
-  "title": "Bhuj earthquake ended her schooling; she now runs Rs 12 lakh embroidery business",
-  "title_ru": "Индианка, бросившая школу из-за землетрясения, построила успешный бизнес",
-  "post": "Лакшми Пувар пришлось бросить школу после землетрясения в 2001 году, но она не оставила мечту об образовании. Сегодня она управляет успешным бизнесом по вышивке и обучает ремеслу десятки мастеров.",
-  "summary": "Laxmi Puwar left school after the 2001 Bhuj earthquake destroyed it but continued pursuing learning. She later studied design at Kala Raksha Vidyalaya and business management at Somaiya Kala Vidya. Today she teaches Soof embroidery and has trained nearly 60 artisans at Somaiya Kala Vidya. Her products include sarees, stoles, dupattas and bags, using fabrics such as Chanderi and Maheshwari.",
-  "image": "https://static.toiimg.com/photo/msid-137203103,imgsize-299640.cms",
-  "link": "https://timesofindia.indiatimes.com/life-style/people/she-had-to-leave-school-after-class-7-when-the-2001-bhuj-earthquake-destroyed-her-village-school-now-she-has-turned-her-familys-traditional-soof-embroidery-into-a-rs-12-lakh-business-that-employs-15-women-full-time/articleshow/137202807.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "герои",
-  "score": 9.0,
-  "fingerprint": "8fbc81d25bd6a881",
-  "roots": [
-   "бизн",
-   "брос",
-   "земл",
-   "инди",
-   "пост",
-   "успе",
-   "школ"
-  ],
-  "queued_at": "2027-01-01T23:01:41+00:00",
-  "checked": true,
-  "joy": 9,
   "edition": 2
  },
  {
@@ -846,31 +792,6 @@
   "edition": 2
  },
  {
-  "id": "https://tass.ru/obschestvo/28472005",
-  "title": "В вотчине Деда Мороза для гостей приготовили развлечения на любой вкус",
-  "title_ru": "В вотчине Деда Мороза открыли новые развлечения для гостей",
-  "post": "В резиденции Деда Мороза подготовили разнообразную программу для посетителей всех возрастов. Гости могут посетить кузницу, мастер-классы по созданию сувениров и прогуляться по зимнему саду.",
-  "summary": "Можно будет сходить к кузнецу, сделать брелок своими руками, зайти в ледничок, в зимний сад, в узорчатый терем",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28472005",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "общество",
-  "score": 7.0,
-  "fingerprint": "6e812025feebbe41",
-  "roots": [
-   "вотч",
-   "гост",
-   "моро",
-   "откр",
-   "разв"
-  ],
-  "queued_at": "2027-01-02T06:31:33+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/obschestvo/28472011",
   "title": "Московские старшеклассники разработали глазной протез и квантовый мессенджер",
   "title_ru": "Школьники разработали глазной протез и квантовый мессенджер",
@@ -967,6 +888,85 @@
   "queued_at": "2027-01-02T11:31:23+00:00",
   "checked": true,
   "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/life-style/people/coaches-spotted-her-strength-while-she-was-moving-a-fallen-tree-from-a-kabaddi-ground-in-bihar-now-12-year-old-manita-kumari-whose-parents-work-as-farm-labourers-has-won-national-weightlifting-gold/articleshow/137231677.cms",
+  "title": "Bihar farm labourers' daughter, 12, wins national weightlifting gold",
+  "title_ru": "12-летняя Манита Кумари взяла золото на чемпионате Индии по тяжелой атлетике",
+  "post": "Спортсменка из семьи сельских рабочих подняла в сумме 112 килограммов. Тренеры обратили внимание на силу девочки после того, как она самостоятельно расчистила площадку от упавшего дерева.",
+  "summary": "At 12, Manita Kumari of West Champaran won gold at the National Cadet Weightlifting Championship, lifting 112 kilograms combined. Coaches spotted her strength when she moved a fallen tree from a kabaddi ground. The daughter of agricultural labourers entered sports through a nursery in 2025, initially playing kabaddi, before qualifying for Bihar’s Eklavya Centre. Now training in Muzaffarpur, she hopes to represent India, inspired by Olympic medallist Mirabai Chanu.",
+  "image": "https://static.toiimg.com/photo/msid-137231837,imgsize-64161.cms",
+  "link": "https://timesofindia.indiatimes.com/life-style/people/coaches-spotted-her-strength-while-she-was-moving-a-fallen-tree-from-a-kabaddi-ground-in-bihar-now-12-year-old-manita-kumari-whose-parents-work-as-farm-labourers-has-won-national-weightlifting-gold/articleshow/137231677.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "спорт",
+  "score": 9.0,
+  "fingerprint": "06b1423d60ad9847",
+  "roots": [
+   "атле",
+   "взял",
+   "золо",
+   "инди",
+   "кума",
+   "летн",
+   "мани",
+   "тяже",
+   "чемп"
+  ],
+  "queued_at": "2027-01-02T12:01:42+00:00",
+  "checked": true,
+  "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28472867",
+  "title": "Лантратова организовала дополнительную адресную поддержку для Дудинки",
+  "title_ru": "Жителям Дудинки направят адресную помощь",
+  "post": "Жители Дудинки получат сертификаты на покупку лекарств и предметов первой необходимости. Дополнительную поддержку организовали для тех, кто сейчас особенно нуждается в помощи.",
+  "summary": "Людям направят сертификаты на лекарства и предметы первой необходимости, рассказала уполномоченный по правам человека",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28472867",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "добрые дела",
+  "score": 8.0,
+  "fingerprint": "da42209bd22fda3b",
+  "roots": [
+   "адре",
+   "дуди",
+   "жите",
+   "напр",
+   "помо"
+  ],
+  "queued_at": "2027-01-02T12:01:42+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://www.bbc.co.uk/sport/tennis/videos/cq4gg60x6gyjo#3",
+  "title": "Raducanu makes winning return in United Cup",
+  "title_ru": "Эмма Радукану победила на турнире United Cup в Сиднее",
+  "post": "Британская теннисистка обыграла француженку Диан Парри со счетом 7:5, 6:4. Это первый официальный матч спортсменки после семимесячного перерыва, связанного с травмой.",
+  "summary": "Highlights of Emma Raducanu's 7-5 6-4 win over France's Diane Parry at the United Cup in Sydney as she returns to action after almost seven months out injured.",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/80a5/live/e4b775c0-069c-11f2-857b-116d6e26972c.jpg",
+  "link": "https://www.bbc.co.uk/sport/tennis/videos/cq4gg60x6gyjo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "lang": "en",
+  "category": "спорт",
+  "score": 9.0,
+  "fingerprint": "5ba22eacc3fb9655",
+  "roots": [
+   "unit",
+   "побе",
+   "раду",
+   "сидн",
+   "турн"
+  ],
+  "queued_at": "2027-01-02T12:01:42+00:00",
+  "checked": true,
+  "joy": 9,
   "edition": 2
  }
 ]
