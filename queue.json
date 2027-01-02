@@ -865,5 +865,56 @@
   "checked": true,
   "joy": 8,
   "edition": 2
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261215225747.htm",
+  "title": "A radical new Alzheimer’s drug could restore memory by reprogramming brain cells",
+  "title_ru": "Новое лекарство от Альцгеймера может восстановить память",
+  "post": "Ученые разработали экспериментальный препарат, который помогает восстановить память при болезни Альцгеймера. Лекарство перепрограммирует активность генов в клетках мозга, что позволяет уменьшить накопление вредных белков и улучшить когнитивные функции.",
+  "summary": "Scientists have developed an experimental Alzheimer’s drug that reprograms gene activity in brain cells, reducing harmful protein buildup while restoring memory and cognitive function in animal models. The breakthrough could usher in a new generation of treatments that target the underlying mechanisms of Alzheimer’s rather than individual symptoms or pathological markers.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261215225747.htm",
+  "source": "Science Daily",
+  "lang": "en",
+  "category": "медицина",
+  "score": 9.0,
+  "fingerprint": "7321d92c7a96f54c",
+  "roots": [
+   "альц",
+   "восс",
+   "лека",
+   "ново",
+   "памя"
+  ],
+  "queued_at": "2027-01-02T16:31:54+00:00",
+  "checked": true,
+  "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245679",
+  "title": "Hundreds of Marble-like ‘Sea Gooseberries’ Wash Up on Beach Like Little Lanterns",
+  "title_ru": "На британском пляже нашли необычных морских существ",
+  "post": "На пляже в Великобритании обнаружили сотни необычных существ, похожих на светящиеся фонарики. Местные жители, прогуливавшиеся у воды, были удивлены находкой, так как никогда раньше не видели ничего подобного в этих краях.",
+  "summary": "Hundreds of marble-like sea creatures have washed up on a UK beach, surprising daily walkers who’ve never seen them before. The mysterious objects were spotted on Littlehaven beach in South Shields by Debbie Hutton on December 28, as golden rays of sunlight made them look like tiny lamps. “I always go to that beach, but […] The post Hundreds of Marble-like ‘Sea Gooseberries’ Wash Up on Beach Like Little Lanterns appeared first on Good News Network .",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/hundreds-of-marble-like-sea-gooseberries-wash-up-on-beach/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "природа",
+  "score": 8.0,
+  "fingerprint": "52bd9df194e49b2b",
+  "roots": [
+   "брит",
+   "морс",
+   "нашл",
+   "необ",
+   "пляж",
+   "суще"
+  ],
+  "queued_at": "2027-01-02T16:31:54+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
  }
 ]
