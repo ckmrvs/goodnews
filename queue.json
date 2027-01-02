@@ -151,33 +151,6 @@
   "edition": 2
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/a-6-year-old-husky-named-mooka-climbed-out-of-her-wisconsin-familys-yard-and-vanished-for-more-than-2-years-until-a-stranger-found-her-on-a-deck-and-a-microchip-finally-led-her-back-home/articleshow/137181942.cms",
-  "title": "Wisconsin husky missing for over two years reunites with family via microchip",
-  "title_ru": "Пропавшая два года назад собака вернулась к хозяевам благодаря микрочипу",
-  "post": "Хаски по кличке Мука вернулась домой спустя два года после пропажи. Собаку нашли прохожие, а благодаря микрочипу полицейские смогли оперативно связаться с владелицей и устроить долгожданную встречу.",
-  "summary": "After years missing, Mooka, a Wisconsin husky, was found by a resident in Turtle. Police scanned her microchip and traced its registration online to owner Alleeah Graves. The chip company reached Graves, who came with her son to bring Mooka home. Her familiar behavior confirmed the reunion. Another dog, Sailor, remained unclaimed and entered foster care as police reminded owners to keep chip information current.",
-  "image": "https://static.toiimg.com/photo/msid-137181960,imgsize-524910.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/a-6-year-old-husky-named-mooka-climbed-out-of-her-wisconsin-familys-yard-and-vanished-for-more-than-2-years-until-a-stranger-found-her-on-a-deck-and-a-microchip-finally-led-her-back-home/articleshow/137181942.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "животные",
-  "score": 10.0,
-  "fingerprint": "1b4aaa805fe304a6",
-  "roots": [
-   "благ",
-   "верн",
-   "микр",
-   "наза",
-   "проп",
-   "соба",
-   "хозя"
-  ],
-  "queued_at": "2026-12-31T18:31:49+00:00",
-  "checked": true,
-  "joy": 10,
-  "edition": 2
- },
- {
   "id": "acef8197ec55ee867adebc99314a3249",
   "title": "Инженеры создали умный кошачий лоток, который замечает болезнь питомца раньше хозяина",
   "title_ru": "Создан умный лоток, следящий за здоровьем кошки",
@@ -913,6 +886,31 @@
    "суще"
   ],
   "queued_at": "2027-01-02T16:31:54+00:00",
+  "checked": true,
+  "joy": 8,
+  "edition": 2
+ },
+ {
+  "id": "https://www.goodnewsnetwork.org/?p=245689",
+  "title": "Inhalable Therapy Delivers a ‘1-2 Punch’ Against Deadliest Form of Skin Cancer",
+  "title_ru": "Разработан новый ингаляционный метод лечения меланомы",
+  "post": "Новый ингаляционный метод доставки лекарств показал эффективность в борьбе с меланомой. В ходе тестов на мышах терапия помогла значительно замедлить рост опухолей, доставляя белки напрямую в легкие.",
+  "summary": "A new inhalable therapy may be able to deliver a ‘one-two punch’ against the deadliest form of skin cancer. The technique delivers two therapeutic proteins directly to the lungs to help combat advanced melanoma. Tests in mice showed that it “dramatically suppressed” tumor growth compared to other treatments. Columbia University researchers explained that immune ‘checkpoint’ […]",
+  "image": "",
+  "link": "https://www.goodnewsnetwork.org/inhalable-therapy-aims-for-1-2-punch-against-deadliest-form-of-skin-cancer/",
+  "source": "Good News Network",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "8b825277316c9c22",
+  "roots": [
+   "инга",
+   "лече",
+   "мела",
+   "мето",
+   "разр"
+  ],
+  "queued_at": "2027-01-02T17:01:31+00:00",
   "checked": true,
   "joy": 8,
   "edition": 2
