@@ -178,31 +178,6 @@
   "edition": 2
  },
  {
-  "id": "a26bc81227d43f903fd96c09f1c79ec8",
-  "title": "Как астрономы измерили расстояние до самой далекой «красной точки»",
-  "title_ru": "Астрономы определили возраст далекого объекта CW-LRD-z10",
-  "post": "Группа ученых из Токийского университета под руководством Такуми Танаки проанализировала спектр излучения объекта, найденного телескопом «Джеймс Уэбб». Исследование химических элементов показало, что свет от него начал путь, когда Вселенной было около 450 миллионов лет.",
-  "summary": "Свет от крошечного объекта отправился к нам, когда Вселенной было около 450 млн лет. У красной точки на снимке телескопа «Джеймс Уэбб» нельзя разглядеть даже очертания. Зато в ее свете астрономы нашли следы сразу нескольких химических элементов. По ним группа Такуми Танаки из Токийского университета смогла определить, из какой эпохи дошел до нас свет. Объект под названием CW-LRD-z10 уже существовал примерно через 450 млн лет после Большого взрыва. Впервые об этой точке исследователи рассказали еще в декабре 2025 года. Тогда по снимкам можно было лишь приблизительно оценить, насколько далеко она расположена. Разброс получался внушительным. На момент излучения света Вселенной могло быть от 400 до 500 млн лет. Чтобы уточнить оценку, астрономам пришлось разложить свет по длинам волн, то есть получить спектр. На Земле каждый химический элемент в раскаленном газе испускает свет на вполне определенных длинах волн. Если изобразить такой спектр в виде полоски, на ней появятся яркие линии. У водорода они расположены по одному образцу, у кислорода по другому. Рисунок можно узнать, даже если все линии вместе сдвинулись относительно привычных мест. Именно этого астрономы и ждали. Пока свет шел к нам, пространство расширялось и длина каждой волны росла. Чем дольше длится путешествие, тем дальше в красную сторону смещается знакомый рисунок. У этой точки часть света ушла так далеко в инфракрасную область, что возможностей одной камеры телескопа уже не хватало.",
-  "image": "https://resizer.mail.ru/p/60468e21-602b-5e29-83f4-da8effd377c4/AQAKEXyPzEv7erFpOfkDSFrI4TtjXIybm5t-19_JCl5W5rASaAoIUfIssJW7yZIB_7K9z6G72Dfmhkwa5Xh4QvqTF7w.jpg",
-  "link": "https://hi-tech.mail.ru/news/163398-kak-astronomyi-izmerili-rasstoyanie-do-samoj-dalekoj-krasnoj-tochki/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "космос",
-  "score": 7.0,
-  "fingerprint": "6ade5973b95426fd",
-  "roots": [
-   "астр",
-   "возр",
-   "дале",
-   "объе",
-   "опре"
-  ],
-  "queued_at": "2026-12-31T18:31:49+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "acef8197ec55ee867adebc99314a3249",
   "title": "Инженеры создали умный кошачий лоток, который замечает болезнь питомца раньше хозяина",
   "title_ru": "Создан умный лоток, следящий за здоровьем кошки",
@@ -658,35 +633,6 @@
   "edition": 2
  },
  {
-  "id": "https://timesofindia.indiatimes.com/world/us/brad-paisley-and-his-wife-once-took-their-children-to-volunteer-at-a-free-grocery-store-in-california-the-idea-grew-into-a-nashville-charity-that-has-brought-christmas-gifts-to-1147-children-this-year/articleshow/137197362.cms",
-  "title": "Brad Paisley’s charity brings Christmas gifts to 1,147 children in Nashville",
-  "title_ru": "Благотворительный проект Брэда Пейсли помог тысячам детей получить подарки",
-  "post": "Музыкант Брэд Пейсли вместе с супругой организовали благотворительный проект, который помогает семьям получать свежие продукты и консультации. В этот раз они подготовили подарки для более чем тысячи детей.",
-  "summary": "At The Store, Brad Paisley and Kimberly Williams-Paisley turned a response to hunger into year-round community care. The Nashville referral-based grocery, opened in March 2020 after the couple volunteered with their children, gives families choice over fresh food and access to counselling, financial guidance, classes and literacy support. Its Christmas toy shop welcomed 1,147 children from 455 families this year, powered by 976 volunteers and Jennifer Garner.",
-  "image": "https://static.toiimg.com/photo/msid-137197884,imgsize-68948.cms",
-  "link": "https://timesofindia.indiatimes.com/world/us/brad-paisley-and-his-wife-once-took-their-children-to-volunteer-at-a-free-grocery-store-in-california-the-idea-grew-into-a-nashville-charity-that-has-brought-christmas-gifts-to-1147-children-this-year/articleshow/137197362.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "добрые дела",
-  "score": 9.0,
-  "fingerprint": "7a4b799ad2cb41d5",
-  "roots": [
-   "благ",
-   "брэд",
-   "дете",
-   "пейс",
-   "пода",
-   "полу",
-   "помо",
-   "прое",
-   "тыся"
-  ],
-  "queued_at": "2027-01-02T04:01:31+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
   "id": "https://timesofindia.indiatimes.com/world/us/wildlife-workers-in-massachusetts-are-caring-for-76-small-arctic-seabirds-that-normally-spend-winter-at-sea-the-latest-noreaster-brought-them-ashore-and-left-two-rescue-centres-with-nearly-twice-their-usual-intake/articleshow/137203961.cms",
   "title": "Massachusetts centres rescue 76 Arctic seabirds driven ashore by nor'easter",
   "title_ru": "В Массачусетсе спасли более сотни морских птиц",
@@ -787,32 +733,6 @@
    "силу"
   ],
   "queued_at": "2027-01-02T06:31:33+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
-  "id": "https://tass.ru/obschestvo/28472011",
-  "title": "Московские старшеклассники разработали глазной протез и квантовый мессенджер",
-  "title_ru": "Школьники разработали глазной протез и квантовый мессенджер",
-  "post": "Московские старшеклассники создали систему для слабовидящих, состоящую из очков с камерой и специального браслета. Устройство помогает ориентироваться в пространстве, распознавая объекты и препятствия вокруг пользователя.",
-  "summary": "Устройство состоит из браслета и очков, к которым приделаны одноплатный микрокомпьютер и камера",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28472011",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "дети",
-  "score": 9.0,
-  "fingerprint": "4542a53efb245986",
-  "roots": [
-   "глаз",
-   "кван",
-   "месс",
-   "прот",
-   "разр",
-   "школ"
-  ],
-  "queued_at": "2027-01-02T07:01:35+00:00",
   "checked": true,
   "joy": 9,
   "edition": 2
@@ -967,6 +887,55 @@
   "queued_at": "2027-01-02T12:01:42+00:00",
   "checked": true,
   "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/india/miracle-in-gurez-woman-pulled-out-alive-from-under-snow-in-avalanche-hit-village/articleshow/137244285.cms",
+  "title": "Miracle in Gurez: Woman pulled out alive from under snow in avalanche-hit village",
+  "title_ru": "Чудо в Гурезе: женщину спасли из-под лавины",
+  "post": "В индийском регионе Гурез спасатели нашли женщину, которая провела под завалами снега после схода лавины. Пострадавшую удалось извлечь живой, сейчас ей оказывают необходимую помощь.",
+  "summary": "",
+  "image": "https://static.toiimg.com/photo/msid-137244353,imgsize-169240.cms",
+  "link": "https://timesofindia.indiatimes.com/india/miracle-in-gurez-woman-pulled-out-alive-from-under-snow-in-avalanche-hit-village/articleshow/137244285.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "герои",
+  "score": 9.0,
+  "fingerprint": "bfe60f42a999fb40",
+  "roots": [
+   "гуре",
+   "женщ",
+   "лави",
+   "спас"
+  ],
+  "queued_at": "2027-01-02T12:31:29+00:00",
+  "checked": true,
+  "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "748037c11771007676d7f0d74c5a927f",
+  "title": "Математик решил задачу про конструктор LEGO возрастом 20 лет",
+  "title_ru": "Математик решил задачу про конструктор LEGO возрастом 20 лет",
+  "post": "Профессор из Копенгагена с помощью суперкомпьютера вычислил точное количество способов соединить 11 кубиков LEGO 2×4. На решение этой задачи у математика ушло более 20 лет.",
+  "summary": "Датский профессор Серен Эйлерс с помощью суперкомпьютера подсчитал точное число способов соединить 11 классических кубиков 2×4. Профессор математики Копенгагенского университета Серен Эйлерс поставил новый мировой рекорд в задаче о классических кубиках LEGO, над которой работал больше 20 лет. Ученый сумел точно вычислить, сколько различных устойчивых конструкций можно собрать из 11 одинаковых кирпичиков формата 2×4. Хотя на первый взгляд вопрос кажется детской головоломкой, на деле он оказался серьезным испытанием для современной комбинаторики и вычислительной техники. История началась еще в 2004 году, когда Эйлерс заметил ошибку в официальных расчетах самой компании LEGO, касающихся числа комбинаций шести кубиков. Производитель много лет указывал заниженную цифру, не учитывая часть нестандартных стыковок. После исправления математики заинтересовались тем, как быстро растет число вариантов при добавлении седьмого, восьмого и последующих кирпичиков. Главная сложность задачи в том, что для нее не существует единой универсальной формулы. Как пояснил Эйлерс, броски монеты независимы друг от друга, а вот каждый новый кубик LEGO перекрывает часть выступов и физически меняет доступное пространство для всех остальных деталей. В 2011 году ученые осилили подсчет для восьми кубиков, в 2014 году — для девяти, а в 2018 году — для десяти. Чтобы перейти к 11 кирпичикам, математику пришлось переписать алгоритмы перебора и задействовать огромные вычислительные мощности, поскольку с каждым новым элементом количество вариантов повышается в десятки раз. Сам исследователь признается, что точное число для 11 кубиков не нужно инженерам в быту, но для математиков важно доказать, что задача поддается строгому точному решению.",
+  "image": "https://resizer.mail.ru/p/2a6b92bb-6514-5845-8e31-f831458cdf92/AQAKIpSG5roEXGWRAqS2z8TzrR9aRI-h_xW3iWi6pwiq0GzAPFJKfWuosxxvCbk5nkU3gsx95An_t3KNxbWLp9-QuII.jpg",
+  "link": "https://hi-tech.mail.ru/news/164100-matematik-reshil-zadachu-pro-konstruktor-lego-vozrastom-20-let/",
+  "source": "Hi-Tech Mail",
+  "lang": "ru",
+  "category": "наука",
+  "score": 7.0,
+  "fingerprint": "34e3f5b9b2bf2865",
+  "roots": [
+   "возр",
+   "зада",
+   "конс",
+   "мате",
+   "реши"
+  ],
+  "queued_at": "2027-01-02T12:31:29+00:00",
+  "checked": true,
+  "joy": 7,
   "edition": 2
  }
 ]
