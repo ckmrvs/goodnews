@@ -664,32 +664,6 @@
   "checked": true
  },
  {
-  "id": "https://www.goodnewsnetwork.org/?p=245542",
-  "title": "Evanescence Raises More Than $500,000 for Charity with its 2026 Tour",
-  "title_ru": "Группа Evanescence собрала полмиллиона долларов на благотворительность",
-  "post": "Группа Evanescence и их поклонники собрали более 500 тысяч долларов во время тура 2026 года. Все средства от продажи билетов направлены на помощь людям, столкнувшимся с тяжелыми заболеваниями и гуманитарными кризисами.",
-  "summary": "Evanescence and its fans raised more than $500,000 on tour in 2026, with a donation from every concert ticket going to people dealing with serious illness and humanitarian emergencies. The Grammy-winning rock band, led by singer Amy Lee, announced the total and thanked its fans on X. “We are so beyond grateful that so many […] The post Evanescence Raises More Than $500,000 for Charity with its 2026 Tour appeared first on Good News Network .",
-  "image": "",
-  "link": "https://www.goodnewsnetwork.org/evanescence-raises-500000-charity-2026-tour/",
-  "source": "Good News Network",
-  "lang": "en",
-  "category": "добрые дела",
-  "score": 9.0,
-  "fingerprint": "c270b15f83756437",
-  "roots": [
-   "evan",
-   "благ",
-   "груп",
-   "долл",
-   "полм",
-   "собр"
-  ],
-  "queued_at": "2027-01-01T18:01:34+00:00",
-  "checked": true,
-  "joy": 9,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/obschestvo/28471199",
   "title": "В Гааге тысячи человек вместе с мэром окунулись в Северное море в честь Нового года",
   "title_ru": "Тысячи жителей Гааги встретили Новый год традиционным заплывом в море",
@@ -739,32 +713,6 @@
   "queued_at": "2027-01-01T18:34:20+00:00",
   "checked": true,
   "joy": 8,
-  "edition": 2
- },
- {
-  "id": "https://timesofindia.indiatimes.com/life-style/people/he-works-as-a-daily-wage-labourer-but-spends-his-earnings-planting-chinar-trees-across-kashmir-meet-abdul-ahad-khan-the-chinar-man-from-kupwara-who-has-planted-thousands-of-trees-and-wants-to-grow-50000-in-his-lifetime/articleshow/137193440.cms",
-  "title": "Kupwara labourer spends his wages planting chinar trees; aims to grow 50,000",
-  "title_ru": "Рабочий из Индии тратит зарплату на восстановление лесов",
-  "post": "Рабочий из индийского штата Джамму и Кашмир тратит часть своей скромной зарплаты на выращивание саженцев чинары. Мужчина уже помог восстановить лесные участки и планирует вырастить 50 тысяч деревьев, чтобы вернуть лесам их былое величие.",
-  "summary": "After seeing forests near his Kupwara village lose their trees, Abdul Ahad Khan began growing Chinars from cuttings. He tends the saplings while earning a daily wage, using part of his income to buy supplies. His work has helped establish plantations in Hatmulla forest and support Nargi-Wari Park. Khan hopes to plant 50,000 trees in his lifetime and seeks help with saplings and transport.",
-  "image": "https://static.toiimg.com/photo/msid-137193966,imgsize-1689405.cms",
-  "link": "https://timesofindia.indiatimes.com/life-style/people/he-works-as-a-daily-wage-labourer-but-spends-his-earnings-planting-chinar-trees-across-kashmir-meet-abdul-ahad-khan-the-chinar-man-from-kupwara-who-has-planted-thousands-of-trees-and-wants-to-grow-50000-in-his-lifetime/articleshow/137193440.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "природа",
-  "score": 9.0,
-  "fingerprint": "a1b55f3745d8c976",
-  "roots": [
-   "восс",
-   "зарп",
-   "инди",
-   "лесо",
-   "рабо",
-   "трат"
-  ],
-  "queued_at": "2027-01-01T19:01:38+00:00",
-  "checked": true,
-  "joy": 9,
   "edition": 2
  },
  {
@@ -1122,6 +1070,35 @@
   "queued_at": "2027-01-02T03:01:35+00:00",
   "checked": true,
   "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/brad-paisley-and-his-wife-once-took-their-children-to-volunteer-at-a-free-grocery-store-in-california-the-idea-grew-into-a-nashville-charity-that-has-brought-christmas-gifts-to-1147-children-this-year/articleshow/137197362.cms",
+  "title": "Brad Paisley’s charity brings Christmas gifts to 1,147 children in Nashville",
+  "title_ru": "Благотворительный проект Брэда Пейсли помог тысячам детей получить подарки",
+  "post": "Музыкант Брэд Пейсли вместе с супругой организовали благотворительный проект, который помогает семьям получать свежие продукты и консультации. В этот раз они подготовили подарки для более чем тысячи детей.",
+  "summary": "At The Store, Brad Paisley and Kimberly Williams-Paisley turned a response to hunger into year-round community care. The Nashville referral-based grocery, opened in March 2020 after the couple volunteered with their children, gives families choice over fresh food and access to counselling, financial guidance, classes and literacy support. Its Christmas toy shop welcomed 1,147 children from 455 families this year, powered by 976 volunteers and Jennifer Garner.",
+  "image": "https://static.toiimg.com/photo/msid-137197884,imgsize-68948.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/brad-paisley-and-his-wife-once-took-their-children-to-volunteer-at-a-free-grocery-store-in-california-the-idea-grew-into-a-nashville-charity-that-has-brought-christmas-gifts-to-1147-children-this-year/articleshow/137197362.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "добрые дела",
+  "score": 9.0,
+  "fingerprint": "7a4b799ad2cb41d5",
+  "roots": [
+   "благ",
+   "брэд",
+   "дете",
+   "пейс",
+   "пода",
+   "полу",
+   "помо",
+   "прое",
+   "тыся"
+  ],
+  "queued_at": "2027-01-02T04:01:31+00:00",
+  "checked": true,
+  "joy": 9,
   "edition": 2
  }
 ]
