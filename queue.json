@@ -104,31 +104,6 @@
   "edition": 2
  },
  {
-  "id": "44242f2cf194577d291e5e62d621c6e1",
-  "title": "Энтузиасты запустили нейросеть и DOOM внутри Super Mario Bros. 1985 года",
-  "title_ru": "Энтузиасты запустили DOOM внутри старой игры про Марио",
-  "post": "Энтузиасты смогли запустить нейросеть и игру DOOM внутри классической Super Mario Bros. 1985 года. Для этого они использовали уязвимость в памяти игры, передавая код через обычный контроллер без модификации консоли.",
-  "summary": "Для этого используют ошибку в памяти игры и передают программный код через контроллер. Энтузиасты научились запускать нейросети и показывать DOOM внутри Super Mario Bros. 1985 года. Для этого им не пришлось модифицировать картридж или саму консоль Nintendo: достаточно использовать особую ошибку игры и передать последовательность команд через обычный контроллер. Об этом сообщает Tom’s Hardware . Метод основан на уязвимости в первом уровне второго мира. Из-за ошибки данные в памяти NES повреждаются, после чего консоль начинает воспринимать нажатия кнопок как команды для процессора. Это позволяет записывать собственный код прямо в оперативную память игры. Способ получил название Arbitrary Code Execution (ACE) — выполнение произвольного кода. C помощью Gemini 4 Neon энтузиасты создали небольшую нейросеть, которая самостоятельно проходит первый уровень Super Mario Bros. Модель анализирует данные из памяти игры и принимает решения без дальнейших команд с контроллера. В отдельном эксперименте энтузиасту удалось разместить внутри игры упрощенную языковую модель, похожую на GPT. Она способна генерировать короткие предложения о персонажах и событиях Mario. На всю программу ушло 1797 байт из 2048 байт оперативной памяти NES.",
-  "image": "https://resizer.mail.ru/p/35e38327-0f53-5186-975a-0f5c59b168bf/AQAKJtwNWwHW6UuWQ1CsdG0S7hJdSAYw4eSQoxScIN7-c0Ru6lBmGs0nZP-1s56Wxok__tLWFaGIR45Lp4hU4WIy5tU.jpg",
-  "link": "https://hi-tech.mail.ru/news/165132-super-mario-bros-nauchili-prohodit-sobstvennyi-pervyi-uroven/",
-  "source": "Hi-Tech Mail",
-  "lang": "ru",
-  "category": "технологии",
-  "score": 8.0,
-  "fingerprint": "9784da480039f4e4",
-  "roots": [
-   "внут",
-   "запу",
-   "мари",
-   "стар",
-   "энту"
-  ],
-  "queued_at": "2026-12-31T02:01:50+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/obschestvo/28468897",
   "title": "В областном онкодиспансере на Запорожье запустили аппарат ядерной диагностики",
   "title_ru": "В Запорожском онкодиспансере заработал первый аппарат ядерной диагностики",
@@ -1170,6 +1145,30 @@
   "queued_at": "2027-01-02T01:01:35+00:00",
   "checked": true,
   "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://www.sciencedaily.com/releases/2026/12/261218221253.htm",
+  "title": "A natural molecule could help you lose weight without losing the joy of eating",
+  "title_ru": "Ученые нашли молекулу для безопасного снижения веса",
+  "post": "Ученые обнаружили молекулу, которая помогает регулировать аппетит. В экспериментах на мышах это вещество позволило снизить вес на 10% всего за две недели без потери интереса к еде, что может стать основой для новых препаратов.",
+  "summary": "Researchers have uncovered a previously unknown appetite-regulating system that could lead to weight-loss drugs with fewer side effects than Ozempic and Wegovy. A naturally occurring peptide called BRP3 helped obese mice lose 10% of their body weight in just two weeks without making food appear less rewarding.",
+  "image": "",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261218221253.htm",
+  "source": "Science Daily Здоровье",
+  "lang": "en",
+  "category": "медицина",
+  "score": 8.0,
+  "fingerprint": "4495b445e47f766a",
+  "roots": [
+   "безо",
+   "моле",
+   "нашл",
+   "сниж"
+  ],
+  "queued_at": "2027-01-02T01:31:26+00:00",
+  "checked": true,
+  "joy": 8,
   "edition": 2
  }
 ]
