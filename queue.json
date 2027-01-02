@@ -536,31 +536,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.theverge.com/?p=1063572",
-  "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
-  "title_ru": "Классика ужасов 1931 года перешла в общественное достояние",
-  "post": "Классические фильмы ужасов 1931 года, включая Дракулу и Франкенштейна, теперь официально стали общественным достоянием. Это значит, что их можно свободно использовать, переосмысливать и показывать без ограничений авторских прав.",
-  "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is […]",
-  "image": "",
-  "link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
-  "source": "The Verge",
-  "lang": "en",
-  "category": "культура",
-  "score": 7.0,
-  "fingerprint": "6335a724073819df",
-  "roots": [
-   "дост",
-   "клас",
-   "обще",
-   "пере",
-   "ужас"
-  ],
-  "queued_at": "2027-01-01T14:01:51+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
- },
- {
   "id": "https://www.sciencedaily.com/releases/2026/12/261218221248.htm",
   "title": "A natural compound in green tea may help build muscle and fight fat",
   "title_ru": "Зеленый чай может помочь в борьбе с лишним весом",
@@ -687,29 +662,6 @@
   "joy": 7,
   "edition": 2,
   "checked": true
- },
- {
-  "id": "https://tass.ru/obschestvo/28471151",
-  "title": "В Челябинске поймали дикую рысь",
-  "title_ru": "В Челябинске поймали дикую рысь",
-  "post": "Пойманное в городе животное было передано в фонд зоозащиты.",
-  "summary": "Животное доставили в фонд зоозащиты",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28471151",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "животные",
-  "score": 7.0,
-  "fingerprint": "41f3e95feee90663",
-  "roots": [
-   "дику",
-   "пойм",
-   "челя"
-  ],
-  "queued_at": "2027-01-01T17:31:29+00:00",
-  "checked": true,
-  "joy": 7,
-  "edition": 2
  },
  {
   "id": "https://www.goodnewsnetwork.org/?p=245542",
@@ -1168,6 +1120,32 @@
    "янва"
   ],
   "queued_at": "2027-01-02T02:31:24+00:00",
+  "checked": true,
+  "joy": 7,
+  "edition": 2
+ },
+ {
+  "id": "https://tass.ru/obschestvo/28471607",
+  "title": "Петербургские музеи и дворцы открывают программу январских каникул",
+  "title_ru": "Петербургские музеи открывают программу новогодних каникул",
+  "post": "Эрмитаж подготовил специальную программу к зимним праздникам. Посетителей ждут тематические экскурсии, посвященные традициям празднования Рождества и Нового года в императорской семье.",
+  "summary": "В частности, в Эрмитаже будут специальные экскурсии для взрослых и для детей - \"Зимние праздники в Зимнем дворце\" и \"Праздники в императорском дворце. Рождество и Новый год\"",
+  "image": "",
+  "link": "https://tass.ru/obschestvo/28471607",
+  "source": "ТАСС",
+  "lang": "ru",
+  "category": "культура",
+  "score": 7.0,
+  "fingerprint": "2a364e166ad573db",
+  "roots": [
+   "кани",
+   "музе",
+   "ново",
+   "откр",
+   "пете",
+   "прог"
+  ],
+  "queued_at": "2027-01-02T03:01:35+00:00",
   "checked": true,
   "joy": 7,
   "edition": 2
