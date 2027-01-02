@@ -535,32 +535,6 @@
   "edition": 2
  },
  {
-  "id": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
-  "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
-  "title_ru": "Ученые нашли клетки мозга, связанные с развитием депрессии",
-  "post": "Ученые впервые обнаружили два типа клеток мозга, активность которых меняется при депрессии. Это открытие указывает на сбои в системах регуляции настроения и стресса, что может стать основой для разработки принципиально новых методов лечения заболевания.",
-  "summary": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation. The breakthrough could open the door to an entirely new approach to treating the disorder.",
-  "image": "",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
-  "source": "Science Daily",
-  "lang": "en",
-  "category": "медицина",
-  "score": 8.0,
-  "fingerprint": "f45943960d4d98e6",
-  "roots": [
-   "депр",
-   "клет",
-   "мозг",
-   "нашл",
-   "разв",
-   "связ"
-  ],
-  "queued_at": "2027-01-01T16:04:44+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "31dca31d6fd568fa9fb57554a1d0360e",
   "title": "Затмение в августе 2027 года станет самым длинным за почти 90 лет",
   "title_ru": "В августе 2027 года произойдет самое длинное солнечное затмение за 90 лет",
@@ -788,33 +762,6 @@
   "queued_at": "2027-01-01T22:02:01+00:00",
   "checked": true,
   "joy": 10,
-  "edition": 2
- },
- {
-  "id": "https://timesofindia.indiatimes.com/life-style/parenting/moments/from-sushmita-sens-inspiration-to-her-own-motherhood-dream-bigg-boss-20s-aamrapali-dubey-applies-to-adopt-a-baby-girl-after-years-of-waiting/articleshow/137196838.cms",
-  "title": "Inspired by Sushmita Sen, Aamrapali Dubey applies to adopt a baby girl",
-  "title_ru": "Актриса Амрапали Дубей подала документы на удочерение девочки",
-  "post": "На этот шаг артистку вдохновил пример Сушмиты Сен, чье воспитание приемных дочерей показало ей разные формы семьи. Сейчас Дубей проходит необходимые формальности и планирует график съемок так, чтобы уделять время ребенку.",
-  "summary": "Bhojpuri actor Aamrapali Dubey is hoping to welcome a baby girl through adoption, with her application still moving through the required formalities. She has said interviews with Sushmita Sen during her childhood helped shape her decision, as Sen’s adoption of daughters Renee and Alisah showed her that family can take many forms. Dubey has also planned to choose acting projects that leave room for parenting; no timeline is confirmed.",
-  "image": "https://static.toiimg.com/photo/msid-137196869,imgsize-92690.cms",
-  "link": "https://timesofindia.indiatimes.com/life-style/parenting/moments/from-sushmita-sens-inspiration-to-her-own-motherhood-dream-bigg-boss-20s-aamrapali-dubey-applies-to-adopt-a-baby-girl-after-years-of-waiting/articleshow/137196838.cms",
-  "source": "Times of India",
-  "lang": "en",
-  "category": "общество",
-  "score": 9.0,
-  "fingerprint": "a0d27f91ab1ddcd3",
-  "roots": [
-   "актр",
-   "амра",
-   "дево",
-   "доку",
-   "дубе",
-   "пода",
-   "удоч"
-  ],
-  "queued_at": "2027-01-01T22:02:01+00:00",
-  "checked": true,
-  "joy": 9,
   "edition": 2
  },
  {
@@ -1046,6 +993,31 @@
    "тыся"
   ],
   "queued_at": "2027-01-02T04:01:31+00:00",
+  "checked": true,
+  "joy": 9,
+  "edition": 2
+ },
+ {
+  "id": "https://timesofindia.indiatimes.com/world/us/wildlife-workers-in-massachusetts-are-caring-for-76-small-arctic-seabirds-that-normally-spend-winter-at-sea-the-latest-noreaster-brought-them-ashore-and-left-two-rescue-centres-with-nearly-twice-their-usual-intake/articleshow/137203961.cms",
+  "title": "Massachusetts centres rescue 76 Arctic seabirds driven ashore by nor'easter",
+  "title_ru": "В Массачусетсе спасли более сотни морских птиц",
+  "post": "Более сотни морских птиц, сбившихся с пути из-за шторма, получили помощь в центрах дикой природы Новой Англии. Специалисты следят за состоянием их оперения и кормят подопечных, чтобы подготовить их к возвращению в естественную среду обитания.",
+  "summary": "A nor’easter pushed dovekies onto Massachusetts shores, prompting wildlife centres to care for the displaced birds. New England Wildlife Centers received 76, and Wild Care in Eastham took in 32. Blown inland, the seabirds struggled to feed in freshwater. Veterinarians checked their waterproofing, swimming, diving and feeding before release to the ocean. Experts asked residents to call centres, not return birds directly to water.",
+  "image": "https://static.toiimg.com/photo/msid-137204074,imgsize-89014.cms",
+  "link": "https://timesofindia.indiatimes.com/world/us/wildlife-workers-in-massachusetts-are-caring-for-76-small-arctic-seabirds-that-normally-spend-winter-at-sea-the-latest-noreaster-brought-them-ashore-and-left-two-rescue-centres-with-nearly-twice-their-usual-intake/articleshow/137203961.cms",
+  "source": "Times of India",
+  "lang": "en",
+  "category": "животные",
+  "score": 9.0,
+  "fingerprint": "420ec1afdd4ac8d0",
+  "roots": [
+   "боле",
+   "масс",
+   "морс",
+   "сотн",
+   "спас"
+  ],
+  "queued_at": "2027-01-02T05:01:32+00:00",
   "checked": true,
   "joy": 9,
   "edition": 2
