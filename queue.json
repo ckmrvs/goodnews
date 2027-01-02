@@ -1,31 +1,5 @@
 [
  {
-  "id": "https://tass.ru/obschestvo/28466123",
-  "title": "ТАСС: Абхазия прислала для детей из Дудинки партию мандаринов",
-  "title_ru": "Абхазия отправила партию мандаринов для детей из Дудинки",
-  "post": "Партию свежих мандаринов из Абхазии доставили в Дудинку для местных детей. Фрукты передадут семьям через волонтерский центр, чтобы порадовать ребят в праздничные дни.",
-  "summary": "Фрукты будут раздавать через волонтерский центр, сообщили в пресс-службе губернатора края",
-  "image": "",
-  "link": "https://tass.ru/obschestvo/28466123",
-  "source": "ТАСС",
-  "lang": "ru",
-  "category": "добрые дела",
-  "score": 8.0,
-  "fingerprint": "289984cda953bc47",
-  "roots": [
-   "абха",
-   "дете",
-   "дуди",
-   "манд",
-   "отпр",
-   "парт"
-  ],
-  "queued_at": "2026-12-30T04:16:16+00:00",
-  "checked": true,
-  "joy": 8,
-  "edition": 2
- },
- {
   "id": "https://tass.ru/sport/28466275",
   "title": "Джокович помог ребенку, который получил травму на корте во время тренировки",
   "title_ru": "Джокович помог травмированному ребенку на корте",
@@ -713,31 +687,6 @@
   "queued_at": "2027-01-01T18:34:20+00:00",
   "checked": true,
   "joy": 8,
-  "edition": 2
- },
- {
-  "id": "https://www.abc.net.au/news/2027-01-02/family-donates-ultrasound-to-adelaide-wildlife-clinic/107546902",
-  "title": "Donated ultrasound a family legacy in action for Adelaide wildlife",
-  "title_ru": "Подаренный УЗИ-аппарат помогает спасать коал в Австралии",
-  "post": "Маленький коала по имени Претцель проходит лечение от пневмонии. Благодаря новому аппарату УЗИ, подаренному клинике, ветеринары могут проводить более точные обследования и следить за состоянием малыша в режиме реального времени.",
-  "summary": "Pretzel is an orphaned koala joey with pneumonia, but his weekly check-ups are being boosted by having a state-of-the-art ultrasound available at an Adelaide wildlife clinic.",
-  "image": "https://live-production.wcms.abc-cdn.net.au/63b2ca0725e8d2113e1cfa2d2b607223?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
-  "link": "https://www.abc.net.au/news/2027-01-02/family-donates-ultrasound-to-adelaide-wildlife-clinic/107546902",
-  "source": "ABC Australia",
-  "lang": "en",
-  "category": "животные",
-  "score": 9.0,
-  "fingerprint": "86b7b90b9418b5f9",
-  "roots": [
-   "авст",
-   "аппа",
-   "пода",
-   "помо",
-   "спас"
-  ],
-  "queued_at": "2027-01-01T21:04:31+00:00",
-  "checked": true,
-  "joy": 9,
   "edition": 2
  },
  {
